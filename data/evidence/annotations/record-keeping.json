@@ -203,7 +203,13 @@
       "The p. 180 cover permits limited personal photocopying and encourages redesign (data/logs/reviews/land-units.md). The six S07 reports compare 13 forms. Paper rows and catalog identifiers alone establish neither game limits nor priority between copies. Update times, reconciliation and teammate handoffs require other evidence."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The p. 10 column join, secrecy rationale, freedom to devise other methods, provision of one copy per type and advice on duplication and pencil use agree with print. No unique authoritative sheet or access policy follows. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "8f549a3dc559080649d9a09ca8ff99a1857e4661ce906c71595d8b19fbfaecd0"
+    }
   },
   "rule-4-51": {
     "author": "s07-record-keeping-first-reader",
@@ -286,7 +292,13 @@
       "The at-press limited intelligence provisions constrain opposing knowledge separately. Neither grouping nor an example of shared use specifies exclusive control, automatic sharing or precedence."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The four groups are presentation only. Usual truck and dump sheet users in §§4.53–4.55 confirm the distinction. Neither access nor exclusive responsibility follows from grouping. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "6a50fc91d183c544f4e9ec46274e9b778d38b4929aaa2a8f5e11aca4c361f3ca"
+    }
   },
   "rule-4-52": {
     "author": "s07-record-keeping-first-reader",
@@ -1188,7 +1200,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Extend the p. 11 augmentation crop through “some other unit.” Correct the §19.62 addendum reference, which assumes unconditional loss of an assigned spot. Link the named charts and distinguish §§19.45 and 19.66 from detachment. Resolve the Barrage versus Breakdown mapping separately. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "065bd8ae2e6eb64210498e9c9514ab071e2ed447028ebb9679cf8f222e9186df"
+    }
   },
   "rule-4-53": {
     "author": "s07-record-keeping-first-reader",
@@ -1436,7 +1454,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The roles and marker secrecy agree with print. Distinguish the September p. 2 §56.25 arrival clarification from the original lane and port allocation rule. Keep naval position and destination unresolved pending a tactical shipping comparison. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "a053829a396bf14649f5bfb9f26b1d1f5aabf3d506f5012bc23cea74939a4dfe"
+    }
   },
   "rule-4-54": {
     "author": "s07-record-keeping-first-reader",
@@ -1629,7 +1653,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Assignment timing and air intelligence conditions agree with print. Preserve the distinction between six berths and operating capacity. Resolve the missing squadron key in the Base of Origin grid before equating those identifiers. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "eceacd9028f7e46e987fa39fcc540a08304b1c1931bcc4b7700151c0651de76b"
+    }
   },
   "rule-4-55": {
     "author": "s07-record-keeping-first-reader",
@@ -1926,7 +1956,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Form distribution, usual users and suggested separation of dumps agree with print. Resolve the unmatched General Supply Net title and incoming quantity before treating Forces Supply Summary as an equivalent record. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "50996e938346e1ae22451b937f756d8e1f6e96b2754c2692de51eaeea31aa836"
+    }
   },
   "rule-4-6": {
     "author": "s07-record-keeping-first-reader",
@@ -2129,6 +2165,12 @@
       "No direct inventory revision found in pp. 45–46 or September print pp. 1–4. September p. 1 §4.3 says there are no loose paper sheets for charts. It does not remove the listed log sheet."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Inventory quantities and historical replacement conditions agree with print. Extend introduction on p. 11 through the final two lines and give the land clause a scope separate from parts and replacement. See docs/record-keeping-review.md.",
+      "at": "2026-12-19T16:02:53-05:00",
+      "digest": "9dd3336b3fb0e51f8e09ce350fb44fdf2826eccda09c7f2cfa5ae23e43cc8962"
+    }
   }
 }
