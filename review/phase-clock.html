@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Land turn 3 · clock review</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,#29322f);--paper:var(--card,#fffdf7);--axis:#a04838;--cw:#146062;--sand:#936519;--tint:#e3be78;--muted:color-mix(in srgb,var(--ink) 72%,var(--paper));--line:color-mix(in srgb,var(--ink) 16%,var(--paper));--wash:color-mix(in srgb,var(--paper) 96%,var(--ink));--accent:var(--sand);--fill:#fffdf5}
+@media(prefers-color-scheme:dark){:root{--ink:var(--foreground,#e8e5da);--paper:var(--card,#232523);--axis:#dd8d79;--cw:#79c0bb;--sand:#e3b76d;--tint:#bb8935;--fill:#161b1a}}
+*{box-sizing:border-box}
+body{margin:0;font:13px/1.35 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{container-type:inline-size}
+button,select,input{margin:0;font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid var(--line);border-radius:5px;background:var(--paper);padding:0;min-width:0}
+button:disabled{opacity:.43;cursor:default}
+button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.transport,.tools,.meta,.lane,.legend,.key{display:flex;align-items:center}
+.transport{gap:12px}
+.tools{gap:4px}
+.tools button{width:32px;height:32px;display:grid;place-items:center}
+.tools svg{width:15px;height:15px;fill:currentColor}
+#play{background:var(--ink);color:var(--paper);border-color:transparent}
+#time{font-size:12px;white-space:nowrap;color:var(--muted)}
+#time b{color:var(--ink)}
+select{height:30px;padding:0 4px;font-size:12px;background:var(--paper)}
+input{min-width:40px;flex:1;height:28px;appearance:none;background:none;--at:0%;--track:linear-gradient(to right,var(--sand) var(--at),var(--line) var(--at))}
+input::-webkit-slider-runnable-track{height:5px;border-radius:4px;background:var(--track)}
+input::-moz-range-track{height:5px;border-radius:4px;background:var(--track)}
+input::-webkit-slider-thumb{appearance:none;background:var(--sand);height:13px;width:13px;margin-top:-4px;border-radius:50%;box-shadow:0 0 0 2px var(--paper)}
+input::-moz-range-thumb{background:var(--sand);height:13px;width:13px;border:2px solid var(--paper);border-radius:50%}
+#focus{border-left:3px solid var(--accent);padding-left:13px;margin:14px 0;min-height:105px}
+.meta{gap:8px;font-size:11px;font-weight:600;color:var(--muted)}
+#status{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);display:flex;gap:6px;align-items:center}
+#clock{margin-left:auto;font-weight:500;font-family:ui-monospace,monospace}
+h1{font:normal 24px/1.15 Georgia,serif;margin:7px 0 5px;letter-spacing:-.01em}
+p{margin:0;color:var(--muted);line-height:1.45;text-wrap:pretty}
+.strip{display:grid;gap:4px;grid-template-columns:repeat(7,minmax(0,1fr))}
+.strip.nine{grid-template-columns:repeat(9,minmax(0,1fr));margin-bottom:4px}
+.tile{height:41px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.23;gap:2px;color:var(--muted);font-size:11px;transition:background-color .16s,border-color .16s}
+.tile b{font:600 10.5px/1.12 ui-monospace,monospace;color:inherit}
+.tile span{white-space:nowrap;max-width:100%}
+.tile[data-kind=empty]{background:var(--wash);border-style:dashed}
+.tile[data-kind=decision],.tile[data-kind=effect],.tile[data-kind=end]{background:color-mix(in srgb,var(--accent) 9%,var(--paper));color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,var(--paper));font-weight:600}
+.tile[data-kind=checked]{border-color:color-mix(in srgb,var(--accent) 47%,var(--paper));color:var(--accent)}
+.tile.done:after{position:absolute;top:3px;right:3px;content:"";height:4px;width:4px;border-radius:50%;background:currentColor;opacity:.6}
+.tile.selected,.tile.selected:hover:not(:disabled){background:var(--accent);color:var(--fill);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);z-index:1}
+.tile.selected:after{display:none}
+.tile.selected:not(.stage):before{content:"";position:absolute;inset:auto 1px 1px;height:2px;border-radius:2px;transform:scaleX(0);transform-origin:left;background:var(--fill);opacity:.85}
+main.running .tile.selected:not(.stage):before{animation:advance var(--dwell) linear both}
+@keyframes advance{to{transform:scaleX(1)}}
+.tile.stage{color:var(--ink);font-weight:600}
+.tile.stage.selected{color:var(--fill)}
+.tile.stage:not(.selected){border-bottom:2px solid color-mix(in srgb,var(--sand) 50%,var(--paper))}
+.tile.skip{background:repeating-linear-gradient(130deg,transparent 0 4px,var(--line) 4px 5px);opacity:.75;border:0;cursor:default}
+.tile.skip b{padding:2px 7px;background:var(--paper);border-radius:5px}
+.lane{margin:13px 0 6px;gap:7px;color:var(--accent);line-height:18px}
+.lane b{font-size:13px;font-weight:650;white-space:nowrap}
+.lane small{font-size:11px;color:var(--muted);font-weight:450}
+.lane:after{content:"";height:1px;flex:1;background:color-mix(in srgb,var(--accent) 25%,transparent)}
+.lane .tag{font:600 10px ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;background:var(--accent);color:var(--fill);padding:3px 6px;border-radius:3px;order:1}
+.lane i{height:13px;width:20px;border:1.5px solid currentColor;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.lane i:before{content:"";width:11px;height:6px;border:1.5px solid currentColor;border-radius:50%}
+#axis{--accent:var(--axis)}
+#cw{--accent:var(--cw)}
+.legend{gap:13px;flex-wrap:wrap;color:var(--muted);margin-top:13px;font-size:11px}
+.key{gap:5px}
+.key:before{content:"";width:9px;height:9px;border-radius:2px;border:1px dashed var(--muted)}
+.key.live:before{border:1px solid var(--sand);background:color-mix(in srgb,var(--tint) 30%,var(--paper))}
+.key.earlier:before{border-style:solid}
+.legend small{font-size:inherit;margin-left:auto}
+@container (max-width:579px){
+ .transport{gap:7px}.tools{gap:3px}.tools button{width:29px;height:30px}
+ #time{font-size:11px}select{font-size:11px;padding:0 2px}
+ #focus{min-height:131px;padding-left:10px;margin:12px 0}
+ .meta{font-size:10px;gap:5px;flex-wrap:wrap}#status,#clock{font-size:9.5px}
+ h1{font-size:21px}p{font-size:12px}
+ .strip{gap:3px}.strip.nine{margin-bottom:3px}
+ .tile{height:38px;gap:3px;font-size:10px}.tile b{font-size:10px}
+ .tile span{font-size:0}.tile span:after{content:attr(data-mini);font-size:10px}
+ .tile.done:after{width:3px;height:3px;top:2px;right:2px}
+ .legend{gap:7px 11px;font-size:10px}.legend small{margin-left:0}
+ .lane{margin:10px 0 5px;gap:6px}.lane small{font-size:10px}
+}
+@container(max-width:385px){
+ .tile span:after{font-size:9px}.tile b{font-size:9.5px}.meta{gap:4px}
+ #focus{min-height:140px}.lane b{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}main.running .tile.selected:not(.stage):before{animation:none}}
+</style>
+<main aria-label="Land turn 3 phase review">
+<div class="transport" aria-label="Playback">
+  <div class="tools">
+    <button id="prev" title="Previous step" aria-label="Previous step"><svg viewBox="0 0 16 16"><path d="M2 2h2v12H2zm12 0v12L5 8z"/></svg></button>
+    <button id="play" aria-label="Pause"><svg viewBox="0 0 16 16"><path id="symbol" d="M3 2h4v12H3zm6 0h4v12H9z"/></svg></button>
+    <button id="next" title="Next step" aria-label="Next step"><svg viewBox="0 0 16 16"><path d="M12 2h2v12h-2zM2 2l9 6-9 6z"/></svg></button>
+  </div>
+  <input id="seek" type="range" aria-label="Clock step" value="0" min="0" step="1">
+  <output id="time"></output>
+  <select id="speed" aria-label="Playback speed"><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div>
+<section id="focus" aria-label="Current event">
+  <div class="meta"><span id="status"></span><span id="role"></span><span id="clock"></span></div>
+  <h1 id="title"></h1><p id="detail"></p>
+</section>
+<nav class="strip" id="tabs" aria-label="Opening, operations stages and turn end"></nav>
+<section aria-label="Common stage phases">
+  <div class="lane"><b id="stage"></b><small id="context"></small><span id="sharedTag" class="tag">Now</span></div>
+  <div class="strip" id="common"></div>
+</section>
+<section id="axis" aria-label="Axis portion">
+  <div class="lane"><i></i><b>Axis</b><small>Player A · first</small><span class="tag">Phasing</span></div>
+  <div class="strip nine"></div><div class="strip"></div>
+</section>
+<section id="cw" aria-label="Commonwealth portion">
+  <div class="lane"><i></i><b>Commonwealth</b><small>Player B · second</small><span class="tag">Phasing</span></div>
+  <div class="strip nine"></div><div class="strip"></div>
+</section>
+<div class="legend"><span class="key live">Decision or effect</span><span class="key earlier">Already checked</span><span class="key">Inactive</span><small>§5.2 · Turn 3 · October I · Quiet practice</small></div>
+</main>
+<!-- Generated in place by bots/examples/phase_clock_review.rs -->
+<script id="trace" type="application/json">
+[
+{"r":0,"stage":0,"lane":"Shared","code":"I","label":"Initiative","kind":"effect","role":"Both sides","title":"Axis wins initiative","detail":"Axis 1 + 5 = 6 vs Commonwealth 3 + 3 = 6. Tie. Reroll both. Axis 1 + 4 = 5 vs Commonwealth 3 + 1 = 4. Initiative holds for three stages."},
+{"r":1,"stage":0,"lane":"Shared","code":"II.A","label":"Schedule","kind":"empty","role":"Both sides","title":"Naval convoy schedule","detail":"This rehearsal has no ships or replacement pool. Neither cargo routes nor future arrivals are scheduled."},
+{"r":2,"stage":0,"lane":"Shared","code":"II.B","label":"Shipping","kind":"empty","role":"Both sides","title":"Tactical shipping","detail":"Neither side plans cargo transfers between ports. The first Operations Stage follows."},
+{"r":3,"stage":1,"lane":"Shared","code":"A","label":"Order","kind":"decision","role":"Axis","title":"Axis chooses to move first","detail":"Axis is Player A. Commonwealth follows as Player B. This choice applies only to the current stage. The initiative holder rolls weather next."},
+{"r":4,"stage":1,"lane":"Shared","code":"B","label":"Weather","kind":"effect","role":"Axis","title":"Normal weather on sheet B","detail":"The initiative holder rolls 11 for October, week I. The fall table gives normal conditions. No storm location draw or movement modifier applies."},
+{"r":5,"stage":1,"lane":"Shared","code":"C","label":"Organize","kind":"empty","role":"Both sides","title":"Organization","detail":"One clock slot covers reorganization, construction and training in any order. No attachments, projects or training change in this run."},
+{"r":6,"stage":1,"lane":"Shared","code":"D","label":"Arrivals","kind":"empty","role":"Both sides","title":"Naval convoy arrivals","detail":"No reinforcements, replacements or ammunition are scheduled to arrive in this exercise."},
+{"r":7,"stage":1,"lane":"Shared","code":"E.1","label":"Fleet","kind":"empty","role":"Commonwealth","title":"Fleet assignment","detail":"The Commonwealth has no ships to assign in this fixture. Fleet repair still has its own slot."},
+{"r":8,"stage":1,"lane":"Shared","code":"E.2","label":"Repair","kind":"empty","role":"Commonwealth","title":"Fleet repair","detail":"No ships need repair. The common phases end and the first player begins F through L."},
+{"r":9,"stage":1,"lane":"Axis","code":"F","label":"Reserve","kind":"empty","role":"Axis","title":"Reserve designation","detail":"No units enter reserve. This phase comes before the movement and combat cycle and would not repeat with it."},
+{"r":10,"stage":1,"lane":"Axis","code":"G.1","label":"Move","kind":"decision","role":"Axis","title":"B1219 → B1220","detail":"One Clear entry costs 2 CP and adds 4 BP. The §32 store pays 2 FP, leaving 58 FP. 13 CP remain. No Reaction or loss at the stop."},
+{"r":11,"stage":1,"lane":"Axis","code":"G.2","label":"Breakdown","kind":"checked","role":"Both sides","title":"Breakdown already checked","detail":"The moving tank checked at cessation under §21.24. Column 1 gave no loss. The other side did not react. No second roll or marker is due here."},
+{"r":12,"stage":1,"lane":"Axis","code":"G.3a","label":"Position","kind":"empty","role":"Both sides","title":"Combat positions","detail":"No combat takes place. Neither player designates gun or armor positions for an engagement."},
+{"r":13,"stage":1,"lane":"Axis","code":"G.3b","label":"Barrage","kind":"empty","role":"Both sides","title":"Barrage","detail":"There is no barrage to plot or execute. No fire result or ammunition charge is generated."},
+{"r":14,"stage":1,"lane":"Axis","code":"G.3c","label":"Retreat","kind":"empty","role":"Commonwealth","title":"Retreat before assault","detail":"This option belongs to the non-phasing side. No assault is pending, so no retreat order is requested."},
+{"r":15,"stage":1,"lane":"Axis","code":"G.3d","label":"Assign","kind":"empty","role":"Both sides","title":"Force assignment","detail":"Neither side secretly divides strength between anti-armor fire and close assault. There is no probe or attack to assign."},
+{"r":16,"stage":1,"lane":"Axis","code":"G.3e","label":"Anti-armor","kind":"empty","role":"Both sides","title":"Anti-armor fire","detail":"No forces were assigned. The simultaneous fire step passes without shots, losses or destroyed tank markers."},
+{"r":17,"stage":1,"lane":"Axis","code":"G.3f","label":"Assault","kind":"empty","role":"Axis","title":"Close assault","detail":"No mandatory attack arose and the exercise excludes voluntary assaults. There is no assault or probe result."},
+{"r":18,"stage":1,"lane":"Axis","code":"G.4","label":"Release","kind":"empty","role":"Axis","title":"Reserve release","detail":"No reserves were designated at F. The phasing side next chooses whether to repeat the entire G cycle."},
+{"r":19,"stage":1,"lane":"Axis","code":"G→H","label":"Finish","kind":"decision","role":"Axis","title":"Finish the movement cycle","detail":"No repeat is available in this position. The bot chooses Finish and the clock proceeds to truck convoys at H."},
+{"r":20,"stage":1,"lane":"Axis","code":"H","label":"Convoy","kind":"empty","role":"Axis","title":"Truck convoy movement","detail":"No independent trucks, prisoners or guards move. Only a Commonwealth portion opens the J rail slot in this Land clock."},
+{"r":21,"stage":1,"lane":"Axis","code":"K.1","label":"Tow","kind":"empty","role":"Axis","title":"Towing","detail":"No broken or recovered vehicle needs a tow. The clock advances to maintenance."},
+{"r":22,"stage":1,"lane":"Axis","code":"K.2","label":"Maintain","kind":"empty","role":"Axis","title":"Maintenance","detail":"No repair is attempted. Nothing changes the tank or supply balances."},
+{"r":23,"stage":1,"lane":"Axis","code":"L","label":"Patrol","kind":"empty","role":"Axis","title":"Patrol opportunity","detail":"No patrol is ordered. The other side takes over at F, keeping this stage’s CP, BP and fuel payments."},
+{"r":24,"stage":1,"lane":"Commonwealth","code":"F","label":"Reserve","kind":"empty","role":"Commonwealth","title":"Reserve designation","detail":"No units enter reserve. This phase comes before the movement and combat cycle and would not repeat with it."},
+{"r":25,"stage":1,"lane":"Commonwealth","code":"G.1","label":"Move","kind":"decision","role":"Commonwealth","title":"B1225 → B1224","detail":"One Clear entry costs 2 CP and adds 4 BP. The §32 store pays 2 FP, leaving 58 FP. 13 CP remain. No Reaction or loss at the stop."},
+{"r":26,"stage":1,"lane":"Commonwealth","code":"G.2","label":"Breakdown","kind":"checked","role":"Both sides","title":"Breakdown already checked","detail":"The moving tank checked at cessation under §21.24. Column 1 gave no loss. The other side did not react. No second roll or marker is due here."},
+{"r":27,"stage":1,"lane":"Commonwealth","code":"G.3a","label":"Position","kind":"empty","role":"Both sides","title":"Combat positions","detail":"No combat takes place. Neither player designates gun or armor positions for an engagement."},
+{"r":28,"stage":1,"lane":"Commonwealth","code":"G.3b","label":"Barrage","kind":"empty","role":"Both sides","title":"Barrage","detail":"There is no barrage to plot or execute. No fire result or ammunition charge is generated."},
+{"r":29,"stage":1,"lane":"Commonwealth","code":"G.3c","label":"Retreat","kind":"empty","role":"Axis","title":"Retreat before assault","detail":"This option belongs to the non-phasing side. No assault is pending, so no retreat order is requested."},
+{"r":30,"stage":1,"lane":"Commonwealth","code":"G.3d","label":"Assign","kind":"empty","role":"Both sides","title":"Force assignment","detail":"Neither side secretly divides strength between anti-armor fire and close assault. There is no probe or attack to assign."},
+{"r":31,"stage":1,"lane":"Commonwealth","code":"G.3e","label":"Anti-armor","kind":"empty","role":"Both sides","title":"Anti-armor fire","detail":"No forces were assigned. The simultaneous fire step passes without shots, losses or destroyed tank markers."},
+{"r":32,"stage":1,"lane":"Commonwealth","code":"G.3f","label":"Assault","kind":"empty","role":"Commonwealth","title":"Close assault","detail":"No mandatory attack arose and the exercise excludes voluntary assaults. There is no assault or probe result."},
+{"r":33,"stage":1,"lane":"Commonwealth","code":"G.4","label":"Release","kind":"empty","role":"Commonwealth","title":"Reserve release","detail":"No reserves were designated at F. The phasing side next chooses whether to repeat the entire G cycle."},
+{"r":34,"stage":1,"lane":"Commonwealth","code":"G→H","label":"Finish","kind":"decision","role":"Commonwealth","title":"Finish the movement cycle","detail":"No repeat is available in this position. The bot chooses Finish and the clock proceeds to truck convoys at H."},
+{"r":35,"stage":1,"lane":"Commonwealth","code":"H","label":"Convoy","kind":"empty","role":"Commonwealth","title":"Truck convoy movement","detail":"No independent trucks, prisoners or guards move. Only a Commonwealth portion opens the J rail slot in this Land clock."},
+{"r":36,"stage":1,"lane":"Commonwealth","code":"J","label":"Rail","kind":"empty","role":"Commonwealth","title":"Commonwealth rail movement","detail":"No rail order is issued. The separate Axis logistics rail provision is outside this Land-only rehearsal."},
+{"r":37,"stage":1,"lane":"Commonwealth","code":"K.1","label":"Tow","kind":"empty","role":"Commonwealth","title":"Towing","detail":"No broken or recovered vehicle needs a tow. The clock advances to maintenance."},
+{"r":38,"stage":1,"lane":"Commonwealth","code":"K.2","label":"Maintain","kind":"empty","role":"Commonwealth","title":"Maintenance","detail":"No repair is attempted. Nothing changes the tank or supply balances."},
+{"r":39,"stage":1,"lane":"Commonwealth","code":"L","label":"Patrol","kind":"empty","role":"Commonwealth","title":"Patrol opportunity","detail":"No patrol is ordered. Both portions are now complete. The clock proceeds to the stage boundary."},
+{"r":40,"stage":1,"lane":"Shared","code":"End","label":"Stage end","kind":"effect","role":"Both sides","title":"Operations stage complete","detail":"Both tanks reset to 15 CP and 0 BP for the next stage. Each Supply Unit retains 58 FP. Positions carry forward."},
+{"r":41,"stage":2,"lane":"Shared","code":"A","label":"Order","kind":"decision","role":"Axis","title":"Axis chooses to move first","detail":"Axis is Player A. Commonwealth follows as Player B. This choice applies only to the current stage. The initiative holder rolls weather next."},
+{"r":42,"stage":2,"lane":"Shared","code":"B","label":"Weather","kind":"effect","role":"Axis","title":"Normal weather on sheet B","detail":"The initiative holder rolls 21 for October, week I. The fall table gives normal conditions. No storm location draw or movement modifier applies."},
+{"r":43,"stage":2,"lane":"Shared","code":"C","label":"Organize","kind":"empty","role":"Both sides","title":"Organization","detail":"One clock slot covers reorganization, construction and training in any order. No attachments, projects or training change in this run."},
+{"r":44,"stage":2,"lane":"Shared","code":"D","label":"Arrivals","kind":"empty","role":"Both sides","title":"Naval convoy arrivals","detail":"No reinforcements, replacements or ammunition are scheduled to arrive in this exercise."},
+{"r":45,"stage":2,"lane":"Shared","code":"E.1","label":"Fleet","kind":"empty","role":"Commonwealth","title":"Fleet assignment","detail":"The Commonwealth has no ships to assign in this fixture. Fleet repair still has its own slot."},
+{"r":46,"stage":2,"lane":"Shared","code":"E.2","label":"Repair","kind":"empty","role":"Commonwealth","title":"Fleet repair","detail":"No ships need repair. The common phases end and the first player begins F through L."},
+{"r":47,"stage":2,"lane":"Axis","code":"F","label":"Reserve","kind":"empty","role":"Axis","title":"Reserve designation","detail":"No units enter reserve. This phase comes before the movement and combat cycle and would not repeat with it."},
+{"r":48,"stage":2,"lane":"Axis","code":"G.1","label":"Move","kind":"decision","role":"Axis","title":"B1220 → B1221","detail":"One Clear entry costs 2 CP and adds 4 BP. The §32 store pays 2 FP, leaving 56 FP. 13 CP remain. No Reaction or loss at the stop."},
+{"r":49,"stage":2,"lane":"Axis","code":"G.2","label":"Breakdown","kind":"checked","role":"Both sides","title":"Breakdown already checked","detail":"The moving tank checked at cessation under §21.24. Column 1 gave no loss. The other side did not react. No second roll or marker is due here."},
+{"r":50,"stage":2,"lane":"Axis","code":"G.3a","label":"Position","kind":"empty","role":"Both sides","title":"Combat positions","detail":"No combat takes place. Neither player designates gun or armor positions for an engagement."},
+{"r":51,"stage":2,"lane":"Axis","code":"G.3b","label":"Barrage","kind":"empty","role":"Both sides","title":"Barrage","detail":"There is no barrage to plot or execute. No fire result or ammunition charge is generated."},
+{"r":52,"stage":2,"lane":"Axis","code":"G.3c","label":"Retreat","kind":"empty","role":"Commonwealth","title":"Retreat before assault","detail":"This option belongs to the non-phasing side. No assault is pending, so no retreat order is requested."},
+{"r":53,"stage":2,"lane":"Axis","code":"G.3d","label":"Assign","kind":"empty","role":"Both sides","title":"Force assignment","detail":"Neither side secretly divides strength between anti-armor fire and close assault. There is no probe or attack to assign."},
+{"r":54,"stage":2,"lane":"Axis","code":"G.3e","label":"Anti-armor","kind":"empty","role":"Both sides","title":"Anti-armor fire","detail":"No forces were assigned. The simultaneous fire step passes without shots, losses or destroyed tank markers."},
+{"r":55,"stage":2,"lane":"Axis","code":"G.3f","label":"Assault","kind":"empty","role":"Axis","title":"Close assault","detail":"No mandatory attack arose and the exercise excludes voluntary assaults. There is no assault or probe result."},
+{"r":56,"stage":2,"lane":"Axis","code":"G.4","label":"Release","kind":"empty","role":"Axis","title":"Reserve release","detail":"No reserves were designated at F. The phasing side next chooses whether to repeat the entire G cycle."},
+{"r":57,"stage":2,"lane":"Axis","code":"G→H","label":"Finish","kind":"decision","role":"Axis","title":"Finish the movement cycle","detail":"No repeat is available in this position. The bot chooses Finish and the clock proceeds to truck convoys at H."},
+{"r":58,"stage":2,"lane":"Axis","code":"H","label":"Convoy","kind":"empty","role":"Axis","title":"Truck convoy movement","detail":"No independent trucks, prisoners or guards move. Only a Commonwealth portion opens the J rail slot in this Land clock."},
+{"r":59,"stage":2,"lane":"Axis","code":"K.1","label":"Tow","kind":"empty","role":"Axis","title":"Towing","detail":"No broken or recovered vehicle needs a tow. The clock advances to maintenance."},
+{"r":60,"stage":2,"lane":"Axis","code":"K.2","label":"Maintain","kind":"empty","role":"Axis","title":"Maintenance","detail":"No repair is attempted. Nothing changes the tank or supply balances."},
+{"r":61,"stage":2,"lane":"Axis","code":"L","label":"Patrol","kind":"empty","role":"Axis","title":"Patrol opportunity","detail":"No patrol is ordered. The other side takes over at F, keeping this stage’s CP, BP and fuel payments."},
+{"r":62,"stage":2,"lane":"Commonwealth","code":"F","label":"Reserve","kind":"empty","role":"Commonwealth","title":"Reserve designation","detail":"No units enter reserve. This phase comes before the movement and combat cycle and would not repeat with it."},
+{"r":63,"stage":2,"lane":"Commonwealth","code":"G.1","label":"Move","kind":"decision","role":"Commonwealth","title":"B1224 → B1223","detail":"One Clear entry costs 2 CP and adds 4 BP. The §32 store pays 2 FP, leaving 56 FP. 13 CP remain. No Reaction or loss at the stop."},
+{"r":64,"stage":2,"lane":"Commonwealth","code":"G.2","label":"Breakdown","kind":"checked","role":"Both sides","title":"Breakdown already checked","detail":"The moving tank checked at cessation under §21.24. Column 1 gave no loss. The other side did not react. No second roll or marker is due here."},
+{"r":65,"stage":2,"lane":"Commonwealth","code":"G.3a","label":"Position","kind":"empty","role":"Both sides","title":"Combat positions","detail":"No combat takes place. Neither player designates gun or armor positions for an engagement."},
+{"r":66,"stage":2,"lane":"Commonwealth","code":"G.3b","label":"Barrage","kind":"empty","role":"Both sides","title":"Barrage","detail":"There is no barrage to plot or execute. No fire result or ammunition charge is generated."},
+{"r":67,"stage":2,"lane":"Commonwealth","code":"G.3c","label":"Retreat","kind":"empty","role":"Axis","title":"Retreat before assault","detail":"This option belongs to the non-phasing side. No assault is pending, so no retreat order is requested."},
+{"r":68,"stage":2,"lane":"Commonwealth","code":"G.3d","label":"Assign","kind":"empty","role":"Both sides","title":"Force assignment","detail":"Neither side secretly divides strength between anti-armor fire and close assault. There is no probe or attack to assign."},
+{"r":69,"stage":2,"lane":"Commonwealth","code":"G.3e","label":"Anti-armor","kind":"empty","role":"Both sides","title":"Anti-armor fire","detail":"No forces were assigned. The simultaneous fire step passes without shots, losses or destroyed tank markers."},
+{"r":70,"stage":2,"lane":"Commonwealth","code":"G.3f","label":"Assault","kind":"empty","role":"Commonwealth","title":"Close assault","detail":"No mandatory attack arose and the exercise excludes voluntary assaults. There is no assault or probe result."},
+{"r":71,"stage":2,"lane":"Commonwealth","code":"G.4","label":"Release","kind":"empty","role":"Commonwealth","title":"Reserve release","detail":"No reserves were designated at F. The phasing side next chooses whether to repeat the entire G cycle."},
+{"r":72,"stage":2,"lane":"Commonwealth","code":"G→H","label":"Finish","kind":"decision","role":"Commonwealth","title":"Finish the movement cycle","detail":"A repeat is available, but this policy takes one voluntary segment per portion. It chooses Finish and advances to H."},
+{"r":73,"stage":2,"lane":"Commonwealth","code":"H","label":"Convoy","kind":"empty","role":"Commonwealth","title":"Truck convoy movement","detail":"No independent trucks, prisoners or guards move. Only a Commonwealth portion opens the J rail slot in this Land clock."},
+{"r":74,"stage":2,"lane":"Commonwealth","code":"J","label":"Rail","kind":"empty","role":"Commonwealth","title":"Commonwealth rail movement","detail":"No rail order is issued. The separate Axis logistics rail provision is outside this Land-only rehearsal."},
+{"r":75,"stage":2,"lane":"Commonwealth","code":"K.1","label":"Tow","kind":"empty","role":"Commonwealth","title":"Towing","detail":"No broken or recovered vehicle needs a tow. The clock advances to maintenance."},
+{"r":76,"stage":2,"lane":"Commonwealth","code":"K.2","label":"Maintain","kind":"empty","role":"Commonwealth","title":"Maintenance","detail":"No repair is attempted. Nothing changes the tank or supply balances."},
+{"r":77,"stage":2,"lane":"Commonwealth","code":"L","label":"Patrol","kind":"empty","role":"Commonwealth","title":"Patrol opportunity","detail":"No patrol is ordered. Both portions are now complete. The clock proceeds to the stage boundary."},
+{"r":78,"stage":2,"lane":"Shared","code":"End","label":"Stage end","kind":"effect","role":"Both sides","title":"Operations stage complete","detail":"Both tanks reset to 15 CP and 0 BP for the next stage. Each Supply Unit retains 56 FP. Positions carry forward."},
+{"r":79,"stage":3,"lane":"Shared","code":"A","label":"Order","kind":"decision","role":"Axis","title":"Axis chooses to move first","detail":"Axis is Player A. Commonwealth follows as Player B. This choice applies only to the current stage. The initiative holder rolls weather next."},
+{"r":80,"stage":3,"lane":"Shared","code":"B","label":"Weather","kind":"effect","role":"Axis","title":"Normal weather on sheet B","detail":"The initiative holder rolls 35 for October, week I. The fall table gives normal conditions. No storm location draw or movement modifier applies."},
+{"r":81,"stage":3,"lane":"Shared","code":"C","label":"Organize","kind":"empty","role":"Both sides","title":"Organization","detail":"One clock slot covers reorganization, construction and training in any order. No attachments, projects or training change in this run."},
+{"r":82,"stage":3,"lane":"Shared","code":"D","label":"Arrivals","kind":"empty","role":"Both sides","title":"Naval convoy arrivals","detail":"No reinforcements, replacements or ammunition are scheduled to arrive in this exercise."},
+{"r":83,"stage":3,"lane":"Shared","code":"E.1","label":"Fleet","kind":"empty","role":"Commonwealth","title":"Fleet assignment","detail":"The Commonwealth has no ships to assign in this fixture. Fleet repair still has its own slot."},
+{"r":84,"stage":3,"lane":"Shared","code":"E.2","label":"Repair","kind":"empty","role":"Commonwealth","title":"Fleet repair","detail":"No ships need repair. The common phases end and the first player begins F through L."},
+{"r":85,"stage":3,"lane":"Axis","code":"F","label":"Reserve","kind":"empty","role":"Axis","title":"Reserve designation","detail":"No units enter reserve. This phase comes before the movement and combat cycle and would not repeat with it."},
+{"r":86,"stage":3,"lane":"Axis","code":"G.1","label":"Move","kind":"decision","role":"Axis","title":"B1221 → B1122","detail":"One Clear entry costs 2 CP and adds 4 BP. The §32 store pays 2 FP, leaving 54 FP. 13 CP remain. No Reaction or loss at the stop."},
+{"r":87,"stage":3,"lane":"Axis","code":"G.2","label":"Breakdown","kind":"checked","role":"Both sides","title":"Breakdown already checked","detail":"The moving tank checked at cessation under §21.24. Column 1 gave no loss. The other side did not react. No second roll or marker is due here."},
+{"r":88,"stage":3,"lane":"Axis","code":"G.3a","label":"Position","kind":"empty","role":"Both sides","title":"Combat positions","detail":"No combat takes place. Neither player designates gun or armor positions for an engagement."},
+{"r":89,"stage":3,"lane":"Axis","code":"G.3b","label":"Barrage","kind":"empty","role":"Both sides","title":"Barrage","detail":"There is no barrage to plot or execute. No fire result or ammunition charge is generated."},
+{"r":90,"stage":3,"lane":"Axis","code":"G.3c","label":"Retreat","kind":"empty","role":"Commonwealth","title":"Retreat before assault","detail":"This option belongs to the non-phasing side. No assault is pending, so no retreat order is requested."},
+{"r":91,"stage":3,"lane":"Axis","code":"G.3d","label":"Assign","kind":"empty","role":"Both sides","title":"Force assignment","detail":"Neither side secretly divides strength between anti-armor fire and close assault. There is no probe or attack to assign."},
+{"r":92,"stage":3,"lane":"Axis","code":"G.3e","label":"Anti-armor","kind":"empty","role":"Both sides","title":"Anti-armor fire","detail":"No forces were assigned. The simultaneous fire step passes without shots, losses or destroyed tank markers."},
+{"r":93,"stage":3,"lane":"Axis","code":"G.3f","label":"Assault","kind":"empty","role":"Axis","title":"Close assault","detail":"No mandatory attack arose and the exercise excludes voluntary assaults. There is no assault or probe result."},
+{"r":94,"stage":3,"lane":"Axis","code":"G.4","label":"Release","kind":"empty","role":"Axis","title":"Reserve release","detail":"No reserves were designated at F. The phasing side next chooses whether to repeat the entire G cycle."},
+{"r":95,"stage":3,"lane":"Axis","code":"G→H","label":"Finish","kind":"decision","role":"Axis","title":"Finish the movement cycle","detail":"A repeat is available, but this policy takes one voluntary segment per portion. It chooses Finish and advances to H."},
+{"r":96,"stage":3,"lane":"Axis","code":"H","label":"Convoy","kind":"empty","role":"Axis","title":"Truck convoy movement","detail":"No independent trucks, prisoners or guards move. Only a Commonwealth portion opens the J rail slot in this Land clock."},
+{"r":97,"stage":3,"lane":"Axis","code":"K.1","label":"Tow","kind":"empty","role":"Axis","title":"Towing","detail":"No broken or recovered vehicle needs a tow. The clock advances to maintenance."},
+{"r":98,"stage":3,"lane":"Axis","code":"K.2","label":"Maintain","kind":"empty","role":"Axis","title":"Maintenance","detail":"No repair is attempted. Nothing changes the tank or supply balances."},
+{"r":99,"stage":3,"lane":"Axis","code":"L","label":"Patrol","kind":"empty","role":"Axis","title":"Patrol opportunity","detail":"No patrol is ordered. The other side takes over at F, keeping this stage’s CP, BP and fuel payments."},
+{"r":100,"stage":3,"lane":"Commonwealth","code":"F","label":"Reserve","kind":"empty","role":"Commonwealth","title":"Reserve designation","detail":"No units enter reserve. This phase comes before the movement and combat cycle and would not repeat with it."},
+{"r":101,"stage":3,"lane":"Commonwealth","code":"G.1","label":"Move","kind":"decision","role":"Commonwealth","title":"B1223 → B1323","detail":"One Clear entry costs 2 CP and adds 4 BP. The §32 store pays 2 FP, leaving 54 FP. 13 CP remain. No Reaction or loss at the stop."},
+{"r":102,"stage":3,"lane":"Commonwealth","code":"G.2","label":"Breakdown","kind":"checked","role":"Both sides","title":"Breakdown already checked","detail":"The moving tank checked at cessation under §21.24. Column 1 gave no loss. The other side did not react. No second roll or marker is due here."},
+{"r":103,"stage":3,"lane":"Commonwealth","code":"G.3a","label":"Position","kind":"empty","role":"Both sides","title":"Combat positions","detail":"No combat takes place. Neither player designates gun or armor positions for an engagement."},
+{"r":104,"stage":3,"lane":"Commonwealth","code":"G.3b","label":"Barrage","kind":"empty","role":"Both sides","title":"Barrage","detail":"There is no barrage to plot or execute. No fire result or ammunition charge is generated."},
+{"r":105,"stage":3,"lane":"Commonwealth","code":"G.3c","label":"Retreat","kind":"empty","role":"Axis","title":"Retreat before assault","detail":"This option belongs to the non-phasing side. No assault is pending, so no retreat order is requested."},
+{"r":106,"stage":3,"lane":"Commonwealth","code":"G.3d","label":"Assign","kind":"empty","role":"Both sides","title":"Force assignment","detail":"Neither side secretly divides strength between anti-armor fire and close assault. There is no probe or attack to assign."},
+{"r":107,"stage":3,"lane":"Commonwealth","code":"G.3e","label":"Anti-armor","kind":"empty","role":"Both sides","title":"Anti-armor fire","detail":"No forces were assigned. The simultaneous fire step passes without shots, losses or destroyed tank markers."},
+{"r":108,"stage":3,"lane":"Commonwealth","code":"G.3f","label":"Assault","kind":"empty","role":"Commonwealth","title":"Close assault","detail":"No mandatory attack arose and the exercise excludes voluntary assaults. There is no assault or probe result."},
+{"r":109,"stage":3,"lane":"Commonwealth","code":"G.4","label":"Release","kind":"empty","role":"Commonwealth","title":"Reserve release","detail":"No reserves were designated at F. The phasing side next chooses whether to repeat the entire G cycle."},
+{"r":110,"stage":3,"lane":"Commonwealth","code":"G→H","label":"Finish","kind":"decision","role":"Commonwealth","title":"Finish the movement cycle","detail":"A repeat is available, but this policy takes one voluntary segment per portion. It chooses Finish and advances to H."},
+{"r":111,"stage":3,"lane":"Commonwealth","code":"H","label":"Convoy","kind":"empty","role":"Commonwealth","title":"Truck convoy movement","detail":"No independent trucks, prisoners or guards move. Only a Commonwealth portion opens the J rail slot in this Land clock."},
+{"r":112,"stage":3,"lane":"Commonwealth","code":"J","label":"Rail","kind":"empty","role":"Commonwealth","title":"Commonwealth rail movement","detail":"No rail order is issued. The separate Axis logistics rail provision is outside this Land-only rehearsal."},
+{"r":113,"stage":3,"lane":"Commonwealth","code":"K.1","label":"Tow","kind":"empty","role":"Commonwealth","title":"Towing","detail":"No broken or recovered vehicle needs a tow. The clock advances to maintenance."},
+{"r":114,"stage":3,"lane":"Commonwealth","code":"K.2","label":"Maintain","kind":"empty","role":"Commonwealth","title":"Maintenance","detail":"No repair is attempted. Nothing changes the tank or supply balances."},
+{"r":115,"stage":3,"lane":"Commonwealth","code":"L","label":"Patrol","kind":"empty","role":"Commonwealth","title":"Patrol opportunity","detail":"No patrol is ordered. Both portions are now complete. The clock proceeds to the stage boundary."},
+{"r":116,"stage":3,"lane":"Shared","code":"End","label":"Stage end","kind":"effect","role":"Both sides","title":"Operations stage complete","detail":"Both portions are complete. No fourth stage opens. Each Supply Unit retains 54 FP. Positions carry forward."},
+{"r":117,"stage":0,"lane":"Shared","code":"VI","label":"Turn end","kind":"end","role":"Both sides","title":"One Land turn completed","detail":"Three stages, six movement orders and six decisions to finish. All 15 bot orders replayed. No combat, recovery or campaign outcome is implied."}
+]
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const events=JSON.parse($('trace').textContent), last=events.length-1;
+let index=0, playing=!matchMedia('(prefers-reduced-motion: reduce)').matches, timer, shown=0;
+const labels={decision:'Decision',effect:'Effect',empty:'Inactive',checked:'Checked',end:'Complete'};
+const short={'I':'Start','II.A':'Plan','II.B':'Ship','VI':'End','A':'Order','B':'Weather','C':'Org.','D':'Arrive','E.1':'Fleet','E.2':'Repair','F':'Res.','G.1':'Move','G.2':'BP','G.3a':'Pos.','G.3b':'Fire','G.3c':'Ret.','G.3d':'TOE','G.3e':'A–A','G.3f':'Close','G.4':'Release','G→H':'Finish','H':'Truck','K.2':'Maint.','End':'End'};
+const roman=['','III','IV','V'], ordinal=['','First','Second','Third'];
+const tabs=[...events.slice(0,3),...roman.slice(1).map((code,i)=>({...events.find(e=>e.stage===i+1),code,label:ordinal[i+1],kind:'stage'})),events[last]];
+function tile(e){
+  const b=document.createElement('button');
+  b.className='tile';
+  if(!e){
+    b.classList.add('skip');b.disabled=true;
+    b.innerHTML='<b>—</b>'; b.title='No J rail slot in the Axis portion';b.setAttribute('aria-label',b.title);return b;
+  }
+  b.dataset.r=e.r;b.dataset.kind=e.kind;
+  if(e.kind==='stage'){b.classList.add('stage');b.dataset.stage=e.stage}
+  const name=e.kind==='stage' ? e.label+' Operations Stage' : e.code+' · '+e.title+' · '+e.role;
+  b.title=name;b.setAttribute('aria-label',name);
+  const code=document.createElement('b'), label=document.createElement('span');
+  code.textContent=e.code;label.textContent=e.label;label.dataset.mini=short[e.code]||e.label;
+  b.append(code,label);
+  b.addEventListener('click',()=>inspect(e.r));
+  return b;
+}
+$('tabs').replaceChildren(...tabs.map(tile));
+function board(s){
+  shown=s;
+  const items=events.filter(e=>e.stage===s);
+  $('stage').textContent='Operations '+roman[s];
+  $('common').replaceChildren(...items.filter(e=>e.lane==='Shared').map(tile));
+  for(const [id,lane] of [['axis','Axis'],['cw','Commonwealth']]){
+    const cells=items.filter(e=>e.lane===lane);
+    if(id==='axis') cells.splice(cells.findIndex(e=>e.code==='H')+1,0,null);
+    const strips=$(id).querySelectorAll('.strip');
+    strips[0].replaceChildren(...cells.slice(0,9).map(tile));
+    strips[1].replaceChildren(...cells.slice(9).map(tile));
+  }
+}
+function render(){
+  const e=events[index], s=e.stage||(index===last?3:1);
+  if(shown!==s) board(s);
+  const tint=e.lane==='Axis'?'axis':e.lane==='Commonwealth'?'cw':'sand';
+  $('focus').style.setProperty('--accent','var(--'+tint+')');
+  $('status').textContent=e.code+' · '+labels[e.kind];
+  $('role').textContent=e.role;
+  $('clock').textContent='Clock '+e.r+(index===last?'':' → '+(e.r+1));
+  $('title').textContent=e.title;
+  $('detail').textContent=e.detail;
+  $('context').textContent=e.stage?'Common phases':index===last?'Last stage':'Coming up';
+  $('sharedTag').hidden=!e.stage||e.lane!=='Shared';
+  $('axis').querySelector('.tag').hidden=e.lane!=='Axis';
+  $('cw').querySelector('.tag').hidden=e.lane!=='Commonwealth';
+  for(const b of document.querySelectorAll('.tile[data-r]')){
+    const selected=b.dataset.stage?+b.dataset.stage===e.stage:+b.dataset.r===e.r;
+    b.classList.toggle('selected',selected);
+    b.classList.toggle('done',!selected&&+b.dataset.r<e.r);
+    if(selected)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
+  }
+  $('seek').value=index;
+  $('seek').style.setProperty('--at',(100*index/last)+'%');
+  $('seek').setAttribute('aria-valuetext',(index+1)+' of '+events.length+', '+e.title);
+  $('time').innerHTML='<b>'+(index+1)+'</b> / '+events.length;
+  $('prev').disabled=index===0;$('next').disabled=index===last;
+  const verb=playing?'Pause':index===last?'Replay':'Play';
+  $('play').title=verb;$('play').setAttribute('aria-label',verb);
+  $('symbol').setAttribute('d',playing?'M3 2h4v12H3zm6 0h4v12H9z':'M4 2v12l10-6z');
+}
+function schedule(){
+  clearTimeout(timer);
+  const board=document.querySelector('main');
+  board.classList.remove('running');
+  if(!playing || document.hidden)return;
+  const dwell={empty:780,checked:1750,decision:3700,effect:3400,end:0};
+  const ms=dwell[events[index].kind]/Number($('speed').value);
+  board.style.setProperty('--dwell',ms+'ms');
+  void board.offsetWidth;
+  board.classList.add('running');
+  timer=setTimeout(()=>{index++;if(index===last)playing=false;render();schedule()},ms);
+}
+function inspect(i){
+  playing=false;index=Math.min(last,Math.max(0,i));render();schedule();
+}
+$('seek').max=last;
+$('seek').oninput=e=>inspect(Number(e.target.value));
+$('speed').onchange=schedule;
+$('prev').onclick=()=>inspect(index-1);
+$('next').onclick=()=>inspect(index+1);
+$('play').onclick=()=>{if(index===last)index=0;playing=!playing;render();schedule()};
+document.addEventListener('visibilitychange',schedule);
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,select,button')||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();inspect(index+(e.key==='ArrowRight'?1:-1))}
+  if(e.code==='Space'){e.preventDefault();$('play').click()}
+});
+render();schedule();
+</script>
+</html>
