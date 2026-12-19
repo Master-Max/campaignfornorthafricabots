@@ -21,6 +21,7 @@ pub mod ports;
 pub mod protocol;
 pub mod referee;
 pub mod reserve;
+pub mod response;
 pub mod roster;
 pub mod route;
 pub mod secrets;
