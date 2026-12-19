@@ -1,12 +1,16 @@
 //! Opposed Land-only practice on the Clear B patch. One synthetic tank and
 //! fixed infantry per side. See engine/fixtures/{land-turn,opposed-land}.md,
-//! §§5.2, 8.51–55 and 32.15–24. Each policy takes at most one voluntary
-//! segment per portion. Its rally goal is for Reaction, not §13 retreat.
+//! §§5.2, 8.23, 8.51–55, 10.16 and 32.15–24. The original runs take one
+//! voluntary segment per portion. FollowUp uses owner reports to decide
+//! whether to repeat. Rally goals apply only to Reaction.
 //! No combat, recovery or claim about play outside this rehearsal.
 use cna_engine::{
     board::CampaignBoard,
     initiative::Choice,
-    land_cycle::{Action, Boundary, LandCycle, Prompt, ReactionView, Reject, SupplyUnit, View},
+    land_cycle::{
+        Action, Boundary, Feedback, LandCycle, Prompt, ReactionView, Reject, Setup, SupplyUnit,
+        View,
+    },
     protocol::StopView,
     route::Board,
     Side,
@@ -109,6 +113,7 @@ struct Own<'a> {
     supply: Option<&'a SupplyUnit>,
     paid: bool,
     enemy: &'a [String; 2],
+    stationary: Option<&'a str>,
 }
 
 impl Own<'_> {
@@ -139,17 +144,16 @@ impl Own<'_> {
             let Some(left) = budget.checked_sub(cost.into()) else {
                 break;
             };
-            let adjacent = self
-                .enemy
-                .iter()
-                .any(|enemy| patch.edge_cost(edge[1], enemy).is_some());
+            let adjacent = self.enemy.iter().any(|enemy| {
+                Some(enemy.as_str()) != self.stationary && patch.edge_cost(edge[1], enemy).is_some()
+            });
             if reacting && adjacent && self.enemy[0] == self.enemy[1] {
                 break;
             }
             path.push(edge[1].to_string());
             budget = left;
-            // Neither counter's hidden contents are needed. Stop at
-            // the first potential response, even beside infantry alone.
+            // Stop at the first potential response. With no previous
+            // observation, either counter could be mobile.
             if !reacting && adjacent {
                 break;
             }
@@ -163,14 +167,17 @@ impl Own<'_> {
 }
 
 impl Bot {
-    pub fn decide(self, view: &View) -> Action {
+    fn decide(self, view: &View, reports: Option<&Reports>) -> Action {
         let own = Own {
             tank: &view.tank,
             supply: view.supply.as_ref(),
             paid: view.paid,
             enemy: &view.enemy_hexes,
+            stationary: reports.and_then(|r| r.stationary(&view.enemy_hexes)),
         };
         match view.prompt {
+            // Let the other side go first to observe any displacement.
+            Prompt::Order if reports.is_some() => Action::Order(Choice::Second),
             Prompt::Order => Action::Order(
                 if own.can_pay() && self.objective != view.tank.movement.hex {
                     Choice::First
@@ -178,7 +185,29 @@ impl Bot {
                     Choice::Second
                 },
             ),
+            Prompt::Movement if reports.is_some() => {
+                let [tank, foot] = view.start_control.as_ref().unwrap();
+                // Guard the store when the foot counter reports a neighbor.
+                // Advance cautiously from an explicitly clear tank start.
+                if foot.by_counter.iter().any(Option::is_some)
+                    || tank.by_counter.contains(&Some(true))
+                {
+                    return Action::Pass;
+                }
+                let pace = if tank.by_counter.contains(&Some(false)) {
+                    self.pace.min(1)
+                } else {
+                    self.pace
+                };
+                own.toward(self.objective, pace, false)
+            }
             Prompt::Movement => own.toward(self.objective, self.pace, false),
+            Prompt::Continue { may_repeat: true }
+                if reports.is_some_and(|r| r.clear_entry)
+                    && self.objective != view.tank.movement.hex =>
+            {
+                Action::Repeat
+            }
             Prompt::Continue { .. } => Action::Finish,
         }
     }
@@ -189,17 +218,101 @@ impl Bot {
             supply: view.supply.as_ref(),
             paid: view.paid,
             enemy: &view.enemy_hexes,
+            stationary: None,
         }
         .toward(self.rally, self.pace, true)
     }
 }
 
+// One private memory per seat, populated only from that seat's own prompts
+// and accepted phasing feedback. No audit, dice or private unit identities.
+#[derive(Default)]
+struct Reports {
+    first_sighting: Option<[String; 2]>,
+    clear_entry: bool,
+}
+
+impl Reports {
+    fn stationary<'a>(&self, current: &'a [String; 2]) -> Option<&'a str> {
+        // This fixture has exactly one stationary counter. If the two
+        // public pairs differ, only the shared location can be stationary.
+        let first = self.first_sighting.as_ref()?;
+        if first == current || current[0] == current[1] {
+            return None;
+        }
+        current
+            .iter()
+            .find(|hex| first.contains(hex))
+            .map(String::as_str)
+    }
+
+    fn observe(&mut self, view: &View, feedback: &Feedback) {
+        self.first_sighting
+            .get_or_insert_with(|| view.enemy_hexes.clone());
+        // Never carry a pre-Reaction answer across the defender's reply.
+        self.clear_entry = !feedback.pending_response
+            && feedback
+                .entry_control
+                .iter()
+                .any(|at| at.by_counter.contains(&Some(false)))
+            && !feedback
+                .entry_control
+                .iter()
+                .any(|at| at.by_counter.contains(&Some(true)));
+    }
+}
+
+#[derive(Default)]
+pub struct FollowUp {
+    axis: Reports,
+    commonwealth: Reports,
+}
+
+/// The same goal and opening advance, with a near or distant opposing store.
+pub fn crossing(foot: &str) -> (Setup, Bots) {
+    let mut setup = Setup::practice();
+    setup.axis.foot = "B1220".into();
+    setup.axis.supply.as_mut().unwrap().hex = setup.axis.foot.clone();
+    setup.commonwealth.tank = "B1224".into();
+    setup.commonwealth.foot = foot.into();
+    setup.commonwealth.supply.as_mut().unwrap().hex = foot.into();
+    let bots = Bots {
+        axis: Bot {
+            objective: "B1225",
+            rally: "B1219",
+            pace: 4,
+        },
+        commonwealth: Bot {
+            objective: "B1125",
+            rally: "B1125",
+            pace: 2,
+        },
+    };
+    (setup, bots)
+}
+
+pub fn step(game: &mut LandCycle, bots: Bots) -> Result<bool, Reject> {
+    dispatch(game, bots, None)
+}
+
 /// Host dispatch. A rejection ends the run immediately, retaining the
 /// attempted order in the referee's private audit. Never resend or auto-pass.
-pub fn step(game: &mut LandCycle, bots: Bots) -> Result<bool, Reject> {
+pub fn dispatch(
+    game: &mut LandCycle,
+    bots: Bots,
+    follow: Option<&mut FollowUp>,
+) -> Result<bool, Reject> {
     if let Some(side) = game.actor() {
         let view = game.view(side).unwrap();
-        game.submit(side, view.revision, bots.seat(side).decide(&view))?;
+        let reports = follow.map(|pair| match side {
+            Side::Axis => &mut pair.axis,
+            Side::Commonwealth => &mut pair.commonwealth,
+        });
+        let action = bots.seat(side).decide(&view, reports.as_deref());
+        let feedback = game.submit(side, view.revision, action)?;
+        if let Some(reports) = reports {
+            reports.observe(&view, &feedback);
+        }
     } else if let Some(side) = game.reaction_actor() {
         let view = game.reaction_view(side).unwrap();
         game.respond(side, view.revision, bots.seat(side).react(&view))?;
@@ -216,7 +329,6 @@ pub fn run(game: &mut LandCycle, bots: Bots) -> Result<Boundary, Reject> {
 
 #[cfg(not(test))]
 fn main() {
-    use cna_engine::land_cycle::Setup;
     println!("Land practice only. The referee stops before unresolved work.");
     for (name, bots) in [
         ("Quiet", Bots::quiet()),
@@ -269,5 +381,25 @@ fn main() {
             ),
             _ => println!("  Suspended before unsupported work."),
         }
+    }
+    for foot in ["B1322", "B1325"] {
+        let (setup, bots) = crossing(foot);
+        let mut game = LandCycle::new(setup.clone()).unwrap();
+        let mut follow = FollowUp::default();
+        let mut attempts = 0;
+        println!("\nFollow-up with an opposing counter at {foot}");
+        while dispatch(&mut game, bots, Some(&mut follow)).unwrap() {
+            attempts += 1;
+            if let Some(view) = game.view(Side::Axis) {
+                if matches!(view.prompt, Prompt::Movement) {
+                    println!(
+                        "  {:?}  Axis starts a segment at {}",
+                        view.stage, view.tank.movement.hex
+                    );
+                }
+            }
+        }
+        let replay = LandCycle::replay_complete(setup, game.audit(), attempts).unwrap();
+        assert_eq!(replay.boundary(), Some(Boundary::TurnEnd));
     }
 }

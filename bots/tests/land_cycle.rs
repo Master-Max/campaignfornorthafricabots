@@ -4,10 +4,10 @@ mod practice;
 use cna_engine::{
     clock::Stage,
     initiative::Choice,
-    land_cycle::{Action, Boundary, LandCycle, Reject, Setup},
+    land_cycle::{Action, Boundary, LandCycle, Prompt, Reject, Setup},
     Side::{Axis, Commonwealth},
 };
-use practice::{run, step, Bot, Bots};
+use practice::{crossing, dispatch, run, step, Bot, Bots, FollowUp};
 
 fn game(setup: &Setup) -> LandCycle {
     LandCycle::new(setup.clone()).unwrap()
@@ -231,4 +231,231 @@ fn failed_cessation_does_not_trigger_a_retry_or_force_a_decline() {
     assert_eq!(pending.supply.unwrap().fuel, 60);
     assert_eq!(pending.tank.tank.cumulative_half_bp, 0);
     replay(&setup, &g);
+}
+
+// Count actual submissions separately from the recording.
+fn follow_turn(setup: &Setup, bots: Bots) -> LandCycle {
+    let mut g = game(setup);
+    let mut reports = FollowUp::default();
+    let mut count = 0;
+    while dispatch(&mut g, bots, Some(&mut reports)).unwrap() {
+        count += 1;
+        if count == 4 {
+            // Both destinations permit a repeat. Only the policy declines.
+            let seat = g.view(g.actor().unwrap()).unwrap();
+            assert_eq!(seat.prompt, Prompt::Continue { may_repeat: true });
+            assert!(seat.start_control.is_none());
+        }
+    }
+    assert_eq!(g.boundary(), Some(Boundary::TurnEnd));
+    let replay = LandCycle::replay_complete(setup.clone(), g.audit(), count).unwrap();
+    assert_eq!(replay.audit(), g.audit());
+    assert_eq!(replay.boundary(), g.boundary());
+    g
+}
+
+#[test]
+fn only_an_intermediate_answer_prompts_a_repeat_and_the_same_stage_pays_once() {
+    let (near, bots) = crossing("B1322");
+    let (far, _) = crossing("B1325");
+    let advance = follow_turn(&near, bots);
+    let wait = follow_turn(&far, bots);
+    let a = &advance.audit().attempts;
+    let w = &wait.audit().attempts;
+    assert_eq!((a.len(), w.len()), (18, 16));
+    for tape in [a, w] {
+        assert_eq!(tape[0].action, Action::Order(Choice::Second));
+        assert_eq!(tape[1].actor, Commonwealth);
+        assert_eq!(tape[3].actor, Axis);
+        assert_eq!(
+            tape[3].action,
+            Action::Move(
+                ["B1219", "B1220", "B1221", "B1222", "B1223"]
+                    .map(String::from)
+                    .into()
+            )
+        );
+        let feedback = tape[3].result.as_ref().unwrap();
+        assert_eq!(feedback.controlled, None);
+        assert_eq!(feedback.tank.movement.remaining_half_cp, 14);
+        assert_eq!(feedback.tank.tank.cumulative_half_bp, 32);
+        assert_eq!(feedback.supply.as_ref().unwrap().fuel, 58);
+        assert_eq!(tape[4].actor, Axis);
+    }
+    let entries = |g: &LandCycle| {
+        g.audit().attempts[3]
+            .result
+            .as_ref()
+            .unwrap()
+            .entry_control
+            .iter()
+            .map(|at| at.by_counter)
+            .collect::<Vec<_>>()
+    };
+    assert_eq!(
+        entries(&advance),
+        [
+            [None, None],
+            [None, Some(false)],
+            [None, Some(false)],
+            [None, None],
+        ]
+    );
+    assert_eq!(entries(&wait), [[None; 2]; 4]);
+    assert_eq!(w[4].action, Action::Finish);
+    assert_eq!(a[4].action, Action::Repeat);
+    assert_eq!(a[5].clock.stage(), Some(Stage::First));
+    assert_eq!(a[5].actor, Axis);
+    assert_eq!(
+        a[5].action,
+        Action::Move(vec!["B1223".into(), "B1224".into()])
+    );
+    assert!(a[5].result.as_ref().unwrap().pending_response);
+    assert!(a[6].reaction_reply);
+    assert_eq!(a[6].actor, Commonwealth);
+    assert_eq!(a[6].action, Action::Pass);
+    assert!(a[6].result.as_ref().unwrap().entry_control.is_empty());
+    assert_eq!(a[7].action, Action::Finish);
+    assert_eq!(a[7].actor, Axis);
+    assert_eq!(a[6].tanks[0].movement.remaining_half_cp, 10);
+    assert_eq!(a[6].tanks[0].tank.cumulative_half_bp, 40);
+    assert_eq!(a[6].tanks[1].tank, a[1].tanks[1].tank);
+    assert_eq!(a[6].tanks[1].movement.hex, "B1125");
+    assert_eq!(a[6].tanks[1].movement.remaining_half_cp, 26);
+    assert_eq!(a[6].supplies, a[3].supplies);
+    for supply in &a.last().unwrap().supplies {
+        let store = supply.as_ref().unwrap();
+        assert_eq!((store.fuel, store.ammo), (58, 40));
+    }
+    // Switch initiative and both deployments. The same reports and
+    // repeat now go to Commonwealth, including across the defender's reply.
+    let mut swapped = near.clone();
+    std::mem::swap(&mut swapped.axis, &mut swapped.commonwealth);
+    swapped.initiative = vec![[1, 6]];
+    let reversed = follow_turn(
+        &swapped,
+        Bots {
+            axis: bots.commonwealth,
+            commonwealth: bots.axis,
+        },
+    );
+    assert_eq!(reversed.audit().attempts.len(), a.len());
+    for (left, right) in a.iter().zip(&reversed.audit().attempts) {
+        assert_eq!(left.actor.other(), right.actor);
+        assert_eq!(left.action, right.action);
+        assert_eq!(left.result, right.result);
+    }
+    // A new goal would finish at B1223 even with the same answers.
+    let mut changed = bots;
+    changed.axis.objective = "B1223";
+    let changed_run = follow_turn(&near, changed);
+    assert_eq!(&changed_run.audit().attempts[..4], &a[..4]);
+    assert_eq!(changed_run.audit().attempts[4].action, Action::Finish);
+    let replayed = LandCycle::replay_complete(near.clone(), advance.audit(), 18).unwrap();
+    assert_eq!(replayed.audit(), advance.audit());
+    let mut altered = advance.audit().clone();
+    altered.attempts[3]
+        .result
+        .as_mut()
+        .unwrap()
+        .entry_control
+        .remove(1);
+    assert_eq!(
+        LandCycle::replay_complete(near, &altered, 18).err(),
+        Some(4)
+    );
+}
+
+#[test]
+fn tank_and_foot_start_answers_change_different_owners_orders() {
+    for foot in ["B1322", "B1325"] {
+        let near = foot == "B1322";
+        let (setup, mut bots) = crossing(foot);
+        bots.axis.pace = 3;
+        let mut g = game(&setup);
+        let mut reports = FollowUp::default();
+        // With an answer, repeat now. Otherwise reach the same start
+        // next stage. Both have budget for the two steps to the approach.
+        for _ in 0..if near { 5 } else { 8 } {
+            dispatch(&mut g, bots, Some(&mut reports)).unwrap();
+        }
+        let view = g.view(Axis).unwrap();
+        assert_eq!(view.prompt, Prompt::Movement);
+        assert_eq!(view.tank.movement.hex, "B1222");
+        let [tank, guard] = view.start_control.unwrap();
+        assert_eq!(tank.by_counter, [None, near.then_some(false)]);
+        assert_eq!(guard.by_counter, [None; 2]);
+        assert!(g.view(Commonwealth).is_none());
+        dispatch(&mut g, bots, Some(&mut reports)).unwrap();
+        let moved = &g.audit().attempts.last().unwrap().action;
+        assert_eq!(
+            *moved,
+            if near {
+                Action::Move(vec!["B1222".into(), "B1223".into()])
+            } else {
+                Action::Move(vec!["B1222".into(), "B1223".into(), "B1224".into()])
+            }
+        );
+        // Now let Axis end beside the near store. Its guard reports a
+        // neighbor only to Commonwealth. Its tank has no neighbor.
+        bots.axis.objective = "B1222";
+        bots.commonwealth.objective = "B1123";
+        bots.commonwealth.pace = 1;
+        let mut g = game(&setup);
+        let mut reports = FollowUp::default();
+        for _ in 0..6 {
+            dispatch(&mut g, bots, Some(&mut reports)).unwrap();
+        }
+        let view = g.view(Commonwealth).unwrap();
+        assert_eq!(view.stage, Stage::Second);
+        assert_eq!(view.tank.movement.hex, "B1124");
+        let [tank, guard] = view.start_control.unwrap();
+        assert_eq!(tank.by_counter, [None; 2]);
+        assert_eq!(guard.by_counter, [None, near.then_some(false)]);
+        assert!(g.view(Axis).is_none());
+        dispatch(&mut g, bots, Some(&mut reports)).unwrap();
+        let moved = &g.audit().attempts.last().unwrap().action;
+        assert_eq!(
+            *moved,
+            if near {
+                Action::Pass
+            } else {
+                Action::Move(vec!["B1124".into(), "B1123".into()])
+            }
+        );
+    }
+}
+
+#[test]
+fn changing_private_stock_and_draws_preserves_the_other_seats_follow_up() {
+    let (setup, bots) = crossing("B1322");
+    let mut hidden = setup.clone();
+    hidden.commonwealth.supply.as_mut().unwrap().fuel = 2;
+    hidden.axis.dice.fill([1, 2]);
+    let mut original = game(&setup);
+    let mut alternate = game(&hidden);
+    let mut left = FollowUp::default();
+    let mut right = FollowUp::default();
+    let mut count = 0;
+    while original.actor().is_some() || original.reaction_actor().is_some() {
+        assert_eq!(original.view(Axis), alternate.view(Axis));
+        assert_eq!(original.reaction_view(Axis), alternate.reaction_view(Axis));
+        assert!(dispatch(&mut original, bots, Some(&mut left)).unwrap());
+        assert!(dispatch(&mut alternate, bots, Some(&mut right)).unwrap());
+        let a = &original.audit().attempts[count];
+        let b = &alternate.audit().attempts[count];
+        assert_eq!((a.actor, &a.action), (b.actor, &b.action));
+        if a.actor == Axis {
+            assert_eq!(a.result, b.result);
+        }
+        count += 1;
+    }
+    assert_eq!(count, 18);
+    assert_ne!(
+        original.audit().attempts[3].stop,
+        alternate.audit().attempts[3].stop
+    );
+    assert_eq!(alternate.boundary(), Some(Boundary::TurnEnd));
+    let replayed = LandCycle::replay_complete(hidden, alternate.audit(), count).unwrap();
+    assert_eq!(replayed.audit(), alternate.audit());
 }
