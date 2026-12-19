@@ -1,0 +1,34 @@
+{
+  "arimo": {
+    "package": "@fontsource/arimo",
+    "version": "5.3.1",
+    "source": "https://registry.npmjs.org/@fontsource/arimo/-/arimo-5.3.1.tgz",
+    "integrity": "sha512-lmRWOGRXT8x7GdxZF0OGdxVNyRdwhXWn9ovwkW5qiFacvBSbNqOdvdyaZU7T4OtTNEBctjoowK49ZNoyqWsOMA==",
+    "license": "OFL-1.1",
+    "files": {
+      "arimo-latin-400-normal.woff2": "c1f056f51c99a65aca53a0a80e71e67916dd7a8ed2423cd11f52193241440b20",
+      "arimo-latin-700-normal.woff2": "181215e08de9ce411e8c9e628eea6ea8bfa45de2a955ee57fc970dd8a080a3f6"
+    }
+  },
+  "tinos": {
+    "package": "@fontsource/tinos",
+    "version": "5.3.1",
+    "source": "https://registry.npmjs.org/@fontsource/tinos/-/tinos-5.3.1.tgz",
+    "integrity": "sha512-bXnM8Sg4+g2ooAqgxq4MJOypjiYuI0vxNUFdw1pMXHDrAynqwDi+oaRRGDMbe0FidsGO51dg65LqhLXsNngdAA==",
+    "license": "OFL-1.1",
+    "files": {
+      "tinos-latin-400-normal.woff2": "18505b57c8a016326da164a1e9a14e8d1c5081ae78e9fe7b57bb66a330ea4ef9",
+      "tinos-latin-700-normal.woff2": "4132bff0c1156d037289c3372cab59f16e4b0967b71d6cd219ce67619d02de73"
+    }
+  },
+  "jost": {
+    "package": "@fontsource/jost",
+    "version": "5.3.1",
+    "source": "https://registry.npmjs.org/@fontsource/jost/-/jost-5.3.1.tgz",
+    "integrity": "sha512-6UPWMmnf1toSJKwYy/h1bVrUo+ORtkOwlJWwfxQHGpdPc1306UKajSAEAEVU0OKVila82QMdj2Am5ckzkhW+Bw==",
+    "license": "OFL-1.1",
+    "files": {
+      "jost-latin-900-normal.woff2": "7e9acb6f0c11ec5d5b4e2220e20ce7bc8b780e33644f2e1a62c072241b862ca5"
+    }
+  }
+}
