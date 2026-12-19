@@ -2,6 +2,13 @@
 
 Check the **current gate** at the top of the [work queue](backlog.md). Pick one task ID and one row below. See [checkout](../README.md#verify-a-checkout), [rebuild order](../ingestion/README.md#rebuild-the-archive) or [source lineage](../ingestion/sources.md) as needed. For headless work, start with [engine boundaries](../engine/engine.md) and [evidence](evidence.md). Reserve the [architecture plan](../engine/architecture.md) for decisions about proposed components and dependencies.
 
+## What the checks establish
+
+- **Text checked** means a reader compared the specified passage or [flagged marker](rule-inventory.md#review-of-the-130-marker-signals) with the scan. The rest of the page can still contain errors.
+- **Rule reviewed** means a separate reader accepted that revision after checking amendments and resolving issues. **Disputed** means an issue remains open or the reviewer requested changes. See the [status definitions](evidence.md) and [current coverage](../data/evidence/coverage.json).
+- **Build passed** means the [archive checks](../README.md#verify-a-checkout) succeeded for the tested inputs. A build cannot settle a disputed reading.
+- **Full gameplay verification** requires an independent audit of the rules and game data, resolution of all issues affecting play and recorded [G1 acceptance](backlog.md#g1--reviewed-rules-and-semantic-game-definition). G1 remains open.
+
 ## Read the combined rulebook
 
 Open [Markdown](../data/rulebook/rulebook.md), search [TXT](../data/rulebook/rulebook.txt) or process [JSONL](../data/rulebook/blocks.jsonl). Run `.venv/bin/python -m campaign.rulebook --rule 12.0` for the full case and its addendum. The [rulebook guide](rulebook.md) explains page spans, sections and unnumbered blocks.
@@ -15,9 +22,9 @@ For new review batches, follow the [assignment guide](review-assignments.md). Th
 | Task | Read first | Compare after independent capture |
 |---|---|---|
 | S02 rule coverage | [Scan regions and blind crops](scan-inventory.md) | [Text spans](rule-inventory.md), [first scan packet](rule-review-01.md), [§§1–2 and 7](initiative-sources.md), [§8 foundations](foundations-review.md), [continual movement](continual-movement-review.md), [terrain costs](terrain-movement-review.md), [Reaction and Breaking Off](reaction-review.md), [rail and off-map movement](rail-offmap-review.md) and [motorization](motorized-review.md) |
-| S03 charts | [Chart directory](charts.md) | [Movement chart review](movement-charts-review.md), [terrain cells on p. 70](terrain-review.md), [movement clauses](terrain-movement-review.md) and [seven charts on pp. 96–97](chart-readings.md) |
+| S03 charts | [Chart directory](charts.md) | [Movement chart review](movement-charts-review.md), [terrain cells on p. 70](terrain-review.md), [movement clauses](terrain-movement-review.md) and [13 charts on pp. 96–99](chart-readings.md) |
 | S06 pieces | [Pieces](../visualization/counters.md) | [September formation tables](september-formations.md), [source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
-| S07 forms | [Field counts and panels](../visualization/logs.md#field-layout) | [Six reports and open questions](../visualization/logs.md#s07-review-scope) and [§4.5](../data/rulebook/rulebook.md#rule-4-5) |
+| S07 forms | [Field counts and panels](../visualization/logs.md#field-layout) | [Field lookup review](../data/logs/reviews/field-sources.md), [six reports and open questions](../visualization/logs.md#s07-review-scope) and [§4.5](../data/rulebook/rulebook.md#rule-4-5) |
 | S04–S05 map | [Blind packet protocol](../visualization/map-benchmark.md) | [p02 recheck](map-recheck.md), [external differences](living-map.md) and [coverage](../visualization/map-review.md) |
 | Later corrections | [Registry](../ingestion/external-sources.md) | [September scan comparison](september-scan.md), [locators](../ingestion/source-followup.md), [retyping index](../ingestion/september-1979.md) and each local target |
 

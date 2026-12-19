@@ -35,4 +35,17 @@ The contents spreads, p. 8 and reference pp. 70–73 use substitute text and rec
 
 At `c7d889a`, 46 pages had 60 `ocr-gap` and 52 `copy-gap` runs. An independent check expanded each report’s ranges and matched each page and one-based ordinal to the [inventory](../data/rule-inventory/pages.jsonl) exactly once. The scan reports cover [pp. 1–32](../data/rule-corrections/gaps/001-032.md) (22), [pp. 33–49](../data/rule-corrections/gaps/033-049.md) (39), [pp. 50–75](../data/rule-corrections/gaps/050-075.md) (26) and [pp. 76–90](../data/rule-corrections/gaps/076-090.md) (25). Repeated signals for the same print were counted separately.
 
-The [p. 69 truck](../data/rule-corrections/gaps/050-075.md#follow-up-on-p-69-run-1) is described in all three combined exports. On [p. 84, middle column](../source/CampaignNorthAfrica.pdf#page=84), runs 4–6 refer to one damaged §62.62 C heading. [`[Fuel]`](../data/rules/scenarios.txt#L1393) remains a reconstruction. Acceptance covers the accounting of these 112 flags only. Unmatched markers, unflagged omissions and wording still need separate checks.
+The [p. 69 truck](../data/rule-corrections/gaps/050-075.md#follow-up-on-p-69-run-1) is described in all three combined exports. On [p. 84, middle column](../source/CampaignNorthAfrica.pdf#page=84), runs 4–6 refer to one damaged §62.62 C heading. [`[Fuel]`](../data/rules/scenarios.txt#L1393) remains a reconstruction. Acceptance covers the accounting of these 112 flags only. The [independent recheck](../data/rule-corrections/notes/081-085.md) at `5cd64a9` supports the column meaning. The full printed wording remains unreadable. The recheck excluded table values.
+
+## Review of the 130 marker signals
+
+The four reports account for all 130 [inventory signals](../data/rule-inventory/pages.jsonl) through `7314ab1`. They found no lost numbered body case among these flags.
+
+| PDF pages | Signals | Finding |
+|---|---:|---|
+| [1–24](../data/rule-corrections/markers/001-024.md) | 35 | The first two rows each pair an OCR signal with a text signal. Count both signals in each pair. |
+| [25–49](../data/rule-corrections/markers/025-049.md) | 50 | 40 inline references and ten contents alignment flags on p. 48. |
+| [50–65](../data/rule-corrections/markers/050-065.md) | 22 | References in existing prose. Three apparent cross-reference discrepancies remain open. |
+| [66–90](../data/rule-corrections/markers/066-090.md) | 23 | 21 unmatched OCR markers, one unpaired heading and one reordered match. |
+
+Acceptance covers marker identity only. Check the [p. 90 map sources](../source/CampaignNorthAfrica.pdf#page=90) separately. The scale 1:100,000 follows General Staff No. 4076 and precedes the World (Africa) entry. Its attribution in the reading copy still needs review. S02 remains open for unflagged omissions, wording and figures.
