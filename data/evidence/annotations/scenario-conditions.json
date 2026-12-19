@@ -1,0 +1,1973 @@
+{
+  "rule-59-4": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          657,
+          209,
+          669
+        ],
+        "verbatim": "[59.4] INITIAL TRUCK STRENGTHS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the initial truck categories, placement and loading rules.",
+        "scope": "Initial Truck Strengths",
+        "actor": null,
+        "timing": null,
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-12",
+        "relation": "context",
+        "reason": "Scenario group contents include this setup information."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan uses capitals for the heading. The reading copy uses title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-41": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "pools",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          670,
+          209,
+          706
+        ],
+        "verbatim": "[59.41] Trucks initially available to each Player are divided into 1st line, 2nd-3rd line available for supplies, and 2nd-3rd line available for air facilities.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "classes",
+        "readings": [
+          "pools"
+        ],
+        "modality": "definition",
+        "normalized": "Distinguish first line, second–third line for supplies and second–third line for air facilities.",
+        "scope": "Initial truck pools",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-42",
+        "relation": "context",
+        "reason": "First-line assignments."
+      },
+      {
+        "target": "rule-59-43",
+        "relation": "context",
+        "reason": "Air facility deployment."
+      },
+      {
+        "target": "rule-59-44",
+        "relation": "context",
+        "reason": "Supply transport deployment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-42": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "assignment",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          709,
+          209,
+          764
+        ],
+        "verbatim": "[59.42] First line trucks are listed by hex in the land forces initial deployment section of the scenario. These trucks must be assigned to units in their listed hex. The trucks may be divided among the units in that hex in any manner the Player desires.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "list",
+        "readings": [
+          "assignment"
+        ],
+        "modality": "definition",
+        "normalized": "The scenario’s initial land deployment lists first-line trucks by hex.",
+        "scope": "First-line trucks",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "assign",
+        "readings": [
+          "assignment"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign each truck to a unit in its listed hex.",
+        "scope": "First-line trucks",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "divide",
+        "readings": [
+          "assignment"
+        ],
+        "modality": "permission",
+        "normalized": "Choose the division among units in that hex.",
+        "scope": "First-line trucks",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": [
+          "Any distribution among units in the listed hex."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-63",
+        "relation": "context",
+        "reason": "Part A converts first-line trucks by hex for abstract Logistics."
+      },
+      {
+        "target": "rule-8-96",
+        "relation": "context",
+        "reason": "General attachment and representation rules."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-43": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "air",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          38,
+          394,
+          65
+        ],
+        "verbatim": "[59.43] Second-third line (in convoy) trucks available for air facilities must be placed on an air facility.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "place",
+        "readings": [
+          "air"
+        ],
+        "modality": "requirement",
+        "normalized": "Place these trucks on an air facility.",
+        "scope": "Second–third line convoy trucks for air facilities",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-61",
+        "relation": "context",
+        "reason": "Ignore these trucks when only Air is abstracted."
+      },
+      {
+        "target": "rule-59-63",
+        "relation": "context",
+        "reason": "Part B handles conversion and the Air abstraction exclusion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-44": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "supply",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          69,
+          394,
+          122
+        ],
+        "verbatim": "[59.44] Second-third line trucks available to transport supplies must be placed (if the Axis Player is not starting them off-map) on a hex occupied by a Friendly combat unit, a supply dump, or a major city/town/oasis. These trucks may be distributed as the owning Player desires.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "place",
+        "readings": [
+          "supply"
+        ],
+        "modality": "requirement",
+        "normalized": "Place these trucks in qualifying hexes.",
+        "scope": "Second–third line trucks for supplies",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": [
+          "Hex occupied by a Friendly combat unit",
+          "Supply dump hex",
+          "Major city/town/oasis hex"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Axis trucks starting off-map."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "divide",
+        "readings": [
+          "supply"
+        ],
+        "modality": "permission",
+        "normalized": "Choose the distribution subject to the placement rule.",
+        "scope": "Second–third line trucks for supplies",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": [
+          "Any distribution within the permitted locations."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-63",
+        "relation": "context",
+        "reason": "Initial placement affects extra loads under abstract Logistics."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-45": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "loads",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          125,
+          394,
+          179
+        ],
+        "verbatim": "[59.45] Trucks may start a scenario transporting supplies or motorizing troops or anti-aircraft units at no cost or penalty. Any trucks starting with supplies may load any type of supply. These supplies are in addition to those listed in the supply section of the scenario.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "tasks",
+        "readings": [
+          "loads"
+        ],
+        "modality": "permission",
+        "normalized": "Trucks may begin already loaded or motorizing units.",
+        "scope": "Initial truck loads",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": [
+          "Transport supplies",
+          "Motorize troops",
+          "Motorize anti-aircraft units"
+        ],
+        "costs": [],
+        "effects": [
+          "No cost or penalty for starting in these roles."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "type",
+        "readings": [
+          "loads"
+        ],
+        "modality": "permission",
+        "normalized": "Select any supply type for a truck starting with supplies.",
+        "scope": "Initial truck loads",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "Truck starts with supplies."
+        ],
+        "legal_choices": [
+          "Any type of supply."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "extra",
+        "readings": [
+          "loads"
+        ],
+        "modality": "consequence",
+        "normalized": "Treat the initial cargo as additional supplies.",
+        "scope": "Initial truck loads",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "Truck starts with supplies."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The scenario’s listed supply amounts remain available."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-95",
+        "relation": "context",
+        "reason": "General truck transport duties."
+      },
+      {
+        "target": "rule-59-66",
+        "relation": "context",
+        "reason": "Abstract Logistics has separate initial load choices."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy appends “◐ 12”. The scan shows a separate boxed half-shaded circle over 12 beside the next heading, outside the sentence.",
+      "September print spi-sep1979-scan, p. 4 column 2, sep1979-110, §59.45 (important note): “This is a rule that should have been placed in bold letters. All trucks may be loaded with whatever the Player wants. Moreover, at the start of a scenario, a Player may load his available trucks with supplies above and beyond what is listed as being available.” The later retyping (p. 3 column 3) has “important notes” and “his trucks”, dropping “available”. Keep the print qualifier and the original rule distinct."
+    ],
+    "issues": [
+      {
+        "id": "load-scope",
+        "reading": "loads",
+        "description": "How broadly does the September note’s “whatever the Player wants” apply?",
+        "alternatives": [
+          "Clarifies the initial load choices within ordinary transport rules.",
+          "Also governs load selection after setup."
+        ],
+        "proposed": null,
+        "impact": "Affects the timing and range of truck load choices. The extra supplies sentence expressly applies at scenario start.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-59-5": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          202,
+          329,
+          213
+        ],
+        "verbatim": "[59.5] INITIAL SUPPLY",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces initial supply quantities, dump placement and shipping status.",
+        "scope": "Initial Supply",
+        "actor": null,
+        "timing": null,
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-12",
+        "relation": "context",
+        "reason": "Scenario group contents include this setup information."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan uses capitals for the heading. The reading copy uses title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-51": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "listing",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          216,
+          394,
+          234
+        ],
+        "verbatim": "[59.51] Each scenario lists the location and amounts of a Player’s initial supplies.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "list",
+        "readings": [
+          "listing"
+        ],
+        "modality": "definition",
+        "normalized": "Each scenario states the locations and amounts of each Player’s initial supplies.",
+        "scope": "Scenario supply listing",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-12",
+        "relation": "context",
+        "reason": "Initial location and quantity in the scenario outline."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-52": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "dumps",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          237,
+          394,
+          327
+        ],
+        "verbatim": "[59.52] The supplies are divided into those available at air facilities and those available at supply dumps. Air facilities automatically possess a supply dump. If a Player places supplies available at a supply dump in the same location as those available at an air facility, the totals are combined and it becomes one dump (see Case 36.17). Some scenarios separately list an aggregate number of supplies available at a player’s air facilities. These may never be allocated to off-map facilities.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "classes",
+        "readings": [
+          "dumps"
+        ],
+        "modality": "definition",
+        "normalized": "Distinguish allocations at air facilities from those at supply dumps.",
+        "scope": "Air facilities and supply dumps",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "automatic",
+        "readings": [
+          "dumps"
+        ],
+        "modality": "consequence",
+        "normalized": "Every air facility automatically has a supply dump.",
+        "scope": "Air facilities and supply dumps",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No separate dump placement is needed for the facility."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "merge",
+        "readings": [
+          "dumps"
+        ],
+        "modality": "consequence",
+        "normalized": "Combine the two totals in one dump.",
+        "scope": "Air facilities and supply dumps",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "The Player places dump supplies at the same location as air facility supplies."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "One dump holds the combined amount."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "off-map",
+        "readings": [
+          "dumps"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not allocate any of the separately listed aggregate air facility supplies to off-map facilities.",
+        "scope": "Air facilities and supply dumps",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "The scenario lists an aggregate air facility amount separately."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-36-17",
+        "relation": "explicit",
+        "reason": "Airfield dump storage and restrictions on land use."
+      },
+      {
+        "target": "rule-59-53",
+        "relation": "context",
+        "reason": "Dummy dumps cannot share an air facility hex."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "merged-access",
+        "reading": "dumps",
+        "description": "Which supplies in a merged dump are subject to the emergency-only land access rule in §36.17?",
+        "alternatives": [
+          "The combined total is airfield supply.",
+          "Only the air facility allocation has the restriction."
+        ],
+        "proposed": null,
+        "impact": "Determines the amount accessible to land units outside emergencies.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-59-53": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "dummy",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          330,
+          394,
+          366
+        ],
+        "verbatim": "[59.53] Certain scenarios list a Player as receiving active and non-active supply dumps. Non-active dumps are dummy dumps and cannot, therefore, be placed in the same hex as an air facility.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "dummy"
+        ],
+        "modality": "definition",
+        "normalized": "Some scenarios distinguish active and non-active dumps. Non-active dumps are dummies.",
+        "scope": "Scenarios listing active and non-active dumps",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "exclude",
+        "readings": [
+          "dummy"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not place a non-active dump in an air facility hex.",
+        "scope": "Scenarios listing active and non-active dumps",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "The dump is a dummy."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-52",
+        "relation": "context",
+        "reason": "Air facilities automatically have supply dumps."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-54": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "empty",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          369,
+          394,
+          387
+        ],
+        "verbatim": "[59.54] Axis coastal shipping begins all scenarios unloaded (i.e., empty).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "empty",
+        "readings": [
+          "empty"
+        ],
+        "modality": "requirement",
+        "normalized": "Start all Axis coastal shipping unloaded.",
+        "scope": "Axis coastal shipping in every scenario",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Coastal shipping begins empty."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-6": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          390,
+          394,
+          401
+        ],
+        "verbatim": "[59.6] ABSTRACT LOGISTICS AND AIR",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces setup adjustments for abstract Air, abstract Logistics or both.",
+        "scope": "Abstract Logistics and Air",
+        "actor": null,
+        "timing": null,
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-12",
+        "relation": "context",
+        "reason": "Scenario group contents include this setup information."
+      },
+      {
+        "target": "rule-60-9",
+        "relation": "incoming",
+        "reason": "Scenario adjustments supplement §59.6."
+      },
+      {
+        "target": "rule-61-7",
+        "relation": "incoming",
+        "reason": "Scenario adjustments supplement §59.6."
+      },
+      {
+        "target": "rule-62-6",
+        "relation": "incoming",
+        "reason": "Scenario adjustments supplement §59.6."
+      },
+      {
+        "target": "rule-63-8",
+        "relation": "incoming",
+        "reason": "Scenario adjustments supplement §59.6."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan uses capitals for the heading. The reading copy uses title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-61": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "air-only",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          404,
+          394,
+          440
+        ],
+        "verbatim": "[59.61] If only the Air Game is abstracted, the Players simply ignore all Trucks and supplies available at/for Air facilities in the initial set-ups. Play is then governed by the rules in Section 58.0.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "omit",
+        "readings": [
+          "air-only"
+        ],
+        "modality": "requirement",
+        "normalized": "Ignore all initial trucks and supplies available at or for air facilities.",
+        "scope": "Air abstracted with Logistics played",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "Only the Air Game is abstracted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "rules",
+        "readings": [
+          "air-only"
+        ],
+        "modality": "requirement",
+        "normalized": "Use §58.0 for play.",
+        "scope": "Air abstracted with Logistics played",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "After setup",
+        "preconditions": [
+          "Only the Air Game is abstracted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-58-0",
+        "relation": "explicit",
+        "reason": "Governs play under this combination."
+      },
+      {
+        "target": "rule-59-62",
+        "relation": "context",
+        "reason": "Separate branch when Logistics is also abstracted."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-62": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "logistics",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          443,
+          394,
+          497
+        ],
+        "verbatim": "[59.62] If the Logistics Game is abstracted, whether or not the Air Gameis also abstracted, Players will be using Motorization Points and Supply Units. The initial set-ups for the Supply Units and Motorization Points are given in the following cases.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "substitute",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "requirement",
+        "normalized": "Use Motorization Points and Supply Units. The following cases give their initial setup.",
+        "scope": "Abstract Logistics with Air played or abstracted",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "Logistics is abstracted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-63",
+        "relation": "context",
+        "reason": "Initial Motorization Points."
+      },
+      {
+        "target": "rule-59-64",
+        "relation": "context",
+        "reason": "Redistribution."
+      },
+      {
+        "target": "rule-59-65",
+        "relation": "context",
+        "reason": "Initial Supply Units."
+      },
+      {
+        "target": "rule-59-66",
+        "relation": "context",
+        "reason": "Additional loads."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan and reading copy join “Gameis”. Read as “Game is” in the condition."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-63": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "basis",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          500,
+          394,
+          536
+        ],
+        "verbatim": "[59.63] Initial Motorization Point Strengths: The initial motorization points available to each Player are calculated from the trucks listed in the scenario set-up.",
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          539,
+          394,
+          621
+        ],
+        "verbatim": "A. Attached Motorization Points: These are calculated, hex by hex, from the 1st Line trucks available to the Player unless specifically modified by a scenario’s instructions. Each Medium Truck and each Heavy Truck is equal to one Motorization Point. Example: In the first Scenario Group, the 4th CCNN is listed as beginning the scenario with 10 Light, 25 Medium and 10 Heavy Trucks. It possesses 35 Motorization Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "unattached",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          623,
+          394,
+          705
+        ],
+        "verbatim": "B. Unattached Motorization Points: These are calculated from the second-third Line trucks available to each Player in the same manner as in “A.” If the Air Game is being abstracted, ignore all trucks available atair facilities. Note that the initial distribution/placement of these trucks will affect their ability to start a scenario loaded with supplies in addition to those listed as available in supply dumps (see Case 59.66).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "basis",
+        "readings": [
+          "basis"
+        ],
+        "modality": "definition",
+        "normalized": "Derive each Player’s initial Motorization Points from that Player’s listed scenario trucks.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "first-line",
+        "readings": [
+          "attached"
+        ],
+        "modality": "requirement",
+        "normalized": "Calculate attached points separately for each hex from available first-line trucks.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Use specific scenario modifications where given."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "conversion",
+        "readings": [
+          "attached"
+        ],
+        "modality": "definition",
+        "normalized": "Each Medium Truck and each Heavy Truck contributes 1 Motorization Point.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Sum Medium and Heavy counts for the hex."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "ccnn",
+        "readings": [
+          "attached"
+        ],
+        "modality": "example",
+        "normalized": "Scenario Group One’s 4th CCNN has 10 Light, 25 Medium and 10 Heavy Trucks.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "25 + 10 = 35 Motorization Points. The example excludes the 10 Light Trucks."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "convoy",
+        "readings": [
+          "attached",
+          "unattached"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the same calculation as A for unattached points from second–third line trucks.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Exclude air facility trucks when Air is abstracted."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ignore",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "requirement",
+        "normalized": "Omit all trucks available at air facilities from the calculation.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "Air is abstracted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "location",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "consequence",
+        "normalized": "Initial distribution affects eligibility for additional loads beyond listed dump stocks.",
+        "scope": "Initial Motorization Points under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the grouping rules in §59.66."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-66",
+        "relation": "explicit",
+        "reason": "Additional starting loads depend on placement."
+      },
+      {
+        "target": "rule-59-66",
+        "relation": "incoming",
+        "reason": "Parts B and C refer back to A and B respectively."
+      },
+      {
+        "target": "rule-60-31",
+        "relation": "context",
+        "reason": "Group One deployment at C4507 gives the trucks in the example."
+      },
+      {
+        "target": "rule-47-52",
+        "relation": "context",
+        "reason": "Includes air facility trucks with Air played and Logistics abstracted."
+      },
+      {
+        "target": "rule-32-52",
+        "relation": "context",
+        "reason": "General initial point availability and subsequent sources."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Part B prints “atair” as in the reading copy. The normalization reads “at air”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-64": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "redistribute",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          707,
+          394,
+          743
+        ],
+        "verbatim": "[59.64] Initial Motorization Point distributions may be, with one exception (see Case 59.66 “B”), freely altered once the game starts as per the Land Game rules on attachment and detachment.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "redistribute",
+        "readings": [
+          "redistribute"
+        ],
+        "modality": "permission",
+        "normalized": "Alter the initial distribution under Land Game attachment and detachment rules.",
+        "scope": "Redistribution of initial Motorization Points",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Once the game starts",
+        "preconditions": [],
+        "legal_choices": [
+          "Any redistribution allowed by those rules."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§59.66 B restricts detachment while carrying the initial attached load."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-66",
+        "relation": "explicit",
+        "reason": "Part B is the express exception."
+      },
+      {
+        "target": "rule-8-97",
+        "relation": "context",
+        "reason": "Land Game conditions on attaching and detaching trucks."
+      },
+      {
+        "target": "rule-32-32",
+        "relation": "context",
+        "reason": "Supply Unit attachment and detachment timing."
+      },
+      {
+        "target": "rule-32-51",
+        "relation": "context",
+        "reason": "Motorization Points generally follow Medium Truck Point rules."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September print spi-sep1979-scan, p. 1 column 2, sep1979-025 clarifies the dropped line in §8.97. Trucks may accompany detached units. It does not address the special §59.66 B restriction."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-65": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "list",
+        "page": 77,
+        "column": 2,
+        "box_pt": [
+          217,
+          746,
+          394,
+          766
+        ],
+        "verbatim": "[59.65] Supply Units: The Player’s initial supply levels are listed as to the number, location, and",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 77,
+        "column": 3,
+        "box_pt": [
+          402,
+          38,
+          581,
+          175
+        ],
+        "verbatim": "contents of regular and depot supply units available. Regular supply units are described in Section 32.0. Depot supply units — used only if the Air Game is being played and the Logistics Game is being abstracted — are described in Section 47.0. Initial supply unit placement may exceed stacking limitations only if unavoidable due to scenario distribution instructions. There is no penalty in such situations; however, no additional supply unit may be stacked in that hex. Once the supply unit distribution meets stacking restrictions all normal stacking restrictions for that hex must be met from that point on. (Remember that motorization points transporting supply units do not count against hex stacking limits.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "list",
+        "readings": [
+          "list",
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "Initial listings specify the number, location and contents of regular and depot Supply Units.",
+        "scope": "Supply Units under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "regular",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "Section 32.0 describes regular Supply Units.",
+        "scope": "Supply Units under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "depot",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not use depot Supply Units unless Air is played and Logistics is abstracted. Section 47.0 describes them.",
+        "scope": "Depot Supply Unit eligibility across module combinations",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "Air is abstracted or Logistics is played."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "overstack",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "Initial placement may exceed stacking limits only where scenario distribution instructions make it unavoidable.",
+        "scope": "Supply Units under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "No compliant distribution is possible under the scenario instructions."
+        ],
+        "legal_choices": [
+          "Place the unavoidable excess in the affected hex."
+        ],
+        "costs": [],
+        "effects": [
+          "No penalty for this initial excess."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "freeze",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not stack an additional Supply Unit in the affected hex.",
+        "scope": "Supply Units under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "While the excess persists",
+        "preconditions": [
+          "Initial distribution required excess stacking."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "restore",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Observe all normal stacking limits in that hex thereafter.",
+        "scope": "Supply Units under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "From the first compliant distribution onward",
+        "preconditions": [
+          "The distribution now meets stacking restrictions."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "carriers",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "Motorization Points transporting Supply Units do not count against hex stacking limits.",
+        "scope": "Supply Units under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When counting stacking",
+        "preconditions": [
+          "The points are transporting Supply Units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-32-0",
+        "relation": "explicit",
+        "reason": "Regular Supply Units."
+      },
+      {
+        "target": "rule-47-0",
+        "relation": "explicit",
+        "reason": "Depot Supply Units."
+      },
+      {
+        "target": "rule-32-14",
+        "relation": "context",
+        "reason": "Regular stacking limits and Tripoli/Tunisia exception."
+      },
+      {
+        "target": "rule-47-82",
+        "relation": "context",
+        "reason": "Additional depot stacking provision, printed as 42.82."
+      },
+      {
+        "target": "rule-59-66",
+        "relation": "context",
+        "reason": "Additional transported Supply Units at setup."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-66": {
+    "author": "scenario-conditions-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "general",
+        "page": 77,
+        "column": 3,
+        "box_pt": [
+          402,
+          177,
+          581,
+          216
+        ],
+        "verbatim": "[59.66] Additional Supplies:\nA. Motorization Points may begin a scenario loaded with supplies. These do not count against supplies listed in the scenarios supply dumps.",
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "page": 77,
+        "column": 3,
+        "box_pt": [
+          402,
+          219,
+          581,
+          336
+        ],
+        "verbatim": "B. Each attached Motorization Point (see Case 59.63 “A”) not initially transporting men or guns may start loaded with 1 Ammo Point or 3 Fuel Points. the unit must consume these supplies first (i.e., it may not draw on a supply unit) in order to meet any supply expenditure requirement. These supplies may not be transferred to a supply unit.\nThe Motorization Points transporting these supplies may be detached from the unit only if remaining attached to a subsidiary combat unit of that parent unit (Note that the Motorization Point is under this restriction only while it is transporting these initial supplies).",
+        "confidence": "high"
+      },
+      {
+        "id": "unattached",
+        "page": 77,
+        "column": 3,
+        "box_pt": [
+          402,
+          339,
+          581,
+          531
+        ],
+        "verbatim": "C. Unattached Motorization Points (see Case 59.63 “B”) are divided into those that are listed as initially available at air facilities (these appear only if playing the Air Game) and all other unattached Motorization Points. Air facility Motorization Points may begin by transporting additional supply units as follows: Each 50 Motorization Points in a hex may start with a depot supply unit; each 30 Motorization Points in a hex may start with a regular supply unit. Each 30 other unattached Motorization Points in a hex may start with a regular supply unit. Example: 80 air facility and 100 other Motorization Points may begin with the air facility points transporting one depot and one regular supply unit while the other points may begin with three regular supply units. Note that for these Motorization Points to begin with a supply unit they must be in groups of 30 (and/or 50 if air facility) points (i.e., 20 Motorization Points may not begin with a supply unit). The Tripoli/Tunisia boxes are hexes for the purposes of this Case.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "extra",
+        "readings": [
+          "general"
+        ],
+        "modality": "permission",
+        "normalized": "Motorization Points may start loaded with supplies.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": [
+          "Start with an eligible load under B or C."
+        ],
+        "costs": null,
+        "effects": [
+          "Do not deduct the cargo from the scenario’s listed dump supplies."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "load",
+        "readings": [
+          "attached"
+        ],
+        "modality": "permission",
+        "normalized": "Choose one initial load per eligible attached Motorization Point.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "The attached point is initially transporting neither men nor guns."
+        ],
+        "legal_choices": [
+          "1 Ammo Point",
+          "3 Fuel Points",
+          "No initial load"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "priority",
+        "readings": [
+          "attached"
+        ],
+        "modality": "requirement",
+        "normalized": "The unit must consume the initial supplies first to meet any expenditure requirement.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When meeting a supply expenditure",
+        "preconditions": [
+          "The unit has an initial attached load."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The unit may not draw on a Supply Unit in place of these supplies."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "transfer",
+        "readings": [
+          "attached"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not transfer these initial supplies to a Supply Unit.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "While the initial supplies remain",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "detach",
+        "readings": [
+          "attached"
+        ],
+        "modality": "requirement",
+        "normalized": "Detach a point carrying this load only if it remains attached to a subsidiary combat unit of the same parent.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Only while transporting these initial supplies",
+        "preconditions": [
+          "The point is being detached from its unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The special restriction ends when carriage of this initial load ends."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "groups",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "definition",
+        "normalized": "Separate unattached points listed as initially available at air facilities from all other unattached points.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The air facility category appears only when playing the Air Game."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "air-depot",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "permission",
+        "normalized": "Each group of 50 air facility unattached Motorization Points in one hex may start with 1 depot Supply Unit.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "A full group of 50 points of that category is in one hex."
+        ],
+        "legal_choices": [
+          "Transport 1 additional depot Supply Unit.",
+          "Decline the load."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "air-regular",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "permission",
+        "normalized": "Each group of 30 air facility unattached Motorization Points in one hex may start with 1 regular Supply Unit.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "A full group of 30 points of that category is in one hex."
+        ],
+        "legal_choices": [
+          "Transport 1 additional regular Supply Unit.",
+          "Decline the load."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "permission",
+        "normalized": "Each group of 30 other unattached Motorization Points in one hex may start with 1 regular Supply Unit.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "A full group of 30 points of that category is in one hex."
+        ],
+        "legal_choices": [
+          "Transport 1 additional regular Supply Unit.",
+          "Decline the load."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "example",
+        "normalized": "With 80 air facility and 100 other points, the air facility points can transport 1 depot and 1 regular Supply Unit and the others 3 regular Supply Units.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Air facility groups use 50 + 30 points. Three other groups use 90 points."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "minimum",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "requirement",
+        "normalized": "Use complete groups of 30 and/or, for air facilities, 50 points per hex.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "A group of 20 cannot start with a Supply Unit."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "boxes",
+        "readings": [
+          "unattached"
+        ],
+        "modality": "definition",
+        "normalized": "Treat the Tripoli/Tunisia boxes as hexes for this case.",
+        "scope": "Additional supplies under abstract Logistics",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-63",
+        "relation": "explicit",
+        "reason": "B cites A for attached points and C cites B for unattached points."
+      },
+      {
+        "target": "rule-59-63",
+        "relation": "incoming",
+        "reason": "Part B links placement to additional starting supplies."
+      },
+      {
+        "target": "rule-59-64",
+        "relation": "incoming",
+        "reason": "Redistribution is subject to the B exception."
+      },
+      {
+        "target": "rule-32-32",
+        "relation": "context",
+        "reason": "General regular and dummy transport requirements."
+      },
+      {
+        "target": "rule-47-31",
+        "relation": "context",
+        "reason": "Depot transport requires 50 points."
+      },
+      {
+        "target": "rule-59-65",
+        "relation": "context",
+        "reason": "Initial stacking restrictions and carrier exclusion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan has “scenarios supply dumps” without an apostrophe in A and lowercase “the” after “Points.” in B. Both are preserved."
+    ],
+    "issues": [
+      {
+        "id": "priority",
+        "reading": "attached",
+        "description": "How does first consumption apply when the initial load lacks the required type or amount?",
+        "alternatives": [
+          "Use matching stock first and draw the shortfall from a Supply Unit.",
+          "No Supply Unit draw while any initial supplies remain."
+        ],
+        "proposed": null,
+        "impact": "Changes whether a unit can satisfy an expenditure from other stocks.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
