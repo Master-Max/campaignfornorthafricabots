@@ -327,3 +327,19 @@ The [Land barrage](../engine/src/land_barrage.rs) at `7ef26dc`, wired at `d6424e
 
 - [Land cycle](../bots/tests/land_cycle.rs) `d2cbcd1` exercises movement and private Reaction with separate seat views, §32 fuel and one voluntary segment per portion. Changing the rally goal, available fuel or concealed breakdown outcome tests the point at which a seat can act. The referee stops before combat or a second approach where §8.53(c) Reaction eligibility remains disputed.
 - [Assault decisions](../bots/tests/assault_decision.rs) `1b610ca` exercises turn 31 tank ratings, commitment and a defender’s §15.82 choice between standing and full withdrawal. The host retains the dice and stops on missing or overlapping losses, a prisoner check or disputed engagement. Defense is fixed. Historical availability, partial retreat, movement, casualty settlement and general combat disclosure remain outside this pass.
+
+### Fuel, calendar and detailed Logistics checks
+
+2026-12-19 · Independent review passed 12 focused tests and five additional probes across [finite fuel delivery](../bots/tests/fuel_delivery.rs) `11a4161` and [consecutive Land weeks](../bots/tests/calendar_turns.rs) `4495174`, including 288 fuel balance pairs. Accept only the host-authorized unload, refill and first A10 stop, and the calendar progression with one A10 objective and scripted intervening work. Neither exercise maintains continuous campaign state.
+
+The [§48 clock without Air](../engine/src/logistics_clock.rs) `3ce6571`, wired at `a66d1c1`, and the [one-site works policy](../bots/tests/works.rs) passed 17 tests. Detailed expenditure uses V.C.4 with fixed convoy and post-Patrol choices. Replay covers only this fixture. An additional probe was denied and contributed no evidence.
+
+### Barrage and morale rechecks
+
+2026-12-19 · The [detailed fire correction](../engine/src/fire.rs) `e0c25d8` over `81099e1` passed 18 focused tests. The reviewer inspected how a target binds to its class. A supplementary live probe was denied. Practice one exchange through §48 with dedicated ammunition. The §8.37 note 12 exception affects armor in fortifications, with Major City protection retained.
+
+The separate [§32 Land barrage](../engine/src/land_barrage.rs) `7ef26dc` matched both roles in both actual windows. The reviewer reported 305 engine tests passing. After disclosure, an invalid roll followed by dropping and reopening the exchange at the same revision can permit different plots. The practice host must preserve the disclosed commitments through retries and recovery before this join can pass.
+
+The [morale policy](../bots/tests/morale.rs) `6e89f48` passed six tests and a reversed malformed-pair probe. Reject invalid dice even when the other side encounters a chart gap. A valid 56 at −4 remains unresolved.
+
+The [base Land cycle](../engine/src/land_cycle.rs) `21aa1f9` needs changes to address default dice and truncated recordings. Preserve the separate passes for the [settled view](#retreat-reaction-and-halfaya-recheck) `c8ff6dc` and [two-seat practice](#land-cycle-and-assault-decision-practice) `d2cbcd1`. For future audits, reuse unchanged engine results only when all inputs match exactly. Always rerun affected tests and consumer replays.
