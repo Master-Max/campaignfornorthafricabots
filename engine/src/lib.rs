@@ -11,6 +11,7 @@ pub mod calendar;
 pub mod clock;
 pub mod contact;
 pub mod diagnostics;
+pub mod equipment;
 pub mod fire;
 pub mod fuel;
 pub mod geography;
