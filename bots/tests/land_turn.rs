@@ -1,4 +1,4 @@
-//! Independent expected sequence from engine/fixtures/land-turn.md.
+//! Seeded policy exercises and the independent paper sequence from engine/fixtures/land-turn.md.
 #[path = "../examples/land_turn.rs"]
 mod demo;
 use cna_bots::commander::{decide, Action::*, Conditions, Intent, Observation, Prompt};
@@ -8,7 +8,7 @@ use cna_engine::{
     weather::{Section, Weather},
     Side::{Axis, Commonwealth as Cw},
 };
-use demo::{run, Event, Host, Input};
+use demo::{paper, practice, Case, Event, Host, Input, CASES};
 
 fn at_order() -> Host {
     let mut host = Host::fixture();
@@ -71,9 +71,9 @@ fn rejected_orders_leave_both_machines_unchanged() {
 
 #[test]
 fn trace_matches_paper_schedule_and_replays() {
-    let trace = run(None);
+    let trace = paper(None);
     let mut tape = trace.inputs();
-    assert_eq!(run(Some(&tape)), trace);
+    assert_eq!(paper(Some(&tape)), trace);
     assert_eq!(trace.0.len(), 129); // one tie, 127 transitions, end
     assert_eq!(
         trace.0[0].1,
@@ -143,7 +143,7 @@ fn trace_matches_paper_schedule_and_replays() {
             }
             Event::Player(view, Input::Seat(side, intent)) => {
                 assert_eq!(view.revision, clock.revision());
-                assert_eq!(intent, decide(view));
+
                 choices.push((side, intent.action));
                 if let Prompt::Cycle {
                     moving_first,
@@ -151,6 +151,7 @@ fn trace_matches_paper_schedule_and_replays() {
                     ..
                 } = view.prompt
                 {
+                    assert_eq!(intent, decide(view));
                     assert_eq!(moving_first, clock.first() == Some(side));
                     assert_eq!(
                         weather,
@@ -162,9 +163,13 @@ fn trace_matches_paper_schedule_and_replays() {
                     );
                 }
             }
-            Event::Announcement(Axis, Input::Forecast(dice), result) => {
+            Event::Announcement(Axis, Input::Forecast(ref dice), result) => {
                 assert_eq!(clock.required(), Required::Host(Weather));
-                weather.push((dice, result.rolled(), result.storm_sections().to_vec()));
+                weather.push((
+                    dice.as_slice(),
+                    result.rolled(),
+                    result.storm_sections().to_vec(),
+                ));
             }
             Event::Roll(..) => {}
             Event::ScheduleEnd => assert_eq!(clock.required(), Required::TurnEnd),
@@ -197,8 +202,8 @@ fn trace_matches_paper_schedule_and_replays() {
     );
     // Change the official weather. Replay must still consume the recorded repeat,
     // even though the live policy would now finish.
-    tape[3] = Input::Forecast(&[5, 5, 3]);
-    let alternate = run(Some(&tape));
+    tape[3] = Input::Forecast(vec![5, 5, 3]);
+    let alternate = paper(Some(&tape));
     assert_ne!(trace, alternate);
     assert_eq!(alternate.inputs(), tape);
 }
@@ -295,7 +300,7 @@ fn assert_pass(window: &demo::TankWindow) {
 
 #[test]
 fn local_b_weather_and_one_committed_stop_across_the_schedule() {
-    let trace = run(None);
+    let trace = paper(None);
     let turns = windows(&trace);
     let [hot, normal, rain] = turns.as_slice() else {
         panic!("expected three windows")
@@ -359,7 +364,7 @@ fn moving_the_same_sandstorm_to_b_leaves_all_three_windows_unspent() {
     }
     let tape = trace.inputs();
     assert!(!tape.iter().any(|i| matches!(i, Input::Breakdown(_))));
-    assert_eq!(run(Some(&tape)), trace);
+    assert_eq!(paper(Some(&tape)), trace);
 }
 
 #[test]
@@ -379,18 +384,184 @@ fn private_pair_changes_damage_only_after_the_order_and_normal_does_not_reopen_t
         assert_eq!(turns[1].after, turns[2].before);
         assert_pass(turns[2]);
     }
-    assert_eq!(run(Some(&mobile.inputs())), mobile);
+    assert_eq!(paper(Some(&mobile.inputs())), mobile);
 }
 
 #[test]
 #[should_panic(expected = "unsupported local weather")]
 fn replay_cannot_force_normal_prices_in_a_storm() {
-    let mut tape = run(None).inputs();
+    let mut tape = paper(None).inputs();
     let second = tape
         .iter_mut()
         .filter(|i| matches!(i, Input::Forecast(_)))
         .nth(1)
         .unwrap();
-    *second = Input::Forecast(&[5, 5, 5]);
-    run(Some(&tape));
+    *second = Input::Forecast(vec![5, 5, 5]);
+    paper(Some(&tape));
+}
+
+fn declarations(trace: &demo::Trace) -> Vec<(cna_engine::Side, Intent)> {
+    trace
+        .0
+        .iter()
+        .filter_map(|(_, event)| match event {
+            Event::Player(
+                Observation {
+                    prompt: Prompt::Order { .. },
+                    ..
+                },
+                Input::Seat(side, choice),
+            ) => Some((*side, *choice)),
+            _ => None,
+        })
+        .collect()
+}
+
+#[test]
+fn seeded_practice_varies_holders_routes_and_weather_and_replays() {
+    let mut holders = Vec::new();
+    let mut stops = Vec::new();
+    for case in CASES {
+        let trace = practice(case, None);
+        assert_eq!(trace, practice(case, None));
+        assert_eq!(trace, practice(case, Some(&trace.inputs())));
+        assert_eq!(declarations(&trace).len(), 3);
+        holders.push(declarations(&trace)[0].0);
+        for (_, event) in &trace.0 {
+            if let Event::Player(view, Input::Seat(_, choice)) = event {
+                assert_eq!(decide(*view), *choice);
+            }
+        }
+        let turns = windows(&trace);
+        let committed: Vec<_> = turns
+            .iter()
+            .filter_map(|window| window.stop.as_ref())
+            .collect();
+        assert_eq!(committed.len(), 1);
+        let order = &committed[0].movement;
+        assert_eq!(order.path.first().unwrap(), case.origin);
+        assert!(order.receipt.spent_half_cp <= case.half_cp);
+        assert!(order.receipt.spent_fuel <= case.fuel);
+        stops.push(order.receipt.after.hex.clone());
+    }
+    assert!(holders.contains(&Axis) && holders.contains(&Cw));
+    assert_eq!(stops, ["B1325", "B1222", "B1122"]);
+    let weather_delay = practice(CASES[2], None);
+    let turns = windows(&weather_delay);
+    assert_eq!(turns[0].local, Weather::Hot);
+    assert_pass(turns[0]);
+    assert!(turns[1].stop.is_some());
+}
+
+#[test]
+fn changing_an_owned_objective_or_budget_changes_live_choices_before_any_roll_is_disclosed() {
+    let case = CASES[0];
+    let active = practice(case, None);
+    assert_eq!(declarations(&active)[0].1.action, First);
+    for changed in [
+        Case {
+            goal: case.origin,
+            ..case
+        },
+        Case { half_cp: 3, ..case },
+        Case { fuel: 1, ..case },
+    ] {
+        let waiting = practice(changed, None);
+        assert_eq!(declarations(&waiting)[0].1.action, Second);
+        for turn in windows(&waiting) {
+            assert_pass(turn);
+        }
+        assert!(!waiting
+            .inputs()
+            .iter()
+            .any(|i| matches!(i, Input::Breakdown(_))));
+        assert_eq!(waiting, practice(changed, Some(&waiting.inputs())));
+    }
+    // Change only the destination. The same public prices and start permit a shorter route.
+    let nearby = practice(
+        Case {
+            goal: "B1120",
+            ..case
+        },
+        None,
+    );
+    assert_eq!(windows(&nearby)[0].after.movement.hex, "B1120");
+    assert_ne!(windows(&active)[0].input, windows(&nearby)[0].input);
+}
+
+#[test]
+fn axis_prompts_cannot_distinguish_private_commonwealth_tasks() {
+    let case = CASES[1];
+    let ready = practice(case, None);
+    let idle = practice(
+        Case {
+            goal: case.origin,
+            fuel: 0,
+            ..case
+        },
+        None,
+    );
+    let axis = |trace: &demo::Trace| {
+        trace
+            .0
+            .iter()
+            .filter_map(|(_, event)| match event {
+                Event::Player(view, Input::Seat(Axis, intent)) => Some((*view, *intent)),
+                _ => None,
+            })
+            .collect::<Vec<_>>()
+    };
+    assert!(!axis(&ready).is_empty());
+    assert_eq!(axis(&ready), axis(&idle));
+    assert!(windows(&ready)[0].stop.is_some());
+    assert_pass(windows(&idle)[0]);
+}
+
+#[test]
+fn commonwealth_repeat_for_another_mover_never_reopens_the_tank_or_redraws() {
+    let trace = practice(CASES[0], None);
+    let turns = windows(&trace);
+    assert_eq!(turns.len(), 4);
+    let first = turns[0];
+    assert!(first.after.movement.segment_closed);
+    assert_eq!(first.stop.as_ref().unwrap().draw_count, 1);
+    assert!(trace.0.iter().any(|(clock, event)| {
+        clock.stage() == Some(Stage::First)
+            && matches!(
+                event,
+                Event::Player(_, Input::Seat(Cw, Intent { action: Repeat, .. }))
+            )
+    }));
+    for later in &turns[1..] {
+        assert_pass(later);
+        assert_eq!(later.before, first.after);
+    }
+    assert_eq!(
+        trace
+            .inputs()
+            .iter()
+            .filter(|i| matches!(i, Input::Breakdown(_)))
+            .count(),
+        1
+    );
+    assert_eq!(declarations(&trace)[1].1.action, Second);
+}
+
+#[test]
+fn replay_uses_recorded_decisions_even_if_live_preferences_would_change() {
+    let case = CASES[0];
+    let tape = practice(case, None).inputs();
+    // Objectives are soft preferences. With the objective already reached a
+    // live bot would wait and pass, but the recorded route is still legal.
+    let changed = Case {
+        goal: case.origin,
+        ..case
+    };
+    let replay = practice(changed, Some(&tape));
+    assert_eq!(replay.inputs(), tape);
+    assert_eq!(declarations(&replay)[0].1.action, First);
+    assert!(windows(&replay)[0].stop.is_some());
+    let live = practice(changed, None);
+    assert_eq!(declarations(&live)[0].1.action, Second);
+    assert_pass(windows(&live)[0]);
 }

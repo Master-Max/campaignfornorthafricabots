@@ -1,9 +1,10 @@
-//! Trusted, single-turn practice harness for engine/fixtures/land-turn.md.
-//! Only policies run as players. The audit and replay tape are host-private.
+//! Trusted Land schedule practice. Default runs use seeded host dice and
+//! observation-driven policies. --paper preserves engine/fixtures/land-turn.md.
+//! The audit, scenario configuration and replay tape stay with the host.
 #[path = "route_patch.rs"]
 #[allow(dead_code)] // Reuse the patch adapter without its standalone demo.
 mod patch;
-use cna_bots::commander::{decide, Action, Conditions, Intent, Observation, Prompt};
+use cna_bots::commander::{decide, Action, Conditions, Intent, Observation, Prompt, Task};
 use cna_bots::Intent as Route;
 use cna_engine::{
     clock::{ClockError, Decision, LandClock, Required, Stage, Work},
@@ -20,12 +21,14 @@ pub struct Host {
     pub clock: LandClock,
     pub contest: Initiative,
     pub weather: Option<StageWeather>,
+    continuing: Option<Side>,
+    tank_task: Task,
 }
 
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub enum Input {
     Pair(u8, u8),
-    Forecast(&'static [u8]),
+    Forecast(Vec<u8>),
     Seat(Side, Intent),
     Tank {
         clock_revision: u64,
@@ -78,11 +81,16 @@ pub struct TankWindow {
 
 // §§29.2, 29.33, 29.44–45, 29.55–58. This practice referee supports
 // Normal only. Passing is a policy limitation, not a ban on foul-weather moves.
-fn tank_policy(local: Weather, view: &StopView, map: &patch::PublicPatch) -> Route<'static> {
-    if local != Weather::Normal {
+fn tank_policy(
+    local: Weather,
+    view: &StopView,
+    map: &patch::PublicPatch,
+    goal: &str,
+) -> Route<'static> {
+    if local != Weather::Normal || view.movement.segment_closed {
         return Route::Abstain;
     }
-    map.plan(&view.movement, "B1225")
+    map.plan(&view.movement, goal)
 }
 
 impl Host {
@@ -92,6 +100,7 @@ impl Host {
         &self,
         game: &mut StopReferee,
         map: &patch::PublicPatch,
+        goal: &str,
         recorded: &mut impl FnMut() -> Option<Input>,
     ) -> Option<Box<TankWindow>> {
         if self.clock.required() != Required::Host(Work::Movement)
@@ -107,7 +116,7 @@ impl Host {
         let before = game.view(patch::OWNER).unwrap();
         let input = recorded().unwrap_or_else(|| Input::Tank {
             clock_revision: self.clock.revision(),
-            order: Rc::new(tank_policy(local, &before, map)),
+            order: Rc::new(tank_policy(local, &before, map, goal)),
         });
         let Input::Tank {
             clock_revision,
@@ -165,6 +174,8 @@ impl Host {
             clock: LandClock::default(),
             contest,
             weather: None,
+            continuing: Some(Side::Axis),
+            tank_task: Task::None,
         }
     }
 
@@ -178,18 +189,20 @@ impl Host {
         result
     }
 
-    // Script assumes a continuing mover under September §8.23 just here.
-    // This is a fixture offer, never an adjudication of movement eligibility.
+    // One assumed eligible *other* mover in D (§8.23, September). This
+    // offer never reopens the singleton B tank's completed segment.
     fn repeat_offered(&self) -> bool {
-        self.clock.stage() == Some(Stage::First)
-            && self.clock.cycle() == Some(1)
-            && self.clock.phasing() == self.clock.first()
+        self.clock.cycle() == Some(1) && self.clock.phasing() == self.continuing
     }
 
     pub fn observe(&self, seat: Side) -> Option<Observation> {
         let prompt = match self.clock.required() {
             Required::ChooseOrder(owner) if owner == seat => Prompt::Order {
-                stage: number(self.clock.stage()?),
+                task: match seat {
+                    Side::Commonwealth => self.tank_task,
+                    Side::Axis if self.continuing == Some(seat) => Task::OtherMover,
+                    Side::Axis => Task::None,
+                },
             },
             Required::ChooseCycle(owner) if owner == seat => Prompt::Cycle {
                 moving_first: self.clock.first() == Some(seat),
@@ -235,37 +248,148 @@ impl Host {
                 .map_err(|_| ClockError::UnexpectedAction)?;
             debug_assert_eq!(next.first(), Some(order.player_a));
         }
+        if matches!(self.clock.required(), Required::ChooseCycle(_)) && self.repeat_offered() {
+            self.continuing = None;
+        }
         self.clock = next;
         Ok(())
     }
 }
 
-// Replay consumes the recorded rolls and authenticated decisions without
-// invoking the policy. A malformed fixture is a test failure.
-pub fn run(replay: Option<&[Input]>) -> Trace {
+#[derive(Clone, Copy, Debug)]
+pub struct Case {
+    pub seed: u64,
+    pub origin: &'static str,
+    pub goal: &'static str,
+    pub half_cp: u32,
+    pub fuel: u32,
+    pub continuing: Option<Side>,
+}
+
+// Scenario inputs only. The holder, decisions, weather, paths and outcomes
+// are determined at runtime. One A10 on the reviewed Clear patch.
+pub const CASES: [Case; 3] = [
+    Case {
+        seed: 1,
+        origin: "B1119",
+        goal: "B1325",
+        half_cp: 30,
+        fuel: 6,
+        continuing: Some(Side::Commonwealth),
+    },
+    Case {
+        seed: 3,
+        origin: "B1325",
+        goal: "B1220",
+        half_cp: 12,
+        fuel: 4,
+        continuing: Some(Side::Axis),
+    },
+    Case {
+        seed: 7,
+        origin: "B1124",
+        goal: "B1321",
+        half_cp: 30,
+        fuel: 2,
+        continuing: None,
+    },
+];
+
+// Small deterministic host sampler for practice, not competitive randomness.
+struct Dice(u64);
+
+impl Dice {
+    fn die(&mut self) -> u8 {
+        loop {
+            self.0 = self
+                .0
+                .wrapping_mul(6364136223846793005)
+                .wrapping_add(1442695040888963407);
+            let n = (self.0 >> 32) as u32;
+            if n < u32::MAX - u32::MAX % 6 {
+                return (n % 6) as u8 + 1;
+            }
+        }
+    }
+
+    fn forecast(&mut self) -> Vec<u8> {
+        let mut dice = vec![self.die(), self.die()];
+        if weather::determine(Month::October, Week::I, &dice)
+            == Err(weather::Error::MissingLocationDie)
+        {
+            dice.push(self.die());
+        }
+        dice
+    }
+}
+
+struct Paper {
+    pairs: std::array::IntoIter<(u8, u8), 2>,
+    declarations: std::array::IntoIter<Action, 3>,
+    forecasts: std::array::IntoIter<&'static [u8], 3>,
+    breakdown: [u8; 2],
+}
+
+pub fn paper(replay: Option<&[Input]>) -> Trace {
     run_fixture(replay, [&[5, 4], &[5, 5, 3], &[6, 2, 5]], [5, 4])
 }
 
 pub fn run_fixture(
     replay: Option<&[Input]>,
     forecasts: [&'static [u8]; 3],
-    script: [u8; 2],
+    breakdown: [u8; 2],
 ) -> Trace {
+    let case = Case {
+        seed: 0,
+        origin: "B1219",
+        goal: "B1225",
+        half_cp: 30,
+        fuel: 6,
+        continuing: Some(Side::Axis),
+    };
+    execute(
+        case,
+        Some(Paper {
+            pairs: [(5, 3), (4, 1)].into_iter(),
+            declarations: [Action::First, Action::Second, Action::First].into_iter(),
+            forecasts: forecasts.into_iter(),
+            breakdown,
+        }),
+        replay,
+    )
+}
+
+pub fn practice(case: Case, replay: Option<&[Input]>) -> Trace {
+    execute(case, None, replay)
+}
+
+// Reconstruct from the scenario plus recorded decisions and dice. The
+// referee preloads one pair. An unused pair never enters the tape.
+fn execute(case: Case, mut paper: Option<Paper>, replay: Option<&[Input]>) -> Trace {
     let mut host = Host::fixture();
-    // StopScenario preloads one pair. Only a committed stop consumes it.
-    let pair = replay
-        .and_then(|tape| {
-            tape.iter().find_map(|i| match i {
+    host.continuing = case.continuing;
+    let mut dice = Dice(case.seed);
+    let pair = match replay {
+        Some(tape) => tape
+            .iter()
+            .find_map(|i| match i {
                 Input::Breakdown(pair) => Some(*pair),
                 _ => None,
             })
-        })
-        .unwrap_or(script);
-    let (scenario, map) = patch::setup(TankProfile::A10Cruiser, "B1219", 30, 6, pair);
+            .unwrap_or([1, 1]),
+        None => paper
+            .as_ref()
+            .map_or_else(|| [dice.die(), dice.die()], |p| p.breakdown),
+    };
+    let (scenario, map) = patch::setup(
+        TankProfile::A10Cruiser,
+        case.origin,
+        case.half_cp,
+        case.fuel,
+        pair,
+    );
     let mut game = StopReferee::new(scenario);
     let mut trace = Trace(Vec::new());
-    let mut pairs = [(5, 3), (4, 1)].into_iter();
-    let mut forecasts = forecasts.into_iter();
     let mut replay = replay.map(|inputs| inputs.iter().cloned());
     let mut recorded = || {
         replay
@@ -277,7 +401,11 @@ pub fn run_fixture(
         let event = match clock.required() {
             Required::DetermineInitiative => {
                 let input = recorded().unwrap_or_else(|| {
-                    let (a, b) = pairs.next().unwrap();
+                    let (a, b) = if let Some(script) = &mut paper {
+                        script.pairs.next().unwrap()
+                    } else {
+                        (dice.die(), dice.die())
+                    };
                     Input::Pair(a, b)
                 });
                 let Input::Pair(a, b) = input else {
@@ -286,8 +414,31 @@ pub fn run_fixture(
                 Event::Roll(input, host.roll(a, b))
             }
             Required::ChooseOrder(owner) | Required::ChooseCycle(owner) => {
+                if clock.required() == Required::ChooseOrder(Side::Commonwealth) {
+                    let own = game.view(patch::OWNER).unwrap().movement;
+                    let step = map.totals[0];
+                    host.tank_task = Task::Tank {
+                        at_goal: own.hex == case.goal,
+                        closed: own.segment_closed,
+                        half_cp: own.remaining_half_cp,
+                        fuel: own.onboard_fuel,
+                        step_half_cp: step.half_cp,
+                        step_fuel: step.fuel,
+                    };
+                }
                 let view = host.observe(owner).unwrap();
-                let input = recorded().unwrap_or_else(|| Input::Seat(owner, decide(view)));
+                let input = recorded().unwrap_or_else(|| {
+                    let intent =
+                        if let (Some(script), Prompt::Order { .. }) = (&mut paper, view.prompt) {
+                            Intent {
+                                expected_revision: view.revision,
+                                action: script.declarations.next().unwrap(),
+                            }
+                        } else {
+                            decide(view)
+                        };
+                    Input::Seat(owner, intent)
+                });
                 let Input::Seat(seat, intent) = input else {
                     panic!("expected seat")
                 };
@@ -295,9 +446,13 @@ pub fn run_fixture(
                 Event::Player(view, input)
             }
             Required::Host(Work::Weather) => {
-                let input =
-                    recorded().unwrap_or_else(|| Input::Forecast(forecasts.next().unwrap()));
-                let Input::Forecast(dice) = input else {
+                let input = recorded().unwrap_or_else(|| {
+                    Input::Forecast(match &mut paper {
+                        Some(script) => script.forecasts.next().unwrap().to_vec(),
+                        None => dice.forecast(),
+                    })
+                });
+                let Input::Forecast(ref dice) = input else {
                     panic!("expected weather")
                 };
                 let result = weather::determine(Month::October, Week::I, dice).unwrap();
@@ -308,7 +463,7 @@ pub fn run_fixture(
                 Event::Announcement(clock.initiative().unwrap(), input, result)
             }
             Required::Host(work) => {
-                let window = host.tank_window(&mut game, &map, &mut recorded);
+                let window = host.tank_window(&mut game, &map, case.goal, &mut recorded);
                 host.clock.complete(clock.revision(), work).unwrap();
                 if work == Work::StageEnd {
                     host.weather = None;
@@ -331,27 +486,57 @@ pub fn run_fixture(
 }
 
 #[cfg(not(test))]
-fn main() {
-    println!("Private host audit for turn 3, October I. Engine resolves initiative, order, weather and schedule transitions. Bots choose order and cycles.");
-    println!("One Commonwealth A10 may stop on B in Normal weather only. Breakdown settles at that stop. Acknowledgments, other units and combat are scripted. Repeat eligibility is assumed. This is not a played turn.");
-    let trace = run(None);
-    assert_eq!(trace, run(Some(&trace.inputs())));
-    for (clock, event) in trace.0 {
-        print!(
-            "{} {:?} {:?} cycle {:?} ",
-            clock.revision(),
-            clock.stage(),
-            clock.phasing(),
-            clock.cycle()
-        );
-        if let Event::ScriptedAcknowledgment(work, Some(window)) = event {
-            println!(
-                "B {:?} {:?} -> {:?}, then ScriptedAcknowledgment({work:?})",
-                window.local, window.input, window.after
-            );
-        } else {
-            println!("{event:?}");
+fn report(trace: &Trace) {
+    for (_, event) in &trace.0 {
+        match event {
+            Event::Roll(_, initiative::Decision::Holder(side)) => {
+                println!("  {side:?} holds initiative")
+            }
+            Event::Player(_, Input::Seat(side, intent)) if intent.action != Action::Finish => {
+                println!("  {side:?} chose {:?}", intent.action);
+            }
+            Event::ScriptedAcknowledgment(_, Some(window)) => {
+                if let Some(stop) = &window.stop {
+                    let end = &window.after;
+                    println!(
+                        "  A10 {:?}, {} half CP and {} fuel left, {} broken",
+                        stop.movement.path,
+                        end.movement.remaining_half_cp,
+                        end.movement.onboard_fuel,
+                        end.tank.broken
+                    );
+                } else {
+                    println!(
+                        "  A10 passed in {:?} at {}",
+                        window.local, window.after.movement.hex
+                    );
+                }
+            }
+            _ => {}
         }
     }
-    println!("Schedule ended. Replay matched.");
+    println!("  Schedule ended and replay matched.");
+}
+
+#[cfg(not(test))]
+fn main() {
+    println!("Private Land schedule exercise, turn 3, October I. One Commonwealth A10 can stop once on B in Normal weather. Other work and combat are scripted. Any repeat assumes another eligible mover in D.");
+    let args: Vec<_> = std::env::args().skip(1).collect();
+    if args == ["--paper"] {
+        println!("Paper regression with fixed declarations and rolls.");
+        let trace = paper(None);
+        assert_eq!(trace, paper(Some(&trace.inputs())));
+        report(&trace);
+        return;
+    }
+    assert!(args.is_empty(), "usage: land_turn [--paper]");
+    for case in CASES {
+        println!(
+            "Seed {}, A10 {} toward {} with {} half CP and {} fuel",
+            case.seed, case.origin, case.goal, case.half_cp, case.fuel
+        );
+        let trace = practice(case, None);
+        assert_eq!(trace, practice(case, Some(&trace.inputs())));
+        report(&trace);
+    }
 }
