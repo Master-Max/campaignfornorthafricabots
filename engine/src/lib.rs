@@ -13,6 +13,7 @@ pub mod calendar;
 pub mod clock;
 pub mod contact;
 pub mod diagnostics;
+pub mod engagement;
 pub mod equipment;
 pub mod fire;
 pub mod foot_assault;
