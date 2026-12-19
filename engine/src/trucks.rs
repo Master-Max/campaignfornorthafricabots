@@ -70,7 +70,7 @@ pub enum Storage {
 
 impl Storage {
     // §54.13 refers to the chart printed as §54.12, p. 109.
-    fn limit(self, supply: Supply) -> Result<u32, Error> {
+    pub fn limit(self, supply: Supply) -> Result<u32, Error> {
         let [ammo, fuel, stores, water] = match self {
             Self::MajorCity => return Ok(u32::MAX), // Unlimited within the ledger.
             Self::VillageDump => [2500, 8000, 3000, 1000],
@@ -92,6 +92,19 @@ pub enum Window {
     SupplyDistribution,
     OwnTruckConvoyMovement,
     Other,
+}
+
+impl Window {
+    /// §48 V.C.6 and J (p. 66), §6.3 (p. 96), §§53.21–24.
+    /// Price one authorized load or unload. The combat ammo/fuel
+    /// exception concerns expenditure, never unloading into stock.
+    pub fn handling_cp(self) -> Result<u32, Error> {
+        match self {
+            Self::SupplyDistribution => Ok(0),
+            Self::OwnTruckConvoyMovement => Ok(2),
+            Self::Other => Err(Error::UnsupportedWindow),
+        }
+    }
 }
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -167,15 +180,7 @@ impl Transfer<'_> {
             return Err(Error::ZeroQuantity);
         }
 
-        // §48 V.C.6 and J (p. 66), §6.3 (p. 96), §§53.21–24.
-        // The chart prices Organization at zero but does not schedule
-        // handling in every segment. The ammo/fuel exception concerns
-        // expenditure in combat, never unloading into stock.
-        let cost = match self.window {
-            Window::SupplyDistribution => 0,
-            Window::OwnTruckConvoyMovement => 2,
-            Window::Other => return Err(Error::UnsupportedWindow),
-        };
+        let cost = self.window.handling_cp()?;
         let mut after = before;
         after.cp_spent = before.cp_spent.checked_add(cost).ok_or(Error::Overflow)?;
         if after.cp_spent > self.truck.convoy_cpa() {
