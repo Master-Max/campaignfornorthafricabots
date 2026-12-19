@@ -50,7 +50,13 @@
       "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-005): [4.3] (note) There are no loose sheets of paper for charts. This corrects the loose-sheet location in the original text."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "The p. 9 list agrees with print. September 005 explicitly withdraws the loose-sheet location. The clause is bounded to the original text.",
+      "digest": "1b67ac63dd4ab19f932c0578f8797cbf75bccba684dd0b53310560e5e793f73d"
+    }
   },
   "rule-4-4": {
     "author": "organization-aids-source-reader",
@@ -133,7 +139,13 @@
       "land.txt:417 uses title case for the all-capital heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "changes_requested",
+      "notes": "Remove the current-depletion precondition from replacements. Page 9 describes the purpose of planning. Page 31 §§20.21 and 20.41 separate advance planning from designation on arrival. Neither requires a depleted recipient when plans are made.",
+      "digest": "8f99965a9d0aa43a695e616b4d94d8922bbf953f236bc21c5c6a0a27a0bf3fab"
+    }
   },
   "rule-4-41": {
     "author": "organization-aids-source-reader",
@@ -253,7 +265,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "All three information sources and the separate air arrival tables agree with p. 9. A parent is only usually a division.",
+      "digest": "8445040ddc70195ae9cc2c7b64cad7f9af1f72b2015696a072de134eded91e1c"
+    }
   },
   "rule-4-42": {
     "author": "organization-aids-source-reader",
@@ -502,7 +520,13 @@
       "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-024): [8.86] permits movement in the Stage of arrival. This concerns movement after arrival and does not change the schedule lookup or lesser-unit exclusions."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "Schedule, OA and code lookup, both independent exclusions, guidance and the Australian example agree with p. 9. At-press §3.1 and September §8.86 preserve the scope of the arrival procedure.",
+      "digest": "3f97535b0869269e9d510d5dc20ef6aa6b95671a58407299c5705483e16b304a"
+    }
   },
   "rule-4-43": {
     "author": "organization-aids-source-reader",
@@ -556,7 +580,13 @@
       "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-007): [4.43a)] (important omission) Add GT 28, OpS 2, “42d RTR (1 Army); T: 4M” and GT 64, OpS 2, “WD: 32nd Army Tank Bde (2); Tpt: 20/15”. In 76/2 ignore the reference to 2/68 and refer to the newly added 64/2 WD. The unmatched parenthesis and the transport colon before 20/15 follow print."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "The pointer agrees. September 007 retains the odd heading, both GT/OpS additions, transport punctuation and the 76/2 redirect to 64/2.",
+      "digest": "6f46452aaa79977a079e18ea74a2c9b00a01c36eda790e62ade87f4875aa7b92"
+    }
   },
   "rule-4-44": {
     "author": "organization-aids-source-reader",
@@ -643,7 +673,13 @@
       "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-015): [4.44c] Remove “D” capability from the Bf.109E. The Bf.110 as a fighter has Maneuver 32 only on Night missions, otherwise 30."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "Page 9 permits a new line choice at each readying for multirow aircraft. September 006, 008, 012, 013 and 015 agree, including the tentative Re.2000 observation and fighter/night restriction.",
+      "digest": "39288e22de57813c08024dee843512dd2871b84ebd443ca69830d090a7442881"
+    }
   },
   "rule-4-45": {
     "author": "organization-aids-source-reader",
@@ -1222,7 +1258,13 @@
       "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-014): [4.44b] item 6 changes the German Non-Divisional Artillery 362 Artillery Battery ID Code to “x” from “w” (anti-tank equipment)."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "Checked the page and column continuations, N/U/O and explicit weapon counts, D, assignment hierarchy and historical attachments. At-press §3.1, counter items 1C, 2D and 8A and September 009–011 and 014 agree. Sheet membership alone cannot establish assignment.",
+      "digest": "5674d1908e655343a93d3996d90386f3b23b877327a8c0466c055ed6b1ddaa59"
+    }
   },
   "rule-4-46": {
     "author": "organization-aids-source-reader",
@@ -1533,7 +1575,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep regiment-timing open. Include both 4.46a keys (pp. 133–134 and 167–168) in the comparison. They specify nine by US-only composition for code g without a date, allow arrival/deployment overstrength and qualify parenthesized ratings by Ammo. Reconcile the latter with at-press §14.15 and September §3.4 before generalizing. The mixed-system example and normal CPA agree.",
+      "digest": "2af229be7b313928cb6a0384cc8ee8709608f85e6e9d97ed7ba5e7fd79d76d66"
+    }
   },
   "rule-4-47": {
     "author": "organization-aids-source-reader",
@@ -1615,7 +1663,13 @@
       "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-017): [4.47] (Axis Booklet) The Axis version omits A9 Cruiser Armor Protection. The Commonwealth version correctly gives “1”. The note points separately to Case 21.14 for BAR for all standard-type units."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "The pointer and §3.5 agree. September 017 distinguishes A9 Armor Protection (1 on p. 138, dash on p. 179) from the standard BAR reference to §21.14.",
+      "digest": "05543aa3c209574e92df547d96ab13332a78bc04052ea9fbac6303fa87cf2783"
+    }
   },
   "rule-4-48": {
     "author": "organization-aids-source-reader",
@@ -1667,7 +1721,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "The p. 10 Italian pointer agrees with the chart directory for pp. 139 and 172. No directly numbered correction found in either amendment source.",
+      "digest": "dae48d6e72d29d0ad38d14bf228e2a669f5da11ce970f1a786d65ebc52c60d8f"
+    }
   },
   "rule-4-49": {
     "author": "organization-aids-source-reader",
@@ -1721,6 +1781,12 @@
       "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-018): [4.49] (important ommission) CPA is “15” for the 7.62cm Pak(R) and “25” for the Marder. The important correction gives the German PzIIIE row as “25 1 - 4 - 3 4/4 3 0” reading across. Retain both dashes and the separate final zero."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-independent-scan-reviewer",
+      "at": "2026-12-19T16:03:54-05:00",
+      "outcome": "accepted",
+      "notes": "The German pointer and September 018 agree, including the two CPAs, both dashes and terminal zero in the corrected PzIIIE sequence. Keep the original rows on pp. 140 and 173 distinct.",
+      "digest": "06516b2dbb34771af82d298db1579dc62a1f176b5ad7976170672a65254b9ad5"
+    }
   }
 }
