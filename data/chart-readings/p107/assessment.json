@@ -1,0 +1,427 @@
+{
+  "page": 107,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "456709bd02413861296f070db22f3581e9d2a68cf40ed4f9c446fcfd67ad38b8",
+  "readers": {
+    "a": "4be1d2f7f17082eadabec9dfd1033c68683d1610f8275cb6ddae45c2573b02a4",
+    "b": "aab7b95e550b13743a362a12a8453375a317f502d5c475459a69f55a9f334ff1"
+  },
+  "reader_commits": {
+    "a": "98019ef6f06853ec6ca373e7256931a29d6e46cf",
+    "b": "72852df7b698ef728641ceaccc91687781097969"
+  },
+  "source_coverage": "Compared every captured field. Inspected the scan overview for layout. Detailed print checks were limited to the listed discrepancies, uncertainties and missing headings. Matching body values were checked between readers and for internal coverage, without a separate cell-by-cell scan audit.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "41.5",
+      "field": "weapon_headers",
+      "a": [
+        {
+          "label": "Torpedo Pointsᵃ",
+          "columns": [
+            "1...5",
+            "6...12",
+            "13...24",
+            "25...50",
+            "51...80",
+            "81...120",
+            "121...160",
+            "161...210",
+            "211...270",
+            "271...340",
+            "341+"
+          ]
+        },
+        {
+          "label": "Barrage Pointsᵇ",
+          "columns": [
+            "1,2",
+            "3,4",
+            "5,6",
+            "7,8,9,10",
+            "11,12",
+            "13,14",
+            "15,16",
+            "17,18",
+            "19,20",
+            "1+",
+            ""
+          ]
+        },
+        {
+          "label": "Bomb Points",
+          "columns": [
+            "1...20",
+            "21...40",
+            "41...80",
+            "81...120",
+            "121...160",
+            "161...200",
+            "201...260",
+            "261...320",
+            "321...390",
+            "391...470",
+            "471+"
+          ]
+        }
+      ],
+      "b": [
+        {
+          "label": "Torpedo Pointsᵃ",
+          "columns": [
+            "1...5",
+            "6...12",
+            "13...24",
+            "25...50",
+            "51...80",
+            "81...120",
+            "121...160",
+            "161...210",
+            "211...270",
+            "271...340",
+            "341+"
+          ]
+        },
+        {
+          "label": "Barrage Pointsᵇ",
+          "columns": [
+            "1,2",
+            "3,4",
+            "5,6",
+            "7,8,9,10",
+            "11,12",
+            "13,14",
+            "15,16",
+            "17,18",
+            "19,20",
+            "1+",
+            ""
+          ]
+        },
+        {
+          "label": "Bomb Points",
+          "columns": [
+            "1...20",
+            "21...40",
+            "41...80",
+            "81...120",
+            "121...160",
+            "161...200",
+            "201...260",
+            "261...320",
+            "321...390",
+            "391...470",
+            "471+"
+          ]
+        }
+      ],
+      "scan": [
+        {
+          "label": "Torpedo Pointsᵃ",
+          "columns": [
+            "1...5",
+            "6...12",
+            "13...24",
+            "25...50",
+            "51...80",
+            "81...120",
+            "121..160",
+            "161..210",
+            "211..270",
+            "271..340",
+            "341+"
+          ]
+        },
+        {
+          "label": "Barrage Pointsᵇ",
+          "columns": [
+            "1,2",
+            "3,4",
+            "5,6",
+            "7,89,10",
+            "11,12",
+            "13,14",
+            "15,16",
+            "17,18",
+            "19,20",
+            "1+",
+            ""
+          ]
+        },
+        {
+          "label": "Bomb Points",
+          "columns": [
+            "1...20",
+            "21...40",
+            "41...80",
+            "81...120",
+            "121...160",
+            "161...200",
+            "201...260",
+            "261...320",
+            "321...390",
+            "391...470",
+            "471+"
+          ]
+        }
+      ],
+      "reason": "In the enlarged uncertain header strip the last four bounded Torpedo intervals use two dots. The fourth Barrage cell reads 7,89,10 without the comma between 8 and 9. The printed 1+ is centered above the tenth Bomb interval, with no additional entry over the eleventh. Neither spacing nor the blank defines a usable final barrage interval."
+    },
+    {
+      "chart": "41.5",
+      "field": "target_groups",
+      "a": [
+        {
+          "label": "Airfields, Air Landing Strips, Ports",
+          "first_row": 1,
+          "last_row": 5
+        },
+        {
+          "label": "Supply Dump",
+          "first_row": 6,
+          "last_row": 12
+        },
+        {
+          "label": "Fortification",
+          "first_row": 13,
+          "last_row": 14
+        },
+        {
+          "label": "Railroad",
+          "first_row": 15,
+          "last_row": 16
+        },
+        {
+          "label": "Road",
+          "first_row": 17,
+          "last_row": 18
+        },
+        {
+          "label": "Trucks, Flak Suppression, Combat Units, Commonwealth Fleet",
+          "first_row": 19,
+          "last_row": 26
+        },
+        {
+          "label": "Axis Naval Convoys",
+          "first_row": 27,
+          "last_row": 34
+        }
+      ],
+      "b": [
+        {
+          "label": "Airfields",
+          "first_row": 1,
+          "last_row": 5
+        },
+        {
+          "label": "Air Landing Strips",
+          "first_row": 1,
+          "last_row": 5
+        },
+        {
+          "label": "Ports",
+          "first_row": 1,
+          "last_row": 5
+        },
+        {
+          "label": "Supply Dump",
+          "first_row": 6,
+          "last_row": 12
+        },
+        {
+          "label": "Fortification",
+          "first_row": 13,
+          "last_row": 14
+        },
+        {
+          "label": "Railroad",
+          "first_row": 15,
+          "last_row": 16
+        },
+        {
+          "label": "Road",
+          "first_row": 17,
+          "last_row": 18
+        },
+        {
+          "label": "Trucks",
+          "first_row": 19,
+          "last_row": 26
+        },
+        {
+          "label": "Flak Suppression",
+          "first_row": 19,
+          "last_row": 26
+        },
+        {
+          "label": "Combat Units",
+          "first_row": 19,
+          "last_row": 26
+        },
+        {
+          "label": "Commonwealth Fleet",
+          "first_row": 19,
+          "last_row": 26
+        },
+        {
+          "label": "Axis Naval Convoys",
+          "first_row": 27,
+          "last_row": 34
+        }
+      ],
+      "scan": [
+        {
+          "label": "Airfields, Air Landing Strips, Ports",
+          "first_row": 1,
+          "last_row": 5
+        },
+        {
+          "label": "Supply Dump",
+          "first_row": 6,
+          "last_row": 12
+        },
+        {
+          "label": "Fortification",
+          "first_row": 13,
+          "last_row": 14
+        },
+        {
+          "label": "Railroad",
+          "first_row": 15,
+          "last_row": 16
+        },
+        {
+          "label": "Road",
+          "first_row": 17,
+          "last_row": 18
+        },
+        {
+          "label": "Trucks, Flak Suppression, Combat Units, Commonwealth Fleet",
+          "first_row": 19,
+          "last_row": 26
+        },
+        {
+          "label": "Axis Naval Convoys",
+          "first_row": 27,
+          "last_row": 34
+        }
+      ],
+      "reason": "B splits the three targets sharing rows 1–5 and the four sharing rows 19–26. Rejoining only labels with identical start and end rows reproduces A’s seven blocks in order. The row labels are repeated at the two outside edges."
+    },
+    {
+      "chart": "41.5",
+      "field": "uncertainties",
+      "a": [
+        "Barrage Points final two headers appear as 1+ and blank; alignment and printed 1+ are uncertain.",
+        "Superscript a and b refer to key on following page, not captured here."
+      ],
+      "b": [
+        "Barrage Points final printed entry appears as 1+ and occupies the last two bomb columns; represented in the tenth position with an empty eleventh position."
+      ],
+      "scan": [],
+      "reason": "The scan locates 1+ over column 10 and leaves column 11 empty. The following page has the a and b key. Resolve only the transcription queries. Keep the unamended range meaning open."
+    }
+  ],
+  "charts": {
+    "41.5": {
+      "shape": [
+        34,
+        12
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Sequential dice by weapon band and target. Result units and modifiers are in the linked key on p. 108.",
+      "cases": [
+        "41.5",
+        "41.51",
+        "41.72",
+        "41.73",
+        "41.74",
+        "41.9"
+      ],
+      "finding": "The left and right Target stubs refer to the same rows. The eleven aligned data columns have Torpedo, Barrage and Bomb scales. Result is column 12. A repeated outcome applies to every named target in that block, with target-specific units in the key. Preserve Destroyed for the road and compare the key’s reduction to a Track.",
+      "weapon_header_count": 3,
+      "weapon_stub": "Weapons Type",
+      "row_stub": "Target",
+      "key_reference": {
+        "page": 108,
+        "case": "41.5 key",
+        "markers": {
+          "ᵃ": "a =",
+          "ᵇ": "b ="
+        }
+      },
+      "coverage": {
+        "method": "Read each interval in sequential two-die order, skipping dashes. Each target block and band contains all 36 labels exactly once.",
+        "bands": 11,
+        "blocks": 7,
+        "combinations": 2772,
+        "ranges": 191,
+        "singletons": 5,
+        "dashes": 178,
+        "exceptions": []
+      },
+      "correction": "sep1979-082",
+      "rule_conflict": {
+        "case": "41.5",
+        "status": "unresolved",
+        "finding": "The unamended Barrage line cannot assign all values uniquely. Preserve 7,89,10 and 1+ followed by an empty position without expanding 1+ across both columns."
+      },
+      "amended_barrage_columns": [
+        "1,2",
+        "3,4",
+        "5,6",
+        "7,8",
+        "9,10",
+        "11,12",
+        "13,14",
+        "15,16",
+        "17,18",
+        "19,20",
+        "21+"
+      ],
+      "row_group_spans": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          26
+        ],
+        [
+          27,
+          34
+        ]
+      ]
+    }
+  },
+  "disposition": "Both captures agree on 408 body positions in 34 rows. The seven target blocks have identical intervals. Compare the three weapon scales in parallel. The next page supplies the key. Preserve the anomalous printed barrage scale separately from the September correction.",
+  "amendments": {
+    "sep1979-082": "September scan p. 2, middle column, §41.5 assigns two Barrage Points per column, moves 9 and 10 to the next band and shifts the remainder right, ending at 21+. The corrected labels are derived separately from this instruction. It also replaces Flak Suppression with Flak Destruction."
+  },
+  "reading_sha256": "35ce98c01db3670370432d21c7a9b89ea918567d8788984415e106ebc012729f"
+}

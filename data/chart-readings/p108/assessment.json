@@ -1,0 +1,237 @@
+{
+  "page": 108,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "33108b74b6424b5d6c0bce268cc019572ed8b50592f268cdfc5a90924e71efc7",
+  "readers": {
+    "a": "790d2ad638ad1d7bfeddf589aefcbf5864393077dcdcacd1d18e1dae800d9be3",
+    "b": "17195b56df3272cb2eaa7768c8ac3515e1260be5b1ff6aa22083f0b0f3bd74eb"
+  },
+  "reader_commits": {
+    "a": "57aef688d7c9f88fd4bfc0f7d2ad2697cea3e6b5",
+    "b": "1844aaeb8f7f52b113ad713655465e2e03878a8f"
+  },
+  "source_coverage": "Compared every captured field. Inspected the scan overview for layout. Detailed print checks were limited to the listed discrepancies, uncertainties and missing headings. Matching body values were checked between readers and for internal coverage, without a separate cell-by-cell scan audit.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "41.5 key",
+      "field": "notes",
+      "a": [
+        "Key: a = Use only when attacking ships of the Commonwealth Fleet. Attacks consisting of Bomb and Torpedo Points are performed as two attacks. Attacks by planes armed with Torpedos against Ports or Axis Naval Convoys are carried out using the Bomb Points row (see Case 41.7). b = Calculated in the same manner as for the Master Barrage Against Units CRT. Results: An Airlanding Strip receiving a result of 1 or greater is eliminated. Airfield: That number of Squadron Ground Support Units may no longer use the Airfield's Readying Capacity. Ports: Reduce the Port by that number of Efficiency Levels. Supply Dump: Eliminate that percentage of all Supplies in that Dump. In addition, lose 1 Truck Point for each 10%, if possible, defender's choice. Trucks: That number of Truck Points and their cargo destroyed. Flak Suppression: That number of TOE Strength Points eliminated. Combat Units: That number of Battalion-equivalents (and then Company-equivalents) Pinned (see Case 41.9). Commonwealth Fleet: That number of Damage Points. Axis Naval Convoys: That percentage of the Shipping that is eliminated. Fortification: Reduced one Level or not affected. Railroad: Destroyed or not affected. Road: Reduced to a Track or not affected. Modifications: If at least 50% of the planes attacking an Axis Naval Convoy are armed with Torpedos, increase the total Bomb Points by 25%. Subtract one from the results of Land Support Bombing against armor units."
+      ],
+      "b": [
+        "a = Use only when attacking ships of the Commonwealth Fleet. Attacks consisting of Bomb and Torpedo Points are performed as two attacks. Attacks by planes armed with Torpedos against Ports or Axis Naval Convoys are carried out using the Bomb Points row (see Case 41.7).",
+        "b = Calculated in the same manner as for the Master Barrage Against Units CRT. Results: An Airlanding Strip receiving a result of 1 or greater is eliminated. Airfield: That number of Squadron Ground Support Units may no longer use the Airfield’s Readying Capacity. Ports: Reduce the Port by that number of Efficiency Levels. Supply Dump: Eliminate that percentage of all Supplies in that Dump. In addition, lose 1 Truck Point for each 10%, if possible, defender’s choice. Trucks: That number of Truck Points and their cargo destroyed. Flak Suppression: That number of TOE Strength Points eliminated. Combat Units: That number of Battalion-equivalents (and then Company-equivalents) Pinned (see Case 41.9). Commonwealth Fleet: That number of Damage Points. Axis Naval Convoys: That percentage of the Shipping that is eliminated. Fortification: Reduced one Level or not affected. Railroad: Destroyed or not affected. Road: Reduced to a Track or not affected. Modifications: If at least 50% of the planes attacking an Axis Naval Convoy are armed with Torpedos, increase the total Bomb Points by 25%. Subtract one from the results of Land Support Bombing against armor units."
+      ],
+      "scan": [
+        "Key: a = Use only when attacking ships of the Commonwealth Fleet. Attacks consisting of Bomb and Torpedo Points are performed as two attacks. Attacks by planes armed with Torpedos against Ports or Axis Naval Convoys are carried out using the Bomb Points row (see Case 41.7). b = Calculated in the same manner as for the Master Barrage Against Units CRT. Results: An Airlanding Strip receiving a result of 1 or greater is eliminated. Airfield: That number of Squadron GroundSupport Units may no longer use the Airfield’s Readying Capacity. Ports: Reduce the Porft by that nujber of Efficiency Levels. Supply Dump: Eliminate that percentage of all Supplies in that Dump. In addition, lose 1 Truck Point for each 10%, if possible, defender’s choice. Trucks: That number of Truck Points and their cargo destroyed. Flak Suppression: That number of TOE Strength Points eliminated. Combat Units: That number of Batrtalion-equivalents (and then Company-equivalents) Pinned (see Case 41.9). Commonwealth Fleet: That number of Damage Points. Axis Naval Convoys: That percentage of the Shipping that is eliminated. Fortification: Reduced one Level or not affected. Railroad: Destroyed or not affected. Road: Reduced to a Track or not affected. Modifications: If at least 50% of the planes attacking an Axis Naval Convoy are armed with Torpedos, increase the total Bomb Points by 25%. Subtract one from the results of Land Support Bombing against armor units."
+      ],
+      "reason": "The panel has one Key: label. B separates a from b and omits that label. The enlarged note disagreement shows curved apostrophes and the printed forms GroundSupport, Porft, nujber and Batrtalion-equivalents. Preserve the uncorrected text in both columns."
+    },
+    {
+      "chart": "46.3",
+      "field": "notes",
+      "a": [
+        "Each Target Group is attacked separately. Attacks against a Target Group comprised of Planes on Other Missions containing a multiple of twelve Bomber-Class or Transport-Class aircraft or any combination shift the Nr. of Flak Points one column to the right for each twelve aircraft exceeding twelve aircraft (i.e., 24 aircraft shift one column to the right)."
+      ],
+      "b": [
+        "Number of Flak Points",
+        "Each Target Group is attacked separately. Attacks against a Target Group comprised of Planes on Other Missions containing a multiple of twelve Bomber-Class or Transport-Class aircraft or any combination shift the Nr. of Flak Points one column to the right for each twelve aircraft exceeding twelve aircraft (i.e., 24 aircraft shift one column to the right)."
+      ],
+      "scan": [
+        "Each Target Group is attacked separately. Attacks against a Target Group comprised of Planes on Other Missions containing a multiple of twelve Bomber-Class or Transport-Class aircraft or any combination shift the Nr. of Flak Points one column to the right for each twelve aircraft exceeding twelve aircraft (i.e., 24 aircraft shift one column to the right)."
+      ],
+      "reason": "B includes the printed group heading Number of Flak Points as its first note. The body has a single note below the table. Record the omitted Notes: label separately."
+    },
+    {
+      "chart": "46.3",
+      "field": "dash_glyph",
+      "a": "-",
+      "b": "–",
+      "scan": "-",
+      "reason": "The captures encode the same dash positions with different characters. Keep A’s hyphen convention. No blank, zero or interval is substituted.",
+      "count": 75
+    },
+    {
+      "chart": "58.5",
+      "field": "dash_glyph",
+      "a": "-",
+      "b": "–",
+      "scan": "-",
+      "reason": "The captures encode the same dash positions with different characters. Keep A’s hyphen convention. No blank, zero or interval is substituted.",
+      "count": 20
+    }
+  ],
+  "charts": {
+    "41.5 key": {
+      "shape": [
+        0,
+        0
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Weapon selection, units of the twelve target results and two modifications",
+      "cases": [
+        "41.5 key",
+        "41.5",
+        "41.51",
+        "41.7",
+        "41.72",
+        "41.73",
+        "41.74",
+        "41.9"
+      ],
+      "finding": "Top strip. This key has no separate body cells. The label 41.5 key is a lookup ID. a limits the Torpedo line to Commonwealth Fleet attacks. Mixed bombs and torpedoes there use separate attacks. Ports and Axis Naval Convoys use Bomb Points. b refers to the Master Barrage Against Units CRT. A road result of Destroyed on p. 107 means reduction to a Track in the key. Preserve the convoy and armor modifications.",
+      "key_for": {
+        "page": 107,
+        "case": "41.5"
+      },
+      "note_markers": {
+        "Key: a =": [
+          "notes/1"
+        ],
+        "b =": [
+          "notes/1"
+        ],
+        "Results:": [
+          "notes/1"
+        ],
+        "Modifications:": [
+          "notes/1"
+        ]
+      },
+      "correction": "sep1979-082"
+    },
+    "46.3": {
+      "shape": [
+        18,
+        11
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Numbers of aircraft destroyed or aborted per target group by Flak Points and sequential dice",
+      "cases": [
+        "46.25",
+        "46.26",
+        "46.27",
+        "46.3",
+        "46.4"
+      ],
+      "finding": "Left. Two blocks for other missions distinguish destruction and abortion. The third block gives destruction for fighter missions. All three blocks use the single Result column at the right. The note applies a right shift to other missions for each twelve qualifying aircraft beyond twelve. September item 095 directs readers here in place of §46.4.",
+      "coverage": {
+        "method": "Read each interval in sequential two-die order, skipping dashes. Each target block and band contains all 36 labels exactly once.",
+        "bands": 10,
+        "blocks": 3,
+        "combinations": 1080,
+        "ranges": 97,
+        "singletons": 8,
+        "dashes": 75,
+        "exceptions": []
+      },
+      "column_group": {
+        "label": "Number of Flak Points",
+        "span": [
+          1,
+          10
+        ]
+      },
+      "row_stub": "Target",
+      "note_label": "Notes:",
+      "correction": "sep1979-095",
+      "row_group_spans": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          15,
+          18
+        ]
+      ]
+    },
+    "50.2": {
+      "shape": [
+        14,
+        2
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Ammo Points per participating TOE Strength Point when Logistics is played or per unit when abstracted",
+      "cases": [
+        "50.1",
+        "50.2"
+      ],
+      "finding": "Right. The two sections repeat Action and Ammo. The last entries in their Ammo columns are TacAir Bombload and Bombload. Each section has seven rows. September item 101 adds an infantry charge without inserting a printed row.",
+      "correction": "sep1979-101",
+      "note_markers": {
+        "Ammo =": [
+          "notes/1"
+        ]
+      },
+      "row_group_spans": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          14
+        ]
+      ]
+    },
+    "58.5": {
+      "shape": [
+        4,
+        13
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Monthly percentage of Motorization Points destroyed, Commonwealth before the slash and Axis after it",
+      "cases": [
+        "32.57",
+        "32.59",
+        "58.42",
+        "58.44",
+        "58.5"
+      ],
+      "finding": "Lower left. The Month heading spans January through December. Twenty dashes surround 28 consecutive monthly pairs from October 1940 through January 1943. The Axis note includes Tripoli and Tunis.",
+      "column_group": {
+        "label": "Month",
+        "span": [
+          2,
+          13
+        ]
+      },
+      "note_markers": {
+        "Nr/ =": [
+          "notes/1"
+        ],
+        "/Nr =": [
+          "notes/2"
+        ]
+      },
+      "rule_conflict": {
+        "status": "unresolved",
+        "case": "58.44",
+        "finding": "The chart is numbered 58.5. The table pointer in the scenarios text is 58.44. Section 58.42 applies the loss percentages to trucks and cites 32.59. The two chart notes refer to Motorization Points."
+      }
+    }
+  },
+  "disposition": "The key continues the p. 107 table. The three tables have 278 body positions in 36 rows. All numbers and outcomes agree across captures. Resolve 95 dash encodings, two key addresses and two flak note addresses. Preserve the differing rule references and September qualifications.",
+  "amendments": {
+    "sep1979-082": "September scan p. 2, middle column, §41.5 replaces Flak Suppression with Flak Destruction and corrects the barrage line on p. 107.",
+    "sep1979-095": "September scan p. 2, right column, §46.4 directs readers to the notes under §46.3.",
+    "sep1979-101": "September scan p. 2, right column, §50.2 adds one Ammo Point per infantry TOE point used."
+  },
+  "reading_sha256": "4e16e296e8d9a10b2be34e32af2ddd5a64bcc091f08b65e2af28d73fa77a84f5"
+}

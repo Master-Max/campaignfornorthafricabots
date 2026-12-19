@@ -38,6 +38,10 @@ PACKETS = {
                     "0a4d64c91ba4e6e429a9c29dc33ffda03e0964c9f68da56943efb831a62fb078"),
     (106, "full"): (("40.4", "42.27", "49.19", "41.39", "45.4", "46.4", "45.5"),
                     "aa082b9f78c52255bf75bef4bad26f7358b0fe82684feef890ed97e2a7337101"),
+    (107, "full"): (("41.5",),
+                    "adebfba727887e2b71ce8b61d6ecab4c43990a3da61ffe7dd42fda7d8836774f"),
+    (108, "full"): (("41.5 key", "46.3", "50.2", "58.5"),
+                    "3e457902f0868a3ee22ebf0597647a1c590abaab687eb7a43e95ac6bdcb0f0db"),
     (109, "full"): (("52.7", "54.12", "54.17", "54.2"),
                     "3eff0c3eec196300951393146b075b8a1d8db7fa64a0a7ac97849ee7b90a5f4d"),
     (110, "full"): (("54.5", "55.3"),
@@ -72,7 +76,10 @@ def pair(values):
 def fields(chart, spec):
     """Yield stable, one-based addresses. Empty cell strings are literal blanks."""
     require(isinstance(chart, dict) and chart.keys() == FIELDS, "invalid chart fields")
-    require(pair(spec["shape"]), "invalid shape")
+    if "key_for" in spec:
+        require(spec["shape"] == [0, 0] and chart["notes"], "invalid standalone key")
+    else:
+        require(pair(spec["shape"]), "invalid shape")
     height, width = spec["shape"]
     require(isinstance(chart["title"], str) and chart["title"].strip(), "missing title")
     yield "title", chart["title"]
@@ -102,17 +109,31 @@ def group_fields(chart, spec):
     sections = spec.get("section_rows", [])
     if "row_group_spans" in spec:
         rows = spec["row_group_spans"]
+        offset = spec.get("weapon_header_count", 0)
+        if offset:
+            require(offset == 3 and len(groups) in (10, 15), "weapon header count")
+            for i, group in enumerate(groups[:offset], 1):
+                require(group.keys() == {"label", "columns"} and strings(group["columns"])
+                        and len(group["columns"]) == width - 1, "weapon scale")
+                yield f"groups/{i}", group
+            require(groups[2]["columns"] == chart["columns"][:-1], "bomb scale")
+            groups = groups[offset:]
+            if len(groups) == 12:
+                # B repeats a row range for each target printed in a shared block.
+                rows = [span for span, count in zip(rows, (3, 1, 1, 1, 1, 4, 1), strict=True)
+                        for _ in range(count)]
         require(not spans and not sections and isinstance(groups, list) and isinstance(rows, list)
                 and len(groups) == len(rows), "row group count or mixed axes")
         end = 0
         for i, (group, span) in enumerate(zip(groups, rows), 1):
-            require(pair(span) and span[0] == end + 1 and span[0] <= span[1] <= height
+            shared = offset and i > 1 and span == rows[i - 2]
+            require(pair(span) and (shared or span[0] == end + 1) and span[0] <= span[1] <= height
                     and isinstance(group, dict) and group.keys() == {"label", "first_row", "last_row"}
                     and isinstance(group["label"], str) and group["label"].strip()
                     and pair([group["first_row"], group["last_row"]])
                     and [group["first_row"], group["last_row"]] == span, "invalid row group span")
             end = span[1]
-            yield f"groups/{i}", group
+            yield f"groups/{i + offset}", group
         require(end == height, "incomplete row groups")
         return
     if sections and groups:
@@ -217,6 +238,53 @@ def check_notes(chart, spec):
 def layout(item, spec, left, right, out):
     """Check a recorded change and return the raw disagreement paths it consumes."""
     field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if field == "weapon_headers":
+        require(left["groups"][:3] == a == b == right["groups"][:3], "captured weapon headers")
+        expected = deepcopy(a)
+        for i in range(6, 10):
+            bands = expected[0]["columns"]
+            bands[i] = bands[i].replace("...", "..")
+        barrage = expected[1]["columns"]
+        require(barrage[3] == "7,8,9,10" and barrage[-2:] == ["1+", ""], "barrage alignment")
+        barrage[3] = "7,89,10"
+        require(scan == expected, "printed weapon headers")
+        out[field] = expected
+        return []
+    if field == "target_groups":
+        merged = []
+        for group in right["groups"][3:]:
+            if merged and merged[-1]["first_row"] == group["first_row"]:
+                require(merged[-1]["last_row"] == group["last_row"], "shared target range")
+                merged[-1]["label"] += ", " + group["label"]
+            else:
+                merged.append(group.copy())
+        require(left["groups"][3:] == a == scan == merged and right["groups"][3:] == b,
+                "target group alignment")
+        out["groups"] = merged
+        return [f"groups/{i}" for i in range(4, len(right["groups"]) + 1)]
+    if field == "dash_glyph":
+        require((a, b, scan) == ("-", "–", "-"), "dash glyph")
+        paths = []
+        for i, row in enumerate(left["rows"]):
+            for j, value in enumerate(row):
+                if value == a:
+                    require(right["rows"][i][j] == b, "dash mask")
+                    paths.append(f"rows/{i+1}/{j+1}")
+        require(len(paths) == item["count"], "dash count")
+        return paths
+    if (item["chart"], field) == ("41.5 key", "notes"):
+        require(left[field] == a and right[field] == b and len(a) == 1 and len(b) == 2
+                and a[0].replace("'", "’") == "Key: " + " ".join(b), "bombardment key")
+        text = a[0].replace("'", "’").replace("Ground Support", "GroundSupport")
+        text = text.replace("Port by that number", "Porft by that nujber")
+        text = text.replace("Battalion-equivalents", "Batrtalion-equivalents")
+        require(scan == [text], "printed bombardment key")
+        out[field] = [text]
+        return ["notes/1", "notes/2"]
+    if (item["chart"], field) == ("46.3", "notes"):
+        require(left[field] == a == scan and len(a) == 1 and right[field] == b
+                and b == [spec["column_group"]["label"], *a], "flak heading or note")
+        return ["notes/1", "notes/2"]
     if (item["chart"], field) == ("54.5", "columns/1"):
         require(left["columns"] == [a, "Equivalent"] and right["columns"] == [b, "Equivalent"]
                 and a == scan == "Item or transport" and b == "Item or method",
@@ -516,13 +584,25 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
                 and spec["unit"].strip() and spec["finding"].strip(), "missing chart context")
     meta.update(panel=panel, source_verified=verify_source, assessment=path.relative_to(root).as_posix(),
                 assessment_sha256=digest, reader_differences=differences)
-    return meta, reconcile(meta, charts, differences)
+    reconciled = reconcile(meta, charts, differences)
+    if page == 107:
+        ref = meta["charts"]["41.5"]["key_reference"]
+        packet = load(ref["page"], root, case=ref["case"], verify_source=verify_source)
+        key = report(*packet, ref["case"])
+        require(key["key_for"] == {"page": page, "case": "41.5"}, "wrong bombardment key")
+        for marker, label in ref["markers"].items():
+            require(sum(g["label"].endswith(marker) for g in reconciled["41.5"]["weapon_headers"]) == 1
+                    and label in key["notes"][0], "missing weapon key marker")
+        meta["linked_key"] = key
+    return meta, reconciled
 
 
 def report(meta, charts, case=None, row=None, column=None):
     result = {"page": meta["page"], "panel": meta["panel"], "disposition": meta["disposition"],
               "source_verified": meta["source_verified"],
               "assessment": meta["assessment"], "assessment_sha256": meta["assessment_sha256"]}
+    if "source_coverage" in meta:
+        result["source_coverage"] = meta["source_coverage"]
     if case is None:
         require(row is None and column is None, "specify a chart")
         return dict(result, charts=len(charts), rows=sum(len(c["rows"]) for c in charts.values()),
@@ -533,6 +613,8 @@ def report(meta, charts, case=None, row=None, column=None):
     require(case in charts, "unknown chart")
     chart = charts[case]
     result.update(chart, case=case, **meta["charts"][case])
+    if "linked_key" in meta:
+        result["linked_key"] = meta["linked_key"]
     if case == "54.5":
         result["lookup_columns"], result["columns"] = chart["columns"], []
     if "amendments" in meta:
@@ -560,6 +642,13 @@ def report(meta, charts, case=None, row=None, column=None):
             if row >= start:
                 headings = chart["rows"][start - 1]
         result["heading"] = headings[column - 1] if headings else None
+        if "weapon_headers" in chart and column < len(headings):
+            result["weapon_headings"] = {g["label"]: g["columns"][column - 1]
+                                         for g in chart["weapon_headers"]}
+        if "column_group" in result:
+            first, last = result["column_group"]["span"]
+            if first <= column <= last:
+                result["group_heading"] = result["column_group"]["label"]
         if "lookup_columns" in result:
             result["lookup_heading"] = result["lookup_columns"][column - 1]
         labels = [label for label, (first, last) in zip(chart["groups"], result["group_spans"])

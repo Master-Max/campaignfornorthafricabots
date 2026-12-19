@@ -12,6 +12,110 @@ from campaign import chart_readings as cr
 
 
 class ExtractedLookups(unittest.TestCase):
+    def test_air_tables_sequence_coverage(self):
+        sequence = [x + y for x in "123456" for y in "123456"]
+        for page, case, totals, coverage in (
+            (107, "41.5", (1, 34, 408, 0, 14, 3), (7, 11, 2772, 178, 191, 5)),
+            (108, "46.3", (4, 36, 278, 5, 99, 4), (3, 10, 1080, 75, 97, 8)),
+        ):
+            packet = cr.load(page, verify_source=False)
+            summary = cr.report(*packet)
+            self.assertEqual(tuple(summary[k] for k in ("charts", "rows", "cells", "notes",
+                                                       "reader_differences", "resolutions")), totals)
+            chart = cr.report(*packet, case)
+            self.assertEqual(tuple(chart["coverage"][k] for k in
+                                   ("blocks", "bands", "combinations", "dashes", "ranges",
+                                    "singletons")), coverage)
+            self.assertEqual(coverage[3], sum(r.count("-") for r in chart["rows"]))
+            self.assertEqual(chart["coverage"]["exceptions"], [])
+            for start, end in chart["row_group_spans"]:
+                for j in range(coverage[1]):
+                    labels = []
+                    for row in chart["rows"][start-1:end]:
+                        if row[j] == "-":
+                            continue
+                        ends = row[j].split("...")
+                        self.assertIn(len(ends), (1, 2))
+                        lo, hi = sequence.index(ends[0]), sequence.index(ends[-1])
+                        self.assertLessEqual(lo, hi)
+                        labels.extend(sequence[lo:hi+1])
+                    self.assertEqual(labels, sequence, (case, start, j+1))
+
+    def test_bombardment_scales_and_key(self):
+        packet = cr.load(case="41.5", verify_source=False)
+        fourth = cr.report(*packet, "41.5", 1, 4)
+        self.assertEqual(fourth["weapon_headings"], {
+            "Torpedo Pointsᵃ": "25...50", "Barrage Pointsᵇ": "7,89,10", "Bomb Points": "81...120"})
+        for column, label in ((10, "1+"), (11, "")):
+            cell = cr.report(*packet, "41.5", 19, column)
+            self.assertEqual(cell["weapon_headings"]["Barrage Pointsᵇ"], label)
+            self.assertEqual(cell["row_group_heading"],
+                             "Trucks, Flak Suppression, Combat Units, Commonwealth Fleet")
+        self.assertEqual(fourth["amended_barrage_columns"],
+                         [f"{i},{i+1}" for i in range(1, 21, 2)] + ["21+"])
+        self.assertEqual(fourth["rule_conflict"]["status"], "unresolved")
+        road = cr.report(*packet, "41.5", 18, 12)
+        self.assertEqual((road["row_group_heading"], road["heading"], road["value"]),
+                         ("Road", "Result", "Destroyed"))
+        self.assertNotIn("weapon_headings", road)
+        other = cr.load(case="41.5 key", verify_source=False)
+        key = cr.report(*other, "41.5 key")
+        self.assertEqual(road["linked_key"], key)
+        self.assertEqual(key["shape"], [0, 0])
+        self.assertIn("Road: Reduced to a Track", key["notes"][0])
+        self.assertIn("Bomb Points by 25%", key["notes"][0])
+        with self.assertRaisesRegex(ValueError, "row out of range"):
+            cr.report(*other, "41.5 key", 1)
+
+    def test_flak_ammunition_and_truck_months(self):
+        packet = cr.load(108, verify_source=False)
+        flak = cr.report(*packet, "46.3", 7, 10)
+        self.assertEqual((flak["heading"], flak["group_heading"]), ("37+", "Number of Flak Points"))
+        self.assertIn("Aborted", flak["row_group_heading"])
+        self.assertNotIn("group_heading", cr.report(*packet, "46.3", 15, 11))
+        self.assertIn("24 aircraft shift one column", flak["notes"][0])
+        self.assertEqual(flak["correction"], "sep1979-095")
+        for row, group, charge in ((7, "Played", "TacAir Bombload"), (14, "Abstracted", "Bombload")):
+            ammo = cr.report(*packet, "50.2", row, 2)
+            self.assertEqual(ammo["row_group_heading"], "Logistics Game " + group)
+            self.assertEqual((ammo["value"], ammo["correction"]), (charge, "sep1979-101"))
+        months = cr.report(*packet, "58.5", 1, 11)
+        self.assertEqual((months["heading"], months["group_heading"], months["value"]),
+                         ("Oct", "Month", "6/2"))
+        rates = [v for row in packet[1]["58.5"]["rows"] for v in row[1:]]
+        self.assertEqual(rates[:9] + rates[37:], ["-"] * 20)
+        for value in rates[9:37]:
+            self.assertRegex(value, r"^[0-9]+/[0-9]+$")
+        self.assertEqual(rates[36], "2/4")
+
+    def test_air_capture_and_key_failures(self):
+        for page in (107, 108):
+            meta, _ = cr.load(page, verify_source=False)
+            directory = cr.ROOT / f"data/chart-readings/p{page}"
+            raw = {r: json.loads((directory / f"{r}.json").read_bytes())["charts"] for r in "ab"}
+            for i in range(len(meta["resolutions"])):
+                bad = copy.deepcopy(meta)
+                bad["resolutions"].pop(i)
+                with self.assertRaises(ValueError):
+                    cr.reconcile(bad, raw, meta["reader_differences"])
+            if page == 107:
+                raw["b"]["41.5"]["groups"][3]["last_row"] = 6
+                with self.assertRaisesRegex(ValueError, "row group"):
+                    cr.compare(meta["charts"], **raw)
+            else:
+                raw["b"]["46.3"]["rows"][0][6] = "0"
+                with self.assertRaisesRegex(ValueError, "dash mask"):
+                    cr.reconcile(meta, raw, cr.compare(meta["charts"], **raw))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for p in (107, 108):
+                folder = Path(f"data/chart-readings/p{p}")
+                shutil.copytree(cr.ROOT / folder, root / folder)
+            key = root / "data/chart-readings/p108/b.json"
+            key.write_bytes(key.read_bytes() + b" ")
+            with self.assertRaisesRegex(ValueError, "reader digests"):
+                cr.load(107, root=root, verify_source=False)
+
     def test_without_source_or_pdf_library(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
