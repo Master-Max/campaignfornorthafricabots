@@ -8,10 +8,11 @@ For new review batches, follow the [assignment guide](review-assignments.md). Fo
 
 | Task | Read first | Compare after independent capture |
 |---|---|---|
-| S02 rule coverage | [Page and span inventory](rule-inventory.md) | [Foundations review](foundations-review.md), [critic](critic.md), [evidence counts](evidence-index.md) |
-| S03, S06 or S07 | [Charts](charts.md), [pieces](../visualization/counters.md) or [forms](../visualization/logs.md) | [Source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
+| S02 rule coverage | [Scan regions and blind crops](scan-inventory.md) | [Text spans](rule-inventory.md), [foundations review](foundations-review.md), [critic](critic.md), [evidence counts](evidence-index.md) |
+| S03 charts | [Chart directory](charts.md) | [Terrain cells on p. 70](terrain-review.md), [movement clauses](terrain-movement-review.md) and [upper panels on p. 97](chart-readings.md) |
+| S06 pieces or S07 forms | [Pieces](../visualization/counters.md) or [forms](../visualization/logs.md) | [September formation tables](september-formations.md), [source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
 | S04–S05 map | [Blind packet protocol](../visualization/map-benchmark.md) | [p02 recheck](map-recheck.md), [external differences](living-map.md) and [coverage](../visualization/map-review.md) |
-| Later corrections | [Registry](../ingestion/external-sources.md) | [September leads](../ingestion/september-1979.md) and each local target |
+| Later corrections | [Registry](../ingestion/external-sources.md) | [September scan locators](../ingestion/source-followup.md), [retyping index](../ingestion/september-1979.md) and each local target |
 
 These are coordinator references. Give blind readers only the relevant source packet.
 
@@ -39,7 +40,7 @@ For a `hex` result, `features` contains place-level flags. The separate `feature
 
 - **Rules and adjudication** use [evidence records](evidence.md), the [case index](../data/rules/index.json) and [chart entries](../data/charts/index.json). OCR is search material. A chart row or rule interpretation needs independent review before use.
 - **Piece identity** lives in `data/semantic/counters.jsonl`. There is one line per physical ID. A null back means no reverse was supplied. A back labeled Blank is an observed face. Side, faction, kind and label confidence are recorded separately. No strengths are inferred. Rebuild with `python -m campaign.counter_records`.
-- **Board identity** lives in `data/semantic/hexes.jsonl`. Resolve aliases before comparing locations. Rebuild with `python -m campaign.hex_records`. Inspect [locations](../data/locations.csv) and [terrain](../data/terrain.csv) for provisional table values.
+- **Board identity** lives in `data/semantic/hexes.jsonl`. Resolve aliases before comparing [locations](../data/locations.csv). Rebuild with `python -m campaign.hex_records`. For §8.37 cell inspection the [terrain evidence packet](terrain-review.md) supersedes the [archive CSV](../data/terrain.csv). Gameplay interpretations remain open.
 - **Paper fields** are keyed by form and field IDs. Keep edits and notes distinct from any future authoritative state. All these records remain subject to the [review gates](backlog.md).
 
 ## Graphics and source inspection only

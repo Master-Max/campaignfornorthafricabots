@@ -15,6 +15,8 @@ Run from the repository root after `uv sync --locked`. `show` returns every matc
 
 The [machine-readable inventory](../data/evidence/index.json) follows the original index order. Each `records[].id` is the existing Markdown anchor. Keep `number` as a string. A rule, chart and amendment can share a number. `source` points to the PDF page, original OCR, transcript file and heading line, and Markdown location. Pages and lines are one-based. A non-null `printed_number` records a known difference between the printed and indexed labels. An index line is a starting point. A clause may continue elsewhere.
 
+Use the [scan inventory](scan-inventory.md) to check coverage independently of the numbered headings. Chart cells and formation rows have separate records. See [§8.37 terrain cells](terrain-review.md), [§§7.2 and 9.4 on p. 97](chart-readings.md) and the [September formation tables](september-formations.md). A rule’s review status applies only to its cited reading and clauses.
+
 ## Interpretation and review
 
 | Status | Meaning |
@@ -25,6 +27,8 @@ The [machine-readable inventory](../data/evidence/index.json) follows the origin
 | reviewed | A separate reader recorded acceptance of this exact revision after the addenda check and issue dispositions. This status alone cannot open a project gate. |
 
 The [pilot file](../data/evidence/pilot.json) contains the independently reviewed §2.3 reading and the disputed §52.6 reading. The [movement foundations batch](../data/evidence/annotations/movement-foundations.json) has eight independently reviewed readings and one disputed reading. See the bounded [independent review](foundations-review.md); none of these decisions accepts a project gate.
+
+For the [terrain movement review](terrain-movement-review.md), run `.venv/bin/python -m campaign.evidence show rule-8-46`. Compare the printed track cost with chart note 8 and [September item 021](../ingestion/source-followup.md#locate-the-119-indexed-items). The item begins in the middle column of scan p. 1 and the right column of the retyping’s p. 1. Preserve both source readings while the conflict remains open.
 
 - **[§2.3, PDF p. 4, right column](../source/CampaignNorthAfrica.pdf#page=4)** describes a recommended team structure and examples of coordination. The nine proposed clauses record guidance. They do not grant information access or require a particular number of seats. A stray 7 after “competently.” and a colon after “all intelligence” in the [reading copy](../data/rules/land.md#rule-2-3) are absent from the scan.
 - **[§52.6, PDF p. 69, left column](../source/CampaignNorthAfrica.pdf#page=69)** contains four proposed clauses. The scan supports the additional 1 Water Point, the voluntary CPA restriction for that Turn, the −10 or worse threshold, treatment as if at −26, and restoration of prior Cohesion. Two questions remain open. How broadly does “Any battalion-sized unit” apply following the Italian requirement? What happens if the battalion receives no Stores at all? Compare the [reading copy](../data/rules/logistics.md#rule-52-6), related rules and amendments before deciding either question.

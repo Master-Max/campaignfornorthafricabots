@@ -19,6 +19,19 @@ Page numbers count PDF pages starting at 1, including covers. Retain the origina
 | Reconstruct pp. 180–181 | `log_build` crops and rotates panels, combines [form definitions](log_forms.py) with [bundled fonts](../visualization/fonts.md) and draws the layouts. | [13 forms and 2,584 fields](../data/logs/forms.json), [backgrounds and SVGs](../assets/logs/). Test entry history and alignment. Ownership and timing still need source review. |
 | Compare | `map_review`, `log_review` and `compare` read the corresponding records and artwork. | [Offline A/B checks](../visualization/README.md). Keep these outputs out of blind packets. |
 
+## Inspect a review packet
+
+These read-only queries show a [scan region inventory](../docs/scan-inventory.md), a [terrain chart position](../docs/terrain-review.md), a [p. 97 chart cell](../docs/chart-readings.md) and a [September formation row](../docs/september-formations.md), respectively.
+
+```sh
+.venv/bin/python -m campaign.scan_inventory --page 12
+.venv/bin/python -m campaign.terrain_review --row 'Major River' --column motorized
+.venv/bin/python -m campaign.chart_readings 9.4 6 3
+.venv/bin/python -m campaign.september_formations sep1979-62-14
+```
+
+Preserve [terrain.csv](../data/terrain.csv) for the archive rebuild. The p. 70 packet supersedes it for cell inspection and retains note attachments and unresolved readings. Compare the [movement clauses](../docs/terrain-movement-review.md) separately before interpreting costs. Keep the supplied rulebook and [September print scan](source-followup.md) distinct, including disagreements. No correction is applied by these queries.
+
 ## Preserve the inputs
 
 The PDF alone cannot recreate manual transcriptions, image calibration, classifications or review decisions. Keep the files above, [point readings](../data/features/point-readings.txt), [off-map boxes](../data/features/point-boxes.csv), [observed relief](../data/features/relief.jsonl), [observation batches](../data/features/observations/) and [blind readings](../data/map-benchmark/readings/). The landform and waterway builders regenerate their own named batches inside the observations directory. Use separate filenames for new manual work. Preserve source hashes, all competing readings and prior dispositions.
@@ -76,6 +89,6 @@ Recognition and raster encoding may differ across tool versions. Inspect the cha
 
 ## Trace a discrepancy
 
-Run `.venv/bin/python -m campaign.lookup rule 8.31` and `.venv/bin/python -m campaign.evidence show rule-8-31`. Compare [p. 14, middle column](../source/CampaignNorthAfrica.pdf#page=14) with [raw OCR](../data/ocr/014.txt#L130) and the [reading copy](../data/rules/land.md#rule-8-31). OCR lost **½ CP** as `% CP`. The corrected copy retains the printed reference to §8.9. The named terrain chart is §8.37, so [independent review](../docs/foundations-review.md) kept the reference disputed. Check [at-press amendments](../source/CampaignNorthAfrica.pdf#page=45), then [later leads](september-1979.md) separately. The [September index review](../docs/september-review.md) checked a retyping, leaving the printed errata unverified. No chart cell was verified by that correction.
+Run `.venv/bin/python -m campaign.lookup rule 8.31` and `.venv/bin/python -m campaign.evidence show rule-8-31`. Compare [p. 14, middle column](../source/CampaignNorthAfrica.pdf#page=14) with [raw OCR](../data/ocr/014.txt#L130) and the [reading copy](../data/rules/land.md#rule-8-31). OCR lost **½ CP** as `% CP`. The corrected copy retains the printed reference to §8.9. The named terrain chart is §8.37, so [independent review](../docs/foundations-review.md) kept the reference disputed. Check [at-press amendments](../source/CampaignNorthAfrica.pdf#page=45), then [later leads](september-1979.md) separately. The [September index review](../docs/september-review.md) checked a retyping. Use the [print locators](source-followup.md#locate-the-119-indexed-items) to find the corresponding scanned columns. No chart cell was verified by that OCR correction.
 
 For a new reading follow the [assignment procedure](../docs/review-assignments.md). Compare generated diffs with the intended scope and rerun affected tests. Recheck downstream citations manually when a referenced decision changes. The [critic](../docs/critic.md) explains why a local digest cannot do that work. Record the input commit, denominators, disagreements, outputs and independent disposition in the [queue](../docs/backlog.md). Keep G1 open until S18 and explicit acceptance.
