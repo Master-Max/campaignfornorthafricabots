@@ -1,0 +1,3241 @@
+{
+  "rule-9-0": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          408,
+          596,
+          585,
+          681
+        ],
+        "verbatim": "[9.0] STACKING GENERAL RULE: Stacking refers to the process of placing more than one unit in a hex. Each unit is worth a certain number of Stacking Points, generally as printed on the counter, and each hex, according to the type of terrain it encompasses, has a maximum number of points that may be in that hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stack",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Stacking means placing more than one unit in the same hex.",
+        "scope": "Stacking",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capacity",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Each unit contributes Stacking Points, generally as printed on its counter. The terrain sets the maximum for the hex.",
+        "scope": "Stacking",
+        "actor": [
+          "Units sharing a hex"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Compare combined Stacking Points with terrain capacity."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See §§9.12–9.16 and 9.2 for special values and exemptions."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-14",
+        "relation": "context",
+        "reason": "Terrain limits and timing."
+      },
+      {
+        "target": "rule-32-9",
+        "relation": "incoming",
+        "reason": "On p. 45 before the addenda, §32.9 waives only §9 Road and Track Stacking Point restrictions when the abstract rules apply (§32.0)."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-1": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          408,
+          684,
+          585,
+          695
+        ],
+        "verbatim": "[9.1] THE STACKING POINT SYSTEM",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers the stacking point system.",
+        "scope": "The Stacking Point System",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The heading is in capitals in print and title case in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-11": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          408,
+          697,
+          585,
+          734
+        ],
+        "verbatim": "[9.11] Each unit (or counter) in the game has a Stacking Point value printed on the face of the unit. (See Sample Units, 4.22). E.g., the 1/8 Panzer Battalion has 1 Stacking Point.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "face",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The face of each unit counter gives its Stacking Point value.",
+        "scope": "Counter values",
+        "actor": [
+          "Unit or counter"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §§9.12, 9.15 and 9.16 for qualifications."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "panzer",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The 1/8 Panzer Battalion contributes 1 Stacking Point.",
+        "scope": "Counter values",
+        "actor": [
+          "1/8 Panzer Battalion"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-22",
+        "relation": "explicit",
+        "reason": "Sample Units illustrate counter information."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Counter addenda on p. 46, section 7C, supply the missing “1” Stacking Point indicator for the 61st Heavy AA counter."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-12": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          408,
+          735,
+          585,
+          756
+        ],
+        "verbatim": "[9.12] HQ units, whether Division, Brigade, or Regiment, have parenthesized Stacking Point",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          25,
+          208,
+          80
+        ],
+        "verbatim": "values. This means the Stacking Point value of that HQ is ‘0’ when it has no combat units of any type attached; the printed number is its Stacking Point value when it represents the division or brigade as a combat unit. (See Unit Equivalents, 9.2).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "notation",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "Division, Brigade and Regiment HQ counters carry parenthesized Stacking Point values.",
+        "scope": "Parenthesized HQ values",
+        "actor": [
+          "HQ"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "empty",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "An HQ with no combat units attached contributes 0 Stacking Points.",
+        "scope": "Parenthesized HQ values",
+        "actor": [
+          "HQ"
+        ],
+        "timing": null,
+        "preconditions": [
+          "No combat units of any type attached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "Use the printed value when the HQ represents the division or brigade as a combat unit.",
+        "scope": "Parenthesized HQ values",
+        "actor": [
+          "HQ"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Represents the division or brigade in combat-unit capacity."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Check shell status under §§9.26–9.28 and values under §9.4."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-2",
+        "relation": "explicit",
+        "reason": "Unit equivalents."
+      },
+      {
+        "target": "rule-3-33",
+        "relation": "context",
+        "reason": "Identifies printed points with a full complement and repeats the empty-HQ rule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "PDF p. 46 counter addenda distinguish the missing closing parenthesis on the 5th Light Panzer Division (4D) from the intentional lack of parentheses on the 5th and 4/10 Army counters (2A)."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-13": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          82,
+          208,
+          173
+        ],
+        "verbatim": "[9.13] Stacking Points not only represent a given number of men but also, and more importantly, they represent organizational ability. Thus a full division has a Stacking Point value of ‘5’, while, at the same time, it may include units whose total Stacking Point values are much greater than five. The divisional HQ supplies the necessary administrative and organizational functions that enables the division to exist — and fight — in a more cohesive state.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "organization",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Points reflect manpower and especially organization. Divisional HQ administration lets the division operate and fight cohesively.",
+        "scope": "Divisional organization",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "division",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A full division counts as 5 Stacking Points even if its component values total much more.",
+        "scope": "Divisional organization",
+        "actor": [
+          "Full division"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the formation value for its represented units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-4",
+        "relation": "context",
+        "reason": "Full Division row on p. 97."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-14": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          175,
+          208,
+          212
+        ],
+        "verbatim": "[9.14] Each hex, or rather each type of terrain, has a maximum number of Stacking Points which may be in that hex at the end of any Movement Segment. These limits are listed in Case 8.37.",
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          119,
+          116,
+          517,
+          270
+        ],
+        "verbatim": "Terrain Type\nStacking¹ Limit\nClear 6\nGravel 6\nSalt Marsh² 6\nHeavy Vegetation 6\nRough 6\nMountain 3\nDelta 6\nDesert 6\nMajor City 8\nSwamp⁴ 6",
+        "confidence": "high"
+      },
+      {
+        "id": "spans",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          120,
+          269,
+          516,
+          294
+        ],
+        "verbatim": "Village/Bir/Oasis Same as terrain in hex for all purposes\nRailroad⁵ Same as terrain in hex for all purposes",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the terrain maximum for Stacking Points in each hex.",
+        "scope": "Terrain capacity",
+        "actor": [
+          "Units in a hex"
+        ],
+        "timing": "End of any Movement Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Points in the hex must not exceed the §8.37 limit."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "values",
+        "readings": [
+          "body",
+          "limits"
+        ],
+        "modality": "definition",
+        "normalized": "The p. 70 Stacking Limit column gives Mountain 3, Major City 8 and Clear, Gravel, Salt Marsh, Heavy Vegetation, Rough, Delta, Desert and Swamp 6 Stacking Points each.",
+        "scope": "Terrain capacity",
+        "actor": [
+          "Units in a hex"
+        ],
+        "timing": "End of any Movement Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Note 1 covers garrisons and anti-aircraft units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "span",
+        "readings": [
+          "spans"
+        ],
+        "modality": "commentary",
+        "normalized": "Village/Bir/Oasis and Railroad refer to the terrain in the hex for all purposes. The extent of the printed span into the Stacking Limit column remains uncertain.",
+        "scope": "Terrain capacity",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Identifies the Terrain Effects Chart."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "PDF p. 70, Stacking Limit column and notes 1 and 7. Terrain capacity and current Road/Track usage are distinct."
+      },
+      {
+        "target": "rule-9-3",
+        "relation": "context",
+        "reason": "Names Friendly Movement Segment and Operations Stage endpoints as well as passage restrictions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 70 reading pairs row labels with the Stacking Limit column only. September print p. 1, middle column, §8.37 moves note 4 from Swamp to Major City and corrects Track costs. Neither change revises the printed stacking numbers."
+    ],
+    "issues": [
+      {
+        "id": "span",
+        "reading": "spans",
+        "description": "The p. 70 text visibly spans the movement and breakdown columns. Its right boundary is unclear in both rows.",
+        "alternatives": [
+          "Apply the underlying terrain limit to both rows.",
+          "Leave these stacking cells unspecified pending review of the span."
+        ],
+        "proposed": null,
+        "impact": "Affects how to identify the maximum in these hexes.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-9-15": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          214,
+          208,
+          234
+        ],
+        "verbatim": "[9.15] Informational markers and air units of all types do not have any Stacking Point value.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "no-value",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Informational markers and air units of every type have no Stacking Point value.",
+        "scope": "Markers and air units",
+        "actor": [
+          "Informational markers",
+          "Air units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude from the point total."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-16": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "intro",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          235,
+          208,
+          255
+        ],
+        "verbatim": "[9.16] There are three specific types of units that, on certain occasions, ignore Stacking restrictions:",
+        "confidence": "high"
+      },
+      {
+        "id": "garrison",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          256,
+          208,
+          320
+        ],
+        "verbatim": "a. Garrison units (those units with a “G” above their Stacking Point number) stack freely in the city/village to which they are assigned as a Garrison. E.g., the Italian Heavy Weapons battalion assigned as garrison to Fort Maddalenna would have ‘0’ Stacking Points in that village but ‘1’ point anywhere else.",
+        "confidence": "high"
+      },
+      {
+        "id": "aa",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          320,
+          208,
+          366
+        ],
+        "verbatim": "b. Pure anti-aircraft units (those units with the identification symbol for AA/Flak) stack freely in Major Cities. In addition, one AA/Flak unit may stack freely with any air landing strip and three in any airfield.",
+        "confidence": "high"
+      },
+      {
+        "id": "fragment",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          366,
+          208,
+          395
+        ],
+        "verbatim": "a “0+” CPA that are not at present motorized (have trucks attached that are being used to transport them) have zero Stacking Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "note",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          121,
+          545,
+          525,
+          573
+        ],
+        "verbatim": "1. A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "intro"
+        ],
+        "modality": "definition",
+        "normalized": "Three unit types have conditional exemptions from stacking restrictions.",
+        "scope": "Conditional exemptions",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "garrison",
+        "readings": [
+          "garrison",
+          "note"
+        ],
+        "modality": "permission",
+        "normalized": "A unit marked G above its stacking number stacks freely in its assigned garrison city or village.",
+        "scope": "Conditional exemptions",
+        "actor": [
+          "Garrison unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "In the city or village of its garrison assignment."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count 0 Stacking Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "garrison"
+        ],
+        "modality": "example",
+        "normalized": "The Italian Heavy Weapons battalion assigned to Fort Maddalenna counts 0 there and 1 elsewhere.",
+        "scope": "Conditional exemptions",
+        "actor": [
+          "Italian Heavy Weapons battalion"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "city",
+        "readings": [
+          "aa",
+          "note"
+        ],
+        "modality": "permission",
+        "normalized": "Any number of pure AA/Flak units may stack freely at each Major City.",
+        "scope": "Conditional exemptions",
+        "actor": [
+          "Pure anti-aircraft units with the AA/Flak symbol"
+        ],
+        "timing": null,
+        "preconditions": [
+          "At a qualifying Major City."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each exempt unit uses 0 stacking space."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "readings": [
+          "aa",
+          "note"
+        ],
+        "modality": "permission",
+        "normalized": "1 pure AA/Flak unit may stack freely at each air landing strip.",
+        "scope": "Conditional exemptions",
+        "actor": [
+          "Pure anti-aircraft units with the AA/Flak symbol"
+        ],
+        "timing": null,
+        "preconditions": [
+          "At a qualifying air landing strip."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each exempt unit uses 0 stacking space."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "field",
+        "readings": [
+          "aa",
+          "note"
+        ],
+        "modality": "permission",
+        "normalized": "3 pure AA/Flak units may stack freely at each airfield.",
+        "scope": "Conditional exemptions",
+        "actor": [
+          "Pure anti-aircraft units with the AA/Flak symbol"
+        ],
+        "timing": null,
+        "preconditions": [
+          "At a qualifying airfield."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each exempt unit uses 0 stacking space."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fragment",
+        "readings": [
+          "fragment"
+        ],
+        "modality": "definition",
+        "normalized": "The third paragraph attributes 0 Stacking Points to an unnamed subject with “0+” CPA while not currently motorized. Its parenthesis describes attached trucks being used for transport.",
+        "scope": "Conditional exemptions",
+        "actor": null,
+        "timing": "Current motorization status",
+        "preconditions": [
+          "“0+” CPA",
+          "Not presently motorized."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count 0 Stacking Points if the fragment applies."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "low"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "Note 1 uses assigned hex and anti-aircraft wording. §9.16 specifies city/village and pure AA/Flak."
+      },
+      {
+        "target": "addendum-3-4",
+        "relation": "addendum",
+        "reason": "Sited coastal guns have “0+” CPA. This example does not restore the missing subject."
+      }
+    ],
+    "addenda": [
+      "addendum-3-4"
+    ],
+    "discrepancies": [
+      "PDF p. 17 starts the third paragraph with a bare “a” before “0+”. September 1979 printed correction, p. 1 middle column, §9.16, says the third paragraph should be “c,” not “a”. The later retyping is indexed separately as sep1979-027, p. 1 column 3. Neither supplies a subject.",
+      "On p. 70 note 1 prints “anit-aircraft” twice and “anti-aircraft” once. The note uses broader labels than the p. 17 case."
+    ],
+    "issues": [
+      {
+        "id": "subject",
+        "reading": "fragment",
+        "description": "The September letter correction leaves the “0+” clause grammatically incomplete.",
+        "alternatives": [
+          "Read this as all units with “0+” CPA lacking active truck transport.",
+          "An omitted unit class may restrict the exemption to a subset of such units."
+        ],
+        "proposed": null,
+        "impact": "Determines which otherwise counted counters can stack for free.",
+        "addenda": [
+          "addendum-3-4"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-9-2": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          395,
+          208,
+          406
+        ],
+        "verbatim": "[9.2] UNIT EQUIVALENTS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers unit equivalents.",
+        "scope": "Unit Equivalents",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-33",
+        "relation": "incoming",
+        "reason": "HQ strength refers to unit equivalents."
+      },
+      {
+        "target": "rule-8-54",
+        "relation": "incoming",
+        "reason": "Pinning by size refers to unit equivalents."
+      },
+      {
+        "target": "rule-15-52",
+        "relation": "incoming",
+        "reason": "Largest assaulting organization refers to unit equivalents."
+      },
+      {
+        "target": "rule-15-53",
+        "relation": "incoming",
+        "reason": "Assault size comparisons refers to unit equivalents."
+      },
+      {
+        "target": "rule-19-11",
+        "relation": "incoming",
+        "reason": "8th Panzer Regiment example refers to unit equivalents."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The heading is in capitals in print and title case in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-21": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          408,
+          208,
+          491
+        ],
+        "verbatim": "[9.21] A Division is considered to represent all units assigned and attached to (not simply stacked with) the HQ unit for that division. Units assigned (19.1) to a division (see the TOE Sheets for the units) may not necessarily be part of that division at a given time; they may have been detached for duty elsewhere. Only those units with the Parent unit/HQ at a given time are considered to be part of that parent unit for Stacking purposes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "membership",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The division represents units assigned and attached to its HQ. Mere stacking with the HQ does not confer membership.",
+        "scope": "Division membership for stacking",
+        "actor": [
+          "Division HQ"
+        ],
+        "timing": "At the time stacking is assessed",
+        "preconditions": [
+          "The unit is with its parent/HQ and forms part of it."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Include represented units in the parent for stacking."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "detached",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A TOE assignment alone does not establish current membership. A unit detached for other duty does not count with the absent parent.",
+        "scope": "Division membership for stacking",
+        "actor": [
+          "Assigned unit"
+        ],
+        "timing": "While detached from the division",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude from that division for stacking."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-1",
+        "relation": "explicit",
+        "reason": "Distinguishes assignment from attachment."
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "A unit can have different assigned and attached parents."
+      },
+      {
+        "target": "rule-3-31",
+        "relation": "context",
+        "reason": "HQ represents attached units."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "PDF p. 45 distinguishes a Parent Unit with counters attached from a Parent Formation with counters assigned, despite interchangeable usage in print."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "different-parents",
+        "reading": "body",
+        "description": "§9.21 says assigned and attached, then identifies units with the HQ. §19.13 allows attachment to a different parent.",
+        "alternatives": [
+          "Require both statuses with the same division for inclusion.",
+          "Count the current attachment with its representing HQ even when assigned elsewhere."
+        ],
+        "proposed": null,
+        "impact": "Changes the points attributed to the receiving formation and the treatment of its borrowed units.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-9-22": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          492,
+          208,
+          674
+        ],
+        "verbatim": "[9.22] The next lowest level of unit organization in CNA is the Brigade Equivalent. Now, because of the peculiarities of the individual countries involved, not all units which are called “brigades” are brigade equivalents. The Italians used a Regimental designation as their next lowest organizational level (see any Italian infantry division). Such a Regiment is considered to be a Brigade equivalent for game purposes. Furthermore, the British had a propensity for using the terms “brigade” and “regiment” for a whole host of lesser-sized units, usually battalions. (E.g., the 7th Rifle Brigade is really a battalion-sized infantry unit while the 7th Motor Brigade is a Brigade). Players should be guided through this maze not by the unit designation on the counter or the unit’s name but rather through the printed Stacking Point value. This number, cross-referenced with Section 9.4, will reveal the organizatioinal level of the unit (for game purposes).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "level",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The Brigade Equivalent is the next organizational level below a division. National unit titles do not reliably identify it.",
+        "scope": "Brigade equivalents",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "An Italian regiment at the next level below division counts as a Brigade Equivalent.",
+        "scope": "Brigade equivalents",
+        "actor": [
+          "Italian regiment"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Occupies that organizational level."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "british",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "British brigades and regiments may be smaller units. The 7th Rifle Brigade is battalion-sized infantry and the 7th Motor Brigade is a brigade.",
+        "scope": "Brigade equivalents",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "lookup",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Use the printed Stacking Point value with §9.4 to identify game organization in preference to the name or designation.",
+        "scope": "Brigade equivalents",
+        "actor": [
+          "Players"
+        ],
+        "timing": "When determining organizational level",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-4",
+        "relation": "explicit",
+        "reason": "Cross-reference printed points against unit equivalents on p. 97."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The unusual spelling “organizatioinal” in the reading copy is visible in the scan."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-23": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          675,
+          208,
+          730
+        ],
+        "verbatim": "[9.23] The basic combat unit in the game is the infantry and tank battalion (“battalion equivalent”). As noted, some battalion-sized units (actual battalion equivalents) may be called “regiments” or some such. Check the Stacking Point value when in doubt.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "basic",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Infantry and tank battalions are the basic combat units, termed battalion equivalents. A battalion equivalent may bear another title such as regiment.",
+        "scope": "Battalion equivalents",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "check",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Check the Stacking Point value if the designation leaves the size uncertain.",
+        "scope": "Battalion equivalents",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Unit size in doubt."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-24": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          732,
+          208,
+          753
+        ],
+        "verbatim": "[9.24] Regardless of its organizational designation, every artillery unit in the game, with the",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          26,
+          394,
+          55
+        ],
+        "verbatim": "exception of certain scattered batteries, has a Stacking Point value of “1”. (The rare Artillery HQ unit may have a larger Stacking Point value).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "artillery",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "An artillery unit counts 1 Stacking Point regardless of organizational designation.",
+        "scope": "Artillery values",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Certain scattered batteries.",
+          "A rare Artillery HQ may count more."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "hq",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "An Artillery HQ may have a value above 1 Stacking Point.",
+        "scope": "Artillery values",
+        "actor": [
+          "Artillery HQ"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-26",
+        "relation": "context",
+        "reason": "A separate artillery threshold determines shell status."
+      },
+      {
+        "target": "rule-9-28",
+        "relation": "context",
+        "reason": "Shell size matters for rules keyed to size."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "artillery-shell",
+        "reading": "continuation",
+        "description": "The fixed artillery value and the general shell reduction may point to different stacking values for an artillery battalion shell.",
+        "alternatives": [
+          "Retain 1 under the artillery-specific rule except for its stated exceptions.",
+          "Apply the §9.4 battalion shell value of 0 after the size reduction."
+        ],
+        "proposed": null,
+        "impact": "Changes occupied space for depleted artillery.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-9-25": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          56,
+          394,
+          165
+        ],
+        "verbatim": "[9.25] There are a number of companies and batteries in the game with a Stacking Point value of “0”, due to the miniscule number of men and combat impact those units had. Nevertheless, unless directly attached or assigned to a parent unit, no more than five such companies or batteries may ever be stacked in any one hex, in addition to whatever else is in that hex. Exception: there is no limit to the number of such units which may be placed in a Major City hex. Note: an HQ unit that has no combat units attached to it has a Stacking Point value of “0”.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "small",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Some companies and batteries have 0 Stacking Points because of their small manpower and combat effect.",
+        "scope": "Zero-point companies and batteries",
+        "actor": [
+          "Companies",
+          "Batteries"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "At most 5 such companies and batteries combined may ever stack in one hex, in addition to other occupants.",
+        "scope": "Zero-point companies and batteries",
+        "actor": [
+          "Companies",
+          "Batteries"
+        ],
+        "timing": "Whenever stacked",
+        "preconditions": [
+          "Stacking Point value 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Directly attached or assigned to a parent unit.",
+          "Major City hex."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "city",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Any number of these zero-point units may be placed in a Major City hex.",
+        "scope": "Zero-point companies and batteries",
+        "actor": [
+          "Companies",
+          "Batteries"
+        ],
+        "timing": null,
+        "preconditions": [
+          "0 Stacking Points",
+          "Major City hex"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "hq",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "An HQ without attached combat units counts 0 Stacking Points.",
+        "scope": "Zero-point companies and batteries",
+        "actor": [
+          "HQ"
+        ],
+        "timing": null,
+        "preconditions": [
+          "No combat units attached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "PDF p. 45 distinguishes a Parent Unit with counters attached from a Parent Formation with counters assigned, despite interchangeable usage in print."
+      },
+      {
+        "target": "rule-9-12",
+        "relation": "context",
+        "reason": "HQ with no attached combat units."
+      },
+      {
+        "target": "rule-9-32",
+        "relation": "context",
+        "reason": "Compare the general timing for passage with “may ever be stacked”."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-26": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          167,
+          394,
+          341
+        ],
+        "verbatim": "[9.26] A Division is considered a “shell” (see Case 3.1) when 50% or less of the total number of brigade-equivalents that may be assigned to it are attached to it. E.g., if a division which may have a maximum of two brigades assigned currently has only one brigade attached to it (ignore any independent battalions or whatever), the division is considered a shell. A brigade is considered to be a shell if less than 2/3rds of the total number of battalions (combat units) that may be assigned to it are attached to it. Exception: a brigade to which a maximum of two battalions may be assigned is not considered a shell if two battalions are attached to it and at least one of them is not itself a shell. A battalion is considered to be a shell when less than 50% of its maximum TOE Strength Points are attached to it, unless it is an Artillery battalion (or regiment or whatever); an artillery unit must be less than 25% of TOE strength to be a shell.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "division",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A division is a shell at or below 1/2 of its maximum assignable brigade-equivalents.",
+        "scope": "Shell thresholds",
+        "actor": [
+          "Division"
+        ],
+        "timing": "When assessing current attachments",
+        "preconditions": [
+          "Qualifying attached brigade-equivalents ≤ 1/2 of assignable capacity."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Classify as a division shell."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "division-example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A division with capacity for 2 brigades and only 1 attached is a shell. Ignore independent battalions and similar units for that comparison.",
+        "scope": "Shell thresholds",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A brigade is a shell below 2/3 of its maximum assignable combat battalions.",
+        "scope": "Shell thresholds",
+        "actor": [
+          "Brigade"
+        ],
+        "timing": "When assessing current attachments",
+        "preconditions": [
+          "Qualifying battalions attached < 2/3 of assignable capacity."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Classify as a brigade shell."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Two-battalion exception below."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "two",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A brigade with capacity for 2 battalions is not a shell if both are attached and at least 1 is not a shell.",
+        "scope": "Shell thresholds",
+        "actor": [
+          "Brigade"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Maximum assignable battalions = 2.",
+          "2 battalions attached.",
+          "At least 1 is not a shell."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Treat brigade as non-shell."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "battalion",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A battalion is a shell below 1/2 of maximum TOE Strength Points.",
+        "scope": "Shell thresholds",
+        "actor": [
+          "Battalion"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Attached TOE Strength Points < 1/2 of maximum."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Classify as a battalion shell."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Artillery uses its own threshold."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Artillery of any designation must fall below 1/4 of TOE strength to be a shell.",
+        "scope": "Shell thresholds",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "TOE strength < 1/4 of maximum."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the artillery shell threshold."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-1",
+        "relation": "explicit",
+        "reason": "Shell Unit definition."
+      },
+      {
+        "target": "rule-9-27",
+        "relation": "context",
+        "reason": "Exclude shell subordinates when testing full strength."
+      },
+      {
+        "target": "rule-19-41",
+        "relation": "incoming",
+        "reason": "Immediate attachment may affect a shell’s stacking value."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-27": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          349,
+          394,
+          422
+        ],
+        "verbatim": "[9.27] If a unit attached to a parent formation is a shell, it does not count as one of the pre-requisite lower level units necessary to allow the parent unit to qualify as a full-strength unit. For example, a division to which a maximum of three brigades may be assigned has three brigades attached to it, but two of the brigades are shells. The division itself is thus considered to be a shell.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "exclude",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Exclude attached shells from the lower-level units that qualify the parent for full strength.",
+        "scope": "Shell subordinates",
+        "actor": [
+          "Parent formation"
+        ],
+        "timing": "When assessing full strength",
+        "preconditions": [
+          "Attached subordinate is a shell."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Omit that subordinate from the qualifying count."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See the two-battalion brigade exception in §9.26."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A division with 3 assignable and 3 attached brigades, 2 of them shells, is itself a shell. Only 1 brigade qualifies.",
+        "scope": "Shell subordinates",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-26",
+        "relation": "context",
+        "reason": "Thresholds and two-battalion exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-28": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          424,
+          394,
+          497
+        ],
+        "verbatim": "[9.28] A unit that is a shell is reduced one level to the next lowest-level formation for purposes of Unit Differentiation on Close Assault (see Case 15.5) and for any rule where unit size is important. Thus, a division shell would be considered a brigade equivalent, a brigade shell a battalion equivalent, and a battalion shell a company equivalent.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "reduce",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat a shell as one organizational level smaller for Close Assault Unit Differentiation and every rule where size matters.",
+        "scope": "Shell size reduction",
+        "actor": [
+          "Shell unit"
+        ],
+        "timing": "When a rule depends on size",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the next lower equivalent."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "division",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A division shell counts as a brigade equivalent.",
+        "scope": "Shell size reduction",
+        "actor": [
+          "Division shell"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use brigade size."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A brigade shell counts as a battalion equivalent.",
+        "scope": "Shell size reduction",
+        "actor": [
+          "Brigade shell"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use battalion size."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "battalion",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A battalion shell counts as a company equivalent.",
+        "scope": "Shell size reduction",
+        "actor": [
+          "Battalion shell"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use company size."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-5",
+        "relation": "explicit",
+        "reason": "Close Assault organizational size."
+      },
+      {
+        "target": "rule-9-4",
+        "relation": "context",
+        "reason": "PDF p. 97 gives actual point values, including 3 for a division shell."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-29": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          499,
+          394,
+          563
+        ],
+        "verbatim": "[9.29] First line (attached) Trucks do not count in any way towards unit organizational size or for road space stacking limits. Furthermore, Truck Convoys (unattached, see Case 9.3) that are in a hex do not count against any stacking limits, except those concerning road space, for which they do count.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attached",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "First line attached Trucks contribute neither to organizational size nor to road space stacking.",
+        "scope": "Trucks and road space",
+        "actor": [
+          "First line Trucks"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Attached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude from organizational size.",
+          "Exclude from road space limits."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "convoy",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Unattached Truck Convoys in a hex are exempt from stacking limits except road space, where they count.",
+        "scope": "Trucks and road space",
+        "actor": [
+          "Truck Convoy"
+        ],
+        "timing": "While in the hex",
+        "preconditions": [
+          "Unattached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Include in road space only."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§32.9 waives Road and Track restrictions under the abstract rules."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-3",
+        "relation": "explicit",
+        "reason": "Effects of stacking."
+      },
+      {
+        "target": "rule-9-33",
+        "relation": "incoming",
+        "reason": "Convoy treatment during passage."
+      },
+      {
+        "target": "rule-9-4",
+        "relation": "context",
+        "reason": "P. 97 row 6 and dagger limit the 1/2 per 5 Truck Points or fraction rate to Road/Track CP cost applicability."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Truck and Replacement Point numbers and types are secret. Counting space grants no disclosure."
+      },
+      {
+        "target": "rule-32-9",
+        "relation": "incoming",
+        "reason": "On p. 45 before the addenda, §32.9 waives only §9 Road and Track Stacking Point restrictions when the abstract rules apply (§32.0)."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-3": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          567,
+          394,
+          661
+        ],
+        "verbatim": "[9.3] THE EFFECTS OF STACKING Stacking restrictions limit the number of units that can be in a hex at the end of a Friendly Movement Segment, as well as at the end of an Operations Stage. Stacking restrictions also affect the ability of motorized units to move through Friendly units on a Road or Track. Stacking restrictions also apply during involuntary retreats. The stacking limits for each type of terrain are listed on the Terrain Effects Chart (8.37).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "endpoints",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Enforce the terrain stacking limit at the end of a Friendly Movement Segment and at the end of an Operations Stage.",
+        "scope": "The Effects of Stacking",
+        "actor": [
+          "Units in a hex"
+        ],
+        "timing": "End of a Friendly Movement Segment and end of an Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Limit occupancy according to §8.37."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "passage",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Stacking also affects motorized movement through Friendly units on Roads and Tracks.",
+        "scope": "The Effects of Stacking",
+        "actor": [
+          "Motorized units"
+        ],
+        "timing": "During Road or Track passage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§32.9 under the abstract rules."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "retreat",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply stacking restrictions during involuntary retreats.",
+        "scope": "The Effects of Stacking",
+        "actor": [
+          "Retreating units"
+        ],
+        "timing": "During involuntary retreat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Identifies the Terrain Effects Chart."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "PDF p. 70, Stacking Limit column and notes 1 and 7. Terrain capacity and current Road/Track usage are distinct."
+      },
+      {
+        "target": "rule-32-9",
+        "relation": "incoming",
+        "reason": "On p. 45 before the addenda, §32.9 waives only §9 Road and Track Stacking Point restrictions when the abstract rules apply (§32.0)."
+      },
+      {
+        "target": "rule-9-14",
+        "relation": "context",
+        "reason": "Uses “any Movement Segment”."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The heading is in capitals in print and title case in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-31": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          664,
+          394,
+          683
+        ],
+        "verbatim": "[9.31] Units may never cease movement in a hex in violation of stacking restrictions (8.37).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit may never cease movement in a hex in violation of stacking restrictions.",
+        "scope": "Stopping movement",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "When ceasing movement",
+        "preconditions": [
+          "The hex would exceed the applicable stacking limit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Identifies the Terrain Effects Chart."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "PDF p. 70, Stacking Limit column and notes 1 and 7. Terrain capacity and current Road/Track usage are distinct."
+      },
+      {
+        "target": "rule-9-32",
+        "relation": "context",
+        "reason": "The following case refers to the instant all units have ceased movement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "stop-time",
+        "reading": "body",
+        "description": "§9.31 prohibits stopping overstacked while §9.32 names the instant all units have stopped. §9.3 names segment and stage endpoints.",
+        "alternatives": [
+          "Check each unit as it stops even if other occupants will move later.",
+          "Test final occupancy once all movement has ceased, allowing a temporary excess."
+        ],
+        "proposed": null,
+        "impact": "Determines whether another occupant can leave later to cure an excess.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-9-32": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          685,
+          394,
+          722
+        ],
+        "verbatim": "[9.32] Units may always move through other friendly units, and stacking restrictions apply only at the instant all units have ceased movement. However, see 9.33 and 9.35.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pass",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Units may move through other friendly units.",
+        "scope": "Friendly passage",
+        "actor": [
+          "Moving units"
+        ],
+        "timing": "During passage",
+        "preconditions": null,
+        "legal_choices": [
+          "Pass through friendly occupants."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§9.33 Road/Track passage.",
+          "§9.35 involuntary retreat."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "instant",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply ordinary stacking restrictions at the instant all units have ceased movement.",
+        "scope": "Friendly passage",
+        "actor": [
+          "Units"
+        ],
+        "timing": "When all units have ceased movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§9.33",
+          "§9.35"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-33",
+        "relation": "explicit",
+        "reason": "Motorized passage exception."
+      },
+      {
+        "target": "rule-9-35",
+        "relation": "explicit",
+        "reason": "Involuntary retreat exception."
+      },
+      {
+        "target": "rule-9-31",
+        "relation": "context",
+        "reason": "Open timing issue concerning individual stops."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-33": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          216,
+          724,
+          394,
+          753
+        ],
+        "verbatim": "[9.33] A motorized unit (tank, truck, artillery, motorcycle, etc.) using a Road or Track to facilitate movement may not exceed the five point",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          401,
+          28,
+          579,
+          191
+        ],
+        "verbatim": "Road or Track Stacking Limit by moving through a Friendly unit or units on that Track or Road. If a unit using a Road or Track would create such a situation it must “move around” the non-moving units, entering that hex without the Road or Track benefit. Note: some terrain is prohibited to motorized units and such units could not move off a road to “go around” in such terrain. A unit ending its movement in a hex that it entered along a Road or Track counts against the Road/Track Stacking limit for any other motorized unit(s) using that Road/Track. For this rule, Trucks in Convoy are treated separately. See Case 9.29. Note: Off-road markers are provided with the game. They may be used to indicate units moved into a road hex without using the Road Bonus, and therefore are not “on the road” for purposes of this Case.",
+        "confidence": "high"
+      },
+      {
+        "id": "route",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          120,
+          294,
+          517,
+          321
+        ],
+        "verbatim": "Road 5⁷\nTrack 5⁷",
+        "confidence": "high"
+      },
+      {
+        "id": "current",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          122,
+          626,
+          350,
+          636
+        ],
+        "verbatim": "7. Applies only to the units/truck points in that hex at that time.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "start",
+          "continuation",
+          "route",
+          "current"
+        ],
+        "modality": "prohibition",
+        "normalized": "Motorized units using a Road or Track benefit may not exceed 5 Stacking Points by passing through Friendly units on that route. Examples include tanks, trucks, artillery and motorcycles.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "At passage through the occupied hex",
+        "preconditions": [
+          "Using the Road or Track for movement.",
+          "Friendly occupants on that Road or Track."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Compare current route occupancy including the moving unit with 5 Stacking Points."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Convoy accounting under §9.29.",
+          "§32.9 when abstract rules apply."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "instant",
+        "readings": [
+          "route",
+          "current"
+        ],
+        "modality": "definition",
+        "normalized": "Only units and Truck Points present in the hex at that time enter the route check.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Route users"
+        ],
+        "timing": "At the instant of passage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Do not accumulate previous traffic."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bypass",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "To enter when passage would exceed the route limit, move around the stationary units in that hex without the Road or Track benefit.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "Using the route would exceed 5 points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the terrain without the route benefit."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "No bypass through prohibited terrain."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "prohibited",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "A motorized unit cannot leave the road to bypass occupants in terrain prohibited to it.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "During bypass",
+        "preconditions": [
+          "Off-road terrain prohibited to that unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "on-route",
+        "readings": [
+          "continuation",
+          "current"
+        ],
+        "modality": "consequence",
+        "normalized": "A unit that stops in a hex entered along a Road or Track counts against that route for any other motorized user.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Unit ending movement"
+        ],
+        "timing": "While present after stopping",
+        "preconditions": [
+          "Entered along the Road or Track."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Include in that route’s stacking total."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "convoy",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat Trucks in Convoy separately under §9.29.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Truck Convoy"
+        ],
+        "timing": "During the Road/Track check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "An off-road marker may identify a unit that entered a road hex without the Road Bonus.",
+        "scope": "Road and Track passage",
+        "actor": [
+          "Players"
+        ],
+        "timing": "After entering a road hex",
+        "preconditions": [
+          "No Road Bonus used."
+        ],
+        "legal_choices": [
+          "Use the supplied off-road marker."
+        ],
+        "costs": null,
+        "effects": [
+          "The unit is off the road for this case."
+        ],
+        "visibility": "The marker indicates off-road status.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-29",
+        "relation": "explicit",
+        "reason": "Attached Trucks and convoy space."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "P. 70 Road and Track stacking cells and note 7. Only the label and stacking columns are transcribed here."
+      },
+      {
+        "target": "rule-9-4",
+        "relation": "context",
+        "reason": "P. 97 convoy rate and dagger."
+      },
+      {
+        "target": "rule-8-34",
+        "relation": "incoming",
+        "reason": "Describes bypass and return to the road in the next hex. Its “always” wording needs the prohibited-terrain qualification here."
+      },
+      {
+        "target": "rule-8-33",
+        "relation": "context",
+        "reason": "Connected route condition for movement benefits."
+      },
+      {
+        "target": "rule-32-9",
+        "relation": "context",
+        "reason": "Under §32.0 abstract rules the route stacking restriction is waived."
+      },
+      {
+        "target": "rule-9-34",
+        "relation": "incoming",
+        "reason": "No splitting to evade this limit."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-34": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          401,
+          193,
+          579,
+          276
+        ],
+        "verbatim": "[9.34] Players are not permitted to “break up” a unit in order to avoid exceeding the limits of 9.33; i.e., moving through an occupied Road/Track hex a sub-unit at a time and then recombining the sub-units into the original unit. (Players should note that 9.33 and 9.34 operate to prohibit certain units from crossing escarpments by tracks if either side of that escarpment is occupied by Friendly units that would block passage as per Case 9.33).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "split",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not break up a unit to evade §9.33 by passing through an occupied Road/Track hex one sub-unit at a time and recombining.",
+        "scope": "Avoidance of the route limit",
+        "actor": [
+          "Players"
+        ],
+        "timing": "During Road or Track movement",
+        "preconditions": [
+          "Splitting would circumvent the route limit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The underlying Road/Track restriction is waived under §32.9 when applicable."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "escarpment",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Some units cannot cross an escarpment by track when Friendly units would block passage under §9.33 on either side.",
+        "scope": "Avoidance of the route limit",
+        "actor": [
+          "Affected units"
+        ],
+        "timing": "During an attempted track crossing",
+        "preconditions": [
+          "Friendly occupancy blocks either side under §9.33."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No crossing by track for those units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-33",
+        "relation": "explicit",
+        "reason": "Limit and bypass restrictions."
+      },
+      {
+        "target": "rule-8-42",
+        "relation": "context",
+        "reason": "Escarpment movement conditions."
+      },
+      {
+        "target": "rule-32-9",
+        "relation": "context",
+        "reason": "Road and Track waiver under the abstract rules."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-35": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          401,
+          278,
+          579,
+          386
+        ],
+        "verbatim": "[9.35] Stacking restrictions do apply during involuntary Retreats (those retreats mandated by the Close Assault CRT). A unit or stack of units may not retreat through a hex involuntarily in violation of Stacking Restrictions. However, in involuntary retreats, a stack of units (or parent formation) may be split up and retreated into different hexes (not through the same hex, though). Any portion of a unit forced to retreat that cannot so retreat because of Stacking Restrictions is required to “Stand” and receive additional losses (see Case 15.82).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "through",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit or stack may not violate stacking restrictions even in an intermediate hex of an involuntary retreat.",
+        "scope": "Involuntary retreat",
+        "actor": [
+          "Unit",
+          "Stack"
+        ],
+        "timing": "Throughout retreat",
+        "preconditions": [
+          "Close Assault CRT mandates retreat."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Check each hex traversed."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "split",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A stack or parent formation may split and retreat into different hexes.",
+        "scope": "Involuntary retreat",
+        "actor": [
+          "Stack",
+          "Parent formation"
+        ],
+        "timing": "During involuntary retreat",
+        "preconditions": null,
+        "legal_choices": [
+          "Split and retreat separately."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Do not pass through the same hex."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "separate",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Split portions may not retreat through the same hex.",
+        "scope": "Involuntary retreat",
+        "actor": [
+          "Split portions"
+        ],
+        "timing": "During involuntary retreat",
+        "preconditions": [
+          "Stack or parent formation split for retreat."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stand",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Each portion unable to make the required retreat because of stacking must Stand and take additional losses.",
+        "scope": "Involuntary retreat",
+        "actor": [
+          "Blocked portion"
+        ],
+        "timing": "During mandatory retreat",
+        "preconditions": [
+          "Stacking prevents retreat."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stand.",
+          "Apply the additional losses referenced in §15.82."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-82",
+        "relation": "explicit",
+        "reason": "Additional 10% loss per unfulfilled hex of mandated retreat. Also check the Major City option to ignore a retreat result or its remainder."
+      },
+      {
+        "target": "rule-9-32",
+        "relation": "context",
+        "reason": "Ordinary Friendly passage has a retreat exception."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "PDF p. 45 distinguishes a Parent Unit with counters attached from a Parent Formation with counters assigned, despite interchangeable usage in print."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-9-4": {
+    "author": "s09-stacking-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          402,
+          389,
+          529,
+          418
+        ],
+        "verbatim": "[9.4] UNIT BASIC STACKING POINT VALUES (see separate sheet)",
+        "confidence": "high"
+      },
+      {
+        "id": "header",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          327,
+          20,
+          580,
+          68
+        ],
+        "verbatim": "[9.4] STACKING POINT VALUES\nUnit Equivalent\nFull\tShell\tStacking Point Value",
+        "confidence": "high"
+      },
+      {
+        "id": "row-1",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          68,
+          580,
+          82
+        ],
+        "verbatim": "Division\t-\t5",
+        "confidence": "high"
+      },
+      {
+        "id": "row-2",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          82,
+          580,
+          95
+        ],
+        "verbatim": "Super* Brigade\tDivision\t3",
+        "confidence": "high"
+      },
+      {
+        "id": "row-3",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          95,
+          580,
+          118
+        ],
+        "verbatim": "(Standard) Brigade, Battle Group\t-\t2",
+        "confidence": "high"
+      },
+      {
+        "id": "row-4",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          118,
+          580,
+          140
+        ],
+        "verbatim": "Battalion\tAny Brigade Battle-Group\t1",
+        "confidence": "high"
+      },
+      {
+        "id": "row-5",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          140,
+          580,
+          164
+        ],
+        "verbatim": "Company\tBattalion, HQ any attached units\t0",
+        "confidence": "high"
+      },
+      {
+        "id": "row-6",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          164,
+          580,
+          186
+        ],
+        "verbatim": "Truck Points in Convoy\t-\t½ for ea. 5 or fraction thereof†",
+        "confidence": "high"
+      },
+      {
+        "id": "row-7",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          326,
+          186,
+          580,
+          210
+        ],
+        "verbatim": "Replacement Points\t-\t1 for ea. 5 or fraction thereof",
+        "confidence": "high"
+      },
+      {
+        "id": "notes",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          328,
+          211,
+          590,
+          239
+        ],
+        "verbatim": "*Term coined in order to distinguish those brigades which were in effect, infantry-light divisions from ‘standard’ brigades. †Only comes into play when determining Road/Track CP movement cost applicability.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "sheet",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult the separate sheet for basic unit stacking values.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "columns",
+        "readings": [
+          "header",
+          "row-1",
+          "row-3",
+          "row-5",
+          "row-6",
+          "row-7"
+        ],
+        "modality": "definition",
+        "normalized": "Unit Equivalent spans Full and Shell. Each row gives its Stacking Point Value. A dash in Shell is distinct from a printed 0 in the value column.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "value-1",
+        "readings": [
+          "header",
+          "row-1"
+        ],
+        "modality": "definition",
+        "normalized": "Count 5 Stacking Points for a full division.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "full division"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stacking Point value = 5."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "value-2",
+        "readings": [
+          "header",
+          "row-2"
+        ],
+        "modality": "definition",
+        "normalized": "Count 3 Stacking Points for a full Super Brigade or a division shell.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "full Super Brigade or a division shell"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stacking Point value = 3."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "value-3",
+        "readings": [
+          "header",
+          "row-3"
+        ],
+        "modality": "definition",
+        "normalized": "Count 2 Stacking Points for a full standard brigade or Battle Group.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "full standard brigade or Battle Group"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stacking Point value = 2."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "value-4",
+        "readings": [
+          "header",
+          "row-4"
+        ],
+        "modality": "definition",
+        "normalized": "Count 1 Stacking Point for a full battalion.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "full battalion"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stacking Point value = 1."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "value-5",
+        "readings": [
+          "header",
+          "row-5"
+        ],
+        "modality": "definition",
+        "normalized": "Count 0 Stacking Points for a full company.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "full company"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stacking Point value = 0."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "super",
+        "readings": [
+          "row-2",
+          "notes"
+        ],
+        "modality": "definition",
+        "normalized": "Super distinguishes brigades that were effectively infantry-light divisions from standard brigades.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shell-one",
+        "readings": [
+          "header",
+          "row-4"
+        ],
+        "modality": "definition",
+        "normalized": "The 1-point Shell cell reads “Any Brigade Battle-Group” across two lines.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "Shells in row 4"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count 1 Stacking Point for the listed shell equivalent."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shell-zero",
+        "readings": [
+          "header",
+          "row-5"
+        ],
+        "modality": "definition",
+        "normalized": "The 0-point Shell cell reads “Battalion, HQ any attached units” across two lines.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "Shells in row 5"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count 0 Stacking Points for the listed shell equivalent."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "convoy",
+        "readings": [
+          "header",
+          "row-6",
+          "notes"
+        ],
+        "modality": "definition",
+        "normalized": "Count 1/2 Stacking Point for each 5 Truck Points in Convoy or fraction thereof, only to determine Road/Track CP movement cost applicability.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "Truck Points in Convoy"
+        ],
+        "timing": "When determining Road/Track CP cost applicability",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each partial group also contributes 1/2 Stacking Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "readings": [
+          "header",
+          "row-7",
+          "notes"
+        ],
+        "modality": "definition",
+        "normalized": "Count 1 Stacking Point for each 5 Replacement Points or fraction thereof. The convoy dagger does not mark this row.",
+        "scope": "Unit Basic Stacking Point Values",
+        "actor": [
+          "Replacement Points"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each partial group also contributes 1 Stacking Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-22",
+        "relation": "incoming",
+        "reason": "Organization lookup."
+      },
+      {
+        "target": "rule-9-12",
+        "relation": "context",
+        "reason": "HQ with no attached combat units counts 0."
+      },
+      {
+        "target": "rule-9-28",
+        "relation": "context",
+        "reason": "One-level shell reduction."
+      },
+      {
+        "target": "rule-9-29",
+        "relation": "context",
+        "reason": "Road space exception for convoys."
+      },
+      {
+        "target": "rule-9-33",
+        "relation": "context",
+        "reason": "Road and Track passage."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Truck and Replacement Point numbers and types remain secret."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The heading is in capitals in print and title case in the reading copy.",
+      "P. 17 uses UNIT BASIC STACKING POINT VALUES. The separate p. 97 heading omits UNIT BASIC. Tab characters delimit cells, with no inserted punctuation in wrapped Shell entries."
+    ],
+    "issues": [
+      {
+        "id": "brigade-label",
+        "reading": "row-4",
+        "description": "Row 4 has no separator between “Any Brigade” and “Battle-Group”.",
+        "alternatives": [
+          "Treat these as separate brigade and battle-group shell categories.",
+          "Read the wrapped phrase as a single brigade battle-group category."
+        ],
+        "proposed": null,
+        "impact": "Determines coverage of the 1-point shell entry.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "hq-label",
+        "reading": "row-5",
+        "description": "Row 5 prints “Battalion, HQ any attached units”. It does not supply a connector or negative before “any”.",
+        "alternatives": [
+          "Read HQ as an empty combat headquarters in light of §§9.12 and 9.25.",
+          "Read the wording literally as including an HQ with attached units."
+        ],
+        "proposed": null,
+        "impact": "Changes whether an occupied HQ can qualify for the zero value.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "convoy-basis",
+        "reading": "row-6",
+        "description": "The rate specifies each 5 Truck Points or fraction thereof. §9.33 treats Trucks in Convoy separately and §8.37 note 7 identifies the hex and instant, but these texts do not explicitly define the rounding group for multiple convoys.",
+        "alternatives": [
+          "Group the Truck Points in each convoy separately.",
+          "Group all convoy Truck Points using the route in that hex at the same time."
+        ],
+        "proposed": null,
+        "impact": "Multiple partial groups can consume different amounts of road space and affect access to route movement costs.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
