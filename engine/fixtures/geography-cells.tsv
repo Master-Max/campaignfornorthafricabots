@@ -4158,11 +4158,11 @@ C3714	clear	inferred	-	-	-	-
 C3715	clear	inferred	-	-	-	-
 C3716	clear	inferred	-	-	-	-
 C3717	clear	inferred	-	-	-	-
-C3718	clear	inferred	-	-	-	-
-C3719	clear	inferred	-	-	-	-
-C3720	clear	inferred	-	-	-	-
-C3721	clear	inferred	-	-	-	-
-C3722	clear	inferred	-	-	-	-
+C3718	clear	inferred	-	clear	-	-
+C3719	clear	inferred	-	clear	-	-
+C3720	clear	inferred	-	clear	-	-
+C3721	clear	inferred	-	clear	-	-
+C3722	clear	inferred	-	clear	-	-
 C3723	clear	inferred	-	-	-	-
 C3724	clear	inferred	-	-	-	-
 C3725	clear	inferred	-	-	-	-
@@ -4191,11 +4191,11 @@ C3814	clear	inferred	-	-	-	-
 C3815	clear	inferred	-	-	-	-
 C3816	clear	inferred	-	-	-	-
 C3817	clear	inferred	-	-	-	-
-C3818	clear	inferred	-	-	-	-
-C3819	clear	inferred	-	-	-	-
-C3820	clear	inferred	-	-	-	-
-C3821	clear	inferred	-	-	Halfaya Pass	-
-C3822	clear	inferred	-	-	-	-
+C3818	clear	inferred	-	clear	-	-
+C3819	clear	inferred	-	clear	-	-
+C3820	clear	inferred	-	clear	-	-
+C3821	clear	inferred	-	clear	Halfaya Pass	-
+C3822	clear	inferred	-	clear	-	-
 C3823	clear	inferred	-	-	-	-
 C3824	clear	inferred	-	-	-	-
 C3825	clear	inferred	-	-	-	-
@@ -4224,11 +4224,11 @@ C3914	clear	inferred	-	-	-	-
 C3915	clear	inferred	-	-	-	-
 C3916	clear	inferred	-	-	-	-
 C3917	clear	inferred	-	-	-	-
-C3918	clear	inferred	-	-	-	-
-C3919	clear	inferred	-	-	-	-
-C3920	clear	inferred	-	-	-	-
-C3921	clear	inferred	-	-	-	-
-C3922	coast	inferred	-	-	Halfaya Pass	-
+C3918	clear	inferred	-	clear	-	-
+C3919	clear	inferred	-	clear	-	-
+C3920	clear	inferred	-	clear	-	-
+C3921	clear	inferred	-	clear	-	-
+C3922	coast	inferred	-	coast	Halfaya Pass	-
 C3923	coast	inferred	-	-	-	-
 C3924	coast	inferred	-	-	-	-
 C3925	coast	inferred	-	-	-	-
@@ -4257,11 +4257,11 @@ C4014	clear	inferred	-	-	-	-
 C4015	clear	inferred	-	-	-	-
 C4016	clear	inferred	-	-	-	-
 C4017	clear	inferred	-	-	-	-
-C4018	clear	inferred	-	-	-	-
-C4019	clear	inferred	-	-	-	-
-C4020	clear	inferred	-	-	-	-
-C4021	clear	inferred	-	-	Sollum	port
-C4022	coast	inferred	-	-	-	-
+C4018	clear	inferred	-	clear	-	-
+C4019	clear	inferred	-	clear	-	-
+C4020	clear	inferred	-	clear	-	-
+C4021	clear	inferred	-	coast	Sollum	port
+C4022	coast	inferred	-	sea	-	-
 C4023	sea	inferred	-	-	-	-
 C4024	sea	inferred	-	-	-	-
 C4025	sea	inferred	-	-	-	-
@@ -4290,11 +4290,11 @@ C4114	clear	inferred	-	-	-	-
 C4115	clear	inferred	-	-	-	-
 C4116	clear	inferred	-	-	-	-
 C4117	clear	inferred	-	-	-	-
-C4118	clear	inferred	-	-	-	-
-C4119	clear	inferred	-	-	-	-
-C4120	clear	inferred	-	-	-	-
-C4121	clear	inferred	-	-	-	-
-C4122	coast	inferred	-	-	-	-
+C4118	clear	inferred	-	clear	-	-
+C4119	clear	inferred	-	clear	-	-
+C4120	clear	inferred	-	clear	-	-
+C4121	clear	inferred	-	clear	-	-
+C4122	coast	inferred	-	coast	-	-
 C4123	sea	inferred	-	-	-	-
 C4126	sea	inferred	-	-	-	-
 C4127	sea	inferred	-	-	-	-

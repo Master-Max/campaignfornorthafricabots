@@ -3,7 +3,7 @@
 //! Use the extracted map (data/semantic/hexes.jsonl, sheet C, p. 190).
 use cna_engine::{
     board::{CampaignBoard, Direction, Grid},
-    geography::{Features, Fill, Geography, Status},
+    geography::{EntryCost, Features, Fill, Geography, Status},
     roster::Roster,
     route::Board,
     Side::{Axis, Commonwealth},
@@ -55,7 +55,7 @@ fn deployed_records_resolve_to_six_physical_centers_without_losing_shared_stacks
 }
 
 #[test]
-fn opening_counters_link_to_specific_neighbors_without_implying_a_priced_route() {
+fn opening_counters_link_to_neighbors_with_only_evidenced_base_costs() {
     use Direction::{E, NE, NW, SE, SW, W};
     let opening = Roster::opening().unwrap();
     let atlas = CampaignBoard::atlas();
@@ -86,7 +86,23 @@ fn opening_counters_link_to_specific_neighbors_without_implying_a_priced_route()
         assert_eq!(linked, Some(neighbor), "{id} at {origin}");
         assert_eq!(atlas.adjacent(neighbor, origin), Ok(true));
         assert_eq!(patch.edge_cost(origin, neighbor), None);
-        assert_eq!(geography.motorized_cost(origin, neighbor), Ok(None));
+        let price = match (origin, neighbor) {
+            ("C3918", "C3919") => Some(EntryCost {
+                half_cp: 4,
+                half_bp: 8,
+            }),
+            ("C4120", "C4020") => Some(EntryCost {
+                half_cp: 1,
+                half_bp: 1,
+            }),
+            ("C3721", "C3821") => Some(EntryCost {
+                half_cp: 2,
+                half_bp: 4,
+            }),
+            _ => None,
+        };
+        assert_eq!(geography.motorized_cost(origin, neighbor), Ok(price));
+        assert_eq!(geography.motorized_cost(neighbor, origin), Ok(price));
     }
     // The 3 RHA position touches only one of the two Halfaya centers.
     assert_eq!(atlas.adjacent("C3721", "C3922"), Ok(false));
@@ -108,15 +124,17 @@ fn halfaya_deployment_is_precise_even_though_the_pass_is_one_named_place() {
     for unit in deployed {
         assert_eq!(map.hex(unit.hex.unwrap()).unwrap().cell.id, east.cell.id);
     }
-    // §60.41 places these units despite the inferred fill. The slope and
-    // track candidates (landforms.jsonl:484, routes.jsonl:1296) do not
-    // establish a price or an unmarked side.
-    assert_eq!(east.fill, Fill::Inferred("coast"));
-    let Features::Provisional(marks) = map.side(east.cell.id, west.cell.id).unwrap() else {
-        panic!("expected provisional Halfaya side evidence")
+    // Neither the observed shoreline nor §60.41 placement establishes a pass price.
+    assert_eq!(east.fill, Fill::Observed("coast"));
+    let Features::Assessed(reading) = map.side(east.cell.id, west.cell.id).unwrap() else {
+        panic!("expected paired Halfaya side evidence")
     };
+    assert_eq!(reading.high_side, Some(west.cell.id));
+    assert!(reading.uncertain);
     for kind in ["slope", "track"] {
-        assert!(marks
+        assert!(reading.marks.contains(&kind));
+        assert!(reading
+            .prior
             .iter()
             .any(|mark| mark.kind == kind && mark.status == Status::Candidate));
     }

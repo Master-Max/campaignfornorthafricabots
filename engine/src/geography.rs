@@ -1,12 +1,10 @@
 //! Static map evidence. Rebuild with `python -m campaign.geography`.
 //!
-//! Geometry and aliases follow board.rs (§4.1 vs chart 37.42). Only the paired
-//! readings in data/map/route-readings establish Clear interiors and unmarked
-//! crossings. See fixtures/route-patch.md. A mark is never proof of a complete
-//! inventory, a working railway, or a passable road. No scenario overlays here.
+//! Geometry and aliases follow board.rs (§4.1 vs chart 37.42). Paired readings
+//! on sheets B and C establish bounded September base costs. See fixtures/geography.md.
+//! No occupancy, eligibility, construction or weather overlays here.
 
 use crate::board::{CampaignBoard, Cell, LookupError};
-use crate::route::Board;
 use std::collections::BTreeMap;
 use std::sync::OnceLock;
 
@@ -32,7 +30,7 @@ pub enum Status {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Mark {
-    /// Exact source kind. No slope or escarpment has an established high side.
+    /// Original feature inventory, independent of later paired readings.
     pub kind: &'static str,
     pub status: Status,
     /// JSONL path and one-based line, including original scan addresses.
@@ -43,6 +41,7 @@ pub struct Mark {
 pub enum Features<'a> {
     Unknown,
     Provisional(&'a [Mark]),
+    Assessed(&'a Assessment),
     CheckedAbsent,
 }
 
@@ -58,12 +57,12 @@ pub struct Hex {
 
 impl Hex {
     pub fn points(&self) -> Features<'_> {
-        if self.fill == Fill::CheckedClear {
-            Features::CheckedAbsent
-        } else if self.points.is_empty() {
-            Features::Unknown
-        } else {
+        if !self.points.is_empty() {
             Features::Provisional(&self.points)
+        } else if self.fill == Fill::CheckedClear {
+            Features::CheckedAbsent
+        } else {
+            Features::Unknown
         }
     }
 }
@@ -98,9 +97,28 @@ fn pair(a: &'static str, b: &'static str) -> Pair {
     (a.min(b), a.max(b))
 }
 
+/// Marked side in data/map/halfaya-readings/assessment.json, keyed by sorted IDs.
+#[derive(Debug, PartialEq, Eq)]
+pub struct Assessment {
+    pub marks: Vec<&'static str>,
+    /// Fixed endpoint, independent of travel direction (§8.35).
+    pub high_side: Option<&'static str>,
+    pub uncertain: bool,
+    /// Earlier observations and candidates, including superseded interpretations.
+    pub prior: Vec<Mark>,
+    cost: Option<EntryCost>,
+}
+
+// §8.37 r01, r11. Village/Bir uses the underlying terrain.
+const CLEAR: EntryCost = EntryCost {
+    half_cp: 4,
+    half_bp: 8,
+};
+
 enum Side {
     CheckedAbsent,
     Marks(Vec<Mark>),
+    Assessed(Assessment),
 }
 
 pub struct Geography {
@@ -138,26 +156,18 @@ impl Geography {
             None => Features::Unknown,
             Some(Side::CheckedAbsent) => Features::CheckedAbsent,
             Some(Side::Marks(marks)) => Features::Provisional(marks),
+            Some(Side::Assessed(reading)) => Features::Assessed(reading),
         })
     }
 
     /// §8.37 base motorized entry and breakdown only. None means unsupported,
     /// never free or impassable. Eligibility, weather and occupancy are separate.
     pub fn motorized_cost(&self, from: &str, to: &str) -> Result<Option<EntryCost>, Error> {
-        if self.side(from, to)? != Features::CheckedAbsent {
-            return Ok(None);
-        }
-        let a = self.hex(from)?;
-        let b = self.hex(to)?;
-        if a.fill != Fill::CheckedClear || b.fill != Fill::CheckedClear {
-            return Ok(None);
-        }
-        Ok(Board::route_patch()
-            .crossing(a.cell.id, b.cell.id)
-            .map(|cost| EntryCost {
-                half_cp: cost.half_cp,
-                half_bp: cost.half_bp,
-            }))
+        Ok(match self.side(from, to)? {
+            Features::CheckedAbsent => Some(CLEAR),
+            Features::Assessed(reading) => reading.cost,
+            Features::Unknown | Features::Provisional(_) => None,
+        })
     }
 
     // Generated build inputs only. Fail on stale geometry or contradictory evidence.
@@ -174,9 +184,8 @@ impl Geography {
             let cell = board.resolve(id).unwrap();
             assert_eq!(cell.id, id);
             let fill = match (checked, west, method) {
-                ("clear", "-", _) if terrain == "clear" && Board::route_patch().contains(id) => {
-                    Fill::CheckedClear
-                }
+                ("clear", "-", _) if terrain == "clear" => Fill::CheckedClear,
+                ("coast" | "sea", "-", _) => Fill::Observed(checked),
                 ("-", "-", "inferred") => Fill::Inferred(terrain),
                 ("-", "-", "visual") => Fill::Observed(terrain),
                 ("-", other, _) if other != "-" && cell.alias.is_some() && other != terrain => {
@@ -226,7 +235,9 @@ impl Geography {
             };
             if b == "-" {
                 let hex = hexes.get_mut(a).unwrap();
-                assert_ne!(hex.fill, Fill::CheckedClear);
+                if hex.fill == Fill::CheckedClear {
+                    assert_eq!(kind, "village_bir");
+                }
                 hex.points.push(mark);
             } else {
                 match sides
@@ -234,9 +245,56 @@ impl Geography {
                     .or_insert_with(|| Side::Marks(Vec::new()))
                 {
                     Side::Marks(marks) => marks.push(mark),
-                    Side::CheckedAbsent => panic!("conflicting crossing at {source}"),
+                    Side::CheckedAbsent | Side::Assessed(_) => {
+                        panic!("conflicting crossing at {source}")
+                    }
                 }
             }
+        }
+        for row in include_str!("../fixtures/geography-halfaya.tsv")
+            .lines()
+            .skip(1)
+        {
+            let [a, b, marks, high, uncertainty, route] = fields(row);
+            assert!(a < b && board.adjacent(a, b).unwrap());
+            let prior = match sides.remove(&(a, b)) {
+                Some(Side::Marks(items)) => items,
+                None => Vec::new(),
+                _ => panic!("duplicate assessment {a}/{b}"),
+            };
+            let high_side = (high != "-").then_some(high);
+            assert!(high_side.is_none() || high == a || high == b);
+            assert!(matches!(uncertainty, "yes" | "no"));
+            let uncertain = uncertainty == "yes";
+            let cost = match (route, marks) {
+                ("unsupported", _) => None,
+                // §8.33, §8.37 note 6.
+                ("road", "road") => Some(EntryCost {
+                    half_cp: 1,
+                    half_bp: 1,
+                }),
+                // §8.37 note 8, sep1979-021. §8.47 ignores unbuilt rail.
+                ("track", "track" | "track,unfinished_railroad") => Some(EntryCost {
+                    half_cp: CLEAR.half_cp / 2,
+                    half_bp: CLEAR.half_bp / 2,
+                }),
+                _ => panic!("unsupported route {a}/{b}"),
+            };
+            if cost.is_some() {
+                assert!(!uncertain && high_side.is_none());
+                assert_eq!(hexes[a].fill, Fill::CheckedClear);
+                assert_eq!(hexes[b].fill, Fill::CheckedClear);
+            }
+            sides.insert(
+                (a, b),
+                Side::Assessed(Assessment {
+                    marks: marks.split(',').collect(),
+                    high_side,
+                    uncertain,
+                    prior,
+                    cost,
+                }),
+            );
         }
         for row in include_str!("../fixtures/geography-boxes.tsv")
             .lines()
@@ -271,7 +329,7 @@ mod tests {
     #[test]
     fn every_alias_and_shared_side_round_trips_with_the_same_evidence() {
         let map = Geography::atlas();
-        let (mut aliases, mut fills, mut sides) = (0, [0; 4], [0; 5]);
+        let (mut aliases, mut fills, mut sides) = (0, [0; 4], [0; 6]);
         for (&id, hex) in &map.hexes {
             if let Some((west, _)) = hex.cell.alias {
                 aliases += 1;
@@ -292,7 +350,10 @@ mod tests {
                     assert_eq!(map.side(west, to), Ok(reading));
                 }
                 let cost = map.motorized_cost(id, to).unwrap();
-                assert_eq!(cost.is_some(), reading == Features::CheckedAbsent);
+                assert_eq!(cost, map.motorized_cost(to, id).unwrap());
+                if !matches!(reading, Features::Assessed(_)) {
+                    assert_eq!(cost.is_some(), reading == Features::CheckedAbsent);
+                }
                 if id < to {
                     sides[match reading {
                         Features::Unknown => 0,
@@ -308,13 +369,108 @@ mod tests {
                             3
                         }
                         Features::Provisional(_) => 4,
+                        Features::Assessed(_) => 5,
                     }] += 1;
                 }
             }
         }
         assert_eq!(aliases, 91);
-        assert_eq!(fills, [6977, 79, 2, 21]);
-        assert_eq!(sides, [16488, 44, 4094, 86, 28]);
+        assert_eq!(fills, [6952, 83, 2, 42]);
+        assert_eq!(sides, [16460, 65, 4079, 77, 24, 35]);
+    }
+
+    #[test]
+    fn paired_opening_crossings_keep_uncertainties_and_price_both_directions() {
+        let map = Geography::atlas();
+        let patch: Vec<_> = (37..=41)
+            .flat_map(|r| (18..=22).map(move |c| format!("C{r}{c}")))
+            .collect();
+        let mut counts = [0; 4];
+        let (mut bars, mut elevations) = (0, 0);
+        for a in &patch {
+            for b in patch
+                .iter()
+                .filter(|b| a < *b && CampaignBoard::atlas().adjacent(a, b).unwrap())
+            {
+                let expected = match map.side(a, b).unwrap() {
+                    Features::CheckedAbsent => {
+                        counts[0] += 1;
+                        Some(CLEAR)
+                    }
+                    Features::Assessed(side) => {
+                        bars += usize::from(side.marks.contains(&"blue_bars"));
+                        elevations += usize::from(side.high_side.is_some());
+                        if side.uncertain || side.high_side.is_some() {
+                            counts[3] += 1;
+                            None
+                        } else {
+                            match side.marks.as_slice() {
+                                ["road"] => {
+                                    counts[1] += 1;
+                                    Some(EntryCost {
+                                        half_cp: 1,
+                                        half_bp: 1,
+                                    })
+                                }
+                                ["track"] | ["track", "unfinished_railroad"] => {
+                                    counts[2] += 1;
+                                    Some(EntryCost {
+                                        half_cp: 2,
+                                        half_bp: 4,
+                                    })
+                                }
+                                _ => panic!("unexpected certain crossing {a}/{b}"),
+                            }
+                        }
+                    }
+                    _ => panic!("missing assessment {a}/{b}"),
+                };
+                assert_eq!(map.motorized_cost(a, b), Ok(expected), "{a}/{b}");
+                assert_eq!(map.motorized_cost(b, a), Ok(expected), "{b}/{a}");
+            }
+        }
+        assert_eq!(counts, [21, 1, 5, 29]);
+        assert_eq!((bars, elevations), (11, 8));
+        for b in ["C4019", "C4020"] {
+            let Features::Assessed(side) = map.side("C3920", b).unwrap() else {
+                panic!()
+            };
+            assert_eq!(side.marks, ["possible_track"]);
+            assert!(side.uncertain);
+        }
+        let Features::Assessed(side) = map.side("C4121", "C4020").unwrap() else {
+            panic!()
+        };
+        assert_eq!(side.high_side, Some("C4020"));
+        assert_eq!(side.marks, ["escarpment", "track"]);
+        let Features::Assessed(road) = map.side("C4120", "C4020").unwrap() else {
+            panic!()
+        };
+        assert_eq!(road.prior[0].kind, "unfinished_road");
+        assert_eq!(map.hex("C4021").unwrap().fill, Fill::Observed("coast"));
+        assert_eq!(map.hex("C4022").unwrap().fill, Fill::Observed("sea"));
+        assert!(matches!(
+            map.hex("C3721").unwrap().points(),
+            Features::Provisional(_)
+        ));
+        assert_eq!(map.motorized_cost("C3721", "C3620"), Ok(None));
+    }
+
+    #[test]
+    fn opening_route_changes_price_then_stops_at_blue_bars() {
+        let map = Geography::atlas();
+        let mut total = (0, 0);
+        for pair in ["C3918", "C3919", "C3920"].windows(2) {
+            let step = map.motorized_cost(pair[0], pair[1]).unwrap().unwrap();
+            total.0 += step.half_cp;
+            total.1 += step.half_bp;
+        }
+        assert_eq!(total, (6, 12));
+        let Features::Assessed(side) = map.side("C3920", "C3921").unwrap() else {
+            panic!()
+        };
+        assert_eq!(side.marks, ["blue_bars", "border"]);
+        assert_eq!(map.motorized_cost("C3920", "C3921"), Ok(None));
     }
 
     #[test]

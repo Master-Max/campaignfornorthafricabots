@@ -1,6 +1,7 @@
 """Rebuild headless evidence with python -m campaign.geography (no scans or graphics)."""
 
 import csv
+import hashlib
 import json
 from pathlib import Path
 
@@ -61,6 +62,94 @@ def checked_patch(cells, readings, digest):
     return patch, sides
 
 
+HALFAYA = "data/map/halfaya-readings/assessment.json"
+
+
+def compare_halfaya(cells, packets, digest):
+    """Compare by geometry, not row order, legibility or inferred atlas color."""
+    slots = {f"C{r}{c}" for r in range(37, 42) for c in range(18, 23)}
+    edges = {(a, b) for a in slots for b in cells[a]["neighbors"].values()
+             if b in slots and a < b}
+    indexed = []
+    for reader, packet in zip("ab", packets, strict=True):
+        by_cell = {x["slot"]: x for x in packet["cells"]}
+        by_edge = {tuple(sorted((x["a"], x["b"]))): x for x in packet["sides"]}
+        if ((packet["reader"], packet["page"], packet["source_sha256"]) != (reader, 190, digest)
+                or len(packet["cells"]) != 25 or len(packet["sides"]) != 56
+                or by_cell.keys() != slots or by_edge.keys() != edges):
+            raise ValueError("wrong or incomplete Halfaya packet")
+        indexed.append((by_cell, by_edge))
+    (ca, sa), (cb, sb) = indexed
+    interiors, crossings = {}, {}
+    for k in sorted(slots):
+        a, b = ca[k], cb[k]
+        fill = a["terrain"].lower()
+        # A inventories points. B also inventories transport ink inside the cell.
+        points = sorted(a["features"])
+        ink = sorted(set(b["features"]) - set(points))
+        if (fill != b["terrain"].lower() or fill not in {"clear", "coast", "sea"}
+                or not set(points) <= {"port", "village_bir"}
+                or not set(ink) <= LAYERS["routes"] or not set(points) <= set(b["features"])
+                or any(x["printed"] != k[1:] and not x["uncertainties"] for x in (a, b))):
+            raise ValueError(f"recheck Halfaya interior {k}")
+        interiors[k] = dict(fill=fill, points=points, transport=ink,
+                            printed=[a["printed"], b["printed"]])
+    for edge in sorted(edges):
+        a, b = sa[edge], sb[edge]
+        high = a.get("high_side")
+        common = set(a["features"]) & set(b["features"])
+        marks = set(a["features"]) | set(b["features"])
+        if (high != b.get("high_side") or
+                (marks & {"slope", "escarpment"} and
+                 (high not in edge or {high, b.get("ink_face")} != set(edge)))):
+            raise ValueError(f"recheck elevation {edge}")
+        uncertain = bool(a["uncertainties"] or b["uncertainties"] or common != marks)
+        if uncertain and not marks:
+            # Both describe the same vertex ambiguity, neither asserts absence.
+            marks.add("possible_track")
+        route = "unsupported"
+        if not uncertain and all(interiors[k]["fill"] == "clear" for k in edge):
+            if not marks:
+                route = "unmarked"
+            elif marks in ({"track"}, {"track", "unfinished_railroad"}, {"road"}):
+                route = "road" if "road" in marks else "track"
+                if not all(route in interiors[k]["transport"] for k in edge):
+                    raise ValueError(f"disconnected route {edge}")
+        crossings["/".join(edge)] = dict(marks=sorted(marks), high_side=high,
+                                          uncertain=uncertain, route=route)
+    return interiors, crossings
+
+
+def halfaya(root, cells, digest):
+    assessment = read(root / HALFAYA)
+    packets = []
+    for reader in "ab":
+        raw = (root / HALFAYA).with_name(f"{reader}.json").read_bytes()
+        if hashlib.sha256(raw).hexdigest() != assessment["inputs"][reader]["sha256"]:
+            raise ValueError("changed frozen Halfaya input")
+        packets.append(json.loads(raw))
+    interiors, crossings = compare_halfaya(cells, packets, digest)
+    if interiors != assessment["cells"] or crossings != assessment["sides"]:
+        raise ValueError("stale Halfaya assessment")
+    return interiors, crossings
+
+
+def check_transport(chart, addenda):
+    rows = chart["rows"]
+    for key, label, cp, bp in [("r13", "Road", "1/2[6]", "1/2[6]"),
+                               ("r14", "Track", "1[8]", "-[8]")]:
+        if [rows[key][k]["literal"] for k in ("label", "motorized", "breakdown")] != [label, cp, bp]:
+            raise ValueError(f"recheck chart 8.37 {label}")
+    half = "Halves all terrain feature entry costs and all hex/hexside Breakdown Point values"
+    if (rows["r11"]["nonmotorized"]["literal"] != "Same as terrain in hex for all purposes"
+            or any(rows["r11"][k].get("from") != "r11.nonmotorized" for k in ("motorized", "breakdown"))
+            or not chart["notes"]["8"]["text"].startswith(half)
+            or not any(x["id"] == "sep1979-021" and x["locator"] == "8.37"
+                       and "half terrain cost instead of 1 CP" in x["print_summary"]
+                       for x in addenda["entries"])):
+        raise ValueError("recheck §8.37 village or amended track costs")
+
+
 def feature(row, layer, ref, cells, addresses):
     """Validate both canonical endpoints and the printed identifiers, including aliases."""
     a, b = row["hex"], row["to"]
@@ -104,6 +193,8 @@ def render(root=ROOT):
                    for k, v in expected.items())):
         raise ValueError("recheck Clear costs against chart 8.37")
 
+    check_transport(chart, read(data / "external/sep1979-crosswalk.json"))
+    interiors, crossings = halfaya(root, cells, digest)
     terrain = [("id", "fill", "method", "western_conflict", "checked", "place", "place_flags")]
     for k, h in sorted(cells.items()):
         conflict = h["terrain_disagreement"]
@@ -111,11 +202,12 @@ def render(root=ROOT):
         if (h["terrain"] not in FILLS or h["terrain_method"] not in {"visual", "inferred"}
                 or (conflict and (west not in FILLS or conflict[k] != h["terrain"]))):
             raise ValueError(f"invalid fill at {k}")
+        checked = interiors[k]["fill"] if k in interiors else "clear" if k in patch else "-"
         terrain.append((k, h["terrain"], h["terrain_method"], west,
-                        "clear" if k in patch else "-", h["name"] or "-", ",".join(h["features"]) or "-"))
+                        checked, h["name"] or "-", ",".join(h["features"]) or "-"))
 
     marks = []
-    seen = set()
+    seen = {}
     # Explicit allowlist excludes the relief ink search and quarantined luna-nile batch.
     counts = read(data / "features/coverage.json")["input_records"]
     for layer in LAYERS:
@@ -125,14 +217,31 @@ def render(root=ROOT):
             raise ValueError(f"feature inventory mismatch for {path}")
         for n, raw in enumerate(lines, 1):
             item = feature(json.loads(raw), layer, f"{path}:{n}", cells, addresses)
-            a, b, kind, _, ref = item
-            key = (*sorted((a, b)), kind)
-            if key in seen or (a in patch and (b == "-" or b in patch)):
+            a, b, kind, status, ref = item
+            prior = seen.setdefault(tuple(sorted((a, b))), {})
+            if kind in prior or (a in patch and (b == "-" or b in patch)):
                 raise ValueError(f"duplicate or conflicting reading at {ref}")
-            seen.add(key)
+            prior[kind] = status
             marks.append(item)
     sources = ",".join(f"data/map/route-readings/{r}.json" for r in "ab")
     marks.extend((a, b, "unmarked", "checked", sources) for a, b in sides)
+    for k, interior in interiors.items():
+        if set(seen.get(("-", k), {})) != set(interior["points"]):
+            raise ValueError(f"recheck point inventory {k}")
+    paired = [("hex", "to", "marks", "high_side", "uncertain", "route")]
+    for key, reading in crossings.items():
+        a, b = key.split("/")
+        previous = seen.get((a, b), {}).copy()
+        # The p190 double solid line supersedes the automated unfinished-road guess.
+        if reading["route"] == "road" and previous.get("unfinished_road") == "candidate":
+            del previous["unfinished_road"]
+        if reading["route"] != "unsupported" and previous.keys() - set(reading["marks"]):
+            raise ValueError(f"conflicting Halfaya evidence {key}")
+        if reading["route"] == "unmarked":
+            marks.append((a, b, "unmarked", "checked", HALFAYA))
+        else:
+            paired.append((a, b, ",".join(reading["marks"]), reading["high_side"] or "-",
+                           "yes" if reading["uncertain"] else "no", reading["route"]))
     boxes = [("name", "kind", "page")]
     with (data / "features/point-boxes.csv").open(encoding="utf8", newline="") as stream:
         for row in csv.DictReader(stream):
@@ -146,6 +255,7 @@ def render(root=ROOT):
     return {
         "geography-cells.tsv": tsv(terrain),
         "geography-marks.tsv": tsv([("hex", "to", "kind", "status", "source"), *sorted(marks)]),
+        "geography-halfaya.tsv": tsv(paired),
         "geography-boxes.tsv": tsv(boxes),
     }
 

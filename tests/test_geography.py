@@ -4,7 +4,8 @@ from collections import Counter
 import json
 import unittest
 
-from campaign.geography import ROOT, checked_patch, feature, read, render
+from campaign.geography import (ROOT, check_transport, checked_patch, compare_halfaya,
+                                feature, read, render)
 
 
 class GeographyTests(unittest.TestCase):
@@ -30,13 +31,65 @@ class GeographyTests(unittest.TestCase):
                 self.assertIn(b, self.cells[a]["neighbors"].values())
             else:
                 sources[source.split(":")[0]] += 1
-        self.assertEqual(statuses, dict(observed=301, candidate=4339, disputed=1, checked=44))
+        self.assertEqual(statuses, dict(observed=301, candidate=4339, disputed=1, checked=65))
         expected = read(ROOT / "data/features/coverage.json")["input_records"]
         self.assertEqual(expected.pop("data/features/observations/luna-nile.jsonl"), 37)
         self.assertEqual(sources, expected)
         self.assertEqual(len(self.addresses), 7170)
         self.assertEqual(len(result["geography-boxes.tsv"].splitlines()), 20)
         self.assertEqual(len(result["geography-cells.tsv"].splitlines()), 7080)
+
+    def test_halfaya_matches_both_frozen_packets_and_all_internal_sides(self):
+        expected = read(self.maps / "halfaya-readings/assessment.json")
+        packets = [read(self.maps / f"halfaya-readings/{r}.json") for r in "ab"]
+        packets[1]["sides"].reverse()
+        interiors, crossings = compare_halfaya(self.cells, packets, self.digest)
+        self.assertEqual(interiors, expected["cells"])
+        self.assertEqual(crossings, expected["sides"])
+        self.assertEqual(Counter(x["fill"] for x in interiors.values()),
+                         dict(clear=21, coast=3, sea=1))
+        self.assertEqual(Counter(x["route"] for x in crossings.values()),
+                         dict(unmarked=21, track=5, road=1, unsupported=29))
+        self.assertEqual(interiors["C4020"]["printed"], ["?020", None])
+        self.assertEqual(interiors["C3721"]["points"], ["village_bir"])
+        self.assertEqual(crossings["C3821/C3922"]["high_side"], "C3821")
+        self.assertEqual(crossings["C4020/C4021"]["marks"],
+                         ["blue_bars", "border", "road", "slope"])
+        for key in ("C3920/C4019", "C3920/C4020", "C3822/C3922", "C3722/C3821",
+                    "C3821/C3921", "C4019/C4020", "C3922/C4021", "C4020/C4121"):
+            self.assertTrue(crossings[key]["uncertain"])
+            self.assertEqual(crossings[key]["route"], "unsupported")
+
+    def test_halfaya_rejects_missing_conflicting_or_disconnected_evidence(self):
+        def packets():
+            return [read(self.maps / f"halfaya-readings/{r}.json") for r in "ab"]
+
+        for mutate in (
+            lambda p: p["sides"].pop(),
+            lambda p: p["cells"].append(p["cells"][0]),
+            lambda p: p["cells"][0].update(terrain="coast"),
+            lambda p: p["cells"][0].update(features=[]),
+            lambda p: next(x for x in p["sides"] if x.get("high_side")).update(ink_face=None),
+            lambda p: p.update(page=189),
+        ):
+            pair = packets()
+            mutate(pair[1])
+            with self.assertRaises(ValueError):
+                compare_halfaya(self.cells, pair, self.digest)
+        pair = packets()
+        side = next(x for x in pair[1]["sides"] if x["features"] == ["track"])
+        side["uncertainties"] = ["unclear"]
+        key = "/".join(sorted(side[k] for k in ("a", "b")))
+        self.assertEqual(compare_halfaya(self.cells, pair, self.digest)[1][key]["route"], "unsupported")
+
+    def test_halfaya_requires_the_chart_and_track_amendment(self):
+        chart = read(ROOT / "data/terrain-review/chart.json")
+        addenda = read(ROOT / "data/external/sep1979-crosswalk.json")
+        with self.assertRaises(ValueError):
+            check_transport(chart, {"entries": []})
+        chart["rows"]["r13"]["breakdown"]["literal"] = "1/4[6]"
+        with self.assertRaises(ValueError):
+            check_transport(chart, addenda)
 
     def test_missing_uncertain_and_duplicate_patch_evidence_fail_closed(self):
         def packets():
