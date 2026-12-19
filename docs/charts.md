@@ -6,7 +6,7 @@ The [machine-readable index](../data/charts/index.json) covers 89 pages. Its tit
 
 ## Accuracy and regeneration
 
-- Pages 91–95 depict the nine counter sections. Their small symbols rarely produce intelligible OCR. Use the [indexed color faces and manual labels](counters.md) for piece identification. The original monochrome guide is included as independent evidence.
+- Pages 91–95 depict the nine counter sections. Their small symbols rarely produce intelligible OCR. Use the [indexed color faces and manual labels](../visualization/counters.md) for piece identification. The original monochrome guide is included as independent evidence.
 - Pages 96–179 have a separate OCR pass. It rotates page 99 counterclockwise and pages 102, 104, 107, 108 and 136 clockwise. It filters halftone dots, separates selected panels, then uses Tesseract word coordinates to preserve approximate spacing. A form feed separates panels. In particular, the three tables on page 102 are independent blocks.
 - Some notes and schedules still interleave columns. Small punctuation, ditto marks and minus signs are especially vulnerable to filtering. Unit symbols in organization charts cannot be recovered reliably as text. The [initial OCR](../data/ocr/) remains available for comparison. No cells are certified for automatic rule execution.
 - Edit [catalog.txt](../data/charts/catalog.txt) and run `.venv/bin/python -m campaign.charts` to refresh this index. Add `--ocr` to repeat the image pass with Tesseract 5 and English training data. Run `.venv/bin/python -m unittest tests.test_charts` to check the index, rotations and representative table separation.

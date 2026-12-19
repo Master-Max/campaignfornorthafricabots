@@ -1,8 +1,19 @@
 # Task router
 
-Check the **current gate** at the top of the [work queue](backlog.md). Pick one task ID and one row below. [Setup and rebuild instructions](../README.md) are separate from the domain guides. For headless work, start with [engine boundaries](engine.md) and [evidence](evidence.md). Reserve the [architecture plan](architecture.md) for decisions about proposed components and dependencies.
+Check the **current gate** at the top of the [work queue](backlog.md). Pick one task ID and one row below. See [checkout](../README.md#verify-a-checkout), [rebuild order](../ingestion/README.md#rebuild-the-archive) or [source lineage](../ingestion/sources.md) as needed. For headless work, start with [engine boundaries](../engine/engine.md) and [evidence](evidence.md). Reserve the [architecture plan](../engine/architecture.md) for decisions about proposed components and dependencies.
 
-For new review batches, follow the [assignment guide](review-assignments.md). For S02, start with the [first bounded scan inventory](rule-review-01.md). The [sequence index](sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
+For new review batches, follow the [assignment guide](review-assignments.md). For S02, start with the [first bounded scan inventory](rule-review-01.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
+
+## Choose a review packet
+
+| Task | Read first | Compare after independent capture |
+|---|---|---|
+| S02 rule coverage | [Page and span inventory](rule-inventory.md) | [Foundations review](foundations-review.md), [critic](critic.md), [evidence counts](evidence-index.md) |
+| S03, S06 or S07 | [Charts](charts.md), [pieces](../visualization/counters.md) or [forms](../visualization/logs.md) | [Source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
+| S04–S05 map | [Blind packet protocol](../visualization/map-benchmark.md) | [p02 recheck](map-recheck.md), [external differences](living-map.md) and [coverage](../visualization/map-review.md) |
+| Later corrections | [Registry](../ingestion/external-sources.md) | [September leads](../ingestion/september-1979.md) and each local target |
+
+These are coordinator references. Give blind readers only the relevant source packet.
 
 ## Read one item
 
@@ -10,15 +21,15 @@ Run `.venv/bin/python -m campaign.lookup DOMAIN QUERY` from the repository root.
 
 | Task | Domain and query | Read next |
 |---|---|---|
-| Find the rule about water for pasta | `rule 52.6` or `rule pasta` | [Rule guide](rules.md) and the returned text line |
+| Find the rule about water for pasta | `rule 52.6` or `rule pasta` | [Rule guide](../game/rules.md) and the returned text line |
 | Check a clarification | `rule 12.0` | Body and addendum are separate hits. Use `rule addendum-12-0` for just the latter. |
 | Inventory a section | `section 12` | Heading, amendments, primary and secondary cases. Use `--offset` to continue. |
 | Find a particular table | `chart 21.38` or `chart breakdown` | [Chart directory](charts.md). Preserve case in suffixes such as `4.44B`. |
 | Identify a source page | `page 102` | The corresponding OCR file and PDF page, including rotation if relevant |
 | Identify a physical counter | `counter s01-r01-c01` or `counter "16 Pist"` | [Counter records](../data/semantic/counters.jsonl), guide page and addenda on pp. 45–46 |
-| Resolve a sheet join or place | `hex A0134`, `hex C4807` or `hex Tobruk` | [Hex records](../data/semantic/hexes.jsonl) and [map conventions](map.md) |
+| Resolve a sheet join or place | `hex A0134`, `hex C4807` or `hex Tobruk` | [Hex records](../data/semantic/hexes.jsonl) and [map conventions](../game/map.md) |
 | Inspect a symbol or crossing | `feature E3714`, `feature A1934/A2033`, `feature wadi` or `feature disputed` | [Points](points.md), [routes](routes.md), [relief](relief.md), [landforms](landforms.md) and [waterways](waterways.md) |
-| Inspect one form or field | `log supply-dump` or `log supply-dump:dumps.01.hex` | [Field catalog](../data/logs/forms.json) and [log instructions](logs.md) |
+| Inspect one form or field | `log supply-dump` or `log supply-dump:dumps.01.hex` | [Field catalog](../data/logs/forms.json) and [log instructions](../visualization/logs.md) |
 
 The source number is always the one-based PDF page. A text path ending in `:N` points to line N. Excerpts are partial and may include OCR errors. Lookup does not confer review status. Use the returned evidence anchor with `.venv/bin/python -m campaign.evidence show rule-52-6` to inspect the underlying evidence record. Check all amendments before interpreting a rule.
 
@@ -33,6 +44,6 @@ For a `hex` result, `features` contains place-level flags. The separate `feature
 
 ## Graphics and source inspection only
 
-Read [map extraction methods](map-methods.md) for the layer-by-layer approach. Use [map review](map-review.md) for the [offline comparisons](../map-review.html), [reconstructed grid](../assets/map/reconstructed.svg), source crops and excluded observations. See [rebuild order](../README.md#rebuild-the-archive) before regenerating these checks.
+Read [map extraction methods](../ingestion/map-methods.md) for the layer-by-layer approach. Use [map review](../visualization/map-review.md) for the [offline comparisons](../visualization/map-review.html), [reconstructed grid](../assets/map/reconstructed.svg), source crops and excluded observations. See [rebuild order](../ingestion/README.md#rebuild-the-archive) before regenerating these checks.
 
-For a crop or print-quality question use the [counter atlas](counters.md), [map sheets](map.md), [paper forms](logs.md) or [font provenance](fonts.md). Inspect [counter comparisons](../review.html) and [log comparisons](../review-logs.html) offline. The [PDF manifest](../data/chunks.json) maps all ranges. Open only the returned source pages or matching [raw OCR](../data/ocr/) files. Keep image coordinates and rendering choices out of headless records.
+For a crop or print-quality question use the [counter atlas](../visualization/counters.md), [map sheets](../game/map.md), [paper forms](../visualization/logs.md) or [font provenance](../visualization/fonts.md). Inspect [counter comparisons](../visualization/review.html) and [log comparisons](../visualization/review-logs.html) offline. The [PDF manifest](../data/chunks.json) maps all ranges. Open only the returned source pages or matching [raw OCR](../data/ocr/) files. Keep image coordinates and rendering choices out of headless records.

@@ -1,6 +1,6 @@
 # Paper log sheets
 
-The [form catalog](../data/logs/forms.json) describes 2,584 writable areas across the 13 forms listed on the cover. Choose the original upright scan or a native SVG reconstruction with editable labels and ruled geometry. Each [blank SVG](../assets/logs/) contains a named rectangle for every writable field. See the [source comparison](../review-logs.html), [example history](../data/logs/example.json) and [filled example](../assets/logs/example.svg). All example values are illustrative.
+The [form catalog](../data/logs/forms.json) describes 2,584 writable areas across the 13 forms listed on the cover. Choose the original upright scan or a native SVG reconstruction with editable labels and ruled geometry. Each [blank SVG](../assets/logs/) contains a named rectangle for every writable field. See the [source comparison](review-logs.html), [example history](../data/logs/example.json) and [filled example](../assets/logs/example.svg). All example values are illustrative.
 
 ## Recording and reviewing entries
 

@@ -2,7 +2,13 @@
 
 **Current gate — G0 accepted for the archive snapshot. G1 verification is in progress. Engine work is blocked.** The scan is the source of evidence. No game execution, event viewer, scripted gameplay, or bot work is authorized by this checklist until the applicable gate passes. A/B comparisons and blank or filled source forms are extraction checks. The unfinished viewer snapshot in commit `7d075d0` predates the hold. Keep it dormant.
 
-See the [architecture plan](architecture.md), [rulebook](rules.md), [map](map.md) and [counter inventory](counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
+See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules.md), [map](../game/map.md) and [counter inventory](../visualization/counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
+
+### Where review stands
+
+[Coverage](../data/evidence/coverage.json) counts 1,765 indexed headings. **9 reviewed, 2 disputed, 1,754 indexed only.** The annotated subset has 39 clauses and three open issues across §8.31 and §52.6. Unindexed print has no established denominator. Next, reconcile S02 by scan page and column, including figures, continuations and short numerical differences. Use the [critic’s checks](critic.md) and [blind packet procedure](review-assignments.md). Keep S03–S07 open.
+
+See [workflow and inputs](../ingestion/README.md), [source lineage](../ingestion/sources.md) and [historical commit translation](lfs-commit-map.csv). The decision record preserves original IDs. Later entries use public history where available.
 
 ## How to run this queue
 
@@ -20,7 +26,7 @@ The orchestrator owns dependencies and acceptance. Each implementation task goes
 - [x] A03 Preserve raw OCR and produce page-linked text, Markdown, numbered outline and addenda. Dependency A02. See [the index](../data/rules/index.json).
 - [x] A04 Extract the five scan layers, grid addresses, seam aliases and terrain estimates. Keep Malta distinct. Dependency A02. See [the atlas](../data/map/atlas.json).
 - [x] A05 Inventory all 1,800 physical pieces, front and supplied reverse images, primary labels and scan-backed exports. Dependency A02. See [the counter index](../data/counters/index.json).
-- [x] A06 Compare six pieces and four sheet joins [side by side](../review.html). Dependencies A04–A05.
+- [x] A06 Compare six pieces and four sheet joins [side by side](../visualization/review.html). Dependencies A04–A05.
 - [x] A07 Index common, Commonwealth and Axis charts, including guides and rotated panels. Require links back to original pages and readable OCR with risks flagged. Dependency A02.
 - [x] A08 Reconstruct 13 log forms and field references. Round-trip entries, corrections, player notes and a filled SVG example against the originals. Dependency A02.
 - [x] A09 Review and fix false color bands, filled lettering and weak strokes seen in A06. Regenerate the comparisons. Dependencies A05–A06.
@@ -58,7 +64,7 @@ A source inventory is the prerequisite for each batch. Review can start as soon 
 
 ## G2 · Rust authority and replay contracts
 
-Every task below depends on G1. Follow [the engine plan](architecture.md). Keep implementation separate from its conformance review.
+Every task below depends on G1. Follow [the engine plan](../engine/architecture.md). Keep implementation separate from its conformance review.
 
 - [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings. Build and test the Rust engine with no presentation dependencies or artwork present.
 - [ ] K02 Load the verified data snapshot and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
@@ -101,9 +107,14 @@ Every task below depends on G1. Follow [the engine plan](architecture.md). Keep 
 - 2026-12-19 · Source retention confirmed at `fed196b`. Original digest and committed blob agree. All 21 chunks were checked against matching compressed image streams. This establishes page preservation only.
 - 2026-12-19 · Extraction checkpoints `57c129f`, `3cc99bc`, `65524ec`, `53f9010`. The first 13 structural tests passed. The A/B sample exposed false ink and missing map details. G0 remains under review. Gameplay work is held at G1.
 - 2026-12-19 · Chart directory and rotation checks landed in `36d48c8`. An isolated archive of `255b559` passed source verification and 23 tests. This checkpoint predates the final asset changes and does not close A10.
-- 2026-12-19 · [Architecture](architecture.md) recorded in `a93487a`. The dormant prototype is on local branch `draft/inspector`, removed from main by `f8bbfd0`. New work stays within extraction, archival review and the semantic evidence system.
+- 2026-12-19 · [Architecture](../engine/architecture.md) recorded in `a93487a`. The dormant prototype is on local branch `draft/inspector`, removed from main by `f8bbfd0`. New work stays within extraction, archival review and the semantic evidence system.
 - 2026-12-19 · A09 resolved by using original cropped artwork for the counter atlas (`0db6d98`, `8b496c7`). A08 now supports editable SVG text and geometry or original form backgrounds with live entries (`a16b32d`). Preserve source pixels for fidelity. Benchmark redraw separately from decoding. Keep visual files and inferred gameplay facts separate.
 - 2026-12-19 · G0 accepted at `d8c9e8c` for the archived source and its documented derivatives. A clean Git archive with the frozen environment passed 40 tests, then the entire documented rebuild from preserved OCR and the PDF. The before/after SHA-256 lists matched for 810 files across data, assets, documentation and comparisons. This did not rerun OCR or certify semantic readings. Ten scoped queries in an isolated Python standard-library directory with no PDF, art or third-party packages succeeded. Native map joins use 91 control pairs, with worst held-out error 8.06 pixels. The 31,631 × 10,616 joined image is evidence, separate from the 7,079-cell semantic inventory.
 - 2026-12-19 · S01 inventory `6c035ee` passed structural review. Independent [pilot findings](pilot-review.md) at `6a6f496` led to wording corrections in `5e4423b`. Both interpretations still await acceptance. The two §52.6 disputes remain open. New feature candidates require separate review and do not inherit G0 acceptance.
-- 2026-12-19 · S04–S05 preliminary [data-only reconstruction](map-review.md) combines the map comparison at `079b287` with waterway and landform batches `a6d205a` and `092f22b`. All 37 readings from the misplaced Nile batch remain quarantined. Whole-board representation across 31 of 32 key categories leaves accuracy, omissions and independent sign-off open.
-- 2026-12-19 · S02 and S08 remain open. The [sequence index](sequence.md) at `2806ebc` identifies four module combinations and three printed schedules. §48 lacks an explicit repeat for Player B after Patrol. Replacement timing conflicts remain unresolved. Prioritize S02 scan reconciliation in the next rules pass, including worked examples and unlabeled continuations. No gate change.
+- 2026-12-19 · S04–S05 preliminary [data-only reconstruction](../visualization/map-review.md) combines the map comparison at `079b287` with waterway and landform batches `a6d205a` and `092f22b`. All 37 readings from the misplaced Nile batch remain quarantined. Whole-board representation across 31 of 32 key categories leaves accuracy, omissions and independent sign-off open.
+- 2026-12-19 · S02 and S08 remain open. The [sequence index](../game/sequence.md) at `2806ebc` identifies four module combinations and three printed schedules. §48 lacks an explicit repeat for Player B after Patrol. Replacement timing conflicts remain unresolved. Prioritize S02 scan reconciliation in the next rules pass, including worked examples and unlabeled continuations. No gate change.
+- 2026-12-19 · Archive publication uses Git LFS for the supplied PDF. The [commit map](lfs-commit-map.csv) and [checkout instructions](../README.md#verify-a-checkout) at `3a000e8` preserve the correspondence with earlier review IDs. The PDF digest is unchanged.
+- 2026-12-19 · S02 [machine inventory](rule-inventory.md) at `f61c8cc` tracks 6,247 nonblank lines across 90 pages. The [methods audit](critic.md) at `1275549` identified a missed fraction, agreement errors, dependent sources and the need to reopen affected reviews. Keep the scan as the denominator.
+- 2026-12-19 · S04–S05 [blind pilot](../visualization/map-benchmark.md) at `a23b67d`, `0d1757b` and `85b37e6` covers five geographic pairs and two challenges. The [p02 recheck](map-recheck.md) at `454dc08` reopened river, rail and road assignments. The [Living Rules comparison](living-map.md) at `9f853ed` and `7bcbaf3` checks 7,010 common addresses against a pinned projection. Neither matching readings nor shared geometry certify terrain.
+- 2026-12-19 · S02–S16 [outside leads](../ingestion/external-sources.md) at `2a7f8c7` include a later September transcription. The [119-item index](../ingestion/september-1979.md) at `b0fbef6` received an [independent retyping comparison](september-review.md) at `dcad1f1`. Seven summaries changed. Original printed errata remain unverified. No patch was adopted into game records.
+- 2026-12-19 · S08–S09 [foundations](foundations-review.md) at `598c680` and `c72cd9a` restored the §8.31 road fraction and reviewed ten annotations including §2.3. Nine accepted readings and the disputed §8.31 reference leave the two earlier §52.6 questions open as well. No gate change.

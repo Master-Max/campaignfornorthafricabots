@@ -4,19 +4,23 @@ Use **Terra** by default for high-volume manual inspection, transcription, compa
 
 Use **Luna** for small, bounded checks. Reserve **Astra** at high reasoning effort for small method studies and difficult adjudication when needed. Model agreement alone never establishes correctness. Every batch still needs a separate reader.
 
-## Context to send
+## Blind source capture
 
-Give each reader one ID, one tightly scoped question, a source reference, the exact record or lookup command and a unique output path. Start with a fresh context. No previous agent conclusions in a blind reading. The orchestrator compares the independent reading to the candidate afterward.
+The coordinator uses [focused queries](index.md) to locate one page, row or cluster. Assign two independent readers fresh contexts and unique output paths. Record source revision, crop hash, task ID, reader, question, scope and expected denominator. Send only source pixels, essential printed context and an empty response format. Withhold candidate values, OCR, prior votes, conclusions, reconstructions, detectors and outside interpretations. Preserve both originals before revealing any comparisons.
 
-| Batch | Inputs | Output |
+| Batch | Source packet | Record |
 |---|---|---|
-| Map | One cluster of adjacent hexes, a labeled crop, relevant symbols from the p188 key, and the matching reconstructed area | Addresses, symbols, paired endpoints, orientation where visible and explicit differences. Identify clipped edges. No rules or engine context. |
-| Rules | One short case or column, including any continuation, and the matching heading from the [directory](evidence-index.md) | Exact printed reading, bounding region, clause differences and any sign, digit, unit, negation or footnote that needs escalation. |
-| Chart | One panel or row range, its headers, units, key and footnotes from the [chart directory](charts.md) | Row and column keys, exact values and notation. Preserve blank, dash, unknown and zero as different states. |
-| Counters | One printed row, sheet key, physical IDs and corresponding guide crop | Per-face readings, affiliation, symbol, size, labels, color, uncertain strokes and back alignment. |
-| Forms | One original panel and matching template, with one example edit | Field IDs, bounds, row capacity, missing labels, overlap and whether the edit survives a save and reload. |
+| Map | Untouched crop and p188 key first. Then reveal registration labels and empty address template. Check both original views at a seam. | Printed IDs, fills, symbols, endpoints, along versus across, orientation, clipped edges and explicit unknowns. |
+| Rules | One case or column with its continuation and illustrations | Exact text, region, hierarchy, signs, digits, units, exceptions and footnotes. Account for unnumbered material. |
+| Chart | One panel or row range with printed headers, units, key and notes | Row and column keys, literal values and notation. Keep blank, dash, unknown and zero distinct. |
+| Counters | One printed row, sheet key and physical positions | Per-face labels, affiliation, symbols, color, size, uncertain strokes and reverse alignment. |
+| Forms | One original panel | Printed labels, bounds, capacity, row and column relationships. |
 
-Use [focused queries](index.md) to find inputs. Do not send a full PDF, atlas, transcript or architecture document as the task context. Give a local source path and page or crop coordinates instead. For direct map observations, write a separate file per batch under `data/features/observations/` with canonical hex, neighboring hex or null, visual kind, status, one-based PDF page and a short evidence note. Retain aliases for disagreement checks. A color threshold is a candidate. A direct reading is an observation. Neither means independently verified.
+## Assisted comparison
+
+After freezing source notes, compare with the proposed records in both directions. Reveal [map reconstructions](../visualization/map-review.md), [benchmark scores](../visualization/map-benchmark.md), indexed headings, chart OCR, corresponding guides, form templates and example edits as needed. Record differences and test form save and reload. An assisted pass cannot replace a blind reading. Check at-press amendments and [later leads](../ingestion/sources.md) separately.
+
+For direct map observations write a separate file per batch under `data/features/observations/` with canonical hex, neighboring hex or null, visual kind, status, one-based PDF page and a short evidence note. Retain aliases. Keep detector candidates, direct observations and independently reviewed facts distinct.
 
 ## Acceptance procedure
 

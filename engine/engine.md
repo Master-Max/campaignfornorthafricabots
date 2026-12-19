@@ -1,16 +1,16 @@
 # Headless engine entry point
 
-**Planning only.** Check [the current gate](backlog.md). The records below
+**Planning only.** Check [the current gate](../docs/backlog.md). The records below
 are source-review material. They cannot authorize a simulation or establish
 legal actions. See [the architecture plan](architecture.md) for future Rust
 boundaries, ordering, privacy and replay.
 
 | Need | Read |
 |---|---|
-| One case or exception | `python -m campaign.lookup rule 8.42` and [evidence policy](evidence.md) |
+| One case or exception | `python -m campaign.lookup rule 8.42` and [evidence policy](../docs/evidence.md) |
 | One board address | `python -m campaign.lookup hex A0134` or [semantic hex records](../data/semantic/hexes.jsonl) |
 | One physical counter | `python -m campaign.lookup counter s01-r01-c01` or [semantic counter records](../data/semantic/counters.jsonl) |
-| Chart, log or page | [Task router](index.md) |
+| Chart, log or page | [Task router](../docs/index.md) |
 
 Hex records contain a canonical ID, alternate printed IDs, six-direction
 neighbor references where present, preliminary terrain and its method,

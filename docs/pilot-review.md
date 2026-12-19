@@ -27,4 +27,4 @@ Review digest `963c62f3f337e27387b0ce09b840c3c54a5939959c54c2d0d1c48af45d38a657`
 
 ## Follow-up revision
 
-The next revision restored “decisively and forthrightly” in `plan` and identified the final parenthesis without implying a paragraph break. The digests above identify the earlier reviewed text. Both current annotations still require independent acceptance. The two §52.6 questions remain open.
+The next revision restored “decisively and forthrightly” in `plan` and identified the final parenthesis without implying a paragraph break. The digests above identify the earlier reviewed text. At that revision both annotations still required independent acceptance. The [later foundations review](foundations-review.md) accepted the revised §2.3 reading. The two §52.6 questions remain open.

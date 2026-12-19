@@ -1,6 +1,6 @@
 # External sources for the 1979 SPI edition
 
-Checked 2026-12-19. The [registry](../data/external/sources.json) records URLs, revisions, file digests, access and reuse limits. These are comparison leads. No outside text, data or decisions have been merged into the archive. Keep the [original scan](../source/CampaignNorthAfrica.pdf), at-press addenda, later errata and community judgments separate.
+Checked 2026-12-19. The [registry](../data/external/sources.json) records URLs, revisions, file digests, access and reuse limits. These are comparison leads. The [September index](september-1979.md) and [pinned map comparison](../docs/living-map.md) are stored separately. Neither changes the underlying scan readings or grants approval. Keep the [original scan](../source/CampaignNorthAfrica.pdf), at-press addenda, later errata and community judgments separate.
 
 ## Later publisher corrections
 

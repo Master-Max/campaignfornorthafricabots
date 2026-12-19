@@ -1,6 +1,6 @@
 # Checking map extraction
 
-Open the [five local comparisons](../map-review.html), [whole grid](../assets/map/reconstructed.svg) or [coverage and excluded readings](../data/features/coverage.json). These are provisional source checks for S04–S05. No completeness, absence or independent acceptance follows from a drawing or a passing test.
+Open the [five local comparisons](map-review.html), [whole grid](../assets/map/reconstructed.svg) or [coverage and excluded readings](../data/features/coverage.json). These are provisional source checks for S04–S05. No completeness, absence or independent acceptance follows from a drawing or a passing test.
 
 Run from the repository root. The command without arguments rebuilds all three deliverables after feature edits, including new batches under `data/features/observations/*.jsonl`.
 
@@ -11,7 +11,7 @@ Run from the repository root. The command without arguments rebuilds all three d
 .venv/bin/python -m campaign.map_review B1901 --radius 1 --side A2033 --export build/join-review
 ```
 
-Lookup accepts aliases and returns incident records in either direction. Export writes untouched registered pixels in `source.png`, a copy with canonical labels and optional opposing side pointers in `labeled.png`, a nominally aligned `reconstructed.svg`, and `records.json` with pages, source line references, excluded readings and clipped margin cells including their incident records. Radius is 0–12. Start a blind check from the untouched crop. Use the labeled copy to resolve addresses. Compare against the reconstruction afterward and retain discrepancies. At a join consult both original pages using the [registration guide](stitch.md). M identifiers are synthetic.
+Lookup accepts aliases and returns incident records in either direction. Export writes untouched registered pixels in `source.png`, a copy with canonical labels and optional opposing side pointers in `labeled.png`, a nominally aligned `reconstructed.svg`, and `records.json` with pages, source line references, excluded readings and clipped margin cells including their incident records. Radius is 0–12. Start a blind check from the untouched crop. Use the labeled copy to resolve addresses. Compare against the reconstruction afterward and retain discrepancies. At a join consult both original pages using the [registration guide](../ingestion/stitch.md). M identifiers are synthetic.
 
 ## Current coverage and gaps
 
@@ -19,8 +19,8 @@ The grid draws **31 of 32 legend categories**. A single candidate can represent 
 
 The [coverage report](../data/features/coverage.json) counts 4,641 distinct marks. Of these, 4,339 are candidates, 301 are direct observations and one is disputed (the E3714 anchor). Neither the 6,999 inferred terrain fills nor the two conflicting seam readings at B5501 and C4501 are resolved by drawing the whole grid.
 
-- [Landforms](landforms.md) contributes 1,183 records. Use `scan_id` for printed addresses. For slopes, ridges and escarpments, `ink_faces` reports which side shows ink. Elevation remains unresolved. The sheet C border identification is provisional.
-- [Waterways](waterways.md) contributes 1,038 candidates alongside the three [earlier wadi observations](relief.md). Sheet E wadi detections were withheld because rail and river margins produced misleading green marks. Inspect curved channels, overprints and joins on the original scans.
+- [Landforms](../docs/landforms.md) contributes 1,183 records. Use `scan_id` for printed addresses. For slopes, ridges and escarpments, `ink_faces` reports which side shows ink. Elevation remains unresolved. The sheet C border identification is provisional.
+- [Waterways](../docs/waterways.md) contributes 1,038 candidates alongside the three [earlier wadi observations](../docs/relief.md). Sheet E wadi detections were withheld because rail and river margins produced misleading green marks. Inspect curved channels, overprints and joins on the original scans.
 - All 37 readings in the [first Nile batch](../data/features/observations/luna-nile.jsonl) remain quarantined for misplaced features. The report preserves their references and exclusion reasons. The new waterway candidates were extracted separately.
 
 ## What to check in the samples
@@ -33,6 +33,6 @@ The [coverage report](../data/features/coverage.json) counts 4,641 distinct mark
 
 ## Accounting
 
-The projection reads only IDs and axial coordinates from the atlas. Semantic records supply representative fills, names and disagreement flags. Point names supplement missing names. Place-level summary flags remain in lookup because a printed symbol can be in another cell. Marks combine identical kind and unordered canonical endpoints, retaining every source reference. Disputed takes visual priority over observed, then candidate. Different kinds can share a crossing. The renderer makes no inference about escarpment direction. See the [p188 legend](../source/CampaignNorthAfrica.pdf#page=188) and [map conventions](map.md).
+The projection reads only IDs and axial coordinates from the atlas. Semantic records supply representative fills, names and disagreement flags. Point names supplement missing names. Place-level summary flags remain in lookup because a printed symbol can be in another cell. Marks combine identical kind and unordered canonical endpoints, retaining every source reference. Disputed takes visual priority over observed, then candidate. Different kinds can share a crossing. The renderer makes no inference about escarpment direction. See the [p188 legend](../source/CampaignNorthAfrica.pdf#page=188) and [map conventions](../game/map.md).
 
 The denominator counts the 32 printed key headings, including one for off-map airbases. Off-map boxes are separate in [point-boxes.csv](../data/features/point-boxes.csv). Unknown transport is outside the legend. Relief ink leads are excluded. Every feature row is either represented or listed with an exclusion reason. The gap totals count cells and shared sides without marks, not verified absences. Recheck new observations against both endpoints and inspect the exclusion list on every rebuild.

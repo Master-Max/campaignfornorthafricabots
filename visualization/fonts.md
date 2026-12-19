@@ -1,6 +1,6 @@
 # Type on the paper forms
 
-The [log comparison](../review-logs.html) shows the scanned vehicle repair sheet and a filled example. Its heading is a useful test of the narrow spacing and heavy serifs visible on [PDF page 181](../source/CampaignNorthAfrica.pdf#page=181). The original page image remains the reference for exact letterforms.
+The [log comparison](review-logs.html) shows the scanned vehicle repair sheet and a filled example. Its heading is a useful test of the narrow spacing and heavy serifs visible on [PDF page 181](../source/CampaignNorthAfrica.pdf#page=181). The original page image remains the reference for exact letterforms.
 
 ## Evidence
 

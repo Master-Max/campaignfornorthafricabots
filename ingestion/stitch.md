@@ -1,6 +1,6 @@
 # Joined map scans
 
-[Overview](../assets/mosaic/overview.webp) · [Native SVG layout](../assets/mosaic/campaign.svg) · [Registration index](../data/map/stitch.json) · [Grid conventions](map.md)
+[Overview](../assets/mosaic/overview.webp) · [Native SVG layout](../assets/mosaic/campaign.svg) · [Registration index](../data/map/stitch.json) · [Grid conventions](../game/map.md)
 
 The five sheets on [PDF pp188–192](../source/CampaignNorthAfrica.pdf#page=188)
 form a north-up 31,631 × 10,616 pixel mosaic. The overview is a standalone
@@ -73,7 +73,7 @@ detect different art on the two plates. For example A5534 and B5501
 show different vegetation, B5701 lacks a western vertical rule in the
 supplied scans and the coastal road near D4001 has a small step across
 the join. Some ink and paper colors change visibly. Original scans and
-both address readings remain available. The [grid notes](map.md) describe
+both address readings remain available. The [grid notes](../game/map.md) describe
 the conflict between p7 and the printed sheets.
 
 Rebuild with `python -m campaign.stitch` after the source tiles and

@@ -14,7 +14,7 @@ From the repository root run the following commands.
 .venv/bin/python -m unittest tests.test_waterways
 ```
 
-The [extractor](../campaign/waterways.py) reads the atlas, native north-up scan
+The [extractor](../ingestion/waterways.py) reads the atlas, native north-up scan
 tiles for PDF pages 188–192 and the existing wadi records. The older color
 leads and quarantined Nile readings are outside its inputs. Each undirected
 pair uses canonical string IDs. The page and scan_id identify the actual

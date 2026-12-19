@@ -12,7 +12,7 @@ I viewed the source crops and printed key before the labels. Directions here ref
 
 ## What the color tests show
 
-[The probe](../tools/map_crop_probe.py) uses 598 × 566 source images, a 3 × 3 box blur and signed RGB differences. The thresholds and chips were chosen looking at these same scans. All numbers below describe ink in the selected windows.
+[The probe](tools/map_crop_probe.py) uses 598 × 566 source images, a 3 × 3 box blur and signed RGB differences. The thresholds and chips were chosen looking at these same scans. All numbers below describe ink in the selected windows.
 
 | Test | Observed result | Implication |
 |---|---|---|
@@ -55,5 +55,5 @@ for hex in C4807 E1829 A0106
 do
     .venv/bin/python -m campaign.map_review "$hex" --radius 1 --export "build/check-$hex"
 done
-.venv/bin/python tools/map_crop_probe.py
+.venv/bin/python ingestion/tools/map_crop_probe.py
 ```

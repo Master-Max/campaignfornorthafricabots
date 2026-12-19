@@ -1,6 +1,6 @@
 # Printed transport crossings
 
-[Route leads](../data/features/routes.jsonl) · [Printed key on sheet A, PDF p188](../source/CampaignNorthAfrica.pdf#page=188) · [Native scan crops](stitch.md)
+[Route leads](../data/features/routes.jsonl) · [Printed key on sheet A, PDF p188](../source/CampaignNorthAfrica.pdf#page=188) · [Native scan crops](../ingestion/stitch.md)
 
 This is an unverified inventory of marks crossing hex boundaries on sheets
 A–E. It records the visual style of a connection. It does not establish

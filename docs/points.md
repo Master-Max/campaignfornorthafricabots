@@ -1,6 +1,6 @@
 # Printed map symbols
 
-Read [point records](../data/features/points.jsonl) by canonical hex. For example, `grep '"hex":"E3714"' data/features/points.jsonl` returns three separate marks. Resolve aliases using the [map conventions](map.md) first. The [19 off-map entries](../data/features/point-boxes.csv) have no invented grid address. Their rectangular source locators give left, top, right and bottom in north-up original pixels. Some include several related boxes. The list covers holding boxes, off-map land regions and air facilities. It excludes turn calendars, weather and other administrative tracks.
+Read [point records](../data/features/points.jsonl) by canonical hex. For example, `grep '"hex":"E3714"' data/features/points.jsonl` returns three separate marks. Resolve aliases using the [map conventions](../game/map.md) first. The [19 off-map entries](../data/features/point-boxes.csv) have no invented grid address. Their rectangular source locators give left, top, right and bottom in north-up original pixels. Some include several related boxes. The list covers holding boxes, off-map land regions and air facilities. It excludes turn calendars, weather and other administrative tracks.
 
 ## What was read
 
