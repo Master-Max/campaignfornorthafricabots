@@ -19,6 +19,7 @@ pub mod orders;
 pub mod ports;
 pub mod protocol;
 pub mod referee;
+pub mod reserve;
 pub mod roster;
 pub mod route;
 pub mod stacking;
