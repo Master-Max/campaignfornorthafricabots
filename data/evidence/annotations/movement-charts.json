@@ -1453,7 +1453,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "movement-charts-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The panel and earlier terrain grid agree within their stated limits. Resolve nine uncertain positions, note 4 attachment, Salt Marsh routes and combat, rainstorm rail crossing and Track costs before acceptance. See docs/movement-charts-review.md.",
+      "at": "2026-12-19T15:55:46-05:00",
+      "digest": "4fe1028c54acf3cc8886940b83d00684e82d92b9ec2db6deef5f0c5a8db7cc0a"
+    }
   },
   "chart-8-89": {
     "author": "movement-charts-first-reader",
@@ -2174,6 +2180,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "movement-charts-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "All ten triples, four diagonal dashes, headings and key agree with print. Resolve CPA 21–24 applicability and Nofilia versus A2802 before acceptance. See docs/movement-charts-review.md.",
+      "at": "2026-12-19T15:55:46-05:00",
+      "digest": "2e55759d0639546c6523fa8451081f420ec00dd342b1e965bf9e60c99ee24d1e"
+    }
   }
 }
