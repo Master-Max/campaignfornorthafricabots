@@ -1,0 +1,2134 @@
+{
+  "rule-4-5": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "purpose",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          602,
+          400,
+          751
+        ],
+        "verbatim": "[4.5] LOG SHEETS\nBecause of the enormous amount of information provided with CNA, and because of the game system devised for its use, there are a great number of Play-aids, in the form of Informational Sheets.\nThe playing counters themselves have little combat information other than the unit designations and Stacking Points, and there are few “tracks” by which the Players can keep visual record of various supply levels. The reasons for this are many: the desire of the designer to include as much information as possible; the problem of keeping vital information secret from other Players; the fact that the game-map itself is so large that having a plethora of charts and tracks would make it necessary to rent The Hearst Estate at San Simeon",
+        "confidence": "high"
+      },
+      {
+        "id": "methods",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          24,
+          586,
+          115
+        ],
+        "verbatim": "to play it, etc. Therefore, players will keep track of virtually all the information they need — which is quite extensive — on the various sheets. The following sections describe these sheets, although we hope that they have been so designed that their utilization becomes self-evident. Players should feel free to devise any other sheets or methods they feel necessary to ease the flow of the game; most of the sheets in CNA were “designed” by the playtesters.",
+        "confidence": "high"
+      },
+      {
+        "id": "copies",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          116,
+          586,
+          163
+        ],
+        "verbatim": "One copy of each type of Log Sheet is provided with CNA. Players should therefore produce as many copies of each form as they need. The designers suggest you use pencils and write lightly to make complete erasures easy.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rationale",
+        "readings": [
+          "purpose",
+          "methods"
+        ],
+        "modality": "commentary",
+        "normalized": "Counter designations and Stacking Points convey little combat detail. Few supply tracks, extensive information, secrecy and map size explain the use of Informational Sheets.",
+        "scope": "Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Keeping vital information secret from other Players is a design consideration. No field permissions are specified here.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "readings": [
+          "methods"
+        ],
+        "modality": "requirement",
+        "normalized": "Players keep virtually all needed information on records.",
+        "scope": "Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Players can devise other sheets or methods."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "substitute",
+        "readings": [
+          "methods"
+        ],
+        "modality": "permission",
+        "normalized": "Players may adapt record keeping to ease play. Playtesters designed most supplied sheets.",
+        "scope": "Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Devise other sheets",
+          "Devise other methods"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "provided",
+        "readings": [
+          "copies"
+        ],
+        "modality": "definition",
+        "normalized": "The game provides one copy of each type of Log Sheet.",
+        "scope": "Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "duplicate",
+        "readings": [
+          "copies"
+        ],
+        "modality": "guidance",
+        "normalized": "Produce as many copies of each form as needed.",
+        "scope": "Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pencil",
+        "readings": [
+          "copies"
+        ],
+        "modality": "guidance",
+        "normalized": "Light pencil writing is suggested to facilitate complete erasure.",
+        "scope": "Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Opponents normally learn only land combat totals, without contributing units."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes require express disclosure authority."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The partial list of exceptions distinguishes knowledge of counters from knowledge of contents."
+      },
+      {
+        "target": "rule-6-14",
+        "relation": "context",
+        "reason": "CP accounting may use either the TOE or Field Commander sheet."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The transcript changes heading case. The explanation continues from column 2 to column 3. No direct amendment to §§4.5–4.55 or 4.6 found in supplied pp. 45–46 or September 1979 printed addenda pp. 1–4. Related changes are distinguished below from the original readings.",
+      "The p. 180 cover permits limited personal photocopying and encourages redesign (data/logs/reviews/land-units.md). The six S07 reports compare 13 forms. Paper rows and catalog identifiers alone establish neither game limits nor priority between copies. Update times, reconciliation and teammate handoffs require other evidence."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-51": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "groups",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          165,
+          586,
+          202
+        ],
+        "verbatim": "[4.51] The Log Sheets have been divided into four groups on the basis of their ‘owning’ Player’s usage. This is simply a presentation decision and has no effect on who actually uses what in a game.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "presentation",
+        "readings": [
+          "groups"
+        ],
+        "modality": "definition",
+        "normalized": "Four groups reflect typical usage by the “owning” Player. Grouping has no effect on who actually uses each sheet.",
+        "scope": "Presentation of Log Sheets",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "No right to inspect another record follows from grouping.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Opponents normally learn only land combat totals, without contributing units."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes require express disclosure authority."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The partial list of exceptions distinguishes knowledge of counters from knowledge of contents."
+      },
+      {
+        "target": "rule-4-5",
+        "relation": "context",
+        "reason": "Players may devise their own methods."
+      },
+      {
+        "target": "rule-4-53",
+        "relation": "context",
+        "reason": "The rear commander usually has a truck form also described under Logistics."
+      },
+      {
+        "target": "rule-4-54",
+        "relation": "context",
+        "reason": "The Air Marshal usually uses a supply dump form."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The at-press limited intelligence provisions constrain opposing knowledge separately. Neither grouping nor an example of shared use specifies exclusive control, automatic sharing or precedence."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-52": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "front",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          209,
+          586,
+          241
+        ],
+        "verbatim": "[4.52] Field Commander’s Group\nThese forms are used by the Players in charge of frontline fighting combat units.",
+        "confidence": "high"
+      },
+      {
+        "id": "control",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          243,
+          586,
+          414
+        ],
+        "verbatim": "Field Commander Control Sheet: This is designed to help the Field Commander coordinate his forces. Each row on the sheet is meant for each counter on the game-map under the Player’s control. These counters will normally be Division-Eq, and a few Brigade-Eq’s. Space is provided for keeping track of the unit’s Capability Point expenditure(s) in that Operations Stage, its Capability Point Allowance (CPA), current Cohesion Level, Actual Points the unit could contribute to a Barrage and Offensive and Defensive Close Assault, and its reserves of Ammo and Fuel. There is space for your “weekly” Stores requirements for the units as a whole (Players rarely transport Stores on Attached Trucks, because the Stores are required only once per game-week). The bottom section of the sheet is for notes, normally detailing peculiarities of certain of the units attached to the counters listed above them on the sheet.",
+        "confidence": "high"
+      },
+      {
+        "id": "toe",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          416,
+          586,
+          535
+        ],
+        "verbatim": "TOE Log Sheets: There are three of these in order to ease handling five basic division formation and organization structures and counters representing Brigade-Eq and smaller units. The TOE Log Sheets are the equivalent, for play purposes, of a giant combat unit counter. Each Parent Unit possesses its own TOE Log Sheet, and on it the Players keep track of the various strengths and ratings of the units within that formation, the changes to them and the supplies and trucks carried by and attached to that unit. The sheets can all be divided into the following sections or information areas:",
+        "confidence": "high"
+      },
+      {
+        "id": "identity",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          537,
+          586,
+          601
+        ],
+        "verbatim": "A. Counter Identity: This is the area on the top of the sheet. The counter’s historical name, its Basic Morale, its Current Morale (if 'Commonwealth), and any other useful information (such as its assigned Parent Unit, if any, Garrison location, engineering capability, etc.) should be written in this section.",
+        "confidence": "high"
+      },
+      {
+        "id": "transport",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          601,
+          586,
+          700
+        ],
+        "verbatim": "E. Logistics: This is the area marked “1st Line Transport.” The area is sub-divided into Trucks Available and Supplies. The first grouping consists of two paired rows of three boxes. They are for indicating the total attached Trucks and of those trucks, which are currently transporting nothing, by division into Heavy, Medium and Light trucks. The second grouping is for supplies and troops and/or guns being motorized by the attached trucks by the amount and the number of trucks and the type that are carrying them.",
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          700,
+          586,
+          727
+        ],
+        "verbatim": "F. Combat Information: Boxes for recording (usually the maximum) number of actual Points that the unit is capable of in each of the categories.",
+        "confidence": "high"
+      },
+      {
+        "id": "extra",
+        "page": 10,
+        "column": 3,
+        "box_pt": [
+          408,
+          730,
+          586,
+          750
+        ],
+        "verbatim": "D. Augmentation: This is for recording the attachment of units over that formation’s",
+        "confidence": "high"
+      },
+      {
+        "id": "augmentation",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          39,
+          204,
+          96
+        ],
+        "verbatim": "organization structure. (See Section on Unit Organization, 19.0). The method of filling out the boxes in this section is identical to that of Maneuver and Division Assets below. Any unit going i this section is attached to the counter the Log Sheet represents, although it may be assigned to some other unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "notes",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          96,
+          204,
+          139
+        ],
+        "verbatim": "G. Notes: Anything appropriate, ranging from which units are out of ammo or supplies to the amount of Water required by the elements comprising the counter every Operations Stage.",
+        "confidence": "high"
+      },
+      {
+        "id": "support",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          139,
+          204,
+          185
+        ],
+        "verbatim": "C. Divisional Assets/Support Units: Applies to those units attached directly to the division and not under a Brigade-Eq HQ (unless in a Commonwealth Armored Division). The boxes are filled in the same manner as Maneuver section.",
+        "confidence": "high"
+      },
+      {
+        "id": "maneuver",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          184,
+          204,
+          408
+        ],
+        "verbatim": "B. Maneuver Elements: These boxes are the heart of the Log Sheet. They are where the information for the main combat forces comprising the counter is recorded. Basically, each box is used to record a single counter (i.e., attached unit). The information to be recorded consists of the unit’s type, CPA, Fuel and Breakdown Rates (if any), current TOE Strength, name, and its ratings for barrage, anti-armor, vulnerability, armor-protection, offensive close assault, defensive close assault and anti-aircraft. Information concerning whether the unit is simply attached to the unit without being assigned, and/or is assigned to another parent unit or is a garrison unit, etc., is best recorded in the notes section. A tank or gun unit that is comprised of more than one weapons system (i.e., type of TOE Strength Point) will require more than one box to represent the unit (as many boxes as there are weapons systems). A unit assigned but not at present attached to the unit whose Log Sheet you are handling still occupies space within the formation’s organization. This space may not be filled by attaching other units in its place. For ease of play, fill in “detached” in the box of such a unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "legibility",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          410,
+          204,
+          449
+        ],
+        "verbatim": "The recorded information may be written in or adjacent to the unit’s box in any manner the Player desires as long as he and the other Player’s have no problems in reading it.",
+        "confidence": "high"
+      },
+      {
+        "id": "brigade",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          450,
+          204,
+          539
+        ],
+        "verbatim": "Brigade TOE Log Sheet: This is used for counters representing Brigade-Eq and smaller units. The formation’s organization limits can be found by using the Formation Organization Chart and the Formation Attachment Chart. It is useful to put these limits in the Notes Section. As this is a multipurpose form, the boxes in the Maneuver Elements and Augmentation sections are unadorned and can be divided in any manner necessary.",
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          542,
+          204,
+          628
+        ],
+        "verbatim": "Infantry Division TOE Log Sheet: The boxes in the Maneuver Elements section are organized in a very restricted fashion. Some of the boxes in the Divisional Assets and all of the boxes in the Augmentation sections are unadorned to permit recording of multiple weapons systems occurring in the same unit. The division’s organization and augmentation limits can be determined from the charts indicated above.",
+        "confidence": "high"
+      },
+      {
+        "id": "free",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          632,
+          204,
+          679
+        ],
+        "verbatim": "Allied and Italian Armored and German Division TOE Log Sheets This is free form with the boxes unstructured so as to permit the expected variations in both multiple weapons systems in a single unit and variations in division organization.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rows",
+        "readings": [
+          "front",
+          "control"
+        ],
+        "modality": "definition",
+        "normalized": "The Field Commander Control Sheet helps coordinate forces. Each row represents one controlled map counter, normally a Division-Eq or one of a few Brigade-Eq’s.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "expenditure",
+        "readings": [
+          "control"
+        ],
+        "modality": "definition",
+        "normalized": "Space records unit Capability Point expenditure(s) for the Operations Stage alongside CPA and current Cohesion Level.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "potential",
+        "readings": [
+          "control"
+        ],
+        "modality": "definition",
+        "normalized": "Space is described for potential Actual Points in Barrage and offensive and defensive Close Assault and for Ammo and Fuel reserves.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stores",
+        "readings": [
+          "control"
+        ],
+        "modality": "definition",
+        "normalized": "The sheet provides space for collective weekly Stores requirements.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": "Once per game-week",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "practice",
+        "readings": [
+          "control"
+        ],
+        "modality": "commentary",
+        "normalized": "The weekly requirement explains why Players rarely transport Stores on Attached Trucks.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bottom",
+        "readings": [
+          "control"
+        ],
+        "modality": "guidance",
+        "normalized": "Use the bottom for notes, normally peculiarities of units attached to the counters above.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "formats",
+        "readings": [
+          "toe"
+        ],
+        "modality": "definition",
+        "normalized": "Three TOE sheet types accommodate five basic division structures and Brigade-Eq or smaller counters. Each sheet functions as a giant combat unit counter.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "readings": [
+          "toe"
+        ],
+        "modality": "requirement",
+        "normalized": "Each Parent Unit has its own TOE record. Track component strengths and ratings, changes, and supplies and trucks carried by and attached to the unit.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Recording strengths does not authorize disclosure to opponents.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "header",
+        "readings": [
+          "identity"
+        ],
+        "modality": "guidance",
+        "normalized": "In A at the top, enter historical name, Basic Morale and other useful information such as assigned Parent Unit if any, Garrison location and engineering capability.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "readings": [
+          "identity"
+        ],
+        "modality": "guidance",
+        "normalized": "Include Current Morale in A.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Commonwealth counter"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "available",
+        "readings": [
+          "transport"
+        ],
+        "modality": "definition",
+        "normalized": "E, 1st Line Transport, has Trucks Available and Supplies. Two rows of three boxes distinguish total attached trucks and the currently empty subset by Heavy, Medium and Light.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "carried",
+        "readings": [
+          "transport"
+        ],
+        "modality": "definition",
+        "normalized": "The second grouping records amounts of supplies and troops and/or guns motorized by attached trucks and the number and type of trucks carrying them.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "actual",
+        "readings": [
+          "combat"
+        ],
+        "modality": "definition",
+        "normalized": "F records actual Points achievable in each category, usually the maximum.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "additional",
+        "readings": [
+          "extra",
+          "augmentation"
+        ],
+        "modality": "definition",
+        "normalized": "D records attachments above formation structure using the Maneuver and Division Assets box method. These units are attached to the represented counter even if assigned elsewhere.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Attachment exceeds normal formation structure"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "annotations",
+        "readings": [
+          "notes"
+        ],
+        "modality": "example",
+        "normalized": "G can include any appropriate notes, including units out of ammo or supplies and Water needed by counter elements each Operations Stage.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "direct",
+        "readings": [
+          "support"
+        ],
+        "modality": "definition",
+        "normalized": "C records directly attached division assets or support using the Maneuver method.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Attached directly to division and outside a Brigade-Eq HQ"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The Brigade-Eq HQ exclusion has a Commonwealth Armored Division exception."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "box",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "definition",
+        "normalized": "B describes the main combat forces, ordinarily one attached counter per box.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Multiple weapon systems in a tank or gun unit require separate boxes."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "details",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "requirement",
+        "normalized": "Record type, CPA, applicable Fuel and Breakdown Rates, current TOE Strength, name, and ratings for barrage, anti-armor, vulnerability, armor-protection, offensive and defensive close assault and anti-aircraft.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "status",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "guidance",
+        "normalized": "Prefer Notes for attachment without assignment, assignment to another parent, garrison status or a combination.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "systems",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "requirement",
+        "normalized": "Use one box per weapons system (type of TOE Strength Point).",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "A tank or gun unit comprises more than one weapons system."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "reserved",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "consequence",
+        "normalized": "An assigned unit currently detached still occupies its organizational space.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Assigned to the formation but not currently attached"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "substitution",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not fill that space by attaching another unit in its place.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "An assigned unit is currently detached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mark",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "guidance",
+        "normalized": "For ease of play write “detached” in the unit’s box.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Assigned but currently detached"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "style",
+        "readings": [
+          "legibility"
+        ],
+        "modality": "permission",
+        "normalized": "Choose any manner of entering information in or next to the unit box.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "The writer and other Players can read it without difficulty."
+        ],
+        "legal_choices": [
+          "In the box",
+          "Adjacent to the box"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Legibility supplies no independent inspection right.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "formation",
+        "readings": [
+          "brigade"
+        ],
+        "modality": "definition",
+        "normalized": "Use the Brigade TOE form for Brigade-Eq and smaller counters. Consult Formation Organization and Formation Attachment Charts for organizational limits.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record-limits",
+        "readings": [
+          "brigade"
+        ],
+        "modality": "guidance",
+        "normalized": "Putting the limits in Notes is useful.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "divide",
+        "readings": [
+          "brigade"
+        ],
+        "modality": "permission",
+        "normalized": "Divide the unadorned Maneuver Elements and Augmentation boxes as needed.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Choose divisions to fit the formation"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fixed",
+        "readings": [
+          "infantry"
+        ],
+        "modality": "definition",
+        "normalized": "Infantry Division TOE restricts Maneuver layout. Some Divisional Assets and all Augmentation boxes are open for multiple systems in one unit. The same charts give organization and augmentation limits.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "variable",
+        "readings": [
+          "free"
+        ],
+        "modality": "definition",
+        "normalized": "The free-form TOE layout accommodates multiple systems and varying organization for Allied and Italian armored divisions and German divisions.",
+        "scope": "Frontline combat records",
+        "actor": [
+          "Players in charge of frontline fighting combat units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Opponents normally learn only land combat totals, without contributing units."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes require express disclosure authority."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The partial list of exceptions distinguishes knowledge of counters from knowledge of contents."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "Parent Unit denotes attachment and Parent Formation denotes assignment."
+      },
+      {
+        "target": "addendum-19-62",
+        "relation": "addendum",
+        "reason": "An eliminated unit of maximum TOE Limit one or two loses its assigned spot. Recreation after that spot is filled produces an independent unit."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "Presentation groups do not restrict actual use."
+      },
+      {
+        "target": "rule-19-0",
+        "relation": "explicit",
+        "reason": "Augmentation cites Unit Organization."
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "context",
+        "reason": "Excess attachments and chart limits."
+      },
+      {
+        "target": "rule-6-14",
+        "relation": "context",
+        "reason": "CP tracking across both Players’ portions of a stage on either sheet."
+      },
+      {
+        "target": "rule-11-36",
+        "relation": "context",
+        "reason": "Strength totals and secrecy until attack."
+      },
+      {
+        "target": "rule-21-21",
+        "relation": "context",
+        "reason": "Breakdown accumulation is distinct from Barrage."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62",
+      "addendum-3-1",
+      "addendum-19-62"
+    ],
+    "discrepancies": [
+      "The scan retains the mark before Commonwealth, “Any unit going i this section” across the p. 10–11 Augmentation continuation and “other Player’s”. The C paragraph is continuous. Printed order is A, E, F, D, G, C, B.",
+      "data/logs/reviews/field-commander.md, p. 181 panel 103. Fifteen rows print Breakdown Points. Six bottom spaces have no captions. Front Line and Other Stores are approximate, with no printed Total on the left or estimate formula.",
+      "data/logs/reviews/land-units.md, p. 181 panel 110 and p. 180 panels 001 and 000. Brigade lacks identity and morale boxes and captions for element/support areas and total/empty row positions. Infantry equations include totals, and the two bottom truck cells share a caption without individual meanings. Armored Division is a shorter title than the rule’s coverage. Division forms combine or subdivide information differently. The catalog reserves prefix is inferred.",
+      "At-press §3.1 distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite the wording of A. See also p. 46 Counter Section Nr. 8 A for attachment without assignment. §19.62 concerns elimination, distinct from temporary detachment. September print p. 1 §§19.14 example and 19.5 distinguish assignment from excess attachments. The chart governs the number and types of extra attachments, tracked on TOE sheets in addition to normal assignments even when those units are elsewhere. See also the attached tank examples on pp. 3–4."
+    ],
+    "issues": [
+      {
+        "id": "barrage",
+        "reading": "control",
+        "description": "§4.52 describes Barrage Actual Points but panel 103 prints Breakdown Points and lacks a Barrage column.",
+        "alternatives": [
+          "The prose describes a space absent from the form.",
+          "The form or prose contains a mistaken label."
+        ],
+        "proposed": "Keep the Breakdown heading and preserve the unmatched Barrage description pending adjudication.",
+        "impact": "The two quantities have different meanings. Reusing one field could destroy the other value.",
+        "addenda": [
+          "addendum-3-6",
+          "addendum-3-61",
+          "addendum-3-62",
+          "addendum-3-1",
+          "addendum-19-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-53": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "rear",
+        "page": 11,
+        "column": 1,
+        "box_pt": [
+          27,
+          681,
+          204,
+          767
+        ],
+        "verbatim": "[4.53] Rear Area Commander’s Group\nThis group belongs to the Player in charge of construction, demolition, mopping up operations, and other rear area jobs having nothing to do with supplies. (The Player will usually have a Trucks and Major End Items Control Sheet as he will normally be assigned some trucks in order to handle routine operations without bothering the Logistics Commander).",
+        "confidence": "high"
+      },
+      {
+        "id": "repair",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          39,
+          390,
+          68
+        ],
+        "verbatim": "Vehicle Repair Control Sheet: Permits the Player to handle all broken down vehicle, destroyed tanks and abandoned vehicle counters.",
+        "confidence": "high"
+      },
+      {
+        "id": "naval",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          70,
+          390,
+          116
+        ],
+        "verbatim": "Naval Convoy Log Sheet: While designed primarily for Axis strategic Naval convoys it is also used for either Player’s tactical shipping. The sheet permits keeping track of naval transport, its location, destination, transit, what is being transported, etc.",
+        "confidence": "high"
+      },
+      {
+        "id": "prisoners",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          117,
+          390,
+          156
+        ],
+        "verbatim": "POW Control Sheet: Designed to handle all POW’s, their Capability Points expended, location and inhabitation of the POW Camps, and the TOE Strength and infantry-type of their Guards.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "duties",
+        "readings": [
+          "rear"
+        ],
+        "modality": "definition",
+        "normalized": "This group serves the Player handling construction, demolition, mopping up and other rear jobs unrelated to supplies.",
+        "scope": "Rear Area Commander’s Group",
+        "actor": [
+          "Rear Area Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "At-press §3.62 keeps the item under construction or demolition secret.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "routine",
+        "readings": [
+          "rear"
+        ],
+        "modality": "commentary",
+        "normalized": "The Player usually has a Trucks and Major End Items Control Sheet because some trucks are normally assigned for routine operations without involving Logistics.",
+        "scope": "Rear Area Commander’s Group",
+        "actor": [
+          "Rear Area Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "damage",
+        "readings": [
+          "repair"
+        ],
+        "modality": "definition",
+        "normalized": "The Vehicle Repair Control Sheet covers all broken down vehicle, destroyed tank and abandoned vehicle counters.",
+        "scope": "Rear Area Commander’s Group",
+        "actor": [
+          "Rear Area Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "At-press §3.62 keeps marker contents secret from opponents.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shipping",
+        "readings": [
+          "naval"
+        ],
+        "modality": "definition",
+        "normalized": "The Naval Convoy Log Sheet serves primarily Axis strategic naval convoys and also either Player’s tactical shipping. It tracks transport, location, destination, transit and cargo.",
+        "scope": "Rear Area Commander’s Group",
+        "actor": [
+          "Axis Player for strategic convoys or either Player for tactical shipping"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pow",
+        "readings": [
+          "prisoners"
+        ],
+        "modality": "definition",
+        "normalized": "The POW Control Sheet covers all POWs, their Capability Points expended, camp location and occupancy and Guards’ TOE Strength and infantry type.",
+        "scope": "Rear Area Commander’s Group",
+        "actor": [
+          "Rear Area Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "At-press §3.62 keeps POW, camp and guard numbers and Axis nationality secret from opponents.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Opponents normally learn only land combat totals, without contributing units."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes require express disclosure authority."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The partial list of exceptions distinguishes knowledge of counters from knowledge of contents."
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Partial towing requires an additional marker at the new location and adjustment of the control sheet."
+      },
+      {
+        "target": "addendum-21-67",
+        "relation": "addendum",
+        "reason": "Avoid proliferating broken vehicle and destroyed tank markers."
+      },
+      {
+        "target": "addendum-20-63",
+        "relation": "addendum",
+        "reason": "Axis replacement scheduling and convoy tonnage timing affect plans."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "Presentation groups do not restrict actual use."
+      },
+      {
+        "target": "rule-4-55",
+        "relation": "context",
+        "reason": "Logistics truck sheet also usually held by Rear Area."
+      },
+      {
+        "target": "rule-28-17",
+        "relation": "context",
+        "reason": "Moving guard ratio subject to September correction."
+      },
+      {
+        "target": "rule-56-25",
+        "relation": "context",
+        "reason": "Arrival scheduling differs from the convoy plan."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62",
+      "addendum-21-63",
+      "addendum-21-67",
+      "addendum-20-63"
+    ],
+    "discrepancies": [
+      "data/logs/reviews/vehicles.md, p. 181 panel 111. Vehicle Location, Vehicle Type, Nr. of Vehicles and State occupy 21 rows. The upper line is unlabeled. At-press §21.63 expressly requires a control sheet adjustment on partial towing.",
+      "data/logs/reviews/convoy-pow.md, p. 181 panels 101 and 100. NAVAL LOG CONVOY SHEET reverses the rule’s word order. Its 24 rows group Game Turn and Op Stage under Arrives and Infantry and Other under Replacement Points. Lane does not expressly identify location or destination. Planned, surviving and unloaded cargo may differ. POW rows distinguish camps and moving markers, separate guard and prisoner points and CP expenditure, and identify guard origin. Guard infantry type has no separate heading.",
+      "At-press p. 46 Counter Section Nr. 9 corrects Allies to Commonwealth on Minefield, POW, Guard and POW Camp counters. September p. 2 §28.17 changes line four from 1 to 5, relevant to the moving guard denominator flagged in convoy-pow.md. §56.25 permits allocation of arriving Axis tonnage to any stage unless otherwise designated. September p. 4 §§56.29 and 56.31 address optional scheduling and coastal shipping. These changes do not prescribe sheet fields."
+    ],
+    "issues": [
+      {
+        "id": "shipping-position",
+        "reading": "naval",
+        "description": "The prose calls for location and destination tracking without corresponding column labels.",
+        "alternatives": [
+          "Lane and arrival data may suffice for some strategic routes.",
+          "Separate tracking may be needed, particularly for tactical shipping."
+        ],
+        "proposed": "Preserve the printed headings and leave the mapping open.",
+        "impact": "A lane entry cannot safely stand for every ship’s location and destination.",
+        "addenda": [
+          "addendum-3-6",
+          "addendum-3-61",
+          "addendum-3-62",
+          "addendum-21-63",
+          "addendum-21-67",
+          "addendum-20-63"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-54": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "air",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          196,
+          390,
+          245
+        ],
+        "verbatim": "[4.54] Air Marshal’s Group\nThe Player in charge of all the airplanes uses the following two forms and usually the Supply Dump Control Sheet to simplify required aircraft supply expenditures the aircraft require.",
+        "confidence": "high"
+      },
+      {
+        "id": "squadron",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          247,
+          390,
+          312
+        ],
+        "verbatim": "Squadron Ground Support Unit Sheet: The sheet contains space for controlling six squadrons of planes, the maximum number that can be berthed at an airfield. Each squadron section permits counter location, basic composition, aircraft characteristics recording, and the state and Mission of each plane in the squadron.",
+        "confidence": "high"
+      },
+      {
+        "id": "mission",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          313,
+          390,
+          351
+        ],
+        "verbatim": "Air Mission Log Sheet: Permits the Player to coordinate all air missions assigned in that Operations Stage/Game-Turn, by hex and by squadron supplying the planes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "forms",
+        "readings": [
+          "air"
+        ],
+        "modality": "definition",
+        "normalized": "The air Player uses the squadron and mission forms and usually the Supply Dump Control Sheet to simplify aircraft supply expenditures.",
+        "scope": "Air Marshal’s Group",
+        "actor": [
+          "Player in charge of all airplanes"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "berths",
+        "readings": [
+          "squadron"
+        ],
+        "modality": "definition",
+        "normalized": "The Squadron Ground Support Unit Sheet provides for six squadrons, stated to be the maximum berthed at an airfield.",
+        "scope": "Air Marshal’s Group",
+        "actor": [
+          "Player in charge of all airplanes"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "details",
+        "readings": [
+          "squadron"
+        ],
+        "modality": "definition",
+        "normalized": "Each section records counter location, basic composition, aircraft characteristics and each plane’s state and Mission.",
+        "scope": "Air Marshal’s Group",
+        "actor": [
+          "Player in charge of all airplanes"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "At-press §3.62 allows exact opposing makes in air-air combat and keeps pilot ratings secret until combat. For bombing or strafing, land units lacking the specified anti-air TOE Strength Points or SGSU in the hex learn mission type only, without plane numbers or types.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "coordination",
+        "readings": [
+          "mission"
+        ],
+        "modality": "definition",
+        "normalized": "The Air Mission Log Sheet coordinates all assigned missions by hex and by squadron supplying the planes.",
+        "scope": "Air Marshal’s Group",
+        "actor": [
+          "Player in charge of all airplanes"
+        ],
+        "timing": "Operations Stage/Game-Turn of assignment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Opponents normally learn only land combat totals, without contributing units."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes require express disclosure authority."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The partial list of exceptions distinguishes knowledge of counters from knowledge of contents."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "Presentation groups do not restrict actual use."
+      },
+      {
+        "target": "rule-4-55",
+        "relation": "context",
+        "reason": "Supply dump record also used for aircraft expenditures."
+      },
+      {
+        "target": "rule-35-23",
+        "relation": "context",
+        "reason": "Squadron capacities require comparison with the September correction."
+      },
+      {
+        "target": "rule-36-14",
+        "relation": "context",
+        "reason": "Operating capacity and SGSU berthing differ."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "data/logs/reviews/air.md, p. 181 panels 112 and 102. Three upper squadron blocks have 24 aircraft rows each and three lower blocks have 18 each. Pilot, Fuel, Ready, Ammo and Mission entries do not establish permanent pilot assignment or an aircraft limit. September print p. 2 §34.72 distinguishes SGSU location from planes themselves and §35.23 corrects British initial capacity to 12/4 from 15/5.",
+      "AIR MISSION CONTROL SHEET differs from Air Mission Log Sheet. The Target Hex strip is unruled, despite 25 catalog subdivisions. Mission Type and a 25 by 25 Base of Origin grid do not specify a squadron key or cell contents."
+    ],
+    "issues": [
+      {
+        "id": "origin",
+        "reading": "mission",
+        "description": "The mission prose identifies contributing squadrons while the grid names bases of origin.",
+        "alternatives": [
+          "The grid could encode contributing squadrons in its cells.",
+          "Squadron details could be coordinated through another record."
+        ],
+        "proposed": "Keep both terms and leave cell conventions unresolved.",
+        "impact": "Base and squadron identity cannot be assumed interchangeable.",
+        "addenda": [
+          "addendum-3-6",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-55": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "logistics",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          352,
+          390,
+          377
+        ],
+        "verbatim": "[4.55] Logistics Commander’s Group\nThe Player in overall charge of supplies.",
+        "confidence": "high"
+      },
+      {
+        "id": "convoys",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          378,
+          390,
+          442
+        ],
+        "verbatim": "Trucks and Major End Items Control Sheet: Used for the Player’s Truck Convoys. Organized to identify, within each counter, the number of each type of truck in the convoy, what supplies are being transported and by what trucks; which trucks are ‘empty’, any replacement points, repaired vehicles, returning Guards, etc., being returned or exchanged between units.",
+        "confidence": "high"
+      },
+      {
+        "id": "dumps",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          443,
+          390,
+          527
+        ],
+        "verbatim": "Supply Dumps Control Sheet: Enables the Player to keep track of the supplies and location of each of his supply dumps. It is strongly suggested that the Logistics Commander determine which of his dumps will be actively or constantly used and those which are not and separate them into different sheets, as the actual supply dump counter ID number has no effect.",
+        "confidence": "high"
+      },
+      {
+        "id": "net",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          529,
+          390,
+          594
+        ],
+        "verbatim": "General Supply Net Sheet: The Logistics Commander’s chief headaches are how much supply does he have, how much is coming in, and how much of that supply is likely to be used in the near future. This sheet is set up to help prevent him from running out of a supply by accident, as it were, either locally or strategically.",
+        "confidence": "high"
+      },
+      {
+        "id": "request",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          595,
+          390,
+          661
+        ],
+        "verbatim": "Supply Requisition Form: The Logistics Commander is in charge of disbursing these to the various Field Commanders and Air Marshals. This may seem humorous at this point, but the form proved quite helpful in maintaining good supply organization, and it sure beats yelling at the top of your voice for 100 gallons of fuel.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "responsibility",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "definition",
+        "normalized": "The Logistics Commander has overall charge of supplies.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "loads",
+        "readings": [
+          "convoys"
+        ],
+        "modality": "definition",
+        "normalized": "The Trucks and Major End Items Control Sheet identifies each convoy counter’s truck counts by type, supplies and carrying trucks, empty trucks, and items returned or exchanged between units including replacement points, repaired vehicles and returning Guards.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "At-press §3.62 conceals truck and Replacement Point numbers and types from opponents.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "location",
+        "readings": [
+          "dumps"
+        ],
+        "modality": "definition",
+        "normalized": "The Supply Dumps Control Sheet tracks supplies and location for each of the Player’s dumps. The actual dump counter ID number has no effect.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "separate",
+        "readings": [
+          "dumps"
+        ],
+        "modality": "guidance",
+        "normalized": "The rule strongly suggests separating actively or constantly used dumps from the others on different sheets.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "forecast",
+        "readings": [
+          "net"
+        ],
+        "modality": "definition",
+        "normalized": "The General Supply Net Sheet helps prevent accidental local or strategic shortages by comparing stock, incoming supply and likely near-term use.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "distribute",
+        "readings": [
+          "request"
+        ],
+        "modality": "requirement",
+        "normalized": "The Logistics Commander is responsible for distributing Supply Requisition Forms to the various Field Commanders and Air Marshals.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Recipients receive forms. No delivery of supplies is established."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "readings": [
+          "request"
+        ],
+        "modality": "commentary",
+        "normalized": "The example of shouting for 100 gallons of fuel illustrates organizational convenience without specifying a requisition quantity.",
+        "scope": "Logistics Commander’s Group",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Opponents normally learn only land combat totals, without contributing units."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes require express disclosure authority."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The partial list of exceptions distinguishes knowledge of counters from knowledge of contents."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "Presentation groups do not restrict actual use."
+      },
+      {
+        "target": "rule-4-53",
+        "relation": "context",
+        "reason": "Rear Area usually has a truck sheet."
+      },
+      {
+        "target": "rule-4-54",
+        "relation": "context",
+        "reason": "Air Marshal usually uses a dump sheet."
+      },
+      {
+        "target": "rule-53-12",
+        "relation": "context",
+        "reason": "Second-line truck records and movement timing."
+      },
+      {
+        "target": "rule-54-12",
+        "relation": "context",
+        "reason": "Dummy dump disclosure depends on enemy entry or bombing or strafing."
+      },
+      {
+        "target": "rule-49-0",
+        "relation": "context",
+        "reason": "Fuel tracking also involves TOE records."
+      },
+      {
+        "target": "rule-50-0",
+        "relation": "context",
+        "reason": "Ammunition tracking uses TOE Strength Points."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "data/logs/reviews/vehicles.md, p. 180 panel 010. Truck and Major End Items Control Sheet uses singular Truck. Eleven rows each have three cargo lines. “Trucks with” headings do not directly express supply quantities. The printed capacity key is separate and “na” is not zero. Returned items lack individual dedicated columns.",
+      "data/logs/reviews/supplies.md, pp. 180–181 panels 011 and 113. Supply Dump Control Sheet uses singular Dump as in §4.54. Twelve rows include a dump number despite its lack of effect. Seven requisition rows include “Empty” Trucks and Replacement Points. Requests establish neither dispatch nor receipt. Duplicated quantities have no precedence rule here.",
+      "Forces Supply Summary separates needs from seven rows of availability by dump or trucks. Its per-Opstage heading includes explicitly weekly Stores. September print p. 4 §59.45 concerns initial truck loading beyond listed supply, without changing the form descriptions."
+    ],
+    "issues": [
+      {
+        "id": "summary-name",
+        "reading": "net",
+        "description": "No form bears the General Supply Net Sheet title. Forces Supply Summary lacks an explicit incoming-supply column.",
+        "alternatives": [
+          "The summary may be the intended aid under a different title.",
+          "The described net record may require a distinct or supplemental aid."
+        ],
+        "proposed": "Keep both titles and avoid assigning a printed field to incoming supply without further evidence.",
+        "impact": "Equating the titles could merge available, incoming and expected quantities.",
+        "addenda": [
+          "addendum-3-6",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-6": {
+    "author": "s07-record-keeping-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "parts",
+        "page": 11,
+        "column": 2,
+        "box_pt": [
+          212,
+          664,
+          390,
+          770
+        ],
+        "verbatim": "[4.6] INVENTORY OF GAME PARTS\nOne Game-Map (five sections)\nNine sheets of 200 die-cut counters (1800 total)\nOne Land Game Rules Booklet\nOne Air & Logistics Game Rules Booklet\nTwo Charts & Tables Booklets\nOne 5/8″ and one 3/8″ plastic die\nOne Game Box assembly\nOne 22” × 34” log sheet\nOne Historical Article Booklet",
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "page": 11,
+        "column": 3,
+        "box_pt": [
+          397,
+          39,
+          576,
+          125
+        ],
+        "verbatim": "If any parts are missing or damaged, write, fill out the enclosed Complaint Card and return to SPI for replacement. Note: The process used to manufacture counters sometimes results in images being slightly off-center or in colors spilling along the edges of differently colored counters. Counters displaying such minor imperfections cannot be replaced by SPI. Only in cases where the counters are not legible can SPI supply replacement parts.",
+        "confidence": "high"
+      },
+      {
+        "id": "introduction",
+        "page": 11,
+        "column": 3,
+        "box_pt": [
+          397,
+          143,
+          576,
+          305
+        ],
+        "verbatim": "THE LAND GAME\nIn the Land Game, the Players deal with the fine distinctions of terrain and local and variable weather encountered by the actual combatants. The interlocking and detailed movement and combat systems permit the Players to recreate real time and space “continuous” movement and combat. The organization and equipment rules create voluminous options, allowing the Players to deploy and maneuver company level and larger forces with equal ease while at the same time differentiating between raw, poorly motivated, or badly armed units and veteran, well motivated, well equipped forces as well as changes in the same unit from one state to the other.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "map-counters",
+        "readings": [
+          "parts"
+        ],
+        "modality": "definition",
+        "normalized": "One Game-Map in five sections and nine sheets of 200 die-cut counters each, 1800 counters total.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "booklets",
+        "readings": [
+          "parts"
+        ],
+        "modality": "definition",
+        "normalized": "One Land Game Rules Booklet, one Air & Logistics Game Rules Booklet, two Charts & Tables Booklets and one Historical Article Booklet.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "parts"
+        ],
+        "modality": "definition",
+        "normalized": "One 5/8-inch and one 3/8-inch plastic die, one Game Box assembly and one 22 by 34 inch log sheet.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "claim",
+        "readings": [
+          "replacement"
+        ],
+        "modality": "requirement",
+        "normalized": "The printed procedure directs the owner to write, fill out the enclosed Complaint Card and return it to SPI for replacement.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": [
+          "Game owner"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Parts are missing or damaged."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Minor counter imperfections are excluded."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "defects",
+        "readings": [
+          "replacement"
+        ],
+        "modality": "prohibition",
+        "normalized": "SPI excludes replacement for minor imperfections such as slightly off-center images or color spill at edges.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": [
+          "SPI"
+        ],
+        "timing": null,
+        "preconditions": [
+          "The affected counters remain legible."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "illegible",
+        "readings": [
+          "replacement"
+        ],
+        "modality": "permission",
+        "normalized": "For counter printing defects, SPI can supply replacements only in cases of illegibility.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": [
+          "SPI"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Counters are illegible."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "land",
+        "readings": [
+          "introduction"
+        ],
+        "modality": "commentary",
+        "normalized": "The separate Land Game introduction describes terrain and local weather, continuous movement and combat, company-level and larger forces, differences in experience, motivation and equipment and changes in unit condition.",
+        "scope": "Physical game inventory and replacement instructions",
+        "actor": [
+          "Land Game Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-5",
+        "relation": "context",
+        "reason": "One physical log sheet is consistent with multiple form types and player copies."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript flattens the inventory and changes heading case. Column 3 begins with the replacement procedure, then a distinct unnumbered THE LAND GAME heading absent from the transcript. Its introduction is preserved separately from the inventory. These are historical instructions, with no inference of present replacement availability.",
+      "No direct inventory revision found in pp. 45–46 or September print pp. 1–4. September p. 1 §4.3 says there are no loose paper sheets for charts. It does not remove the listed log sheet."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
