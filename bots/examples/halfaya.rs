@@ -1,11 +1,18 @@
-//! September 1940 static motorized survey. §§64.3, 60.31 and 60.41 supply
-//! the origin only. See engine/fixtures/geography.md for §§8.33–47 and
+//! September 1940 static motorized survey and separate live rehearsal.
+//! In the static survey §§64.3, 60.31 and 60.41 supply only the origin.
+//! See engine/fixtures/geography.md for §§8.33–47 and
 //! September correction 021. The budget is hypothetical. No inference of
 //! motorization, traffic, stacking, control, fuel or permission to enter any
-//! occupied hex. No unit moves and no breakdown check is rolled.
+//! occupied hex. The live example uses the synthetic Land battalion in
+//! engine/fixtures/halfaya-movement.md, independent of the opening roster.
+//! Keep Setup, dice and the full audit on the host.
 use cna_engine::{
     board::CampaignBoard,
-    geography::Geography,
+    breakdown::Vehicle,
+    geography::{EntryCost, Geography},
+    halfaya::{self, Halfaya, Receipt, Setup, Window},
+    land_cycle::SupplyUnit,
+    protocol::Move,
     roster::{self, Roster},
     Side,
 };
@@ -69,7 +76,12 @@ impl Survey {
 // Dijkstra over public neighbors. Keep one cheapest label per hex, breaking
 // ties on BP then stable expansion order. Never ask for full routes or for
 // the occupants of an intermediate hex. None means an unpriced crossing.
-fn choose(origin: Hex, budget: u16, goals: &[Hex]) -> Option<Vec<Hex>> {
+fn choose(
+    origin: Hex,
+    budget: u16,
+    goals: &[Hex],
+    crossing: impl Fn(Hex, Hex) -> Option<EntryCost>,
+) -> Option<Vec<Hex>> {
     let mut best = BTreeMap::from([(origin, ((0u16, 0u32), None))]);
     let mut queue = BinaryHeap::from([Reverse(((0u16, 0u32), origin))]);
     while let Some(Reverse((cost, here))) = queue.pop() {
@@ -81,10 +93,7 @@ fn choose(origin: Hex, budget: u16, goals: &[Hex]) -> Option<Vec<Hex>> {
         }
         for (_, neighbor) in CampaignBoard::atlas().neighbors(here).expect("board hex") {
             let next = neighbor.id;
-            let Some(step) = Geography::atlas()
-                .motorized_cost(here, next)
-                .expect("adjacent")
-            else {
+            let Some(step) = crossing(here, next) else {
                 continue;
             };
             let Some(cp) = cost.0.checked_add(step.half_cp).filter(|cp| *cp <= budget) else {
@@ -158,7 +167,11 @@ pub fn practice(
     price(
         survey,
         origin,
-        choose(origin, survey.budget_half_cp, &goals),
+        choose(origin, survey.budget_half_cp, &goals, |from, to| {
+            Geography::atlas()
+                .motorized_cost(from, to)
+                .expect("adjacent")
+        }),
     )
 }
 
@@ -179,6 +192,101 @@ pub fn replay(
         return Err(Error::Mismatch);
     }
     Ok(result)
+}
+
+pub mod policy {
+    use super::{canonical, choose, Hex};
+    use cna_engine::halfaya::{quote, View};
+
+    /// One fresh §32.23–24 tank battalion. Two Fuel Points cover the
+    /// movement irrespective of TOE count. Only the owner view and public
+    /// quotes enter the choice. A denial identifies no particular blocker.
+    pub fn plan(view: &View, goal: &str, denied: Option<&[Hex]>) -> Option<Vec<Hex>> {
+        if view.tank.mobile == 0 || view.supply.as_ref()?.fuel < 2 {
+            return None;
+        }
+        let origin = canonical(&view.hex).ok()?;
+        let goal = canonical(goal).ok()?;
+        let budget = view
+            .allowance
+            .remaining_half_cp()
+            .min(view.budget_half_cp.into()) as u16;
+        let search = |omit: Option<&[Hex]>| {
+            choose(origin, budget, &[goal], |from, to| {
+                let edge = [from, to];
+                if omit == Some(&edge[..]) {
+                    return None;
+                }
+                quote(&edge).ok()
+            })
+        };
+        match denied {
+            None => search(None),
+            // Every distinct simple path omits at least one old edge.
+            // Compare all such searches locally, submit only one alternative.
+            Some(path) => path
+                .windows(2)
+                .filter_map(|edge| search(Some(edge)))
+                .min_by_key(|path| {
+                    let cost = quote(path).expect("priced simple path on the 25-cell patch");
+                    (cost.half_cp, cost.half_bp)
+                }),
+        }
+    }
+}
+
+/// Host driver. Re-read the seat after a real denial. Stop after a second
+/// denial and propagate unexpected errors without trying another path.
+/// Halfaya records each submitted order, including refusals, for replay.
+pub fn drive(
+    game: &mut Halfaya,
+    actor: Side,
+    goal: &str,
+) -> Result<Option<Receipt>, halfaya::Error> {
+    let mut denied = None;
+    loop {
+        let view = game.view(actor)?;
+        let Some(path) = policy::plan(&view, goal, denied.as_deref()) else {
+            return Ok(None);
+        };
+        let order = Move {
+            expected_revision: view.revision,
+            path: &path,
+        };
+        match game.submit(actor, order) {
+            Err(halfaya::Error::NotCleared) if denied.is_none() => denied = Some(path),
+            Err(halfaya::Error::NotCleared) => return Ok(None),
+            result => return result.map(Some),
+        }
+    }
+}
+
+/// Private fixture. The host can certify the three Clear hexes but may
+/// withhold traffic clearance for the connecting C4119/C4019 track.
+pub fn opening(origin: Hex, track_clear: bool) -> Setup {
+    let occupancy: Vec<_> = ["C4018", "C4019", "C4119"].map(String::from).into();
+    Setup {
+        owner: Side::Commonwealth,
+        origin: origin.into(),
+        mobile: 1,
+        bar: Vehicle::TankRightOne,
+        limit_half_cp: 8,
+        supply: Some(SupplyUnit {
+            hex: origin.into(),
+            fuel: 4,
+            ammo: 0,
+        }),
+        window: Window {
+            eligible: true,
+            traffic: if track_clear {
+                occupancy.clone()
+            } else {
+                vec![]
+            },
+            occupancy,
+        },
+        dice: Some([5, 6]),
+    }
 }
 
 #[cfg(not(test))]
@@ -212,6 +320,33 @@ fn main() {
                 "{} → {goal}   abstain, no priced route within budget",
                 record.origin
             ),
+        }
+    }
+
+    println!("Private host rehearsal, synthetic Land battalion");
+    let mut denied = opening("C4018", true);
+    denied.window.occupancy.retain(|id| id != "C4019");
+    for setup in [
+        opening("C4018", true),
+        denied,
+        opening("C4119", true),
+        opening("C4119", false),
+    ] {
+        let owner = setup.owner;
+        let mut game = Halfaya::new(setup.clone()).unwrap();
+        let stop = drive(&mut game, owner, "C4019").unwrap();
+        for attempt in &game.audit().attempts {
+            println!(
+                "{} {:?}",
+                attempt.path.join(" → "),
+                attempt.result.as_ref().map(|r| r.cost)
+            );
+        }
+        let replayed = Halfaya::replay(setup, game.audit()).unwrap();
+        assert_eq!(replayed.view(owner), game.view(owner));
+        assert_eq!(replayed.audit(), game.audit());
+        if stop.is_none() {
+            println!("Abstain");
         }
     }
 }

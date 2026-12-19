@@ -156,3 +156,161 @@ fn replay_reprices_crossings_and_rejects_changed_origins_and_new_exits() {
         Err(Error::InvalidRoute)
     );
 }
+
+mod live {
+    use super::halfaya::{drive, opening, policy};
+    use cna_engine::{
+        halfaya::{quote, Error, Halfaya, Setup},
+        Side::{Axis, Commonwealth},
+    };
+
+    fn check_replay(setup: Setup, game: &Halfaya) {
+        let owner = setup.owner;
+        let restored = Halfaya::replay(setup, game.audit()).unwrap();
+        assert_eq!(restored.audit(), game.audit());
+        assert_eq!(restored.view(owner), game.view(owner));
+    }
+
+    #[test]
+    fn direct_clear_or_two_real_denials_on_the_same_owner_view() {
+        let mut setup = opening("C4018", true);
+        setup.limit_half_cp = 6;
+        let mut clear = Halfaya::new(setup.clone()).unwrap();
+        let before = clear.view(Commonwealth).unwrap();
+        assert_eq!(drive(&mut clear, Axis, "C4019"), Err(Error::WrongSeat));
+        assert!(clear.audit().attempts.is_empty());
+        let moved = drive(&mut clear, Commonwealth, "C4019").unwrap().unwrap();
+        assert_eq!(clear.audit().attempts[0].path, ["C4018", "C4019"]);
+        assert_eq!((moved.cost.half_cp, moved.cost.half_bp), (4, 8));
+        assert_eq!(moved.after.hex, "C4019");
+        assert_eq!(moved.after.tank.mobile, 1);
+        assert_eq!(drive(&mut clear, Commonwealth, "C4018"), Ok(None));
+        assert_eq!(clear.audit().attempts.len(), 1);
+        check_replay(setup.clone(), &clear);
+
+        // No traffic certificate is required on the unmarked direct side.
+        // Withholding the destination also denies arrival via the track.
+        setup.window.occupancy.retain(|id| id != "C4019");
+        setup.dice = None;
+        let mut denied = Halfaya::new(setup.clone()).unwrap();
+        assert_eq!(denied.view(Commonwealth).unwrap(), before);
+        assert_eq!(drive(&mut denied, Commonwealth, "C4019"), Ok(None));
+        let attempts = &denied.audit().attempts;
+        assert_eq!(attempts.len(), 2);
+        assert_eq!(attempts[0].path, clear.audit().attempts[0].path);
+        assert_eq!(attempts[1].path, ["C4018", "C4119", "C4019"]);
+        for attempt in attempts {
+            assert_eq!(attempt.result, Err(Error::NotCleared));
+            assert_eq!(attempt.check, None);
+            assert_eq!(attempt.revision, before.revision);
+        }
+        assert_eq!(denied.view(Commonwealth).unwrap(), before);
+        check_replay(setup, &denied);
+    }
+
+    #[test]
+    fn denied_track_replans_once_and_only_the_accepted_stop_charges_and_draws() {
+        let mut setup = opening("C4119", true);
+        setup.supply.as_mut().unwrap().fuel = 2;
+        let mut clear = Halfaya::new(setup.clone()).unwrap();
+        let before = clear.view(Commonwealth).unwrap();
+        let track = drive(&mut clear, Commonwealth, "C4019").unwrap().unwrap();
+        assert_eq!((track.cost.half_cp, track.cost.half_bp), (2, 4));
+        assert_eq!(clear.audit().attempts[0].check, None);
+        check_replay(setup.clone(), &clear);
+
+        setup.window.traffic.clear();
+        setup.dice = Some([6, 5]);
+        let mut game = Halfaya::new(setup.clone()).unwrap();
+        assert_eq!(game.view(Commonwealth).unwrap(), before);
+        let stop = drive(&mut game, Commonwealth, "C4019").unwrap().unwrap();
+        let attempts = &game.audit().attempts;
+        assert_eq!(attempts.len(), 2);
+        assert_eq!(attempts[0].path, ["C4119", "C4019"]);
+        assert_eq!(attempts[0].result, Err(Error::NotCleared));
+        assert_eq!(attempts[0].check, None);
+        assert_eq!(attempts[1].path, ["C4119", "C4018", "C4019"]);
+        assert_eq!(attempts[1].check.unwrap().dice, [6, 5]);
+        assert_eq!(stop.after, game.view(Commonwealth).unwrap());
+        assert_eq!(stop.after.hex, "C4019");
+        assert_eq!(stop.after.revision, 1);
+        assert_eq!(stop.after.allowance.spent_half_cp(), 8);
+        assert_eq!(stop.after.tank.cumulative_half_bp, 16);
+        assert_eq!((stop.after.tank.mobile, stop.after.tank.broken), (0, 1));
+        assert_eq!((stop.spent_fp, stop.after.supply), (2, None));
+        check_replay(setup.clone(), &game);
+
+        // Replay consumes the recorded orders, with no goal or policy.
+        let mut changed = game.audit().clone();
+        changed.attempts[0].path = attempts[1].path.clone();
+        assert!(matches!(Halfaya::replay(setup.clone(), &changed), Err(1)));
+        let mut changed = game.audit().clone();
+        changed.attempts[1].check = None;
+        assert!(matches!(Halfaya::replay(setup, &changed), Err(2)));
+    }
+
+    #[test]
+    fn no_probe_when_short_of_fuel_cp_or_mobile_strength() {
+        for (fuel, cap, goal) in [
+            (None, 8, "C4019"),
+            (Some(1), 8, "C4019"),
+            (Some(2), 3, "C4019"),
+            (Some(2), 8, "C4018"),
+            (Some(2), 8, "C3921"),
+        ] {
+            let mut setup = opening("C4018", true);
+            setup.limit_half_cp = cap;
+            if let Some(fuel) = fuel {
+                setup.supply.as_mut().unwrap().fuel = fuel;
+            } else {
+                setup.supply = None;
+            }
+            let mut game = Halfaya::new(setup.clone()).unwrap();
+            let before = game.view(Commonwealth).unwrap();
+            assert_eq!(drive(&mut game, Commonwealth, goal), Ok(None));
+            assert_eq!(game.view(Commonwealth).unwrap(), before);
+            assert!(game.audit().attempts.is_empty());
+            check_replay(setup, &game);
+        }
+        // The host excludes zero mobile strength from a fresh window.
+        let mut view = Halfaya::new(opening("C4018", true))
+            .unwrap()
+            .view(Commonwealth)
+            .unwrap();
+        view.tank.mobile = 0;
+        assert_eq!(policy::plan(&view, "C4019", None), None);
+    }
+
+    #[test]
+    fn unknown_crossing_never_becomes_clear_and_over_budget_detour_stays_local() {
+        assert_eq!(quote(&["C4019", "C4020"]), Err(Error::Unpriced));
+        for cap in [4, 5] {
+            let mut setup = opening("C4019", true);
+            setup.limit_half_cp = cap;
+            for hex in ["C4120", "C4020"] {
+                setup.window.occupancy.push(hex.into());
+                setup.window.traffic.push(hex.into());
+            }
+            let mut game = Halfaya::new(setup.clone()).unwrap();
+            let result = drive(&mut game, Commonwealth, "C4020").unwrap();
+            if cap == 4 {
+                assert!(result.is_none());
+                assert!(game.audit().attempts.is_empty());
+            } else {
+                assert_eq!(result.unwrap().cost.half_cp, 5);
+                assert_eq!(game.audit().attempts[0].path, ["C4019", "C4120", "C4020"]);
+            }
+            check_replay(setup, &game);
+        }
+
+        let mut setup = opening("C4119", false);
+        setup.limit_half_cp = 7;
+        let mut game = Halfaya::new(setup.clone()).unwrap();
+        let before = game.view(Commonwealth).unwrap();
+        assert_eq!(drive(&mut game, Commonwealth, "C4019"), Ok(None));
+        assert_eq!(game.audit().attempts.len(), 1);
+        assert_eq!(game.audit().attempts[0].result, Err(Error::NotCleared));
+        assert_eq!(game.view(Commonwealth).unwrap(), before);
+        check_replay(setup, &game);
+    }
+}
