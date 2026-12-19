@@ -351,3 +351,11 @@ The [base Land cycle](../engine/src/land_cycle.rs) `21aa1f9` needs changes to ad
 The [geography correction](../engine/fixtures/geography.md) `658d627` records the September 001 escarpment at D2228–D2328 with unknown high side and no price. The [Halfaya stop](../engine/src/halfaya.rs) `0cfe2b5`, wired at `5dc60ba`, awaits independent review. It uses a synthetic tank battalion, host-certified occupancy and route benefits, and §32 supply. Only the 27 supported crossings have prices. C4019–C4020 remains unresolved.
 
 The [§14 exchange](../engine/src/armor.rs) `285143e`, wired at `4a07c7f`, passed arithmetic review only within the single homogeneous tank unit per side fixture. Correct the allocation of casualties between split commitments after damage and resolve disclosure before accepting a join.
+
+### Opening and combat practice checks
+
+2026-12-19 · Independent rechecks passed for the [Matruh corrections and private city proposals](../engine/fixtures/setup.md) `30a3b74` and `7d4c054` across all 80 city pairs, and for the separate [September escarpment](../engine/fixtures/geography.md) `658d627`. The [certified Halfaya stop](../engine/src/halfaya.rs) `0cfe2b5`, wired at `5dc60ba`, passed for all 27 priced crossings in both directions. These scopes may proceed to practice. Unpriced sides and final deployment remain open.
+
+The [Land cycle](../engine/src/land_cycle/tests.rs) `cd8cc67` passed the repeated dice and complete replay recheck with a host-supplied attempt count. Intermediate §10.16 answers remain open. The [barrage policies](../bots/tests/barrage.rs) `2b6dcd9` passed in both §32 and §48 windows through Retreat Before Assault. Disclosed plots survive a bad roll and host reconstruction using an intact ordered private journal. Persistent storage and rollback protection remain open.
+
+The [armor correction](../engine/src/armor.rs) `189a687` awaits recheck. Both shots freeze before each owner privately allocates the required losses between firing and assault. The supported count is the minimum sufficient loss in a homogeneous unit. Voluntary extra losses remain unresolved. Withhold numerical strengths pending resolution of §11.36 versus the §3.62 addendum. Even a disclosed zero column can identify one firing point.
