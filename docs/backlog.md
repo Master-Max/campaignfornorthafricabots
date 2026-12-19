@@ -234,7 +234,7 @@ The [seeded Land schedule](../bots/tests/land_turn.rs) at `29ab004` passed for a
 
 2026-12-19 · The lead accepted the [Land cases](../engine/fixtures/land-costs.md) for practice policies within four limits. Stage spending covers ordinary units and leaves fractional DP rounding open. Ordinary contact excludes post-assault contact without a ZOC. Assault or probe morale preserves the missing roll 56 at −4. Construction covers one new fort or mine project on undisputed terrain, excluding city rebuilds and simultaneous work.
 
-[Repeated stops](../engine/src/transit.rs) at `28aa216` remain provisional. A Valentine with 6 FP taking three Clear entries twice would need 12 FP billed separately or 9 FP accumulated. Both reject the second move. Strict mode reported `UnresolvedFuelSegments` instead of insufficient fuel. Recheck the correction at `087a7bc` against the 9 FP case, where the readings disagree, before a bot relies on the rejection reason. The [general fuel dispute](ambiguities.md) remains open.
+[Repeated stops](../engine/src/transit.rs) at `28aa216` remain provisional. A Valentine with 6 FP taking three Clear entries twice would need 12 FP billed separately or 9 FP accumulated. Both reject the second move. Strict mode reported `UnresolvedFuelSegments` instead of insufficient fuel. The correction at `087a7bc` and the 9 FP case, where the readings disagree, received a [later privacy recheck](#land-practice-and-debug-replay). The [general fuel dispute](ambiguities.md) remains open.
 
 ### Supply and capacity policies
 
@@ -250,7 +250,7 @@ The lead accepted [contact and allowance together](../bots/tests/land_contact.rs
 
 [Friendly occupancy](../engine/src/occupancy.rs) at `c17d41f` passed bounded review for practice. Check passage and the final stop for one stack on a complete friendly patch, using [independent examples](../engine/fixtures/occupancy-reserve.md). Separate orders finish sequentially. Simultaneous exchanges, retreat, movement permission and payment remain outside this pass.
 
-The [repeated movement policy](../bots/tests/transit.rs) at `d84ea05` passed provisionally with per-segment billing, authorized repeat windows and recorded commands. Strict mode still needs independent recheck after `e36d73b`. Repeat the [6 and 9 FP cases](#land-costs-and-repeated-stops) with and without private route restrictions. The fuel rejection must stay identical across hidden variants, preserving the first stop and unused dice.
+The [repeated movement policy](../bots/tests/transit.rs) at `d84ea05` passed provisionally with per-segment billing, authorized repeat windows and recorded commands. See the [strict-mode recheck](#land-practice-and-debug-replay) for the 6 and 9 FP cases.
 
 ### Supply and campaign practice reviews
 
@@ -258,10 +258,29 @@ The [repeated movement policy](../bots/tests/transit.rs) at `d84ea05` passed pro
 
 [Campaign decisions and replay](../bots/tests/campaign_boundaries.rs) at `49c6e34` passed for dates, weather disagreements, withdrawals, early endings and scoring from supplied snapshots. The host provides occupation, supply and other scoring facts. Intervening turns and the seasonal dispute remain open.
 
-### Reviews in progress
+### Water convoy integration
 
-2026-12-19 · The [reserve windows](../engine/src/reserve.rs) at `fe77cae` (wired at `8dc7e84`) remain under review. Use the [existing reserve questions](reserves-review.md) when choosing host interpretations. `held_move` distinguishes schedule exclusion, a normally charged safe step and a free safe step (§18.22). `probe_counts_for_i` controls the first-release assault limit (§18.23). `probe_earns_ii_dp` and `dp_each_engagement` control Probe inclusion and repeat awards (§18.24). `noncombat_counts` affects the ordinary proximity test once the immediate release exception expires (§§18.25 and 8.23). None fixes a default ruling.
+2026-12-19 · The lead accepted the [water and load interaction](../bots/tests/water_convoy.rs) at `0a39b7a` for one eligible second-line medium convoy after arrival at a Major City or a Bir with a real dump. The policy reserves 3 CP before discovery. A draw costs 1 CP. Only a positive yield incurs the separate 2 CP load. The seat can then unload surplus. Only that unload credits the dump.
 
-The [water convoy join](../bots/tests/water_convoy.rs) at `0a39b7a` remains under review. The [open logistics questions](../data/ambiguities/land-logistics.json) distinguish the 1 CP draw and provisional 2 CP load from the unresolved Bir overflow with room for only 100 points. They also track same-stage reload and fractional Hot Weather fuel loss.
+This pass assumes room for all 400 possible Water Points at a Bir. The [logistics questions](../data/ambiguities/land-logistics.json) retain the 100-room case, whether a draw itself puts water aboard, and whether the dump receives it first. Same-stage reload and fractional Hot Weather fuel loss remain open.
 
-Debugging work continues on [rejected order explanations](../engine/tests/diagnostics.rs) at `b184d6c` and replay of recorded intents. Compare the authorized view, rejection and unchanged revision against the original run. Keep host inputs and dice private, and replay the recorded choice even if today's policy would choose differently. No gate changed.
+### Opposed Land reviews
+
+2026-12-19 · The lead accepted two independent engine reviews for practice bots against the [opposed Land cases](../engine/fixtures/opposed-land.md).
+
+- [Reaction](../engine/src/response.rs) `165b1c8`, registered at `e5add30`, covers one ordinary independent motorized combat unit on the Clear patch during the opposing G.1. The host freezes the phasing move during the offer and supplies current entry facts. Fuel, breakdown, stacking and outside changes to the unit still need coordination.
+- [Private barrage plots](../engine/src/secrets.rs) `996130c`, registered at `fd3e080`, cover one seat per side with blind targets and simultaneous attack totals at settlement. The host establishes eligibility, CP and ammunition. Combat results, losses, expenditure and other audiences remain open.
+
+### Land practice and debug replay
+
+2026-12-19 · The published checkpoint `6d2c11a` includes the [repeated movement policy](../bots/tests/transit.rs) at `d84ea05`. The lead accepted this practice pass for host-authorized windows and provisional per-segment billing. The [strict privacy correction](../engine/src/transit.rs) at `e36d73b` passed independent recheck. For a Valentine attempting a second three-entry leg after a first leg of three entries, 6 FP at the start is insufficient under either reading. With 9 FP the readings disagree. Neither rejection discloses private route restrictions. The first stop remains spent and the next draw stays unused. The [billing dispute](ambiguities.md#cases-that-change-movement) and wider transit join remain open.
+
+The fresh independent recheck at `6d2c11a` passed 48 checks across these bounded exercises.
+
+- [Friendly occupancy](../bots/tests/occupancy.rs) `03ecd6d` uses synthetic battalions on the Clear patch. The seat chooses a passage and a legal stop as occupancy changes. Campaign rosters, simultaneous exchanges and retreat remain outside that pass.
+- [Reserve practice](../bots/tests/reserve.rs) `6d2c11a` covers release, holding and movement restrictions across idle segments under explicit host readings. Replay trusts the host’s final idle proximity input. Different hidden proximity can produce the same visible history and different eligibility for the next move. Both reserve and occupancy still need their wider joins.
+- [Offline transit debugging](../bots/tests/debug_transit.rs) `ecc31eb` replays recorded choices and [rejection explanations](../engine/tests/diagnostics.rs) `b184d6c`. Compare the owner’s view, unchanged revision and balances after rejection. Keep the recording with the host because it includes private inputs and unused dice.
+
+The [reserve windows](../engine/src/reserve.rs) at `fe77cae` were registered at `8dc7e84`. Use the [existing reserve questions](reserves-review.md) when choosing host interpretations. `held_move` distinguishes schedule exclusion, a normally charged safe step and a free safe step (§18.22). `probe_counts_for_i` controls the first-release assault limit (§18.23). `probe_earns_ii_dp` and `dp_each_engagement` control Probe inclusion and repeat awards (§18.24). `noncombat_counts` affects the ordinary proximity test once the immediate release exception expires (§§18.25 and 8.23). None fixes a default ruling.
+
+The [morale practice](../bots/tests/morale.rs) at `2a4b681` awaits recheck after the malformed draw correction at `6e89f48`, which follows the published checkpoint. The [missing chart result](ambiguities.md#chart-questions) remains open. No gate changed.
