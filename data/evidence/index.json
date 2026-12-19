@@ -8,7 +8,7 @@
       "number": "1.0",
       "title": "INTRODUCTION",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 4,
@@ -172,7 +172,13 @@
           "A small mark before “familiar” on the scan appears to be noise. The reading copy omits it."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "p. 4 left. All four paragraphs match. Staffing and calculator advice remain guidance. The hex, week and unit scales retain their printed qualifications. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "698fab00c46c175d2e28dea85f50f173daca10bee4dc3fafd0fd42bc8fcc96b4"
+        }
       }
     },
     {
@@ -180,7 +186,7 @@
       "number": "2.0",
       "title": "HOW TO PLAY THE GAME",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 4,
@@ -240,7 +246,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "p. 4 left. Heading, commentary and CASES transition accounted for. The overview imposes no procedure. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "165e4cb095db2b5cfe857d78bc5e402ef1f687024c22260b770ee3522fd79fc5"
+        }
       }
     },
     {
@@ -248,7 +260,7 @@
       "number": "2.1",
       "title": "Organization of the Rules and How They Should Be Read",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 4,
@@ -551,7 +563,13 @@
           "The scan describes three parts but prints four numbered cases through §2.4. The description is retained without dropping the separate Playing Time case."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "p. 4 left to middle. Verified the split §5 sentence, reading order, section ranges, four combinations and 111 turns. Retain the printed three-part description alongside four numbered cases. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "e49f301221c8b89bac63e1328b861a859203ef656cb7b10052cb7450e06f4db3"
+        }
       }
     },
     {
@@ -559,7 +577,7 @@
       "number": "2.2",
       "title": "How the Game Is Set Up",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 4,
@@ -895,7 +913,13 @@
           "Raw OCR includes stray marks in the right margin and at the column break before “with game terms”. The introductory sentence continues from the middle column into the right column."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "p. 4 middle to right. Verified paper status fields, truck example, three TOE forms, one log per map counter, copies or designs, preparation and §60 practice. At-press §§3.61–62 limit opposing information. September setup corrections do not change this wording. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "c772499b1190f1d30e11acfde451981bb2591cb248f393cdc8bbbb6ff9df503b"
+        }
       }
     },
     {
@@ -1261,7 +1285,7 @@
       "number": "2.4",
       "title": "Playing Time",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 4,
@@ -1373,7 +1397,13 @@
           "The reading copy uses title case for the uppercase heading. On p. 5, raw OCR and the reading copy render a mark before “takes” as a quotation mark and italic “all” as “a//”. The example continues directly from “under” on p. 4 to “two hours” on p. 5."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "pp. 4–5. Verified the page join, at least 1200 playing hours, about 10 per turn and the under-two-hour example with both sides logistically exhausted. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "a51859d330654bb6240632f0cadace883dc3896a33532f2a91f73a607e10f97b"
+        }
       }
     },
     {
@@ -2718,7 +2748,7 @@
       "number": "7.0",
       "title": "INITIATIVE",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2810,7 +2840,13 @@
           "Raw OCR reads “17.0]” and inserts an apostrophe before “given army.” The scan reads “[7.0]” and “of a given army.”"
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "p. 13 middle. The rating determines who has the choice. The operational advantage is commentary, with no guaranteed first move or material superiority. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "e88230c1535404d2b9efe6fa2267348a90752597e5f74465c19ebe6ff270ffba"
+        }
       }
     },
     {
@@ -2818,7 +2854,7 @@
       "number": "7.1",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2903,7 +2939,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "accepted",
+          "notes": "p. 13 middle. The heading groups §§7.11–16 across two columns and adds no procedure. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "25c2db9ff93b5d8f4716c049c4e3b2531b892bbdc829d60c77ddba35c49ab42d"
+        }
       }
     },
     {
@@ -4117,7 +4159,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "orientation-initiative-independent-reader",
+          "outcome": "changes_requested",
+          "notes": "Verified the p. 13 pointer, all six p. 97 rows and three markers, p. 42 absence paragraph and five scenario passages including printed anomalies. Preserve the readings. Before acceptance, resolve or formally dispose of all five issues concerning date dependence, German unit scope, Rommel timing and presence, and later rolls in §§62.7 and 63.6. Neither addenda set settles them. See docs/initiative-sources.md for print and addenda checks.",
+          "at": "2026-12-19T15:39:55-05:00",
+          "digest": "74066fa21fd50c336e8e3b05e938eeed9f08539000ff7f282faf855318dfe07c"
+        }
       }
     },
     {
@@ -4163,7 +4211,7 @@
       "number": "8.11",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -4343,7 +4391,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Voluntary timing, opposing movement opportunities, CP expenditure, vehicle checks and route qualification verified. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "af5f39f569fb9ebc1a3b48ba687d9daa65abe981ba844618a31f1aae80ad2edb"
+        }
       }
     },
     {
@@ -4351,7 +4405,7 @@
       "number": "8.12",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -4459,7 +4513,13 @@
           "The word “retreating” spans a page boundary. The p. 13 region ends in “retreat-” and p. 14 begins “ing Player”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified both sides of the page break and the involuntary movement requirements. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "b12f84d5853d5768c1ad463ab7bd08d2d469b7792344245b5d6cd0071e0c9804"
+        }
       }
     },
     {
@@ -4467,7 +4527,7 @@
       "number": "8.13",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -4565,7 +4625,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified the §27.4 pointer, consecutive entry and aircraft qualification. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "5a9c5ecd881cff94189da0ccd82d63424781be5d2bffa353b6b08b848a777a9f"
+        }
       }
     },
     {
@@ -4573,7 +4639,7 @@
       "number": "8.14",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -4672,7 +4738,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified the immediate Segment stop and qualified attack language. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "29764007d7812a704321fbfb9b79385c8f0d0fe18282d17bbe17ad4b3df8411e"
+        }
       }
     },
     {
@@ -4680,7 +4752,7 @@
       "number": "8.15",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -4848,7 +4920,13 @@
           "Raw OCR doubles the opening quotation mark before “Contact” in condition 2. The reading copies restore a single pair of marks."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified the Segment trigger, §10.24 pointer and alternative 2 and 4 CP costs. Timing across cases remains open under §8.24. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "71ea9e611cac93a2abf9a61102450149a8fa86b908a1bf3df027ec4a8889a878"
+        }
       }
     },
     {
@@ -4856,7 +4934,7 @@
       "number": "8.16",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -4956,7 +5034,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified the §8.2 qualification and Cohesion consequence of exceeding CPA. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "c459c028bdd6641b414936309c24c3b159f81c8018b850a2760baacf2324d55d"
+        }
       }
     },
     {
@@ -5370,7 +5454,7 @@
       "number": "8.19",
       "title": "How to Move Units",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -5450,7 +5534,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified Commonwealth Land scope, direction, A2109 and unconditional timing. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "d184da9e549386fb3887d55006a5bcdc54e845d01fb9fdf71db625d109be5c9d"
+        }
       }
     },
     {
@@ -5477,7 +5567,7 @@
       "number": "8.21",
       "title": "The Concept of Continual Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -5621,7 +5711,13 @@
           "A stray “me” at the column break interrupts the OCR list after 6.26. The middle column begins “8.17, and 8.23.” The copies remove the artifact and restore “all actions” from “a//actions”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified the three exceptions across the column break, example and CP requirement. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "fe49cb49251f83855d93d94ab87da86fc723c1555ce3ec2a7c4611fdcdd9c41c"
+        }
       }
     },
     {
@@ -5629,7 +5725,7 @@
       "number": "8.22",
       "title": "The Concept of Continual Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -5757,7 +5853,13 @@
           "The copies remove a stray opening quote before “completed” and restore “all movement” from “a@// movement”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified movement completion before combat within each sequence and the repetition conditions. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "a38314117a47123a5555c98d9d0bccceefb27517d87e9fb49df13112e494926c"
+        }
       }
     },
     {
@@ -6128,7 +6230,7 @@
       "number": "8.25",
       "title": "The Concept of Continual Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -6249,7 +6351,13 @@
           "The scan prints “after all movement of other units cease.” The reading copies retain that wording."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "continual-movement-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Verified stationary repeat attacks, movement completion, Ammunition and CP conditions. See docs/continual-movement-review.md for scan and addenda checks.",
+          "at": "2026-12-19T20:40:00+00:00",
+          "digest": "df73f88773b540d7758d1fbf9389883533dbccdf5dcbf387336db16d4aaf7698"
+        }
       }
     },
     {

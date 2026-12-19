@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "f7923365e06ed495858a73265cc60e45e5bb595ec2fdacaf96a8001d839776d0",
+  "index_sha256": "5147f2a3c43068a9fd26356787f9371c41b8840da817b986a4d6f526f1887ddd",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
     "indexed": 1719,
-    "draft": 17,
+    "draft": 0,
     "disputed": 12,
-    "reviewed": 17
+    "reviewed": 34
   },
   "kind": {
     "rule": 1737,
@@ -27,9 +27,9 @@
       "total": 1,
       "status": {
         "indexed": 0,
-        "draft": 1,
+        "draft": 0,
         "disputed": 0,
-        "reviewed": 0
+        "reviewed": 1
       },
       "kind": {
         "rule": 1
@@ -46,9 +46,9 @@
       "total": 5,
       "status": {
         "indexed": 0,
-        "draft": 4,
+        "draft": 0,
         "disputed": 0,
-        "reviewed": 1
+        "reviewed": 5
       },
       "kind": {
         "rule": 5
@@ -150,9 +150,9 @@
       "total": 9,
       "status": {
         "indexed": 0,
-        "draft": 2,
+        "draft": 0,
         "disputed": 1,
-        "reviewed": 6
+        "reviewed": 8
       },
       "kind": {
         "rule": 9
@@ -174,9 +174,9 @@
       "total": 82,
       "status": {
         "indexed": 53,
-        "draft": 10,
+        "draft": 0,
         "disputed": 10,
-        "reviewed": 9
+        "reviewed": 19
       },
       "kind": {
         "rule": 80,
@@ -1355,28 +1355,11 @@
     }
   },
   "pending_review": [
-    "rule-1-0",
-    "rule-2-0",
-    "rule-2-1",
-    "rule-2-2",
-    "rule-2-4",
-    "rule-7-0",
-    "rule-7-1",
     "rule-7-2",
-    "rule-8-11",
-    "rule-8-12",
-    "rule-8-13",
-    "rule-8-14",
-    "rule-8-15",
-    "rule-8-16",
     "rule-8-17",
     "rule-8-18",
-    "rule-8-19",
-    "rule-8-21",
-    "rule-8-22",
     "rule-8-23",
     "rule-8-24",
-    "rule-8-25",
     "rule-8-31",
     "rule-8-33",
     "rule-8-34",
