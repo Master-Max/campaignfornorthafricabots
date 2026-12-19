@@ -323,7 +323,7 @@ The [Land barrage](../engine/src/land_barrage.rs) at `7ef26dc`, wired at `d6424e
 
 ### Land cycle and assault decision practice
 
-2026-12-19 · Two [runnable examples](../bots/README.md) are under independent review. Both use synthetic positions and replay recorded decisions. Neither expands the competitive play gate.
+2026-12-19 · Independent review passed both [runnable examples](../bots/README.md) published at `3d3ab9e`, 13 focused tests and 15,552 independent chart and replay probes. These passes cover synthetic positions and recorded decisions. Competitive play remains gated.
 
-- [Land cycle](../bots/tests/land_cycle.rs) `d2cbcd1` exercises movement and private Reaction with separate seat views, §32 fuel and one voluntary segment per portion. Changing the rally goal, available fuel or concealed breakdown outcome tests the point at which a seat can act. The referee stops before combat or a disputed §8.53(c) reply.
-- [Assault decisions](../bots/tests/assault_decision.rs) `1b610ca` exercises turn 31 tank ratings, commitment and a defender’s §15.82 choice between standing and full withdrawal. The host retains the dice and stops on missing or overlapping losses, a prisoner check or disputed engagement. Historical availability, partial retreat, movement and casualty allocation remain open.
+- [Land cycle](../bots/tests/land_cycle.rs) `d2cbcd1` exercises movement and private Reaction with separate seat views, §32 fuel and one voluntary segment per portion. Changing the rally goal, available fuel or concealed breakdown outcome tests the point at which a seat can act. The referee stops before combat or a second approach where §8.53(c) Reaction eligibility remains disputed.
+- [Assault decisions](../bots/tests/assault_decision.rs) `1b610ca` exercises turn 31 tank ratings, commitment and a defender’s §15.82 choice between standing and full withdrawal. The host retains the dice and stops on missing or overlapping losses, a prisoner check or disputed engagement. Defense is fixed. Historical availability, partial retreat, movement, casualty settlement and general combat disclosure remain outside this pass.
