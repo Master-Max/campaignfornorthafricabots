@@ -1,0 +1,2893 @@
+{
+  "rule-19-6": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          32,
+          524,
+          209,
+          677
+        ],
+        "verbatim": "[19.6] REBUILDING DEPLETED UNITS The method of replacing TOE Strength Points and/or Rebuilding units is covered in Replacements (Case 20.4). It should be pointed out here, however, that no unit may ever be rebuilt or augmented to the point that it exceeds its printed ID Code Maximum TOE Strength. Example: The Italian Light Tank battalionsmay never have more than nine TOE Strength Points of Tanks. (Whether these can be Light and/or Medium is covered in Case 19.64). There are some cases, albeit rare, where the arriving TOE Strength is below the “paper” strength of the unit. This fact is usually listed in the TOE & Weapon System(s) section for that unit, and the Players may increase these units accordingly.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "procedure",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Use §20.4 for the method of replacing TOE Strength Points or rebuilding units.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Neither rebuilding nor augmentation may ever raise a unit above its printed ID Code Maximum TOE Strength.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Whenever rebuilding or augmenting",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-tanks",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Italian Light Tank battalions may hold at most nine tank TOE Strength Points. See §19.64 for tank types.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Italian Light Tank battalion"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "understrength",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Players may increase arrivals below paper strength toward that strength. The TOE & Weapon System(s) entry usually identifies these cases.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Arrival below paper strength"
+        ],
+        "legal_choices": [
+          "Increase up to the permitted ceiling"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-4",
+        "relation": "explicit",
+        "reason": "Replacement procedure."
+      },
+      {
+        "target": "rule-19-64",
+        "relation": "explicit",
+        "reason": "Tank mix."
+      },
+      {
+        "target": "rule-19-61",
+        "relation": "context",
+        "reason": "OA Chart maximum."
+      },
+      {
+        "target": "rule-19-68",
+        "relation": "context",
+        "reason": "Rebuilding window."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan runs “battalionsmay” together in the example."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-61": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          32,
+          701,
+          209,
+          748
+        ],
+        "verbatim": "[19.61] Units that have been depleted (reduced) by combat, attrition, etc., may be augmented by Replacements (see Case 20.4). No unit may ever be increased above its stated maximum TOE Strength Level (listed in the OA Chart for that unit).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "augment",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use Replacements to augment a reduced unit.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Depleted by combat, attrition or another cause"
+        ],
+        "legal_choices": [
+          "Assign Replacements to the depleted unit"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "maximum",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never increase a unit beyond its maximum TOE Strength Level on its OA Chart.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Any increase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-4",
+        "relation": "explicit",
+        "reason": "Replacement method."
+      },
+      {
+        "target": "rule-19-6",
+        "relation": "context",
+        "reason": "Printed ID Code ceiling."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-62": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          23,
+          395,
+          95
+        ],
+        "verbatim": "[19.62] Units that have been completely eliminated because of attrition on combat—not breakdown (i.e., no TOE Strength Points remaining) may not be rebuilt. However, HQ units that have lost all their assigned battalions may have new battalions assigned (up to the number listed on the OA Chart) as long as the HQ unit exists as a cadre.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "elimination",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "The printed “attrition on combat” elimination bars rebuilding when no TOE Strength Points remain.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "No TOE Strength Points remaining",
+          "Loss attributed to “attrition on combat”"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Breakdown excluded from this prohibition",
+          "See the incomplete addition for small units and §19.63 for HQs."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "cadre",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A surviving HQ cadre may receive new battalions up to the number listed on the OA Chart.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "All assigned battalions lost",
+          "HQ still exists as a cadre"
+        ],
+        "legal_choices": [
+          "Assign new battalions within the OA limit"
+        ],
+        "costs": null,
+        "effects": [
+          "New battalions become assigned to the HQ"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-19-62",
+        "relation": "addendum",
+        "reason": "Incomplete small-unit addition."
+      },
+      {
+        "target": "rule-19-63",
+        "relation": "context",
+        "reason": "Eliminated HQ counter."
+      },
+      {
+        "target": "rule-19-67",
+        "relation": "incoming",
+        "reason": "HQ as cadre."
+      }
+    ],
+    "addenda": [
+      "addendum-19-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "loss-cause",
+        "reading": "body",
+        "description": "The scan says “attrition on combat”.",
+        "alternatives": [
+          "Read as attrition or combat.",
+          "Limit the phrase to attrition in combat."
+        ],
+        "proposed": null,
+        "impact": "Determines whether noncombat attrition or other combat losses bar rebuilding.",
+        "addenda": [
+          "addendum-19-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "small-units",
+        "reading": "body",
+        "description": "The at-press addition names eliminated units with maximum TOE one or two without a predicate.",
+        "alternatives": [
+          "Allow recreation as an exception.",
+          "Apply the prohibition unless a separate rule authorizes recreation."
+        ],
+        "proposed": null,
+        "impact": "Changes which eliminated units can return.",
+        "addenda": [
+          "addendum-19-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-19-63": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          98,
+          395,
+          153
+        ],
+        "verbatim": "[19.63] If a HQ unit (counter) is eliminated, it may not be rebuilt unless at least 50% of its assigned units still exist and are not attached to other units. In such case, two Infantry Replacement Points may be used to revive the HQ. Otherwise it is gone for good.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "threshold",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "An eliminated HQ is permanently lost unless at least 50% of its assigned units both survive and are unattached to other units.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "HQ counter eliminated",
+          "Fewer than 50% meet both tests"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "HQ cannot return"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "revive",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Player may spend two Infantry Replacement Points to revive the eliminated HQ.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "At least 50% of its assigned units still exist and are not attached elsewhere"
+        ],
+        "legal_choices": [
+          "Spend two Infantry Replacement Points"
+        ],
+        "costs": [
+          {
+            "resource": "Infantry Replacement Points",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "HQ revival"
+          }
+        ],
+        "effects": [
+          "Revive HQ counter"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-62",
+        "relation": "context",
+        "reason": "General elimination rule."
+      },
+      {
+        "target": "rule-19-67",
+        "relation": "incoming",
+        "reason": "Formation cadre."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-64": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          155,
+          395,
+          379
+        ],
+        "verbatim": "[19.64] The use of Replacement Points is covered in Case 20.4. However, the following principles apply in using Replacement Points to rebuild units: a. Infantry Replacement Points may be used to rebuild a wide variety of Infantry-type units, as well as HQ and Engineer units; b. Artillery units may be rebuilt with any type of artillery guns. (Commonwealth Players may want, for historical purposes to limit their Medium Regiments to their Medium Guns and Field Regiments to their Field Guns, etc., but this is not a rule.) c. Tanks may be assigned to any Tank Battalion/Regiment. (Historically, the Commonwealth used a system of I- or Infantry-tanks, Cruiser Tanks, and Light Tanks. Historians familiar with this might want to follow this system; it is really unimportant on an Operational Level. The Italians used a similar system that is easier to discern.) d. Creation of Heavy Weapons Points requires the expenditure of Infantry Replacement Points and Gun Replacement Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "infantry",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Infantry Replacement Points can rebuild many Infantry-type units and also HQ and Engineer units.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": [
+          "Use Infantry Replacement Points for an eligible recipient"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Artillery units may be rebuilt with any type of artillery gun.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": [
+          "Select any artillery gun type"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "historical-guns",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Commonwealth Players may voluntarily match Medium and Field Regiments to corresponding guns for historical purposes. This is optional.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tanks",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Tanks may be assigned to any Tank Battalion or Regiment.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose any Tank Battalion or Regiment as recipient"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "historical-tanks",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The Commonwealth distinction among I- or Infantry-tanks, Cruiser Tanks and Light Tanks is optional at this scale. The Italians used a similar, easier-to-discern system.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "heavy-weapons",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Creating Heavy Weapons Points requires expenditure of both Infantry and Gun Replacement Points. Quantities are unspecified here.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Creating Heavy Weapons Points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Expend Infantry Replacement Points",
+          "Expend Gun Replacement Points"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-4",
+        "relation": "explicit",
+        "reason": "Use of Replacement Points."
+      },
+      {
+        "target": "rule-19-6",
+        "relation": "incoming",
+        "reason": "Italian tank example."
+      },
+      {
+        "target": "rule-19-63",
+        "relation": "context",
+        "reason": "HQ revival cost."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-65": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          381,
+          395,
+          418
+        ],
+        "verbatim": "[19.65] Armored Recce and Armored Car units use Recce points, usually, to rebuild. However, the Players may wish to use their Light Tanks to augment Recce units (see Case 20.6).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "usual",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Armored Recce and Armored Car units usually rebuild with Recce points.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "light-tanks",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Players may consider augmenting Recce units with Light Tanks.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Recce unit"
+        ],
+        "legal_choices": [
+          "Use Light Tanks subject to applicable upgrade restrictions"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-6",
+        "relation": "explicit",
+        "reason": "Printed reference leads to Axis Planned Replacement."
+      },
+      {
+        "target": "rule-20-5",
+        "relation": "context",
+        "reason": "Armored Car and Recce upgrades."
+      },
+      {
+        "target": "rule-20-51",
+        "relation": "context",
+        "reason": "Eligibility and Commonwealth exclusion."
+      },
+      {
+        "target": "rule-20-53",
+        "relation": "context",
+        "reason": "National equipment lists."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "upgrade-reference",
+        "reading": "body",
+        "description": "The printed §20.6 concerns Axis planning while §20.5 covers upgrades.",
+        "alternatives": [
+          "Apply §20.5 upgrade restrictions to Light Tank augmentation.",
+          "Read §19.65 as a separate augmentation option with §20.6 addressing supply."
+        ],
+        "proposed": null,
+        "impact": "Changes eligible units and equipment.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-19-66": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          420,
+          395,
+          547
+        ],
+        "verbatim": "[19.66] In an instance where a battalion assigned to a Parent Formation has either been eliminated entirely or has, for any reason, been assigned to another Formation, the assigned “space” for that battalion may be taken by another, previously unassigned, battalion. The latter battalion is then considered assigned to the new Parent, although it was not previously so. Example: The 42nd RTR of the 1st Army Tank Brigade is destroyed completely. The Commonwealth Player may assign, say, the 7th RTR to fill its place, even though the 7th RTR would not normally be allowed to be assigned to the 1st Army Tank Brigade. (It would be allowed to “switch” under Case 19.26).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "vacancy",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A previously unassigned battalion may fill a vacated assigned space.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Previous battalion eliminated entirely or assigned to another Formation for any reason",
+          "Replacement battalion previously unassigned"
+        ],
+        "legal_choices": [
+          "Fill the vacancy with the unassigned battalion"
+        ],
+        "costs": null,
+        "effects": [
+          "Incoming battalion becomes assigned to the new Parent"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "After destruction of the 42nd RTR, the Commonwealth Player may put the 7th RTR in its 1st Army Tank Brigade place despite ordinary assignment limits. The example also mentions switching under §19.26.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "42nd RTR completely destroyed"
+        ],
+        "legal_choices": [
+          "Assign 7th RTR to 1st Army Tank Brigade"
+        ],
+        "costs": null,
+        "effects": [
+          "7th RTR fills the former 42nd RTR slot"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-26",
+        "relation": "explicit",
+        "reason": "Commonwealth switch cited in example."
+      },
+      {
+        "target": "rule-19-23",
+        "relation": "context",
+        "reason": "Replacement of an eliminated assigned unit."
+      },
+      {
+        "target": "addendum-19-62",
+        "relation": "addendum",
+        "reason": "Occupied space on recreation."
+      }
+    ],
+    "addenda": [
+      "addendum-19-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-67": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          549,
+          395,
+          594
+        ],
+        "verbatim": "[19.67] The HQ unit for a Parent Formation is, for play purposes, its Cadre. As long as the HQ exists, that Parent Formation may be rebuilt by or Reassignments. If the HQ is eliminated, see Case 19.62 and 19.63.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cadre",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The HQ represents the Parent Formation’s Cadre for play purposes.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Throughout play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rebuild",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Parent Formation with surviving HQ may be rebuilt. The method reads “by or Reassignments”.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "HQ exists"
+        ],
+        "legal_choices": [
+          "Rebuild the Parent Formation"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "loss",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Consult §§19.62 and 19.63 when the HQ is eliminated.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "On HQ elimination",
+        "preconditions": [
+          "HQ eliminated"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-62",
+        "relation": "explicit",
+        "reason": "Printed referral upon HQ elimination."
+      },
+      {
+        "target": "rule-19-63",
+        "relation": "explicit",
+        "reason": "Printed referral upon HQ elimination."
+      }
+    ],
+    "addenda": [
+      "addendum-19-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "missing-method",
+        "reading": "body",
+        "description": "“by or Reassignments” leaves a method missing.",
+        "alternatives": [
+          "Supply Replacements as the missing alternative to Reassignments.",
+          "Only Reassignments are named here. Require separate authority for other methods."
+        ],
+        "proposed": null,
+        "impact": "Affects how a surviving cadre can reconstruct its formation.",
+        "addenda": [
+          "addendum-19-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-19-68": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          597,
+          395,
+          688
+        ],
+        "verbatim": "[19.68] Rebuilding units takes place in the Organization Phase only; it may not take place at any other time. For every two Replacement TOE Strength Points added to a unit, that unit (and its parent, if such is the situation) uses one Capability Point. A unit may earn Disorganization Points by taking on a large number of Replacement Points in an Operations Stage. Severely depleted units a Player wishes to so refit should be first moved to rear areas.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "window",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Rebuild units only in the Organization Phase.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase only",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recipient",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Receiving unit uses one Capability Point for every two Replacement TOE Strength Points added to the receiving unit.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Receiving unit"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Replacement TOE Strength Points added"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "two Replacement TOE Strength Points added to the receiving unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Parent of receiving unit uses one Capability Point for every two Replacement TOE Strength Points added to the receiving unit.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Parent of receiving unit"
+        ],
+        "timing": "Organization Phase (§19.68)",
+        "preconditions": [
+          "Replacement TOE Strength Points added",
+          "Receiving unit has a parent"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "two Replacement TOE Strength Points added to the receiving unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "disorganization",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Taking on many Replacement Points in one Operations Stage can cause Disorganization Points.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Receiving unit"
+        ],
+        "timing": "During an Operations Stage",
+        "preconditions": [
+          "Large replacement intake in one Operations Stage"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Possible Disorganization Points"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rear",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Move severely depleted units to rear areas before substantial refitting.",
+        "scope": "Rebuilding depleted units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Before refitting",
+        "preconditions": [
+          "Severe depletion and planned refit"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-48",
+        "relation": "context",
+        "reason": "CP costs of attaching replacements."
+      },
+      {
+        "target": "rule-20-49",
+        "relation": "context",
+        "reason": "Absorption limited to Reorganization Segment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "window-name",
+        "reading": "body",
+        "description": "The Organization Phase wording differs from the Reorganization Segment of §20.49.",
+        "alternatives": [
+          "Treat both as the same window.",
+          "Distinguish rebuilding from absorption and their timing."
+        ],
+        "proposed": null,
+        "impact": "Determines when replacements take effect.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "odd-points",
+        "reading": "body",
+        "description": "The rate specifies pairs without an odd-point rule.",
+        "alternatives": [
+          "Charge only completed pairs.",
+          "Charge a CP for a started pair as well."
+        ],
+        "proposed": null,
+        "impact": "Changes recipient and parent expenditure on odd intakes.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-19-7": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          698,
+          395,
+          709
+        ],
+        "verbatim": "[19.7] AXIS BATTLE GROUPS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This section governs Axis Battle Groups.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Section heading",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-71": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 30,
+        "column": 2,
+        "box_pt": [
+          217,
+          711,
+          395,
+          749
+        ],
+        "verbatim": "[19.71] The Germans — and to some extent the Italians — have the ability to form Battle Groups (Kampfgruppen) out of ad hoc units or from units from other divisions and brigades. The Germans",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          24,
+          582,
+          123
+        ],
+        "verbatim": "did this quite often, molding individual Battle Groups to fit an occasion. Therefore, at any time during an Organization Phase (and only then), the Axis Player may form Battle Groups with his units. All units must be in the same hex in the Organization Phase, and they must conform to Stacking Restrictions and the limits listed in the following Cases. Battle Group counters are provided to give HQ support. (These Battle Groups are given historical names, but can be used in any fashion.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "origin",
+        "readings": [
+          "start"
+        ],
+        "modality": "definition",
+        "normalized": "German and, to a lesser extent, Italian Battle Groups (Kampfgruppen) can draw on ad hoc units or units from other divisions and brigades.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "practice",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "commentary",
+        "normalized": "The Germans often tailored individual groups to the occasion.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "form",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "The Axis Player may form Battle Groups with his units at any time during an Organization Phase and only then.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": [
+          "All constituent units in the same hex",
+          "Stacking and applicable national limits met"
+        ],
+        "legal_choices": [
+          "Form a Battle Group from eligible units"
+        ],
+        "costs": null,
+        "effects": [
+          "Units form a Battle Group"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "All units must share a hex during the Organization Phase and observe stacking and subsequent case limits.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "support",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "definition",
+        "normalized": "Battle Group counters provide HQ support. Their historical names do not constrain their use.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§19.73 provides no actual Italian counters."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-72",
+        "relation": "context",
+        "reason": "German composition."
+      },
+      {
+        "target": "rule-19-73",
+        "relation": "context",
+        "reason": "Italian procedure and limits."
+      },
+      {
+        "target": "rule-9-0",
+        "relation": "context",
+        "reason": "Stacking restrictions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-72": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          126,
+          582,
+          172
+        ],
+        "verbatim": "[19.72] A German Battle Group can carry a maximum of four battalion sized units of any type, but there may be no more than one tank battalion and/or two infantry battalions. Up to two additional companies may be attached over this limit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "battalions",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A German Battle Group carries at most four battalion-sized units of any type, subject to the type limits.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player (German Battle Groups)"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "types",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not exceed one tank battalion and/or two infantry battalions within the four.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player (German Battle Groups)"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "companies",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Up to two additional companies may be attached above the battalion limit.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Axis Player (German Battle Groups)"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": [
+          "Attach up to two additional companies"
+        ],
+        "costs": null,
+        "effects": [
+          "Companies are additional to the battalion allowance"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-71",
+        "relation": "context",
+        "reason": "Formation requirements."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-73": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          174,
+          582,
+          265
+        ],
+        "verbatim": "[19.73] The Italians also formed Battle Groups, but on a limited basis. No actual counters are provided, but the Italian Player, if he wishes, may form Battle Groups using the list of Battle Groups on the Italian OA Sheet. Italian Battle Groups may have a maximum of three battalion-sized units, only two of which may be infantry and only one of which may be armor. One company-sized unit may be attached. No more than two Italian Battle Groups may be in existence at one time.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "list",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Italian Player may form Battle Groups using the list on the Italian OA Sheet. No actual counters are provided.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Italian Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": [
+          "Form a listed Italian Battle Group"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "composition",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "An Italian Battle Group may contain at most three battalion-sized units, including at most two infantry and at most one armor.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Italian Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "company",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "One company-sized unit may be attached.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Italian Player"
+        ],
+        "timing": "Organization Phase (§19.71)",
+        "preconditions": null,
+        "legal_choices": [
+          "Attach one company-sized unit"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "concurrent",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "No more than two Italian Battle Groups may exist simultaneously.",
+        "scope": "Axis Battle Groups",
+        "actor": [
+          "Italian Player"
+        ],
+        "timing": "At any one time",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-71",
+        "relation": "context",
+        "reason": "General Battle Group conditions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-8": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          279,
+          582,
+          355
+        ],
+        "verbatim": "[19.8] FORMING AD HOC AXIS ANTI-TANK BATTERIES The Axis Player may use his Anti-Tank Gun Replacement Points (his Marders will be especially useful) to form “ad hoc” units; i.e., new units not in the game. Essentially, he will be forming batteries of from 3 to 6 TOE Strength Points of any one AT gun.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "create",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use Axis Anti-Tank Gun Replacement Points to form new ad hoc units absent from the game.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": [
+          "Axis Anti-Tank Gun Replacement Points available"
+        ],
+        "legal_choices": [
+          "Form a new anti-tank battery"
+        ],
+        "costs": null,
+        "effects": [
+          "Allocate Anti-Tank Gun Replacement Points to the battery"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "battery",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A battery consists of 3 to 6 TOE Strength Points of one AT gun type.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "marders",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Marders are specifically suggested as useful.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-81",
+        "relation": "context",
+        "reason": "HQ capacity."
+      },
+      {
+        "target": "rule-19-83",
+        "relation": "context",
+        "reason": "Minimum initial assignment."
+      },
+      {
+        "target": "rule-19-86",
+        "relation": "context",
+        "reason": "Single type and capture restrictions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-81": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          354,
+          582,
+          390
+        ],
+        "verbatim": "[19.81] The Axis Player’s Brigade-Level HQ units (including Kampfgruppe) bearing an infantry-type symbol may contain up to six TOE Strength Points of anti-tank guns.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capacity",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "An Axis Brigade-Level HQ bearing an infantry-type symbol, including a qualifying Kampfgruppe, may contain up to six TOE Strength Points of anti-tank guns.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": [
+          "Brigade-Level HQ",
+          "Infantry-type symbol"
+        ],
+        "legal_choices": [
+          "Hold up to six anti-tank TOE Strength Points"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-82",
+        "relation": "context",
+        "reason": "Broader wording about any Brigade-Level HQ."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-82": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          389,
+          582,
+          453
+        ],
+        "verbatim": "[19.82] The Axis Player may augment any Brigade-Level HQ at any point in the game with Anti-tank TOE Strength Points if, at that point in time, all of his anti-tank units on the map (which includes the Tripoli-Tunisia boxes for this purpose) are at at least 67% of their maximum permitted TOE Strength.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "augment",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Axis Player may augment any Brigade-Level HQ with Anti-tank TOE Strength Points if each on-map Axis anti-tank unit is at least 67% of its own maximum permitted TOE Strength.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At any point in the game, testing strength at that time",
+        "preconditions": [
+          "Every on-map Axis anti-tank unit at or above 67% of its individual permitted maximum"
+        ],
+        "legal_choices": [
+          "Augment a qualifying HQ with anti-tank points"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "boxes",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Include the Tripoli-Tunisia boxes in the map for this strength test.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At the augmentation check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-81",
+        "relation": "context",
+        "reason": "Infantry-type symbol qualifier."
+      },
+      {
+        "target": "rule-19-68",
+        "relation": "context",
+        "reason": "Rebuilding timing."
+      },
+      {
+        "target": "rule-20-49",
+        "relation": "context",
+        "reason": "Absorption timing."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan and reading copy both repeat “at” in “at at least 67%”."
+    ],
+    "issues": [
+      {
+        "id": "symbol",
+        "reading": "body",
+        "description": "“any Brigade-Level HQ” is broader than §19.81.",
+        "alternatives": [
+          "Require the infantry-type symbol for all recipients.",
+          "Allow any brigade-level HQ, leaving §19.81 as a capacity rule for the specified subset."
+        ],
+        "proposed": null,
+        "impact": "Changes which HQs may receive guns.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "timing",
+        "reading": "body",
+        "description": "“at any point in the game” may interact with the usual rebuilding and absorption windows.",
+        "alternatives": [
+          "Allow immediate augmentation whenever the test passes.",
+          "Allow selection at any time but retain the normal absorption window."
+        ],
+        "proposed": null,
+        "impact": "Changes when HQs gain anti-tank capabilities.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-19-83": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          455,
+          582,
+          500
+        ],
+        "verbatim": "[19.83] The augmentation is performed by assigning anti-tank Replacement TOE Strength Points to the HQ as if the HQ is an anti-tank unit. The initial assignment must be at least three TOE Strength Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "transfer",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign anti-tank Replacement TOE Strength Points to the HQ as though it were an anti-tank unit.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "HQ receives assigned anti-tank Replacement TOE Strength Points"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "initial",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign at least three TOE Strength Points initially.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Initial assignment to the HQ",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-81",
+        "relation": "context",
+        "reason": "Six-point capacity."
+      },
+      {
+        "target": "rule-19-86",
+        "relation": "context",
+        "reason": "Type restrictions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-84": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          503,
+          582,
+          530
+        ],
+        "verbatim": "[19.84] The assigned Anti-Tank Replacement Points are trained at the Gun Replacement Point rate.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "training",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Train the assigned Anti-Tank Replacement Points at the Gun Replacement Point rate.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Assigned Axis Anti-Tank Replacement Points"
+        ],
+        "timing": "Replacement training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-43",
+        "relation": "context",
+        "reason": "Gun Replacement training schedule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-85": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          532,
+          582,
+          560
+        ],
+        "verbatim": "[19.85] An HQ that contains Anti-Tank TOE Strength Points possesses a CPA equal to that of those Anti-Tank Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "allowance",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The HQ has the same CPA as its Anti-Tank Points.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Augmented Axis HQ"
+        ],
+        "timing": "While holding Anti-Tank TOE Strength Points",
+        "preconditions": [
+          "HQ contains Anti-Tank TOE Strength Points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Set HQ CPA equal to Anti-Tank Point CPA"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-86": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          563,
+          582,
+          609
+        ],
+        "verbatim": "[19.86] The Axis Player may only assign a single type of anti-tank guns to a particular HQ (if they are eliminated completely he may begin again with any type of anti-tank gun). Note that captured anti-tank guns cannot be used to augment.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "type",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign only one anti-tank gun type to each HQ.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose a single eligible type"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "After complete elimination of the guns a new type may be selected."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "restart",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Axis Player may start again with any eligible gun type after the existing guns are entirely eliminated.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On restarting after complete gun loss",
+        "preconditions": [
+          "All previous anti-tank guns eliminated"
+        ],
+        "legal_choices": [
+          "Choose a new gun type"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Captured guns remain excluded."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "captured",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Captured anti-tank guns cannot be used for augmentation.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "HQ augmentation",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-87": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          611,
+          582,
+          639
+        ],
+        "verbatim": "[19.87] An augmented HQ retains a Stacking Point value of zero regardless of the number of AT points it currently contains.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stacking",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The augmented HQ retains zero Stacking Points regardless of current AT point count.",
+        "scope": "Ad hoc Axis anti-tank batteries",
+        "actor": [
+          "Augmented Axis HQ"
+        ],
+        "timing": "While augmented",
+        "preconditions": [
+          "Augmented HQ"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stacking Point value remains zero"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-9": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          642,
+          582,
+          671
+        ],
+        "verbatim": "[19.9] AUGMENTING COMMONWEALTH BATTALIONS WITH ANTI-TANK",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This section covers Commonwealth battalion augmentation with anti-tank guns.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Section heading",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-91": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          673,
+          582,
+          719
+        ],
+        "verbatim": "[19.91] Starting with the 75th Game-Turn (April 1, 1942), the Commonwealth Player may increase the capabilities of certain of his infantry battalions by giving them TOE Strength Points of Anti-Tank guns.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "start",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Beginning Game-Turn 75 (April 1, 1942), the Commonwealth Player may give certain infantry battalions Anti-Tank gun TOE Strength Points.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Starting Game-Turn 75 (April 1, 1942)",
+        "preconditions": [
+          "Eligible Commonwealth infantry battalion"
+        ],
+        "legal_choices": [
+          "Augment an eligible battalion"
+        ],
+        "costs": null,
+        "effects": [
+          "Battalion receives anti-tank gun TOE Strength Points"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-92",
+        "relation": "context",
+        "reason": "Eligible ratings."
+      },
+      {
+        "target": "rule-19-96",
+        "relation": "context",
+        "reason": "Parent regiment condition."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-92": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          403,
+          721,
+          582,
+          750
+        ],
+        "verbatim": "[19.92] Only those infantry battalions possessing a CPA Rating of 10 (whether or not they were historically motorized; i.e., CPA Rating of 10+)",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          26,
+          209,
+          46
+        ],
+        "verbatim": "and Offensive/Defense Close Assault Ratings of either 1/2 or 2/2 may be so augmented.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "mobility",
+        "readings": [
+          "start"
+        ],
+        "modality": "requirement",
+        "normalized": "Only infantry battalions rated CPA 10 qualify, with the parenthesis expressly including historically motorized 10+ units.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "From Game-Turn 75 (§19.91)",
+        "preconditions": [
+          "Infantry battalion",
+          "CPA 10 or historically motorized 10+"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assault",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "In addition to the CPA test, require Offensive/Defense Close Assault Ratings of 1/2 or 2/2.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "From Game-Turn 75 (§19.91)",
+        "preconditions": [
+          "CPA condition met",
+          "Offensive/Defense Close Assault Ratings 1/2 or 2/2"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-94",
+        "relation": "context",
+        "reason": "Capacities distinguish 10 and 10+."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-93": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          47,
+          209,
+          84
+        ],
+        "verbatim": "[19.93] These infantry unit’s characteristics change to now permit the unit to contain a second weapons system (i.e., Anti-Tank TOE Strength Points).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "system",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Eligible infantry units gain the ability to carry Anti-Tank TOE Strength Points as a second weapons system.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "From Game-Turn 75 (§19.91)",
+        "preconditions": [
+          "Eligible infantry unit"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Permit a second weapons system for anti-tank points"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-92",
+        "relation": "context",
+        "reason": "Eligible infantry."
+      },
+      {
+        "target": "rule-19-94",
+        "relation": "context",
+        "reason": "Capacity by historical motorization."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-94": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          87,
+          209,
+          141
+        ],
+        "verbatim": "[19.94] Each historically motorized infantry battalion (CPA of 10+) may contain 2 TOE Strength Points of anti-tank guns. Each historically non-motorized infantry battalion (CPA of 10) may contain one TOE Strength Point of Anti-Tank guns.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "motorized",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Each historically motorized infantry battalion (CPA 10+) may contain two anti-tank TOE Strength Points.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "From Game-Turn 75 (§19.91)",
+        "preconditions": [
+          "Eligible infantry battalion",
+          "Historically motorized (CPA 10+)"
+        ],
+        "legal_choices": [
+          "Carry up to two anti-tank TOE Strength Points"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "nonmotorized",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Each historically non-motorized infantry battalion (CPA 10) may contain one anti-tank TOE Strength Point.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "From Game-Turn 75 (§19.91)",
+        "preconditions": [
+          "Eligible infantry battalion",
+          "Historically non-motorized (CPA 10)"
+        ],
+        "legal_choices": [
+          "Carry up to one anti-tank TOE Strength Point"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-92",
+        "relation": "context",
+        "reason": "Eligibility."
+      },
+      {
+        "target": "rule-19-97",
+        "relation": "context",
+        "reason": "Current movement mode determines absorbed CPA."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-95": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          147,
+          209,
+          183
+        ],
+        "verbatim": "[19.95] The Anti-Tank Points are assigned to the infantry unit as regular Gun Replacement Points. They undergo training at the Gun Replacement Point rate.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "assign",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign Anti-Tank Points to the infantry unit as regular Gun Replacement Points.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "From Game-Turn 75 (§19.91)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Infantry unit receives assigned points as Gun Replacements"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "train",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Train those points at the Gun Replacement Point rate.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Anti-Tank Points"
+        ],
+        "timing": "Replacement training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-43",
+        "relation": "context",
+        "reason": "Gun Replacement training schedule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-96": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          186,
+          209,
+          224
+        ],
+        "verbatim": "[19.96] No Anti-Tank TOE Strength Points may be so assigned if, at that point in time, any anti-tank regiment assigned to the infantry battalions parent unit(s) is not at maximum TOE Strength.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "regiments",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Withhold assignment if any anti-tank regiment assigned to the infantry battalion’s parent unit(s) falls short of maximum TOE Strength.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "At the proposed assignment",
+        "preconditions": [
+          "At least one such assigned anti-tank regiment below maximum TOE Strength"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Block assignment to the infantry battalion"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-95",
+        "relation": "context",
+        "reason": "Assignment as Gun Replacement Points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-97": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          231,
+          209,
+          277
+        ],
+        "verbatim": "[19.97] Once the Anti-Tank Points have been absorbed by the infantry unit they possess the CPA of that infantry unit (i.e., a CPA of 10 if the infantry are walking or a CPA of 20 or 25 if the infantry are motorized).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "inherit",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Absorbed Anti-Tank Points take the receiving infantry unit’s CPA.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Absorbed Commonwealth Anti-Tank Points"
+        ],
+        "timing": "After absorption",
+        "preconditions": [
+          "Infantry unit has absorbed the points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Anti-Tank Points acquire infantry CPA"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "walking",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "When the infantry are walking, the absorbed points have CPA 10.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Absorbed Commonwealth Anti-Tank Points"
+        ],
+        "timing": "After absorption",
+        "preconditions": [
+          "Receiving infantry walking"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "CPA 10"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "When the infantry are motorized, the absorbed points have CPA 20 or 25.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Absorbed Commonwealth Anti-Tank Points"
+        ],
+        "timing": "After absorption",
+        "preconditions": [
+          "Receiving infantry motorized"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "CPA 20 or 25"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-94",
+        "relation": "context",
+        "reason": "Historical status controls capacity."
+      },
+      {
+        "target": "rule-20-49",
+        "relation": "context",
+        "reason": "Absorption procedure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-98": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          32,
+          279,
+          209,
+          307
+        ],
+        "verbatim": "[19.98] Anti-Tank TOE Strength Points do not affect any shell determinations of the infantry unit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "shells",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Anti-Tank TOE Strength Points leave all shell determinations of the infantry unit unchanged.",
+        "scope": "Commonwealth infantry anti-tank augmentation",
+        "actor": [
+          "Augmented Commonwealth infantry unit"
+        ],
+        "timing": "Whenever determining shells",
+        "preconditions": [
+          "Infantry unit augmented with anti-tank points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No change to shell determinations"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "addendum-19-62": {
+    "author": "s11-reorganization-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          217,
+          679,
+          395,
+          724
+        ],
+        "verbatim": "[19.62] (addition) Any eliminated unit whose maximum TOE Limit is one or two TOE Strength Points. If the unit’s assigned spot has been taken by the time it is recreated, it is treated as an independent unit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "fragment",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The fragment identifies eliminated units with maximum TOE Limit one or two TOE Strength Points. It states no operative rule.",
+        "scope": "Recreation of eliminated units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Following elimination",
+        "preconditions": [
+          "Eliminated unit",
+          "Maximum TOE Limit one or two TOE Strength Points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "low"
+      },
+      {
+        "id": "independent",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "If the assigned spot has already been taken when the unit is recreated, treat it as independent.",
+        "scope": "Recreation of eliminated units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "On recreation",
+        "preconditions": [
+          "Unit recreated",
+          "Assigned spot already taken"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Recreated unit treated as independent"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-62",
+        "relation": "context",
+        "reason": "Addition to the elimination prohibition."
+      },
+      {
+        "target": "rule-19-66",
+        "relation": "context",
+        "reason": "Vacated battalion slots may be filled."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "missing-predicate",
+        "reading": "body",
+        "description": "The first sentence ends after “Points.” The next assumes recreation without specifying authority.",
+        "alternatives": [
+          "Infer permission to recreate eliminated units with maximum TOE one or two.",
+          "Require separate authority for recreation and apply only the occupied-slot consequence."
+        ],
+        "proposed": null,
+        "impact": "Determines whether small eliminated units may return despite §19.62.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
