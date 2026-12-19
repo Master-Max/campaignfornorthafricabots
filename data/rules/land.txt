@@ -880,7 +880,7 @@ A unit that begins a Movement Segment in an enemy Zone of Control may move out o
 
 1. It may not move directly into an enemy Zone of Control (however, see Case 10.24); and
 
-2. It must pay a cost of two CP’s if the units are in ““Contact” (see Case 8.62); or
+2. It must pay a cost of two CP’s if the units are in “Contact” (see Case 8.62); or
 
 3. It must pay a cost of four CP’s if the units are “Engaged” (see Case 8.63).
 
@@ -890,7 +890,7 @@ Units may continue to move and fight as long as they wish, with certain restrict
 
 [8.17]
 
-Non-motorized units — those units with CPA’s of fen or less — may never voluntarily expend CP’s greater than 50% of their base CPA during their portion of the Operations Stage (An ‘8’ could not go higher than ‘12’, a ‘10’ no higher than ‘15’). Remember, Reaction and Retreat Before Assault are not voluntary movement in your own portion of an Operations Stage; they occur in the other player’s portion of the Operations Stage. Furthermore, no unit with a Cohesion Level of — 26 or worse may move.
+Non-motorized units — those units with CPA’s of ten or less — may never voluntarily expend CP’s greater than 50% of their base CPA during their portion of the Operations Stage (An ‘8’ could not go higher than ‘12’, a ‘10’ no higher than ‘15’). Remember, Reaction and Retreat Before Assault are not voluntary movement in your own portion of an Operations Stage; they occur in the other player’s portion of the Operations Stage. Furthermore, no unit with a Cohesion Level of — 26 or worse may move.
 
 [8.18]
 
@@ -910,21 +910,21 @@ Continual Movement generates certain problems in terms of Time-and-Space Relatio
 
 [8.21]
 
-Units are not limited as to the number of times they may move and engage in combat during a given Operations Stage except for Cases 6.26, me 8.17, and 8.23. Thus, a unit may move adjacent to an Enemy unit, engage it in combat, move away (or stay), engage the same or another unit in combat, etc., as the Phasing Player wishes. The unit simply expends CP’s for a//actions it performs.
+Units are not limited as to the number of times they may move and engage in combat during a given Operations Stage except for Cases 6.26, 8.17, and 8.23. Thus, a unit may move adjacent to an Enemy unit, engage it in combat, move away (or stay), engage the same or another unit in combat, etc., as the Phasing Player wishes. The unit simply expends CP’s for all actions it performs.
 
 [8.22]
 
-Within a given Movement/Combat Phase there may be several segments of Movement and Combat. These are, to a certain extent, regimented. In essence, the Phasing Player moves his units. He then, after all such movement is completed, resolves any combat. He may then again move any of his units (within the exceptions mentioned in 8.21); after all movement at that time is ‘ completed any combat necessitated or desired is resolved. This cycle is repeated until the Phasing Player no longer wishes to move his units or have combat. Remember, no combat occurs until a@// movement has ceased within each Sequence of Movement and Combat.
+Within a given Movement/Combat Phase there may be several segments of Movement and Combat. These are, to a certain extent, regimented. In essence, the Phasing Player moves his units. He then, after all such movement is completed, resolves any combat. He may then again move any of his units (within the exceptions mentioned in 8.21); after all movement at that time is completed any combat necessitated or desired is resolved. This cycle is repeated until the Phasing Player no longer wishes to move his units or have combat. Remember, no combat occurs until all movement has ceased within each Sequence of Movement and Combat.
 
 [8.23]
 
-Only those Phasing units that have finished a Movement Segment within two hexes of an enemy unit are free to move again. A Phasing unit that finishes its movement more than two hexes from an enemy combat unit may not continue to move during that Movement Phase, regardless of - the number of CP’s remaining, unless that is a unit that has been placed in Reserve Status (18.0).
+Only those Phasing units that have finished a Movement Segment within two hexes of an enemy unit are free to move again. A Phasing unit that finishes its movement more than two hexes from an enemy combat unit may not continue to move during that Movement Phase, regardless of the number of CP’s remaining, unless that is a unit that has been placed in Reserve Status (18.0).
 
 Players should note that Reserve Status is an exception to 8.22.
 
 [8.24]
 
-A Phasing unit that begins any Movement/Combat Phase in the Zone of Control of an Enemy unit must expend fwo CP’s to break “Contact’? — or four CP’s, if such position was brought about by an “Engaged”’ result on the Assault CRT — if it wishes to move. (Note, that in the case of an Engaged result, the presence of an enemy ZOC does not matter.)
+A Phasing unit that begins any Movement/Combat Phase in the Zone of Control of an Enemy unit must expend two CP’s to break “Contact” — or four CP’s, if such position was brought about by an “Engaged” result on the Assault CRT — if it wishes to move. (Note, that in the case of an Engaged result, the presence of an enemy ZOC does not matter.)
 
 [8.25]
 

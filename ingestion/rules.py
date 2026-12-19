@@ -151,6 +151,21 @@ def reflow(lines):
 # Scan-checked prose corrections after reflow. None identifies the continuation
 # before the page's first case. Keep the OCR and printed cross-references intact.
 PROSE_FIXES = {
+    (14, '8.15'): {'in ““Contact”': 'in “Contact”'},
+    (14, '8.17'): {'CPA’s of fen or less': 'CPA’s of ten or less'},
+    (14, '8.21'): {
+        'Cases 6.26, me 8.17, and 8.23': 'Cases 6.26, 8.17, and 8.23',
+        'for a//actions it performs': 'for all actions it performs',
+    },
+    (14, '8.22'): {
+        'at that time is ‘ completed': 'at that time is completed',
+        'until a@// movement has ceased': 'until all movement has ceased',
+    },
+    (14, '8.23'): {'regardless of - the number of CP’s': 'regardless of the number of CP’s'},
+    (14, '8.24'): {
+        'expend fwo CP’s to break “Contact’?': 'expend two CP’s to break “Contact”',
+        'an “Engaged”’ result': 'an “Engaged” result',
+    },
     (14, '8.31'): {
         'range from % CP for roads (for motorized units)':
             'range from ½ CP for roads (for motorized units)',

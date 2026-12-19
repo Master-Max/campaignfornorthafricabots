@@ -38,6 +38,26 @@ class RulebookTests(unittest.TestCase):
         for n in range(1, 182):
             self.assertTrue(Path(f'data/ocr/{n:03}.txt').read_text().strip(), n)
 
+    def test_continual_movement_preserves_printed_disagreements(self):
+        raw = Path('data/ocr/014.txt').read_text()
+        self.assertIn('CPA’s of fen or less', raw)
+        self.assertIn('must expend fwo CP’s', raw)
+        for suffix in ('txt', 'md'):
+            copy = (ROOT / f'land.{suffix}').read_text()
+            self.assertIn('CPA’s of ten or less', copy)
+            self.assertIn('greater than 50% of their base CPA', copy)
+            self.assertIn('‘8’ could not go higher than ‘12’, a ‘10’ no higher than ‘15’', copy)
+            self.assertIn('Cases 6.26, 8.17, and 8.23.', copy)
+            self.assertIn('CP’s for all actions it performs.', copy)
+            self.assertIn('no combat occurs until all movement has ceased', copy)
+            self.assertIn('regardless of the number of CP’s remaining', copy)
+            self.assertIn('Reserve Status is an exception to 8.22.', copy)
+            self.assertIn('must expend two CP’s to break “Contact” — or four CP’s', copy)
+        for page, number in ((13, '8.17'), (14, '8.18')):
+            phrase = 'CPA’s of fen or less'
+            sample = f'{page}\n[{number}] {phrase}'
+            self.assertEqual(list(blocks(page, sample))[-1][-1], [phrase])
+
     def test_motorized_road_fraction(self):
         raw = Path('data/ocr/014.txt').read_text()
         self.assertIn('The costs range from % CP', raw.split('\n')[129])
