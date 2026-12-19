@@ -4,13 +4,13 @@ Use **Terra** by default for high-volume manual inspection, transcription, compa
 
 Use **Luna** for small, bounded checks. Reserve **Astra** at high reasoning effort for small method studies and difficult adjudication when needed. Model agreement alone never establishes correctness. Every batch still needs a separate reader.
 
-Follow the [unattended worker guidance](../AGENTS.md). Use focused commands such as `cargo test --locked --offline --test seat_move` from `bots/` with existing build paths. Avoid cleanup traps, recursive removal and combined deletion commands. Never request approval, escalation or manual intervention, access child T3 threads or repackage a denied operation. Choose a permitted independent check or report the blocker and continue other work.
-
 ## Review a Rust mechanic
 
 Use only [focused extracted evidence](index.md#choose-evidence-first) for routine implementation, blind expected-result design, independent review and practice bots. Supply the relevant rule and continuation, corrections, chart cells with headings and notes, and any affected map or unit records. Keep citations to the extracted locations and their original page numbers.
 
 If specific data are missing, a transcription looks wrong or an interpretation remains unresolved, state the question before consulting a scan. Inspect only the relevant region. Cite the trigger, page, region and finding. Keep competing readings in the [ambiguity register](ambiguities.md).
+
+Run focused offline tests in the existing build paths. For example, run `cargo test --locked --offline --test seat_move` from `bots/` to check seat movement.
 
 1. **Scope one gameplay transition.** Name the incoming state and decisions, the order, what changes, which later steps consume the result and which interactions are excluded. Prioritize replayable integrations within one scenario over starting more isolated builds.
 2. **Work in parallel.** While the implementer codes, the lead gives a blind designer neutral starting conditions, proposed actions and the focused extracts. The agent derives outcomes and uncertainties before seeing code, tests or suggested answers. Keep those results for comparison.

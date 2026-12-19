@@ -2,9 +2,7 @@
 
 Keep all deliverables in the T3 UI. Never use ChatGPT Pages or send chatgpt.com document links. Show visuals inline in T3 and link files through the T3 file viewer.
 
-**Unattended work.** Never request approval, elevated permissions or manual intervention. Do not read or message child T3 threads. After a denial, never retry the operation in another form. Use a different safe check within current permissions or report the check as blocked and continue independent work. These instructions guide workers. T3 controls its own prompts.
-
-Run focused offline tests in the existing build paths. Avoid shell cleanup traps, recursive removal and commands that combine deletion with other work.
+Never request manual approval. If an action is denied, continue with permitted alternatives and report any remaining blocker.
 
 Start with [the task router](docs/index.md) and the current gate in [the work queue](docs/backlog.md). For engine dispatch use the [dependency table](docs/engine-work.md) and `python3 tools/engine_work.py --ready`. Use `.venv/bin/python -m campaign.lookup` for focused evidence. Read the extracted case, addenda and relevant chart or data records before editing. Keep identifiers as strings. Follow the [extraction workflow](ingestion/README.md) and [source register](ingestion/sources.md) for provenance and rebuilds. Use [game records](game/README.md) for semantic queries, [visualization](visualization/README.md) for source comparisons and [engine](engine/README.md) for headless Rust development and mechanic tests. Preserve the stable source, data and asset paths.
 
