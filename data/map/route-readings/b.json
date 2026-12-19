@@ -1,0 +1,420 @@
+{
+  "reader": "b",
+  "page": 189,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "cells": [
+    {
+      "slot": "B1119",
+      "printed": "1119",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1120",
+      "printed": "1120",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1121",
+      "printed": "1121",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1122",
+      "printed": "1122",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1123",
+      "printed": "1123",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1124",
+      "printed": "1124",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1125",
+      "printed": "1125",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1219",
+      "printed": "1219",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1220",
+      "printed": "1220",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1221",
+      "printed": "1221",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1222",
+      "printed": "1222",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1223",
+      "printed": "1223",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1224",
+      "printed": "1224",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1225",
+      "printed": "1225",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1319",
+      "printed": "1319",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1320",
+      "printed": "1320",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1321",
+      "printed": "1321",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1322",
+      "printed": "1322",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1323",
+      "printed": "1323",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1324",
+      "printed": "1324",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "B1325",
+      "printed": "1325",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    }
+  ],
+  "sides": [
+    {
+      "a": "B1119",
+      "b": "B1120",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1119",
+      "b": "B1219",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1120",
+      "b": "B1121",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1120",
+      "b": "B1219",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1120",
+      "b": "B1220",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1121",
+      "b": "B1122",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1121",
+      "b": "B1220",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1121",
+      "b": "B1221",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1122",
+      "b": "B1123",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1122",
+      "b": "B1221",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1122",
+      "b": "B1222",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1123",
+      "b": "B1124",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1123",
+      "b": "B1222",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1123",
+      "b": "B1223",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1124",
+      "b": "B1125",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1124",
+      "b": "B1223",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1124",
+      "b": "B1224",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1125",
+      "b": "B1224",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1125",
+      "b": "B1225",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1219",
+      "b": "B1220",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1219",
+      "b": "B1319",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1219",
+      "b": "B1320",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1220",
+      "b": "B1221",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1220",
+      "b": "B1320",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1220",
+      "b": "B1321",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1221",
+      "b": "B1222",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1221",
+      "b": "B1321",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1221",
+      "b": "B1322",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1222",
+      "b": "B1223",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1222",
+      "b": "B1322",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1222",
+      "b": "B1323",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1223",
+      "b": "B1224",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1223",
+      "b": "B1323",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1223",
+      "b": "B1324",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1224",
+      "b": "B1225",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1224",
+      "b": "B1324",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1224",
+      "b": "B1325",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1225",
+      "b": "B1325",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1319",
+      "b": "B1320",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1320",
+      "b": "B1321",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1321",
+      "b": "B1322",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1322",
+      "b": "B1323",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1323",
+      "b": "B1324",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "B1324",
+      "b": "B1325",
+      "features": [],
+      "uncertainties": []
+    }
+  ]
+}
