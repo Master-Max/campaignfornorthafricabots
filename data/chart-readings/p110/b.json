@@ -1,0 +1,198 @@
+{
+  "reader": "b",
+  "page": 110,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "ee2d5e41bcf0791572fe36056943215f2e7b27e6b4f871644947c3ed51b4cb70",
+  "charts": {
+    "54.5": {
+      "title": "EQUIVALENT WEIGHTS CHART",
+      "groups": [
+        {
+          "label": "In Tonnage — Supplies by Naval Convoy, Interport Transfer, Railroad or Air Transport: One Point Of / Equivalent Tonnage",
+          "first_row": 1,
+          "last_row": 4
+        },
+        {
+          "label": "In Tonnage — One Replacement Point By / Equivalent Tonnage",
+          "first_row": 5,
+          "last_row": 7
+        },
+        {
+          "label": "In Tonnage — Truck/Motorization Point by / Equivalent Tonnage",
+          "first_row": 8,
+          "last_row": 11
+        },
+        {
+          "label": "In Stacking Points — Railroad/Interport / Stacking Point Equivalent",
+          "first_row": 12,
+          "last_row": 15
+        }
+      ],
+      "columns": [
+        "Item or method",
+        "Equivalent"
+      ],
+      "rows": [
+        [
+          "Ammo",
+          "4"
+        ],
+        [
+          "Fuel",
+          "1/8"
+        ],
+        [
+          "Stores",
+          "1"
+        ],
+        [
+          "Water",
+          "1/6"
+        ],
+        [
+          "Axis Naval Convoy",
+          "Varies, see Axis Replacement Pool"
+        ],
+        [
+          "Interport or Railroad",
+          "na (See below)"
+        ],
+        [
+          "Air",
+          "2*"
+        ],
+        [
+          "Axis Naval Convoy",
+          "Varies, see Axis Replacement Pool"
+        ],
+        [
+          "Railroad",
+          "n/a (see below)"
+        ],
+        [
+          "Interport",
+          "50†"
+        ],
+        [
+          "Air",
+          "P"
+        ],
+        [
+          "Truck/Motorization Point‡",
+          "1/10"
+        ],
+        [
+          "Replacement Point",
+          "1/5"
+        ],
+        [
+          "Squadron Ground Support Unit",
+          "1/2"
+        ],
+        [
+          "Unit of Stacking Points",
+          "1/2"
+        ]
+      ],
+      "notes": [
+        "Key: n/a = Not applicable. P = Prohibited.",
+        "* = Note that only infantry-class replacement points may be transported by air.",
+        "† = Only applies to unattached points or those attached points in excess of the sum total of the TOE Strength Points comprising the Parent unit to which they are attached.",
+        "‡ = Only applies to points being transported by rail that are unattached or those attached points in excess of the sum total of TOE Strength Points comprising the Parent unit to which they are attached."
+      ],
+      "uncertainties": []
+    },
+    "55.3": {
+      "title": "PORT CAPACITY AND EFFICIENCY LEVEL CHART",
+      "groups": [],
+      "columns": [
+        "Port",
+        "Efficiency Level",
+        "Stacking Points In",
+        "Stacking Points Out",
+        "Maximum Tonnage"
+      ],
+      "rows": [
+        [
+          "Tripoli",
+          "10",
+          "10",
+          "15",
+          "15,000"
+        ],
+        [
+          "Bizerta*",
+          "10",
+          "10",
+          "15",
+          "3,333"
+        ],
+        [
+          "Alexandria",
+          "10",
+          "5",
+          "10",
+          "15,000"
+        ],
+        [
+          "Tobruk†",
+          "5",
+          "1",
+          "3",
+          "1,700"
+        ],
+        [
+          "Benghazi",
+          "3",
+          "2",
+          "5",
+          "2,500"
+        ],
+        [
+          "Mersa Matruh",
+          "1",
+          "1",
+          "2",
+          "250"
+        ],
+        [
+          "Bardia",
+          "1",
+          "0‡",
+          "1",
+          "400"
+        ],
+        [
+          "Sollum",
+          "1",
+          "0‡",
+          "1",
+          "250"
+        ],
+        [
+          "Derna",
+          "1",
+          "na",
+          "1",
+          "300"
+        ],
+        [
+          "All others",
+          "1",
+          "na",
+          "na",
+          "100"
+        ]
+      ],
+      "notes": [
+        "Stacking Points: The number of stacking points of items that may be shipped in and may be shipped out in one Operations Stage.",
+        "Maximum Tonnage: The total tonnage of supplies that may be shipped in and/or out in one Operations Stage.",
+        "Efficiency Level: A rating expressing a port’s ability to absorb damage without being affected. A loss of one level of efficiency decreases the port’s capacity by a fraction equal to one over the listed efficiency level. Note that reinforcements are never affected by a port’s capacity or current efficiency; that the stacking points handled and tonnage handled by a port have no effect upon each other; and that replacement points shipped by an Axis Naval Convoy are off-loaded by the Stacking Point schedule, not the maximum tonnage schedule.",
+        "* May not be used by the Axis Player before Game-Turn 35, at which point he may roll for activation.",
+        "† Begins the campaign with an efficiency below the listed five due to the San Girogio partially blocking the harbor.",
+        "‡ Any one unit of zero Stacking Points may be shipped in."
+      ],
+      "uncertainties": []
+    }
+  }
+}
