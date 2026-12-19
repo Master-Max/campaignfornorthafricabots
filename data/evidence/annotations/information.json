@@ -67,7 +67,7 @@
         "normalized": "Withhold the identities of the units producing the totals.",
         "scope": "Land combat reporting",
         "actor": [
-          "Opposing Player"
+          "Player reporting combat totals"
         ],
         "timing": "In land combat",
         "preconditions": [],
@@ -111,13 +111,7 @@
       "The reading copy substitutes “(addendum)” for the separate printed “(addition)” and breaks the introductory paragraph before “Even”."
     ],
     "issues": [],
-    "review": {
-      "reviewer": "s08-information-independent-reader",
-      "at": "2026-12-19T16:00:27-05:00",
-      "outcome": "changes_requested",
-      "notes": "Verified one reading and three clauses on p. 45. Align the actor of contributors with the reporting player in combat-totals or phrase the restriction from the recipient’s perspective. Preserve the specific combat qualifications. See docs/information-review.md.",
-      "digest": "06f0ffaf4c53f0e4d24e5bf7edd0fdda59119b5d34f119db6b9085a0ea34b4de"
-    }
+    "review": null
   },
   "addendum-3-61": {
     "author": "information-source-reader",
@@ -807,7 +801,7 @@
         "normalized": "Omit the state of supplies.",
         "scope": "Patrol reports",
         "actor": [
-          "Player reporting Patrol results"
+          "Non-Phasing Player reporting Patrol results"
         ],
         "timing": "When reporting Patrol results",
         "preconditions": [],
@@ -827,7 +821,7 @@
         "normalized": "Omit attached truck details.",
         "scope": "Patrol reports",
         "actor": [
-          "Player reporting Patrol results"
+          "Non-Phasing Player reporting Patrol results"
         ],
         "timing": "When reporting Patrol results",
         "preconditions": [],
@@ -836,7 +830,7 @@
         "effects": null,
         "visibility": "Truck attachments stay hidden.",
         "exceptions": [
-          "Whether the unit is motorized may be reported."
+          "§16.51 requires the unit’s motorized status in each applicable report."
         ],
         "confidence": "high"
       },
@@ -845,11 +839,11 @@
         "readings": [
           "patrol"
         ],
-        "modality": "permission",
-        "normalized": "The patrolling Player may learn whether the reported unit is motorized.",
+        "modality": "requirement",
+        "normalized": "Tell the patrolling Player whether the reported unit is motorized (§16.51).",
         "scope": "Patrol reports",
         "actor": [
-          "Patrolling Player"
+          "Non-Phasing Player reporting Patrol results"
         ],
         "timing": "When reporting Patrol results",
         "preconditions": [
@@ -858,7 +852,7 @@
         "legal_choices": null,
         "costs": [],
         "effects": null,
-        "visibility": "Motorized status only within the attached truck exception.",
+        "visibility": "The patrolling Player learns motorized status without supply state or attached truck details.",
         "exceptions": [],
         "confidence": "high"
       },
@@ -1144,8 +1138,10 @@
         "legal_choices": null,
         "costs": [],
         "effects": null,
-        "visibility": "The opponent cannot learn numbers of Replacement Points.",
-        "exceptions": [],
+        "visibility": "The opponent has no general access to Replacement Point numbers.",
+        "exceptions": [
+          "On successful Commonwealth reconnaissance of a simplified Axis naval convoy, §47.63 gives the Commonwealth Player only aggregate Replacement Point counts for that convoy by category (tank, infantry, gun and armored recce/armored car)."
+        ],
         "confidence": "high"
       },
       {
@@ -1164,8 +1160,10 @@
         "legal_choices": null,
         "costs": [],
         "effects": null,
-        "visibility": "The opponent cannot learn types of Replacement Points.",
-        "exceptions": [],
+        "visibility": "The opponent has no general access to Replacement Point types.",
+        "exceptions": [
+          "On successful Commonwealth reconnaissance of a simplified Axis naval convoy, §47.63 gives the Commonwealth Player only aggregate Replacement Point counts for that convoy by category (tank, infantry, gun and armored recce/armored car)."
+        ],
         "confidence": "high"
       },
       {
@@ -1204,8 +1202,10 @@
         "legal_choices": null,
         "costs": [],
         "effects": null,
-        "visibility": "The comparison supplies no independent list of fields.",
-        "exceptions": [],
+        "visibility": "The comparison specifies no fields. For land Recon the opposing Player reports unit type and TOE strength within two for each battalion-sized unit covered by the result (§§42.23–24).",
+        "exceptions": [
+          "Successful naval lane reconnaissance has its own report under §42.53. For simplified Axis naval convoys §47.63 gives the Commonwealth Player aggregate cargo counts by category, without access to individual records."
+        ],
         "confidence": "high"
       },
       {
@@ -1217,7 +1217,7 @@
         "normalized": "Players may know the exact makes of opposing planes engaged in air-air combat.",
         "scope": "Air-air combat",
         "actor": [
-          "Opposing Player"
+          "Each Player in air-air combat"
         ],
         "timing": "In air-air combat",
         "preconditions": [
@@ -1226,7 +1226,7 @@
         "legal_choices": null,
         "costs": [],
         "effects": null,
-        "visibility": "Exact makes are available to the opponent.",
+        "visibility": "Each Player learns the exact makes of engaged opposing planes. In fighter placement the Defender states the type represented by each counter before the attacker assigns fighters (§§45.22–23).",
         "exceptions": [],
         "confidence": "high"
       },
@@ -1246,7 +1246,7 @@
         "legal_choices": null,
         "costs": [],
         "effects": null,
-        "visibility": "The opponent does not know pilot ratings beforehand.",
+        "visibility": "The Defender withholds pilot ratings at fighter placement. Neither assignment nor the choice of resolution order specifies the instant of combat or a rating announcement (§§45.22–24).",
         "exceptions": [],
         "confidence": "high"
       },
@@ -1346,7 +1346,7 @@
       {
         "target": "rule-16-51",
         "relation": "context",
-        "reason": "The Patrol report includes motorization. September item 042 concerns eligible patrol units in §16.11 only."
+        "reason": "For each applicable unit report historical designation, unit type, motorized status and TOE strength within two of actual strength at Patrol time. September item 042 adds eligible patrollers to §16.11 only."
       },
       {
         "target": "addendum-16-51",
@@ -1356,22 +1356,77 @@
       {
         "target": "rule-42-24",
         "relation": "context",
-        "reason": "Separate land Recon reporting conditions specify type and TOE strength."
+        "reason": "The opposing Player reports type and TOE strength with up to two points deviation either way. Tanks come first (dummy tanks count as three for this purpose), then infantry, then artillery. This report lists neither historical designation nor motorization."
       },
       {
         "target": "rule-45-22",
         "relation": "context",
-        "reason": "Defender states fighter type and withholds pilot rating during placement."
+        "reason": "The Defender places fighter counters, states each represented plane type to the attacker and withholds pilot ratings at placement."
       },
       {
         "target": "rule-45-24",
         "relation": "context",
-        "reason": "Individual match-ups can be resolved in any order."
+        "reason": "The Players resolve individual match-ups in any order. This leaves the rating boundary open."
       },
       {
         "target": "rule-34-72",
         "relation": "context",
-        "reason": "September item 071 distinguishes the SGSU location marker from aircraft. It does not define the mission disclosure test."
+        "reason": "Grounded plane types and numbers are kept on the Squadron Composition Sheet. September item 071 (scan p. 2, middle) clarifies that the SGSU represents their location, not the planes themselves. Its presence confers no converse right to counts or types."
+      },
+      {
+        "target": "rule-16-5",
+        "relation": "context",
+        "reason": "The Patrol table result determines how many units the non-Phasing Player must report to the Phasing Player. Selection is subject to §§16.52–55."
+      },
+      {
+        "target": "rule-16-45",
+        "relation": "context",
+        "reason": "For Patrol, the Enemy Player may report a dummy tank battalion at any desired TOE strength. Compare the air Recon convention in §42.24."
+      },
+      {
+        "target": "rule-42-23",
+        "relation": "context",
+        "reason": "After air-to-air and flak the land Recon table result determines how many units the flying Player learns about."
+      },
+      {
+        "target": "rule-42-51",
+        "relation": "context",
+        "reason": "The Commonwealth Player reconnoiters a lane for the existence and size of its Axis convoy."
+      },
+      {
+        "target": "rule-42-53",
+        "relation": "context",
+        "reason": "On successful lane reconnaissance the Axis Player reports whether a convoy is assigned this Game-Turn and, if so, approximate tonnage. The Commonwealth chart (p. 142, September item 089) allows a choice where size bands overlap."
+      },
+      {
+        "target": "rule-47-6",
+        "relation": "context",
+        "reason": "The simplified Axis naval convoy rules replace §32.6. Keep their cargo report distinct from the ordinary §42.53 size report."
+      },
+      {
+        "target": "rule-47-63",
+        "relation": "context",
+        "reason": "After successful Commonwealth reconnaissance of a simplified Axis naval convoy, the Commonwealth Player receives totals for regular supply units, depot supply units, motorization points, tank replacement points, infantry replacement points, gun replacement points and armored recce/armored car replacement points. These totals disclose neither individual truck details nor the replacement pool."
+      },
+      {
+        "target": "rule-45-23",
+        "relation": "context",
+        "reason": "The attacker must assign at least one fighter to each defending fighter before adding further fighters to any one. Assignment specifies no rating disclosure."
+      },
+      {
+        "target": "rule-45-33",
+        "relation": "context",
+        "reason": "For screened planes the defending Player places planes as in §45.22. The attacker need not cover every plane. Placement and engagement are distinct triggers."
+      },
+      {
+        "target": "rule-34-73",
+        "relation": "context",
+        "reason": "A target-hex counter denotes a class present (fighter, bomber, transport). It supplies no individual count or exact make and does not resolve the §3.62 land unit defense condition."
+      },
+      {
+        "target": "rule-34-75",
+        "relation": "context",
+        "reason": "Off-map counters may represent individual aircraft during air-to-air resolution. This use is distinct from target-hex class markers."
       }
     ],
     "addenda": [
@@ -1430,12 +1485,6 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-information-independent-reader",
-      "at": "2026-12-19T16:00:27-05:00",
-      "outcome": "changes_requested",
-      "notes": "Verified 12 readings and 43 clauses across p. 45 and checked September print. Preserve axis-qualifier, rating-boundary and air-defense-scope. Qualify less-detail and Replacement Point secrecy against §47.63 aggregate convoy reporting. Keep §16.51 motorization mandatory where applicable. See docs/information-review.md.",
-      "digest": "44b0eecc3d8b6963c8aceaa918752aaae977f707ac3440563a30eb3382b4f5d4"
-    }
+    "review": null
   }
 }
