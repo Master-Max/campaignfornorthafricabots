@@ -167,7 +167,7 @@ pub enum Unit {
     MixedAa,
     /// September 1979 §9.16 corrects only the letter, leaving scope unclear.
     ZeroPlus,
-    /// §9.24 vs §9.28, or ambiguous §9.4 brigade/battle-group shell row.
+    /// §9.24 vs §9.28.
     ArtilleryShell,
     BrigadeShell,
     BattleGroupShell,
@@ -226,7 +226,8 @@ pub fn check(
             Division => 5,
             SuperBrigade | DivisionShell => 3,
             StandardBrigade | BattleGroup => 2,
-            Battalion | Artillery => 1,
+            // §9.4 (p. 97) places both shells on the Battalion row (§9.28).
+            Battalion | Artillery | BrigadeShell | BattleGroupShell => 1,
             EmptyHq | Marker | Air | FirstLineTrucks | AssignedGarrison => 0,
             ZeroCompanyOrBattery {
                 assigned_or_attached: assigned,
@@ -252,7 +253,7 @@ pub fn check(
             }
             MixedAa => return Err(Error::MixedAntiAircraft),
             ZeroPlus => return Err(Error::DisputedZeroPlus),
-            ArtilleryShell | BrigadeShell | BattleGroupShell => return Err(Error::DisputedShell),
+            ArtilleryShell => return Err(Error::DisputedShell),
             Unsupported => return Err(Error::Unsupported),
             Convoy(0) | Replacements(0) => return Err(Error::InvalidStrength),
             Convoy(trucks) => {
@@ -485,6 +486,23 @@ mod tests {
     }
 
     #[test]
+    fn brigade_and_battle_group_shells_count_as_battalions() {
+        for shell in [BrigadeShell, BattleGroupShell] {
+            let ground = stop(Clear, &[Division, shell]).unwrap();
+            assert_eq!(ground.points, 6);
+            assert_eq!(ground.independent_companies_or_batteries, 0);
+            assert_eq!(
+                stop(Clear, &[Division, shell, Battalion]),
+                Err(Error::TerrainLimit)
+            );
+
+            let route = road(&[StandardBrigade, BattleGroup, shell]).unwrap();
+            assert_eq!((route.points, route.route_halves), (5, Some(10)));
+            assert_eq!(road(&[Division, shell]), Err(Error::RouteBenefitDenied));
+        }
+    }
+
+    #[test]
     fn route_instant_includes_stopped_users_and_ignores_off_route() {
         let mut stack = [
             Occupant {
@@ -553,8 +571,6 @@ mod tests {
             (MixedAa, Error::MixedAntiAircraft),
             (ZeroPlus, Error::DisputedZeroPlus),
             (ArtilleryShell, Error::DisputedShell),
-            (BrigadeShell, Error::DisputedShell),
-            (BattleGroupShell, Error::DisputedShell),
             (Unsupported, Error::Unsupported),
             (Convoy(0), Error::InvalidStrength),
             (Replacements(0), Error::InvalidStrength),
