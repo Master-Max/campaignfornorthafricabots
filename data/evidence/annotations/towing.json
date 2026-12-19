@@ -1,0 +1,2103 @@
+{
+  "rule-21-4": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          29,
+          419,
+          207,
+          431
+        ],
+        "verbatim": "[21.4] BROKEN DOWN VEHICLES",
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          168,
+          432,
+          208,
+          472
+        ],
+        "verbatim": "16",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers broken down vehicles.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "illustration",
+        "readings": [
+          "marker"
+        ],
+        "modality": "example",
+        "normalized": "The illustrated vehicle marker bears the number 16.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-42",
+        "relation": "context",
+        "reason": "Numbered markers link vehicles to sheet entries."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The isolated 16 in the transcript is printed inside a square with a vehicle silhouette."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-41": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          29,
+          473,
+          207,
+          563
+        ],
+        "verbatim": "[21.41] Breakdown occurs (for the sake of simplicity) in the hex in which the units checking for Breakdown have ceased movement. However, if a unit checking for Breakdown started its movement within two hexes (with no Friendly units, Friendly ZOC’s; or impassable intervening terrain) of an Enemy combat unit larger than a single battalion, then at least 50% of all TOE Strength Points that Break down must be placed in the hex in which that unit began movement.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Breakdown normally occurs where the checking unit stopped moving.",
+        "scope": "Location of breakdown",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When resolving Breakdown",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Place broken-down strength in the stopping hex."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "The starting-hex minimum can redirect some or all of the strength."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "start",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Place at least half of all TOE Strength Points that break down in the starting hex.",
+        "scope": "Location of breakdown",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When resolving Breakdown",
+        "preconditions": [
+          "The unit started movement within two hexes of an enemy combat unit larger than one battalion.",
+          "No Friendly units, Friendly ZOCs or impassable terrain intervene."
+        ],
+        "legal_choices": [
+          "Place half or more there."
+        ],
+        "costs": null,
+        "effects": [
+          "Allocate at least 50% to the starting hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-35",
+        "relation": "context",
+        "reason": "Rounding of Breakdown fractions."
+      },
+      {
+        "target": "rule-21-36",
+        "relation": "context",
+        "reason": "Distribution between types and units."
+      },
+      {
+        "target": "rule-21-42",
+        "relation": "context",
+        "reason": "Record locations after placement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "intervening",
+        "reading": "body",
+        "description": "The parenthesis separates Friendly ZOC’s from impassable intervening terrain with a semicolon. It gives no test for multiple routes.",
+        "alternatives": [
+          "One clear approach within two hexes suffices.",
+          "An intervening obstacle on any shortest approach prevents the exception."
+        ],
+        "impact": "Determines whether the starting hex must receive at least half of the breakdowns.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-42": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          29,
+          565,
+          207,
+          630
+        ],
+        "verbatim": "[21.42] When Breakdown occurs, the Player places a Broken Down Vehicle marker in the hex in which the Breakdown has occurred and records the necessary information on his Broken Down Vehicles Sheet. Broken Down Vehicle Markers are numbered so that the Player may keep track of what is represented by each different marker.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "place",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Place a Broken Down Vehicle marker in the hex of the breakdown.",
+        "scope": "Broken Down Vehicle markers",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When Breakdown occurs",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Add the marker to the map."
+        ],
+        "visibility": "Marker contents are secret under the §3.62 addendum.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Record the necessary information on the Broken Down Vehicles Sheet.",
+        "scope": "Broken Down Vehicle markers",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When Breakdown occurs",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Update the sheet for this breakdown."
+        ],
+        "visibility": "The owning player tracks what each marker represents.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "number",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The number distinguishes the vehicles represented by each marker.",
+        "scope": "Broken Down Vehicle markers",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When Breakdown occurs",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Associate the sheet information with the numbered marker."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The marker contents are secret."
+      },
+      {
+        "target": "rule-21-41",
+        "relation": "context",
+        "reason": "Breakdown location."
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Partial towing requires another marker and a control-sheet change."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62",
+      "addendum-21-63"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-43": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          29,
+          632,
+          207,
+          705
+        ],
+        "verbatim": "[21.43] When a Truck Breaks down, its cargo stays with it, unless there are sufficient empty Trucks to pick up the slack. Players will note that a Motorized Infantry battalion that loses even one Truck Point that it cannot replace will become “un-motorized” because of the rule that the entire battalion (all TOE Strength Points) must be in trucks for the unit to be considered motorized.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cargo",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Cargo stays with the disabled truck.",
+        "scope": "Truck cargo and motorized infantry",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When a Truck breaks down",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retain cargo with the truck."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Sufficient empty Trucks can take over the load."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A battalion must have all its TOE Strength Points in trucks to remain motorized.",
+        "scope": "Truck cargo and motorized infantry",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When a Truck breaks down",
+        "preconditions": [
+          "A motorized infantry battalion loses even one Truck Point it cannot replace."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The battalion becomes un-motorized."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-45",
+        "relation": "context",
+        "reason": "Transfer, dismount and loading costs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-44": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          29,
+          707,
+          207,
+          753
+        ],
+        "verbatim": "[21.44] Broken down vehicles have no Capability Point Allowance, nor may they participate in combat of any type. Broken down vehicles may be captured (by the Enemy) — see Case 21.5 — or retrieved by the owning Player (see Towing, Case 21.6).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "allowance",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A broken down vehicle has no Capability Point Allowance.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "While broken down",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove access to an independent movement allowance."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A broken down vehicle cannot participate in any type of combat.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "While broken down",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The enemy may capture broken down vehicles under §21.5.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Enemy player"
+        ],
+        "timing": "While broken down",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Change control upon qualifying capture."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retrieve",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The owner may retrieve broken down vehicles by towing under §21.6.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "While broken down",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Tow the vehicles subject to the towing rules."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-5",
+        "relation": "explicit",
+        "reason": "Enemy capture."
+      },
+      {
+        "target": "rule-21-6",
+        "relation": "explicit",
+        "reason": "Owner retrieval."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-45": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          28,
+          392,
+          173
+        ],
+        "verbatim": "[21.45] Supplies on broken down Trucks may be transferred to working Trucks in the same hex at the time of Breakdown at a cost of 2 Capability Points (the same as to load/unload). Infantry TOE Strength Points in broken down trucks may “dismount” (1 CP) from the trucks and start walking. Any Capability Points they have accumulated while in a Truck count against their non-motorized Allowance of 10 (or 8), with the exception that if they have used more than 10 (or 8) while motorized they are considered to have used only that 10 (or 8) — not more. If the men and/or supplies are to be picked up by Truck Points that were not attached to the unit which broke down at the time of Breakdown, there is a Capability Point cost for Loading.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "transfer",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Transfer supplies from a broken down Truck to working Trucks in the same hex.",
+        "scope": "Loads of broken down Trucks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At Breakdown",
+        "preconditions": [
+          "Working Trucks are present in the same hex."
+        ],
+        "legal_choices": [
+          "Transfer supplies",
+          "Leave supplies aboard"
+        ],
+        "costs": [
+          {
+            "resource": "Movement",
+            "quantity": "2",
+            "unit": "Capability Point",
+            "per": "supply transfer, as for loading/unloading"
+          }
+        ],
+        "effects": [
+          "Move supplies onto the receiving Trucks."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "walk",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Infantry TOE Strength Points may dismount and start walking.",
+        "scope": "Loads of broken down Trucks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At Breakdown",
+        "preconditions": [
+          "Infantry rides in a broken down truck."
+        ],
+        "legal_choices": [
+          "Dismount for 1 CP."
+        ],
+        "costs": [
+          {
+            "resource": "Movement",
+            "quantity": "1",
+            "unit": "Capability Point",
+            "per": "dismount"
+          }
+        ],
+        "effects": [
+          "Infantry dismounts and proceeds on foot."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "carried",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Count Capability Points accumulated aboard the Truck against the applicable non-motorized allowance of 10 or 8.",
+        "scope": "Loads of broken down Trucks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At Breakdown",
+        "preconditions": [
+          "Infantry dismounts."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Carry prior expenditure into the foot movement account."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Cap the carried expenditure at the applicable allowance."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cap",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "If prior motorized expenditure exceeds the applicable 10 or 8, treat only that allowance as used.",
+        "scope": "Loads of broken down Trucks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At Breakdown",
+        "preconditions": [
+          "Prior motorized expenditure exceeds the foot allowance."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No unused allowance remains from that calculation."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pickup",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Charge Capability Points for Loading when other Truck Points pick up the men, supplies or both.",
+        "scope": "Loads of broken down Trucks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At pickup",
+        "preconditions": [
+          "Receiving Truck Points were unattached to the affected unit at Breakdown."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the Loading charge."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-43",
+        "relation": "context",
+        "reason": "Default cargo retention and loss of motorization."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "loading",
+        "reading": "body",
+        "description": "The final sentence requires a Loading cost without stating how it combines with the named transfer cost.",
+        "alternatives": [
+          "The 2 CP supply transfer already covers Loading.",
+          "Loading by previously unattached Truck Points incurs a separate charge."
+        ],
+        "impact": "Changes the expenditure for an immediate same-hex transfer to unattached trucks.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-5": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          185,
+          392,
+          204
+        ],
+        "verbatim": "[21.5] CAPTURING BROKEN DOWN VEHICLES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers capture of broken down vehicles.",
+        "scope": "Capture of broken down vehicles",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-51": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          207,
+          392,
+          253
+        ],
+        "verbatim": "[21.51] Broken down vehicles may be captured by the Enemy. Players should differentiate between the capture of Broken down vehicles and (1) the capture of Destroyed Tanks (see Case 14.5); as well as (2) the Capture of abandoned vehicles.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The enemy may capture broken down vehicles.",
+        "scope": "Capture categories",
+        "actor": [
+          "Enemy player"
+        ],
+        "timing": "When considering capture",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "distinguish",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Distinguish this capture from capture of destroyed tanks and from capture of abandoned vehicles.",
+        "scope": "Capture categories",
+        "actor": [
+          "Players"
+        ],
+        "timing": "When considering capture",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-5",
+        "relation": "explicit",
+        "reason": "Destroyed Tank capture."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-52": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          255,
+          392,
+          292
+        ],
+        "verbatim": "[21.52] At any time during movement, if a Friendly combat unit of battalion-size or larger moves adjacent to a Broken Down Vehicle marker that vehicle (or vehicles) is captured.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "adjacent",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A Friendly combat unit of at least battalion size captures the vehicle or vehicles when it moves adjacent to the marker.",
+        "scope": "Broken Down Vehicle marker",
+        "actor": [
+          "Moving player"
+        ],
+        "timing": "At any time during movement",
+        "preconditions": [
+          "Moving unit is a combat unit of battalion size or larger.",
+          "It moves adjacent to an opposing marker."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Capture the vehicles represented by the marker."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Protection under §21.53.",
+          "Impassable adjacency under §21.54."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-53",
+        "relation": "context",
+        "reason": "Protected vehicles."
+      },
+      {
+        "target": "rule-21-54",
+        "relation": "context",
+        "reason": "Passable approach."
+      },
+      {
+        "target": "rule-21-55",
+        "relation": "context",
+        "reason": "Optional immediate placement."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The marker contents are secret."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-53": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          294,
+          392,
+          330
+        ],
+        "verbatim": "[21.53] Broken down vehicles that are either stacked with Friendly combat units, HQs, or Engineers, or in a Friendly-controlled hex may not be Captured.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stack",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not capture vehicles stacked with Friendly combat units, HQs or Engineers.",
+        "scope": "Protection against capture",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "When testing capture",
+        "preconditions": [
+          "A listed unit friendly to the vehicles is stacked with them."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Vehicles remain with the owner."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not capture vehicles in a Friendly-controlled hex.",
+        "scope": "Protection against capture",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "When testing capture",
+        "preconditions": [
+          "The hex is controlled by the side friendly to the vehicles."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Vehicles remain with the owner."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-52",
+        "relation": "context",
+        "reason": "Limits the adjacent capture trigger."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-54": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          333,
+          392,
+          396
+        ],
+        "verbatim": "[21.54] The capturing unit and the broken down vehicle must be adjacent through passable terrain; i.e., a German Panzer battalion at the bottom of an Escarpment could not capture Enemy Broken down tanks at the top of the escarpment because the German tanks cannot move across and up an escarpment hexside.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "passable",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The capturing unit must be adjacent across terrain passable to it.",
+        "scope": "Terrain at capture",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "When testing adjacency",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reject capture across an impassable approach."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "escarpment",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A German Panzer battalion below an Escarpment cannot capture enemy broken down tanks above it.",
+        "scope": "Terrain at capture",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "When testing adjacency",
+        "preconditions": [
+          "German tanks cannot cross and climb that escarpment hexside."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No capture."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-52",
+        "relation": "context",
+        "reason": "Adjacency trigger."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-55": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          399,
+          392,
+          489
+        ],
+        "verbatim": "[21.55] Captured Broken down vehicles may be placed (towed) a maximum of three hexes in any direction at the instant of capture. The path of this placement, which costs no Capability Points to any unit involved, may not be traced through Enemy units, Enemy Zones of Control or non-passable terrain. (Units being towed are considered vehicles). Note: The capturing unit does not expend any Capability Points for this activity, and may indeed continue to be moved.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "placement",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The captor may tow the captured vehicles up to three hexes in any direction.",
+        "scope": "Captured broken down vehicles",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "At the instant of capture",
+        "preconditions": [
+          "Broken down vehicles have just been captured."
+        ],
+        "legal_choices": [
+          "Leave in place",
+          "Place up to three hexes away in any direction"
+        ],
+        "costs": [
+          {
+            "resource": "Movement",
+            "quantity": "0",
+            "unit": "Capability Point",
+            "per": "each unit involved in capture placement"
+          }
+        ],
+        "effects": [
+          "Place the vehicles at the selected destination."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "path",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not trace placement through enemy units, enemy Zones of Control or non-passable terrain.",
+        "scope": "Captured broken down vehicles",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "At the instant of capture",
+        "preconditions": [
+          "Immediate placement is chosen."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Treat the towed units as vehicles for the route test."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "continue",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The capturing unit may continue moving after placement.",
+        "scope": "Captured broken down vehicles",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "At the instant of capture",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Movement",
+            "quantity": "0",
+            "unit": "Capability Point",
+            "per": "capturing unit for placement"
+          }
+        ],
+        "effects": [
+          "Preserve its remaining movement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-62",
+        "relation": "incoming",
+        "reason": "Exception to ordinary towing timing."
+      },
+      {
+        "target": "rule-21-64",
+        "relation": "incoming",
+        "reason": "Exception at capture."
+      },
+      {
+        "target": "rule-21-67",
+        "relation": "context",
+        "reason": "Compare mandatory direction for towing."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-6": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          494,
+          392,
+          505
+        ],
+        "verbatim": "[21.6] TOWING",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers towing.",
+        "scope": "Towing",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-61": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          507,
+          392,
+          561
+        ],
+        "verbatim": "[21.61] All vehicles scheduled for repairs at a Repair Facility — including Broken down vehicles and destroyed tanks, whether retreived by the Friendly Player or captured by the Enemy Player — may be towed to a Repair Facility in order to undergo repairs.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "facility",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Vehicles scheduled for repairs at a Repair Facility may be towed there for repair.",
+        "scope": "Vehicles scheduled for facility repair",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "When towing for repair",
+        "preconditions": [
+          "Facility repairs are scheduled."
+        ],
+        "legal_choices": [
+          "Tow for repair or decline towing."
+        ],
+        "costs": null,
+        "effects": [
+          "Move eligible vehicles toward a Repair Facility."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "included",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Eligibility includes broken down vehicles and destroyed tanks, whether retrieved by the Friendly player or captured by the Enemy player.",
+        "scope": "Vehicles scheduled for facility repair",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "When towing for repair",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-62",
+        "relation": "context",
+        "reason": "Repair in progress bars towing."
+      },
+      {
+        "target": "rule-21-67",
+        "relation": "context",
+        "reason": "Direction toward the nearest facility."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-62": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          564,
+          392,
+          600
+        ],
+        "verbatim": "[21.62] Only vehicles not undergoing Field Repair (or any other type of repair) may be towed. All towing occurs in the Repair Stage, except for instances such as Case 21.55.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "repair",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not tow a vehicle undergoing Field Repair or any other repair.",
+        "scope": "Towing eligibility and timing",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "When considering a tow",
+        "preconditions": [
+          "Repair is in progress."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude the vehicle from towing."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stage",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Conduct towing during the Repair Stage.",
+        "scope": "Towing eligibility and timing",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "When considering a tow",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Instances such as immediate placement under §21.55."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-55",
+        "relation": "explicit",
+        "reason": "Immediate capture placement."
+      },
+      {
+        "target": "rule-21-63",
+        "relation": "context",
+        "reason": "Uses Repair Phase."
+      },
+      {
+        "target": "rule-21-66",
+        "relation": "context",
+        "reason": "Failed Field Repairs still bar towing."
+      },
+      {
+        "target": "rule-22-13",
+        "relation": "context",
+        "reason": "Reciprocal prohibition on repair after phase towing."
+      },
+      {
+        "target": "rule-22-12",
+        "relation": "context",
+        "reason": "Repair Phase in each Operations Stage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan says Repair Stage here. §§21.63–21.66 use Repair Phase. §22.12 places repairs in the Repair Phase of each Operations Stage."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-63": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          603,
+          392,
+          667
+        ],
+        "verbatim": "[21.63] There are no towing vehicles (however, see 22.6 and 22.7). Rather, each Broken Down Vehicle marker or Destroyed Tank marker may move 10 Capability Points per Repair Phase. They may move only in the Repair Phase, and they may not React or Retreat Before Combat, etc. The marker is towed as though it is a Medium Truck.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "vehicle",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Ordinary towing uses the marker itself without a separate towing vehicle.",
+        "scope": "Ordinary marker towing",
+        "actor": [
+          "Player controlling the marker"
+        ],
+        "timing": "During the Repair Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §§22.6 and 22.7 for special units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "movement",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Each Broken Down Vehicle or Destroyed Tank marker may move 10 Capability Points per Repair Phase.",
+        "scope": "Ordinary marker towing",
+        "actor": [
+          "Player controlling the marker"
+        ],
+        "timing": "During the Repair Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Move the marker within its allowance."
+        ],
+        "costs": null,
+        "effects": [
+          "Allow 10 CP of movement per marker for the phase."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Special tank recovery under §§22.6 and 22.7."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "restriction",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Markers cannot move outside the Repair Phase, React or Retreat Before Combat.",
+        "scope": "Ordinary marker towing",
+        "actor": [
+          "Player controlling the marker"
+        ],
+        "timing": "Throughout play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Immediate capture towing under §§21.55 and 14.53."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "truck",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Tow each marker as a Medium Truck.",
+        "scope": "Ordinary marker towing",
+        "actor": [
+          "Player controlling the marker"
+        ],
+        "timing": "During the Repair Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply Medium Truck movement treatment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-6",
+        "relation": "explicit",
+        "reason": "Desert Tank Delivery Organization."
+      },
+      {
+        "target": "rule-22-7",
+        "relation": "explicit",
+        "reason": "German Mobile Tank Repair Squad."
+      },
+      {
+        "target": "rule-22-65",
+        "relation": "context",
+        "reason": "Special 20 CP tank towing and capacity limit."
+      },
+      {
+        "target": "rule-14-53",
+        "relation": "context",
+        "reason": "Immediate movement of captured destroyed tanks."
+      },
+      {
+        "target": "rule-21-55",
+        "relation": "context",
+        "reason": "Immediate capture placement."
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Partial towing and marker division."
+      },
+      {
+        "target": "addendum-21-67",
+        "relation": "addendum",
+        "reason": "Avoid excessive markers."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The marker contents are secret."
+      }
+    ],
+    "addenda": [
+      "addendum-21-63",
+      "addendum-21-67",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-64": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          669,
+          392,
+          724
+        ],
+        "verbatim": "[21.64] No vehicle may ever be towed if it is in an Enemy-controlled hex with the exception of towing at the instant of capture (see Cases 21.55 and 14.53). This restriction applies at all times during the Repair Phase. Friendly units negate Enemy Zones of Control.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never tow a vehicle while it is in an Enemy-controlled hex.",
+        "scope": "Enemy control during towing",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "At all times during the Repair Phase",
+        "preconditions": [
+          "The vehicle is in an Enemy-controlled hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the restriction throughout the phase."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Towing at the instant of capture under §§21.55 and 14.53."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "negate",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Friendly units negate Enemy Zones of Control for this restriction.",
+        "scope": "Enemy control during towing",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "At all times during the Repair Phase",
+        "preconditions": [
+          "Friendly units are present."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Disregard the negated Enemy ZOC when testing control."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-55",
+        "relation": "explicit",
+        "reason": "Immediate placement of captured broken down vehicles."
+      },
+      {
+        "target": "rule-14-53",
+        "relation": "explicit",
+        "reason": "Immediate movement of captured Destroyed Tanks."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-65": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 2,
+        "box_pt": [
+          215,
+          726,
+          392,
+          754
+        ],
+        "verbatim": "[21.65] Towing incurs no costs for Fuel, Stores or Water. Towed vehicles do not undergo Breakdown.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "supplies",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Towing costs no Fuel, Stores or Water.",
+        "scope": "Towing expenditure and Breakdown",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "During towing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "tow"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "tow"
+          },
+          {
+            "resource": "Water",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "tow"
+          }
+        ],
+        "effects": [
+          "Deduct none of these supplies for towing."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Towed vehicles do not undergo Breakdown.",
+        "scope": "Towing expenditure and Breakdown",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "During towing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Skip Breakdown for the towed vehicles."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-66": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          401,
+          30,
+          578,
+          57
+        ],
+        "verbatim": "[21.66] A Broken down vehicle that unsuccessfully undergoes Field Repairs may not be Towed in that Repair Phase.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "failed",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not tow a broken down vehicle after unsuccessful Field Repairs in that phase.",
+        "scope": "Failed Field Repairs",
+        "actor": [
+          "Player controlling the vehicle"
+        ],
+        "timing": "In the same Repair Phase",
+        "preconditions": [
+          "Field Repairs failed this phase."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude the vehicle for the rest of the phase."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-62",
+        "relation": "context",
+        "reason": "Restriction during actual repair."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-67": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          401,
+          60,
+          578,
+          96
+        ],
+        "verbatim": "[21.67] Broken down vehicles and destroyed tanks must be towed towards the nearest Temporary or Major Repair Facility, if they are being towed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "nearest",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Tow broken down vehicles and destroyed tanks towards the nearest Temporary or Major Repair Facility.",
+        "scope": "Direction of towing",
+        "actor": [
+          "Player controlling the vehicles"
+        ],
+        "timing": "Whenever towing broken down vehicles or destroyed tanks",
+        "preconditions": [
+          "The vehicles are being towed."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Constrain the direction of towing."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-21-67",
+        "relation": "addendum",
+        "reason": "Advice concerning marker proliferation."
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Partial towing clarification cites this case."
+      },
+      {
+        "target": "rule-21-55",
+        "relation": "context",
+        "reason": "Any-direction capture placement."
+      },
+      {
+        "target": "rule-14-53",
+        "relation": "context",
+        "reason": "Destroyed Tank placement in any direction."
+      }
+    ],
+    "addenda": [
+      "addendum-21-67",
+      "addendum-21-63"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "direction",
+        "reading": "body",
+        "description": "Capture placement permits any direction, but §21.67 names no exception for capture.",
+        "alternatives": [
+          "Immediate placement is exempt from the nearest-facility direction rule.",
+          "Immediate placement described as towing must also head toward the nearest facility."
+        ],
+        "impact": "Determines legal destinations at capture.",
+        "proposed": null,
+        "addenda": [
+          "addendum-21-67",
+          "addendum-21-63"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "nearest",
+        "reading": "body",
+        "description": "The case does not define how proximity is measured.",
+        "alternatives": [
+          "Use hex distance.",
+          "Use the shortest passable towing route measured in movement costs."
+        ],
+        "impact": "Different facilities may qualify across difficult or impassable terrain.",
+        "proposed": null,
+        "addenda": [
+          "addendum-21-67",
+          "addendum-21-63"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "addendum-21-63": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          406,
+          165,
+          581,
+          219
+        ],
+        "verbatim": "[21.63] (clarification) Any portion of the broken down vehicles in a hex may be towed. However, if only some are towed, the owning Player will have to place an additional marker in the new location and adjust his information on the control sheet (see Case 21.67).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "portion",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Any portion of the broken down vehicles in one hex may be towed.",
+        "scope": "Partial towing of broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When choosing vehicles to tow",
+        "preconditions": [
+          "Broken down vehicles share a hex."
+        ],
+        "legal_choices": [
+          "Tow all",
+          "Tow only some"
+        ],
+        "costs": null,
+        "effects": [
+          "Move the chosen portion."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Place an additional marker in the new location.",
+        "scope": "Partial towing of broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When choosing vehicles to tow",
+        "preconditions": [
+          "Only some vehicles are towed."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Represent the moved portion separately from the vehicles left behind."
+        ],
+        "visibility": "Marker contents remain secret.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sheet",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Adjust the information on the control sheet.",
+        "scope": "Partial towing of broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When choosing vehicles to tow",
+        "preconditions": [
+          "Only some vehicles are towed."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Update the record for the split."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-63",
+        "relation": "context",
+        "reason": "Clarifies the marker movement rule."
+      },
+      {
+        "target": "rule-21-67",
+        "relation": "explicit",
+        "reason": "Printed cross-reference following the control-sheet instruction."
+      },
+      {
+        "target": "rule-21-42",
+        "relation": "context",
+        "reason": "Numbered marker and Broken Down Vehicles Sheet."
+      },
+      {
+        "target": "addendum-21-67",
+        "relation": "addendum",
+        "reason": "Marker proliferation guidance."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "The marker contents are secret."
+      }
+    ],
+    "addenda": [
+      "addendum-21-67",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The clarification says “control sheet” and cites 21.67. The body of 21.67 concerns direction, its addition addresses marker proliferation and 21.42 names the Broken Down Vehicles Sheet."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-21-67": {
+    "author": "s11-towing-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          406,
+          221,
+          581,
+          250
+        ],
+        "verbatim": "[21.67] (addition) Players should avoid proliferating masses of broken down vehicles and destroyed tank markers over the game map.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "avoid",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Players should avoid proliferating masses of broken down vehicle and destroyed tank markers over the map.",
+        "scope": "Broken down vehicle and destroyed tank markers",
+        "actor": [
+          "Players"
+        ],
+        "timing": "When managing markers on the map",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No numerical marker limit is specified."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-67",
+        "relation": "context",
+        "reason": "Addition to the direction rule."
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "A split still requires an additional marker."
+      }
+    ],
+    "addenda": [
+      "addendum-21-63"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
