@@ -6,4 +6,8 @@ At `28aff64`, the extracted [campaign notes lines 135–137](../../rules/campaig
 
 The two [page corrections](../086-090.json) move the scale from line 137 to line 135. Rebuilding the split copies and then the combined rulebook using the [extraction workflow](../../../ingestion/README.md) preserves the paragraph break, all line numbers and all anchors. Only the text of `block-p090-l81` changed among 2,167 blocks. The OCR and PDF remain unchanged.
 
-[Review impact](../../../docs/review-impact.md) against `28aff64` flags the transcript of `rule-65-0` because the last indexed heading extends to the end of the file in that check. This reaches 647 annotations, including 262 reviewed decisions flagged for scrutiny. The separate §65.0 block and all other indexed blocks are byte-identical. No review status changed. Independent disposition remains pending.
+Independent review of `28aff64` through `64962ec` accepted the scale correction. All indexed rule records, including §65.0, stayed byte-identical. No review status changed.
+
+The original [review impact](../../../docs/review-impact.md) check assigned the rest of the file to §65.0 and reached 647 annotations, flagging 262 reviewed decisions. The corrected check locates the standalone “DESIGNER’S NOTES” heading on p. 89 in each snapshot’s TXT using the [inventory definition](../../../ingestion/rule_inventory.py). It keeps all preceding §65 prose. A missing or ambiguous boundary retains the full tail and reports the problem.
+
+Replaying those two commits with the corrected check found **zero changed indexed transcripts and zero reviewed decisions requiring scrutiny**. The one reported input and one affected annotation both concern §52.6, whose addenda were already unchecked in both snapshots. Comparing `64962ec` with itself gives the same report.

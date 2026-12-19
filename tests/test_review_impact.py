@@ -158,6 +158,60 @@ class ReviewImpactTests(unittest.TestCase):
         self.assertIn("rule-52-6", query["direct"])
         self.assertIn("unchecked addenda", result["inputs"]["rule-52-6"]["current_unresolved"])
 
+    def test_bibliography_only_reflow_does_not_change_the_final_rule(self):
+        self.isolate_reviews({"rule-2-1"})
+        path = "data/rules/campaign-notes.txt"
+        text = self.tree.text(path)
+        joined = "No 4076. 1:100,000\n\nWorld (Africa)."
+        self.assertIn(joined, text)
+        (self.root / path).write_text(text.replace(joined, "No 4076.\n\n1:100,000 World (Africa)."),
+                                      encoding="utf-8")
+        self.assertEqual(self.report(), {"inputs": {}, "affected_annotations": {},
+                                         "requires_scrutiny": []})
+
+    def test_final_rule_prose_survives_a_moving_designer_notes_boundary(self):
+        self.isolate_reviews({"rule-2-1"})
+        path = "data/rules/campaign-notes.txt"
+        original = self.tree.text(path)
+        for old, new, expected in [
+            ("We hope that the amount of fun is just as great.", "New ending.", "New ending."),
+            ("DESIGNER’S NOTES", "DESIGNER’S NOTES in prose.\n\nNew text.\n\nDESIGNER’S NOTES",
+             "New text."),
+        ]:
+            with self.subTest(edit=old):
+                self.assertIn(old, original)
+                (self.root / path).write_text(original.replace(old, new), encoding="utf-8")
+                after = impact.load(self.tree)
+                transcript = after.inputs["rule-65-0"]["transcript"]
+                self.assertIn(expected, "\n".join(transcript))
+                self.assertNotIn("DESIGNER’S NOTES", transcript)
+                for base, current in [(self.base, after), (after, self.base)]:
+                    result = impact.compare(base, current)
+                    self.assertEqual(result["inputs"], {"rule-65-0": {"changed": ["transcript"]}})
+                    self.assertEqual(result["requires_scrutiny"], ["rule-2-1"])
+
+    def test_uncertain_designer_notes_boundary_keeps_the_tail_and_reports_it(self):
+        self.isolate_reviews({"rule-2-1"})
+        path = "data/rules/campaign-notes.txt"
+        original = self.tree.text(path)
+        for replacement in ["DESIGNER’S NOTES in prose", "DESIGNER’S NOTES\n\nDESIGNER’S NOTES"]:
+            with self.subTest(replacement=replacement):
+                # A matching heading on the following page cannot repair p. 89.
+                text = original.replace("DESIGNER’S NOTES", replacement) + "\nDESIGNER’S NOTES\nTail edit.\n"
+                (self.root / path).write_text(text, encoding="utf-8")
+                after = impact.load(self.tree)
+                self.assertEqual(after.inputs["rule-65-0"]["transcript"][-1], "Tail edit.")
+                report = impact.compare(self.base, after)
+                issues = report["inputs"]["rule-65-0"]["current_unresolved"]
+                self.assertTrue(any("DESIGNER’S NOTES boundary on p. 89" in s for s in issues))
+                self.assertEqual(report["requires_scrutiny"], ["rule-2-1"])
+
+    def test_final_rule_without_a_boundary_keeps_appended_prose(self):
+        path = "data/rules/logistics.txt"
+        with (self.root / path).open("a", encoding="utf-8") as out:
+            out.write("\nA further paragraph of the final rule.\n")
+        self.assertEqual(self.report()["inputs"]["rule-54-14"], {"changed": ["transcript"]})
+
     def test_changed_interpretation_even_after_digest_replacement(self):
         index = self.tree.read(impact.INDEX)
         row = next(r for r in index["records"] if r["id"] == "rule-7-12")

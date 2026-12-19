@@ -2,12 +2,14 @@
 
 import argparse
 import json
+import re
 import subprocess
 from collections import defaultdict, deque
 from dataclasses import dataclass, field
 from pathlib import Path
 
 from campaign import evidence
+from campaign.rule_inventory import BREAKS
 from campaign.terrain_review import NOTES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +20,10 @@ CROSSWALK = "data/external/sep1979-crosswalk.json"
 REGISTRY = "data/external/sources.json"
 BATCHES = "data/evidence/annotations"
 PILOT = "data/evidence/pilot.json"
+NOTES_PAGE, NOTES_HEADING = next(
+    (page, heading) for page, breaks in BREAKS.items()
+    for heading, kind, _ in breaks if kind == "designers-notes"
+)
 
 
 class Snapshot:
@@ -106,6 +112,22 @@ class Graph:
                     self.problems[owner].add(f"invalid addendum {target}")
 
 
+def designer_notes_start(lines, start, end):
+    """Find the standalone break in this TXT, even before block regeneration."""
+    pages = [i for i, line in enumerate(lines) if line == f"PDF page {NOTES_PAGE}"]
+    if len(pages) != 1 or pages[0] >= start:
+        return None
+    matches = []
+    for i in range(pages[0] + 1, len(lines)):
+        if re.fullmatch(r"PDF page \d+", lines[i]):
+            break
+        if lines[i] == NOTES_HEADING:
+            matches.append(i)
+    if len(matches) == 1 and start < matches[0] < end:
+        return matches[0]
+    return None
+
+
 def add_transcripts(graph, tree, records):
     # A heading-only index cannot detect corrections to an indexed addendum's prose.
     files = defaultdict(list)
@@ -121,6 +143,14 @@ def add_transcripts(graph, tree, records):
         for start, key in sorted(starts, reverse=True):
             if not 0 <= start < end or lines[start] != records[key]["source"]["heading"]:
                 graph.problems[key].add(f"missing or stale transcript span in {path}")
+            if key == "rule-65-0":
+                boundary = designer_notes_start(lines, start, end)
+                if boundary is None:
+                    graph.problems[key].add(
+                        f"missing or ambiguous {NOTES_HEADING} boundary on p. {NOTES_PAGE} in {path}"
+                    )
+                else:
+                    end = boundary
             graph.inputs[key]["transcript"] = lines[start:end]
             end = start
 
