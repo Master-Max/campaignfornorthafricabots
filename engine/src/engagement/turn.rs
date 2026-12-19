@@ -7,6 +7,8 @@
 //! The trusted host binds a Seat to one authenticated side and turn.
 //! Only hand that Seat to a policy. Both input logs are host-private.
 
+pub mod rollover;
+
 use super::{
     index, Board, Decision, Engagement, Event, Force, LandClock, Reject, Required,
     Side::{self, Axis, Commonwealth},
