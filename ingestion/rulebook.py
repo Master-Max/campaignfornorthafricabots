@@ -11,6 +11,7 @@ DATA = Path('data')
 OUTPUT = DATA / 'rulebook'
 PDF = 'source/CampaignNorthAfrica.pdf'
 INDEXED = {'rule', 'addendum', 'chart'}
+SPLITS = {'combat-example': 'combat example', 'designers-notes': 'designer’s notes'}
 LABELS = {'heading': 'Supplemental heading', 'text': 'Supplemental text',
           'figure': 'Editorial figure description', 'print-note': 'Editorial print note'}
 
@@ -166,6 +167,60 @@ def attach_supplements(directory, records):
     return insertions
 
 
+def attach_joins(directory, records):
+    """Bind a source reader's narrow finding to one specific continuation."""
+    joins = {}
+    for i, row in enumerate(records):
+        first = records[i - 1] if i else None
+        if (row['kind'] == 'combat-example-lead'
+                or (row['kind'] == 'designers-notes' and first and first['kind'] == 'designers-notes')):
+            # Preserve both existing bookmarks and keep these splits outside the rule count.
+            if not first or first['kind'] not in SPLITS:
+                raise ValueError('Missing first part of unnumbered material')
+            first['continuation_to'] = row['anchor']
+            row['continuation_from'] = first['anchor']
+            span = row['spans'][0]
+            span['join'] = {'status': 'unchecked'}
+            joins[span['page']] = (first, span)
+        for span in row['spans'][1:]:
+            span['candidate'] = True
+            span['join'] = {'status': 'unchecked'}
+            joins[span['page']] = (row, span)
+    for path in sorted(directory.glob('*.json')):
+        batch = json.loads(path.read_text())
+        if not isinstance(batch, list):
+            raise ValueError(f'Expected an array of continuation checks in {path}')
+        for entry, check in enumerate(batch, 1):
+            if (not isinstance(check, dict) or set(check) != {'page', 'anchor', 'status', 'evidence'}
+                    or type(check['page']) is not int or check['page'] not in joins
+                    or check['status'] not in ('confirmed', 'disputed')
+                    or not isinstance(check['evidence'], str) or not check['evidence'].strip()):
+                raise ValueError(f'Invalid continuation check at {path} entry {entry}')
+            row, span = joins[check['page']]
+            if row['anchor'] != check['anchor'] or span['join']['status'] != 'unchecked':
+                raise ValueError(f'Wrong or duplicate continuation at {path} entry {entry}')
+            if 'candidate' in span:
+                span['candidate'] = check['status'] != 'confirmed'
+            span['join'] = dict(status=check['status'], evidence=check['evidence'],
+                                source=str(path), entry=entry)
+    return joins
+
+
+def join_label(row, span, md=False):
+    check = span['join']
+    split = 'continuation_to' in row
+    section = (f'the {SPLITS[row["kind"]]} on p. {row["spans"][0]["page"]}'
+               if split else f'§{row["number"]}')
+    label = ('Block split ' if split else 'Join ') + check['status']
+    if md:
+        section = f'[{section}](#{row["anchor"]})'
+        if 'source' in check:
+            label = f'[{label}](../../{check["source"]})'
+    prefix = 'Continuation' if split or check['status'] == 'confirmed' else 'Possible continuation'
+    description = f'{prefix} of {section} · {label}'
+    return f'*{description}*' if md else f'[{description}]'
+
+
 def annotated(lines, stem, start, insertions, md=False):
     """Apply before/after annotations without shifting the coordinates of later ones."""
     for i, line in enumerate(lines, start):
@@ -176,10 +231,16 @@ def annotated(lines, stem, start, insertions, md=False):
                 label = LABELS[note['kind']]
                 text = note['text']
                 if md:
+                    target = f'../../{note["source"]}'
                     text = '\n> '.join(escape(part) for part in text.split('\n'))
-                    yield f'\n> **[{label}](../../{note["source"]})** — {text}\n'
-                else:
-                    yield f'\n[{label}] {text}\n'
+                    if note['editorial']:
+                        text = f'> **[{label}]({target})** — {text}'
+                    else:
+                        prefix = '### ' if note['kind'] == 'heading' else ''
+                        text = f'{prefix}[{text}]({target})'
+                elif note['editorial']:
+                    text = f'[{label}] {text}'
+                yield f'\n{text}\n'
 
 
 def escape(line):
@@ -190,13 +251,13 @@ def escape(line):
     return re.sub(r'^(\d*)([.)+#=\-])(?=\s|$)', r'\1\\\2', line)
 
 
-def markdown(parts, records, insertions):
+def markdown(parts, records, insertions, joins):
     by_id = {r['anchor']: r for r in records}
     output = ['# The Campaign for North Africa', '',
               'Reading copy · PDF pages 1–90 · [Sources and limits](../../docs/rulebook.md) · '
               '[Plain text](rulebook.txt) · [Full records](blocks.jsonl)', '',
               'Check readings against the scan. The at-press amendments remain separate. '
-              'Page-opening continuations are provisional.', '',
+              'Continuation checks cover only the indicated page joins.', '',
               '[Getting started](#page-1) · [Land contents](#page-2) · [Addenda](#addendum-3-1) · '
               '[Credits](#page-47) · [Air and logistics contents](#page-48) · '
               '[Reference sheets](#page-70) · [Scenarios](#rule-59-0) · [Notes](#page-89)', '']
@@ -209,15 +270,20 @@ def markdown(parts, records, insertions):
             page_seen = page
         lines = [escape(s) for s in text.split('\n')]
         if kind == 'lead':
-            after = part['after']
-            output.extend([f'*Possible continuation of [§{by_id[after]["number"]}](#{after}).*', ''])
+            output.extend([join_label(*joins[page], md=True), ''])
         else:
             anchor = part.get('anchor', f'block-p{page:03}-l{line}')
             record = by_id[anchor]
             if anchor == 'addendum-27-52':  # Forward old OCR links to the printed clarification.
                 output.extend(['<a id="addendum-27-32"></a>', ''])
             output.extend([f'<a id="{anchor}"></a>', ''])
-            if kind == 'contents':
+            if 'continuation_to' in record:
+                target = record['continuation_to']
+                dest = by_id[target]['spans'][0]['page']
+                lines[0] = f'### {lines[0]}\n\n[Second part on p. {dest}](#{target})'
+            elif 'continuation_from' in record:
+                output.extend([join_label(*joins[page], md=True), ''])
+            elif kind == 'contents':
                 link = f'[{lines[0]}](#{record["target"]})'
                 lines[0] = f'**{link}**' if part['number'].endswith('.0') else link
             elif kind in INDEXED:
@@ -231,13 +297,19 @@ def markdown(parts, records, insertions):
                          for k in record['related']]
                 links.extend(f'[Chart {c["number"]}, p. {c["page"]}](../../{c["pdf"]})'
                              for c in record['charts'])
-                links.extend(f'[Continues on p. {s["page"]}](#page-{s["page"]})'
-                             for s in record['spans'][1:])
+                for span in record['spans'][1:]:
+                    action = 'Continues' if not span['candidate'] else 'Possible continuation'
+                    dest = span['page']
+                    links.append(f'[{action} on p. {dest}](#page-{dest})')
                 if links:
                     lines[0] += '\n\n' + ' · '.join(links)
         output.extend(annotated(lines, stem, line, insertions, md=True))
         output.append('')
-    return '\n'.join(output)
+    return compact(output)
+
+
+def compact(lines):
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines))
 
 
 def render(data=DATA):
@@ -249,11 +321,16 @@ def render(data=DATA):
     records = blocks(index, parts, evidence, charts, briefs)
     stems = dict.fromkeys(stem for _, stem, _ in parts)
     insertions = attach_supplements(data / 'rule-corrections/supplements', records)
+    joins = attach_joins(data / 'rule-corrections/joins', records)
+    labels = {f'PDF page {page}': join_label(*join) for page, join in joins.items()}
     plain = []
     for stem in stems:
         lines = (data / 'rules' / f'{stem}.txt').read_text().split('\n')
-        plain.extend(annotated(lines, stem, 1, insertions))
-    return {'rulebook.txt': '\n'.join(plain), 'rulebook.md': markdown(parts, records, insertions),
+        for value in annotated(lines, stem, 1, insertions):
+            plain.append(value)
+            if value in labels:
+                plain.extend(['', labels[value]])
+    return {'rulebook.txt': compact(plain), 'rulebook.md': markdown(parts, records, insertions, joins),
             'blocks.jsonl': ''.join(encode(r) + '\n' for r in records)}
 
 
@@ -265,7 +342,8 @@ def matches(row, rule=None, section=None, page=None):
     if rule:
         if rule == 'addendum-27-32' and row['anchor'] == 'addendum-27-52':
             return True
-        return row['anchor'] == rule or (row['kind'] in INDEXED and row['number'] == rule)
+        return (rule in (row['anchor'], row.get('continuation_from'), row.get('continuation_to'))
+                or (row['kind'] in INDEXED and row['number'] == rule))
     if section:
         return row['section'] == section and row['kind'] != 'contents'
     return any(s['page'] == page for s in row['spans'])
@@ -293,8 +371,12 @@ def main():
                     print(line, end='')
                 else:
                     pages = ', '.join(str(s['page']) for s in row['spans'])
-                    suffix = ' · provisional continuation' if len(row['spans']) > 1 else ''
-                    print(f'{row["anchor"]} · PDF {pages}{suffix}')
+                    print(f'{row["anchor"]} · PDF {pages}')
+                    for span in row['spans'][1:]:
+                        print(join_label(row, span))
+                    if 'continuation_from' in row:
+                        print(f'Continued from {row["continuation_from"]} · '
+                              f'block split {row["spans"][0]["join"]["status"]}')
                     if row.get('summary'):
                         print('Draft summary —', row['summary'])
                     print(row['text'])
@@ -316,10 +398,16 @@ def main():
     indexed = sum(counts[k] for k in INDEXED)
     summaries = sum(bool(r.get('summary')) for r in records)
     supplements = sum(len(r.get('supplements', [])) for r in records)
+    joins = Counter(s['join']['status'] for r in records for s in r['spans'][1:])
     if args.check and summaries != indexed:
         parser.error(f'Missing draft summaries for {indexed - summaries} indexed anchors.')
     print(f'{len(records)} blocks, {indexed} indexed, {summaries} draft summaries, '
           f'{supplements} supplements')
+    print('Rule joins — ' + ', '.join(f'{joins[k]} {k}' for k in ('confirmed', 'disputed', 'unchecked')))
+    for row in records:
+        if 'continuation_from' in row:
+            span = row['spans'][0]
+            print(f'Unnumbered block split on p. {span["page"]} — {span["join"]["status"]}')
     return 0
 
 

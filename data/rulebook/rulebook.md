@@ -2,7 +2,7 @@
 
 Reading copy · PDF pages 1–90 · [Sources and limits](../../docs/rulebook.md) · [Plain text](rulebook.txt) · [Full records](blocks.jsonl)
 
-Check readings against the scan. The at-press amendments remain separate. Page-opening continuations are provisional.
+Check readings against the scan. The at-press amendments remain separate. Continuation checks cover only the indicated page joins.
 
 [Getting started](#page-1) · [Land contents](#page-2) · [Addenda](#addendum-3-1) · [Credits](#page-47) · [Air and logistics contents](#page-48) · [Reference sheets](#page-70) · [Scenarios](#rule-59-0) · [Notes](#page-89)
 
@@ -14,11 +14,9 @@ Check readings against the scan. The at-press amendments remain separate. Page-o
 
 THE CAMPAIGN FOR NORTH AFRICA
 
-> **[Supplemental heading](../../data/rule-corrections/supplements/001-024.json)** — THE DESERT WAR 1940-43
+### [THE DESERT WAR 1940-43](../../data/rule-corrections/supplements/001-024.json)
 
-
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/001-024.json)** — LAND GAME
+### [LAND GAME](../../data/rule-corrections/supplements/001-024.json)
 
 RULES OF PLAY
 
@@ -62,7 +60,6 @@ Secondary Case Number
 \[6.53\]
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Downward arrows point from Major Section Number to 6, Primary Case Number to 5 and Secondary Case Number to 3.
-
 
 The preceding example would be the number of the third
 Secondary Case of the fifth Primary Case of the sixth Ma-
@@ -144,7 +141,6 @@ New York, N.Y. 10010
 
 > **[Editorial print note](../../data/rule-corrections/supplements/001-024.json)** — The contents print “3:1” for 3.1.
 
-
 <a id="block-p002-l108"></a>
 
 [3.2  Unit Differentiation](#rule-3-2)
@@ -191,8 +187,7 @@ New York, N.Y. 10010
 
 <a id="block-p002-l130"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/001-024.json)** — THE LAND GAME
+### [THE LAND GAME](../../data/rule-corrections/supplements/001-024.json)
 
 **[5.0  THE SEQUENCE OF PLAY (Land Game)](#rule-5-0)**
 
@@ -522,7 +517,6 @@ New York, N.Y. 10010
 
 > **[Editorial print note](../../data/rule-corrections/supplements/001-024.json)** — The quotation mark following Assigned faces left in print.
 
-
 <a id="block-p003-l294"></a>
 
 [19.2  Unit Assignments](#rule-19-2)
@@ -845,7 +839,6 @@ New York, N.Y. 10010
 
 > **[Editorial print note](../../data/rule-corrections/supplements/001-024.json)** — The printed title reads “The Italian 10th Light Flotilla: Chariot Raids”.
 
-
 <a id="block-p003-l454"></a>
 
 [30.5  Naval Transport of Troops](#rule-30-5)
@@ -998,7 +991,7 @@ To play the entire course of Campaign for North Africa will take at least twelve
 
 ## [PDF page 5](../../source/CampaignNorthAfrica.pdf#page=5)
 
-*Possible continuation of [§2.4](#rule-2-4).*
+*Continuation of [§2.4](#rule-2-4) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 two hours, but that was because both sides were logistically exhausted). This is a long game. It takes a lot of involvement to play, but we feel that the involvement will be worthwhile because CNA allows the players to make all the operational and strategic decisions that the original commanders had to make.
 
@@ -1136,7 +1129,7 @@ For Barrage and aircraft attacks (Strafing and Bombardment) units are grouped in
 
 ## [PDF page 6](../../source/CampaignNorthAfrica.pdf#page=6)
 
-*Possible continuation of [§3.22](#rule-3-22).*
+*Continuation of [§3.22](#rule-3-22) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 Infantry-class: All Infantry-Type, Engineers, Headquarters possessing a defensive Close Assault Rating but not possessing an Armor Protection Rating, SGSU, and Recce-Type that do not possess an Armor Protection Rating.
 
@@ -1300,7 +1293,6 @@ Map diagram (west to east): A B C D E.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Five upright rectangles share a common top and bottom edge. A dashed vertical line just inside B’s left edge marks the overlap with A.
 
-
 <a id="rule-4-2"></a>
 
 #### \[4.2\] The Counters
@@ -1315,11 +1307,9 @@ Sample Units Headquarters unit. Engineering capability E, garrison indicator G, 
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The HQ has E and G at upper left, III above the infantry rectangle and (2) to its left. A shaded band crosses the designation above the italic garrison location.
 
-
 Combat unit. Organization size II, stacking point value 1, unit type, designation III/1LbM, parent formation Maletti.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — II sits above the motorized infantry symbol and 1 to its left. The designation and parent formation occupy the next two lines.
-
 
 Axis coastal shipping unit. Naval transport capacity 1000 ton and designation B.
 
@@ -1327,26 +1317,21 @@ Commonwealth warship. Warship type BB, barrage/anti-air strength 6/12 and design
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Both ship silhouettes sit above their designations. Capacity is above the freighter. Type and strength run left to right above the warship.
 
-
 Squadron ground support unit. SGSU, designation 2nd and capability point allowance 20.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The three lines read from top to bottom in the order unit type, designation, allowance.
-
 
 Air facility marker. Facility type, capacity level (squadrons) 6 and designation A.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Three intersecting runways form a triangle with the capacity at upper right and the designation below.
 
-
 Fortification marker. Level of fortification 1.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — An open ring with eight outward spokes sits above the level number.
 
-
 Airplane class marker. (Sub-) class of airplane BOMBER.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The aircraft silhouette points upward beneath the class name.
-
 
 <a id="rule-4-22"></a>
 
@@ -1358,47 +1343,39 @@ Unit Type Symbols Infantry-Type. Mechanized Infantry, Motorized Infantry, Motorc
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Each infantry rectangle contains an X. Mechanized infantry adds a horizontal oval, motorized infantry a wheel at each side and motorcycle infantry two wheels together at bottom center.
 
-
 <a id="page-8"></a>
 
 ## [PDF page 8](../../source/CampaignNorthAfrica.pdf#page=8)
 
-*Possible continuation of [§4.22](#rule-4-22).*
+*Continuation of [§4.22](#rule-4-22) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 Motorized Machinegun, Motorized Heavy Weapons, Motorized Marines, Infantry, Commandos, Motorized Mountain Infantry, Airborne Infantry, Machinegun, Heavy Weapons, Marines.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The plain X denotes infantry. Machinegun adds an upward arrow, heavy weapons a solid left bar and marines an anchor. Their motorized forms add two wheels. Commandos have arrowheads at the upper ends of the X, motorized mountain infantry a peak between the wheels and airborne infantry a curved canopy below the X.
 
-
 Tank-Type. Tank.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A horizontal oval inside a rectangle.
-
 
 Recce-Type. Camel Recon (C), Recon, Motorcycle Recon, Armored Recon, Armored Car.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A diagonal rises from lower left to upper right for recon, with C at lower right for camel, two wheels at lower right for motorcycle or an oval across the diagonal for armored recon. The armored car has an oval over three wheels and no diagonal.
 
-
 Artillery-Type. Artillery, Airborne Artillery, Self-propelled Artillery, Coast Defense Artillery.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A central dot stands alone for artillery, above a curved canopy for airborne, inside an oval for self-propelled and inside a diamond for coast defense.
-
 
 Anti-tank-Type. Anti-tank, Tank Destroyer, Anti-tank/Anti-aircraft.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Two diagonals meet at the top above a dot. The tank destroyer adds an oval around the dot and the dual-purpose gun a horizontal bar through it.
 
-
 Anti-air-Type. Anti-air, Heavy Anti-air.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A crossbar joins the rising and falling diagonals. The triangle above the bar is filled for heavy anti-air.
 
-
 Engineer-Type. Engineer, Railroad Engineer (RR), Road Construction.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The engineer symbol has three strokes hanging from a horizontal bar. The railroad symbol uses letters and road construction shows crossed picks.
-
 
 Organization Size. I = Coy, Bty; II = Bn; III = Regt; X = Bde; XX = Div; BG = Battlegroup.
 
@@ -1412,16 +1389,13 @@ Counter Summary Front / back labels. Trucks in Convoy (unattached, 2nd/3rd line)
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Fronts are on the left and backs on the right. Unpaired counters have blank backs. The convoy truck is above its number and the tank delivery/recovery vehicle below and to the left of its letter.
 
-
 Axis POW’s (POW 1) / CW POW’s (POW 1). Axis Prisoner Guards (PRISON GUARD 1) / CW Prisoner Guards (PRISON GUARD 1).
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — On the guard counters the number is left of the soldier on the Axis face and right of the soldier on the CW face.
 
-
 Desert Raider (LRDG 1), Commonwealth Warship (CA 4/8 York), Axis Coastal Shipping (1000 ton A), Infantry Replacement Points (INF REPL A), Gun Replacement Points (GUN REPL C), Tank Replacement Points (D).
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The raider vehicle is below its label. The tank replacement counter shows a tank above the letter.
-
 
 <a id="rule-4-24"></a>
 
@@ -1433,27 +1407,23 @@ Informational Marker Summary Game-Turn, Operations Stage (Op Stage), Initiative,
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Rain falls from a cloud on the front and blowing sand appears on the back. Crossed shovel and pick mark construction. A circle shaded on the left marks a dump. The airfield has three runways and the strip two. An anchor at left distinguishes the corresponding flying boat facilities.
 
-
 Minefield (status unknown) / Real Minefield, Minefield (status unknown) / Dummy Minefield, Fortification Level 1 / Fortification Level 0, Fortification Level 1 / Fortification Level 2, Pinned / Road Ends, Construction Underway / Destroyed Road, Railhead, Blocked Harbor / Destroyed Railroad.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Both unknown minefields show a solid disk inside a dashed ring. The real reverse has a continuous ring and the dummy reverse is blank. Road Ends points right. A dot caps the vertical railhead. A sinking ship marks a blocked harbor. A burst interrupts the parallel road lines or the railroad ties on the destroyed faces.
-
 
 <a id="page-9"></a>
 
 ## [PDF page 9](../../source/CampaignNorthAfrica.pdf#page=9)
 
-*Possible continuation of [§4.24](#rule-4-24).*
+*Continuation of [§4.24](#rule-4-24) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 Repair Facility Damaged (Repair Facility Damagd) / Destroyed Road, Italian Fighter (single-wing) (FIGHTER Monoplane), CW/German Fighter (FIGHTER), Italian Fighter (biplane) (FIGHTER Biplane), Bomber, Flying Boat, Dive Bomber, Transport, Mined Harbor, Axis POW Camp (PRISON CAMP 3) / CW POW Camp (PRISON CAMP 3), Destroyed Tank (A), Broken Down Vehicle (1), Abandoned Vehicle (A), Short of Stores and/or Water (Short of Stores/Water), Destroyed Pipeline / Off Road/Track (Off Road), Air Bombardment/Artillery Barrage Impact.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Aircraft silhouettes appear below their class names. A wavy line crosses the harbor mine and three X’s cross the prison camp fence. The wrecked tank sits above its letter, the truck with raised hood below its number and the truck with open door below its letter. A burst between two circles marks the broken pipeline. Four short lines point toward the impact dot from above, below, left and right.
 
-
 Destroyed Pipeline / In Training, Reserve 1 / Reserve 2, Town/Village Well Depleted (Depl), Engaged (Eng) / In Contact (Contact).
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — The well marker shows a circled tap above “Depl” on the front and above a skull and crossbones on the back.
-
 
 <a id="rule-4-25"></a>
 
@@ -1527,7 +1497,7 @@ Organization At Arrival Charts (OA) A great deal of time (perhaps too much time)
 
 ## [PDF page 10](../../source/CampaignNorthAfrica.pdf#page=10)
 
-*Possible continuation of [§4.45](#rule-4-45).*
+*Continuation of [§4.45](#rule-4-45) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 There are three identically organized OA Charts, one for Allied units, one for German units, and one for Italian units. Each chart is subdivided into sections hereafter termed sheets. Each sheet contains game and historical information on a major unit or grouping of units (e.g., all unassigned artillery units; 50th Infantry Division) of that Player’s forces. The sheet is laid out as follows: the name of the major unit or regrouping is at the top.
 
@@ -1625,7 +1595,7 @@ D. Augmentation: This is for recording the attachment of units over that formati
 
 ## [PDF page 11](../../source/CampaignNorthAfrica.pdf#page=11)
 
-*Possible continuation of [§4.52](#rule-4-52).*
+*Continuation of [§4.52](#rule-4-52) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 organization structure. (See Section on Unit Organization, 19.0). The method of filling out the boxes in this section is identical to that of Maneuver and Division Assets below. Any unit going i this section is attached to the counter the Log Sheet represents, although it may be assigned to some other unit.
 
@@ -1691,8 +1661,7 @@ One Game-Map (five sections) Nine sheets of 200 die-cut counters (1800 total) On
 
 <a id="block-p011-l577"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/001-024.json)** — THE LAND GAME
+### [THE LAND GAME](../../data/rule-corrections/supplements/001-024.json)
 
 In the Land Game, the Players deal with the fine distinctions of terrain and local and variable weather encountered by the actual combatants.
 
@@ -1734,7 +1703,7 @@ A. Naval Convoy Schedule Phase The Axis Player plans what specific cargoes the s
 
 ## [PDF page 12](../../source/CampaignNorthAfrica.pdf#page=12)
 
-*Possible continuation of [§5.2](#rule-5-2).*
+*Continuation of [§5.2](#rule-5-2) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 B. Tactical Shipping Phase Both Players plan the transport of cargo between African ports. Note: The Axis Coastal Ships are represented in the game by counters. Allied coastal shipping is not represented by counters and is limited only by the port capacities.
 
@@ -1894,7 +1863,7 @@ Certain units may become “motorized” during the game: i.e., Infantry units (
 
 ## [PDF page 13](../../source/CampaignNorthAfrica.pdf#page=13)
 
-*Possible continuation of [§6.17](#rule-6-17).*
+*Continuation of [§6.17](#rule-6-17) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 0\+ may be motorized by assigning one Medium or one Heavy Truck Point per TOE Strength Point of Artillery.
 
@@ -2076,7 +2045,7 @@ Under certain conditions — usually combat — a unit may be forced to Retreat.
 
 ## [PDF page 14](../../source/CampaignNorthAfrica.pdf#page=14)
 
-*Possible continuation of [§8.12](#rule-8-12).*
+*Continuation of [§8.12](#rule-8-12) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 ing Player does not move by his own choice but rather as a direct result of combat. However, involuntary movement also requires expenditure of CP’s and checks for Breakdown.
 
@@ -2204,7 +2173,6 @@ A unit comprised (at least in part) of vehicles (i.e., tanks, trucks, artillery,
 
 Most of the terrain in CNA is self-explanatory, especially when the Terrain Effects Chart is consulted. However, at this point it would help to be able to visualize the difference between slopes, ridges and escarpments. An idealized sideview of each of the above types of terrain is provided below so that players can see what is being abstracted:
 
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — In profile from left to right, the slope descends gradually, the ridge rises to a flat crest and falls on the opposite flank, and the escarpment rises steeply to a nearly level top.
 
 Slope Ridge Escarpment Slopes and Escarpments always have an “up” side and a “down” side (see the Terrain Key). The splash contours of the respective terrain symbols are always on the “down” side of the slope or escarpment. Thus, when a unit is crossing a slope or escarpment hexside it is moving either up the slope/escarpment or down the slope/escarpment.
@@ -2251,7 +2219,7 @@ Players should note that in an Operations Stage in which the Weather is Rainstor
 
 ## [PDF page 15](../../source/CampaignNorthAfrica.pdf#page=15)
 
-*Possible continuation of [§8.41](#rule-8-41).*
+*Continuation of [§8.41](#rule-8-41) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 there is no additional Breakdown cost (i.e., it is still ½ BP).
 
@@ -2639,7 +2607,7 @@ HQ units, whether Division, Brigade, or Regiment, have parenthesized Stacking Po
 
 ## [PDF page 17](../../source/CampaignNorthAfrica.pdf#page=17)
 
-*Possible continuation of [§9.12](#rule-9-12).*
+*Continuation of [§9.12](#rule-9-12) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 values. This means the Stacking Point value of that HQ is ‘0’ when it has no combat units of any type attached; the printed number is its Stacking Point value when it represents the division or brigade as a combat unit. (See Unit Equivalents, 9.2).
 
@@ -2791,7 +2759,6 @@ Stacking restrictions do apply during involuntary Retreats (those retreats manda
 
 <a id="rule-10-0"></a>
 
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A square counter occupies the center hex. Six arrows point outward across its six sides into the adjoining hexes, one above, one below and two on each side.
 
 ### \[10.0\] ZONES OF CONTROL
@@ -2840,7 +2807,7 @@ Regardless of 10.11, any unit(s) in a hex that total less than ten Raw Defensive
 
 ## [PDF page 18](../../source/CampaignNorthAfrica.pdf#page=18)
 
-*Possible continuation of [§10.15](#rule-10-15).*
+*Continuation of [§10.15](#rule-10-15) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 Assault Points do not exert a ZOC, whatever the organizational size of the unit. For this purpose, anti-tank units are always presumed to be Up Front (see Case 12.1).
 
@@ -3004,7 +2971,7 @@ Both Players now (and secretly, again) assign their units (including forward Gun
 
 ## [PDF page 19](../../source/CampaignNorthAfrica.pdf#page=19)
 
-*Possible continuation of [§11.0](#rule-11-0).*
+*Continuation of [§11.0](#rule-11-0) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 pinned Armor or Gun-class units out of combat (for whatever reason they so desire; usually ammunition costs). The strengths of these units is not considered; see Cases 15.29 and 15.8.
 
@@ -3200,7 +3167,7 @@ Barrage is the first “step” of the Combat Segment. Any combat or HQ unit wit
 
 ## [PDF page 20](../../source/CampaignNorthAfrica.pdf#page=20)
 
-*Possible continuation of [§12.0](#rule-12-0).*
+*Continuation of [§12.0](#rule-12-0) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 Rating (and enough ammunition) may Barrage enemy units in adjacent hexes. Each Player simply determines how many Actual Barrage Points he has, selects his targets, and fires his guns at the selected targets, subtracting ammunition as used.
 
@@ -3456,7 +3423,6 @@ Any non-Phasing Unit that is not Pinned may Retreat Before Assault. Units with a
 
 > **[Editorial print note](../../data/rule-corrections/supplements/001-024.json)** — The printed heading reads “\[13.2\] HOW TO OF RETREAT BEFORE ASSAULT”.
 
-
 <a id="rule-13-21"></a>
 
 **\[13.21\]**
@@ -3522,7 +3488,6 @@ Anti-Armor Combat is fire by units with an Anti-Armor Rating directed against En
 PROCEDURE:
 
 During the Anti-Armor Combat Step, both Players engage in Anti-Armor fire, regardless of which Player is the Phasing Player. All Anti-Armor fire is simultaneous (i.e., all results are applied after all attacks have been resolved).
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A square marker shows a wrecked tank above the letter A.
 
@@ -3638,7 +3603,7 @@ No Anti-Armor fire may be directed from or against Phasing TOE Strength Points a
 
 ## [PDF page 22](../../source/CampaignNorthAfrica.pdf#page=22)
 
-*Possible continuation of [§14.34](#rule-14-34).*
+*Continuation of [§14.34](#rule-14-34) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 Road or Track, or down an Escarpment uncrossed by a Track.
 
@@ -3677,7 +3642,6 @@ Example: The Commonwealth Player fires five Actual Anti-Armor Strength Points in
 II 1 12Lancr 1Spt/1 \| II 1 XI(M) 133/Littorio
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — Both counters have II above the symbol, 1 at its left and two lines of identification below. The left symbol is an oval crossed by a rising diagonal (armored recon), the right a plain oval (tank).
-
 
 <a id="rule-14-44"></a>
 
@@ -3837,7 +3801,7 @@ Thus, an AA/Flak unit, for example, may be able
 
 ## [PDF page 23](../../source/CampaignNorthAfrica.pdf#page=23)
 
-*Possible continuation of [§15.18](#rule-15-18).*
+*Continuation of [§15.18](#rule-15-18) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 to hold off a small Enemy detachment, but it will most likely be overrun by anything larger.
 
@@ -4011,7 +3975,6 @@ Brigade
 
 > **[Editorial print note](../../data/rule-corrections/supplements/001-024.json)** — “Brigade” is printed under the adjustment figure in each of the first two rows.
 
-
     Division         Battalion        4
     Division         Company       8
     Any Brigade   Battalion        2
@@ -4154,7 +4117,6 @@ Close Assault Combat Results Table (see Charts and Tables)
 
 <a id="rule-15-81"></a>
 
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/001-024.json)** — A square marker bears “Eng” at its center.
 
 **\[15.81\]**
@@ -4183,7 +4145,7 @@ a. The Player affected determines the percentage
 
 ## [PDF page 25](../../source/CampaignNorthAfrica.pdf#page=25)
 
-*Possible continuation of [§15.83](#rule-15-83).*
+*Continuation of [§15.83](#rule-15-83) · [Join confirmed](../../data/rule-corrections/joins/005-025.json)*
 
 loss from the Assault Combat Results Table then
 
@@ -4228,8 +4190,6 @@ a. First determine what TOE Strength Points (and concurrently what units) have b
 b. Take the Captured percentage of those TOE Strength Points (a);
 
 c. Playerse may use any type of TOE Strength Points to satisfy the Captured percentage, remembering that the percentage is taken of Raw Assault Points (either Offensive or Defensive, depending on the situation), not TOE Strength Points (see Case 15.83 for the mechanics of taking losses).
-
-
 
 d. Captured infantry-type becomes Prisoner Points, one Prisoner Point for each TOE Strength Point. Captured Guns and/or Tanks may be taken and used by the Enemy as they see fit (see Section 28.0, on Prisoners).
 
@@ -4295,7 +4255,9 @@ If, in a Probe, the Final Adjusted Differential is worse than —3, the units de
 
 <a id="block-p025-l2387"></a>
 
-AN EXAMPLE OF COMBAT
+### AN EXAMPLE OF COMBAT
+
+[Second part on p. 26](#block-p026-l2409)
 
 The following is an extended example of a hypothetical combat. It should clarify much of the preceding sections, which rules, until actually applied, may seem somewhat convoluted and mystical.
 
@@ -4320,6 +4282,8 @@ The Axis Player has 3 Anti-Armor Points (5 TOE Points of PzIIISpec. with an Anti
 ## [PDF page 26](../../source/CampaignNorthAfrica.pdf#page=26)
 
 <a id="block-p026-l2409"></a>
+
+*Continuation of [the combat example on p. 25](#block-p025-l2387) · [Block split disputed](../../data/rule-corrections/joins/026-049.json)*
 
 from Infantry (7 × 2 × 3 = 42) and 21 Raw from his tanks (7 × 3 = 21) for a total of 63 Raw Points, or 6 Actual. As he has 21 Infantry TOE Points and only 3 Tank TOE Points, he has no problems with Combined Arms effects on Assault.
 
@@ -4651,7 +4615,6 @@ The method of determining the applicable Cohesion Level is the Largest Unit Rule
 
 Case 6.27.
 
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The counter has XXXX above a crossed rectangle, 0 to its left and Rommel over DAK below.
 
 XXXX 0 Rommel
@@ -4694,7 +4657,7 @@ A Commonwealth unit undergoes Training in any one of three areas: Cairo (any one
 
 ## [PDF page 28](../../source/CampaignNorthAfrica.pdf#page=28)
 
-*Possible continuation of [§17.32](#rule-17-32).*
+*Continuation of [§17.32](#rule-17-32) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 hex), or Amiriya, Abouqir or Deghelia.
 
@@ -4737,7 +4700,6 @@ Commonwealth And Axis (see Case 20.43) Training Areas are indicated on the game 
 [Chart 17.4, p. 100](../../source/CampaignNorthAfrica.pdf#page=100)
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The heading reads “THE MORALE MODIFICATION TABLE” with TABLE printed once.
-
 
 TABLE (see Charts and Tables)
 
@@ -4816,7 +4778,6 @@ Reserve is a status which enables units to circumvent the rule that states a uni
 CASES: Reserve
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The square counter beside the heading reads Reserve above the numeral 1.
-
 
 <a id="rule-18-1"></a>
 
@@ -4922,7 +4883,7 @@ Each unit represented by a counter in the game is
 
 ## [PDF page 29](../../source/CampaignNorthAfrica.pdf#page=29)
 
-*Possible continuation of [§19.0](#rule-19-0).*
+*Continuation of [§19.0](#rule-19-0) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 either independent or assigned and/or attached to a Parent Formation. Companies, battalions, and brigades may be assigned and/or attached; division HQ units are always independent. Divisions, brigades, and battalions may have subsidiary units attached or assigned to them (i.e., be Parent Formations). Historical assignments are listed on the Organization at Arrival Chart (O/A Chart, see Case 4.4); within limits, Players may alter these assignments. Players may more freely alter attachments. Limitations on such alterations are generally related to the capacity of the Parent Formation(s) to absorb subsidiary units. The historical TOE of battle (not the units themselves, but how many of each type there were) of every potential Parent Formation is listed on the Formation Organization Chart (19.3). Restrictions on additional attachments are listed for each Formation on the Maximum Unit Attachment Chart (19.5).
 
@@ -5090,7 +5051,7 @@ A unit attached but not assigned to a Parent Formation may be detached from that
 
 ## [PDF page 30](../../source/CampaignNorthAfrica.pdf#page=30)
 
-*Possible continuation of [§19.44](#rule-19-44).*
+*Continuation of [§19.44](#rule-19-44) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 moved no further. Thus, if a unit is detached from a Parent Formation during a Movement Segment, movement of either the detached unit or Parent Formation must cease (unless they are moved on as a stack).
 
@@ -5293,7 +5254,7 @@ Only those infantry battalions possessing a CPA Rating of 10 (whether or not the
 
 ## [PDF page 31](../../source/CampaignNorthAfrica.pdf#page=31)
 
-*Possible continuation of [§19.92](#rule-19-92).*
+*Continuation of [§19.92](#rule-19-92) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 and Offensive/Defense Close Assault Ratings of either 1/2 or 2/2 may be so augmented.
 
@@ -5340,7 +5301,6 @@ Anti-Tank TOE Strength Points do not affect any shell determinations of the infa
 ### \[20.0\] REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The printed heading has no comma after REPLACEMENTS.
-
 
 GENERAL RULE:
 
@@ -5431,7 +5391,6 @@ Similarly, Replacement Points available according to the Commonwealth Production
 <a id="rule-20-4"></a>
 
 #### \[20.4\] How Replacement Points Are Used
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The replacement counter has three centered lines with B below REPL.
 
@@ -5556,7 +5515,6 @@ No units may be upgraded until1/39, at the earliest.
 #### \[20.6\] Axis Planned Replacement
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The printed heading reads “AXIS PLANNED REPLACEMENTS”.
-
 
 Italian and German Replacement Points enter the game from the Axis Replacement Pool (20.66) as a result of direct planning by the Axis Player.
 
@@ -5722,7 +5680,7 @@ The great problem with the desert was not really the heat, which was bad enough.
 
 ## [PDF page 33](../../source/CampaignNorthAfrica.pdf#page=33)
 
-*Possible continuation of [§21.0](#rule-21-0).*
+*Continuation of [§21.0](#rule-21-0) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 simple; it is the record-keeping that will tax the imagination (and patience). Sheets for Breakdown and Repairs are provided.
 
@@ -5739,7 +5697,6 @@ CASES
 #### \[21.1\] Which Units May Break Down
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The printed heading reads “WHICH UNITS BREAKDOWN”.
-
 
 <a id="rule-21-11"></a>
 
@@ -5805,7 +5762,6 @@ Combat does not cause Breakdown, although any movement (Retreat, Reaction, etc.)
 As a vehicle or motorized unit (see Case 21.11) moves, it accumulates Breakdown Points.
 
 All of the vehicles/motorized units in a stack or Parent formation accumulate the Breakdown Points for given terrain. Example:
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The LII(M) counter starts in the second hex of the middle row, with 1 left of the armor symbol and II above it. A dashed arrow runs four hexes right, following the road for two hexes, then continuing straight where the road bends upward, through Rough and across the Ridge into Clear terrain.
 
@@ -5897,7 +5853,7 @@ A stack with 30 Truck Points and 20 TOE Strength Points of Crusader I’s accumu
 
 ## [PDF page 34](../../source/CampaignNorthAfrica.pdf#page=34)
 
-*Possible continuation of [§21.34](#rule-21-34).*
+*Continuation of [§21.34](#rule-21-34) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 Rating of 2L, and the Weather is Hot, so the 31-40 column is adjusted one lower (—2 and +1 = —1). The Player rolls a 33, consults the 21-30 column and sees that 10% of his Truck Points (or 3 Truck Points) have Broken down. He then checks for his Crusaders: they have a Breakdown Adjustment Rating of 1R, plus 1 more for the Hot Weather, adjusting the 31-40 column up to the 51-60 column. The Player rolls a 61, and 33% (or 1/3) of his Crusader I’s — or 7 TOE Strength Points — have Broken down.
 
@@ -5942,7 +5898,6 @@ Breakdown Table (see Charts and Tables)
 16
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The broken vehicle marker shows 16 above a truck with its hood raised.
-
 
 <a id="rule-21-41"></a>
 
@@ -6134,7 +6089,7 @@ Field Repairs may take place in any hex in which there is a Broken down vehicle 
 
 ## [PDF page 35](../../source/CampaignNorthAfrica.pdf#page=35)
 
-*Possible continuation of [§22.22](#rule-22-22).*
+*Continuation of [§22.22](#rule-22-22) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 Repairs may not be made if the vehicle in question has been towed in that Repair Phase (see also Case 22.6).
 
@@ -6288,12 +6243,9 @@ The Commonwealth had special Tank Delivery Squadrons which were used to speed up
 
 The Commonwealth Player receives, over the course of the game, three Tank Delivery Squadrons, which comprise the Desert Tank Delivery Organization (a name, not a HQ unit).
 
-
-
 TNKDEL B
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The tank silhouette sits below TNKDEL with B at upper right.
-
 
 <a id="rule-22-62"></a>
 
@@ -6593,7 +6545,6 @@ Fortifications are strongly protected defensive emplacements requiring the layin
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — Fortification counter with crossed shovel and pick.
 
-
 <a id="rule-24-42"></a>
 
 **\[24.42\]**
@@ -6650,7 +6601,7 @@ The Via Balbia is the major — actually the only — road that runs through Nor
 
 ## [PDF page 37](../../source/CampaignNorthAfrica.pdf#page=37)
 
-*Possible continuation of [§24.5](#rule-24-5).*
+*Continuation of [§24.5](#rule-24-5) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 tance to both Players. At the beginning of the war, several sections of the Via Balbia were incomplete or in such a state of disrepair as to be nonexistent.
 
@@ -6787,7 +6738,6 @@ The supply requirements for building new air facilities are listed on the Constr
 **\[24.76\]**
 
 Air facilities may lose their effectiveness — or rather their capacity to maintain squadrons — or be destroyed entirely through bombing. Air landing strips, and flying boat facilities (both) must be built from scratch if destroyed. Airfields are rebuilt Capacity Level by Capacity Level (see Air Rules, Case 36.12). The cost and time to rebuilt one Capacity Level of an airfield is the same as it costs to build an air landing strip. Only one Level may be rebuilt at a time.
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — T and HH show three runways forming a triangle, C and R two crossing strips. Capacity is at upper right and the designation below. HH and R also have an anchor at left.
 
@@ -6961,7 +6911,6 @@ All units in Level 3 cities ignore all pinned results from any type of combat.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — Minefield counter with a shaded dot inside a dashed ring.
 
-
 GENERAL RULE: In no place did the mine receive more notoriety than in the Libyan/Egyptian desert. Used sparingly in the early part of the war, minefields became a standard defensive feature by 1942. By El Alamein, they were ubiquitous. Minefields were more of a hindrance than a danger, at least on an operational level. (On tactical level it’s a different question.) Therefore, in CNA minefields are obstacles; they rarely cause casualties. Units pay increased Capability Point costs to enter minefields.
 
 CASES:
@@ -6983,7 +6932,6 @@ There are two types of minefields: dummy and real. All minefield counters have t
 In moving units there is also a difference between Friendly minefields — paths through which are known (hopefully) — and Enemy minefields.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — Minefield counter with a shaded dot inside a solid ring.
-
 
 <a id="rule-26-13"></a>
 
@@ -7459,7 +7407,6 @@ Special Air Service Brigade Raid Table (see Charts and Tables)
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The square counter beside the heading shows POW above 5.
 
-
 GENERAL RULE:                      POW 5
 
 At any time that a unit surrenders, it becomes a prisoner. Every infantry TOE Strength Point becomes one Prisoner Point. Prisoners must be fed, kept in detention, and eventually herded to aDeparture Point for shipment elsewhere. For the latter purposes, guard units may be formed.
@@ -7648,7 +7595,6 @@ STORM
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — The sandstorm counter shows blowing sand beneath the two lines of lettering.
 
-
 <a id="rule-29-4"></a>
 
 #### \[29.4\] Sandstorms
@@ -7702,7 +7648,6 @@ Sandstorms may damage Grounded Aircraft
 (see Case 38.5)
 
 <a id="rule-29-5"></a>
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — Rainstorm counter with rain falling from a dark cloud.
 
@@ -7773,7 +7718,6 @@ No vehicle or motorized unit may enter a delta hex, unless it is on a road or ra
 [Chart 29.7, p. 103](../../source/CampaignNorthAfrica.pdf#page=103)
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The heading reads “FOUR WEATHER LOCATION TABLE”. Case 29.1 calls it the “Foul Weather Location Table”.
-
 
 (see Charts and Tables)
 
@@ -7867,7 +7811,7 @@ Ship Gun Ratings are used as if they were Actual Artillery Strength Points, with
 
 ## [PDF page 42](../../source/CampaignNorthAfrica.pdf#page=42)
 
-*Possible continuation of [§30.22](#rule-30-22).*
+*Continuation of [§30.22](#rule-30-22) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 were Artillery units in determining the effect of the naval guns, with one exception: battleships and heavy cruisers firing at 2 hexes distant (see Case 30.21) have their strength halved.
 
@@ -7957,7 +7901,6 @@ The San Giorgio may fire at Commonwealth ships using its gun rating as Bombardme
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The printed title reads “THE ITALIAN 10TH LIGHT FLOTILLA: Chariot Raids”.
 
-
 In one of the most daring raids of the war, six men of the Italian 10th Light Flotilla, piloting slow-speed torpedoes called “Chariots” (or, affectionately, “Pigs”), slipped through the defense nets of Alexandria harbor on the night of 18 December, 1941 and extensively damaged the Valiant, the Queen Elizabeth and two other ships, thoroughly crippling the British Fleet in the Eastern Mediterranean. The following rule simulates this remarkable feat of daring and courage.
 
 <a id="rule-30-41"></a>
@@ -8032,8 +7975,6 @@ All transfer of personnel from one port to another may affect any shipments of s
 
 The number of troops that may be debarked or embarked at a given port is dependent on the Port Personnel Capacity. The Port Personnel Capacity is the number of Stacking Points that that port can take in or send out in a given Operations Stage.
 
-
-
 Understandably, the capacity of the transfer will be limited by the port with the smallest capacity, be it the port of embarkation or debarkation.
 
 <a id="rule-30-55"></a>
@@ -8086,7 +8027,6 @@ The Axis Player receives a counter representing General Rommel. The Rommel count
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The space between “and no” and the closing parenthesis is blank in print.
 
-
 He has no combat ratings.
 
 2\. Rommel may react and retreat before assault when approached by any unit except an LRDG.
@@ -8130,7 +8070,6 @@ All supply expenditures in the Land and Air Games rules are ignored and are repl
 **\[32.11\]**
 
 The Players ignore all references to usage and expenditure of Ammo, Fuel, Stores and Water. (Thus, no unit will ever suffer attrition from lack of Stores, etc.). Only those rules for supply given below apply.
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/025-049.json)** — Supply Unit counter with an outlined circle shaded on the left above 9.
 
@@ -8524,7 +8463,7 @@ The Axis Player’s Italian forces are affected as follows:
 
 ## [PDF page 45](../../source/CampaignNorthAfrica.pdf#page=45)
 
-*Possible continuation of [§32.83](#rule-32-83).*
+*Continuation of [§32.83](#rule-32-83) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 4\. All Heavy anti-air (i.e., 75mm and 90mm) Replacement Points are lost.
 
@@ -8544,8 +8483,7 @@ The Players ignore all Road and Track (only) Stacking Point restrictions listed 
 
 <a id="block-p045-l5259"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/025-049.json)** — ADDENDA
+### [ADDENDA](../../data/rule-corrections/supplements/025-049.json)
 
 The following addenda to the rules and counters of Campaign for North Africa are the result of continuing testing and fine tuning by the design/development team. In a game the size of CNA, it is a virtual certainty that some points will be in need of clarification — or even correction, despite the most elaborate precautions. The following addenda are included as the game goes to press in order to provide the most up-to-date game possible.
 
@@ -8576,7 +8514,6 @@ C. Emplaced Guns: The units and/or TOE Strength Points possess a CPA of “0.”
 #### \[3.6\] Limited Intelligence (addendum)
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The heading reads “LIMITED INTELLIGENCE” with “(addition)” underneath.
-
 
 CNA relies heavily on the Players’ willingness to trust one another. Virtually all of the information in the game is kept hidden from your opponent.
 
@@ -8732,7 +8669,6 @@ Replacement Points may be scheduled to arrive during any OpStage of a Game-Turn,
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The pipeline clarification is numbered \[27.52\] in print.
 
-
 (clarification) This includes pipeline in railroad hexes (although the railroad itself may not be harmed by a raid).
 
 <a id="addendum-30-36"></a>
@@ -8874,11 +8810,9 @@ Manfred F. Milkuhn, Bob Ryer
 
 <a id="block-p048-l5"></a>
 
+### [THE CAMPAIGN FOR NORTH AFRICA](../../data/rule-corrections/supplements/025-049.json)
 
-> **[Supplemental heading](../../data/rule-corrections/supplements/025-049.json)** — THE CAMPAIGN FOR NORTH AFRICA
-
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/025-049.json)** — THE DESERT WAR 1940-43
+### [THE DESERT WAR 1940-43](../../data/rule-corrections/supplements/025-049.json)
 
 Air \& Logistics Games · Rules of Play and Scenarios
 
@@ -8886,8 +8820,7 @@ Copyright © 1979, Simulations Publications, Inc., New York, N.Y., 10010
 
 <a id="block-p048-l9"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/025-049.json)** — THE AIR GAME
+### [THE AIR GAME](../../data/rule-corrections/supplements/025-049.json)
 
 **[33.0  SEQUENCE OF PLAY (Air Game)](#rule-33-0)**
 
@@ -9145,7 +9078,6 @@ Copyright © 1979, Simulations Publications, Inc., New York, N.Y., 10010
 
 > **[Editorial print note](../../data/rule-corrections/supplements/025-049.json)** — The contents print “andCapabilities” without a space.
 
-
 <a id="block-p048-l137"></a>
 
 **[44.0  MALTA](#rule-44-0)**
@@ -9170,8 +9102,7 @@ Copyright © 1979, Simulations Publications, Inc., New York, N.Y., 10010
 
 [44.5  Malta Air Facility Construction Table](#rule-44-5)
 
-> **[Supplemental text](../../data/rule-corrections/supplements/025-049.json)** — 214P12
-
+[214P12](../../data/rule-corrections/supplements/025-049.json)
 
 <a id="page-49"></a>
 
@@ -9267,8 +9198,7 @@ Copyright © 1979, Simulations Publications, Inc., New York, N.Y., 10010
 
 <a id="block-p049-l195"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/025-049.json)** — THE LOGISTICS GAME
+### [THE LOGISTICS GAME](../../data/rule-corrections/supplements/025-049.json)
 
 **[48.0  SEQUENCE OF PLAY (Logistics Game)](#rule-48-0)**
 
@@ -9454,8 +9384,7 @@ Copyright © 1979, Simulations Publications, Inc., New York, N.Y., 10010
 
 <a id="block-p049-l287"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/025-049.json)** — SCENARIOS
+### [SCENARIOS](../../data/rule-corrections/supplements/025-049.json)
 
 **[59.0  INTRODUCTION TO SCENARIOS](#rule-59-0)**
 
@@ -9689,7 +9618,6 @@ THE AIR
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “THE AIR GAME”.
 
-
 The following rules Sections cover the air war in CNA. In essence, all planes are represented individually, and fighters have pilots. Each type of plane has differing characteristics and mission capabilities. All of these are listed in the Aircraft Characteristics Charts for each nationality. Yet, in keeping with the tone of the land game, the feel of the game is operational. While there is plane-to-plane combat, it is not resolved tactically, and all strengths have been considered operationally.
 
 Ideally, the air portion of the game requires a separate Player for each side. There is a large amount of paperwork involved, and, even though there were relatively few planes in Africa, a Player may have to juggle operations for 500 to 1000 aircraft during a given OpStage. The rules for the Air Game are a lot simpler than those for the land game. Air Commanders should simply keep their Characteristics Charts handy and be prepared to do a lot of planning.
@@ -9701,7 +9629,6 @@ Ideally, the air portion of the game requires a separate Player for each side. T
 [Continues on p. 51](#page-51)
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[33.0\] SEQUENCE OF PLAY: Air Game”.
-
 
 Note: It is possible to use the Land Game and Air Game Rules while omitting the Logistics Game rules.
 
@@ -9718,7 +9645,6 @@ The Players determine who will have the initiative for the coming Game-Turn (see
 Il. STRATEGIC AIR PLANNING STAGE
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “II. STRATEGIC AIR PLANNING STAGE”.
-
 
 A. Designation Phase:
 
@@ -9768,7 +9694,6 @@ b. Training Initiation/Continuation Step: Any units beginning or continuing trai
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — A square counter shows a truck facing right above 34.
 
-
 5\. Tactical Shipping Strength: Both Players execute the transport of cargo between African ports. Note: Axis coastal ships are represented in the game by counters. Allied coastal shipping is not represented by counters, and is limited only by the port capacities.
 
 D. Naval Convoy Arrival Phase All land and air reinforcements, Replacement Points, and Supplies scheduled for arrival (and actually arriving) appear in their designated ports of arrival or entrance hexes. Check Reinforcement Tables and Convoy Rules. The Axis Player plans for the arrival of future Replacement Points from the Axis Replacement Points Pool, if he is the phasing Player. In his first Naval Convoy Arrival Phase of each month, the Commonwealth Player consults the Commonwealth Production Table and determines how many Replacement Points he will receive one month hence and plans for their arrival.
@@ -9776,7 +9701,6 @@ D. Naval Convoy Arrival Phase All land and air reinforcements, Replacement Point
 E. Commonweaith Fleet Phase L
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “E. Commonwealth Fleet Phase”.
-
 
 1\. Fleet Assignment Segment: The Commonwealth Player assigns his Ships to any Sea or Coastal hexes for Bombardment purposes.
 
@@ -9822,7 +9746,7 @@ e. Anti-Armor Step: Both of the Players simul-
 
 ## [PDF page 51](../../source/CampaignNorthAfrica.pdf#page=51)
 
-*Possible continuation of [§33.0](#rule-33-0).*
+*Continuation of [§33.0](#rule-33-0) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 taneously resolve any anti-armor fire, extracting any casualties. Destroyed tank markers are deployed as required.
 
@@ -9850,7 +9774,6 @@ V¥. SECOND OPERATIONS STAGE
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “V. SECOND OPERATIONS STAGE”.
 
-
 Both Players repeat all facets of the First Operations Stage.
 
 VI. THIRD OPERATIONS STAGE
@@ -9861,7 +9784,6 @@ VIL. STRATEGIC AIR RECOVERY STAGE
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “VII. STRATEGIC AIR RECOVERY STAGE”.
 
-
 A. Return to Base Phase All surviving planes from missions flown in Stage II are returned to their base or origin if possible.
 
 B. Aircraft Maintenance Phase Both Players may attempt to ready planes that have flown missions during the Strategic Air Stage.
@@ -9869,7 +9791,6 @@ B. Aircraft Maintenance Phase Both Players may attempt to ready planes that have
 VU. END OF GAME-TURN
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “VIII. END OF GAME-TURN”.
-
 
 You have now completed one full Game-Turn, replete with airplanes and sandstorms and the lot!
 
@@ -9955,7 +9876,6 @@ FIGHTER Monoplane \| FIGHTER Biplane
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The four square fighter counters form one row. Each shows a plane pointing up beneath its label. The Monoplane and Biplane silhouettes are smaller than the first two.
 
-
 <a id="rule-34-2"></a>
 
 #### \[34.2\] Fighters
@@ -9991,7 +9911,6 @@ Certain fighters/fighter-bombers may fly reconnaissance misssions. Fighters and 
 BOMBER \| BOMBER \| DIVE Bomber
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — Three square counters in a row show two broad-winged bombers and a smaller dive bomber, all pointing up beneath their labels.
-
 
 <a id="rule-34-3"></a>
 
@@ -10039,20 +9958,17 @@ FLYING BOAT \| FLYING BOAT
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — Two square counters side by side show flying boats pointing up beneath their labels.
 
-
 <a id="rule-34-4"></a>
 
 #### \[34.4\] Flying Boats (Seaplanes)
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[34.4\] FLYING-BOATS (SEAPLANES)”.
 
-
 Several planes in the game are flying boats, or seaplanes (FlyBt). These aircraft have all the normal range of capabilities that other planes have, with one exception: they may not be based in, take off from, or land in airfields or air landing strips.
 
 They must use flying boat basins or flying boat alighting areas. \[TRANSPRT\]
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The square TRANSPRT counter shows a plane pointing up with broad, swept wings.
-
 
 <a id="rule-34-5"></a>
 
@@ -10085,7 +10001,6 @@ Transports may never initiate air-to-air combat. They receive no benefit from fo
 #### \[34.6\] Aircraft Capability Chart
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[34.6\] AIRCRAFT CHARACTERISTICS CHARTS”.
-
 
 CHARTS (see Charts and Tables)
 
@@ -10128,7 +10043,6 @@ When resolving air-to-air combat, Players may want to use aircraft counters to r
 #### \[34.8\] Airforce Reinforcements and Withdrawals
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[34.8\] AIRFORCE REINFORCEMENTS AND WITHDRAWLS”.
-
 
 The Players receive airforce reinforcements in the forms of individual pilots, individual planes and Squadron Ground Support Units (SGSU’s). Low ranked pilots arrive as needed while higher ranked pilots arrive randomly. SGSU’s arrive as needed.
 
@@ -10278,7 +10192,7 @@ An SGSU counter acts as base for all planes assigned to that squadron. Each SGSU
 
 ## [PDF page 53](../../source/CampaignNorthAfrica.pdf#page=53)
 
-*Possible continuation of [§35.11](#rule-35-11).*
+*Continuation of [§35.11](#rule-35-11) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 SGSU’s are the mechanics, trucks, equipment, etc., that are part of that squadron. They are not “air” units.
 
@@ -10421,11 +10335,9 @@ These facilities are differentiated by the type and number of planes they can ha
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The airfield counter shows three intersecting runways forming a triangle, with 6 at upper right and EE below.
 
-
 <a id="rule-36-1"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/050-065.json)** — CASES:
+### [CASES:](../../data/rule-corrections/supplements/050-065.json)
 
 #### \[36.1\] Airfields
 
@@ -10489,19 +10401,17 @@ Airfields have an intrinsic anti-aircraft Strength Point of one (in addition to 
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The strip counter shows a diagonal runway crossing the left end of a horizontal runway, with 1 at upper right and H below.
 
-
 \[Air landing strip 1 H\] Air landing strips are simply locations cleared and leveled for take-offs and landings, with only minimal maintenance facilities. They are
 
 <a id="page-54"></a>
 
 ## [PDF page 54](../../source/CampaignNorthAfrica.pdf#page=54)
 
-*Possible continuation of [§36.2](#rule-36-2).*
+*Continuation of [§36.2](#rule-36-2) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 represented by air landing strip counters, and they are treated exactly as airfields except that each air landing strip has a maximum squadron capacity of one. If that capacity level is destroyed, the strip is eliminated and removed from the game-map (see Case 24.7 for construction details, and Case 36.1 for capacity details). \[⚓ 3 II\]
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The basin counter shows an anchor to the left of three runways forming a triangle, 3 at upper right and II below at left.
-
 
 <a id="rule-36-3"></a>
 
@@ -10518,7 +10428,6 @@ Flying boat basins may not be used for normal aircraft.
 ⚓ 1 T
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The alighting area counter shows an anchor above two crossing runways at left, 1 at upper right and T below.
-
 
 <a id="rule-36-4"></a>
 
@@ -10696,7 +10605,6 @@ CASES:
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[38.1\] READYING AIRCRAFT”.
 
-
 An airplane that is readied is one capable of performing a mission. Readying aircraft is performing maintenance so that the planes may be capable of flight and combat. There are three different types of maintenance. The different types of maintenance are:
 
 a. Fuel. A plane must have fuel to fly; no plane may fly without being refueled up to its capacity.
@@ -10733,7 +10641,7 @@ An SGSU may refuel planes from any squadron. However, it may never refuel more p
 
 ## [PDF page 55](../../source/CampaignNorthAfrica.pdf#page=55)
 
-*Possible continuation of [§38.23](#rule-38-23).*
+*Continuation of [§38.23](#rule-38-23) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 (readied plus reserve). Therefore, an Italian SGSU can handle refueling chores for a total of 12 planes, regardless of squadron assignment, in a given Operations Stage or 12 planes in a given Strategic Maintenance Phase.
 
@@ -10786,7 +10694,6 @@ SGSU
 25
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — The three lines are centered on a single square counter.
-
 
 <a id="rule-38-34"></a>
 
@@ -10964,7 +10871,7 @@ There is no limit to the number of the type of missions that may occur in (or ra
 
 ## [PDF page 56](../../source/CampaignNorthAfrica.pdf#page=56)
 
-*Possible continuation of [§39.17](#rule-39-17).*
+*Continuation of [§39.17](#rule-39-17) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 worth going after). Players should keep the planes assigned to each specific mission separate, so as to avoid confusion.
 
@@ -11044,7 +10951,6 @@ Aircraft may also abort involuntarily; e.g., as a result of AA/flak fire (see Ca
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[39.4\] NIGHT MISSION”.
 
-
 <a id="rule-39-41"></a>
 
 **\[39.41\]**
@@ -11076,7 +10982,6 @@ Planes flying at night benefit from the decrease in the ability of enemy aircraf
 [Chart 39.5, p. 101](../../source/CampaignNorthAfrica.pdf#page=101)
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[39.5\] AIR MISSION SUMMARY”.
-
 
 (see Charts and Tables)
 
@@ -11190,7 +11095,7 @@ Fighters (or any plane with F capability) may fly CAP over any hex on the game-m
 
 ## [PDF page 57](../../source/CampaignNorthAfrica.pdf#page=57)
 
-*Possible continuation of [§40.24](#rule-40-24).*
+*Continuation of [§40.24](#rule-40-24) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 against Axis Naval Convoys only. Axis planes based in Italy, Sicily, and Crete may fly CAP for Axis convoys. Remember, a plane flying CAP may not fly any other mission in that Stage.
 
@@ -11356,7 +11261,6 @@ Ports. Strafing of ports is combined — and is considered part of — a bombing
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — An unlabelled square contains three open circles side by side in a horizontal band across its center.
 
-
 <a id="rule-40-67"></a>
 
 **\[40.67\]**
@@ -11399,7 +11303,7 @@ For every three fighters (individual planes) that fly flak suppression, one poin
 
 ## [PDF page 58](../../source/CampaignNorthAfrica.pdf#page=58)
 
-*Possible continuation of [§40.74](#rule-40-74).*
+*Continuation of [§40.74](#rule-40-74) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 and ship AA points may be suppressed by fighters.
 
@@ -11539,8 +11443,6 @@ Bombers assigned to land support missions for a Game-Turn are assigned a specifi
 
 Once a bomber has reached the target hex, any air-to-air combat is resolved. Then any flak fire is resolved. Then, after any losses are subtracted, any remaining bombers may drop their bombload, and the opposing Player determines the effects of same. He does this by totaling the number of bomb tons delivered against the particular target and referencing the proper portion of the Air Bombardment and Secondary Barrage Target Combat Results Table (41.5). He then rolls two dice reading sequentially and applies any results. Any surviving planes are then returned to base (subject to Enemy CAP interception on the way).
 
-
-
 11
 
 <a id="rule-41-3"></a>
@@ -11611,7 +11513,7 @@ Bombing Roads or Railroads (B-R or B-RR): This is done in the same fashion as Bo
 
 ## [PDF page 59](../../source/CampaignNorthAfrica.pdf#page=59)
 
-*Possible continuation of [§41.38](#rule-41-38).*
+*Continuation of [§41.38](#rule-41-38) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 The results are simply having the road or railroad hex destroyed. (Railroads are very easy to repair; whether they are worth the effort to destroy is the player’s problem.)
 
@@ -11701,7 +11603,6 @@ Night bombers do not get any benefits from formation flying (45.36).
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[41.5\] AIR BOMBARDMENT TABLES”.
 
-
 (see Charts and Tables)
 
 <a id="rule-41-51"></a>
@@ -11721,7 +11622,6 @@ Mining Harbors by Plane Table
 #### \[41.6\] Strategic Phase Bombing Missions Axis Naval Convoys
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[41.6\] STRATEGIC PHASE BOMBING MISSIONS: AXIS NAVAL CONVOYS”.
-
 
 <a id="rule-41-61"></a>
 
@@ -11895,7 +11795,7 @@ Pinned Unit: “A” Player The following results occur from a Pin to a unit bel
 
 ## [PDF page 60](../../source/CampaignNorthAfrica.pdf#page=60)
 
-*Possible continuation of [§41.91](#rule-41-91).*
+*Continuation of [§41.91](#rule-41-91) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 As soon as the OpStage switches to the B Player these results are no longer in effect.
 
@@ -12085,8 +11985,6 @@ However, they must start from a Friendly air facility.
 
 Units may be airdropped into any clear, gravel or desert hex. They may not be airdropped into major cities and they may not be airdropped into hexes occupied by Enemy units or hexes in an Enemy Zone of Control. Units may be airdropped into a Friendly occupied hex, within stacking restrictions, as long as such hex is not in an Enemy ZOC. In addition, the drop-zone hex may not be more than two hexes from a recognizable land feature (42.44).
 
-
-
 13
 
 <a id="rule-42-44"></a>
@@ -12181,7 +12079,7 @@ The Axis often used Italy, Sicily, Greece and Crete to base its bombers, so that
 
 ## [PDF page 61](../../source/CampaignNorthAfrica.pdf#page=61)
 
-*Possible continuation of [§43.0](#rule-43-0).*
+*Continuation of [§43.0](#rule-43-0) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 therefore, required to base a certain percentage of his Bombers in either Italy, Sicily or Crete. Boxes for these are provided on the game-maps, as are their flight distances. There are also certain restrictions pertaining to missions based in the Mediterranean, in terms of fighter support.
 
@@ -12270,7 +12168,6 @@ The Commonwealth has several air facilities on Malta on which he may base planes
 #### \[44.1\] The Maltese Airbases
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[44.1\] THE MALTESE AIR BASES”.
-
 
 <a id="rule-44-11"></a>
 
@@ -12388,7 +12285,7 @@ This ratio is used to obtain an Actual Loss Percentage, which is then applied to
 
 ## [PDF page 62](../../source/CampaignNorthAfrica.pdf#page=62)
 
-*Possible continuation of [§44.28](#rule-44-28).*
+*Continuation of [§44.28](#rule-44-28) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 number to those planes he actually has in the game. Planes not actually in play never take losses; they are an applied constant.
 
@@ -12474,7 +12371,6 @@ PLAYER A
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — In Figures A and B the Pilot, TacAir and Maneuver headings slant upward to the right over their respective columns.
 
-
     Plane Nr./Type        Pilot    TacAir    Maneuver
 
     1 Gladiator MkII         1         2       27
@@ -12491,8 +12387,6 @@ Figure B:
 
     PLAYER B
 
-
-
     Plane Nr./Type              Pilot  TacAir  Maneuver
 
     A  Fiat C. R. 42 Falco        1      3       28
@@ -12505,7 +12399,6 @@ Figure B:
     L  Me Bf 109 F                0      6       39
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — Figure B prints only rows A–E and J–L. Figure C also shows F, G, H, I and M.
-
 
 Figure C:
 
@@ -12523,7 +12416,6 @@ PLAYER B’S PLANES
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — A horizontal rule separates Player A’s numbers from Player B’s letters. Read down each column for a match-up. The extra planes are A under D in column 1, C and F under E in column 2, and M under K in column 7.
 
-
 The preceding is an illustration of determining the plane match-ups in the following example of planes about to engage in air-to-air combat. Player A (Commonwealth) possesses nine planes while Player B (Axis) possesses thirteen planes, making the former the defender and the latter the attacker for this particular group of air-air combats.
 
 Figure: The Commonwealth Player has two Gladiator MkII’s, one piloted by a 1 pilot; two Tomahawks; four Hurricane MkI’s, one piloted by a 3 pilot and one by a 1 pilot; and one Beaufighter Mk IF. The Commonwealth Player numbers his planes (for convenience) in ascending order by combat worth. Within the numbers assigned to each type of plane he randomly determines the rank of the pilot handling the aircraft.
@@ -12536,7 +12428,7 @@ Note that if either or both Players possess identical aircraft with identically 
 
 ## [PDF page 63](../../source/CampaignNorthAfrica.pdf#page=63)
 
-*Possible continuation of [§45.0](#rule-45-0).*
+*Continuation of [§45.0](#rule-45-0) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 Figure C: The Commonwealth Player announces the type number and ID numbers for each of his planes without stating the pilot’s rank. The Axis Player then matches up his planes in any pattern and order against the Commonwealth Player’s aircraft, making sure that each Commonwealth aircraft is opposed by at least one Axis aircraft. In the case of a plane being attacked by a number of planes and only able to shoot back at a single one of the attackers (this particular type of example), he names the order in which the multiple attacks on the opposing aircraft are to be performed (as the defender may only shoot at one of the attacking planes). The Players then proceed to resolve the individual air-to-air combats.
 
@@ -12768,13 +12660,11 @@ Certain aircraft have more than one maneuver rating. Such an aircraft must utili
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[46.0\] ANTI-AIRCRAFT FIRE (FLAK)”.
 
-
        III          III
     1            1
     74 HAA       52 LAA
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/050-065.json)** — Both square counters show III above a boxed triangle, 1 to its left and a dash below the unit name. The triangle is shaded on 74 HAA at left and open on 52 LAA at right.
-
 
 GENERAL RULE: Planes flying missions in a given hex must undergo anti-aircraft fire, if there are Enemy units capable of such in that hex. Generally, AA fire is conducted before a mission is undertaken and any casualties taken before determining the effects of that mission. AA fire is given in points, based on capabilities of light or heavy AA (or flak) guns.
 
@@ -12964,7 +12854,7 @@ A Depot initially contains 180 Fuel and 40 Ammo Points. It retains its Depot sta
 
 ## [PDF page 65](../../source/CampaignNorthAfrica.pdf#page=65)
 
-*Possible continuation of [§47.14](#rule-47-14).*
+*Continuation of [§47.14](#rule-47-14) · [Join confirmed](../../data/rule-corrections/joins/050-065.json)*
 
 no more than 60 Fuel Points, at which time it is treated as a regular supply unit. Depots may never absorb fuel or ammo points. Supplies may be withdrawn from a depot only for use by SGSU’s and motorization points engaged in transporting that depot (i.e., supplies may not be redistributed to other supply units nor used by combat units or motorization points not actively engaged in moving that depot).
 
@@ -13031,7 +12921,6 @@ Regular supply units may be transported by air. The Axis Player may air transpor
 #### \[47.4\] Availability of Supply Units
 
 > **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed case number appears as “\[47:4\]”.
-
 
 <a id="rule-47-41"></a>
 
@@ -13139,8 +13028,7 @@ The Players may stack one Depot supply unit in addition to the regular supply un
 
 <a id="block-p065-l2375"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/050-065.json)** — LOGISTICS GAME
+### [LOGISTICS GAME](../../data/rule-corrections/supplements/050-065.json)
 
 The Logistics Game allows the players to realistically experience the constraints that actually applied to the armies which fought in North Africa. Basically, there are four distinct “flavors” of supply in CNA: water, fuel, stores, and ammo.
 
@@ -13274,7 +13162,6 @@ Only those planes assigned to land support missions may be used in this Phase.
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — The square counter shows “Reserve” above 1.
 
-
 G. Reserve Designation Phase:
 
 Player “A” designates which of his units he is placing in reserve status, indicating that with a reserve marker. (See Section 18.0.)
@@ -13315,7 +13202,7 @@ L. Repair Phase:
 
 ## [PDF page 67](../../source/CampaignNorthAfrica.pdf#page=67)
 
-*Possible continuation of [§48.0](#rule-48-0).*
+*Continuation of [§48.0](#rule-48-0) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 tempt to repair brokendown or destroyed vehicles which were not towed in this Phase.
 
@@ -13493,7 +13380,7 @@ Ammunition may be transported by trucks or aircraft; it may be airdropped. It is
 
 ## [PDF page 68](../../source/CampaignNorthAfrica.pdf#page=68)
 
-*Possible continuation of [§50.17](#rule-50-17).*
+*Continuation of [§50.17](#rule-50-17) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 be used until off-loaded. Combat units may carry enough ammo to fire once.
 
@@ -13526,7 +13413,6 @@ CASES:
 Every TOE Strength Point in play requires four Stores Points per Game-Turn, except as noted below. \| POW \| 10 \|
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — The square counter shows “POW” above 10.
-
 
 <a id="rule-51-12"></a>
 
@@ -13828,9 +13714,6 @@ First Line Trucks These are trucks attached directly to the parent combat unit (
 
 They are used to carry men and/or supplies of that parent combat unit. First line trucks are not represented by counters; the Player notes on his TOE Sheet for a parent combat unit the number and type of truck attached as first line and assigns men or supplies to each truck unit. First line trucks may be detached (in the Organization Phase), in which case they will be represented by a counter and are no longer considered to be first line trucks.
 
-
-
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — A truck silhouette faces right above the number on the counter.
 
     10
@@ -13965,7 +13848,6 @@ Players may attempt to “blow” supply dumps and their supplies. Only non-gun 
 
 [Rule §8.37](#rule-8-37)
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “CP Cost to Enter or Cross” spans non-Mot and Mot. “Combat Adjustment” spans Barrage, Anti Armor and Close Assault.
 
     Terrain Type                non-Mot                Mot              Breakdown Value  Barrage         Anti Armor      Close Assault   Stacking[1] Limit
@@ -13997,13 +13879,11 @@ Players may attempt to “blow” supply dumps and their supplies. Only non-gun 
     Friendly Minefield[13]      +1                     +4                     0          -               L1              L1              -
     Enemy Minefield[13]         +4                     +CPA                   +2         -               -               -               -
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — A possible dot follows the Heavy Vegetation Breakdown Value of 3. The Village/Bir/Oasis and Railroad entries extend through Breakdown Value. Their scope in the combat and stacking columns is unclear.
 
 CP = Capability Point; Mot = Motorized; non-Mot = non-Motorized; P = Prohibited; L or R = Column Shift(s) to left or right, respectively.
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/066-090.json)** — Notes
+### [Notes](../../data/rule-corrections/supplements/066-090.json)
 
 1\. A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.
 
@@ -14102,7 +13982,6 @@ All distances are in hexes. P = Prohibited; not possible to traverse air distanc
 
 [Rule §56.26](#rule-56-26)
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The stepped headings for columns 8 and 9 read “Mersa” and “Alexan”.
 
     Each column follows the same order as the numbered rows.
@@ -14163,7 +14042,6 @@ Example 2: Agedabia to Ismailia (Allied off-map airfield). East 33 hexes to B262
 
 #### \[56.18\] Axis Naval Convoy Air Distance Chart
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Rally Points” spans Benghazi, Derna and Tobruk.
 
     Nr. Shipping Lane           Sicily  Italy  Crete  Malta  Benghazi  Derna  Tobruk
@@ -14223,7 +14101,7 @@ Summary of Important Locations
 
 ## [PDF page 74](../../source/CampaignNorthAfrica.pdf#page=74)
 
-*Possible continuation of [§54.14](#rule-54-14).*
+*Continuation of [§54.14](#rule-54-14) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 \[continued from page 22\] hex may attempt to blow a particular dump per Player-Turn. To blow a dump, the attempting Player must expend Capability Points equal to one-third (rounded up)of the attempting unit’s basic CPA. The attempting Player may never expend more than the unit’s basic CPA attempting to blow a dump moreover, a unit may not exceed its CPA to blow a dump.
 
@@ -14268,7 +14146,6 @@ Supply Dump Demolition Table (see Charts and Tables)
 #### \[54.3\] The Commonwealth Railroad
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[54.3\] THE COMMONWEALTH RAILROAD: Supplies”.
-
 
 <a id="rule-54-31"></a>
 
@@ -14442,7 +14319,7 @@ In order to block a port harbor, the Player must have an engineer battalion or C
 
 ## [PDF page 75](../../source/CampaignNorthAfrica.pdf#page=75)
 
-*Possible continuation of [§55.22](#rule-55-22).*
+*Continuation of [§55.22](#rule-55-22) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 in the Construction Phase. The Efficiency Level of the port is reduced by one (see Case 50.14).
 
@@ -14461,7 +14338,6 @@ A port may be reduced one Level per Operations Stage; it may never be reduced mo
 CL 2/6
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — A ship silhouette separates the rating above from the ship’s name below.
-
 
 San Giorgio
 
@@ -14687,7 +14563,6 @@ Coastal ships may stop and unload in one port and then continue on to another po
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[57.0\] COMMONWEALTH SUPPLY BASE”.
 
-
 GENERAL RULE:
 
 The Commonwealth Player has an unlimited amount of supplies of all types — fuel, ammunition, water, and stores — in Cairo at all times during the game. His problem is solely to get it to where he wants it. He does not ship supplies in; if he wants something, it is in Cairo. Remember, Commonwealth ships need no supplies. For reinforcements and replacements for personnel and equipment, the Commonwealth Player should consult his Reinforcement Schedule and CW Replacement System (see Section 20.0)
@@ -14707,7 +14582,6 @@ CASES:
 #### \[58.1\] Effects on Axis Naval Units
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[58.1\] EFFECT ON AXIS NAVAL UNITS”.
-
 
 Attacks on Axis naval convoys are conducted using the same procedure listed in the Basic Logistics and Air Rules of the Land Game (see Section 32.0). The only difference is that the convoy being attacked is now more detailed as to what it is transporting. Note that the Axis coastal shipping and both Players’ tactical shipping may not be attacked.
 
@@ -14757,8 +14631,7 @@ Abstract Truck Loss Chart (see Charts and Tables)
 
 <a id="rule-59-0"></a>
 
-
-> **[Supplemental heading](../../data/rule-corrections/supplements/066-090.json)** — SCENARIOS
+### [SCENARIOS](../../data/rule-corrections/supplements/066-090.json)
 
 ### \[59.0\] INTRODUCTION TO SCENARIOS
 
@@ -14834,7 +14707,7 @@ Assigned Subordinate Units Are Detached. These are listed under the parent unit 
 
 ## [PDF page 77](../../source/CampaignNorthAfrica.pdf#page=77)
 
-*Possible continuation of [§59.2](#rule-59-2).*
+*Continuation of [§59.2](#rule-59-2) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 Listed Unit Has Entirely New/Different Roster of Assigned Units from Those Listed on OA Chart.
 
@@ -14930,7 +14803,6 @@ Trucks may start a scenario transporting supplies or motorizing troops or anti-a
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — The counter shows a circle shaded on the left above 12.
 
-
 <a id="rule-59-5"></a>
 
 #### \[59.5\] Initial Supply
@@ -15018,7 +14890,6 @@ C. Unattached Motorization Points (see Case 59.63 “B”) are divided into thos
 ### \[60.0\] SCENARIO GROUP I: The Italians
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[60.0\] SCENARIO GROUP ONE: The Italians”.
-
 
 CASES:
 
@@ -15172,7 +15043,6 @@ The Italians have a major repair facility at Tripoli, and a temporary facility a
 
 Axis Initial Supply Status: The Axis Player receives Dumps with the following supplies at the following locations:
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Supply (in points)” spans Ammo, Fuel, Stores and Water.
 
 Supply (in points) Location Ammo Fuel Stores Water
@@ -15260,7 +15130,6 @@ Broken Down Vehicles Alexandria: 2 TOE of A9 Cruiser Tanks; 1 TOE of A10 Cruiser
 
 Commonwealth North African Air Force The following planes, SGSU’s and pilots may be placed at any Commonwealth N. African air facility, within the capacity of that facility.
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Total” spans Available and Refitted.
 
 Plane Total Available Refitted
@@ -15313,7 +15182,6 @@ Commonwealth Second-Third Line Trucks The Commonwealth Player receives the follo
 **\[60.44\]**
 
 INITIAL SUPPLY STATUS
-
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “(Factors” spans Ammo, Fuel and Stores.
 
@@ -15537,7 +15405,6 @@ A. The Players’ ability to bring in Motorization Points is equal to their resp
 
 B. Axis Initial Supply Status: Case 60.34 is replaced by the following:
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Each with” spans Ammo and Fuel.
 
 Location Regular Supply Units Each with Ammo Fuel
@@ -15550,7 +15417,7 @@ Location Regular Supply Units Each with Ammo Fuel
 
 ## [PDF page 80](../../source/CampaignNorthAfrica.pdf#page=80)
 
-*Possible continuation of [§60.92](#rule-60-92).*
+*Continuation of [§60.92](#rule-60-92) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
     Derna (B 5925)           1           -        10
     Tripoli (box)             8           5       60
@@ -15563,7 +15430,6 @@ Location Regular Supply Units Each with Ammo Fuel
 In addition, the Axis Player receives two groups of three dummy supply unit counters which may be placed according to the rules for Dumps 1 and 2.
 
 C. Commonwealth Initial Supply Status: Case 60.44 is replaced by the following:
-
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Each with” spans Ammo and Fuel.
 
@@ -15665,7 +15531,6 @@ Unit Tanks
 
 Commonwealth North African Air Force Planes \& SGSU’s: The following squadrons of planes, each being represented by one SGSU, are available with all planes refitted:
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Plane” spans Type and Available.
 
 Location Plane Type Available
@@ -15699,7 +15564,6 @@ Pilots: 2 TWO’s and 4 One pilots.
 Planes (all are refitted): 24 Hurricane I, 12 Wellington I, 10 Swordfish, 5 Sunderlands, 4 Marylands.
 
 He may not begin construction/repair of air facilities until the second game-turn of this scenario.
-
 
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — A truck silhouette faces right above the number on the counter.
 
@@ -15753,7 +15617,7 @@ The Commonwealth Player has a Temporary Repair Facility in Tobruk and one in Mer
 
 ## [PDF page 81](../../source/CampaignNorthAfrica.pdf#page=81)
 
-*Possible continuation of [§61.36](#rule-61-36).*
+*Continuation of [§61.36](#rule-61-36) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 Air Supply The Commonwealth Player has 180 Fuel Points, 250 Ammo Points, and 50 Stores for distribution amongst Air Facilities.
 
@@ -15821,7 +15685,6 @@ Air Facilities: The Axis Player may base any portion of his airforce at Italy/Si
 
 west of El Agheila (A 1816).
 
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — A truck silhouette faces right above the number on the counter.
 
 16
@@ -15884,7 +15747,6 @@ The Axis Player has the Initiative through the end of Game-turn 27. Players roll
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[61.6\] CONSTRUCTION ON THE MAP AT THE START OF SCENARIO”.
 
-
 The railroad runs to Mersa Matruh (D3714) and ends there. There are no minefields or pipeline (other than provided by the RR). All ports are of full (listed) Efficiency Level except Benghazi (at zero) and Tobruk (at seven—and San Giorgio is still there). The Commonwealth Player may place a total of four Level 1 Fortifications within two hexes of Tobruk. The unfinished roads connecting Sollum (C4021) and Sidi Barrini (C4131) and the entire network around Tobruk have been built.
 
 <a id="rule-61-7"></a>
@@ -15927,7 +15789,7 @@ The Commonwealth Player receives one regular supply unit with 20 Ammo and 30 Fue
 
 ## [PDF page 82](../../source/CampaignNorthAfrica.pdf#page=82)
 
-*Possible continuation of [§61.72](#rule-61-72).*
+*Continuation of [§61.72](#rule-61-72) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 units, each with 40 Ammo and 25 Fuel Points, and 4 Dummy supply units to be divided among the following locations with the restriction that no more than 2 regular supply units may be placed at any location: Mersa Brega (A 2021), Agadabia (A 2629), Sceledima (A 3933), El Magrun (A 3729), Msus (B 4004), Tecnis (B 5407), Barce (B 5504), Tocra (B 5501), Martuba (B 5526), Mechili (B 4921), Timimi (B 5229) and Derna (B 5925) In addition, Cairo and Alexandria each contain two regular supply units: each supply unit contains 40 Ammo and 60 Fuel Points.
 
@@ -16042,7 +15904,6 @@ Repair on these tanks may not start until the scenario’s second OpStage.
 **\[62.33\]**
 
 Commonwealth North African Air Force Planes: These may be distributed freely amongst the available air facilities:
-
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Total” spans Available and Refitted.
 
@@ -16304,7 +16165,7 @@ Ammo Fuel Stores Water
 
 ## [PDF page 84](../../source/CampaignNorthAfrica.pdf#page=84)
 
-*Possible continuation of [§62.45](#rule-62-45).*
+*Continuation of [§62.45](#rule-62-45) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 In addition the Axis Player receives dumps at Gazala (B4933) Rotunda Segnali (B 4432) and any three locations on game map section B. Only three of these five dumps may be active. A minimum of 20% of the following total available Supplies of 700 Ammo, 1,350 Fuel, 150 Stores and 400 Water Points must be placed in each active dump.
 
@@ -16334,7 +16195,6 @@ There is a Temporary Repair Facility in Tobruk.
 
 The Commonwealth Player may also place an additional Temporary facility in any village/city he wishes. As usual, Alexandria and Cairo contain Major Repair facilities.
 
-
 > **[Editorial figure description](../../data/rule-corrections/supplements/066-090.json)** — The three words “Temp Repair Facility” are stacked inside a square counter above the Derna paragraph.
 
 Temp Repair Facility There is a Temporary Repair facility in Derna, plus one in any other village or city. There is a Major Repair facility in Benghazi.
@@ -16361,7 +16221,6 @@ A. The Players’ ability to bring in Motorization Points is equal to their resp
 
 B. Axis Initial Supply Status: Case 62.45 is replaced by the following:
 
-
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Each with” spans Ammo and Fuel.
 
 Location Regular Supply Units Each with Ammo Fuel
@@ -16379,7 +16238,6 @@ Location Regular Supply Units Each with Ammo Fuel
 Gazala (B4933), Rotunda Segnali (B4432) and any location(s) on game map-section “B”.
 
 C. Commonwealth Initial Supply Status: Case 62.35 is replaced by the following:
-
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Each with” spans Ammo and the damaged final heading. Only the end of that heading is visible. \[Fuel\] is inferred from the Axis table above.
 
@@ -16502,7 +16360,7 @@ E 2701: 5 In Bde (4 In; Less: 1 Royal Fusilier and 4/6 Rajp Rifles; Assg: 1/4 Es
 
 ## [PDF page 85](../../source/CampaignNorthAfrica.pdf#page=85)
 
-*Possible continuation of [§63.31](#rule-63-31).*
+*Continuation of [§63.31](#rule-63-31) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 E 2601: 7th In Bde (4 In; Less: 4/11 Sikh; Assg:
 
@@ -16742,7 +16600,7 @@ Front Line Dumps receive (amongst them) 2500 Ammo points, 2000 Fuel Points, 1500
 
 ## [PDF page 86](../../source/CampaignNorthAfrica.pdf#page=86)
 
-*Possible continuation of [§63.35](#rule-63-35).*
+*Continuation of [§63.35](#rule-63-35) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 way the Player wishes) the following: 1000 Ammo Points, 3000 Fuel Points, 500 Stores, 2000 Water Points.
 
@@ -16960,7 +16818,7 @@ Each Airfield has 150 Ammo points, 350 Fuel points, 25 Stores and 50 Water excep
 
 ## [PDF page 87](../../source/CampaignNorthAfrica.pdf#page=87)
 
-*Possible continuation of [§63.45](#rule-63-45).*
+*Continuation of [§63.45](#rule-63-45) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 Each Strip, Flying Boat Basin/Alighting Area has 20 Ammo points, 25 Fuel points, 10 Stores and 10 Water Points.
 
@@ -17021,7 +16879,6 @@ B. Raid on Rommel
 #### \[63.6\] Initiative
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[63.6\] INITATIVE”.
-
 
 Historically, the Germans had the initiative during the first OpStage of this scenario. However, the Players may at their discretion roll the die to determine who has the iniative on the first OpStage. (If the Commonwealth Player gains the initiative for the fist week, it will be even more depressing than usual for the Axis Player, of course.)
 
@@ -17098,7 +16955,6 @@ Air \& Logistics Abstracted (Land Game only)
 A. The Players’ ability to bring in Motorization Points is equal to their respective abilities to bring in Medium Trucks (i.e., each Medium Truck equals one Motorization Point).
 
 B. Axis Initial Supply Status: Case 63.45 is replaced by the following:
-
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — “Each with” spans Ammo and Fuel.
 
@@ -17177,7 +17033,7 @@ A. The Axis Player wins a Strategic Victory if he
 
 ## [PDF page 88](../../source/CampaignNorthAfrica.pdf#page=88)
 
-*Possible continuation of [§63.91](#rule-63-91).*
+*Continuation of [§63.91](#rule-63-91) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 can occupy at least one hex of Alexandria with at least a Brigade-equivalent unit. Supply doesn’t matter.
 
@@ -17294,7 +17150,6 @@ Item Number
 
 > **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[64.6\] AIR \& LOGISTICS GAMES’ ABSTRACTIONS”.
 
-
 Why anyone would play a campaign game without the Air and/or Logistics Game(s) is beyond me.
 
 However, the Players should pick their start point (Italian Offensive or Desert Fox) and use the rules in the appropriate section(s) (32.0, 47.0, 58.0) and the abstracted set-up for that scenario group and the replacement point adjustments in Case 64.5.
@@ -17350,7 +17205,7 @@ The next series of points are replacement Victory Points. Each Player receives o
 
 ## [PDF page 89](../../source/CampaignNorthAfrica.pdf#page=89)
 
-*Possible continuation of [§64.74](#rule-64-74).*
+*Continuation of [§64.74](#rule-64-74) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 Tank Replacement Points available for the game, but he uses only 18, he gains 17 points.
 
@@ -17386,7 +17241,9 @@ We have attempted, in Campaign for North Africa, to provide the hobby with the m
 
 <a id="block-p089-l31"></a>
 
-DESIGNER’S NOTES
+### DESIGNER’S NOTES
+
+[Second part on p. 90](#block-p090-l77)
 
 In Brief A game such as CNA certainly could use — nay, demands — extensive background information as to where and why. Unfortunately, to do this subject justice would require a veritable book. And you already have enough to read with this game.
 
@@ -17435,6 +17292,8 @@ CNA took a long time (as those who ordered the game two years ago will no doubt 
 ## [PDF page 90](../../source/CampaignNorthAfrica.pdf#page=90)
 
 <a id="block-p090-l77"></a>
+
+*Continuation of [the designer’s notes on p. 89](#block-p089-l31) · [Block split disputed](../../data/rule-corrections/joins/066-090.json)*
 
 David Ryan and, especially, the incredible Richard Garzcynski, I can only say that they saved my proverbial rear-end more than once. But most of all, I would like to thank the game’s developer, Marty Goldberger. Marty stuck with this project through worse than I had to do. I may have designed it, but he had to make heads or tails of it...and he was the one who took all the grief when we screwed up. A remarkably dogged individual, Marty G. provided a sense of structure and parameter that was sorely needed. And finally, much gratitude goes to my wife Karen, who can now stop saying, “Africa?
 

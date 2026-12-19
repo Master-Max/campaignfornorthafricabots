@@ -1,3 +1,4 @@
+from collections import defaultdict
 import json
 from pathlib import Path
 import re
@@ -6,7 +7,7 @@ import unittest
 
 from campaign.rule_inventory import reading_pages
 from campaign.rulebook import (
-    DATA, INDEXED, LABELS, OUTPUT, annotated, attach_supplements, blocks, escape, matches,
+    DATA, INDEXED, LABELS, OUTPUT, annotated, attach_joins, attach_supplements, blocks, escape, matches,
     read_briefs, render, source_parts,
 )
 
@@ -28,12 +29,25 @@ class CombinedRulebookTests(unittest.TestCase):
         files = {f'data/rules/{stem}.txt': (DATA / 'rules' / f'{stem}.txt').read_text()
                  for stem in stems}
         plain = (OUTPUT / 'rulebook.txt').read_text()
+        self.assertNotIn('\n\n\n', plain)
+        by_page = {p: f'data/rules/{stem}.txt' for p, stem, _ in pages}
+        additions = defaultdict(list)
         for row in self.rows:
             for note in row.get('supplements', []):
-                marker = f'\n[{LABELS[note["kind"]]}] {note["text"]}\n\n'
-                self.assertIn(marker, plain)
-                plain = plain.replace(marker, '', 1)
-        self.assertEqual(plain, '\n'.join(files.values()))
+                label = f'[{LABELS[note["kind"]]}] ' if note['editorial'] else ''
+                key = (by_page[note['page']], note['line'], note['position'])
+                additions[key].append(label + note['text'])
+        self.assertEqual(sum(map(len, additions.values())), 135)
+        expected_plain = []
+        for path, text in files.items():
+            for line, value in enumerate(text.splitlines(), 1):
+                expected_plain.extend(additions.get((path, line, 'before'), []))
+                if value:
+                    expected_plain.append(value)
+                expected_plain.extend(additions.get((path, line, 'after'), []))
+        actual = [line for line in plain.splitlines() if line and
+                  not line.startswith(('[Continuation of ', '[Possible continuation of '))]
+        self.assertEqual(actual, expected_plain)
         lines = {path: text.splitlines() for path, text in files.items()}
         self.assertEqual([p for p, _, _ in pages], list(range(1, 91)))
         expected = [(p, i, value) for p, _, copy in pages for i, value in copy.items()]
@@ -46,7 +60,7 @@ class CombinedRulebookTests(unittest.TestCase):
                 piece = lines[span['file']][start-1:stop]
                 sections.append('\n'.join(piece))
                 if i:
-                    self.assertTrue(span['candidate'])
+                    self.assertEqual(span['candidate'], span['join']['status'] != 'confirmed')
                     self.assertTrue(row['text'][span['offset']:].startswith(sections[-1]))
                 observed.extend((page, n, v) for n, v in enumerate(piece, start) if v.strip())
             self.assertEqual(row['text'], '\n\n'.join(sections), row['anchor'])
@@ -57,6 +71,9 @@ class CombinedRulebookTests(unittest.TestCase):
 
     def test_markdown_navigation_and_literal_text(self):
         md = (OUTPUT / 'rulebook.md').read_text()
+        self.assertNotIn('\n\n\n', md)
+        self.assertNotIn('Supplemental heading', md)
+        self.assertIn('### [THE LAND GAME](../../data/rule-corrections/supplements/', md)
         ids = re.findall(r'^<a id="([^"]+)"></a>$', md, re.M)
         self.assertEqual(len(ids), len(set(ids)))
         aliases = {'addendum-27-32'}
@@ -123,13 +140,55 @@ class CombinedRulebookTests(unittest.TestCase):
             self.assertEqual([n['entry'] for n in rows[0]['supplements']], [2, 1])
             self.assertEqual([n['editorial'] for n in rows[0]['supplements']], [False, True])
             self.assertEqual(list(annotated(['[1.0]'], 'land', 5, insertions)),
-                             ['\n[Supplemental heading] Land\n', '[1.0]',
+                             ['\nLand\n', '[1.0]',
                               '\n[Editorial figure description] Map *key*\n'])
             self.assertIn(r'Map \*key\*', list(annotated(['[1.0]'], 'land', 5, insertions, True))[-1])
             for change in (dict(page=5), dict(line=4), dict(kind='unknown'), dict(position='above')):
                 path.write_text(json.dumps([before | change]))
                 with self.assertRaisesRegex(ValueError, 'Invalid supplement'):
                     attach_supplements(root, rows)
+
+    def test_source_checked_joins_and_unnumbered_links(self):
+        checks = {(r['anchor'], span['page']): span['join']
+                  for r in self.rows for span in r['spans'][1:]}
+        self.assertEqual(len(checks), 54)
+        for first, second in [('block-p025-l2387', 'block-p026-l2409'),
+                              ('block-p089-l31', 'block-p090-l77')]:
+            self.assertEqual(self.by_id[first]['continuation_to'], second)
+            self.assertEqual(self.by_id[second]['continuation_from'], first)
+            for key in first, second:
+                self.assertEqual([r['anchor'] for r in self.rows if matches(r, rule=key)],
+                                 [first, second])
+            span = self.by_id[second]['spans'][0]
+            checks[first, span['page']] = span['join']
+        source = {}
+        for path in (DATA / 'rule-corrections/joins').glob('*.json'):
+            for i, row in enumerate(json.loads(path.read_text()), 1):
+                source[row['anchor'], row['page']] = dict(status=row['status'], evidence=row['evidence'],
+                                                          source=str(path), entry=i)
+        self.assertEqual(source, checks)
+
+    def test_no_inferred_join_approval(self):
+        span = dict(page=74, candidate=True)
+        rows = [dict(anchor='rule-54-14', kind='rule', spans=[dict(page=69), span])]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            attach_joins(root, rows)
+            self.assertEqual(span['join'], {'status': 'unchecked'})
+            self.assertTrue(span['candidate'])
+            path = root / '074.json'
+            item = dict(page=74, anchor='rule-54-14', status='disputed', evidence='Disagreement')
+            path.write_text(json.dumps([item]))
+            attach_joins(root, rows)
+            self.assertEqual(span['join']['status'], 'disputed')
+            self.assertTrue(span['candidate'])
+            for change in (dict(anchor='rule-54-15'), dict(page=70), dict(status='verified')):
+                path.write_text(json.dumps([item | change]))
+                with self.assertRaisesRegex(ValueError, 'continuation'):
+                    attach_joins(root, rows)
+            path.write_text(json.dumps([item, item]))
+            with self.assertRaisesRegex(ValueError, 'duplicate'):
+                attach_joins(root, rows)
 
     def test_draft_summary_join_and_validation(self):
         self.assertEqual(sum(r['kind'] in INDEXED for r in self.rows), 1765)
