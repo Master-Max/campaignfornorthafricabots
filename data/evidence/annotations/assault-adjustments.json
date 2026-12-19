@@ -1,0 +1,2136 @@
+{
+  "rule-15-3": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          258,
+          395,
+          277
+        ],
+        "verbatim": "[15.3] TERRAIN EFFECTS ON CLOSE ASSAULT",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "§15.3 identifies terrain effects on Close Assault.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "When checking eligibility and adjusting the assault column",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-21",
+        "relation": "incoming",
+        "reason": "Terrain can bar the adjacent attack."
+      },
+      {
+        "target": "rule-15-27",
+        "relation": "incoming",
+        "reason": "Terrain adjusts the column alongside morale and size."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-31": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          285,
+          395,
+          339
+        ],
+        "verbatim": "[15.31] The terrain which a defending unit occupies, or which an attacking unit has to cross, may increase or decrease the differential in favor of the attacker/Phasing Player. Players should consult the Terrain Effects Chart (Case 8.37) for a complete list of all effects on Assault combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "terrain",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Consider both the terrain occupied by the defender and terrain crossed by attacking units.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Either may increase or decrease the differential from the Phasing Player’s perspective."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "chart",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult the Terrain Effects Chart for the complete list of Assault effects.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart, including the Close Assault adjustment column on p. 70."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-32": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          346,
+          395,
+          465
+        ],
+        "verbatim": "[15.32] The terrain in a hex occupied by a unit is defending against full Close Assault or Probe either has no effect on the Differential (e.g., Clear Terrain or Sand/Gravel Terrain) or it will decrease the Differential vis a vir the Attacker by a specific number of columns on. the Assault Differential Combat Results Table. Thus a unit defending in a Mountain hex against a Close Assault in which the Basic Assault Differential is + 4 will be Assaulted in the + 1 column, because there is a three column shift in favor of the Defender. (Players should note that a unit defending in a Salt Marsh hex shifts the column one in favor of the Attacker.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "hex",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the occupied hex’s shift on the Assault Differential Combat Results Table.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "The unit defends against a full Close Assault or Probe."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Clear and Sand/Gravel leave the column unchanged. Defensive terrain shifts the specified number of columns against the attacker."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Salt Marsh shifts 1 column toward the attacker."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "mountain",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "From Basic Differential +4, shift 3 columns toward the defender for Mountain terrain.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Resolve in column +1."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "Mountain L3 and Salt Marsh R1 in the Close Assault column."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan retains the awkward “unit is defending”, “vis a vir” and a small mark after “on” transcribed as a period."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-33": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          471,
+          395,
+          553
+        ],
+        "verbatim": "[15.33] Assaults across certain types of hexsides also decrease or increase the Differential vis a vis the Attacker/Phasing Player; e.g., a unit attacking through a Wadi hexside has its Attack Differential decreased by one, in addition to any changes for the hex the defender is in. If any units are attacking through a given hexside, the Differential is adjusted as if all units were attacking through that hexside.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "whole-assault",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply a crossed hexside’s increase or decrease to the entire attack as though all units crossed it.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "At least one attacking unit attacks through that hexside."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Combine with the effect of the defender’s hex."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.35 limits defensive hexside types."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "wadi",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Crossing a Wadi decreases the attacker’s differential by 1 column in addition to the occupied hex adjustment.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-35",
+        "relation": "incoming",
+        "reason": "Limits cumulative defensive benefits across hexsides."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-34": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          560,
+          395,
+          651
+        ],
+        "verbatim": "[15.34] Certain terrain prohibits full Close Assaults or Probes by certain types of units. Motorized units may never assault up an Escarpment, even if it is crossed by a Track. (You may, of course, take your infantry out of the Trucks and then Assault.) Motorized units may not assault units defending in Salt Marshes. Any combat unit in the Zone of Control of an Enemy unit which it cannot attack must be retreated one hex, unless some other unit attacks that Enemy unit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "escarpment",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A motorized unit may never assault up an Escarpment, even along a Track.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "When checking full Close Assault or Probe eligibility",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dismount",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Infantry may leave the Trucks and then assault.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Phasing player"
+        ],
+        "timing": "When checking full Close Assault or Probe eligibility",
+        "preconditions": null,
+        "legal_choices": [
+          "Dismount infantry before assaulting uphill."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "marsh",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Motorized units may not assault units defending in Salt Marshes.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "When checking full Close Assault or Probe eligibility",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "withdraw",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Retreat the combat unit 1 hex.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Any affected combat unit"
+        ],
+        "timing": "When unable to attack the controlling Enemy unit",
+        "preconditions": [
+          "It is in the ZOC of an Enemy unit it cannot attack."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Move the affected unit back 1 hex."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Another unit attacks that Enemy unit."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-44",
+        "relation": "context",
+        "reason": "Also bars AFVs assaulting defenders in Salt Marshes."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "Note 2 bars motorized combat into or out of Salt Marsh. Note 9 concerns crossing on a Track."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "marsh-direction",
+        "reading": "body",
+        "description": "§15.34 and §8.44 name defenders in Salt Marsh, while p. 70 note 2 also says “out of”.",
+        "alternatives": [
+          "Apply the assault prohibition only into Salt Marsh under the prose.",
+          "Apply the chart’s broader prohibition to attacks out of Salt Marsh too."
+        ],
+        "proposed": null,
+        "impact": "Changes eligibility and potentially compulsory retreat.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-35": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "limit",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          657,
+          395,
+          739
+        ],
+        "verbatim": "[15.35] Terrain effects on Close Assault are cumulataive, with one exception. The defender may benefit from only one type of hexside (15.33) unless a unit is actually assaulting through a hexside which contains two types of terrain. The latter is quite rare, occurring mostly down in the southern areas of the game-map where some of the wadis run along slope hexsides. (See B5810-B5809).",
+        "confidence": "high"
+      },
+      {
+        "id": "position",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          744,
+          395,
+          754
+        ],
+        "verbatim": "Example: A unit in a Level Two Fortification in a",
+        "confidence": "high"
+      },
+      {
+        "id": "total",
+        "page": 23,
+        "column": 3,
+        "box_pt": [
+          405,
+          29,
+          581,
+          102
+        ],
+        "verbatim": "Rough Terrain hex being assaulted through a Ridge hexside would shift the Assault Differential six columns in favor of the Defender: two for the Fortification, two for the Rough Terrain, and two for the Ridge hexside. (This is obviously a good position, one that should be assaulted only after being softened up by Barrage and Air Bombardment).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "combine",
+        "readings": [
+          "limit"
+        ],
+        "modality": "requirement",
+        "normalized": "Accumulate terrain effects, allowing the defender only one type of hexside benefit.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "An actual assault across a single hexside containing two terrain types permits both."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "double",
+        "readings": [
+          "limit"
+        ],
+        "modality": "example",
+        "normalized": "Southern wadis sometimes follow slope hexsides, as at B5810-B5809.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fortification",
+        "readings": [
+          "position",
+          "total"
+        ],
+        "modality": "example",
+        "normalized": "The printed Level Two Fortification in Rough Terrain attacked across a Ridge gives 2 + 2 + 2 defensive columns.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The example shifts 6 columns toward the defender."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "soften",
+        "readings": [
+          "position",
+          "total"
+        ],
+        "modality": "guidance",
+        "normalized": "The example recommends Barrage and Air Bombardment before assaulting this position.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Attacker"
+        ],
+        "timing": "Before attacking the example position",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-33",
+        "relation": "explicit",
+        "reason": "A crossed hexside affects the entire assault."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "PDF p. 70 lists Level Two L3, Rough L2 and Ridge L2 for Close Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "level-two",
+        "reading": "total",
+        "description": "The printed example uses 2 columns for Level Two, but the chart assigns L3.",
+        "alternatives": [
+          "Use the example’s 6 defensive columns.",
+          "Sum the chart entries for 7 defensive columns."
+        ],
+        "proposed": null,
+        "impact": "Moves the result by 1 column.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "different-sides",
+        "reading": "limit",
+        "description": "No selection method is stated for competing defensive terrain types on separate hexsides.",
+        "alternatives": [
+          "Use the largest defensive benefit.",
+          "Allow the defender to select one type."
+        ],
+        "proposed": null,
+        "impact": "Different shifts can result when separate attacking units cross unlike sides.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-36": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 3,
+        "box_pt": [
+          405,
+          104,
+          581,
+          204
+        ],
+        "verbatim": "[15.36] Assaults down slopes or down escarpments benefit the attacker. (See Case 8.37, Terrain Effects Chart). If a unit is being attacked through both an up slope and a down slope hexside (this is quite possible in some areas of the game-map), the benefit to the attacker is offset by the benefit to the defender. Thus a unit defending in a hex that is assaulted through a down slope hex (+1) and an up-Escarpment hex (−3) would have an adjustment of −2 (−3 +1 = −2) in favor of the defender.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "downhill",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Assaulting down a slope or Escarpment benefits the attacker.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "offset",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Offset downhill benefits against uphill defensive benefits.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "The same defending hex is attacked through both uphill and downhill sides."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "net",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Down slope +1 and up Escarpment −3 give −3 + 1 = −2.",
+        "scope": "Close Assault and Probe terrain",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Shift 2 columns toward the defender."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart gives the directional shifts."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-4": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 3,
+        "box_pt": [
+          405,
+          209,
+          581,
+          423
+        ],
+        "verbatim": "[15.4] COMBINED ARMS EFFECT ON ASSAULT The term “Combined Arms” is used to describe the mutual support of tanks and infantry. Tanks (and tanks only — not recce or self-propelled artillery, etc.) must be supported by an equal number of infantry to be completely effective. Thus, for each TOE Strength Point of tanks engaging in Close Assault, there must be an equal number of TOE Strength Point of infantry, machinegun, or heavy weapons units engaging in that Close Assault from the same hex. For every one to three TOE Strength Points of unsupported tanks, the Actual Close Assault Strength of the tanks is reduced by one. Thus, if two TOE Points of tanks, each with a Close Assault rating of 7 are assaulting unsupported, the Actual Close Assault Strength is reduced to zero. If there were four unsupported tank TOE Strength Points, their Actual Close Assault Strength would be reduced to two. In no case may the reduction be more than four Actual Assault Points. This applies both offensively and defensively.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "support",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "For full effectiveness match each tank TOE Strength Point with 1 participating infantry, machinegun or heavy weapons TOE Strength Point.",
+        "scope": "Combined Arms on offense and defense",
+        "actor": [
+          "Each player with participating tanks"
+        ],
+        "timing": "When determining Actual Close Assault Strength",
+        "preconditions": [
+          "Support engages in the same Close Assault from the same hex as the tanks."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Only matched tank points receive support."
+        ],
+        "visibility": "At-press §3.62 reveals participating unit types but withholds numbers and weapon systems.",
+        "exceptions": [
+          "The support requirement applies only to tanks. Recce and self-propelled artillery are excluded."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "reduction",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "For U unsupported tank TOE Strength Points, deduct min(4, ceil(U / 3)) Actual Assault Points from the tanks’ Actual Close Assault Strength.",
+        "scope": "Combined Arms on offense and defense",
+        "actor": [
+          "Each player with participating tanks"
+        ],
+        "timing": "When determining Actual Close Assault Strength",
+        "preconditions": [
+          "U is positive."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Deduct 1 point per group of 1–3 unsupported points on offense or defense, capped at 4 Actual Assault Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "two",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Two unsupported tank TOE Points rated 7 each have zero Actual Close Assault Strength after reduction.",
+        "scope": "Combined Arms on offense and defense",
+        "actor": [
+          "Each player with participating tanks"
+        ],
+        "timing": "When determining Actual Close Assault Strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "four",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The original example reduces four unsupported tank TOE Strength Points to 2 Actual Close Assault Points.",
+        "scope": "Combined Arms on offense and defense",
+        "actor": [
+          "Each player with participating tanks"
+        ],
+        "timing": "When determining Actual Close Assault Strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September §15.4 gives 1 instead."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-26",
+        "relation": "incoming",
+        "reason": "The original reference to §15.4 for determining Actual Strength is replaced by §§11.32 and 11.35 in September."
+      },
+      {
+        "target": "rule-11-32",
+        "relation": "context",
+        "reason": "The printed conversion operator and the September correction differ from the worked conversion in §11.35."
+      },
+      {
+        "target": "rule-11-35",
+        "relation": "context",
+        "reason": "Worked Raw to Actual conversion."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Close Assault intelligence limits."
+      },
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "TOE points may be sent to different hexes even when all engage in Close Assault."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62",
+      "addendum-14-27"
+    ],
+    "discrepancies": [
+      "September 1979 grog.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 right, [400, 233, 571, 261] pt, §15.4 corrects “reduced to two” to “reduced to one.” §15.26 redirects the original §15.4 reference to §§11.32 and 11.35."
+    ],
+    "issues": [
+      {
+        "id": "four-tanks",
+        "reading": "body",
+        "description": "The p. 23 four-point example and September §15.4 disagree.",
+        "alternatives": [
+          "Keep 2 Actual points as printed.",
+          "Use 1 Actual point as corrected in September."
+        ],
+        "proposed": null,
+        "impact": "Changes the strength entering the Basic Assault Differential.",
+        "addenda": [
+          "addendum-3-62",
+          "addendum-14-27"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "grouping",
+        "reading": "body",
+        "description": "Support is local to a hex. The scope of rounding and the four-point cap across multiple hexes is unstated.",
+        "alternatives": [
+          "Pool locally unsupported points across the side for one deduction.",
+          "Calculate the deduction separately for each participating hex."
+        ],
+        "proposed": null,
+        "impact": "Changes reductions for split forces.",
+        "addenda": [
+          "addendum-3-62",
+          "addendum-14-27"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-5": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 3,
+        "box_pt": [
+          405,
+          441,
+          581,
+          556
+        ],
+        "verbatim": "[15.5] EFFECT OF ASSAULTING FORCE ORGANIZATIONAL SIZE ON CLOSE ASSAULT Regardless of the Basic Assault Differential, the organizational size (battalion, division, etc.) has an effect on the relative strength in an assault. The greater disparity between the two opposing forces in terms of size of organization, the greater the benefit (in terms of a Column Shift on the Assault Differential Combat Results Table) to the larger unit. This is another rule that reflects the effects of organization and combined arms.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "principle",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Compare the organizations on both sides independently of the Basic Assault Differential.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Greater size disparities give the larger unit a greater favorable column shift on the Assault Differential Combat Results Table."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rationale",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The text attributes the benefit to organization and combined arms.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-27",
+        "relation": "incoming",
+        "reason": "Adjust the column for unit size."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-51": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 3,
+        "box_pt": [
+          405,
+          558,
+          581,
+          698
+        ],
+        "verbatim": "[15.51] If, regardless of the Basic Close Assault Differential, one side has at least twice the number of Raw Close Assault Strength Points as the other, the superior side adjusts the Assault Differential on the Combat Results Table two columns (not numbers) in its favor. Example: 24 Raw Close Assault Strength Points (2 Actual) assaults 12 Raw Close Assault Strength Points (or 1 Actual). Normally, the differential (not taking into account any other effects) would be +1. However, because the attacker has twice the Raw strength of the defender, he would assault on the +3 Column. This adjustment always applies, regardless of any other adjustment to the differential (exception: Case 15.54).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "double",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Compare Raw Close Assault Strength Points independently of the Basic Close Assault Differential.",
+        "scope": "Raw Close Assault Strength comparison",
+        "actor": [
+          "Side with superior Raw strength"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "One side has at least 2 times the other side’s Raw strength."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Shift 2 CRT columns in the superior side’s favor, cumulative with other adjustments. Do not add 2 to the differential number."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.54 excludes the lone defender without a Defensive Close Assault Rating."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ratio",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "24 Raw (2 Actual) attack 12 Raw (1 Actual), giving Basic Differential +1 before other effects.",
+        "scope": "Raw Close Assault Strength comparison",
+        "actor": [
+          "Side with superior Raw strength"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The 2:1 Raw ratio shifts 2 columns toward the attacker to +3."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-54",
+        "relation": "explicit",
+        "reason": "Explicit exception for the lone unrated defender."
+      },
+      {
+        "target": "rule-15-28",
+        "relation": "incoming",
+        "reason": "Small-force conversion also refers to this Raw comparison."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "context",
+        "reason": "No defensive allocation ordinarily triggers automatic retreat."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 grog.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 right, [399, 331, 573, 377] pt, added §15.56 assigns strength 0 to an assaulted hex with all defenders Pinned and shifts 2 columns right to account for §15.51. No §15.56 anchor exists in the original index."
+    ],
+    "issues": [
+      {
+        "id": "pinned-defense",
+        "reading": "body",
+        "description": "September §15.56 specifies zero defense and a shift, whereas §15.29 gives automatic retreat if no defenders are allocated.",
+        "alternatives": [
+          "Resolve the all-Pinned assault at zero with the added 2-column right shift accounting for §15.51.",
+          "Apply §15.29 if inability to allocate Pinned defenders counts as no allocation."
+        ],
+        "proposed": null,
+        "impact": "Changes whether combat is resolved or defenders retreat automatically.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-52": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 3,
+        "box_pt": [
+          405,
+          700,
+          581,
+          755
+        ],
+        "verbatim": "[15.52] If the largest (regardless of number of units involved) unit in terms of organization of one side in an assault is bigger than the largest unit organization on the other side there will be a column shift benefitting the side with the larger unit. Unit equivalents apply here (see Case 9.2).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "largest",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use §9.2 equivalents to identify the largest organization on each side, regardless of the number of participating units.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "benefit",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift the column in favor of the side with the larger organization.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "The two largest opposing equivalents differ."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The p. 96 chart gives a zero adjustment for 3 versus 2 Stacking Points."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-2",
+        "relation": "explicit",
+        "reason": "Unit equivalents apply."
+      },
+      {
+        "target": "rule-15-53",
+        "relation": "context",
+        "reason": "The chart on PDF p. 96 counts only TOE points participating in combat in that hex, including roles other than Close Assault. A battalion contributing less than half its maximum TOE counts as a shell and may affect its parent equivalent."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-53": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          24,
+          211,
+          177
+        ],
+        "verbatim": "[15.53] The column adjustments for Organizational Size Difference, always in favor of the larger unit size, are as follows: Largest Unit On: Larger Side Smaller Side Adjustment Division 3-point 1 Brigade Division 2-point 2 Brigade Division Battalion 4 Division Company 8 Any Brigade Battalion 2 Any Brigade Company 4 Battalion Company 2 All of the above are equivalents (9.2).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "direction",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the largest unit equivalents under §9.2. Apply the listed number of columns in favor of the larger equivalent.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "three",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Division versus 3-point Brigade gives the larger side 1 column.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Division and 3-point Brigade."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "two",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Division versus 2-point Brigade gives the larger side 2 columns.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Division and 2-point Brigade."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "division-battalion",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Division versus Battalion gives the larger side 4 columns.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Division and Battalion."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "division-company",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Division versus Company gives the larger side 8 columns.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Division and Company."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade-battalion",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Any Brigade versus Battalion gives the larger side 2 columns.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Any Brigade and Battalion."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade-company",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Any Brigade versus Company gives the larger side 4 columns.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Any Brigade and Company."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "battalion-company",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Battalion versus Company gives the larger side 2 columns.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "Largest equivalents are Battalion and Company."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-2",
+        "relation": "explicit",
+        "reason": "All rows use equivalents."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "On p. 24 both “Brigade” continuations are printed beneath Adjustment. The linear reading preserves their order after 1 and 2. The normalized rows follow the September placement.",
+      "September 1979 grog.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 right, [399, 263, 573, 291] pt, §15.53 moves both “Brigade” labels to Smaller Side. PDF p. 96 independently prints 5 versus 3 and 5 versus 2 Stacking Points with adjustments 1 and 2, plus a 3 versus 2 row with adjustment 0 absent on p. 24."
+    ],
+    "issues": [
+      {
+        "id": "brigade-pair",
+        "reading": "body",
+        "description": "§15.52 promises a shift for a larger organization, p. 24 omits the brigade pair and p. 96 specifies zero.",
+        "alternatives": [
+          "Apply the p. 96 zero for 3 versus 2 Stacking Points.",
+          "Treat the adjustment as unspecified under the prose size rule."
+        ],
+        "proposed": null,
+        "impact": "Determines whether unequal brigades confer a size benefit.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-54": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          180,
+          211,
+          290
+        ],
+        "verbatim": "[15.54] There are certain combat units that have no Defensive Close Assault Ratings (e.g., Commonwealth 5.5” howitzers, German 210mm Howitzers). If such a unit is alone in a hex and is Close Assaulted by an Enemy unit, such zero-rated unit is considered to have a Defensive Close Assault Rating of zero. In addition, two other adjustments are made: (1) The attacking unit takes no casualties; and (2) there is a three-column adjustment in favor of the Attacker, in addition to any adjustments for 15.53. Case 15.51 does not apply to this situation.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "unrated",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Treat the defender’s Defensive Close Assault Rating as 0.",
+        "scope": "Lone combat unit without a Defensive Close Assault Rating",
+        "actor": [
+          "Defending player"
+        ],
+        "timing": "When an Enemy unit Close Assaults the hex",
+        "preconditions": [
+          "A combat unit without a Defensive Close Assault Rating is alone in its hex and is Close Assaulted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "guns",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Commonwealth 5.5” howitzers and German 210mm Howitzers illustrate units lacking this rating.",
+        "scope": "Lone combat unit without a Defensive Close Assault Rating",
+        "actor": [
+          "Defending player"
+        ],
+        "timing": "When an Enemy unit Close Assaults the hex",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "immune",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The attacking unit takes no casualties.",
+        "scope": "Lone combat unit without a Defensive Close Assault Rating",
+        "actor": [
+          "Attacking unit"
+        ],
+        "timing": "When assigning Close Assault casualties",
+        "preconditions": [
+          "A combat unit without a Defensive Close Assault Rating is alone in its hex and is Close Assaulted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shift",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift 3 columns in favor of the attacker in addition to any §15.53 size shift.",
+        "scope": "Lone combat unit without a Defensive Close Assault Rating",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": [
+          "A combat unit without a Defensive Close Assault Rating is alone in its hex and is Close Assaulted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Do not apply §15.51."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-53",
+        "relation": "explicit",
+        "reason": "Organizational adjustments still apply."
+      },
+      {
+        "target": "rule-15-51",
+        "relation": "explicit",
+        "reason": "Exclude the Raw strength adjustment."
+      },
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Parenthesized ratings have separate conditions. September §§3.36 and 3.4 distinguish such ratings from absent combat values."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-55": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          295,
+          211,
+          368
+        ],
+        "verbatim": "[15.55] For the purposes of this case a brigade is attached to a division only if the brigade HQ unit (counter) is attached to the division. For example, a Commonwealth infantry division with nine infantry battalions and no infantry brigade headquarters attached is a shell in Close Assault. Note that the two Italian infantry brigade counters (ID Code “m”) represent the entire brigade.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "headquarters",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Count a brigade as attached to a division for this case only if its brigade HQ counter is attached to that division.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "When identifying brigade attachment to a division",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shell",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A Commonwealth infantry division with 9 infantry battalions and no attached infantry brigade headquarters is a shell for Close Assault.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "When identifying brigade attachment to a division",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Each of the two Italian infantry brigade counters coded “m” represents the entire brigade.",
+        "scope": "Organizational size in Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "When identifying brigade attachment to a division",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At-press distinction between attachment to a Parent Unit and assignment to a Parent Formation."
+      },
+      {
+        "target": "rule-9-2",
+        "relation": "context",
+        "reason": "Organizational equivalents used for size comparison."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "September 1979 grog.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 right, [399, 293, 573, 330] pt, §15.55 says the designer also does not understand the case and supplies no replacement procedure."
+    ],
+    "issues": [
+      {
+        "id": "whole-brigade",
+        "reading": "body",
+        "description": "The HQ condition and whole-brigade counter statement do not explicitly explain how code “m” satisfies attachment. September §15.55 does not settle it.",
+        "alternatives": [
+          "Count an attached whole-brigade counter as including its HQ.",
+          "Require evidence of HQ attachment even for a whole-brigade counter."
+        ],
+        "proposed": null,
+        "impact": "Can change division shell status and the organizational shift.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-6": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          376,
+          211,
+          435
+        ],
+        "verbatim": "[15.6] EFFECTS OF MORALE ON CLOSE ASSAULT The Morale of each side involved in a given Close Assault’ will affect the Close Assault Differential. A complete discussion of Morale is to be found in Section 17.0.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "morale",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Both sides’ Morale affects the Close Assault Differential.",
+        "scope": "Morale in an individual Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While adjusting the Basic Assault Differential before combat results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-0",
+        "relation": "explicit",
+        "reason": "Full discussion of Morale."
+      },
+      {
+        "target": "rule-15-27",
+        "relation": "incoming",
+        "reason": "Morale adjusts the column."
+      },
+      {
+        "target": "rule-17-21",
+        "relation": "incoming",
+        "reason": "Use Cohesion at the instant of each Close Assault or Probe."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "A small raised mark after “Assault” is retained as in the transcript."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-61": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          437,
+          211,
+          510
+        ],
+        "verbatim": "[15.61] Players first determine their individual Adjusted Morale Rating for that assault (Case 17.2). The Phasing/Assaulting Player then subtracts the Adjusted Morale Rating of the non-Phasing/Defending units from that of the Phasing units. This Final Adjusted Morale number is the number by which the Assault Differential Column will be adjusted. (See Case 15.64).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "individual",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "First determine each side’s Adjusted Morale Rating for this assault under §17.2.",
+        "scope": "Morale in an individual Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "Before applying the morale column shift",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "difference",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Final Adjusted Morale = Phasing units’ Adjusted Morale − non-Phasing units’ Adjusted Morale.",
+        "scope": "Morale in an individual Close Assault",
+        "actor": [
+          "Phasing (Assaulting) player"
+        ],
+        "timing": "After both Adjusted Morale Ratings are known",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the signed difference as the Assault Differential column adjustment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-2",
+        "relation": "explicit",
+        "reason": "Determine each side’s adjusted rating."
+      },
+      {
+        "target": "rule-15-64",
+        "relation": "explicit",
+        "reason": "Worked comparison."
+      },
+      {
+        "target": "rule-17-28",
+        "relation": "context",
+        "reason": "Rommel can further adjust Axis morale. September p. 1 right confirms a unit can reach +4."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-62": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          513,
+          211,
+          576
+        ],
+        "verbatim": "[15.62] A positive (+) Final Adjusted Morale Rating adjusts the Assault Differential that number of columns to the right (in favor of the Phasing Player/Attacker). A negative (−) Final Adjusted Morale Rating adjusts the Assault Differential that number of columns to the left (in favor of the non-Phasing/Defending Player).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "right",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift right by the positive Final Adjusted Morale Rating in columns.",
+        "scope": "Morale in an individual Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "After computing Final Adjusted Morale",
+        "preconditions": [
+          "Final Adjusted Morale > 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Favor the Phasing Player (attacker)."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "left",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift left by the absolute value of the negative rating in columns.",
+        "scope": "Morale in an individual Close Assault",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "After computing Final Adjusted Morale",
+        "preconditions": [
+          "Final Adjusted Morale < 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Favor the non-Phasing Player (defender)."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-61",
+        "relation": "context",
+        "reason": "Defines the signed difference."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-63": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          579,
+          211,
+          615
+        ],
+        "verbatim": "[15.63] Players should use the “largest unit” rule, as espoused in Case 6.27, to determine Morale Ratings for units with different Morale in the same assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "largest",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Use the §6.27 largest-unit rule to determine Morale.",
+        "scope": "Morale in an individual Close Assault",
+        "actor": [
+          "Player with mixed Morale Ratings"
+        ],
+        "timing": "When choosing the Morale Rating for one side",
+        "preconditions": [
+          "Units on the same side in one assault have different Morale Ratings."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the largest unit’s rating. For tied largest units §15.64 illustrates averaging their ratings."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-27",
+        "relation": "explicit",
+        "reason": "Select by Stacking Points. The cited procedure averages tied largest units’ Cohesion Levels."
+      },
+      {
+        "target": "rule-15-64",
+        "relation": "context",
+        "reason": "Two divisions average Morale and one division outranks its attached battalion."
+      },
+      {
+        "target": "rule-17-27",
+        "relation": "context",
+        "reason": "Applies the same largest-unit procedure to mixed Cohesion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-64": {
+    "author": "s10-assault-adjustments-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "forces",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          618,
+          211,
+          694
+        ],
+        "verbatim": "[15.64] Following is an extended example of how Morale would affect a given Close Assault: a. The 15th Panzer Division (Morale of +3) and the Ariete Division (Morale of +1) are Close Assaulting the b. 2nd New Zealand Division (Morale of +1) with the 1st RNF battalion (Morale of +2) attached.",
+        "confidence": "high"
+      },
+      {
+        "id": "average",
+        "page": 24,
+        "column": 1,
+        "box_pt": [
+          34,
+          695,
+          211,
+          750
+        ],
+        "verbatim": "c. The Axis Divisions both have a Cohesion Level of, say, −4, which will be used to adjust their combined Morale Rating of +2 (both are divisions, so their Morale is combined and divided by the number of divisions, +3 +1 ÷ 2 = 2). The Axis Player now uses his Cohesion Level to adjust",
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          221,
+          23,
+          396,
+          69
+        ],
+        "verbatim": "his Morale Rating (see Case 17.2). Consulting the Morale Modification Table (17.4), he rolls a 43 at −4 Cohesion Level, obtaining a −2 adjustment to his Morale. Axis Adjusted Morale is now zero (+2 −2 = 0).",
+        "confidence": "high"
+      },
+      {
+        "id": "defender",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          221,
+          70,
+          396,
+          134
+        ],
+        "verbatim": "d. The Commonwealth Morale for the assault depends on that of the 2 NZ Division, as that is the largest unit. The 2NZ has a + 1 Morale and, say, a Cohesion Level of +2. The Commonwealth Player rolls a 63 on the Morale Modification Table, so there is no adjustment to the Morale Rating of +1.",
+        "confidence": "high"
+      },
+      {
+        "id": "result",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          221,
+          135,
+          396,
+          179
+        ],
+        "verbatim": "e. As the Axis Morale is zero and the Commonwealth Morale is +2, the Final Adjusted Morale Rating is −1 (Attacker minus Defender). Therefore, any assault will be modified (by Morale) one column in favor of the defender.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "forces",
+        "readings": [
+          "forces"
+        ],
+        "modality": "example",
+        "normalized": "15th Panzer Division (+3 Morale) and Ariete Division (+1) attack 2nd New Zealand Division (+1) with 1st RNF battalion (+2) attached.",
+        "scope": "Worked Axis assault against 2nd New Zealand Division",
+        "actor": [
+          "Both players"
+        ],
+        "timing": "While calculating Morale for the example assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "average",
+        "readings": [
+          "forces",
+          "average"
+        ],
+        "modality": "example",
+        "normalized": "Both Axis units are divisions. Average their Morale as (+3 + 1) ÷ 2 = +2. Both have Cohesion −4.",
+        "scope": "Worked Axis assault against 2nd New Zealand Division",
+        "actor": [
+          "Axis player"
+        ],
+        "timing": "While calculating Morale for the example assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis-roll",
+        "readings": [
+          "average",
+          "axis"
+        ],
+        "modality": "example",
+        "normalized": "At Cohesion −4, a roll of 43 on the Morale Modification Table gives −2.",
+        "scope": "Worked Axis assault against 2nd New Zealand Division",
+        "actor": [
+          "Axis player"
+        ],
+        "timing": "While calculating Morale for the example assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Axis Adjusted Morale = +2 − 2 = 0."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "defense",
+        "readings": [
+          "forces",
+          "defender"
+        ],
+        "modality": "example",
+        "normalized": "Use the largest unit, 2 NZ Division, with Morale +1 and Cohesion +2. Its attached battalion’s +2 Morale does not determine the rating.",
+        "scope": "Worked Axis assault against 2nd New Zealand Division",
+        "actor": [
+          "Commonwealth player"
+        ],
+        "timing": "While calculating Morale for the example assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "A roll of 63 gives no adjustment, leaving Commonwealth Morale +1 in part d."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "printed-result",
+        "readings": [
+          "result"
+        ],
+        "modality": "example",
+        "normalized": "Part e states Axis 0 and Commonwealth +2 but reports attacker minus defender as −1.",
+        "scope": "Worked Axis assault against 2nd New Zealand Division",
+        "actor": [
+          "Axis player"
+        ],
+        "timing": "After both example rolls",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The example shifts 1 column toward the defender."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-2",
+        "relation": "explicit",
+        "reason": "Adjust the Axis Morale using Cohesion."
+      },
+      {
+        "target": "rule-17-4",
+        "relation": "explicit",
+        "reason": "Morale Modification Table for the two rolls."
+      },
+      {
+        "target": "rule-15-61",
+        "relation": "incoming",
+        "reason": "Subtract defender from attacker."
+      },
+      {
+        "target": "rule-15-63",
+        "relation": "context",
+        "reason": "Largest-unit method for mixed Morale."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Part c prints “+3 +1 ÷ 2 = 2” without grouping. Its prose says to divide the combined ratings by the number of divisions.",
+      "Part d leaves the Commonwealth at +1. Part e prints +2 but gives −1 and one defensive column."
+    ],
+    "issues": [
+      {
+        "id": "commonwealth",
+        "reading": "result",
+        "description": "The stated defender rating in part e conflicts with part d and the subtraction in §15.61.",
+        "alternatives": [
+          "Use part d’s +1, giving 0 − 1 = −1 and the printed single defensive shift.",
+          "Use part e’s +2, giving 0 − 2 = −2 and two defensive shifts."
+        ],
+        "proposed": null,
+        "impact": "Changes the example’s final column by 1.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
