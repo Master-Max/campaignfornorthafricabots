@@ -1,0 +1,20 @@
+Independent initial visual reading, PDF p. 192, packet p02. Sources inspected: source.png and key.png, wider stitched crop, labeled.png and template.json. No prior readings or code consulted apart from invoking the prescribed crop tool.
+
+E1129: clear; no point visible. E1130: delta; no point visible. The Nile is a major river (two blue banks around blue interior), not a road or wadi. The west bank curves from near the north vertex of E1130, eastward into the cell, then returns to its south vertex. The east bank lies very close to, and partly just east of, the E1130/E1131 vertical boundary; the river body reaches across that boundary. The upstream and downstream blue area traverses the E1130/E1230 and E1030/E1130 diagonals respectively, with both banks near the end vertices of the latter. The east bank and the E1130/E1131 edge overlap or run extremely close: precise intersections near the endpoints are not cleanly separable at this resolution.
+
+Road (paired black lines) and railroad (blue line with blue cross-ties) follow the west bank. Both cross E1130/E1229 near its west end. Toward the south the railroad crosses E1029/E1130 just east of the E1129/E1130/E1029 corner. The road straddles or closely overlaps that same corner: its left stroke passes just west of the vertex while its right stroke passes east; the road center is too close to the grid corner to assign a clean single edge with confidence. It may touch or briefly enter E1129 immediately above the vertex, and may intersect E1129/E1130 and/or E1029/E1129 as well as E1029/E1130 depending on interpretation of line width and corner convention. Do not turn the apparent line width into confident multiple crossings. Railroad cross-ties are not independent paths. A dashed track coming from E1028 through E1029 terminates at the west-bank route south of the target-cell corner; it does not clearly cross a target-cell side.
+
+Side-by-side visual assessment:
+E1028/E1129: no visible route or river.
+E1029/E1129: no definite crossing; road stroke overlaps the eastern endpoint/corner.
+E1029/E1130: railroad crosses close to west endpoint; road also reaches this side at or immediately adjacent to that endpoint, with corner ambiguity described above; no river.
+E1030/E1130: major river traverses the diagonal; water extends almost endpoint to endpoint and banks meet or closely approach its two vertices.
+E1128/E1129: no visible route or river.
+E1129/E1130: no definite crossing; road stroke intersects or touches near the southern endpoint; no river.
+E1129/E1228: no visible route or river.
+E1129/E1229: no visible route or river.
+E1130/E1131: major river body overlaps/crosses this vertical edge; east bank is near the edge, partly just inside E1131. Endpoints and any bank crossings are ambiguous. The east-bank road stays farther east in E1131, not a clear crossing of this edge.
+E1130/E1229: road and railroad cross, no definite river; west bank comes close to the eastern endpoint.
+E1130/E1230: major river crosses; west and east banks meet the diagonal, east bank near its eastern endpoint. No route evident.
+
+These observations describe printed geometry, not an adjudicated rule for interpreting corner touches or river-side encoding. No relief or border is apparent on target sides.
