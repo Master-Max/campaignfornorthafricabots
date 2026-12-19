@@ -2809,6 +2809,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-logistics-db65539-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The revised quotation matches September p. 2 left. The reversal of §20.72 supports the planning month as an inference from “plants”. No further transcription change requested. All 12 issues require dispositions before acceptance. See docs/logistics-sequence-review.md.",
+      "at": "2026-12-19T21:14:17+00:00",
+      "digest": "6b3dfd73ba3e160b8b32c454c691aa90946e07d66a81eb784246e7a45ea73f09"
+    }
   }
 }

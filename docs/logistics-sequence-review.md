@@ -31,3 +31,11 @@ The [September scan](september-scan.md) matches the registered SHA-256. On p. 2 
 - **Phase.** [§48 V.D](../source/CampaignNorthAfrica.pdf#page=66) specifies the Commonwealth player’s first Naval Convoy Arrival Phase each month. VI and VII on p. 67 repeat V without changing that condition. [§20.72](../source/CampaignNorthAfrica.pdf#page=32) illustrates planning in the first July 1942 Naval Convoy Schedule Phase. September names no phase and does not expressly amend §48.
 - **Lead time.** V.D and printed §20.72 give two months, with a scenario exception in §20.72. The July–August example spans one month. September explicitly corrects §20.72 to one month.
 - **Table basis.** V.D gives no table date. Printed §20.72 chooses the desired arrival month (August). September says the case states the opposite of the correction. That reversal supports reading *plants* as *plans* and selecting the planning Month/Turn (July). This is an interpretation of the printed wording.
+
+## Independent recheck of `db65539` · 2026-12-19
+
+`s08-logistics-db65539-independent-reader` confirmed the revised `production-table-date` quotation and §20.72 context against the original scans. The earlier review stands for unchanged material. **Changes requested** remains the formal outcome because all 12 issues still need dispositions before acceptance. The quotation finding is closed.
+
+[September p. 2 left](september-scan.md) prints “the CW Player *plants* his arrivals.” The first sentence uses “plan” and specifies one month. The express reversal of [§20.72, p. 32](../source/CampaignNorthAfrica.pdf#page=32) supports interpreting *plants* as *plans*. That reading selects July’s table in the July Schedule example, where the printed case selects August’s arrival table. The printed two-month lead allows a scenario exception and conflicts with the example’s one-month interval.
+
+[§48 V.D, p. 66](../source/CampaignNorthAfrica.pdf#page=66) specifies the first monthly Naval Convoy Arrival Phase and two months ahead. It gives no table date. [VI and VII, p. 67](../source/CampaignNorthAfrica.pdf#page=67) repeat V. September names no replacement phase for §48. The recheck leaves phase, lead time and table selection unresolved.
