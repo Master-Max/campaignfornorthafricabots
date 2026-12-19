@@ -1,0 +1,310 @@
+{
+  "page": 109,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "8b153f3700994a04f485f324786fec2b1c80dbc05af6f5deeb28c1efeaa4c2c3",
+  "readers": {
+    "a": "3d924238a95ea031462ec732ed98adc2c799b27b47cf9dcf416db7cf42d16467",
+    "b": "e96038a90b27b96883ebbbe3175486ca3eb7d8012e0ec2138cfbcb604992f260"
+  },
+  "reader_commits": {
+    "a": "7754e262cb11c1c4adbbcac212e680361f2d43e1",
+    "b": "786a54e91cc94f57a8f7ca4fe3c4d043e66bfe74"
+  },
+  "disposition": "Checked chart sheet 14 at magnification. Both captures agree on four titles, 38 column headings, 93 positions in 11 rows and 17 note entries. Four group encodings and one reader comment differ. Preserve the printed demolition modifier and percentages, nested truck headings and breakdown example. Amendments and unresolved interpretations remain separate.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "54.17",
+      "field": "uncertainties",
+      "paths": [
+        "uncertainties/1"
+      ],
+      "a": [
+        "The note reads “1/3 or the unit’s Basic CPA” in the scan; the word appears to be “or”."
+      ],
+      "b": [
+        "The first modification appears to read “1/3 or the unit’s Basic CPA”; retained as printed."
+      ],
+      "scan": [],
+      "reason": "At 8× the first modifier in notes/3 reads “1/3 or the unit’s Basic CPA”. Both notes already preserve “or”. Clear the transcription query only. The interpretation remains open."
+    },
+    {
+      "chart": "54.2",
+      "field": "groups/1",
+      "paths": [
+        "groups/1"
+      ],
+      "a": {
+        "label": "CPA",
+        "span": [
+          "Inf",
+          "Guns",
+          "Supplies*"
+        ]
+      },
+      "b": {
+        "label": "CPA",
+        "columns": [
+          "Inf",
+          "Guns",
+          "Supplies*"
+        ]
+      },
+      "scan": "CPA",
+      "reason": "Both readers identify columns 2–4 in the printed order. A calls the list span and B calls it columns. CPA covers the three allowances."
+    },
+    {
+      "chart": "54.2",
+      "field": "groups/2",
+      "paths": [
+        "groups/2"
+      ],
+      "a": {
+        "label": "MAXIMUM TRANSPORT CAPACITY",
+        "span": [
+          "Inf",
+          "Arty",
+          "AA",
+          "Ammo",
+          "Fuel",
+          "Stores",
+          "Water"
+        ]
+      },
+      "b": {
+        "label": "MAXIMUM TRANSPORT CAPACITY",
+        "columns": [
+          "Inf",
+          "Arty",
+          "AA",
+          "Ammo",
+          "Fuel",
+          "Stores",
+          "Water"
+        ]
+      },
+      "scan": "MAXIMUM TRANSPORT CAPACITY",
+      "reason": "Both readers identify columns 5–11 in the printed order. A calls the list span and B calls it columns. The upper capacity heading covers both lower groups."
+    },
+    {
+      "chart": "54.2",
+      "field": "groups/3",
+      "paths": [
+        "groups/3"
+      ],
+      "a": {
+        "label": "TOE Strength Points",
+        "span": [
+          "Inf",
+          "Arty",
+          "AA"
+        ]
+      },
+      "b": {
+        "label": "TOE Strength Points",
+        "columns": [
+          "Inf",
+          "Arty",
+          "AA"
+        ]
+      },
+      "scan": "TOE Strength Points",
+      "reason": "Both readers identify columns 5–7 in the printed order. A calls the list span and B calls it columns. The lower TOE heading covers Inf, Arty and AA."
+    },
+    {
+      "chart": "54.2",
+      "field": "groups/4",
+      "paths": [
+        "groups/4"
+      ],
+      "a": {
+        "label": "Supply Points",
+        "span": [
+          "Ammo",
+          "Fuel",
+          "Stores",
+          "Water"
+        ]
+      },
+      "b": {
+        "label": "Supply Points",
+        "columns": [
+          "Ammo",
+          "Fuel",
+          "Stores",
+          "Water"
+        ]
+      },
+      "scan": "Supply Points",
+      "reason": "Both readers identify columns 8–11 in the printed order. A calls the list span and B calls it columns. The lower supply heading ends at Water before Fuel Capacity."
+    }
+  ],
+  "charts": {
+    "52.7": {
+      "shape": [
+        2,
+        7
+      ],
+      "group_spans": [],
+      "markers": {
+        "*": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      },
+      "unit": "Water Points drawn by source and die roll",
+      "cases": [
+        "52.12",
+        "52.13",
+        "52.7"
+      ],
+      "finding": "Upper left. Five starred results require a secret second roll. A 1 depletes the source. The printed note allows unlimited draws from an Oasis or Major City. September 1979 print p. 2, column 3, §52.13 gives the table priority and limits those draws to carrying capacity.",
+      "correction": "sep1979-102",
+      "rule_conflict": {
+        "case": "52.13",
+        "page": 68,
+        "status": "unresolved",
+        "finding": "The chart labels the first row Town: while §52.13 names village and bir as columns. The scan places sources in rows and die rolls in columns. No location alias inferred."
+      }
+    },
+    "54.12": {
+      "shape": [
+        5,
+        5
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Maximum points of each supply type per location or U for unlimited",
+      "cases": [
+        "54.11",
+        "54.12",
+        "54.13"
+      ],
+      "finding": "Upper right. Preserve the eight U entries and the Non-Dump row including zero Fuel and Water. The key distinguishes the four Axis boxes from the excluded Tunis/Tripoli/In Transit boxes.",
+      "rule_conflict": {
+        "case": "54.13",
+        "page": 69,
+        "status": "unresolved",
+        "finding": "The chart prints 54.12. The rulebook assigns §54.12 to dummy dumps and refers to the capacity chart under §54.13. Keep the printed chart identifier."
+      }
+    },
+    "54.17": {
+      "shape": [
+        1,
+        12
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Percentage of supplies destroyed by modified die roll",
+      "cases": [
+        "54.14",
+        "54.17"
+      ],
+      "finding": "Middle. Keep 33 under both −1 and 7. September 1979 print p. 2, column 3 changes these to 0% and 100% respectively. It does not amend the wording of the first cumulative modifier.",
+      "correction": "sep1979-103",
+      "amended_cells": [
+        {
+          "path": "rows/1/3",
+          "heading": "−1",
+          "printed": "33",
+          "amended": "0"
+        },
+        {
+          "path": "rows/1/11",
+          "heading": "7",
+          "printed": "33",
+          "amended": "100"
+        }
+      ],
+      "rule_conflict": {
+        "case": "54.14",
+        "page": 74,
+        "status": "unresolved",
+        "path": "notes/3",
+        "finding": "The chart prints “1/3 or the unit’s Basic CPA”. The continuation of §54.14 permits announcing an additional one-third or two-thirds of basic CPA before the roll. Do not silently substitute “of” or infer the modifier from the chart alone."
+      }
+    },
+    "54.2": {
+      "shape": [
+        3,
+        14
+      ],
+      "group_spans": [
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "markers": {
+        "†": [
+          [
+            1,
+            5
+          ]
+        ],
+        "‡": [
+          [
+            1,
+            14
+          ]
+        ]
+      },
+      "unit": "Per Truck Point: CPA in Capability Points, transport in TOE Strength Points or Supply Points, Fuel Capacity in Fuel Points, Fuel Consumption Factor and BAR in column shifts left",
+      "cases": [
+        "49.1",
+        "53.22",
+        "54.2"
+      ],
+      "finding": "Bottom. MAXIMUM TRANSPORT CAPACITY spans both TOE Strength Points and Supply Points. Supplies* applies only to Trucks in Convoy carrying Supplies. The dagger requires two Light Truck Points per infantry TOE Strength Point. The double dagger qualifies Light Truck BAR off Road. September 1979 print p. 2, column 3, sep1979-096 gives trucks rate 1, matching all three Fuel Consumption Factor entries.",
+      "header_markers": {
+        "*": [
+          4
+        ]
+      },
+      "rule_conflict": {
+        "case": "54.2",
+        "page": 109,
+        "status": "unresolved",
+        "path": "notes/4",
+        "finding": "The printed Light Truck example totals 18 BP’s. Its displayed terms give ½ × 8 + ½ × 8 + 1 + 1 = 10. Preserve both the stated total and the calculation without choosing a breakdown charge."
+      }
+    }
+  },
+  "reading_sha256": "374ec555503051d99bad7f675e75369348ab125f774c67e593b3326630bd9816"
+}
