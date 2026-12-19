@@ -2,7 +2,7 @@
 
 Read the [linked book](../data/rulebook/rulebook.md), search the [plain text](../data/rulebook/rulebook.txt) or use the [full records](../data/rulebook/blocks.jsonl). These combine the ten [split reading copies](../game/rules.md) for PDF pages 1–90, including both contents spreads, the 65 sections, at-press corrections, reference sheets, scenarios, notes and bibliography. All page numbers count from the [supplied PDF](../source/CampaignNorthAfrica.pdf).
 
-The reading copies contain reflowed OCR, manual transcriptions, normalized headings and selected corrections. Symbols and figures need the original scan. The [scan inventory](scan-inventory.md) and [reconciliation queue](rule-inventory.md) track possible omissions and transcription differences. Later [September errata](../ingestion/september-1979.md) remain separate. For chart cells use the [chart directory](charts.md) and [terrain evidence](terrain-review.md). Extraction leaves [G1](backlog.md) open.
+The reading copies contain reflowed OCR, manual transcriptions, normalized headings and selected corrections. Symbols and figures need the original scan. The [scan inventory](scan-inventory.md) and [reconciliation queue](rule-inventory.md) track possible omissions and transcription differences. The [heading check](rule-heading-check.md) accounts for all 15 differences from a separate case list. Later [September errata](../ingestion/september-1979.md) remain separate. For chart cells use the [chart directory](charts.md) and [terrain evidence](terrain-review.md). Extraction leaves [G1](backlog.md) open.
 
 ## Find a complete case
 
@@ -32,7 +32,7 @@ Two other readings flag the separation of unnumbered material into blocks. The [
 
 ## Supplemental readings
 
-The [supplement files](../data/rule-corrections/supplements/) capture print outside the split copies. Restored headings and text appear in reading order. The Markdown links them to their input files. Both books explicitly label editorial figure descriptions and print notes. In JSONL, each affected record has a `supplements` array kept separate from its original `text`. Each item records its input file and one-based entry, page, absolute split TXT line, position, kind, editorial flag and text. The line locates the insertion and does not establish that a figure or heading belongs to that rule.
+The [123 supplements](../data/rule-corrections/supplements/) include 65 figure descriptions, 43 print notes, 14 headings and one text insertion. For example, [§41.5](../data/rulebook/rulebook.md#rule-41-5) retains the longer printed heading in a note. The corrected [§54.3](../data/rulebook/rulebook.md#rule-54-3) includes “Supplies” directly in the body heading. Restored headings and text appear in reading order. The Markdown links them to their input files. Both books explicitly label editorial figure descriptions and print notes. In JSONL, each affected record has a `supplements` array kept separate from its original `text`. Each item records its input file and one-based entry, page, absolute split TXT line, position, kind, editorial flag and text. The line locates the insertion and does not establish that a figure or heading belongs to that rule.
 
 Each input file contains an array of objects with `page`, `line`, `position` (`before` or `after`), `kind` (`heading`, `text`, `figure` or `print-note`) and `text`. Use a line in the original page content. Ties follow filename and array order.
 
