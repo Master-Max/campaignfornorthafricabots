@@ -1,0 +1,1936 @@
+{
+  "rule-3-0": {
+    "author": "terminology-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          24,
+          120,
+          186,
+          161
+        ],
+        "verbatim": "[3.0] GLOSSARY AND UNIT DEFINITIONS\nCASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "commentary",
+        "normalized": "Section 3 introduces the glossary and unit definitions as numbered cases.",
+        "scope": "Section heading and cases",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-1",
+        "relation": "context",
+        "reason": "The first case defines terms, including Pinned."
+      },
+      {
+        "target": "rule-41-9",
+        "relation": "context",
+        "reason": "September 1979 print, p. 1 left, sep1979-002, is headed [3.0] but corrects Pinned in §3.1. It singles out reserve status and directs air bombardment pins to §41.9."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "The at-press clarification concerns parent terminology in the first case."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-1": {
+    "author": "terminology-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          24,
+          165,
+          160,
+          176
+        ],
+        "verbatim": "[3.1] DEFINITIONS OF TERMS",
+        "confidence": "high"
+      },
+      {
+        "id": "actual",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          178,
+          199,
+          226
+        ],
+        "verbatim": "Actual Combat Value: All resolution of combat involves the use of Actual Points. Certain calculations of combat strengths involve first determining Raw Points and then converting these to Actual Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "air-facility",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          226,
+          199,
+          283
+        ],
+        "verbatim": "Air Facility: An airplane base. There are four types. Airfields (large) and Air Landing Strips (small) are used by planes other than Flying Boats. Flying Boat Basins (large) and Flying Boat Alighting Areas (small) are used only by Flying Boats.",
+        "confidence": "high"
+      },
+      {
+        "id": "armored-vehicle",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          283,
+          199,
+          323
+        ],
+        "verbatim": "Armored Vehicle: Any fighting vehicle including tanks, tank destroyers, armored cars, and self-propelled artillery, but not half-tracks or motorcycles.",
+        "confidence": "high"
+      },
+      {
+        "id": "assault",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          323,
+          199,
+          380
+        ],
+        "verbatim": "Assault: Ground combat in which the combatants are visible to each other (as opposed to Barrage). A Probe is an Assault in which the attacker uses minimal forces. An Assault consists of two parts: Anti-Armor Combat (14.0), and then Close Assault Combat (15.0).",
+        "confidence": "high"
+      },
+      {
+        "id": "assigned",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          380,
+          199,
+          482
+        ],
+        "verbatim": "Assigned: A smaller unit is considered assigned to a larger (parent) unit if the smaller unit is in an organizational sense part of the parent unit. The number of smaller units which may be assigned to any one parent unit is limited; assignments of units (and their realignment) in CNA is more or less inflexible, depending upon the nationality in question. If a smaller unit is assigned to a parent unit, it is considered a constituent part of the parent unit, even if the parent unit is in one hex and the assigned unit is in another hex.",
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          482,
+          199,
+          566
+        ],
+        "verbatim": "Attached: A smaller unit is considered attached to a larger (parent) unit if both are in the same hex and the smaller unit is represented on the game map by the parent unit’s counter. Note: It is possible for a smaller unit to be either assigned or attached (not necessarily both) to a parent unit; it is possible for a smaller unit to be assigned to one parent unit and simultaneously attached to another.",
+        "confidence": "high"
+      },
+      {
+        "id": "battle-group",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          566,
+          199,
+          597
+        ],
+        "verbatim": "Battle Group: A Brigade-equivalent headquarters capable of attaching a wide variety of compositions of unit types.",
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          597,
+          199,
+          663
+        ],
+        "verbatim": "Breakdown: All types of vehicles, with minor exceptions, are subject to the possibility of being rendered unusable due to Breakdown (throwing a track, flat tire, busted axle, etc.). The probability of a vehicle breaking down is a function of its type and of the terrain and distance it is moved through.",
+        "confidence": "high"
+      },
+      {
+        "id": "breaking-off",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          663,
+          199,
+          721
+        ],
+        "verbatim": "Breaking Off: Units that are involved in combat become “locked together.” If the combat is relatively light, the units are considered In Contact; if the combat is heavy, they are considered Engaged. The act of disengaging from the enemy is termed Breaking Off.",
+        "confidence": "high"
+      },
+      {
+        "id": "capability",
+        "page": 5,
+        "column": 1,
+        "box_pt": [
+          22,
+          721,
+          199,
+          758
+        ],
+        "verbatim": "Capability Point: A measure of the relative time needed to perform an action. Each unit possesses a Capability Point Allowance indicating how much a unit can do in one Operations Stage.",
+        "confidence": "high"
+      },
+      {
+        "id": "cohesion",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          32,
+          386,
+          71
+        ],
+        "verbatim": "Cohesion Level: How combat effective the unit is at that point in time. The Cohesion Level is affected by acquiring Reorganization Points and Disorganization Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "cap",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          71,
+          386,
+          101
+        ],
+        "verbatim": "Combat Air Patrol (abbr. CAP): Offensive CAP involves sarching for intruder aircraft. Defensive CAP involves escorting other Friendly aircraft.",
+        "confidence": "high"
+      },
+      {
+        "id": "combat-unit",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          101,
+          386,
+          140
+        ],
+        "verbatim": "Combat Unit: Any unit capable of engaging other units and/or aircraft in combat. Headquarters, Engineers and Dummy Tank Formations are considered combat units in certain situations.",
+        "confidence": "high"
+      },
+      {
+        "id": "combined-arms",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          140,
+          386,
+          188
+        ],
+        "verbatim": "Combined Arms Attack: Tanks engaging in Close Assault must be supported by at least an equal number of infantry or the tank combat values are reduced. The tanks are considered performing a Combined Arms Attack.",
+        "confidence": "high"
+      },
+      {
+        "id": "desert-raider",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          188,
+          386,
+          237
+        ],
+        "verbatim": "Desert Raider: A company-size group of men in jeeps. It is a special “unit” capable of limited types of attacks and is normally permitted to be moved on the game-map unobserved by the opposing Player.",
+        "confidence": "high"
+      },
+      {
+        "id": "efficiency",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          237,
+          386,
+          267
+        ],
+        "verbatim": "Efficiency Level: A port’s ability to embark/disembark troops, equipment, and supplies and to withstand damage.",
+        "confidence": "high"
+      },
+      {
+        "id": "engineering",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          267,
+          386,
+          297
+        ],
+        "verbatim": "Engineering Capability: A measure of the capability of a Headquarters to be used to construct/demolish various game items.",
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          297,
+          386,
+          318
+        ],
+        "verbatim": "Gun: Includes all types of Artillery, Anti-Tank and Anti-Aircraft units.",
+        "confidence": "high"
+      },
+      {
+        "id": "headquarters",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          318,
+          386,
+          366
+        ],
+        "verbatim": "Headquarters (abbr. HQ): A unit which may be composed of independent subsidiary units (excluding Trucks) either represented by its counter or represented independently by separate counters.",
+        "confidence": "high"
+      },
+      {
+        "id": "holding-off",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          366,
+          386,
+          405
+        ],
+        "verbatim": "Holding-Off Barrage: A Barrage directed against an Enemy unit which negates the requirement that adjacent Friendly units execute a Close Assault against it.",
+        "confidence": "high"
+      },
+      {
+        "id": "initiative",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          405,
+          386,
+          444
+        ],
+        "verbatim": "Initiative: The Player (Axis or Allies) with Initiative decides which Player is the first Player in each of the three Operations Stages of that Game-Turn.",
+        "confidence": "high"
+      },
+      {
+        "id": "involuntary",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          444,
+          386,
+          474
+        ],
+        "verbatim": "Involuntary Movement: What a unit that incurs a “Retreat” result from a Close Assault has to do (i.e., retreat).",
+        "confidence": "high"
+      },
+      {
+        "id": "log-sheet",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          474,
+          386,
+          530
+        ],
+        "verbatim": "Log Sheet: Piece of paper designed to ease recording of a specific type of information and/or status. Players may alter the Log Sheets to suit their purpose. The TOE Log Sheets are sheets of paper used to record the information pertinent to the Players’ various combat units.",
+        "confidence": "high"
+      },
+      {
+        "id": "maneuver",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          530,
+          386,
+          568
+        ],
+        "verbatim": "Maneuver Element: Those forces within a division (or brigade) normally involved in carrying out offensive operations against the enemy; i.e., the main ground combat units (tank and infantry).",
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          568,
+          386,
+          625
+        ],
+        "verbatim": "Morale: The ability and willingness of the men to fight. All combat units possess a Basic Morale Rating. Certain Commonwealth units begin with a lower Morale rating and may be Trained up to their Basic rating. Basic Morale may be exceeded by the unit being successful in battle.",
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          625,
+          386,
+          673
+        ],
+        "verbatim": "Motorized Unit: A unit whose movement is produced by wheeled and/or tracked vehicles. Certain units are always considered motorized and certain units may be motorized if “on foot,” or vice versa.",
+        "confidence": "high"
+      },
+      {
+        "id": "size",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          673,
+          386,
+          722
+        ],
+        "verbatim": "Organization-Size: A measure of the unit’s organizational complexity and physical number of men and equipment present. Units are considered Division-, Brigade-, Battalion-, or Company-Equivalents (abbr. -Eq).",
+        "confidence": "high"
+      },
+      {
+        "id": "arrival",
+        "page": 5,
+        "column": 2,
+        "box_pt": [
+          207,
+          722,
+          386,
+          758
+        ],
+        "verbatim": "Organization at Arrival Chart (Abbr. OA Chart): A chart which lists the date of arrival, original composition and strength of each unit involved in the game at its time of arrival.",
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          33,
+          571,
+          81
+        ],
+        "verbatim": "Parent Unit: A counter representing a unit comprised of subsidiary units that may be represented by independent counters that could be moved about separately. A Parent Unit may itself belong to a Parent Unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "pinned",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          81,
+          571,
+          183
+        ],
+        "verbatim": "Pinned: A possible result of Air Bombardment or Barrage. A Pinned unit may not voluntarily move for the remainder of that sub-Phase of the Movement and Combat Phase and may not engage in combat (as opposed to having its combat ratings reduced to zero). In addition, a unit of Player A pinned by Air Bombardment is placed in Reserve 1. Note that a unit pinned by Air Bombardment is affected for the entire first sub-Phase of the first Movement and Combat Phase of the Operations Stage (see Case 41.9).",
+        "confidence": "high"
+      },
+      {
+        "id": "reaction",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          183,
+          571,
+          213
+        ],
+        "verbatim": "Reaction: The ability of a unit to evade combat. Directly related to the motorization/mechanization effectiveness of that unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "readying",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          213,
+          571,
+          244
+        ],
+        "verbatim": "Readying Aircraft: The acts of Arming, Fueling and Refitting aircraft in order that they may fly and perform Missions.",
+        "confidence": "high"
+      },
+      {
+        "id": "reinforcement",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          244,
+          571,
+          274
+        ],
+        "verbatim": "Reinforcement: A unit that does not start on the game-map but arrives and is placed in play at some later point in time.",
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          274,
+          571,
+          313
+        ],
+        "verbatim": "Replacement: An unspecified number of unassigned combat personnel used to recreate destroyed units or increase the effectiveness of existing units.",
+        "confidence": "high"
+      },
+      {
+        "id": "sequential",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          313,
+          571,
+          352
+        ],
+        "verbatim": "Sequential Dice Roll: A result in which the dice are read in such a manner as to produce results ranging from 11 through 66. The larger die yields the 10’s figure and the smaller die yields the 1’s figure.",
+        "confidence": "high"
+      },
+      {
+        "id": "shell",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          352,
+          571,
+          382
+        ],
+        "verbatim": "Shell Unit: A combat unit that possesses a below minimum number of TOE Strength Points (see definition) and/or subsidiary units.",
+        "confidence": "high"
+      },
+      {
+        "id": "sgsu",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          382,
+          571,
+          403
+        ],
+        "verbatim": "Squadron Ground Support Unit (abbr. SGSU): The headquarters and support unit for airplanes.",
+        "confidence": "high"
+      },
+      {
+        "id": "stacking",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          403,
+          571,
+          442
+        ],
+        "verbatim": "Stacking Point: The amount of tactical volume of ground space a unit requires or the amount of Road or Track space filled by a unit being moved along a Road or Track.",
+        "confidence": "high"
+      },
+      {
+        "id": "supplies",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          442,
+          571,
+          463
+        ],
+        "verbatim": "Supplies: Four types of consumables: Ammo, Fuel, Stores, and Water",
+        "confidence": "high"
+      },
+      {
+        "id": "toe",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          463,
+          571,
+          511
+        ],
+        "verbatim": "TOE Strength Point: The number of men and/or vehicles and/or guns needed to produce a minimum of fighting effectiveness in CNA. Equivalent to approximately 100 men, 5 to 8 armored vehicles, 4 to 8 guns.",
+        "confidence": "high"
+      },
+      {
+        "id": "unit",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          511,
+          571,
+          532
+        ],
+        "verbatim": "Unit: A counter capable of expending Capability Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "upgrading",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          532,
+          571,
+          553
+        ],
+        "verbatim": "Upgrading: Increasing a combat unit’s combat effectiveness.",
+        "confidence": "high"
+      },
+      {
+        "id": "zoc",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          392,
+          553,
+          571,
+          608
+        ],
+        "verbatim": "Zone of Control (abbr. ZOC): The area of effect surrounding certain units, extending to at most the six immediately adjacent hexes. A ZOC requires opposing units to stop upon entering and attack Friendly adjacent units. (CNA uses a Rigid, Active ZOC system.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "commentary",
+        "normalized": "This case defines the terms used in the rules.",
+        "scope": "Glossary heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "actual",
+        "readings": [
+          "actual"
+        ],
+        "modality": "definition",
+        "normalized": "All combat resolution uses Actual Points. Some strength calculations first determine Raw Points and convert them to Actual Points.",
+        "scope": "Actual Combat Value",
+        "actor": null,
+        "timing": "Combat resolution",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "air-facility",
+        "readings": [
+          "air-facility"
+        ],
+        "modality": "definition",
+        "normalized": "The four airplane bases are large Airfields and small Air Landing Strips for other planes, and large Flying Boat Basins and small Flying Boat Alighting Areas exclusively for Flying Boats.",
+        "scope": "Air Facility",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Flying Boats are excluded from the Airfield and Air Landing Strip grouping."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "armored-vehicle",
+        "readings": [
+          "armored-vehicle"
+        ],
+        "modality": "definition",
+        "normalized": "Fighting vehicles include tanks, tank destroyers, armored cars and self-propelled artillery.",
+        "scope": "Armored Vehicle",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Half-tracks",
+          "Motorcycles"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "assault",
+        "readings": [
+          "assault"
+        ],
+        "modality": "definition",
+        "normalized": "Assault is ground combat with mutual visibility. A Probe is an Assault using minimal attacking forces.",
+        "scope": "Assault",
+        "actor": [
+          "Combatants"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Combatants see one another, unlike Barrage.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "order",
+        "readings": [
+          "assault"
+        ],
+        "modality": "requirement",
+        "normalized": "Resolve Anti-Armor Combat before Close Assault Combat.",
+        "scope": "Assault",
+        "actor": null,
+        "timing": "Two parts of an Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Anti-Armor Combat (§14.0)",
+          "Then Close Assault Combat (§15.0)"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assigned",
+        "readings": [
+          "assigned"
+        ],
+        "modality": "definition",
+        "normalized": "Assignment makes the smaller unit an organizational constituent of its parent even across hexes.",
+        "scope": "Assigned",
+        "actor": [
+          "Smaller unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Organizational membership"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Membership persists when the units occupy different hexes."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "readings": [
+          "assigned"
+        ],
+        "modality": "definition",
+        "normalized": "Each parent has limited assignment capacity. Nationality affects how rigidly assignments and realignments are fixed.",
+        "scope": "Assigned",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "readings": [
+          "attached"
+        ],
+        "modality": "definition",
+        "normalized": "Attachment means the parent counter represents the smaller unit on the map in their shared hex.",
+        "scope": "Attached",
+        "actor": [
+          "Smaller unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Both units occupy the same hex.",
+          "The parent counter represents the smaller unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "independence",
+        "readings": [
+          "assigned",
+          "attached"
+        ],
+        "modality": "permission",
+        "normalized": "Either relationship may exist alone. A unit may simultaneously be assigned to one parent and attached to another.",
+        "scope": "Independent parent relationships",
+        "actor": [
+          "Smaller unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Assignment alone",
+          "Attachment alone",
+          "Both, potentially with different parents"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "battle-group",
+        "readings": [
+          "battle-group"
+        ],
+        "modality": "definition",
+        "normalized": "A Battle Group is a Brigade-equivalent headquarters able to attach many combinations of unit types.",
+        "scope": "Battle Group",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "breakdown"
+        ],
+        "modality": "definition",
+        "normalized": "Vehicle type, terrain traversed and distance moved determine the chance of Breakdown.",
+        "scope": "Breakdown",
+        "actor": [
+          "Vehicles"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "A breakdown can render the vehicle unusable."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Minor exceptions are unspecified here."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "breaking-off",
+        "readings": [
+          "breaking-off"
+        ],
+        "modality": "definition",
+        "normalized": "Combat locks units together. Relatively light combat puts them In Contact and heavy combat makes them Engaged. Breaking Off means disengaging from the enemy.",
+        "scope": "Breaking Off",
+        "actor": [
+          "Units involved in combat"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capability",
+        "readings": [
+          "capability"
+        ],
+        "modality": "definition",
+        "normalized": "Capability Points measure relative action time. Each unit’s Capability Point Allowance measures how much it can do in one Operations Stage.",
+        "scope": "Capability Point",
+        "actor": [
+          "Each unit"
+        ],
+        "timing": "One Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cohesion",
+        "readings": [
+          "cohesion"
+        ],
+        "modality": "definition",
+        "normalized": "Cohesion Level measures current combat effectiveness.",
+        "scope": "Cohesion Level",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Acquiring Reorganization Points or Disorganization Points affects the level."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cap",
+        "readings": [
+          "cap"
+        ],
+        "modality": "definition",
+        "normalized": "Offensive Combat Air Patrol searches for intruder aircraft. Defensive Combat Air Patrol escorts other Friendly aircraft.",
+        "scope": "Combat Air Patrol (abbr. CAP)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combat-unit",
+        "readings": [
+          "combat-unit"
+        ],
+        "modality": "definition",
+        "normalized": "A combat unit can fight other units, aircraft or both.",
+        "scope": "Combat Unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Headquarters, Engineers and Dummy Tank Formations count in certain situations only."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "combined-arms",
+        "readings": [
+          "combined-arms"
+        ],
+        "modality": "requirement",
+        "normalized": "The glossary calls the tank action a Combined Arms Attack and requires at least equal infantry support for full tank values.",
+        "scope": "Combined Arms Attack",
+        "actor": [
+          "Tanks"
+        ],
+        "timing": "Close Assault",
+        "preconditions": [
+          "Tanks engage in Close Assault."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Minimum infantry support for full value (§15.4)",
+            "quantity": "1",
+            "unit": "TOE Strength Point",
+            "per": "tank TOE Strength Point in the same Close Assault from the same hex"
+          }
+        ],
+        "effects": [
+          "Insufficient support reduces tank combat values."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.4 also counts machinegun and heavy weapons units toward support."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "desert-raider",
+        "readings": [
+          "desert-raider"
+        ],
+        "modality": "definition",
+        "normalized": "A Desert Raider is a company-size group in jeeps capable of limited kinds of attack.",
+        "scope": "Desert Raider",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "concealment",
+        "readings": [
+          "desert-raider"
+        ],
+        "modality": "permission",
+        "normalized": "Desert Raiders may normally move unobserved on the map.",
+        "scope": "Desert Raider",
+        "actor": [
+          "Desert Raider"
+        ],
+        "timing": "Map movement",
+        "preconditions": null,
+        "legal_choices": [
+          "Move unobserved"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "The opposing Player normally does not observe the move.",
+        "exceptions": [
+          "The glossary gives no conditions for exceptions."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "efficiency",
+        "readings": [
+          "efficiency"
+        ],
+        "modality": "definition",
+        "normalized": "Port efficiency measures the ability to embark and disembark troops, equipment and supplies and withstand damage.",
+        "scope": "Efficiency Level",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "engineering",
+        "readings": [
+          "engineering"
+        ],
+        "modality": "definition",
+        "normalized": "Engineering Capability measures the construction and demolition capacity of a Headquarters.",
+        "scope": "Engineering Capability",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "readings": [
+          "gun"
+        ],
+        "modality": "definition",
+        "normalized": "Gun includes all Artillery, Anti-Tank and Anti-Aircraft units.",
+        "scope": "Gun",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "headquarters",
+        "readings": [
+          "headquarters"
+        ],
+        "modality": "definition",
+        "normalized": "An HQ can comprise independent subsidiaries represented by the HQ counter or separately by their own counters.",
+        "scope": "Headquarters (abbr. HQ)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Trucks are excluded from these subsidiaries."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "holding-off",
+        "readings": [
+          "holding-off"
+        ],
+        "modality": "consequence",
+        "normalized": "A Holding-Off Barrage removes the obligation for adjacent Friendly units to Close Assault its Enemy target.",
+        "scope": "Holding-Off Barrage",
+        "actor": [
+          "Adjacent Friendly units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "A Holding-Off Barrage targets the Enemy unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Close Assault against that unit ceases to be compulsory."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "initiative",
+        "readings": [
+          "initiative"
+        ],
+        "modality": "permission",
+        "normalized": "The Initiative holder chooses the first Player for each of the Game-Turn’s three Operations Stages.",
+        "scope": "Initiative",
+        "actor": [
+          "Axis or Allied Player holding Initiative"
+        ],
+        "timing": "Each of three Operations Stages in that Game-Turn",
+        "preconditions": null,
+        "legal_choices": [
+          "Axis first",
+          "Allies first"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "involuntary",
+        "readings": [
+          "involuntary"
+        ],
+        "modality": "requirement",
+        "normalized": "A Close Assault Retreat result requires retreat.",
+        "scope": "Involuntary Movement",
+        "actor": [
+          "Affected unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Close Assault produces a Retreat result."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The unit must retreat."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "log-sheet",
+        "readings": [
+          "log-sheet"
+        ],
+        "modality": "definition",
+        "normalized": "A Log Sheet records a particular kind of information or status. TOE Log Sheets record combat unit information.",
+        "scope": "Log Sheet",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "alter",
+        "readings": [
+          "log-sheet"
+        ],
+        "modality": "permission",
+        "normalized": "Players may adapt Log Sheets to their purposes.",
+        "scope": "Log Sheet",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Alter the Log Sheets"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "maneuver",
+        "readings": [
+          "maneuver"
+        ],
+        "modality": "definition",
+        "normalized": "A division’s or brigade’s Maneuver Element normally conducts offensive operations with its main ground combat units, tanks and infantry.",
+        "scope": "Maneuver Element",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "readings": [
+          "morale"
+        ],
+        "modality": "definition",
+        "normalized": "Morale measures ability and willingness to fight. Every combat unit has a Basic Morale Rating.",
+        "scope": "Morale",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Certain Commonwealth units start below Basic Morale."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "training",
+        "readings": [
+          "morale"
+        ],
+        "modality": "permission",
+        "normalized": "Certain Commonwealth units that start below Basic may train up to their Basic rating.",
+        "scope": "Morale",
+        "actor": [
+          "Eligible Commonwealth units"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Starting Morale below Basic"
+        ],
+        "legal_choices": [
+          "Train up to Basic Morale"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "success",
+        "readings": [
+          "morale"
+        ],
+        "modality": "consequence",
+        "normalized": "Success in battle can raise Morale above Basic.",
+        "scope": "Morale",
+        "actor": [
+          "Combat unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Success in battle"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Morale may exceed Basic."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "readings": [
+          "motorized"
+        ],
+        "modality": "definition",
+        "normalized": "Wheeled or tracked vehicles provide movement. Some units always count as motorized, while others can change between foot and motorized status.",
+        "scope": "Motorized Unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Only certain units may change status."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "size",
+        "readings": [
+          "size"
+        ],
+        "modality": "definition",
+        "normalized": "Organizational complexity and numbers of men and equipment determine Division-, Brigade-, Battalion- or Company-Equivalent size (-Eq).",
+        "scope": "Organization-Size",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "arrival",
+        "readings": [
+          "arrival"
+        ],
+        "modality": "definition",
+        "normalized": "The OA Chart lists each unit’s arrival date, original composition and strength at arrival.",
+        "scope": "Organization at Arrival Chart (Abbr. OA Chart)",
+        "actor": null,
+        "timing": "At unit arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "readings": [
+          "parent"
+        ],
+        "modality": "definition",
+        "normalized": "A Parent Unit counter represents a unit whose subsidiaries can have independently movable counters. A Parent Unit may itself belong to another parent.",
+        "scope": "Parent Unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The p. 45 clarification distinguishes the parent for attachment from the parent for assignment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "pinned",
+        "readings": [
+          "pinned"
+        ],
+        "modality": "definition",
+        "normalized": "Barrage and Air Bombardment can both produce a Pin. Their effects differ.",
+        "scope": "Pinned",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§41.9 supersedes the glossary for air bombardment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "pin-restrictions",
+        "readings": [
+          "pinned"
+        ],
+        "modality": "prohibition",
+        "normalized": "The glossary bars voluntary movement for the rest of that Movement and Combat sub-Phase and bars combat participation. A prohibition on participation differs from lowering ratings to zero.",
+        "scope": "Pinned",
+        "actor": [
+          "Pinned unit"
+        ],
+        "timing": "Remainder of that sub-Phase for voluntary movement",
+        "preconditions": [
+          "Pinned result"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No voluntary movement for that interval.",
+          "No participation in combat."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Air Bombardment uses §41.9 instead.",
+          "For Barrage compare §12.44, which specifies the Combat Segment and excludes Gun-class units and Artillery HQs from Pin results."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "air-pin-original",
+        "readings": [
+          "pinned"
+        ],
+        "modality": "commentary",
+        "normalized": "The superseded glossary places Player A’s air-pinned unit in Reserve 1 and describes air pins as lasting the whole first sub-Phase of the first Movement and Combat Phase of the Operations Stage.",
+        "scope": "Historical air-pin wording only",
+        "actor": [
+          "Air-pinned unit"
+        ],
+        "timing": "Original glossary duration only",
+        "preconditions": [
+          "Pin by Air Bombardment"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Superseded by §41.9. September 1979 [3.0] specifically rejects the reserve instruction."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "reaction",
+        "readings": [
+          "reaction"
+        ],
+        "modality": "definition",
+        "normalized": "Reaction measures the ability to evade combat and is directly related to motorization or mechanization effectiveness.",
+        "scope": "Reaction",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "readying",
+        "readings": [
+          "readying"
+        ],
+        "modality": "definition",
+        "normalized": "Arming, Fueling and Refitting prepare aircraft to fly and perform Missions.",
+        "scope": "Readying Aircraft",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "reinforcement",
+        "readings": [
+          "reinforcement"
+        ],
+        "modality": "definition",
+        "normalized": "A Reinforcement starts off the map and enters play later.",
+        "scope": "Reinforcement",
+        "actor": null,
+        "timing": "After the start of play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "readings": [
+          "replacement"
+        ],
+        "modality": "definition",
+        "normalized": "A Replacement consists of an unspecified number of unassigned combat personnel used to recreate destroyed units or improve existing ones.",
+        "scope": "Replacement",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sequential",
+        "readings": [
+          "sequential"
+        ],
+        "modality": "definition",
+        "normalized": "Sequential results range from 11 through 66. The larger die supplies the tens digit and the smaller die the ones digit.",
+        "scope": "Sequential Dice Roll",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Read in die-size order."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shell",
+        "readings": [
+          "shell"
+        ],
+        "modality": "definition",
+        "normalized": "A Shell Unit is a combat unit below the minimum in TOE Strength Points, subsidiary units or both.",
+        "scope": "Shell Unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Below the applicable minimum in at least one measure"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sgsu",
+        "readings": [
+          "sgsu"
+        ],
+        "modality": "definition",
+        "normalized": "An SGSU provides headquarters and support for airplanes.",
+        "scope": "Squadron Ground Support Unit (abbr. SGSU)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stacking",
+        "readings": [
+          "stacking"
+        ],
+        "modality": "definition",
+        "normalized": "A Stacking Point measures tactical ground space required or Road or Track space occupied while moving along that route.",
+        "scope": "Stacking Point",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "supplies",
+        "readings": [
+          "supplies"
+        ],
+        "modality": "definition",
+        "normalized": "The four consumables are Ammo, Fuel, Stores and Water.",
+        "scope": "Supplies",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "toe",
+        "readings": [
+          "toe"
+        ],
+        "modality": "definition",
+        "normalized": "A TOE Strength Point represents the men, vehicles and/or guns needed for minimum fighting effectiveness. Approximate equivalents per point are 100 men, 5–8 armored vehicles or 4–8 guns.",
+        "scope": "Approximate equivalents per TOE Strength Point",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "unit",
+        "readings": [
+          "unit"
+        ],
+        "modality": "definition",
+        "normalized": "A Unit is a counter capable of spending Capability Points.",
+        "scope": "Unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "upgrading",
+        "readings": [
+          "upgrading"
+        ],
+        "modality": "definition",
+        "normalized": "Upgrading increases a combat unit’s combat effectiveness.",
+        "scope": "Upgrading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "zoc",
+        "readings": [
+          "zoc"
+        ],
+        "modality": "definition",
+        "normalized": "Certain units exert a Rigid, Active Zone of Control over at most the six immediately adjacent hexes.",
+        "scope": "Zone of Control (abbr. ZOC)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "zoc"
+        ],
+        "modality": "requirement",
+        "normalized": "Opposing units must stop on entering the ZOC and attack adjacent Friendly units.",
+        "scope": "Zone of Control (abbr. ZOC)",
+        "actor": [
+          "Opposing units"
+        ],
+        "timing": "Stop on entry",
+        "preconditions": [
+          "Entry into a Zone of Control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Stop upon entering.",
+          "Attack adjacent Friendly units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-0",
+        "relation": "explicit",
+        "reason": "Assault begins with Anti-Armor Combat."
+      },
+      {
+        "target": "rule-15-0",
+        "relation": "explicit",
+        "reason": "Close Assault Combat follows Anti-Armor Combat."
+      },
+      {
+        "target": "rule-15-4",
+        "relation": "context",
+        "reason": "PDF p. 23 right specifies the support basis as TOE Strength Points from the same hex in the same Close Assault, including infantry, machinegun and heavy weapons support."
+      },
+      {
+        "target": "rule-9-26",
+        "relation": "incoming",
+        "reason": "The shell tests cite §3.1. Shell Unit points locally to the TOE Strength Point definition."
+      },
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "PDF p. 20 right specifies the Barrage Pin restrictions and exceptions. Its Combat Segment wording differs from the glossary’s sub-Phase."
+      },
+      {
+        "target": "rule-41-9",
+        "relation": "explicit",
+        "reason": "Pinned cites this case. PDF p. 59 right expressly supersedes §3.1 for bombing. September 1979 print p. 1 left [3.0], sep1979-002, confirms this, especially for reserve status."
+      },
+      {
+        "target": "rule-41-91",
+        "relation": "context",
+        "reason": "PDF pp. 59–60 gives Player A half CPA rounded down for voluntary use, restrictions on entering and leaving Enemy ZOCs and a voluntary combat ban until the switch to B."
+      },
+      {
+        "target": "rule-41-92",
+        "relation": "context",
+        "reason": "PDF p. 60 bars B’s voluntary movement and combat during A’s OpStage, then applies §41.91 during B’s and unpins at its end. September p. 2 center, sep1979-086, points to §41.91 item 4 for voluntary combat."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit denotes attachment and Parent Formation denotes assignment."
+      },
+      {
+        "target": "rule-19-11",
+        "relation": "context",
+        "reason": "Assignment concerns organizational membership."
+      },
+      {
+        "target": "rule-19-12",
+        "relation": "context",
+        "reason": "Attachment requires a shared hex and representation by the parent counter."
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "The two relationships can coexist with the same or different parents."
+      },
+      {
+        "target": "rule-19-14",
+        "relation": "context",
+        "reason": "September print p. 1 right, sep1979-045, clarifies the example as attachment to NZ and assignment to 7th Armrd."
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "context",
+        "reason": "September print p. 1 right, sep1979-046, distinguishes extra attachments subject to chart limits from normal §19.3 assignments."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "The reading copy changes the capitalization of the case heading and inserts paragraph breaks within Air Facility, Assault, Log Sheet, Organization at Arrival Chart, Reaction, SGSU and TOE Strength Point.",
+      "The scan reads “sarching” in Offensive CAP. The normalized clause gives the sense as searching.",
+      "Supplies ends at “Water” without a period. The reading copy runs the separate TOE Strength Point heading into that line.",
+      "The parent terminology varies in the original. The at-press clarification distinguishes the relationships without rewriting the glossary.",
+      "The printed air-pin duration and Reserve 1 wording are retained only as superseded text. §41.9 and September item 002 direct readers away from those effects."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-3-1": {
+    "author": "terminology-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "clarification",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          352,
+          212,
+          406
+        ],
+        "verbatim": "[3.1] (clarification) Parent Unit. The terms Parent Unit and Parent Formation have been used interchangeably. It was intended that they express the following distinction: a Parent Unit has counters attached while a Parent Formation has counters assigned.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "usage",
+        "readings": [
+          "clarification"
+        ],
+        "modality": "commentary",
+        "normalized": "The text has used Parent Unit and Parent Formation interchangeably.",
+        "scope": "At-press clarification of parent terminology",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent-unit",
+        "readings": [
+          "clarification"
+        ],
+        "modality": "definition",
+        "normalized": "Parent Unit denotes the parent to which counters are attached.",
+        "scope": "Attachment",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent-formation",
+        "readings": [
+          "clarification"
+        ],
+        "modality": "definition",
+        "normalized": "Parent Formation denotes the parent to which counters are assigned.",
+        "scope": "Assignment",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-1",
+        "relation": "explicit",
+        "reason": "The [3.1] clarification names Parent Unit and distinguishes the two parent terms."
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "A counter can have both relationships, including with different parents."
+      },
+      {
+        "target": "rule-19-14",
+        "relation": "context",
+        "reason": "September 1979 p. 1 right, sep1979-045, identifies NZ as the attachment parent and 7th Armrd as the assignment parent."
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "context",
+        "reason": "September 1979 p. 1 right, sep1979-046, allows additional attachments within chart limits without raising normal assignment levels."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy labels the heading “[3.1] Addendum”. Print runs “[3.1] (clarification) Parent Unit.” directly into the text."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
