@@ -114,6 +114,9 @@ class AdditionalReadings(unittest.TestCase):
         cls.p100 = cr.load(100)
         cls.p101 = cr.load(101)
         cls.p102 = cr.load(102)
+        cls.p103 = cr.load(103)
+        cls.p104 = cr.load(104)
+        cls.p105 = cr.load(105)
         cls.p106 = cr.load(106)
         cls.lower = cr.load(97, panel="lower")
 
@@ -124,6 +127,9 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p100, (4, 39, 352, 4, 0, 2, 0)),
                                  (self.p101, (3, 67, 118, 7, 34, 12, 0)),
                                  (self.p102, (3, 31, 120, 11, 11, 3, 0)),
+                                 (self.p103, (4, 30, 136, 15, 4, 2, 0)),
+                                 (self.p104, (1, 18, 108, 2, 5, 2, 0)),
+                                 (self.p105, (5, 21, 101, 12, 19, 11, 0)),
                                  (self.p106, (7, 23, 171, 8, 5, 5, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
@@ -142,6 +148,11 @@ class AdditionalReadings(unittest.TestCase):
                                   ("39.5", 101, "full"), ("29.61", 101, "full"),
                                   ("20.3", 102, "full"), ("21.38", 102, "full"),
                                   ("22.15", 102, "full"),
+                                  ("22.44", 103, "full"), ("22.8", 103, "full"),
+                                  ("29.7", 103, "full"), ("27.91", 103, "full"),
+                                  ("24.17", 104, "full"), ("24.18", 105, "full"),
+                                  ("35.23", 105, "full"), ("38.37 A", 105, "full"),
+                                  ("38.37 B", 105, "full"), ("45.6", 105, "full"),
                                   ("40.4", 106, "full"), ("42.27", 106, "full"),
                                   ("49.19", 106, "full"), ("41.39", 106, "full"),
                                   ("45.4", 106, "full"), ("46.4", 106, "full"),
@@ -155,7 +166,7 @@ class AdditionalReadings(unittest.TestCase):
         for args in ({"page": 97, "case": "6.3"}, {"panel": "upper", "case": "12.6"},
                      {"page": 96, "panel": "lower"}, {"case": "6.30"}, {"page": 99, "panel": "lower"},
                      {"page": 100, "case": "19.5"}, {"page": 101, "panel": "upper"},
-                     {"page": 98, "panel": "upper"}, {"page": 97, "case": "16.8"}):
+                     {"case": "38.37"}, {"page": 98, "panel": "upper"}, {"page": 97, "case": "16.8"}):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(**args)
 
@@ -571,6 +582,97 @@ class AdditionalReadings(unittest.TestCase):
                     covered.extend(pairs[pairs.index(ends[0]):pairs.index(ends[-1]) + 1])
             self.assertEqual(covered, pairs)
 
+    def test_repair_groups_and_weather_exceptions(self):
+        tanks = cr.report(*self.p103, "22.44")
+        self.assertEqual(tanks["group_spans"], [[3, 5], [6, 6]])
+        self.assertEqual(tanks["rows"][-1], ["6,7", "-", "J", "J", "J", "J"])
+        self.assertNotIn("group_heading", cr.report(*self.p103, "22.44", 1, 2))
+        self.assertIn("Mobile Tank Recovery Squadron", tanks["notes"][1])
+        repair = cr.report(*self.p103, "22.8")
+        self.assertEqual(repair["group_spans"], [[2, 4], [5, 6]])
+        self.assertIn("Tank Destroyer. 1 = One Light", repair["notes"][0])
+        self.assertEqual(repair["correction"], "sep1979-054")
+        self.assertEqual(repair["rows"][4][1:4], ["0", "0", "0%"])
+        self.assertEqual(repair["rows"][-1], ["8", "na", "na", "na", "10%*", "10%"])
+        self.assertEqual(len(repair["markers"]["*"]), 7)
+        weather = cr.report(*self.p103, "29.7", 1, 4)
+        self.assertEqual((weather["heading"], weather["value"]), ("3", "D,E*"))
+        self.assertEqual(weather["values"][-1], "B,C,D")
+        self.assertIn("(Nile) Delta", weather["notes"][0])
+
+    def test_raid_targets_and_note_only_blocks(self):
+        chart = cr.report(*self.p103, "27.91")
+        self.assertEqual(chart["columns"], [])
+        self.assertEqual(chart["lookup_columns"], ["Target", "Die", "Result"])
+        self.assertEqual(chart["note_markers"]["*"], ["notes/2", "notes/3", "notes/8"])
+        self.assertIn("10 CP’s", chart["notes"][-1])
+        self.assertEqual([i for i, row in enumerate(chart["rows"], 1) if row[1:] == ["", ""]], [8, 9])
+        for i, (first, last) in enumerate(chart["target_rows"]):
+            rows = chart["rows"][first-1:last]
+            self.assertTrue(all(chart["notes"][i].startswith(row[0] + ":") for row in rows))
+            if first in (8, 9):
+                continue
+            covered = []
+            for _, die, result in rows:
+                self.assertTrue(result)
+                if "..." in die:
+                    lo, hi = map(int, die.split("..."))
+                    covered.extend(range(lo, hi + 1))
+                else:
+                    covered.extend(map(int, die.split(",")))
+            self.assertEqual(covered, list(range(1, 7)))
+
+    def test_construction_and_demolition_positions(self):
+        chart = cr.report(*self.p104, "24.17")
+        self.assertEqual(chart["header_markers"], {"*": [4], "†": [6]})
+        self.assertEqual(chart["markers"]["‡"], [[i, 2] for i in (1, 8, 11, 14, 16)])
+        self.assertTrue(chart["notes"][1].startswith("Notes: † ="))
+        self.assertIn("Salt Barsh", chart["rows"][0][5])
+        self.assertIn("Salt Marsh", chart["rows"][1][5])
+        self.assertEqual([c["printed_row"] for c in chart["shared_cells"]], [12, 14])
+        for entry in chart["shared_cells"]:
+            for i in entry["rows"]:
+                for j in entry["columns"]:
+                    self.assertEqual(bool(chart["rows"][i-1][j-1]), i == entry["printed_row"])
+        self.assertEqual(chart["rows"][15][3].splitlines(),
+                         ["a) Tobruk 50 Ammo + 25 Stores", "b) Other 25 Ammo + 10 Stores"])
+        self.assertEqual([r[4] for r in chart["rows"][-2:]], ["3 CP’s", "2 CP’s"])
+        self.assertEqual([c["case"] for c in chart["rule_conflicts"] if c["status"] == "unresolved"],
+                         ["24.72", "24.73", "24.76", "24.83", "24.84", "24.9"])
+        demo = cr.report(*self.p105, "24.18")
+        self.assertEqual([(i, j) for i, row in enumerate(demo["rows"], 1)
+                          for j, cell in enumerate(row, 1) if not cell], [(1, 4), (3, 5), (8, 4)])
+        self.assertEqual(demo["rows"][4][2:4], ["Not allowed", "1"])
+        self.assertEqual([r[3] for r in demo["rows"][-2:]], ["upon entry", "% of CP’s"])
+        self.assertIn("HQ E = Headquarters", demo["notes"][3])
+
+    def test_refit_panels_capacity_and_recovery(self):
+        capacity = cr.report(*self.p105, "35.23")
+        for _, ready, reserve, total in capacity["rows"]:
+            self.assertEqual(int(ready) + int(reserve), int(total))
+        plane, squadron = [cr.report(*self.p105, "38.37 " + part) for part in "AB"]
+        self.assertEqual(plane["printed_case"], squadron["printed_case"])
+        self.assertEqual(plane["columns"], ["", "Commonwealth", "German", "Italian"])
+        self.assertEqual(plane["rows"], [["Dice Roll to Refit", "2...8", "2...7", "2...6"]])
+        self.assertEqual(squadron["columns"], ["Dice Roll:", *"12345", "6,7", "8,9"])
+        self.assertEqual(squadron["rows"][0][1:], "100 80 70 60 50 40 33".split())
+        self.assertEqual(squadron["capture_paths"]["a"]["row"], "rows/2/1-8")
+        self.assertIn("Add two", plane["notes"][0])
+        self.assertIn("Italian Ground Support Unit add 2", squadron["notes"][0])
+        recovery = cr.report(*self.p105, "45.6", 2, 4)
+        self.assertEqual((recovery["heading"], recovery["value"]), ("3...6", "L&K"))
+        for note, literal in zip(recovery["notes"][1:], ("comabt", "permenently", "performedon")):
+            self.assertIn(literal, note)
+
+    def test_refit_rejects_hidden_or_changed_values(self):
+        meta, _ = self.p105
+        folder = cr.ROOT / "data/chart-readings/p105"
+        for row, column, value in ((0, 4, "0"), (0, 1, "2…9"), (1, 7, "34")):
+            raw = {r: json.loads((folder / f"{r}.json").read_bytes())["charts"] for r in "ab"}
+            raw["a"]["38.37"]["rows"][row][column] = value
+            with self.subTest(row=row, column=column), self.assertRaises(ValueError):
+                cr.reconcile(meta, raw, cr.compare(meta["charts"], **raw))
+
     def test_fuel_chart_exact_positions(self):
         fuel = cr.report(*self.p106, "49.19")
         self.assertEqual(fuel["columns"], ["CP’s Expended in Movement", *"1234567"])
@@ -625,7 +727,7 @@ class AdditionalReadings(unittest.TestCase):
                 list(cr.fields(bad, kill))
 
     def test_scan_decisions_and_frozen_captures(self):
-        for meta, result in (self.p100, self.p101, self.p102, self.p106):
+        for meta, result in (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106):
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
                    for r in "ab"}
@@ -654,7 +756,7 @@ class AdditionalReadings(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "source").symlink_to(cr.ROOT / "source", target_is_directory=True)
-            for page in (100, 101, 102, 106):
+            for page in range(100, 107):
                 directory = Path(f"data/chart-readings/p{page}")
                 target = root / directory
                 shutil.copytree(cr.ROOT / directory, target)

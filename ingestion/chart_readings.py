@@ -32,6 +32,12 @@ PACKETS = {
                     "de9332eb34614f494caf155b36115757c7dfef02bfbabc9353ff01f07f5ec247"),
     (102, "full"): (("20.3", "21.38", "22.15"),
                     "c42e53c5658d0ef401f4f884443afd29ddb553f8734f4faf31547260f7078d93"),
+    (103, "full"): (("22.44", "22.8", "29.7", "27.91"),
+                    "a253233d7f9310e6afe69f235e7f5272e80dd659ad3f3c9671c6e62de2a8660b"),
+    (104, "full"): (("24.17",),
+                    "76f73194c1a66ddea568b4bdb10c4839efd0a6fca5e7fa521296d8ec3ee7e3a5"),
+    (105, "full"): (("24.18", "35.23", "38.37 A", "38.37 B", "45.6"),
+                    "0a4d64c91ba4e6e429a9c29dc33ffda03e0964c9f68da56943efb831a62fb078"),
     (106, "full"): (("40.4", "42.27", "49.19", "41.39", "45.4", "46.4", "45.5"),
                     "aa082b9f78c52255bf75bef4bad26f7358b0fe82684feef890ed97e2a7337101"),
 }
@@ -105,13 +111,41 @@ def fields(chart, spec):
             yield f"rows/{i}/{j}", value
 
 
+def split_refit(a):
+    """Align A's two rows with the separate panels, retaining its note and range text."""
+    parts = dict(a)
+    table = parts.pop("38.37", {})
+    require(table.keys() == FIELDS and len(table["groups"]) == len(table["notes"]) == 2
+            and len(table["rows"]) == 2 and table["rows"][0][4:] == [""] * 4
+            and not {"38.37 A", "38.37 B"} & parts.keys(), "refit panel layout")
+    countries, rolls = [group["columns"] for group in table["groups"]]
+    require(len(countries) == 3 and len(rolls) == 7 and table["columns"] == [
+        "", *[f"{country} / {roll}" for country, roll in zip(countries, rolls)], *rolls[3:]],
+        "combined refit headings")
+    for i, (case, columns) in enumerate((("38.37 A", ["", *countries]),
+                                         ("38.37 B", ["Dice Roll:", *rolls]))):
+        parts[case] = dict(table, columns=columns, groups=[table["groups"][i]],
+                           rows=[table["rows"][i][:4] if i == 0 else table["rows"][i]],
+                           notes=[table["notes"][i]],
+                           uncertainties=[] if i else table["uncertainties"])
+    return parts
+
+
 def compare(specs, a, b):
     """Retain both raw values for every differing address, including missing notes."""
+    combined = None
+    if "38.37 A" in specs:
+        require("38.37" in a, "missing combined refit table")
+        combined = a["38.37"]["columns"]
+        a = split_refit(a)
     require(all(isinstance(c, dict) and c.keys() == specs.keys() for c in (a, b)),
             "chart identifiers differ from packet")
     differences = []
     for case, spec in specs.items():
         left, right = (dict(fields(c[case], spec)) for c in (a, b))
+        if combined is not None and "capture_paths" in spec:
+            differences.append({"chart": case, "field": "columns",
+                                "a": combined, "b": b[case]["columns"]})
         for key in left | right:
             if left.get(key) != right.get(key):
                 differences.append({"chart": case, "field": key,
@@ -152,6 +186,32 @@ def check_notes(chart, spec):
 def layout(item, spec, left, right, out):
     """Check a recorded change and return the raw disagreement paths it consumes."""
     field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if item["chart"] in ("24.18", "45.6") and field == "notes":
+        expected = a[:]
+        joined = " ".join(a)
+        if item["chart"] == "45.6":
+            require(len(a) == 4 and "comabt" in a[1], "recovery key")
+            joined = joined.replace("comabt", "combat")
+            expected[2] = a[2].replace("permanently", "permenently")
+            expected[3] = a[3].replace("performed on", "performedon")
+        paths = [f"notes/{i + 1}" for i in range(len(a))]
+        require(a == left[field] and b == right[field] == [joined] and scan == expected
+                and paths == item["paths"], "printed key segmentation")
+        out[field] = expected
+        return paths
+    if (item["chart"], field) == ("45.6", "columns/4"):
+        require(left["columns"][3] == a == "3…6" and right["columns"][3] == b == scan == "3...6",
+                "recovery range")
+        out["columns"][3] = scan
+        return [field]
+    if item["chart"] in ("38.37 A", "38.37 B") and field == "notes/1":
+        prefix = left["groups"][0]["label"] + " "
+        if item["chart"] == "38.37 B":
+            prefix += "Dice Roll: " + ", ".join(left["columns"][1:]) + ". "
+        require(left["notes"] == [a] and right["notes"] == [b] and scan == b
+                and a.replace("#…#", "#...#") == prefix + b, "refit label or modifiers")
+        out["notes"] = [scan]
+        return [field]
     if (item["chart"], field) == ("20.3", "notes"):
         require(left[field] == a and right[field] == b and len(a) == 10 and len(b) == 9
                 and spec["header_connector"] == {"text": "Requires", "between": [1, 2]}
@@ -214,9 +274,18 @@ def layout(item, spec, left, right, out):
     if field == "notes":
         start = len(left[field])
         end = len(right[field])
+        if item["chart"] == "22.8":
+            paths = [f"notes/{i}" for i in range(1, 5)]
+            require(a == paths and b == paths[:3] and scan == "b:notes/1-3"
+                    and (start, end) == (4, 3)
+                    and right[field] == [" ".join(left[field][:2])] + left[field][2:],
+                    "repair key segmentation")
+            out[field] = right[field][:]
+            return paths
         paths = [f"notes/{i}" for i in range(start, end + 1)]
+        prefix = "Notes: " if item["chart"] == "24.17" else ""
         require(a == paths[:1] and b == paths and end > start
-                and left[field] == right[field][:start-1] + [" ".join(right[field][start-1:])]
+                and left[field] == right[field][:start-1] + [prefix + " ".join(right[field][start-1:])]
                 and scan in (f"a:notes/{start}", f"b:notes/{start}-{end}"), "note segmentation")
         out[field] = right[field][:] if scan.startswith("b:") else left[field][:]
         return paths
@@ -235,6 +304,9 @@ def reconcile(meta, charts, differences):
     require(meta.get("canonical_reader", "a") == "a", "unsupported canonical reader")
     if "reading_sha256" in meta:
         require(differences == compare(meta["charts"], **charts), "stale differences")
+    original = charts["a"]
+    if "38.37 A" in meta["charts"]:
+        charts = dict(charts, a=split_refit(original))
     result = deepcopy(charts["a"])
     remaining = {(d["chart"], d["field"]) for d in differences}
     resolved = set()
@@ -252,7 +324,12 @@ def reconcile(meta, charts, differences):
         require((case, field) not in resolved and item["reason"].strip(), "invalid resolution")
         resolved.add((case, field))
         left, right = (charts[r][case] for r in "ab")
-        if case == "15.79":
+        if case in ("38.37 A", "38.37 B") and field == "columns":
+            require(item["a"] == original["38.37"]["columns"]
+                    and left[field] == right[field] == item["b"] == item["scan"],
+                    "refit panel headings")
+            remaining.remove((case, field))
+        elif case == "15.79":
             require((case, field) in remaining and readings[field] == (item["a"], item["b"]),
                     "stale close assault resolution")
             if field == "notes/5":
@@ -334,6 +411,7 @@ def load(page=None, root=ROOT, *, case=None, panel=None):
     assessment = path.read_bytes()
     meta = json.loads(assessment, object_pairs_hook=unique)
     require(type(meta["page"]) is int and meta["page"] == page and page > 0, "wrong page")
+    require(meta.get("source_sha256", DIGEST) == DIGEST, "wrong assessment source")
     require(meta["readers"].keys() == {"a", "b"}, "expected readers a and b")
     require(meta["charts"] and meta["disposition"].strip(), "empty assessment")
     pdf = root / "source/CampaignNorthAfrica.pdf"

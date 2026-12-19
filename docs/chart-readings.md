@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query 30 charts on [PDF pp. 96–102](../source/CampaignNorthAfrica.pdf#page=96) and [p. 106](../source/CampaignNorthAfrica.pdf#page=106). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
+Query 40 lookup IDs under 39 chart titles on [PDF pp. 96–106](../source/CampaignNorthAfrica.pdf#page=96). The two refit panels on p. 105 have separate IDs. Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -14,6 +14,13 @@ Query 30 charts on [PDF pp. 96–102](../source/CampaignNorthAfrica.pdf#page=96)
 .venv/bin/python -m campaign.chart_readings 20.3 20 2
 .venv/bin/python -m campaign.chart_readings 21.38 1 10
 .venv/bin/python -m campaign.chart_readings 22.15 4 3
+.venv/bin/python -m campaign.chart_readings --page 103
+.venv/bin/python -m campaign.chart_readings 27.91 9
+.venv/bin/python -m campaign.chart_readings --page 104
+.venv/bin/python -m campaign.chart_readings 24.17 16 4
+.venv/bin/python -m campaign.chart_readings --page 105
+.venv/bin/python -m campaign.chart_readings '38.37 A' 1 2
+.venv/bin/python -m campaign.chart_readings '38.37 B' 1 8
 .venv/bin/python -m campaign.chart_readings --page 106
 .venv/bin/python -m campaign.chart_readings 49.19 1 5
 .venv/bin/python -m campaign.chart_readings 45.5 1 3
@@ -36,7 +43,7 @@ Query 30 charts on [PDF pp. 96–102](../source/CampaignNorthAfrica.pdf#page=96)
 
 An exact chart ID selects its packet. Optionally supply a one-based body row, then a column. The result retains the whole row, chart context, notes, source crop, reader digests and applicable assessment findings. With no ID, the default and `--page 97` both summarize the upper panels. Use `--panel lower` for the other p. 97 packet. Use `--page 98` for the second full page. Alone, `--panel full` still selects p. 96. Inconsistent selectors fail.
 
-| Scan packet | Charts | Rows | Body positions | Note blocks | Different reader fields |
+| Scan packet | Lookup IDs | Rows | Body positions | Note blocks | Different reader fields |
 |---|---|---:|---:|---:|---:|
 | [96](../data/chart-readings/p096/assessment.json) | 6.3, 15.53, 16.6 | 52 | 112 | 3 | 7 |
 | [97 upper](../data/chart-readings/p097/assessment.json) | 7.2, 9.4 | 13 | 39 | 3 | 0 |
@@ -46,8 +53,11 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [100](../data/chart-readings/p100/assessment.json) | 17.4, 17.6, 52.8, 40.8 | 39 | 352 | 4 | 0 |
 | [101](../data/chart-readings/p101/assessment.json) | 19.5, 39.5, 29.61 | 67 | 118 | 7 | 34 |
 | [102](../data/chart-readings/p102/assessment.json) | 20.3, 21.38, 22.15 | 31 | 120 | 11 | 11 |
+| [103](../data/chart-readings/p103/assessment.json) | 22.44, 22.8, 29.7, 27.91 | 30 | 136 | 15 | 4 |
+| [104](../data/chart-readings/p104/assessment.json) | 24.17 | 18 | 108 | 2 | 5 |
+| [105](../data/chart-readings/p105/assessment.json) | 24.18, 35.23, 38.37 A, 38.37 B, 45.6 | 21 | 101 | 12 | 19 |
 | [106](../data/chart-readings/p106/assessment.json) | 40.4, 42.27, 49.19, 41.39, 45.4, 46.4, 45.5 | 23 | 171 | 8 | 5 |
-| **Total** | **30** | **295** | **1929** | **48** | **65** |
+| **Total** | **40** | **364** | **2274** | **77** | **93** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -124,6 +134,30 @@ The [assessment](../data/chart-readings/p102/assessment.json) checks [reader A](
 - **21.38** prints the percentage result on the right. Both readers moved it to the left. The nine bands each cover all 36 sequential pairs once. The sandstorm threshold uses accumulated Breakdown Points here and movement CP in [§21.37d](../data/rules/land.md#rule-21-37). The distinction remains open. See also the [HQ exemption](../data/rules/land.md#addendum-21-11).
 - **22.15** prints `None` for the first cost and bars unlisted repairs. Both destroyed-tank rows cost `2 Stores and 2 Fuel`. Only the field row carries the star. The scan shows a period after Squadron. Compare the [field exceptions](../data/rules/land.md#rule-22-21) and the use of Temporary in [§22.31](../data/rules/land.md#rule-22-31) where the key says Minor.
 
+## Page 103
+
+The [assessment](../data/chart-readings/p103/assessment.json) compares [reader A](../data/chart-readings/p103/a.json) and [reader B](../data/chart-readings/p103/b.json) with the [scan](../source/CampaignNorthAfrica.pdf#page=103). All 136 body positions agree. Joining A’s first two repair key entries reproduces B’s first paragraph exactly.
+
+- **22.44** gives Field its own column. Axis spans the three nationalities and CW covers All Nationalities. The `6,7` line has a field dash and four `J` results. The key names a Mobile Tank Recovery Squadron. [§22.7](../data/rules/land.md#rule-22-7) names a Mobile Tank Repair Squad.
+- **22.8** distinguishes `0`, `0%`, `na` and seven starred percentages. The final Major result is an unstarred `10%`. [September item 054](../data/external/sep1979-crosswalk.json) replaces the last two die modification instructions with a reference to [§22.34](../data/rules/land.md#rule-22-34). See p. 2, column 1 of the scan and column 2 of the retyping.
+- **29.7** puts the Delta sandstorm exception on `D,E*` at die 3. The note also limits how far north a sandstorm extends.
+- **27.91** has seven targets. The Rommel and guarded dump blocks have notes alone, leaving die and result blank. Each other block covers 1 through 6 once. The general note links the two starred air targets and specifies airfield first. Target, Die and Result appear only as lookup labels.
+
+## Page 104
+
+The [construction assessment](../data/chart-readings/p104/assessment.json) keeps the shared cells where [reader A](../data/chart-readings/p104/a.json) and [reader B](../data/chart-readings/p104/b.json) found them in the [scan](../source/CampaignNorthAfrica.pdf#page=104). In **24.17**, columns 3–6 for the pairs of rows 11–12 and 14–15 appear on rows 12 and 14 respectively. The other positions remain blank. Query `shared_cells` to see the spans. Both Port alternatives occupy row 16, column 4. The final two durations use CPs.
+
+The note markers occur together after one printed `Notes:` label. B separated them and omitted the label. The restriction in row 1 reads `Salt Barsh`, while row 2 reads `Salt Marsh`. The query lists six open conflicts in `rule_conflicts`, including the different costs and times for [repair facilities](../data/rules/land.md#rule-24-83) and [supply dumps](../data/rules/land.md#rule-24-9).
+
+## Page 105
+
+The [assessment](../data/chart-readings/p105/assessment.json) compares [reader A](../data/chart-readings/p105/a.json) and [reader B](../data/chart-readings/p105/b.json) with the [scan](../source/CampaignNorthAfrica.pdf#page=105). The 19 differences include one comparison of the full captured heading array per refit panel. The original addresses appear in `capture_paths` and the resolutions.
+
+- **24.18** retains three blanks, the Road entry with both `Not allowed` and `1`, and the different port costs. The HQ E definition continues across the break in the two-column key.
+- **35.23** gives four totals equal to Ready plus Reserve. [September item 072](../data/external/sep1979-crosswalk.json) confirms the initial Commonwealth 12 and 4. The printed date bands differ from the July 1941 change in [§35.23](../data/rules/air.md#rule-35-23).
+- **38.37 A** and **38.37 B** share a single printed title. Quote the full panel ID in the shell. A’s combined capture has four empty padding cells after the three nationality ranges. Lookup verifies and excludes that padding, then returns separate headings, rows and modifiers for individual planes and squadrons. [§38.37](../data/rules/air.md#rule-38-37) covers sandstorms. [§38.38](../data/rules/air.md#rule-38-38) points to the table.
+- **45.6** distinguishes plane-only results from combined plane and pilot results. The scan reads `comabt`, `permenently` and `performedon`. Compare the pilot timing with [§45.66](../data/rules/air.md#rule-45-66).
+
 ## Page 106
 
 The [assessment](../data/chart-readings/p106/assessment.json) checks [reader A](../data/chart-readings/p106/a.json) at `9bd6a11` and [reader B](../data/chart-readings/p106/b.json) at `4d338a9` against the [original scan](../source/CampaignNorthAfrica.pdf#page=106). Both agree on every body position. All five differences concern the spelling `Manuever` in print.
@@ -138,6 +172,6 @@ The [assessment](../data/chart-readings/p106/assessment.json) checks [reader A](
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
 
-The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, ordered nonoverlapping header spans and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100–102 and 106 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
+The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, ordered nonoverlapping header spans and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100–106 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
 Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.
