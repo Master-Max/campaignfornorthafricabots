@@ -245,7 +245,13 @@
       "The reference to §4.22 alone does not supply a complete counter manifest. The light Tank Battalion comparison in §3.4 does not change the Armored Car symbol grouping."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "accepted",
+      "notes": "Pages 5, 7 and 8 support all twelve categories and the Dummy Tank exception. The revision preserves the printed 4.22 citation, distinguishes the 4.23 examples and keeps Armored Car under Recce-Type.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "80294e92204c625653e2d3d6451b5529bf300e861684c19eec8fccb4b796ae5a"
+    }
   },
   "rule-3-22": {
     "author": "unit-classes-source-reader",
@@ -755,7 +761,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The selection, disclosure and concurrent Truck provisions agree with pp. 20 and 45. Resolve how to announce a qualifying infantry unit or HQ that also meets Gun criteria. Neither the mixed-protection note nor September 12.44 supplies a priority or a second target for that overlap.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "656cd2c492ad008d38e9c1f42318e2bbd2bf548ada14070263c60fed0e604e40"
+    }
   },
   "rule-3-23": {
     "author": "unit-classes-source-reader",
@@ -1290,7 +1302,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Pages 10 and 29–30 distinguish constituent points from attached units. September 19.5 confirms the distinction from assignment. Specify which CPA controls when the augmented HQ represents a slower attachment. Section 19.85 does not address that combination.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "e058585e43e5f87d05202dbe03b8bbe145fc3443a28bc554d0a5b4ea0f4494f0"
+    }
   },
   "rule-3-33": {
     "author": "unit-classes-source-reader",
@@ -1785,7 +1803,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The 9.12 continuation and shell thresholds agree. Resolve whether 19.87 zero stacking extends to combat attachments and how September 3.4 interacts with 15.17 and at-press 14.15. A second combat unit with only parenthesized ratings distinguishes the occupancy tests.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "bc55e0e8e3ac4591b0706419293c2711e4edfbe6bde8eb15db074ea0ca22a116"
+    }
   },
   "rule-3-34": {
     "author": "unit-classes-source-reader",
@@ -1988,7 +2012,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The scan supports ordinary gun losses and survival of the HQ. Determine whether assigned guns alone permit voluntary attack under 3.33 and whether reversion after the last gun overrides 3.31 while a combat attachment remains. At-press 3.1 distinguishes the relationships without deciding either case.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "d3b99ea611bfd1eae261546dbd49efd396bafac020aa120ed5fdece5c33d1a12"
+    }
   },
   "rule-3-35": {
     "author": "unit-classes-source-reader",

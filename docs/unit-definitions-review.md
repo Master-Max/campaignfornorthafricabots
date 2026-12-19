@@ -48,3 +48,19 @@ All 51 readings and 89 clauses were compared, including the two column joins in 
 Commit `2999bd7` preserves the original readings and digest-bound change requests. The seven accepted records are unchanged. The seven revisions retain their 30 original readings and add 67 supporting readings. All seven await fresh independent review.
 
 §3.21 is a draft with the literal manifest reference and separate counter examples. The other six records retain ten open issues. The revisions distinguish class from Barrage selection, attachment from assignment, and HQ augmentation from combat attachments. They separate mixed protection from mixed gun models, apply the September SP fire exception and distinguish nominal transport from the fixed-gun and abstract transport rules. Neither September §3.4 nor the at-press coastal clarification settles the other passage.
+
+## Independent recheck of `fe44ea0` · 2026-12-19
+
+I verified both PDF hashes against the sources above and inspected all 97 readings in the seven revisions, including the 67 supporting readings. They occupy 77 distinct scan regions. Repeated regions have identical wording. I compared the 67 clauses with the scan and September pp. 1–2. Only the seven new review objects changed in the annotations. The previous seven approvals and all ten open issues remain intact.
+
+| Revision | Readings | Decision and remaining question |
+|---|---:|---|
+| §3.21 | 8 | Accept. The §4.22 symbols and §4.23 counter examples now qualify the literal manifest citation. |
+| §3.22 | 17 | Request changes. Barrage eligibility and Truck effects are clear. Which class is announced for an eligible HQ or infantry unit also qualifying as Gun? September §12.44 limits target size only. |
+| §3.32 | 11 | Request changes. When an augmented HQ represents a slower attachment, which CPA governs the combined counter? September §19.5 clarifies attachment limits only. |
+| §3.33 | 15 | Request changes. Does zero stacking under §19.87 extend to combat attachments? Which occupancy test governs when a second combat unit has only parenthesized strengths? |
+| §3.34 | 4 | Request changes. Can an HQ initiate combat with assigned guns alone? Does it revert after losing its last gun while another combat unit remains attached? |
+| §3.4 | 32 | Request changes. Retain the printed §40.4 link pending a ruling on §42.4, the village example pending a location ruling, and the competing rating tests. The revised mixed-gun and SP fire exceptions agree with the sources. |
+| At-press §3.4 | 10 | Request changes. The distinction between 0+ and 0 is clear. Whether the coastal title imposes the Truck and Breakdown provisions on nominal CPA 15 artillery remains open. |
+
+The six change requests concern unresolved interpretations. In-memory validation passed with §3.21 reviewed and the other six revisions disputed. No gate decision follows.

@@ -1292,7 +1292,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Mixed protection and the September 14.47 Back exception are correctly qualified. Resolve the 40.4 Scramble citation versus 42.4, original city or town versus the 9.16 village example, and the September stack test versus rating-specific conditions. September 23.11 reverses the engineer condition only.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "29a4ead8a9741117957a7f59e6bd5460d853158fe3804123c2948dde5324fc06"
+    }
   },
   "rule-3-5": {
     "author": "unit-types-source-reader",
@@ -2188,6 +2194,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-revision-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Page 45 distinguishes nominal 15, sited 0+ and fixed 0. Pages 42 and 44 support the ship-fire and abstract transport qualifications. Decide whether the coastal title alone requires Trucks and motorized Breakdown for nominal guns. September 3.4 concerns ratings only.",
+      "at": "2026-12-19T21:13:32+00:00",
+      "digest": "fdee29129a68c28d2222118deef4df58179a47e6eff5e32ea6f91b2d165f8f52"
+    }
   }
 }
