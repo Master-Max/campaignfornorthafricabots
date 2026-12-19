@@ -1,6 +1,6 @@
 # Evidence by section
 
-1765 indexed items · 211 independently reviewed · 264 open issues in the annotated subset.
+1765 indexed items · 338 independently reviewed · 301 open issues in the annotated subset.
 
 Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states, headings and source anchors. Use `show rule-52-6` for one full record. [Status guide](evidence.md) · [Coverage](../data/evidence/coverage.json)
 
@@ -17,18 +17,18 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [9 · STACKING](../data/rules/land.md#rule-9-0) | [16](../source/CampaignNorthAfrica.pdf#page=16) | 25 | 1 | 9 | 15 |
 | [10 · ZONES OF CONTROL](../data/rules/land.md#rule-10-0) | [17](../source/CampaignNorthAfrica.pdf#page=17) | 25 | 0 | 9 | 16 |
 | [11 · THE COMBAT SYSTEM](../data/rules/land.md#rule-11-0) | [18](../source/CampaignNorthAfrica.pdf#page=18) | 25 | 0 | 9 | 16 |
-| [12 · BARRAGE (Artillery Combat)](../data/rules/land.md#rule-12-0) | [19](../source/CampaignNorthAfrica.pdf#page=19) | 39 | 29 | 10 | 0 |
+| [12 · BARRAGE (Artillery Combat)](../data/rules/land.md#rule-12-0) | [19](../source/CampaignNorthAfrica.pdf#page=19) | 39 | 0 | 10 | 29 |
 | [13 · RETREAT BEFORE ASSAULT](../data/rules/land.md#rule-13-0) | [21](../source/CampaignNorthAfrica.pdf#page=21) | 11 | 0 | 5 | 6 |
 | [14 · ANTI-ARMOR COMBAT](../data/rules/land.md#rule-14-0) | [21](../source/CampaignNorthAfrica.pdf#page=21) | 38 | 0 | 16 | 22 |
-| [15 · CLOSE ASSAULT](../data/rules/land.md#rule-15-0) | [22](../source/CampaignNorthAfrica.pdf#page=22) | 66 | 43 | 23 | 0 |
-| [16 · PATROLS AND RECONNAISSANCE](../data/rules/land.md#rule-16-0) | [26](../source/CampaignNorthAfrica.pdf#page=26) | 35 | 26 | 9 | 0 |
-| [17 · MORALE](../data/rules/land.md#rule-17-0) | [27](../source/CampaignNorthAfrica.pdf#page=27) | 28 | 22 | 6 | 0 |
-| [18 · RESERVE STATUS](../data/rules/land.md#rule-18-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 14 | 10 | 4 | 0 |
-| [19 · ORGANIZATION AND REORGANIZATION](../data/rules/land.md#rule-19-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 59 | 0 | 0 | 0 |
-| [20 · REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS](../data/rules/land.md#rule-20-0) | [31](../source/CampaignNorthAfrica.pdf#page=31) | 54 | 0 | 0 | 0 |
-| [21 · BREAKDOWN](../data/rules/land.md#rule-21-0) | [32](../source/CampaignNorthAfrica.pdf#page=32) | 49 | 0 | 0 | 0 |
+| [15 · CLOSE ASSAULT](../data/rules/land.md#rule-15-0) | [22](../source/CampaignNorthAfrica.pdf#page=22) | 66 | 0 | 24 | 42 |
+| [16 · PATROLS AND RECONNAISSANCE](../data/rules/land.md#rule-16-0) | [26](../source/CampaignNorthAfrica.pdf#page=26) | 35 | 0 | 11 | 24 |
+| [17 · MORALE](../data/rules/land.md#rule-17-0) | [27](../source/CampaignNorthAfrica.pdf#page=27) | 28 | 0 | 6 | 22 |
+| [18 · RESERVE STATUS](../data/rules/land.md#rule-18-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 14 | 0 | 4 | 10 |
+| [19 · ORGANIZATION AND REORGANIZATION](../data/rules/land.md#rule-19-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 59 | 45 | 14 | 0 |
+| [20 · REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS](../data/rules/land.md#rule-20-0) | [31](../source/CampaignNorthAfrica.pdf#page=31) | 54 | 17 | 8 | 0 |
+| [21 · BREAKDOWN](../data/rules/land.md#rule-21-0) | [32](../source/CampaignNorthAfrica.pdf#page=32) | 49 | 19 | 3 | 0 |
 | [22 · REPAIR](../data/rules/land.md#rule-22-0) | [34](../source/CampaignNorthAfrica.pdf#page=34) | 39 | 0 | 0 | 0 |
-| [23 · ENGINEERS](../data/rules/land.md#rule-23-0) | [35](../source/CampaignNorthAfrica.pdf#page=35) | 14 | 0 | 0 | 0 |
+| [23 · ENGINEERS](../data/rules/land.md#rule-23-0) | [35](../source/CampaignNorthAfrica.pdf#page=35) | 14 | 11 | 3 | 0 |
 | [24 · CONSTRUCTION](../data/rules/land.md#rule-24-0) | [36](../source/CampaignNorthAfrica.pdf#page=36) | 68 | 0 | 0 | 0 |
 | [25 · FORTIFICATIONS](../data/rules/land.md#rule-25-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 13 | 0 | 0 | 0 |
 | [26 · MINEFIELDS](../data/rules/land.md#rule-26-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 14 | 0 | 0 | 0 |
