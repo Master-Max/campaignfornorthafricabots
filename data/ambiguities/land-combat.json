@@ -1,0 +1,121 @@
+{
+  "armor/crusader-ii-protection": {
+    "rules": ["4.47", "14.41", "14.43"],
+    "pages": [10, 22, 25, 138],
+    "chart": "data/chart-readings/p138/assessment.json",
+    "issue": {
+      "description": "The p. 25 example identifies Crusader II tanks but gives each 3 Armor Protection Points. The §4.47 chart on p. 138 gives Crusader Mk.II protection 4 in row 6, column 7. The preceding Mk.I has 3.",
+      "scope": "Hold the example's four Damage Points fixed and consider only eligible Crusader II points. Terrain shifts and the choice of exposed units are separate questions.",
+      "impact": "The example removes two TOE points. At protection 4, a single point covers the same damage. The surviving strength for Close Assault differs by one tank point.",
+      "disposition": null
+    }
+  },
+  "armor/german-early-bar": {
+    "rules": ["4.45", "4.49", "21.35", "21.36", "21.38"],
+    "pages": [10, 34, 102, 173],
+    "chart": "data/chart-readings/p173/assessment.json",
+    "september": ["sep1979-018"],
+    "issue": {
+      "description": "The §4.49 BAR footnote gives all German tanks 1R before the beginning of 1/31. The §21.36 example describes all German tanks as zero, and the September replacement row for Pz III E ends in 0. Does the dated footnote still qualify the corrected row?",
+      "scope": "Only a pre-turn-31 breakdown check. The equipment lookup applies the dated exception. This does not establish a tank's availability or modify anti-armor fire.",
+      "impact": "For one otherwise eligible Pz III E point at its first stop after 4 BP in normal weather, roll 63 gives 10% in 4–10 and the singleton survives. Shifting right to 11–20 gives 25% and the point breaks down.",
+      "disposition": null
+    }
+  },
+  "setup/benghazi-hex": {
+    "rules": ["37.42", "60.31", "60.34"],
+    "pages": [72, 73, 78, 155, 188, 189],
+    "issue": {
+      "description": "§60.31 places the Benghazi Garrison at B4827. The garrison sheet on p. 155, the p. 72 Land Distance Chart and the p. 73 location list give A4827. §60.34 identifies the dump by name only.",
+      "scope": "September III 1940 opening. The atlas has two distinct centers, 33 hexes apart on the same row.",
+      "impact": "Following the scenario address places the garrison away from the city in the location list. Following the name and garrison sheet puts it at A4827. Resolve the location before assigning access to the 100 Ammo, 250 Fuel and 100 Stores at Benghazi.",
+      "disposition": null
+    }
+  },
+  "setup/aresca-battalion": {
+    "rules": ["4.45", "60.31"],
+    "pages": [10, 78, 149],
+    "issue": {
+      "description": "The Aresca deployment at C3919 detaches all except XX. The p. 149 OA reading lists XXI(L) under Aresca and XX(L) under Trivioli. The Bardia deployment detaches II(M) and IX(L) from that second regiment.",
+      "scope": "Opening assignments before optional regrouping. Verify the Roman numerals against the OA sheet before extending the roster.",
+      "impact": "A literal XX exception and an intended XXI exception place different nine-TOE CV33 battalions at C3919. Assigning XX there while retaining it under the Bardia parent would count the same battalion twice.",
+      "disposition": null
+    }
+  },
+  "setup/libya-artillery": {
+    "rules": ["4.45", "60.31"],
+    "pages": [10, 78, 159],
+    "september": ["sep1979-111"],
+    "issue": {
+      "description": "The Anywhere in Libya line repeats both 4/1AR and XXI Cp. September identifies the repeated XXI Corps Artillery entry only. The p. 159 OA reading lists one 4/1AR with three 100/17 howitzer points.",
+      "scope": "The opening extract retains one record for each label. Check whether the second 4/1AR is repetition or a displaced designation before allocating additional artillery.",
+      "impact": "Counting both occurrences as independent copies would add three howitzer TOE points and another potential firing unit. No additional counter identity is established.",
+      "disposition": null
+    }
+  },
+  "rule-11-32/operator": {
+    "rules": ["11.34", "11.35", "12.0", "14.0"],
+    "pages": [25, 97],
+    "september": ["sep1979-029"],
+    "chart": "data/chart-readings/p097/lower-assessment.json"
+  },
+  "rule-11-33/threshold-order": {
+    "rules": ["11.34", "12.13", "14.22", "14.6"],
+    "pages": [20, 21, 98]
+  },
+  "rule-12-6/armor-example": {
+    "rules": ["12.44", "13.1"],
+    "pages": [20, 21, 97],
+    "chart": "data/chart-readings/p097/lower-assessment.json",
+    "september": ["sep1979-030"]
+  },
+  "rule-12-6/infantry-example": {
+    "rules": ["12.44", "13.1"],
+    "pages": [20, 21, 97],
+    "chart": "data/chart-readings/p097/lower-assessment.json",
+    "september": ["sep1979-030"]
+  },
+  "rule-13-22/new-control": {
+    "rules": ["8.62", "8.64", "8.65"],
+    "pages": [15]
+  },
+  "rule-13-26/friendly-presence": {
+    "rules": ["10.23", "10.26"],
+    "pages": [18]
+  },
+  "rule-10-11/mixed-stack": {
+    "rules": ["10.15", "50.12"],
+    "pages": [18, 67]
+  },
+  "rule-14-32/defender": {
+    "rules": ["8.37", "14.0", "14.6"],
+    "pages": [25, 45, 70, 98],
+    "chart": "data/chart-readings/p098/assessment.json"
+  },
+  "rule-14-12/assaulting": {
+    "rules": ["11.0", "14.21", "14.44"],
+    "pages": [18, 19, 22, 25]
+  },
+  "rule-14-6/zero-column": {
+    "rules": ["14.35"],
+    "pages": [22],
+    "chart": "data/chart-readings/p098/assessment.json"
+  },
+  "rule-4-1/seams": {
+    "rules": ["37.42"],
+    "pages": [72, 188, 189, 190, 191, 192]
+  },
+  "rule-48-0/convoy-scope": {
+    "rules": ["32.63", "58.1"],
+    "pages": [44, 76]
+  },
+  "rule-48-0/convoy-arrivals": {
+    "rules": ["41.65", "56.25"],
+    "pages": [59, 75],
+    "september": ["sep1979-084", "sep1979-106"]
+  },
+  "rule-48-0/second-player": {
+    "rules": ["5.2", "33.0"],
+    "pages": [12, 50, 51, 66]
+  }
+}

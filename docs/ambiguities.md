@@ -39,6 +39,15 @@ Use `--rule 21.26` for repeat checks, `--rule 21.35` for losses and `--rule 21.3
 * [Close assault, p. 99](../data/chart-readings/p099/assessment.json) leaves defender +2 rolls 34, 35 and 36 uncovered in `rule-15-79/gap`. Defender +4 covers 24–26 and 31–33 twice in `rule-15-79/overlap`. September item 040 changes the latter 10% row to 34–45. The register preserves both readings. The separate `chart-15-79/attacker-endpoint` retains the printed 13-18.
 * [Morale, p. 100](../data/chart-readings/p100/assessment.json) skips roll 56 at level −4 in `rule-17-4/missing-roll`. Neither adjacent result is assigned to it.
 
+## Land combat, opening positions and timing
+
+The [land combat links and open cases](../data/ambiguities/land-combat.json) distinguish printed disagreements from the assumptions in each exercise.
+
+* **Barrage and retreat.** The [engagement cases](../engine/fixtures/land-engagement.md) test both shots at pre-loss strength. See `rule-11-32/operator` and `rule-11-33/threshold-order` for conversion. The [p. 97 chart](../data/chart-readings/p097/lower-assessment.json) and p. 25 example disagree on both pins (`rule-12-6/armor-example`, `rule-12-6/infantry-example`). A pin prevents Retreat Before Assault. For unpinned units check `rule-13-22/new-control` before charging Break Off and `rule-13-26/friendly-presence` before passing through a friendly screen.
+* **Anti-armor.** The [six-tank cases](../engine/fixtures/armor.md) distinguish eligible return targets (`rule-14-12/assaulting`) from optional extra losses (`rule-14-43/overpayment`). For `rule-14-32/defender`, applying the Commonwealth Rough shift to both p. 25 shots reproduces damage 4 and 3 on [p. 98](../data/chart-readings/p098/assessment.json). Shifting only fire at the Commonwealth changes return damage to 5. Hold damage fixed to test `armor/crusader-ii-protection`. The dated BAR issue `armor/german-early-bar` affects a [movement stop](../engine/fixtures/breakdown-cases.md), independently of fire.
+* **Opening positions.** Check `setup/benghazi-hex`, `setup/aresca-battalion` and `setup/libya-artillery` before extending the [opening roster](../engine/fixtures/setup.md). The [atlas](../engine/fixtures/geography.md) treats A4827 and B4827 as distinct. See `rule-4-1/seams` for the separate overlay question. A listed position alone establishes no travel price.
+* **Player windows.** The [Land turn](../engine/fixtures/land-turn.md) exchanges roles after Patrol. The [Logistics sequence](logistics-sequence-review.md) goes from M to the next stage (`rule-48-0/second-player`). For games without detailed Air, separate when a convoy faces attack (`rule-48-0/convoy-scope`) from when its cargo becomes available (`rule-48-0/convoy-arrivals`).
+
 ## Maintain a question
 
 The [query](../ingestion/ambiguities.py) reads the [pilot](../data/evidence/pilot.json) and [annotations](../data/evidence/annotations/) directly. Each existing ID joins its anchor and local issue ID with a slash. Its original issue, reading, page, box and source file travel together. Multiple records can discuss the same problem from different rules. Counts measure records.
