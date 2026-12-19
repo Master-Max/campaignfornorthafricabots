@@ -6,10 +6,11 @@ See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules
 
 ### Active work
 
-1. **Grow one scenario, one transition at a time.** The [Rust prototype](../engine/README.md) connects a preselected tank and route to a single order, CP and fuel balances, and replay. The [single-order fixture](#single-order-movement-review) passed independent recheck at `1fe09ad`. General movement remains unverified. The [§21 calculation](#breakdown-calculation-review) passed separately. [Referee integration at a stop](../engine/README.md#next-transition) is in progress and needs its own review.
-2. **Test the dependencies.** Identify incoming state, downstream consumers and excluded interactions. As mechanics share state, compare split and whole actions, conservation, rejection without side effects, replay and any privacy boundaries.
-3. **Review independently.** A blind agent derives neutral case outcomes from scans and errata in parallel with implementation. After the implementer runs tests and declares scope and limits, fresh agents [critique completeness and validity](review-assignments.md#review-a-rust-mechanic). Use a second specialist for risky cases. Fix, rerun and independently recheck before accepting the scope.
-4. **Prioritize charts and tables.** Capture cells, headers, units and notes. Use the [ambiguity register](ambiguities.md#cases-that-change-movement) for open choices such as `fuel/rounding`, `fuel/segments` and `fuel/partial-supply`. Keep existing rule evidence without a prose JSON quota.
+Use the [engine dependency table](engine-work.md) as the single dispatch list. Run `python3 tools/engine_work.py --ready` for independent work or `--ready join` for integration. This queue retains formal acceptance criteria and the decision history. A row can pass for one fixture while a broader gate remains open.
+
+Use [extracted documents](index.md#choose-evidence-first) for all agents, including blind expected-result designers and independent reviewers. Consult a raw scan only to investigate specific missing data, a suspected transcription error or an unresolved interpretation, or to capture a primary chart, map or asset or explicitly verify its fidelity. Cite the trigger and inspect only the relevant region.
+
+Assign a blind case designer in parallel with implementation. Verify the claim, arrange [fresh independent review](review-assignments.md#review-a-rust-mechanic), fix and recheck findings. After bounded acceptance, exercise a basic policy through an authorized seat. Check automatic effects through a downstream policy. Recheck joined state, conservation, atomic rejection, privacy and replay. Keep chart extraction moving alongside the engine and track disputed interpretations in the [ambiguity register](ambiguities.md).
 
 ### Where review stands
 
@@ -32,7 +33,7 @@ The orchestrator owns dependencies and acceptance. Assign each implementation ba
 - A check marks completion at the scope of that line only. Extraction, independent review and gate acceptance are separate decisions. Evidence attached to an extraction never certifies its correctness.
 - Append a dated entry to the decision record below on each gate change. Include the input commit, produced artifacts, tests, reviewer findings, remaining issues and affected task IDs. A later source or interpretation change reopens dependent checks.
 - For each dispute retain competing readings, page and region, applicable errata, proposed interpretation, effect on play and reviewer disposition. Escalate choices that need a ruling and keep unrelated work moving. Keep unknown values explicit. No inference of zero, passability or permission from missing evidence.
-- Individual verification requires a different reader to check the scan, not a second pass over the generated text. Preserve discrepancies even after resolution. Never let the agent that extracted a batch certify it.
+- A different reader derives expected behavior independently from the extracted evidence. Withhold the implementation and expected answers during blind case design. Preserve discrepancies even after resolution. Never let the agent that extracted a batch certify it.
 
 ## G0 · Reproducible source archive
 
@@ -58,14 +59,14 @@ The dependencies below govern **final task sign-off**. Review source packets in 
 Track four decisions within each G1 task using the [assignment guide](review-assignments.md) and [critic’s checks](critic.md).
 
 1. **Capture.** Account for the print by page and region, including seams, figures, examples and continuations. Reuse verified readings with their exact scope and source revision. Use rectangles to locate gaps. There is no need to transcribe every rectangle twice.
-2. **Independent source review.** A fresh reader checks the scan for omissions and errors in every gameplay-affecting rule and datum. Preserve blind readings of uncertain material and independently double-enter every gameplay chart cell with its headers, units and notes.
+2. **Independent source review.** A fresh reader checks the extracted rules, corrections and gameplay data for omissions and errors. Preserve independent readings of uncertain material. Apply the [scan exceptions](index.md#choose-evidence-first) when a precise source question remains.
 3. **Disputed interpretations.** Separate uncertainty about the print from conflicts about meaning, timing or precedence. Keep alternatives and effects on play open until adjudicated.
 4. **Explicit acceptance.** The orchestrator records exactly which source readings or interpretations passed. Leave the task open until all its requirements and dependencies pass. A decision about one mechanic covers only its tested scope.
 
 - [x] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
 - [x] S02 initial extraction · Combine the ten reading copies for pp. 1–90 and supply full text and summaries for all indexed anchors.
 - [ ] S02 reconciliation · Reconcile the two contents lists, 65 major sections, every subcase, worked example, note, diagram, addendum and printing discrepancy. Identify omitted or duplicate clauses by page and column. Dependencies S01, A03.
-- [ ] S03 Catalog charts by rule, row, column and units. Independently double-enter each gameplay cell, including ditto marks, dashes, fractions, footnotes, modifiers, limits, overflow and rounding. Reconcile duplicates across booklets. Dependencies S01, A07.
+- [ ] S03 Catalog charts by rule, row, column and units. Use existing independent readings. For primary capture of missing charts, compare independent entries for gameplay cells including ditto marks, dashes, fractions, footnotes, modifiers, limits, overflow and rounding. Reconcile duplicates across booklets. Dependencies S01, A07.
 - [ ] S04 Verify all map addresses against printed hexes, including sea, boundaries, sheet joins, off-map areas and Malta. Resolve p7 against p72 and the actual panels. Dependencies S01, A04.
 - [ ] S05 Verify every terrain fill, place, facility, garrison, victory location, boundary and initial construction state. Record both ends of roads, tracks, rail, water, slopes, ridges and directional escarpments. Check topology reciprocally and keep scenario overlays separate. Dependencies S04, S03.
 - [ ] S06 Reconcile pieces with the replacement guides, corrections, organization and arrival charts, parent formations, strength points, equipment, ratings, nationality, side, dates, reverse faces and markers. Record non-unique labels and non-counter units explicitly. Dependencies S01, A05, A07.
@@ -85,7 +86,7 @@ Track four decisions within each G1 task using the [assignment guide](review-ass
 
 ## G2 · Rust authority and replay contracts
 
-Extend [one headless segment](../engine/engine.md#first-movement-segment) in small tested steps. The K dependencies describe completion of the general contracts. G1 review proceeds alongside this work. Follow [the engine plan](../engine/architecture.md) and keep implementation separate from independent conformance review.
+Develop the [headless contracts](engine-work.md#authority-map-and-campaign-inputs) in small tested steps. The K dependencies describe completion of the general contracts. G1 review proceeds alongside this work. Follow [the engine plan](../engine/architecture.md) and keep implementation separate from independent conformance review.
 
 - [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings. Build and test the Rust engine with no presentation dependencies or artwork present.
 - [ ] K02 Load versioned data for the supported scope and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
@@ -120,6 +121,8 @@ Develop individual mechanics now. These dependencies govern integration and rele
 - [ ] **Accept G4** after G1–G3 and independent whole-game conformance review. Resolve all divergence, authority, privacy and reliability failures before competitive bot work.
 
 ## G5 · Ten-seat bot campaign
+
+Earlier practice policies exercise individually accepted behavior. G5 covers formal external campaign runs and competition after G4 acceptance.
 
 - [ ] B01 Provide external protocol examples, command budgets and per-seat persistence. Depends on G4.
 - [ ] B02 Assign commander-in-chief, logistics, rear area, air and front-line seats on each side under §2.3. Verify handoffs, communication and private logs. Depends on B01.
@@ -168,3 +171,23 @@ Develop individual mechanics now. These dependencies govern integration and rele
 ### Breakdown calculation review
 
 2026-12-19 · The lead accepted the [isolated §21 calculation](../engine/README.md#breakdown-at-a-stop) at `ec9d370` for one eligible homogeneous truck or tank unit with a known rating, normal or hot weather and ordered dice. An independent harness checked all 32 outcomes from the [hand cases](../engine/fixtures/breakdown-cases.md) at `8b16ba9`. The lead reran all 30 Rust tests, including the [breakdown tests](../engine/tests/breakdown.rs). The [provisional choices and unresolved branches](ambiguities.md#breakdown-at-a-stop) remain open. This decision excludes referee integration, mixed units, storms and recovery. No gate changed.
+
+### Single-stop review
+
+2026-12-19 · The lead accepted [one trusted movement stop](../engine/tests/movement_stop.rs) at `646f21c` after independent checks of 252 combinations and 17,640 mutated rolls. Compare the [blind cases](../engine/fixtures/movement-stop.md). This covers the bounded referee calculation. Marker placement and logging under §§21.41–44, usable versus unspent CP, full audit history and downstream policy behavior remain separate work. No gate changed.
+
+### Movement practice bot
+
+2026-12-19 · The user authorized parallel work on independent subsystems and basic practice bots after bounded verification and review. The lead accepted the [single-move practice policy](../bots/README.md) at `1e7df8c` after 19,747 independent comparisons of orders and abstentions, plus replay. The [policy tests](../bots/tests/movement.rs) exercise the seat interface on the verified one-dimensional route. This excludes breakdown, wider routing and competitive play. G1–G5 retain their original sign-off requirements.
+
+### Land clock, initiative and weather
+
+2026-12-19 · The lead accepted the [Land clock](../engine/src/clock.rs) at `855250a` and [initiative](../engine/src/initiative.rs) at `2aebb00` after 24 complete turn traces and 7,920 roll pairs within the full-campaign, Rommel-absent scope. The [schedule smoke tests](../engine/tests/turn_order.rs) at `0bee5fd` exercise the handoff to three stages. Host work slots still need the underlying mechanics. The [weather calculation](../engine/src/weather.rs) at `866182d` passed 3,344 outcomes for 44 undisputed weeks only. Week III of March, June, September and December remains open. September III includes the full campaign’s first turn. No gate changed.
+
+### Clear crossings and tank profiles
+
+2026-12-19 · The lead accepted [Commonwealth profiles](../engine/tests/vehicle_profiles.rs) at `79a7b95` and the [sheet B patch](../engine/tests/route_patch.rs) at `9c8c7f6` for the first Clear stop. Independent checks covered 24 profile cases, all 441 cell pairs and 88 directed crossings. This leaves other terrain, subsequent stops and the combined policy test outside the pass. No gate changed.
+
+### Default evidence for assignments
+
+2026-12-19 · The user directed all agents to use extracted documents by default. The [current exception policy](index.md#choose-evidence-first) supersedes routine scan rereading in older instructions and decision records. Blind design remains independent of the proposed solution. No gate changed.
