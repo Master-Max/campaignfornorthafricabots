@@ -10,6 +10,7 @@ pub mod breakdown;
 pub mod calendar;
 pub mod clock;
 pub mod contact;
+pub mod diagnostics;
 pub mod fuel;
 pub mod initiative;
 pub mod morale;
