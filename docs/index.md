@@ -8,15 +8,16 @@ Open [Markdown](../data/rulebook/rulebook.md), search [TXT](../data/rulebook/rul
 
 For S02 reconciliation, compare the [page notes](../data/rule-corrections/notes/), [continuation checks](../data/rule-corrections/joins/), [supplements](../data/rule-corrections/supplements/) and [brief reviews](../data/rule-briefs/reviews/) with the scan. Check [formal evidence status](evidence-index.md) separately and use [review impact](review-impact.md) to trace changed citations.
 
-For new review batches, follow the [assignment guide](review-assignments.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
+For new review batches, follow the [assignment guide](review-assignments.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. The S08 extractions for [§5 Land](../data/evidence/annotations/land-sequence.json), [§33 Land/Air](../data/evidence/annotations/air-sequence.json) and [§48 Logistics](../data/evidence/annotations/logistics-sequence.json) await independent review. Compare convoy and replacement timing, Reaction references and the second player’s actions across schedules.
 
 ## Choose a review packet
 
 | Task | Read first | Compare after independent capture |
 |---|---|---|
-| S02 rule coverage | [Scan regions and blind crops](scan-inventory.md) | [Text spans](rule-inventory.md), [first scan packet](rule-review-01.md), [§§1–2 and 7](initiative-sources.md), [§8 continual movement](continual-movement-review.md) and [terrain costs](terrain-movement-review.md) |
-| S03 charts | [Chart directory](charts.md) | [Terrain cells on p. 70](terrain-review.md), [movement clauses](terrain-movement-review.md) and [upper panels on p. 97](chart-readings.md) |
-| S06 pieces or S07 forms | [Pieces](../visualization/counters.md) or [forms](../visualization/logs.md) | [September formation tables](september-formations.md), [source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
+| S02 rule coverage | [Scan regions and blind crops](scan-inventory.md) | [Text spans](rule-inventory.md), [first scan packet](rule-review-01.md), [§§1–2 and 7](initiative-sources.md), [§8 foundations](foundations-review.md), [continual movement](continual-movement-review.md), [terrain costs](terrain-movement-review.md), [Reaction and Breaking Off](reaction-review.md), [rail and off-map movement](rail-offmap-review.md) and [motorization](motorized-review.md) |
+| S03 charts | [Chart directory](charts.md) | [Movement chart review](movement-charts-review.md), [terrain cells on p. 70](terrain-review.md), [movement clauses](terrain-movement-review.md) and [seven charts on pp. 96–97](chart-readings.md) |
+| S06 pieces | [Pieces](../visualization/counters.md) | [September formation tables](september-formations.md), [source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
+| S07 forms | [Field counts and panels](../visualization/logs.md#field-layout) | [Six reports and open questions](../visualization/logs.md#s07-review-scope) and [§4.5](../data/rulebook/rulebook.md#rule-4-5) |
 | S04–S05 map | [Blind packet protocol](../visualization/map-benchmark.md) | [p02 recheck](map-recheck.md), [external differences](living-map.md) and [coverage](../visualization/map-review.md) |
 | Later corrections | [Registry](../ingestion/external-sources.md) | [September scan comparison](september-scan.md), [locators](../ingestion/source-followup.md), [retyping index](../ingestion/september-1979.md) and each local target |
 
@@ -53,4 +54,4 @@ For a `hex` result, `features` contains place-level flags. The separate `feature
 
 Read [map extraction methods](../ingestion/map-methods.md) for the layer-by-layer approach. Use [map review](../visualization/map-review.md) for the [offline comparisons](../visualization/map-review.html), [reconstructed grid](../assets/map/reconstructed.svg), source crops and excluded observations. See [rebuild order](../ingestion/README.md#rebuild-the-archive) before regenerating these checks.
 
-For a crop or print-quality question use the [counter atlas](../visualization/counters.md), [map sheets](../game/map.md), [paper forms](../visualization/logs.md) or [font provenance](../visualization/fonts.md). Inspect [counter comparisons](../visualization/review.html) and [log comparisons](../visualization/review-logs.html) offline. The [PDF manifest](../data/chunks.json) maps all ranges. Open only the returned source pages or matching [raw OCR](../data/ocr/) files. Keep image coordinates and rendering choices out of headless records.
+For a crop or print-quality question use the [counter atlas](../visualization/counters.md), [map sheets](../game/map.md), [paper forms](../visualization/logs.md) or [font provenance](../visualization/fonts.md). Inspect [counter comparisons](../visualization/review.html) and [vehicle repair comparison](../visualization/review-logs.html) offline. The [PDF manifest](../data/chunks.json) maps all ranges. Open only the returned source pages or matching [raw OCR](../data/ocr/) files. Keep image coordinates and rendering choices out of headless records.
