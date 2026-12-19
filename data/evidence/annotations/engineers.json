@@ -1,0 +1,1432 @@
+{
+  "rule-23-0": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "purpose",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          398,
+          525,
+          575,
+          580
+        ],
+        "verbatim": "[23.0] ENGINEERS GENERAL RULE: In CNA Engineer units are used to aid in construction of a variety of items, as well as helping to repair facilities that have been destroyed. They are also useful in laying and removing minefields.",
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          398,
+          580,
+          575,
+          637
+        ],
+        "verbatim": "Realistically, engineers had a great deal more usage than we have given them in this simulation. However, we have abstracted a goodly number of those uses, as the “thesis” of the simulation does not lie in the direction of Engineer capability.",
+        "confidence": "high"
+      },
+      {
+        "id": "types",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          398,
+          637,
+          575,
+          679
+        ],
+        "verbatim": "There are three types of Engineer units: Engineer Battalions, Engineer companies, and Headquarters Units with Engineer capability. CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "work",
+        "readings": [
+          "purpose"
+        ],
+        "modality": "definition",
+        "normalized": "Engineers assist construction and repair destroyed facilities. They also lay and remove minefields.",
+        "scope": "Engineer functions",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "abstraction",
+        "readings": [
+          "limits"
+        ],
+        "modality": "commentary",
+        "normalized": "The simulation abstracts many historical engineer functions.",
+        "scope": "Design scope",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "types",
+        "readings": [
+          "types"
+        ],
+        "modality": "definition",
+        "normalized": "The three types are Engineer Battalions, Engineer companies and Headquarters Units with Engineer capability.",
+        "scope": "Engineer classification",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Scorpion battalions have conditional anti-minefield capability only."
+      },
+      {
+        "target": "rule-24-0",
+        "relation": "context",
+        "reason": "Construction procedures."
+      },
+      {
+        "target": "rule-24-31",
+        "relation": "context",
+        "reason": "Minefield construction expressly names Commonwealth HQ Engineers."
+      },
+      {
+        "target": "rule-26-13",
+        "relation": "context",
+        "reason": "Real minefield clearance."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-1": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          398,
+          683,
+          575,
+          695
+        ],
+        "verbatim": "[23.1] ENGINEER UNITS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Groups the cases on Engineer unit status, replacement and specialized units.",
+        "scope": "Engineer Units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Scorpion battalions have conditional anti-minefield capability only."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [
+      "The transcript uses title case for the printed uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-11": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          398,
+          696,
+          575,
+          762
+        ],
+        "verbatim": "[23.11] Engineer counters have no real combat value, nor do they exert Zones of Control. They are not combat units in any way, shape, or form. Engineer units may never enter Enemy-controlled hexes voluntarily, and they may use their parenthesized strength only if they are stacked with a Friendly combat unit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "status",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Engineer counters have no real combat value and are noncombat units.",
+        "scope": "Combat classification",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exert no Zones of Control."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "The original rule bars voluntary entry into Enemy-controlled hexes.",
+        "scope": "Voluntary movement",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "Destination is Enemy-controlled."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September 1979 §23.11 permits entry whenever the hex is Friendly-occupied."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "strength",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "The original text permits parenthesized strength only with a Friendly combat unit.",
+        "scope": "Parenthesized strength",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "When determining usable strength",
+        "preconditions": [
+          "Stacked with a Friendly combat unit in the original printing."
+        ],
+        "legal_choices": [
+          "Use the parenthesized strength if otherwise eligible."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September 1979 §23.11 reverses the stacking condition."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "September sep1979-004, scan p. 1 left, requires attack while alone or with only other units having solely parenthesized strengths."
+      },
+      {
+        "target": "rule-23-14",
+        "relation": "context",
+        "reason": "An E-marked HQ retains ordinary HQ treatment otherwise."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "stacking",
+        "reading": "text",
+        "description": "September 1979 scan p. 2 left, sep1979-055, reads “Engineers may use parenthesized strengths only if they are not stacked with a Friendly combat unit.” The original requires the opposite.",
+        "alternatives": [
+          "Original §23.11 requires a Friendly combat unit in the stack.",
+          "September requires its absence. Check the separate attacked-alone or exclusively parenthesized stack restriction in sep1979-004."
+        ],
+        "impact": "Determines which defending stacks can count Engineer strength.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      },
+      {
+        "id": "entry",
+        "reading": "text",
+        "description": "September 1979 scan p. 2 left, sep1979-055, adds “Also, Engineers may always enter Friendly-occupied, Enemy-controlled hexes.”",
+        "alternatives": [
+          "Apply the original unconditional voluntary-entry ban.",
+          "Allow voluntary entry into Friendly-occupied Enemy-controlled hexes under the correction."
+        ],
+        "impact": "Changes legal destinations when Friendly troops occupy an Enemy-controlled hex.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-23-12": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          30,
+          208,
+          58
+        ],
+        "verbatim": "[23.12] Engineer units may be replaced even if eliminated. Engineer units are rebuilt according to the schedule in Case 20.3.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "replace",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "An Engineer unit remains eligible for replacement even after elimination.",
+        "scope": "Engineer losses",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When replacing losses",
+        "preconditions": null,
+        "legal_choices": [
+          "Replace the unit",
+          "Leave it unreplaced"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rebuild",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the §20.3 schedule to rebuild Engineer units.",
+        "scope": "Engineer rebuilding",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When rebuilding an Engineer unit",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-3",
+        "relation": "explicit",
+        "reason": "Replacement Point Conversion Chart."
+      },
+      {
+        "target": "rule-19-64",
+        "relation": "context",
+        "reason": "Infantry Replacement Points can rebuild Engineers."
+      },
+      {
+        "target": "rule-19-63",
+        "relation": "context",
+        "reason": "Eliminated HQs have a separate survival test."
+      },
+      {
+        "target": "rule-20-4",
+        "relation": "context",
+        "reason": "Replacement Point procedures."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-13": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          60,
+          208,
+          107
+        ],
+        "verbatim": "[23.13] The Commonwealth has two units of the New Zealand RR Construction Battalion. These are used solely for the construction and repair of Railroads. The 1S.A. Road Construction unit is used solely for Road work.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rail",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Restrict both Commonwealth New Zealand RR Construction Battalion units to railroad construction and repair.",
+        "scope": "Two New Zealand RR Construction units",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When assigning work",
+        "preconditions": null,
+        "legal_choices": [
+          "Construct railroads",
+          "Repair railroads"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "No other use."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "road",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Restrict the 1S.A. Road Construction unit to road work.",
+        "scope": "1S.A. Road Construction unit",
+        "actor": [
+          "Controlling Player"
+        ],
+        "timing": "When assigning work",
+        "preconditions": null,
+        "legal_choices": [
+          "Road work only"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-61",
+        "relation": "context",
+        "reason": "Identifies the two companies as the 10th and 13th and reserves new rail construction to them."
+      },
+      {
+        "target": "rule-24-53",
+        "relation": "context",
+        "reason": "Road construction and rebuilding rates."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-14": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          109,
+          208,
+          146
+        ],
+        "verbatim": "[23.14] Headquarters units with a letter E next to their Stacking Points have Engineering capability (see Section 24.0) but otherwise they are treated like any other HQ unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "counter",
+        "page": 46,
+        "column": 3,
+        "box_pt": [
+          405,
+          160,
+          581,
+          190
+        ],
+        "verbatim": "B. The 9th Australian Division’s headquarters counter should not show an Engineering Capability (E) indicator.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "indicator",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "An E beside the Stacking Points identifies a headquarters with Engineering capability.",
+        "scope": "Headquarters counters",
+        "actor": [
+          "HQ unit"
+        ],
+        "timing": "When identifying capabilities",
+        "preconditions": [
+          "E printed next to Stacking Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retain normal HQ treatment in other respects."
+        ],
+        "visibility": "The letter is on the counter.",
+        "exceptions": [
+          "Apply the p. 46 Counter Section Nr. 8 B correction to the 9th Australian Division HQ."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "australian-hq",
+        "readings": [
+          "counter"
+        ],
+        "modality": "requirement",
+        "normalized": "Disregard the Engineering Capability indicator on the 9th Australian Division headquarters.",
+        "scope": "Counter Section Nr. 8 B",
+        "actor": [
+          "9th Australian Division HQ"
+        ],
+        "timing": "When reading the counter",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The erroneous E confers no Engineering capability."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-0",
+        "relation": "explicit",
+        "reason": "Construction using Engineering capability."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "addendum-23-15": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          405,
+          252,
+          583,
+          362
+        ],
+        "verbatim": "[23.15] (addition) The Commonwealth Player receives, via the Reinforcement Track, two tank battalions completely refitted (re-equipped) with Scorpion tanks (historically the 42nd and 44th Royal Tank Regiments). These two battalions are engineer units but possess only anti-minefield capabilities. Each battalion is considered to possess engineer unit status while it contains at least six Scorpion TOE Strength Points. Note that the points may not be transferred to other units for any reason, including the elimination of the “tank” battalion.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "arrival",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Receive two tank battalions completely re-equipped with Scorpion tanks via the Reinforcement Track.",
+        "scope": "Historical 42nd and 44th Royal Tank Regiments",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "As scheduled on the Reinforcement Track",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Two refitted battalions arrive."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "status",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Check the Scorpion threshold for each battalion separately.",
+        "scope": "Scorpion engineer status",
+        "actor": [
+          "Each refitted tank battalion"
+        ],
+        "timing": "While the battalion contains the required strength",
+        "preconditions": [
+          "At least 6 Scorpion TOE Strength Points in that battalion."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Engineer status for anti-minefield capabilities only."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "No other Engineer functions.",
+          "Below 6 points the battalion no longer qualifies."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "transfer",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never transfer the Scorpion points to another unit.",
+        "scope": "Scorpion TOE Strength Points",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "At all times, including elimination of the battalion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-1",
+        "relation": "context",
+        "reason": "Reinforcement scheduling."
+      },
+      {
+        "target": "rule-63-32",
+        "relation": "context",
+        "reason": "Scenario listing identifies 42 RTR and 44 RTR with Scorpions."
+      },
+      {
+        "target": "rule-23-21",
+        "relation": "context",
+        "reason": "Minefield entry assistance."
+      },
+      {
+        "target": "rule-23-22",
+        "relation": "context",
+        "reason": "Minefield removal."
+      },
+      {
+        "target": "rule-26-25",
+        "relation": "context",
+        "reason": "Vehicle mine losses depend on engineer accompaniment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript inserts the editorial heading label “Addendum” before the printed “(addition)”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-2": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          149,
+          208,
+          161
+        ],
+        "verbatim": "[23.2] USES OF ENGINEERS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Groups cases describing Engineer functions and limits.",
+        "scope": "Uses of Engineers",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript uses title case for the printed uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-21": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          162,
+          208,
+          217
+        ],
+        "verbatim": "[23.21] The cost for a unit that is stacked with any Engineer unit (or HQ unit with Engineering capability) to enter an Enemy Minefield is reduced to six CP’s for Motorized units and three CP’s for non-motorized units (see Terrain Effects Chart, Case 8.37).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "motorized",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "The printed reduced Enemy Minefield entry cost is 6 CP for a motorized unit.",
+        "scope": "Motorized minefield entry",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "On entering an Enemy Minefield",
+        "preconditions": [
+          "Stacked with any Engineer unit or HQ with Engineering capability."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "6",
+            "unit": "CP",
+            "per": "motorized unit entering an Enemy Minefield"
+          }
+        ],
+        "effects": [
+          "Use the reduced entry rate."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "non-motorized",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "The printed reduced Enemy Minefield entry cost is 3 CP for a non-motorized unit.",
+        "scope": "Non-motorized minefield entry",
+        "actor": [
+          "Non-motorized unit"
+        ],
+        "timing": "On entering an Enemy Minefield",
+        "preconditions": [
+          "Stacked with any Engineer unit or HQ with Engineering capability."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "non-motorized unit entering an Enemy Minefield"
+          }
+        ],
+        "effects": [
+          "Use the reduced entry rate."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Scorpion battalions have conditional anti-minefield capability only."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart, minefield rows and note 13."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart case."
+      },
+      {
+        "target": "rule-26-22",
+        "relation": "context",
+        "reason": "Add minefield costs to terrain."
+      },
+      {
+        "target": "rule-26-24",
+        "relation": "context",
+        "reason": "Different surcharge and stack qualifications."
+      },
+      {
+        "target": "rule-26-25",
+        "relation": "context",
+        "reason": "Separate vehicle loss test."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "entry-cost",
+        "reading": "text",
+        "description": "Chart 8.37 note 13 refers to §26.2. Section 26.24 gives a different rate and narrower support wording.",
+        "alternatives": [
+          "§23.21 gives 6 CP motorized or 3 CP non-motorized with any Engineer unit or engineering HQ.",
+          "§26.24 gives 4 additional CP for Engineer units and combat units stacked with an Engineer battalion or Commonwealth HQ with Engineering capacity."
+        ],
+        "impact": "Affects eligibility, including companies and HQ nationality, and the CP charged in addition to terrain.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-23-15"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-23-22": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          219,
+          208,
+          265
+        ],
+        "verbatim": "[23.22] If an Engineer unit or a HQ with Engineer capability remains in an Enemy Minefield hex for an entire Operations Stage without expending any CP’s, that Minefield is removed at the end of the Operations Stage.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "clear",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Remove the Enemy Minefield at stage end after the qualifying unit remains there without spending any CP.",
+        "scope": "Enemy Minefield clearance",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": "End of the Operations Stage",
+        "preconditions": [
+          "Remain in the Enemy Minefield hex for the entire Operations Stage.",
+          "Expend no CP for any purpose during that stage."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the Minefield."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Scorpion battalions have conditional anti-minefield capability only."
+      },
+      {
+        "target": "rule-24-38",
+        "relation": "incoming",
+        "reason": "Cites §23.22 for real minefields of either side."
+      },
+      {
+        "target": "rule-26-13",
+        "relation": "context",
+        "reason": "Start and end in the hex with no movement CP spent."
+      },
+      {
+        "target": "rule-26-14",
+        "relation": "context",
+        "reason": "Dummy removal at Movement Segment end."
+      },
+      {
+        "target": "rule-26-23",
+        "relation": "context",
+        "reason": "Dummy revelation on entry and removal at Movement Phase end."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "clearance",
+        "reading": "text",
+        "description": "The three clearance texts differ on ownership and CP use.",
+        "alternatives": [
+          "§23.22 requires no CP expenditure in an Enemy Minefield.",
+          "§24.38 covers either side’s real field after a full stage without expressly conditioning expenditure.",
+          "§26.13 covers either side’s real field and bars CP expenditure on movement specifically."
+        ],
+        "impact": "Determines whether nonmovement spending prevents removal and which fields qualify.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-23-15"
+        ]
+      },
+      {
+        "id": "dummy",
+        "reading": "text",
+        "description": "§23.22 does not specify real or dummy. Separate dummy removal timings differ.",
+        "alternatives": [
+          "Read the unqualified field literally.",
+          "Limit stage clearance to real fields and remove dummies upon revelation under §24.38.",
+          "Remove entered dummies at Movement Segment end under §26.14 or Movement Phase end under §26.23."
+        ],
+        "impact": "Determines when later entrants stop paying minefield costs.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-23-15"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-23-23": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          267,
+          208,
+          322
+        ],
+        "verbatim": "[23.23] Engineer units and HQ’s with Engineer capability may help to build fortifications, rebuild fortifications and bombed roads, build, rebuild and dismantle Temporary Repair Facilities, and build and rebuild Railroads and Air Facilities (see Section 24.0).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "fortifications",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Assist with the listed work on fortifications.",
+        "scope": "Fortifications",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": "Construction Segment under §24.0",
+        "preconditions": [
+          "Meet the applicable §24 project requirements."
+        ],
+        "legal_choices": [
+          "Build",
+          "Rebuild"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Subject to unit and project restrictions in §§23.13 and 24.",
+          "Scorpion engineer status covers anti-minefield work only."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "roads",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Assist with the listed work on bombed roads.",
+        "scope": "Bombed roads",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": "Construction Segment under §24.0",
+        "preconditions": [
+          "Meet the applicable §24 project requirements."
+        ],
+        "legal_choices": [
+          "Rebuild"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Subject to unit and project restrictions in §§23.13 and 24.",
+          "Scorpion engineer status covers anti-minefield work only."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "repair",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Assist with the listed work on temporary repair facilities.",
+        "scope": "Temporary Repair Facilities",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": "Construction Segment under §24.0",
+        "preconditions": [
+          "Meet the applicable §24 project requirements."
+        ],
+        "legal_choices": [
+          "Build",
+          "Rebuild",
+          "Dismantle"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Subject to unit and project restrictions in §§23.13 and 24.",
+          "Scorpion engineer status covers anti-minefield work only."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rail",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Assist with the listed work on railroads.",
+        "scope": "Railroads",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": "Construction Segment under §24.0",
+        "preconditions": [
+          "Meet the applicable §24 project requirements."
+        ],
+        "legal_choices": [
+          "Build",
+          "Rebuild"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Subject to unit and project restrictions in §§23.13 and 24.",
+          "Scorpion engineer status covers anti-minefield work only."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "air",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Assist with the listed work on air facilities.",
+        "scope": "Air Facilities",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": "Construction Segment under §24.0",
+        "preconditions": [
+          "Meet the applicable §24 project requirements."
+        ],
+        "legal_choices": [
+          "Build",
+          "Rebuild"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Subject to unit and project restrictions in §§23.13 and 24.",
+          "Scorpion engineer status covers anti-minefield work only."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Scorpion battalions have conditional anti-minefield capability only."
+      },
+      {
+        "target": "rule-24-0",
+        "relation": "explicit",
+        "reason": "Construction procedures and timing."
+      },
+      {
+        "target": "rule-23-13",
+        "relation": "context",
+        "reason": "Specialist restrictions."
+      },
+      {
+        "target": "rule-24-42",
+        "relation": "context",
+        "reason": "Manpower for a fortification Level."
+      },
+      {
+        "target": "rule-24-53",
+        "relation": "context",
+        "reason": "Road work rates."
+      },
+      {
+        "target": "rule-24-61",
+        "relation": "context",
+        "reason": "Only the NZRRC companies build railroads. HQ track repair is Commonwealth only."
+      },
+      {
+        "target": "rule-24-72",
+        "relation": "context",
+        "reason": "Only Engineer battalions construct airfields or flying boat basins."
+      },
+      {
+        "target": "rule-24-82",
+        "relation": "context",
+        "reason": "Temporary facility work and major facility rebuilding."
+      },
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Air facility limits and upgrade restrictions."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15",
+      "addendum-24-79"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-24": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          324,
+          208,
+          380
+        ],
+        "verbatim": "[23.24] If an unpinned Engineer Battalion or HQs with Engineer capability is attached to units mounting a Close Assault against units in a fortified hex (not a Major City hex), the Assault Differential column may be adjusted one in favor of the assaulting units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "shift",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "The assaulting side may shift the Assault Differential one column in its favor.",
+        "scope": "Close Assault against units in a fortified hex",
+        "actor": [
+          "Assaulting Player"
+        ],
+        "timing": "When adjusting the Close Assault Differential",
+        "preconditions": [
+          "An unpinned Engineer Battalion or HQ with Engineer capability is attached to the assaulting units.",
+          "Defending units occupy a fortified hex."
+        ],
+        "legal_choices": [
+          "Apply one favorable column shift",
+          "Decline the shift"
+        ],
+        "costs": null,
+        "effects": [
+          "If taken, shift 1 column in favor of the assaulting units."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Major City hexes are excluded.",
+          "Engineer companies are not listed.",
+          "Scorpion engineer status covers anti-minefield work only."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Scorpion battalions have conditional anti-minefield capability only."
+      },
+      {
+        "target": "rule-24-4",
+        "relation": "context",
+        "reason": "Fortification Levels."
+      },
+      {
+        "target": "rule-15-0",
+        "relation": "context",
+        "reason": "Close Assault procedures."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-25": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          382,
+          208,
+          428
+        ],
+        "verbatim": "[23.25] In addition to the above, Engineers and HQ’s with Engineer capability have a variety of minor capabilities spread throughout the rules. Moreover, most of the above rules are covered in other Sections (e.g., Minefields).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "other",
+        "readings": [
+          "text"
+        ],
+        "modality": "commentary",
+        "normalized": "Other sections describe additional minor capabilities and repeat most of these rules, including minefields.",
+        "scope": "Other Engineer functions",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineering capability"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-26-0",
+        "relation": "context",
+        "reason": "Minefields are the named example."
+      },
+      {
+        "target": "rule-24-66",
+        "relation": "context",
+        "reason": "Railroad demolition is a separate use."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-23-26": {
+    "author": "s11-engineers-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 36,
+        "column": 1,
+        "box_pt": [
+          30,
+          430,
+          208,
+          458
+        ],
+        "verbatim": "[23.26] Engineer units may not build or destroy ‘bridges’ (i.e., River/wadi crossings) nor affect escarpments.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "crossings",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Engineers may neither build nor destroy bridges.",
+        "scope": "River/wadi crossings",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "When undertaking engineering work",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "escarpments",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Engineers may not affect escarpments.",
+        "scope": "Escarpments",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "When undertaking engineering work",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
