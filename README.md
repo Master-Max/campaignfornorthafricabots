@@ -1,3 +1,5 @@
+**VIBE REPO WARNING**
+
 # Campaign for North Africa archive
 
 Use the [task router](docs/index.md) to locate a small set of records. Try `.venv/bin/python -m campaign.lookup rule 52.6` or `.venv/bin/python -m campaign.lookup hex B4534 --json`. For headless work see [engine boundaries](docs/engine.md), [source evidence](docs/evidence.md) and [review coverage](docs/evidence-index.md).
