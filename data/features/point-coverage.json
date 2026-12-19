@@ -1,0 +1,61 @@
+{
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "scans": 7170,
+  "hexes": 7079,
+  "thresholds": {
+    "village_bir": 0.71,
+    "airfield": 0.65,
+    "oasis": 0.45,
+    "port": 0.38,
+    "training_area": 0.5
+  },
+  "panels": {
+    "A": 1090,
+    "B": 1985,
+    "C": 1541,
+    "D": 1257,
+    "E": 1297
+  },
+  "by_kind": {
+    "airfield": {
+      "candidate": 0,
+      "observed": 4,
+      "disputed": 0
+    },
+    "flying_boat_alighting_area": {
+      "candidate": 0,
+      "observed": 1,
+      "disputed": 0
+    },
+    "flying_boat_basin": {
+      "candidate": 0,
+      "observed": 1,
+      "disputed": 0
+    },
+    "major_city": {
+      "candidate": 0,
+      "observed": 11,
+      "disputed": 0
+    },
+    "oasis": {
+      "candidate": 0,
+      "observed": 8,
+      "disputed": 0
+    },
+    "port": {
+      "candidate": 0,
+      "observed": 13,
+      "disputed": 1
+    },
+    "training_area": {
+      "candidate": 0,
+      "observed": 14,
+      "disputed": 0
+    },
+    "village_bir": {
+      "candidate": 0,
+      "observed": 130,
+      "disputed": 0
+    }
+  }
+}

@@ -1,0 +1,192 @@
+# Scan address followed by optional map label. A ? prefix retains an uncertain reading.
+[village_bir]
+A0817 Maradah
+A1318 Maaten Groter
+A1520 Maaten Belcherbat
+A1622 Bir es Suera
+A1816 El Agheila
+A1825 Bir el Ginn
+A1829 El Gtafia
+A2005
+A2010 Ras el Ali
+A2021 Mersa Brega
+A2032 El Hosaiet
+A2109 Marble Arch
+A2332 Belindah
+A2629 Agadabia
+A2703 Nofilia
+A2928 Zuetina
+A3233 Antelat
+A3331 Beda Fomm
+A3727 Carcura
+A3729 El Magrun
+A3933 Sceleidima
+A4127 Ghemines
+A4130 Soluch
+A4232 Sidi Brahim
+A4329 Giardina
+A4728 El Berca
+A4829 Benina
+A4830 Er Regina
+A5534 Tocra
+B0707 Augila
+B0712 El Ergh
+B2602 Giuf el-Matar
+B3002 Saunu
+B3208 Maaten el-Grara
+B3406 Bir
+B3715 Ben Gania
+B4004 Msus
+B4223 Bir Tengeder
+B4432 Rotunda Segnali
+B4810 Charuba
+B4901 el-Abiar
+B4921 Mechili
+B4933 Gazala
+B5229 Tmimi
+B5331 Bomba
+B5407 Tecnis
+B5410 Maraua
+B5504 Barce
+B5526 Martuba
+B5605 Maddelena
+B5607 El Garib
+B5610 El Ebia
+B5717 El Chegab
+B5805 Tolmeta
+B5916 Cyrene
+B5917 Zt. Tert
+B5919 El Gubba
+B5920 Giovanni Berta
+B5925 Derna
+B6012 El Hamia
+B6117 Apollonia
+C0805 El Mesceca
+C0812
+C1014 Giarabub
+C1118 Ain Melfa
+C1715 El Grein
+C3019 Fort Maddelenna
+C3020
+C3029 Bir Khamsa
+C3111 El Cuasc
+C3125 El Hamra
+C3419 Bir el Sheferzen
+C3427 Sofafi
+C3617 Libyan Omar
+C3618 Sidi Omar
+C3630 Bir Emba
+C3714 Gabr Saleh
+C3721 Sidi Suleiman
+C3926 Buq Buq
+C4020 Fort Capuzzo
+C4021 Sollum
+C4102 Bir Hacheim
+C4108 Bir el Gubi
+C4122 Emr Eivallis
+C4131 Sidi Barrani
+C4218 Sidi Azeiz
+C4303 Knightsbridge
+C4409 Sidi Rezegh
+C4414 Gambut
+C4507 El Adem
+C4704 Acroma
+C4716 Mersa Gobes
+C4717 Mersa Lucah
+D1109 Qara
+D2814 Bir Khadir
+D2903 Bir el Qatrani
+D2909 Bir el Gellaz
+D3015 Bir Talab
+D3115 Minqar Qaim
+D3227 Qotifya
+D3232 Sidi Abd el Rahman
+D3323 Fuka
+D3326 Galal
+D3328 Ghaza
+D3329 El Daba
+D3418 Sidi Haneish
+D3516 Gerawla
+D3520 Maaten Baggush
+D3612 Charing Cross
+D3714 Mersa Matruh
+E1728 Mena
+E2024 Jebel Hamzi
+E2031 Heliopolis
+E2132 Abassia
+E2133 Almaza
+E2418 Wadi Natrun
+E2520 Bir Victoria
+E2632 Bilbeis
+E2829 Zagazig
+E3002 El Alamein
+E3007 El Hamman
+E3027 Tanta
+E3109 Burg el Arab
+E3212 Amiriya
+E3512 Dekheila
+E3516 Kafr el Douwar
+E3815 Aboukir
+E3817 Idku
+E4019 Rosetta
+E4227 Baltim
+[oasis]
+B0513 Jalo
+C0127 Siwa
+C0130
+C0224
+C0233
+C0716
+C0718
+C0919
+[port]
+A2010 Ras el Ali
+A2803 Nofilia
+A2928 Zuetina
+A4827 Benghazi
+B5925 Derna
+C4022 Sollum
+C4321 Bardia
+C4807 Tobruk
+D3814 Mersa Matruh
+E3613 Alexandria
+?E3714 Alexandria
+E3815 Aboukir
+E4120 Rosetta
+M0406 Valetta
+[airfield]
+M0106 Hal Far
+M0205 Safi
+M0305 Luqa
+M0403 Takali
+[flying_boat_basin]
+M0107 Kalafrana
+[flying_boat_alighting_area]
+M0406 Valetta
+[major_city]
+A4827 Benghazi
+C4321 Bardia
+C4807 Tobruk
+E1430 Helwan
+E1730 Cairo
+E1829 Cairo
+E1830 Cairo
+E1930 Cairo
+E1931 Cairo
+E3613 Alexandria
+E3714 Alexandria
+[training_area]
+A4827 Benghazi
+C4321 Bardia
+C4807 Tobruk
+E1430 Helwan
+E1730 Cairo
+E1829 Cairo
+E1830 Cairo
+E1930 Cairo
+E1931 Cairo
+E3212 Amiriya
+E3512 Dekheila
+E3613 Alexandria
+E3714 Alexandria
+E3815 Aboukir

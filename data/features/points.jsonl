@@ -1,0 +1,183 @@
+{"hex":"A0817","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A0817","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maradah","score":0.923}
+{"hex":"A1318","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A1318","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maaten Groter","score":0.832}
+{"hex":"A1520","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A1520","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maaten Belcherbat"}
+{"hex":"A1622","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A1622","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir es Suera"}
+{"hex":"A1816","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A1816","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Agheila","score":0.916}
+{"hex":"A1825","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A1825","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir el Ginn","score":0.882}
+{"hex":"A1829","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A1829","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Gtafia","score":0.942}
+{"hex":"A2005","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2005","note":"Printed symbol read visually. Label spelling is provisional.","score":0.865}
+{"hex":"A2010","to":null,"kind":"port","status":"observed","page":188,"scan_id":"A2010","note":"Printed symbol read visually. Label spelling is provisional.","name":"Ras el Ali","score":1.0}
+{"hex":"A2010","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2010","note":"Printed symbol read visually. Label spelling is provisional.","name":"Ras el Ali","score":0.938}
+{"hex":"A2021","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2021","note":"Printed symbol read visually. Label spelling is provisional.","name":"Mersa Brega","score":0.821}
+{"hex":"A2032","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2032","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Hosaiet"}
+{"hex":"A2109","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2109","note":"Printed symbol read visually. Label spelling is provisional.","name":"Marble Arch","score":0.867}
+{"hex":"A2332","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2332","note":"Printed symbol read visually. Label spelling is provisional.","name":"Belindah","score":0.833}
+{"hex":"A2629","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2629","note":"Printed symbol read visually. Label spelling is provisional.","name":"Agadabia","score":0.837}
+{"hex":"A2703","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2703","note":"Printed symbol read visually. Label spelling is provisional.","name":"Nofilia","score":0.962}
+{"hex":"A2803","to":null,"kind":"port","status":"observed","page":188,"scan_id":"A2803","note":"Printed symbol read visually. Label spelling is provisional. Anchor center differs from the p73 settlement address A2703.","name":"Nofilia","score":0.765}
+{"hex":"A2928","to":null,"kind":"port","status":"observed","page":188,"scan_id":"A2928","note":"Printed symbol read visually. Label spelling is provisional.","name":"Zuetina","score":0.815}
+{"hex":"A2928","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A2928","note":"Printed symbol read visually. Label spelling is provisional.","name":"Zuetina","score":0.904}
+{"hex":"A3233","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A3233","note":"Printed symbol read visually. Label spelling is provisional.","name":"Antelat","score":0.86}
+{"hex":"A3331","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A3331","note":"Printed symbol read visually. Label spelling is provisional.","name":"Beda Fomm","score":0.904}
+{"hex":"A3727","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A3727","note":"Printed symbol read visually. Label spelling is provisional.","name":"Carcura","score":0.976}
+{"hex":"A3729","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A3729","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Magrun","score":0.978}
+{"hex":"A3933","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A3933","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sceleidima","score":0.862}
+{"hex":"A4127","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4127","note":"Printed symbol read visually. Label spelling is provisional.","name":"Ghemines","score":0.883}
+{"hex":"A4130","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4130","note":"Printed symbol read visually. Label spelling is provisional.","name":"Soluch"}
+{"hex":"A4232","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4232","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Brahim","score":0.842}
+{"hex":"A4329","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4329","note":"Printed symbol read visually. Label spelling is provisional.","name":"Giardina"}
+{"hex":"A4728","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4728","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Berca","score":0.921}
+{"hex":"A4827","to":null,"kind":"major_city","status":"observed","page":188,"scan_id":"A4827","note":"Printed symbol read visually. Label spelling is provisional.","name":"Benghazi"}
+{"hex":"A4827","to":null,"kind":"port","status":"observed","page":188,"scan_id":"A4827","note":"Printed symbol read visually. Label spelling is provisional.","name":"Benghazi","score":0.819}
+{"hex":"A4827","to":null,"kind":"training_area","status":"observed","page":188,"scan_id":"A4827","note":"Printed symbol read visually. Label spelling is provisional. AXIS","name":"Benghazi","score":0.713}
+{"hex":"A4829","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4829","note":"Printed symbol read visually. Label spelling is provisional.","name":"Benina","score":0.906}
+{"hex":"A4830","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A4830","note":"Printed symbol read visually. Label spelling is provisional.","name":"Er Regina","score":0.836}
+{"hex":"B0513","to":null,"kind":"oasis","status":"observed","page":189,"scan_id":"B0513","note":"Printed symbol read visually. Label spelling is provisional.","name":"Jalo","score":1.0}
+{"hex":"B0707","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B0707","note":"Printed symbol read visually. Label spelling is provisional.","name":"Augila","score":0.874}
+{"hex":"B0712","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B0712","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Ergh","score":0.862}
+{"hex":"B2602","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B2602","note":"Printed symbol read visually. Label spelling is provisional.","name":"Giuf el-Matar","score":0.838}
+{"hex":"B3002","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B3002","note":"Printed symbol read visually. Label spelling is provisional.","name":"Saunu","score":0.739}
+{"hex":"B3208","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B3208","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maaten el-Grara","score":0.981}
+{"hex":"B3406","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B3406","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir","score":0.994}
+{"hex":"B3715","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B3715","note":"Printed symbol read visually. Label spelling is provisional.","name":"Ben Gania","score":0.861}
+{"hex":"B4004","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4004","note":"Printed symbol read visually. Label spelling is provisional.","name":"Msus"}
+{"hex":"B4223","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4223","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Tengeder","score":0.927}
+{"hex":"B4432","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4432","note":"Printed symbol read visually. Label spelling is provisional.","name":"Rotunda Segnali"}
+{"hex":"B4810","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4810","note":"Printed symbol read visually. Label spelling is provisional.","name":"Charuba","score":0.965}
+{"hex":"B4901","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4901","note":"Printed symbol read visually. Label spelling is provisional.","name":"el-Abiar"}
+{"hex":"B4921","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4921","note":"Printed symbol read visually. Label spelling is provisional.","name":"Mechili","score":0.776}
+{"hex":"B4933","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B4933","note":"Printed symbol read visually. Label spelling is provisional.","name":"Gazala","score":0.975}
+{"hex":"B5229","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5229","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tmimi","score":0.778}
+{"hex":"B5331","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5331","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bomba","score":0.948}
+{"hex":"B5407","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5407","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tecnis"}
+{"hex":"B5410","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5410","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maraua","score":0.866}
+{"hex":"B5501","to":null,"kind":"village_bir","status":"observed","page":188,"scan_id":"A5534","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tocra"}
+{"hex":"B5504","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5504","note":"Printed symbol read visually. Label spelling is provisional.","name":"Barce","score":0.823}
+{"hex":"B5526","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5526","note":"Printed symbol read visually. Label spelling is provisional.","name":"Martuba","score":0.948}
+{"hex":"B5605","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5605","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maddelena","score":0.867}
+{"hex":"B5607","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5607","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Garib","score":0.765}
+{"hex":"B5610","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5610","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Ebia","score":0.789}
+{"hex":"B5717","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5717","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Chegab"}
+{"hex":"B5805","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5805","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tolmeta","score":0.812}
+{"hex":"B5916","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5916","note":"Printed symbol read visually. Label spelling is provisional.","name":"Cyrene","score":0.711}
+{"hex":"B5917","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5917","note":"Printed symbol read visually. Label spelling is provisional.","name":"Zt. Tert"}
+{"hex":"B5919","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5919","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Gubba","score":0.774}
+{"hex":"B5920","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5920","note":"Printed symbol read visually. Label spelling is provisional.","name":"Giovanni Berta","score":0.793}
+{"hex":"B5925","to":null,"kind":"port","status":"observed","page":189,"scan_id":"B5925","note":"Printed symbol read visually. Label spelling is provisional.","name":"Derna","score":0.858}
+{"hex":"B5925","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B5925","note":"Printed symbol read visually. Label spelling is provisional.","name":"Derna","score":0.757}
+{"hex":"B6012","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B6012","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Hamia","score":0.903}
+{"hex":"B6117","to":null,"kind":"village_bir","status":"observed","page":189,"scan_id":"B6117","note":"Printed symbol read visually. Label spelling is provisional.","name":"Apollonia","score":0.892}
+{"hex":"C0127","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0127","note":"Printed symbol read visually. Label spelling is provisional.","name":"Siwa","score":0.52}
+{"hex":"C0130","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0130","note":"Printed symbol read visually. Label spelling is provisional.","score":0.764}
+{"hex":"C0224","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0224","note":"Printed symbol read visually. Label spelling is provisional.","score":0.747}
+{"hex":"C0233","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0233","note":"Printed symbol read visually. Label spelling is provisional.","score":0.74}
+{"hex":"C0716","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0716","note":"Printed symbol read visually. Label spelling is provisional.","score":0.744}
+{"hex":"C0718","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0718","note":"Printed symbol read visually. Label spelling is provisional.","score":0.629}
+{"hex":"C0805","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C0805","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Mesceca","score":0.891}
+{"hex":"C0812","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C0812","note":"Printed symbol read visually. Label spelling is provisional.","score":0.975}
+{"hex":"C0919","to":null,"kind":"oasis","status":"observed","page":190,"scan_id":"C0919","note":"Printed symbol read visually. Label spelling is provisional.","score":0.862}
+{"hex":"C1014","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C1014","note":"Printed symbol read visually. Label spelling is provisional.","name":"Giarabub","score":0.96}
+{"hex":"C1118","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C1118","note":"Printed symbol read visually. Label spelling is provisional.","name":"Ain Melfa","score":0.814}
+{"hex":"C1715","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C1715","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Grein","score":0.907}
+{"hex":"C3019","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3019","note":"Printed symbol read visually. Label spelling is provisional.","name":"Fort Maddelenna"}
+{"hex":"C3020","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3020","note":"Printed symbol read visually. Label spelling is provisional."}
+{"hex":"C3029","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3029","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Khamsa","score":0.971}
+{"hex":"C3111","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3111","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Cuasc","score":0.849}
+{"hex":"C3125","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3125","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Hamra","score":0.937}
+{"hex":"C3419","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3419","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir el Sheferzen"}
+{"hex":"C3427","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3427","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sofafi","score":0.917}
+{"hex":"C3617","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3617","note":"Printed symbol read visually. Label spelling is provisional.","name":"Libyan Omar","score":0.953}
+{"hex":"C3618","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3618","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Omar"}
+{"hex":"C3630","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3630","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Emba","score":0.943}
+{"hex":"C3714","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3714","note":"Printed symbol read visually. Label spelling is provisional.","name":"Gabr Saleh","score":0.97}
+{"hex":"C3721","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3721","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Suleiman","score":0.977}
+{"hex":"C3926","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C3926","note":"Printed symbol read visually. Label spelling is provisional.","name":"Buq Buq","score":0.983}
+{"hex":"C4020","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4020","note":"Printed symbol read visually. Label spelling is provisional.","name":"Fort Capuzzo","score":0.957}
+{"hex":"C4021","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4021","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sollum","score":0.904}
+{"hex":"C4022","to":null,"kind":"port","status":"observed","page":190,"scan_id":"C4022","note":"Printed symbol read visually. Label spelling is provisional. Anchor center differs from the p73 settlement address C4021.","name":"Sollum","score":0.849}
+{"hex":"C4102","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4102","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Hacheim","score":0.889}
+{"hex":"C4108","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4108","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir el Gubi","score":0.836}
+{"hex":"C4122","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4122","note":"Printed symbol read visually. Label spelling is provisional.","name":"Emr Eivallis","score":0.8}
+{"hex":"C4131","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4131","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Barrani","score":0.89}
+{"hex":"C4218","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4218","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Azeiz","score":0.893}
+{"hex":"C4303","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4303","note":"Printed symbol read visually. Label spelling is provisional.","name":"Knightsbridge","score":0.979}
+{"hex":"C4321","to":null,"kind":"major_city","status":"observed","page":190,"scan_id":"C4321","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bardia"}
+{"hex":"C4321","to":null,"kind":"port","status":"observed","page":190,"scan_id":"C4321","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bardia","score":0.799}
+{"hex":"C4321","to":null,"kind":"training_area","status":"observed","page":190,"scan_id":"C4321","note":"Printed symbol read visually. Label spelling is provisional. AXIS","name":"Bardia","score":1.0}
+{"hex":"C4409","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4409","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Rezegh","score":0.953}
+{"hex":"C4414","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4414","note":"Printed symbol read visually. Label spelling is provisional.","name":"Gambut","score":0.961}
+{"hex":"C4507","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4507","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Adem","score":0.852}
+{"hex":"C4704","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4704","note":"Printed symbol read visually. Label spelling is provisional.","name":"Acroma","score":0.882}
+{"hex":"C4716","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4716","note":"Printed symbol read visually. Label spelling is provisional.","name":"Mersa Gobes","score":0.855}
+{"hex":"C4717","to":null,"kind":"village_bir","status":"observed","page":190,"scan_id":"C4717","note":"Printed symbol read visually. Label spelling is provisional.","name":"Mersa Lucah","score":0.893}
+{"hex":"C4807","to":null,"kind":"major_city","status":"observed","page":190,"scan_id":"C4807","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tobruk"}
+{"hex":"C4807","to":null,"kind":"port","status":"observed","page":190,"scan_id":"C4807","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tobruk","score":0.766}
+{"hex":"C4807","to":null,"kind":"training_area","status":"observed","page":190,"scan_id":"C4807","note":"Printed symbol read visually. Label spelling is provisional. AXIS","name":"Tobruk"}
+{"hex":"D1109","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D1109","note":"Printed symbol read visually. Label spelling is provisional.","name":"Qara","score":0.958}
+{"hex":"D2814","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D2814","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Khadir","score":0.97}
+{"hex":"D2903","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D2903","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir el Qatrani","score":0.9}
+{"hex":"D2909","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D2909","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir el Gellaz","score":0.966}
+{"hex":"D3015","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3015","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Talab","score":0.931}
+{"hex":"D3115","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3115","note":"Printed symbol read visually. Label spelling is provisional.","name":"Minqar Qaim","score":0.923}
+{"hex":"D3227","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3227","note":"Printed symbol read visually. Label spelling is provisional.","name":"Qotifya","score":0.945}
+{"hex":"D3232","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3232","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Abd el Rahman","score":0.981}
+{"hex":"D3323","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3323","note":"Printed symbol read visually. Label spelling is provisional.","name":"Fuka","score":0.877}
+{"hex":"D3326","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3326","note":"Printed symbol read visually. Label spelling is provisional.","name":"Galal"}
+{"hex":"D3328","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3328","note":"Printed symbol read visually. Label spelling is provisional.","name":"Ghaza","score":0.907}
+{"hex":"D3329","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3329","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Daba","score":0.919}
+{"hex":"D3418","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3418","note":"Printed symbol read visually. Label spelling is provisional.","name":"Sidi Haneish","score":0.796}
+{"hex":"D3516","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3516","note":"Printed symbol read visually. Label spelling is provisional.","name":"Gerawla","score":0.921}
+{"hex":"D3520","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3520","note":"Printed symbol read visually. Label spelling is provisional.","name":"Maaten Baggush","score":0.811}
+{"hex":"D3612","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3612","note":"Printed symbol read visually. Label spelling is provisional.","name":"Charing Cross","score":0.929}
+{"hex":"D3714","to":null,"kind":"village_bir","status":"observed","page":191,"scan_id":"D3714","note":"Printed symbol read visually. Label spelling is provisional.","name":"Mersa Matruh","score":0.887}
+{"hex":"D3814","to":null,"kind":"port","status":"observed","page":191,"scan_id":"D3814","note":"Printed symbol read visually. Label spelling is provisional. Anchor center differs from the p73 settlement address D3714.","name":"Mersa Matruh","score":0.824}
+{"hex":"E1430","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E1430","note":"Printed symbol read visually. Label spelling is provisional.","name":"Helwan"}
+{"hex":"E1430","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E1430","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Helwan","score":0.793}
+{"hex":"E1728","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E1728","note":"Printed symbol read visually. Label spelling is provisional.","name":"Mena","score":0.914}
+{"hex":"E1730","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E1730","note":"Printed symbol read visually. Label spelling is provisional.","name":"Cairo"}
+{"hex":"E1730","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E1730","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Cairo","score":0.896}
+{"hex":"E1829","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E1829","note":"Printed symbol read visually. Label spelling is provisional.","name":"Cairo"}
+{"hex":"E1829","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E1829","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Cairo","score":0.844}
+{"hex":"E1830","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E1830","note":"Printed symbol read visually. Label spelling is provisional.","name":"Cairo"}
+{"hex":"E1830","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E1830","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Cairo","score":0.755}
+{"hex":"E1930","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E1930","note":"Printed symbol read visually. Label spelling is provisional.","name":"Cairo"}
+{"hex":"E1930","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E1930","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Cairo","score":0.86}
+{"hex":"E1931","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E1931","note":"Printed symbol read visually. Label spelling is provisional.","name":"Cairo"}
+{"hex":"E1931","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E1931","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Cairo","score":0.833}
+{"hex":"E2024","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2024","note":"Printed symbol read visually. Label spelling is provisional.","name":"Jebel Hamzi"}
+{"hex":"E2031","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2031","note":"Printed symbol read visually. Label spelling is provisional.","name":"Heliopolis"}
+{"hex":"E2132","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2132","note":"Printed symbol read visually. Label spelling is provisional.","name":"Abassia"}
+{"hex":"E2133","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2133","note":"Printed symbol read visually. Label spelling is provisional.","name":"Almaza","score":0.934}
+{"hex":"E2418","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2418","note":"Printed symbol read visually. Label spelling is provisional.","name":"Wadi Natrun"}
+{"hex":"E2520","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2520","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bir Victoria","score":0.792}
+{"hex":"E2632","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2632","note":"Printed symbol read visually. Label spelling is provisional.","name":"Bilbeis"}
+{"hex":"E2829","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E2829","note":"Printed symbol read visually. Label spelling is provisional.","name":"Zagazig"}
+{"hex":"E3002","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3002","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Alamein","score":0.746}
+{"hex":"E3007","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3007","note":"Printed symbol read visually. Label spelling is provisional.","name":"El Hamman"}
+{"hex":"E3027","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3027","note":"Printed symbol read visually. Label spelling is provisional.","name":"Tanta","score":0.965}
+{"hex":"E3109","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3109","note":"Printed symbol read visually. Label spelling is provisional.","name":"Burg el Arab","score":0.721}
+{"hex":"E3212","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E3212","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Amiriya"}
+{"hex":"E3212","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3212","note":"Printed symbol read visually. Label spelling is provisional.","name":"Amiriya","score":0.856}
+{"hex":"E3512","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E3512","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Dekheila","score":0.552}
+{"hex":"E3512","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3512","note":"Printed symbol read visually. Label spelling is provisional.","name":"Dekheila","score":0.935}
+{"hex":"E3516","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3516","note":"Printed symbol read visually. Label spelling is provisional.","name":"Kafr el Douwar","score":0.76}
+{"hex":"E3613","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E3613","note":"Printed symbol read visually. Label spelling is provisional.","name":"Alexandria"}
+{"hex":"E3613","to":null,"kind":"port","status":"observed","page":192,"scan_id":"E3613","note":"Printed symbol read visually. Label spelling is provisional.","name":"Alexandria","score":0.43}
+{"hex":"E3613","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E3613","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Alexandria"}
+{"hex":"E3714","to":null,"kind":"major_city","status":"observed","page":192,"scan_id":"E3714","note":"Printed symbol read visually. Label spelling is provisional.","name":"Alexandria"}
+{"hex":"E3714","to":null,"kind":"port","status":"disputed","page":192,"scan_id":"E3714","note":"Faint ring above training figures. Confirm the anchor against the original.","name":"Alexandria"}
+{"hex":"E3714","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E3714","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Alexandria","score":0.715}
+{"hex":"E3815","to":null,"kind":"port","status":"observed","page":192,"scan_id":"E3815","note":"Printed symbol read visually. Label spelling is provisional.","name":"Aboukir","score":0.757}
+{"hex":"E3815","to":null,"kind":"training_area","status":"observed","page":192,"scan_id":"E3815","note":"Printed symbol read visually. Label spelling is provisional. CMNWLTH","name":"Aboukir"}
+{"hex":"E3815","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3815","note":"Printed symbol read visually. Label spelling is provisional.","name":"Aboukir","score":0.934}
+{"hex":"E3817","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E3817","note":"Printed symbol read visually. Label spelling is provisional.","name":"Idku"}
+{"hex":"E4019","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E4019","note":"Printed symbol read visually. Label spelling is provisional.","name":"Rosetta","score":0.873}
+{"hex":"E4120","to":null,"kind":"port","status":"observed","page":192,"scan_id":"E4120","note":"Printed symbol read visually. Label spelling is provisional. Anchor center differs from the p73 settlement address E4019.","name":"Rosetta","score":0.87}
+{"hex":"E4227","to":null,"kind":"village_bir","status":"observed","page":192,"scan_id":"E4227","note":"Printed symbol read visually. Label spelling is provisional.","name":"Baltim","score":0.972}
+{"hex":"M0106","to":null,"kind":"airfield","status":"observed","page":188,"scan_id":"M0106","note":"Printed symbol read visually. Label spelling is provisional. Printed numeral 6.","name":"Hal Far","score":0.788}
+{"hex":"M0107","to":null,"kind":"flying_boat_basin","status":"observed","page":188,"scan_id":"M0107","note":"Printed symbol read visually. Label spelling is provisional. Printed numeral 3.","name":"Kalafrana"}
+{"hex":"M0205","to":null,"kind":"airfield","status":"observed","page":188,"scan_id":"M0205","note":"Printed symbol read visually. Label spelling is provisional. Printed numeral 6.","name":"Safi","score":0.928}
+{"hex":"M0305","to":null,"kind":"airfield","status":"observed","page":188,"scan_id":"M0305","note":"Printed symbol read visually. Label spelling is provisional. Printed numeral 6.","name":"Luqa","score":1.0}
+{"hex":"M0403","to":null,"kind":"airfield","status":"observed","page":188,"scan_id":"M0403","note":"Printed symbol read visually. Label spelling is provisional. Printed numeral 6.","name":"Takali","score":0.935}
+{"hex":"M0406","to":null,"kind":"flying_boat_alighting_area","status":"observed","page":188,"scan_id":"M0406","note":"Printed symbol read visually. Label spelling is provisional. Printed numeral 1.","name":"Valetta"}
+{"hex":"M0406","to":null,"kind":"port","status":"observed","page":188,"scan_id":"M0406","note":"Printed symbol read visually. Label spelling is provisional.","name":"Valetta","score":0.68}

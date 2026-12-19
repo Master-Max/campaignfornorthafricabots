@@ -1,0 +1,20 @@
+page,kind,name,crop_north_up_px,note
+188,holding,Italy,1690 560 2160 1920,Printed beside Sicily
+188,holding,Sicily,1690 560 2160 1920,Printed beside Italy
+188,holding,Benghazi,4490 1480 5110 2340,
+188,off_map_land,Tripolitania,0 2650 890 5700,AA Points 10
+188,off_map_land,Tripoli,0 2650 890 5700,AA Points 26 and port and Axis training symbols
+188,off_map_land,Gabes,0 2650 890 5700,AA Points 10
+188,off_map_land,Tunis,0 2650 890 5700,AA Points 15 and Bizerta port symbol
+189,holding,Derna,4770 180 5730 780,
+190,holding,Tobruk,1110 400 1800 2100,Printed beside Crete
+190,holding,Crete,1110 400 1800 2100,Printed beside Tobruk
+190,holding,Bardia,4300 2750 5180 3480,
+192,holding,Alexandria,3080 2930 4320 3480,Divided into Hex 3613 and Hex 3714
+192,airfield,Fayid,6440 3330 6690 8870,11 hexes
+192,airfield,Deversoir,6440 3330 6690 8870,12 hexes
+192,airfield,Kabrit,6440 3330 6690 8870,13 hexes
+192,airfield,Abu Seier,6440 3330 6690 8870,7 hexes
+192,airfield,Ismailia,6440 3330 6690 8870,9 hexes
+192,flying_boat_basin,Port Said,6440 3330 6690 8870,12 hexes
+192,airfield,Ethiopia,4640 10160 5600 10500,60 hexes
