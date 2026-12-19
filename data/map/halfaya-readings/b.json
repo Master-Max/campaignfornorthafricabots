@@ -1,0 +1,712 @@
+{
+  "reader": "b",
+  "page": 190,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "evidence": "Independent primary map capture of missing Halfaya details. North-up p190 crop (3195,3540) to (4280,4440) in atlas pixels. Symbols from p188 Terrain Key. Under p14 rule 8.35 the splash is downhill. Only internal sides are inventoried.",
+  "cells": [
+    {
+      "slot": "C3718",
+      "printed": "3718",
+      "terrain": "clear",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3719",
+      "printed": "3719",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3720",
+      "printed": "3720",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3721",
+      "printed": "3721",
+      "terrain": "clear",
+      "features": [
+        "village_bir",
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3722",
+      "printed": "3722",
+      "terrain": "clear",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3818",
+      "printed": "3818",
+      "terrain": "clear",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3819",
+      "printed": "3819",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3820",
+      "printed": "3820",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3821",
+      "printed": "3821",
+      "terrain": "clear",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3822",
+      "printed": null,
+      "terrain": "clear",
+      "features": [
+        "unfinished_road"
+      ],
+      "uncertainties": [
+        "Dark splash hides the upper strokes of the number. Only the final 22 is clear."
+      ]
+    },
+    {
+      "slot": "C3918",
+      "printed": "3918",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3919",
+      "printed": "3919",
+      "terrain": "clear",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3920",
+      "printed": "3920",
+      "terrain": "clear",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3921",
+      "printed": "3921",
+      "terrain": "clear",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3922",
+      "printed": null,
+      "terrain": "coast",
+      "features": [
+        "track",
+        "unfinished_road"
+      ],
+      "uncertainties": [
+        "No complete number is legible beneath the dark splash at the west edge."
+      ],
+      "note": "Halfaya Pass lettering across the track and unfinished road."
+    },
+    {
+      "slot": "C4018",
+      "printed": "4018",
+      "terrain": "clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4019",
+      "printed": "4019",
+      "terrain": "clear",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4020",
+      "printed": null,
+      "terrain": "clear",
+      "features": [
+        "village_bir",
+        "track",
+        "unfinished_railroad",
+        "road"
+      ],
+      "uncertainties": [
+        "Track and blue rail ink cover the first digit. The ending 020 is visible."
+      ],
+      "note": "Fort Capuzzo dot at the route junction."
+    },
+    {
+      "slot": "C4021",
+      "printed": null,
+      "terrain": "coast",
+      "features": [
+        "village_bir",
+        "road",
+        "unfinished_road"
+      ],
+      "uncertainties": [
+        "Brown slope and road ink obscure the number."
+      ],
+      "note": "Sollum dot on the land strip."
+    },
+    {
+      "slot": "C4022",
+      "printed": "4022",
+      "terrain": "sea",
+      "features": [
+        "port"
+      ],
+      "uncertainties": [],
+      "note": "White anchor in the sea cell immediately east of the Sollum dot."
+    },
+    {
+      "slot": "C4118",
+      "printed": "4118",
+      "terrain": "clear",
+      "features": [
+        "track"
+      ],
+      "uncertainties": [],
+      "note": "The track leaves the packet on both ends."
+    },
+    {
+      "slot": "C4119",
+      "printed": "4119",
+      "terrain": "clear",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4120",
+      "printed": "4120",
+      "terrain": "clear",
+      "features": [
+        "road"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4121",
+      "printed": null,
+      "terrain": "clear",
+      "features": [
+        "track"
+      ],
+      "uncertainties": [
+        "Dark splash covers the leading digits. The ending 21 is partly visible."
+      ]
+    },
+    {
+      "slot": "C4122",
+      "printed": "4122",
+      "terrain": "coast",
+      "features": [
+        "village_bir",
+        "track"
+      ],
+      "uncertainties": []
+    }
+  ],
+  "sides": [
+    {
+      "a": "C3718",
+      "b": "C3719",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3718",
+      "b": "C3818",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3719",
+      "b": "C3720",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3719",
+      "b": "C3818",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3719",
+      "b": "C3819",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3720",
+      "b": "C3721",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3720",
+      "b": "C3819",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3720",
+      "b": "C3820",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3721",
+      "b": "C3722",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3721",
+      "b": "C3820",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3721",
+      "b": "C3821",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3722",
+      "b": "C3821",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3722",
+      "b": "C3822",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3722",
+      "ink_face": "C3822"
+    },
+    {
+      "a": "C3818",
+      "b": "C3819",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3818",
+      "b": "C3918",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3818",
+      "b": "C3919",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3819",
+      "b": "C3820",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3819",
+      "b": "C3919",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3819",
+      "b": "C3920",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3820",
+      "b": "C3821",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3820",
+      "b": "C3920",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3820",
+      "b": "C3921",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3821",
+      "b": "C3822",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3821",
+      "ink_face": "C3822"
+    },
+    {
+      "a": "C3821",
+      "b": "C3921",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3821",
+      "b": "C3922",
+      "features": [
+        "track",
+        "slope"
+      ],
+      "uncertainties": [],
+      "high_side": "C3821",
+      "ink_face": "C3922"
+    },
+    {
+      "a": "C3822",
+      "b": "C3922",
+      "features": [
+        "unfinished_road"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3918",
+      "b": "C3919",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3918",
+      "b": "C4018",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3919",
+      "b": "C3920",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3919",
+      "b": "C4018",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3919",
+      "b": "C4019",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3920",
+      "b": "C3921",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3920",
+      "b": "C4019",
+      "features": [],
+      "uncertainties": [
+        "The track from C3920 follows the C4019 boundary into the vertex at C4020. Its exact crossing is unknown."
+      ],
+      "track": null
+    },
+    {
+      "a": "C3920",
+      "b": "C4020",
+      "features": [],
+      "uncertainties": [
+        "The track from C3920 follows the C4019 boundary into the vertex at C4020. Its exact crossing is unknown."
+      ],
+      "track": null
+    },
+    {
+      "a": "C3921",
+      "b": "C3922",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3921",
+      "ink_face": "C3922"
+    },
+    {
+      "a": "C3921",
+      "b": "C4020",
+      "features": [
+        "track",
+        "unfinished_railroad",
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C3921",
+      "b": "C4021",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3921",
+      "ink_face": "C4021"
+    },
+    {
+      "a": "C3922",
+      "b": "C4021",
+      "features": [
+        "unfinished_road",
+        "coastline"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3922",
+      "b": "C4022",
+      "features": [
+        "sea"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4018",
+      "b": "C4019",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4018",
+      "b": "C4118",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4018",
+      "b": "C4119",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4019",
+      "b": "C4020",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": [
+        "The listed track runs from C4019 toward Fort Capuzzo. Whether the separate C3920 branch also clips this side at the vertex is unknown."
+      ]
+    },
+    {
+      "a": "C4019",
+      "b": "C4119",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4019",
+      "b": "C4120",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4020",
+      "b": "C4021",
+      "features": [
+        "road",
+        "slope",
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ],
+      "high_side": "C4020",
+      "ink_face": "C4021"
+    },
+    {
+      "a": "C4020",
+      "b": "C4120",
+      "features": [
+        "road"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4020",
+      "b": "C4121",
+      "features": [
+        "track",
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C4020",
+      "ink_face": "C4121",
+      "note": "A gap in the dark splash on the C4121 side lines up with the track."
+    },
+    {
+      "a": "C4021",
+      "b": "C4022",
+      "features": [
+        "sea"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4021",
+      "b": "C4121",
+      "features": [
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    },
+    {
+      "a": "C4021",
+      "b": "C4122",
+      "features": [
+        "coastline"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4022",
+      "b": "C4122",
+      "features": [
+        "sea"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4118",
+      "b": "C4119",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4119",
+      "b": "C4120",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4120",
+      "b": "C4121",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C4120",
+      "ink_face": "C4121"
+    },
+    {
+      "a": "C4121",
+      "b": "C4122",
+      "features": [
+        "track",
+        "blue_bars"
+      ],
+      "uncertainties": [
+        "Border identification unknown. The p188 border sample lacks these broad blue bars."
+      ]
+    }
+  ]
+}
