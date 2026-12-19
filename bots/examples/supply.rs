@@ -3,13 +3,24 @@
 use cna_bots::supply::{handle, try_draw, BirView, ConvoyView, Handling};
 use cna_engine::{
     trucks::{Balances, Error, Group, Order, Storage, Supply, Transfer, Truck, Window},
-    water::{Condition, Entry, Knowledge, Request, Source, Well},
+    water::{Condition, Entry, Error as WaterError, Knowledge, Request, Source, Well},
     Side::{self, Axis, Commonwealth},
 };
 
-/// Host audit only. Each policy sees its own pre-draw view and nothing else.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum ReplayError {
+    OrderCount,
+    WrongDraw,
+    Mismatch,
+    Water(WaterError),
+    Transfer(Error),
+}
+
+/// Host audit only. Each policy sees its own pre-draw view and nothing else.
+#[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Visit {
+    pub side: Side,
+    pub draws: Vec<u8>,
     pub before: BirView,
     pub attempted: bool,
     pub cp_after: u32,
@@ -17,41 +28,81 @@ pub struct Visit {
     pub knowledge_after: Knowledge,
 }
 
-fn visit(well: &mut Well, side: Side, script: &[u8]) -> Visit {
+fn visit(
+    well: &mut Well,
+    side: Side,
+    script: &[u8],
+    recorded: Option<&Visit>,
+) -> Result<Visit, ReplayError> {
     let mut entry = Entry::new(side, "Bir", 1, 0, 400).unwrap();
     let before = BirView {
         known_unavailable: matches!(well.knowledge(side), Knowledge::Known(_)),
         cp: entry.cp(),
         room: 400 - entry.water(),
     };
-    let attempted = try_draw(before);
-    if attempted {
-        well.draw(side, &mut entry, Request::Table, script).unwrap();
-    }
-    Visit {
+    let (attempted, dice) = match recorded {
+        Some(step) => (step.attempted, step.draws.as_slice()),
+        None if try_draw(before) => (true, script),
+        None => (false, &[][..]),
+    };
+    let draws = if attempted {
+        let receipt = well
+            .draw(side, &mut entry, Request::Table, dice)
+            .map_err(ReplayError::Water)?;
+        // Different valid secret faces can produce the same outcome.
+        if dice != script {
+            return Err(ReplayError::WrongDraw);
+        }
+        receipt
+            .availability
+            .into_iter()
+            .chain(receipt.secret_roll)
+            .collect()
+    } else if !dice.is_empty() {
+        return Err(ReplayError::Water(WaterError::ExtraDice));
+    } else {
+        Vec::new()
+    };
+    let actual = Visit {
+        side,
+        draws,
         before,
         attempted,
         cp_after: entry.cp(),
         water_after: entry.water(),
         knowledge_after: well.knowledge(side),
+    };
+    if recorded.is_some_and(|step| *step != actual) {
+        return Err(ReplayError::Mismatch);
     }
+    Ok(actual)
 }
 
-pub fn visits(secret: u8) -> [Visit; 3] {
+fn arrivals(secret: u8, tape: Option<&[Visit; 3]>) -> Result<[Visit; 3], ReplayError> {
     let mut well = Well::new("Bir", Source::Bir, Condition::Usable).unwrap();
-    let first = visit(&mut well, Axis, &[4, secret]);
+    let first = visit(&mut well, Axis, &[4, secret], tape.map(|t| &t[0]))?;
     // Discovery of an existing secret requires payment but no roll.
     let script: &[u8] = match first.knowledge_after {
         Knowledge::Known(_) => &[],
         _ => &[2],
     };
-    let discovery = visit(&mut well, Commonwealth, script);
+    let discovery = visit(&mut well, Commonwealth, script, tape.map(|t| &t[1]))?;
     // A new eligible arrival by the same side can use what it learned.
-    let later = visit(&mut well, Commonwealth, &[2]);
-    [first, discovery, later]
+    let later = visit(&mut well, Commonwealth, script, tape.map(|t| &t[2]))?;
+    Ok([first, discovery, later])
+}
+
+pub fn visits(secret: u8) -> [Visit; 3] {
+    arrivals(secret, None).unwrap()
+}
+
+pub fn replay_visits(secret: u8, tape: &[Visit]) -> Result<[Visit; 3], ReplayError> {
+    let recorded = tape.try_into().map_err(|_| ReplayError::OrderCount)?;
+    arrivals(secret, Some(recorded))
 }
 
 /// A single Axis Truck Point at an existing real dump, independent of visits().
+#[derive(Clone)]
 pub struct Convoy {
     transfer: Transfer<'static>,
     balances: Balances,
@@ -119,11 +170,37 @@ pub fn provision(seat: &mut Seat<'_>, goal: u32) -> Vec<(ConvoyView, Option<Hand
     }
 }
 
+/// The next observation records the previous transfer's outcome. A terminal
+/// abstention seals each goal, including when no transfer was made. Replay
+/// receives no goal and commits the reconstructed balances only on success.
+pub fn replay_provision(
+    convoy: &mut Convoy,
+    tape: &[(ConvoyView, Option<Handling>)],
+) -> Result<ConvoyView, ReplayError> {
+    let mut restored = convoy.clone();
+    let mut seat = restored.seat(Axis).unwrap();
+    for (index, &(before, order)) in tape.iter().enumerate() {
+        if seat.view() != before {
+            return Err(ReplayError::Mismatch);
+        }
+        match order {
+            Some(order) => seat.submit(order).map_err(ReplayError::Transfer)?,
+            None if index + 1 == tape.len() => {
+                *convoy = restored;
+                return Ok(before);
+            }
+            None => return Err(ReplayError::OrderCount),
+        }
+    }
+    Err(ReplayError::OrderCount)
+}
+
 #[cfg(not(test))]
 fn main() {
     println!("Private host audit. Separate Bir visits and convoy exercises.");
     for secret in [1, 2] {
-        let [first, second, later] = visits(secret);
+        let tape = visits(secret);
+        let [first, second, later] = replay_visits(secret, &tape).unwrap();
         println!(
             "Bir gains for Axis and Commonwealth were {} and {}. On a later arrival Commonwealth {}.",
             first.water_after, second.water_after,
@@ -145,7 +222,13 @@ fn main() {
                 cp_spent: 0,
             },
         );
-        for (view, order) in provision(&mut convoy.seat(Axis).unwrap(), goal) {
+        let mut restored = convoy.clone();
+        let tape = provision(&mut convoy.seat(Axis).unwrap(), goal);
+        assert_eq!(
+            replay_provision(&mut restored, &tape).unwrap(),
+            convoy.seat(Axis).unwrap().view()
+        );
+        for (view, order) in tape {
             println!(
                 "{truck:?} goal {goal}, dump {}, aboard {}, CP left {}. {}",
                 view.stock,
@@ -155,4 +238,5 @@ fn main() {
             );
         }
     }
+    println!("Bir and convoy replays matched.");
 }
