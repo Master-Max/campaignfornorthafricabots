@@ -107,7 +107,13 @@
       "The unlabelled diagram above the heading on p. 17, column 3 (515, 405, 577, 468 pt), shows six outward arrows around a central counter. It supplies no additional wording."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The six adjoining hexes match the unnumbered diagram. Eligibility and terrain limit projection. The stop is subject to §§10.26 and 27.34.",
+      "digest": "ca0748fa654c23c873d6f6616b7254d30a7e573e9158a8ff0651ff1b8db59dcd"
+    }
   },
   "rule-10-1": {
     "author": "s09-control-first-reader",
@@ -153,7 +159,13 @@
       "The reading copy changes the capitalization of the printed heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The two-line heading introduces eligibility. No independent threshold appears here.",
+      "digest": "79e609da8365b87b3d97ebe0331a8833a408986fb77536204865c8b2384f64c0"
+    }
   },
   "rule-10-11": {
     "author": "s09-control-first-reader",
@@ -310,7 +322,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve both strict >1 tests and the separate convoy and bare HQ exclusions. Resolve whether non-projectors contribute to either mixed-stack total before accepting.",
+      "digest": "6fe05b64a294ab7ef85ba75318c6480b795001f9353384937fd79d69f3a1aff6"
+    }
   },
   "rule-10-12": {
     "author": "s09-control-first-reader",
@@ -366,7 +384,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "All three listed classes are excluded, including Squadron Ground Support units.",
+      "digest": "30a820a1d538847abc6cb9455785f097fd3b36a347cc3b72ea7afbc13974d0b2"
+    }
   },
   "rule-10-13": {
     "author": "s09-control-first-reader",
@@ -422,7 +446,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The three marker examples are illustrative. The prohibition covers informational markers generally.",
+      "digest": "dcc1a0aabaa24169eeb5638719b9fd82d25aae3cba35bbf478c0dec948cf375c"
+    }
   },
   "rule-10-14": {
     "author": "s09-control-first-reader",
@@ -488,7 +518,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The exclusion includes −26 itself. September §15.88 distinguishes the separate surrender triggers and leaves this threshold intact.",
+      "digest": "b3441a7f8460102be2909179b3dfec4c334d28465ecd15f871da1ffc5d4382a3"
+    }
   },
   "rule-10-15": {
     "author": "s09-control-first-reader",
@@ -597,7 +633,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The page break joins Raw Defensive Close to Assault Points. The bar is below ten regardless of size. The anti-tank assumption is local to this calculation.",
+      "digest": "97ebd132bc03dd4b8156ff07d859a59c99e4317226f8a8b2b4fb6409652e79b5"
+    }
   },
   "rule-10-16": {
     "author": "s09-control-first-reader",
@@ -667,7 +709,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "Both segment-start presence and entry trigger the possible-projector test. A yes or no answer is owed per unit. At-press §§3.61–3.62 do not require revealing strengths.",
+      "digest": "f606ca87be0ca40592d4ea6af8dc8103a2137cc3e8e9b09a6853a83f2670b24f"
+    }
   },
   "rule-10-2": {
     "author": "s09-control-first-reader",
@@ -713,7 +761,13 @@
       "The reading copy changes the capitalization of the printed heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "Heading only. Both lines are within the cited left-column region.",
+      "digest": "41d76801b095f10bd52dd9f467bc9b41f6bf1672ec3e3ee78fa37e545cacba5b"
+    }
   },
   "rule-10-21": {
     "author": "s09-control-first-reader",
@@ -875,7 +929,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "The four absolute hexside exclusions and the conditional Salt Marsh example match. Reconcile §8.13 occupancy with §10.27 before deciding what inability to enter includes.",
+      "digest": "f291753c99c4339cdffbcaff16a1d078872730be5152867a2f651a207167cf46"
+    }
   },
   "rule-10-22": {
     "author": "s09-control-first-reader",
@@ -953,7 +1013,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "Zero applies to the control surcharge only. Normal terrain expenditure and §10.3 obligations survive.",
+      "digest": "099fe27a83b3ba15f49ead711add431fc88e99aaeb7ca65e8c7768364433ac42"
+    }
   },
   "rule-10-23": {
     "author": "s09-control-first-reader",
@@ -1209,7 +1275,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep the printed rail pointer. Compare §8.24 Phase start against §§8.62–8.66 Segment start and §15.81 post-assault Contact. Carry §27.34 through the wait clause too. Distinguish §§13.21–13.27 voluntary withdrawal from forced retreat, §10.26 and the Rommel exception.",
+      "digest": "66314148af45d6503360ef055b7af45d5f5c39624d4a40a3041ea7484476b5cd"
+    }
   },
   "rule-10-24": {
     "author": "s09-control-first-reader",
@@ -1322,7 +1394,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The three causes, adjacency, terrain, ensuing Movement Segment and CP expenditure all match. This exception supplies no immediate advance or blanket waiver of Break Off.",
+      "digest": "ddd0c846d942feb4613a8234eb17b883e4fcfe1cba8a57c574c672a63738551a"
+    }
   },
   "rule-10-25": {
     "author": "s09-control-first-reader",
@@ -1393,7 +1471,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The permission concerns this particular Enemy projector. Other control and ordinary movement restrictions still apply.",
+      "digest": "efef536f725b18be6f0e60fa854175a7de817fa2fcfa9a91bd9ab6d08660e51c"
+    }
   },
   "rule-10-26": {
     "author": "s09-control-first-reader",
@@ -1542,7 +1626,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Resolve whose presence counts and when. Keep movement negation separate from combat control and Engaged status. Check the special Reaction, rail and §10.36 bans independently.",
+      "digest": "c8f9a3ee9323c5cb30fadf2115923654085507894729e1b55738ad8094d498bf"
+    }
   },
   "rule-10-27": {
     "author": "s09-control-first-reader",
@@ -1632,7 +1722,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "Reciprocal projection and shared control of a third hex are distinct. Neither cancels the opposing projection.",
+      "digest": "5f60f9e18d080a142252b582a26845442516992e0865f559dcc69d65675fa4b9"
+    }
   },
   "rule-10-28": {
     "author": "s09-control-first-reader",
@@ -1698,7 +1794,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "Overlap adds no receiving-hex effect. Separate attacking obligations can still arise for multiple source hexes.",
+      "digest": "36614c821b5a7ea5b4bc458beeac8940c5f76203e9f99301b1caaef7a83b0cbf"
+    }
   },
   "rule-10-29": {
     "author": "s09-control-first-reader",
@@ -1845,7 +1947,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve prior combat occupancy for convoys and the voluntary-entry qualifier for non-combat units. Reconcile alone and Enemy phase timing with immediate HQ capture. September §§3.36 and 23.11 distinguish valued HQs and Friendly-occupied Engineer destinations.",
+      "digest": "35f997fe1454a98c3c6efd8ffc052b3801c05a1d85bafec2205f2e8eb22e84eb"
+    }
   },
   "rule-10-3": {
     "author": "s09-control-first-reader",
@@ -1918,7 +2026,13 @@
       "No direct §10 amendment on supplied pp. 45–46. September 1979 printed addenda, p. 1 middle column, item sep1979-028 (retyping locator differs), reads “[10.3] (clarification) This Case does not apply to the non-Phasing player.” This limits §§10.31–10.36 to the Phasing side. The supplied heading alone does not specify a side."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "Heading and September p. 1 middle scope confirmed. The normalized zOC capitalization is cosmetic. The exclusion of the non-Phasing player from the obligation leaves §11.21 target costs intact.",
+      "digest": "dad03245f15e66777507ea4af24d0dc7a10da7bd7edb8fe4d22eebc38acd9d42"
+    }
   },
   "rule-10-31": {
     "author": "s09-control-first-reader",
@@ -2076,7 +2190,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Both columns support the per-hex duty and basic −4 inclusive Probe test. Record when to reassess a required attack after pins or withdrawal and what follows if the eventual Probe fails the test. Compare §§11.0, 15.26–15.27, 15.94 and 10.36.",
+      "digest": "037b328c3d0ba3b24d06497cfa84d33da226d6ccb26aa5cbec879a829e15b7e9"
+    }
   },
   "rule-10-32": {
     "author": "s09-control-first-reader",
@@ -2196,7 +2316,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve 12.42 as printed. §12.44 and its September clarification pin only the specific target. Address when to retest the exemption after simultaneous Barrage results, before Assault allocation.",
+      "digest": "19afecad500ccdc40d7ad58d96d5fa90a6415c710922d93639b334bdb8d339b1"
+    }
   },
   "rule-10-33": {
     "author": "s09-control-first-reader",
@@ -2326,7 +2452,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The split example allows different methods for different Enemy hexes. Barrage Step timing covers the Holding Off choice. Close Assault resolves later. Normal §12 procedure and §11 costs remain applicable.",
+      "digest": "3ff85802ede6ddce2c5e2f4656d6421d87d53ef1b2568dd397b131ee7ec2bd4e"
+    }
   },
   "rule-10-34": {
     "author": "s09-control-first-reader",
@@ -2513,7 +2645,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "Confirmed ÷ 10, Gun and sub-one exclusions, and the eleven-point example. Reconcile September §11.32 with §§11.3, 11.34–11.35. Distinguish a hex minimum from specific-target allocation under §§12.22–12.23 and September §12.44.",
+      "digest": "db89d9da1dffa4dba047dc551f8337b98896d5ac7dd0ad3fbf678b3a351c661c"
+    }
   },
   "rule-10-35": {
     "author": "s09-control-first-reader",
@@ -2639,7 +2777,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "accepted",
+      "notes": "The fallback names the Phasing Player and preserves §10.32. No point floor does not remove the Probe differential test or turn zero allocation into an Assault.",
+      "digest": "addae325c6b115ae9bcd4ab53f519451b08e3809146565548ad89361d27c69d1"
+    }
   },
   "rule-10-36": {
     "author": "s09-control-first-reader",
@@ -2858,6 +3002,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-control-independent-reader",
+      "at": "2026-12-19T16:07:29-05:00",
+      "outcome": "changes_requested",
+      "notes": "The scan says playing. Keep payment provisional. Reconcile the three-hex move, final separation and additional three DP with §15.34 relief and distance, §10.26 protection and §15.29 non-allocation. Specify when inability is tested, including after pins, before imposing retreat or surrender.",
+      "digest": "223bedf6d9880d7271e063bc081b35b22a1758fa4de7ba4f578a8ad851f622c4"
+    }
   }
 }
