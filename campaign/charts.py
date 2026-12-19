@@ -93,6 +93,17 @@ def recognize(page):
     return page
 
 
+# Physical continuations may cross number changes or share a page with
+# another series (145). Retain the series links without merging the OCR.
+SERIES = [(107, 108), (112, 113), (114, 115), (116, 132), (133, 134),
+          (144, 145), (145, 146), (147, 161), (162, 166), (167, 168), (169, 170)]
+
+
+def related_pages(page):
+    return sorted({p for lo, hi in SERIES if lo <= page <= hi
+                   for p in (page-1, page+1) if lo <= p <= hi})
+
+
 def catalog():
     chunks = json.loads(Path('data/chunks.json').read_text())['chunks']
     for row in (ROOT / 'catalog.txt').read_text().splitlines():
@@ -108,6 +119,7 @@ def catalog():
         yield dict(page=page, category=part['category'], items=items, text=str(path),
                    rotation_clockwise=CLOCKWISE.get(page, 0),
                    panels=len(raw.split('\f')), words=len(raw.split()),
+                   related_pages=related_pages(page),
                    source=f'{SCAN}#page={page}', verified_cells=False)
 
 
@@ -125,7 +137,9 @@ def index():
                 continue
             labels = [f"{v['number']} · {v['title']}" if v['number'] else v['title']
                       for v in row['items']]
-            sections.append(f"| [{row['page']}](../{row['source']}) | {'<br>'.join(labels)} "
+            adjacent = ' '.join(f'[{p}](../{SCAN}#page={p})' for p in row['related_pages'])
+            links = f'<br>Related pages {adjacent}' if adjacent else ''
+            sections.append(f"| [{row['page']}](../{row['source']}) | {'<br>'.join(labels)}{links} "
                             f"| [TXT](../{row['text']}) |")
         sections.append('')
     intro = Path('docs/charts.md').read_text().split('<!-- catalog -->')[0]

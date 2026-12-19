@@ -10,7 +10,10 @@ class ChartTests(unittest.TestCase):
         rows = json.loads((ROOT / 'index.json').read_text())
         self.assertEqual(rows, list(catalog()))
         self.assertEqual([r['page'] for r in rows], list(range(91,180)))
+        self.assertEqual(rows[145-91]['related_pages'], [144, 146])
         for row in rows:
+            for other in row['related_pages']:
+                self.assertIn(row['page'], rows[other-91]['related_pages'])
             page = row['page']
             self.assertGreater(row['words'], 40)
             self.assertTrue(row['source'].endswith(f'#page={page}'))
