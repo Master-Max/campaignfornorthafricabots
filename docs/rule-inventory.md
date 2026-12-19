@@ -1,0 +1,30 @@
+# S02 rule reconciliation queue
+
+This is a machine inventory for [S02](backlog.md). It confers no visual review or acceptance. The [first bounded review](rule-review-01.md) remains a separate reading. Run from the repository root.
+
+```sh
+.venv/bin/python -m campaign.rule_inventory --page 59
+.venv/bin/python -m campaign.rule_inventory --section 54
+.venv/bin/python -m campaign.rule_inventory --check
+.venv/bin/python -m unittest tests.test_rule_inventory tests.test_rules
+```
+
+Use `--write` to rebuild the three files after an intentional source change. Without arguments the command prints counts. Queries regenerate from local inputs. The command checks OCR digests, page boundaries, unique anchors, index order within each page and numbered TXT targets. The tests also compare the full anchor sequence and check that every nonblank page-content line belongs to exactly one span. They inject dropped prose, duplicates, malformed headings and broken targets. Existing [rule tests](../tests/test_rules.py) check Markdown targets and the outline.
+
+## Assign a small check
+
+Choose a page, then a single case or column. For example, use `.venv/bin/python -m campaign.lookup rule 41.5` and the page 59 query. Give a fresh reader the [scan page](../source/CampaignNorthAfrica.pdf#page=59), case identifier and a unique output path. Ask for printed wording, column, bounds and continuation before sharing the differences. A second reader should compare in both directions, including nearby regions with no signals. Record revision, scope, denominator and disagreements under the [assignment guide](review-assignments.md). Check [later errata](external-sources.md) separately from pp. 45–46.
+
+- [Pages](../data/rule-inventory/pages.jsonl) contains 90 records. `file` identifies `data/rules/<file>.txt`. `lines` counts nonblank content lines excluding the PDF page label. OCR lines count LF breaks in `data/ocr/NNN.txt`, with the form-feed separator occupying one line. Columns count OCR strips starting at 1. A single strip can contain multiple printed columns. These are search hints, especially on p. 48.
+- [Spans](../data/rule-inventory/spans.jsonl) covers 6,247 such lines. `text` through `end` is an inclusive TXT range. `ocr` and `column` locate a matched marker. `raw_number` preserves a differing token or reordered match. `printed_number` carries the four index exceptions on p. 65. A `lead` names the preceding rule in `after` as a candidate. For instance, §54.14 crosses from p. 69 to p. 74. Inspect the lead independently before attributing it.
+- [Sections](../data/rule-inventory/sections.jsonl) groups the numbered material and associated leads for §§1–65. The section query prints the entire page signal record for context, then only the relevant spans. Unassigned matter such as counter corrections and bibliography is accessible by page.
+
+## Current signals
+
+All 1,737 rules, 21 numbered addenda and seven reference charts are represented. The two contents spreads have 385 numbered rows. §3.6 is an addition on p. 45. There are 54 generic leads plus separately delimited blocks including the pp. 25–26 combat example, introductions, counter corrections, notes and bibliography. Keyword searches flag 75 example lines, 146 note lines, 21 figure or diagram lines and nine counter section headings. These are line counts, including passing mentions and potentially multiple occurrences. Inspect unlabeled illustrations and lists directly.
+
+The raw marker scan uses the existing number repairs and a broader line-start pattern that also accepts damaged delimiters. It aligns in order, then records unique remaining matches as reordered. There are 116 unpaired OCR candidates, including ordinary references and numbers, one unindexed TXT marker (the p. 1 numbering example), ten reordered matches and three headings without a paired marker (pp. 2, 48 and 70). Shared number repairs can hide systematic errors. Review the raw token against print.
+
+Page-local word alignment ignores punctuation, case and split words. A pure insertion or deletion needs six alphanumeric characters, a replacement needs a length difference of twelve. The 21 `ocr-gap` runs have more OCR text and the 25 `copy-gap` runs have more TXT text. The range ends in the same file where it begins. `near_text` or `near_ocr` points to an approximate position in the other file. Check OCR p. 59 line 67 and p. 74 line 55 for heading wording shortened in the reading copies. Margin noise and inserted addendum labels also trigger signals. Equal-length substitutions, lost short words, signs, shared OCR omissions and column errors can pass silently.
+
+The contents spreads, p. 8 and reference pp. 70–73 use substitute text and receive marker checks only. On pp. 7 and 9 the prose comparison excludes the replaced legends and follows the p. 7 setup paragraph across columns. Read those figures and all substituted pages directly. The queue does not compare table cells, reconstruct diagrams or infer meaning.
