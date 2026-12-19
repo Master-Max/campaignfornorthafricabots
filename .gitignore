@@ -6,3 +6,7 @@ __pycache__/
 source/
 *.pdf
 build/
+
+!source/
+source/*
+!source/CampaignNorthAfrica.pdf
