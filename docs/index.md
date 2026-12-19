@@ -8,7 +8,7 @@ Open [Markdown](../data/rulebook/rulebook.md), search [TXT](../data/rulebook/rul
 
 For S02 reconciliation, compare the [page notes](../data/rule-corrections/notes/), [continuation checks](../data/rule-corrections/joins/), [supplements](../data/rule-corrections/supplements/) and [brief reviews](../data/rule-briefs/reviews/) with the scan. Check [formal evidence status](evidence-index.md) separately and use [review impact](review-impact.md) to trace changed citations.
 
-For new review batches, follow the [assignment guide](review-assignments.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. The S08 extractions for [§5 Land](../data/evidence/annotations/land-sequence.json), [§33 Land/Air](../data/evidence/annotations/air-sequence.json) and [§48 Logistics](../data/evidence/annotations/logistics-sequence.json) await independent review. Compare convoy and replacement timing, Reaction references and the second player’s actions across schedules.
+For new review batches, follow the [assignment guide](review-assignments.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. The S08 extractions for [§5 Land](../data/evidence/annotations/land-sequence.json), [§33 Land/Air](../data/evidence/annotations/air-sequence.json) and [§48 Logistics](../data/evidence/annotations/logistics-sequence.json) have independent reviews for [Land](land-sequence-review.md), [Land/Air](air-sequence-review.md) and [Logistics](logistics-sequence-review.md). All three schedules have unresolved issues. Compare convoy and replacement timing, Reaction references and the second player’s actions across schedules.
 
 ## Choose a review packet
 
