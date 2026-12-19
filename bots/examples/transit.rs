@@ -87,7 +87,7 @@ pub struct Decision {
     pub result: Result<(), Error>,
 }
 
-fn apply(game: &mut Transit, ordinal: u64, intent: &Intent<'_>) -> Result<(), Error> {
+pub(crate) fn apply(game: &mut Transit, ordinal: u64, intent: &Intent<'_>) -> Result<(), Error> {
     match intent {
         Intent::Abstain => game.close(ordinal),
         Intent::Move {

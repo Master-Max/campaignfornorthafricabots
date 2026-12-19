@@ -17,6 +17,32 @@ against recorded decisions and rolls. Other work is scripted and repeat
 eligibility is assumed. See the [one-stop decision](../docs/backlog.md#one-stop-land-rehearsal)
 and [current work queue](../docs/engine-work.md).
 
+## Debug transit offline
+
+From the repository root, run the [Clear-patch exercise](examples/debug_transit.rs).
+The [transit bot](examples/transit.rs) deliberately encounters a blocked proposal
+in this practice test. Its retry uses the ordinary rejection and owner view.
+Diagnostic explanations stay outside the policy. This exercise sets no policy
+for scored play.
+
+```sh
+cargo run --locked --offline --manifest-path bots/Cargo.toml --example debug_transit
+cargo run --locked --offline --manifest-path bots/Cargo.toml --example debug_transit -- --all --jsonl
+```
+
+By default only failures appear. `--all` includes accepted attempts and passes.
+The final move spends 2 CP. Breakdown leaves 9 unspent and zero usable.
+`--jsonl` emits one object per displayed attempt with a stable result code.
+
+**Private referee use only.** `--host` adds the actual obstruction and die
+accounting. Append `--record FILE` to create a new private file on Unix
+(mode 0600). Keep it outside the checkout. Use `--replay FILE` instead to
+reapply the saved setup, windows, dice and orders, including rejections,
+without consulting the current policy. Replay checks the whole recording
+before printing. Invalid input or a differing attempt exits nonzero.
+The v1 format is limited to 64 KiB and detects accidental changes. It
+provides no authentication. Keep recordings and host output away from seats.
+
 ## Single-move example
 
 [The policy](src/movement.rs) takes the longest affordable prefix toward a goal
