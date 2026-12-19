@@ -1,0 +1,120 @@
+{
+  "page": 138,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "2edc1b08eb3a9f2bd8affac326211b354061a5881d94da802f7784340afd653d",
+  "readers": {
+    "a": "8aaeab11de5c9b21e6b339b6dbb88b095116961a359f3c9da2d8070c2cf1b9c3",
+    "b": "037ef5470101d89a9f1926ab2ab3bf7b2ce1942d8c4fdaa64efdb111ded5356c"
+  },
+  "reader_commits": {
+    "a": "511f7308c54f4359b23f24f8e0d2f462a72a6a98",
+    "b": "c1f9ef2e870d08577edc6dddb45011cbbd3c43fb"
+  },
+  "disposition": "Checked the title, four row groups, ten headings, all 320 body positions and four notes against the upright Commonwealth scan. Both readers agree on every body position. Restore a shared heading error and resolve one spacing difference. Amendments are recorded separately from print.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.47",
+      "field": "columns/8",
+      "a": "Close Assault Off/Def",
+      "b": "Close Assault Off/Def",
+      "scan": "Close Assasult Off/Def",
+      "reason": "The heading above Off/Def prints Assasult with an extra s after the second a. The key below the table spells Assault correctly."
+    },
+    {
+      "chart": "4.47",
+      "field": "notes/2",
+      "a": "* US tank. This affects solely the number of tanks that may be contained by a Commonwealth tank battalion-equivalent.",
+      "b": "*US tank. This affects solely the number of tanks that may be contained by a Commonwealth tank battalion-equivalent.",
+      "scan": "*US tank. This affects solely the number of tanks that may be contained by a Commonwealth tank battalion-equivalent.",
+      "reason": "The asterisk immediately precedes US in the left column, without a word space."
+    }
+  ],
+  "charts": {
+    "4.47": {
+      "shape": [
+        32,
+        10
+      ],
+      "group_spans": [],
+      "row_group_spans": [
+        [
+          1,
+          14
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          27,
+          30
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "markers": {
+        "*": [
+          [
+            8,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "†": [
+          [
+            14,
+            1
+          ]
+        ],
+        "‡": [
+          [
+            21,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            30,
+            1
+          ]
+        ]
+      },
+      "header_markers": {
+        "*": [
+          10
+        ]
+      },
+      "unit": "Ratings per TOE Strength Point of the named weapon system. CPA in Capability Points, Fuel Rate in Fuel Points per five movement CP or fraction (§49.13), BAR in breakdown column shifts.",
+      "cases": [
+        "4.47"
+      ],
+      "finding": "Rows 1–14 are tanks. Columns 2, 9 and 10 give CPA, Fuel Rate and BAR. The key distinguishes 0 (no shift) from the dash (not applicable or zero). The asterisk appears both on BAR and on three US tank names. The US tank note concerns battalion size. The dagger note continues in the right column. Preserve the parenthesized ratings and the double dagger on the three self-propelled guns."
+    }
+  },
+  "amendments": {
+    "addendum-23-15": "PDF p. 45 limits Scorpion engineer status to anti-minefield work with at least six Scorpion TOE Strength Points in the battalion and forbids their transfer. This qualifies the dagger note without changing row 14.",
+    "sep1979-017": "September 1979 print p. 1, middle column, §4.47 confirms A9 Cruiser armor protection 1 (row 1, column 7). The omission is in the Axis copy on PDF p. 179. The reference to §21.14 for standard BAR leaves the individual tank and SP gun ratings intact.",
+    "sep1979-052": "September 1979 print p. 2, left column, §21.12 corrects the Italian M 13/40 example only. The Commonwealth Sherman retains BAR 0.",
+    "sep1979-096": "September 1979 print p. 2, right column, §49.1 assigns rate 1 to trucks and Recce/AC units. It does not change the tank rates.",
+    "sep1979-097": "September 1979 print p. 2, right column, §49.13 limits the note to land units."
+  },
+  "reading_sha256": "5b26cc51b35d61687016cddb8a7423cfb9730e8a025afffd0b29afc2525c5665"
+}
