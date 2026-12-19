@@ -1,0 +1,30 @@
+{
+  "title": "Forces Supply Summary",
+  "page": 180,
+  "panel": "011",
+  "review": "data/logs/reviews/supplies.md",
+  "role": "Logistics Commander group by possible correspondence to §4.55.",
+  "purpose": "Compare projected requirements with stock currently available.",
+  "rules": ["rule-4-55", "rule-49-0", "rule-50-0", "rule-51-0", "rule-51-12", "rule-53-12", "rule-54-11"],
+  "timing": null,
+  "visibility_evidence": "Patrol does not reveal supply state. Truck and replacement numbers and types are secret.",
+  "issues": ["Forces Supply Summary is the printed title. Whether this is the General Supply Net Sheet in §4.55 is unresolved. The p. 180 contents use Forces Supply Summary Sheet.", "The form distinguishes needed quantities from current availability. Do not treat a forecast or a requisition as stock."],
+  "unmapped": ["§4.55 discusses incoming supplies. No dedicated incoming quantity column is printed."],
+  "september": [],
+  "families": [
+    {"ids": ["needed.stores_weekly"], "type": "text", "basis": "printed", "purpose": "Stores needed once a week.", "unit": "Stores Points", "timing": "Once per game-week for units collectively. Prisoners have a separate per-Operations Stage requirement.", "rules": ["rule-51-0", "rule-51-11", "rule-51-12"], "issue": "Printed weekly exception under the per-Opstage heading."},
+    {"ids": ["needed.truck_convoy_points"], "type": "text", "basis": "printed", "purpose": "Total truck requirement.", "unit": "Convoy Points", "timing": "Per Operations Stage.", "rules": ["rule-53-12", "rule-53-13"], "issue": "The header says Convoy Pts. No conversion is supplied here."},
+    {"ids": ["needed.air_fuel"], "type": "text", "basis": "printed", "purpose": "Air Force fuel needed.", "unit": "Fuel Points", "timing": "Per Operations Stage.", "rules": ["rule-38-21", "rule-49-11"]},
+    {"ids": ["needed.combat_fuel"], "type": "text", "basis": "printed", "purpose": "Combat unit fuel needed.", "unit": "Fuel Points", "timing": "Per Operations Stage.", "rules": ["rule-49-11"]},
+    {"ids": ["needed.maximum_fuel"], "type": "text", "basis": "printed", "purpose": "Maximum on the combat unit fuel line.", "unit": "Fuel Points", "timing": "Per Operations Stage.", "rules": ["rule-49-11"], "issue": "No calculation is printed."},
+    {"ids": ["needed.minimum_fuel"], "type": "text", "basis": "printed", "purpose": "Minimum on the combat unit fuel line.", "unit": "Fuel Points", "timing": "Per Operations Stage.", "rules": ["rule-49-11"], "issue": "No calculation is printed."},
+    {"ids": ["needed.combat_ammo"], "type": "text", "basis": "printed", "purpose": "Combat unit ammunition needed.", "unit": "Ammunition Points", "timing": "Per Operations Stage.", "rules": ["rule-50-0", "rule-50-11"]},
+    {"ids": ["needed.air_ammo"], "type": "text", "basis": "printed", "purpose": "Air Force ammunition needed.", "unit": "Ammunition Points", "timing": "Per Operations Stage.", "rules": ["rule-38-43", "rule-38-44", "rule-50-11"]},
+    {"ids": ["page"], "type": "text", "basis": "printed", "purpose": "Page reference in the Dump/Trucks heading.", "unit": null, "timing": null, "rules": [], "issue": "The referenced document is unspecified."},
+    {"ids": ["available.{01-07}.dump_or_trucks"], "type": "text", "basis": "printed", "purpose": "Dump or trucks holding the available stock.", "unit": null, "timing": "Currently available.", "rules": ["rule-53-12", "rule-54-11"]},
+    {"ids": ["available.{01-07}.ammo"], "type": "text", "basis": "printed", "purpose": "Ammunition on hand in the named dump or trucks.", "unit": "Ammunition Points", "timing": "Currently available.", "rules": ["rule-50-0", "rule-50-11"]},
+    {"ids": ["available.{01-07}.fuel"], "type": "text", "basis": "printed", "purpose": "Fuel on hand in the named dump or trucks.", "unit": "Fuel Points", "timing": "Currently available.", "rules": ["rule-49-0", "rule-49-11"]},
+    {"ids": ["available.{01-07}.stores"], "type": "text", "basis": "printed", "purpose": "Stores on hand in the named dump or trucks.", "unit": "Stores Points", "timing": "Currently available.", "rules": ["rule-51-0", "rule-51-11", "rule-51-12"]},
+    {"ids": ["available.{01-07}.water"], "type": "text", "basis": "printed", "purpose": "Water on hand in the named dump or trucks.", "unit": "Water Points", "timing": "Currently available.", "rules": ["rule-52-41", "rule-52-42"]}
+  ]
+}

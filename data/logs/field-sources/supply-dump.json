@@ -1,0 +1,22 @@
+{
+  "title": "Supply Dump Control Sheet",
+  "page": 181,
+  "panel": "113",
+  "review": "data/logs/reviews/supplies.md",
+  "role": "Logistics Commander. Air Marshal usually also records aircraft supply expenditures here.",
+  "purpose": "Track the location and stocks of individual supply dumps.",
+  "rules": ["rule-4-55", "rule-4-54", "rule-49-0", "rule-50-0", "rule-54-11", "rule-54-12", "rule-54-13", "rule-32-2", "rule-49-17"],
+  "timing": null,
+  "visibility_evidence": "Dummy dumps are revealed only on enemy entry or bombing or strafing of their hex. Patrol does not reveal supply state. Truck and replacement numbers and types are secret. In an emergency siphoning request §49.17 calls for the enemy to supply the available Fuel Point count.",
+  "issues": ["Separating active and less-used dumps is advice. The number of rows does not set storage capacity.", "Fuel may also appear on TOE sheets. The forms do not settle conflicting quantities.", "Under abstract logistics §32.2 allows dump, truck convoy and TOE records for supply unit Ammo and Fuel Points.", "§4.55 uses the plural Supply Dumps. §4.54 and the panel use singular Dump."],
+  "unmapped": [],
+  "september": [],
+  "families": [
+    {"ids": ["dumps.{01-12}.hex"], "type": "text", "basis": "printed", "purpose": "Supply dump hex.", "unit": null, "timing": null, "rules": ["rule-54-11", "rule-54-12"]},
+    {"ids": ["dumps.{01-12}.number"], "type": "text", "basis": "printed", "purpose": "Supply dump counter identifier. §4.55 gives the number no effect.", "unit": null, "timing": null, "rules": []},
+    {"ids": ["dumps.{01-12}.ammo"], "type": "text", "basis": "printed", "purpose": "Ammunition held at this dump.", "unit": "Ammunition Points", "timing": "§50.15 expends ammunition when used and calls for reducing the corresponding level.", "rules": ["rule-50-0", "rule-50-11", "rule-50-15"]},
+    {"ids": ["dumps.{01-12}.fuel"], "type": "text", "basis": "printed", "purpose": "Fuel held at this dump.", "unit": "Fuel Points", "timing": "§49.0 recommends immediately recording fuel level changes from use, evaporation, spillage or arrivals.", "rules": ["rule-49-0", "rule-49-11"]},
+    {"ids": ["dumps.{01-12}.stores"], "type": "text", "basis": "printed", "purpose": "Stores held at this dump.", "unit": "Stores Points", "timing": null, "rules": ["rule-51-0", "rule-51-11", "rule-51-12"]},
+    {"ids": ["dumps.{01-12}.water"], "type": "text", "basis": "printed", "purpose": "Water held at this dump.", "unit": "Water Points", "timing": null, "rules": ["rule-52-41", "rule-52-42"]}
+  ]
+}

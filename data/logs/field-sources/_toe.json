@@ -1,0 +1,17 @@
+[
+  {"ids": ["notes"], "type": "text", "basis": "printed", "purpose": "Paper Notes for attachment, supply status or water needs. CP tracking is permitted on the sheet without a prescribed box.", "unit": null, "timing": "Water needs may be recorded per Operations Stage.", "rules": ["rule-6-14", "rule-52-41", "rule-52-42"], "issue": "A paper field. The digital entry note is separate."},
+  {"ids": ["combat.anti_aircraft"], "type": "text", "basis": "printed", "purpose": "Anti-aircraft strength, usually the maximum.", "unit": "Actual Points", "timing": "Running totals recommended.", "rules": ["rule-11-36"]},
+  {"ids": ["combat.barrage"], "type": "text", "basis": "printed", "purpose": "Barrage strength, usually the maximum.", "unit": "Actual Points", "timing": "Running totals recommended.", "rules": ["rule-11-36"]},
+  {"ids": ["combat.anti_armor"], "type": "text", "basis": "printed", "purpose": "Anti-armor strength, usually the maximum.", "unit": "Actual Points", "timing": "Running totals recommended.", "rules": ["rule-11-36"]},
+  {"ids": ["combat.offense"], "type": "text", "basis": "printed", "purpose": "Actual points for offensive Close Assault, usually the maximum.", "unit": "Actual Points", "timing": "Running totals recommended.", "rules": ["rule-11-36"]},
+  {"ids": ["combat.defense"], "type": "text", "basis": "printed", "purpose": "Actual points for defensive Close Assault, usually the maximum.", "unit": "Actual Points", "timing": "Running totals recommended.", "rules": ["rule-11-36"]},
+  {"ids": ["combat.cohesion"], "type": "text", "basis": "printed", "purpose": "Cohesion of the parent unit.", "unit": "Cohesion level", "timing": null, "rules": []},
+  {"ids": ["ammo.trucks"], "type": "text", "basis": "printed", "purpose": "Number and type of attached trucks carrying ammunition.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-11"]},
+  {"ids": ["ammo.points"], "type": "text", "basis": "printed", "purpose": "Ammunition carried by attached trucks.", "unit": "Ammunition Points", "timing": "§50.15 expends ammunition when used and calls for reducing the corresponding level.", "rules": ["rule-50-0", "rule-50-11", "rule-50-15"]},
+  {"ids": ["fuel.trucks"], "type": "text", "basis": "printed", "purpose": "Number and type of attached trucks carrying fuel.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-11"]},
+  {"ids": ["fuel.points"], "type": "text", "basis": "printed", "purpose": "Fuel carried by attached trucks.", "unit": "Fuel Points", "timing": "§49.0 recommends immediately recording fuel level changes from use, evaporation, spillage or arrivals.", "rules": ["rule-49-0", "rule-49-11"]},
+  {"ids": ["stores.trucks"], "type": "text", "basis": "printed", "purpose": "Number and type of attached trucks carrying stores.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-11"]},
+  {"ids": ["stores.points"], "type": "text", "basis": "printed", "purpose": "Stores carried by attached trucks.", "unit": "Stores Points", "timing": null, "rules": ["rule-51-0", "rule-51-11", "rule-51-12"]},
+  {"ids": ["water.trucks"], "type": "text", "basis": "printed", "purpose": "Number and type of attached trucks carrying water.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-11"]},
+  {"ids": ["water.points"], "type": "text", "basis": "printed", "purpose": "Water carried by attached trucks.", "unit": "Water Points", "timing": null, "rules": ["rule-52-41", "rule-52-42"]}
+]

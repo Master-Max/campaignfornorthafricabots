@@ -1,0 +1,18 @@
+{
+  "status": "Provisional field interpretation. The independent comparisons cover the paper layout.",
+  "rules": ["rule-4-5", "rule-4-51", "addendum-3-6", "addendum-3-61", "addendum-3-62", "rule-3-1"],
+  "review": "docs/record-keeping-review.md",
+  "rulebook": "data/rulebook/rulebook.md",
+  "september": "data/external/sep1979-crosswalk.json",
+  "role_scope": "The group describes customary use. Players may copy sheets or devise other records.",
+  "visibility": "Opposing counter attributes are hidden unless explicitly disclosed. Stack inspection does not reveal contents. The at-press list is partial.",
+  "field_permissions": null,
+  "authoritative_copy": null,
+  "handoff": null,
+  "update_deadline": null,
+  "retention": null,
+  "history": "The digital record preserves edits in append order. Blank values do not establish zero.",
+  "entry_note": "Separate digital annotation. It may contain private information but appears in review and rendered output. No access control is provided.",
+  "annotation": "data/evidence/annotations/record-keeping.json",
+  "update_scope": "Times describe the cited activity or quantity. Only explicit recording directions establish when to edit it."
+}

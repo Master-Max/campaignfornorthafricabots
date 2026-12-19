@@ -10,6 +10,7 @@ from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+SOURCES = ROOT / "data/logs/field-sources"
 
 
 @cache
@@ -18,6 +19,77 @@ def forms():
         f["id"]: f
         for f in json.loads((ROOT / "data/logs/forms.json").read_text())["forms"]
     }
+
+
+def _expand(pattern):
+    """Expand only the two-digit inclusive ranges used on the paper forms."""
+    match = re.search(r"\{([0-9]{2})-([0-9]{2})\}", pattern)
+    if not match:
+        if not re.fullmatch(r"[a-z0-9_.]+", pattern):
+            raise ValueError(f"Invalid field pattern {pattern!r}")
+        yield pattern
+        return
+    first, last = map(int, match.groups())
+    if not 1 <= first <= last:
+        raise ValueError(f"Invalid field range {pattern!r}")
+    for row in range(first, last + 1):
+        yield from _expand(
+            pattern[: match.start()] + f"{row:02}" + pattern[match.end() :]
+        )
+
+
+def _field_map(families):
+    fields = {}
+    for family in families:
+        if not family["ids"]:
+            raise ValueError("Empty field family")
+        for pattern in family["ids"]:
+            for key in _expand(pattern):
+                if key in fields:
+                    raise ValueError(f"Multiple source mappings for {key}")
+                fields[key] = family
+    return fields
+
+
+def source(form, field=None):
+    """Read the requested sheet's evidence without opening logs or the full catalog."""
+    if not isinstance(form, str) or not re.fullmatch(r"[a-z]+(?:-[a-z]+)*", form):
+        raise ValueError(f"Unknown form {form!r}")
+    path = SOURCES / f"{form}.json"
+    if not path.is_file():
+        raise ValueError(f"Unknown form {form!r}")
+    sheet = json.loads(path.read_bytes())
+    families = sheet.pop("families")
+    if sheet.pop("toe", False):
+        families.extend(json.loads((SOURCES / "_toe.json").read_bytes()))
+    fields = _field_map(families)
+    result = {
+        "form": form,
+        "scope": json.loads((SOURCES / "_common.json").read_bytes()),
+        **sheet,
+        "scan": f"source/CampaignNorthAfrica.pdf#page={sheet['page']}",
+    }
+    if field is None:
+        return {**result, "field_count": len(fields), "families": families}
+    if not isinstance(field, str) or field not in fields:
+        raise ValueError(f"Unknown field {field!r} on {form}")
+    return {**result, "field": {"id": field, **fields[field]}}
+
+
+def validate_sources():
+    """Compare the finite source families with every independent catalog ID."""
+    names = {p.stem for p in SOURCES.glob("[a-z]*.json")}
+    if names != forms().keys():
+        raise ValueError(f"Form mismatch {sorted(names ^ forms().keys())}")
+    for name, catalog in forms().items():
+        sheet = source(name)
+        if any(sheet[key] != catalog[key] for key in ("page", "panel", "title")):
+            raise ValueError(f"Source location or title mismatch on {name}")
+        fields = _field_map(sheet["families"])
+        actual = {key: family["type"] for key, family in fields.items()}
+        expected = {f["id"]: f["type"] for f in catalog["fields"]}
+        if actual != expected or len(expected) != len(catalog["fields"]):
+            raise ValueError(f"Field ID, type or count mismatch on {name}")
 
 
 def new(form):
@@ -131,13 +203,23 @@ def render(log, *, background="native", pdf=ROOT / "source/CampaignNorthAfrica.p
 
 
 def main():
+    def catalog_form(name):
+        if name not in forms():
+            raise argparse.ArgumentTypeError(f"Unknown form {name!r}")
+        return name
+
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("list")
     describe = commands.add_parser("fields")
-    describe.add_argument("form", choices=forms())
+    describe.add_argument("form", type=catalog_form)
+    mapping = commands.add_parser(
+        "source", help="paper meaning and evidence for a form or field"
+    )
+    mapping.add_argument("form")
+    mapping.add_argument("field", nargs="?")
     create = commands.add_parser("new")
-    create.add_argument("form", choices=forms())
+    create.add_argument("form", type=catalog_form)
     write = commands.add_parser("append")
     read = commands.add_parser("review")
     draw = commands.add_parser("render")
@@ -158,6 +240,10 @@ def main():
                 print(f"{f['id']:20} {len(f['fields']):4}   {f['title']}")
         elif args.action == "fields":
             print(json.dumps(forms()[args.form], indent=2, ensure_ascii=False))
+        elif args.action == "source":
+            print(
+                json.dumps(source(args.form, args.field), indent=2, ensure_ascii=False)
+            )
         elif args.action == "new":
             args.path.parent.mkdir(parents=True, exist_ok=True)
             with args.path.open("x", encoding="utf-8") as stream:

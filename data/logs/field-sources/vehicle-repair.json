@@ -1,0 +1,20 @@
+{
+  "title": "Vehicle Repair Control Sheet",
+  "page": 181,
+  "panel": "111",
+  "review": "data/logs/reviews/vehicles.md",
+  "role": "Rear Area Commander",
+  "purpose": "Track broken-down vehicles, destroyed tanks and abandoned vehicles.",
+  "rules": ["rule-4-53", "rule-21-63", "addendum-21-63", "rule-21-67", "rule-22-11", "rule-22-12", "rule-53-31", "rule-53-32", "rule-14-54", "rule-21-42"],
+  "timing": "§21.42 calls for a record on breakdown. Repairs occur in the phasing player’s Repair Phase each Operations Stage. When towing only part of a group, the owner adds a marker at the new location and adjusts the sheet.",
+  "visibility_evidence": "Contents of broken-down vehicle, destroyed tank and abandoned vehicle markers are secret.",
+  "issues": ["The print does not supply a controlled list of State entries.", "The vehicle review cites §22.11 for timing. PDF p. 34 places eligibility in §22.11 and repair timing in §22.12."],
+  "unmapped": ["Unlabelled line above the column headings. Its purpose is unknown and it has no catalog ID.", "§21.42 names a Broken Down Vehicles Sheet and numbered markers. There is no separate marker number column here."],
+  "september": [],
+  "families": [
+    {"ids": ["vehicles.{01-21}.location"], "type": "text", "basis": "printed", "purpose": "Vehicle location.", "unit": null, "timing": "When towing only part of a group, the owner adds a marker at the new location and adjusts the sheet.", "rules": ["rule-21-63", "addendum-21-63", "rule-21-67"]},
+    {"ids": ["vehicles.{01-21}.type"], "type": "text", "basis": "printed", "purpose": "Type of vehicle.", "unit": null, "timing": null, "rules": []},
+    {"ids": ["vehicles.{01-21}.count"], "type": "text", "basis": "printed", "purpose": "Number of vehicles.", "unit": "Vehicles", "timing": "When towing only part of a group, the owner adds a marker at the new location and adjusts the sheet.", "rules": ["addendum-21-63"]},
+    {"ids": ["vehicles.{01-21}.state"], "type": "text", "basis": "printed", "purpose": "Condition of the vehicle or group.", "unit": null, "timing": null, "rules": ["rule-22-11", "rule-53-31", "rule-53-32"]}
+  ]
+}

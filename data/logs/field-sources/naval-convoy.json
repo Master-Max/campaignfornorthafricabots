@@ -1,0 +1,26 @@
+{
+  "title": "Naval Log Convoy Sheet",
+  "page": 181,
+  "panel": "101",
+  "review": "data/logs/reviews/convoy-pow.md",
+  "role": "Rear Area Commander",
+  "purpose": "Plan Axis strategic naval convoys and record tactical shipping by either player.",
+  "rules": ["rule-4-53", "rule-56-0", "rule-56-12", "rule-56-16", "rule-56-25", "rule-56-27", "rule-56-28", "addendum-20-63", "rule-56-31", "rule-56-32", "rule-30-51", "rule-30-55", "rule-47-63"],
+  "timing": "Plan Axis strategic convoys and choose lanes one Game-Turn ahead. Schedule Axis pool replacements at least two weeks ahead. Axis coastal shipping uses the Truck Convoy Phase and Commonwealth transfers the Truck Convoy Segment.",
+  "visibility_evidence": "Truck and replacement numbers and types are secret. Successful Commonwealth convoy reconnaissance discloses the category totals in §47.63 only.",
+  "issues": ["The printed Naval Log Convoy Sheet is called Naval Convoy Log Sheet in §4.53 and Convoy Control Sheet in §56.16.", "Axis strategic lane endpoints fix the destination. The rule also describes tactical shipping. A lane alone cannot record every location or port transfer.", "Distinguish planned cargo, losses, landed items and unloading capacity. Compare September §§41.65G, 41.67, 56.25, 56.29 and 56.31.", "Compare September §§30.5 and 30.55–30.59 for Commonwealth transfer and port qualifications."],
+  "unmapped": ["No separate location, destination or transit column. No second set of columns for actual surviving cargo."],
+  "september": ["sep1979-065", "sep1979-066", "sep1979-067", "sep1979-068", "sep1979-069", "sep1979-084", "sep1979-085", "sep1979-106", "sep1979-107", "sep1979-108"],
+  "families": [
+    {"ids": ["convoys.{01-24}.lane"], "type": "text", "basis": "printed", "purpose": "Convoy lane. For Axis strategic convoys this identifies the origin and destination ports.", "unit": null, "timing": "Axis Convoy Planning Phase. A convoy to a captured destination is cancelled.", "rules": ["rule-56-11", "rule-56-15", "rule-56-25"]},
+    {"ids": ["convoys.{01-24}.game_turn"], "type": "text", "basis": "printed", "purpose": "Game-Turn of arrival.", "unit": "Game-Turn", "timing": "Planned Axis convoy arrival. The printed Arrives heading covers both time columns.", "rules": ["rule-56-0", "rule-56-21"]},
+    {"ids": ["convoys.{01-24}.op_stage"], "type": "text", "basis": "printed", "purpose": "Operations Stage of arrival.", "unit": "Operations Stage", "timing": "Planned Axis convoy arrival. The printed Arrives heading covers both time columns.", "rules": ["rule-56-25", "addendum-20-63"], "issue": "§56.25 fixes lanes and destinations. Allocation to any stage unless already designated is a September clarification."},
+    {"ids": ["convoys.{01-24}.tonnage"], "type": "text", "basis": "printed", "purpose": "Shipping weight.", "unit": "Tons", "timing": null, "rules": ["rule-56-12", "rule-56-21", "rule-56-23", "rule-54-5"]},
+    {"ids": ["convoys.{01-24}.ammo"], "type": "text", "basis": "printed", "purpose": "Supplies carried as cargo, ammunition.", "unit": null, "timing": null, "rules": ["rule-56-16", "rule-56-22", "rule-56-23", "rule-54-5"], "issue": "The supply column does not specify weight versus points. The separate Tonnage column uses tons."},
+    {"ids": ["convoys.{01-24}.fuel"], "type": "text", "basis": "printed", "purpose": "Supplies carried as cargo, fuel.", "unit": null, "timing": null, "rules": ["rule-56-16", "rule-56-22", "rule-56-23", "rule-54-5"], "issue": "The supply column does not specify weight versus points. The separate Tonnage column uses tons."},
+    {"ids": ["convoys.{01-24}.stores"], "type": "text", "basis": "printed", "purpose": "Supplies carried as cargo, stores.", "unit": null, "timing": null, "rules": ["rule-56-16", "rule-56-22", "rule-56-23", "rule-54-5"], "issue": "The supply column does not specify weight versus points. The separate Tonnage column uses tons."},
+    {"ids": ["convoys.{01-24}.trucks"], "type": "text", "basis": "printed", "purpose": "Trucks listed under Supplies.", "unit": null, "timing": null, "rules": ["rule-53-0", "rule-56-16", "rule-54-5"], "issue": "The column does not distinguish Truck Points from shipping weight."},
+    {"ids": ["convoys.{01-24}.infantry"], "type": "text", "basis": "printed", "purpose": "Infantry replacements.", "unit": "Replacement Points", "timing": "Axis pool shipments scheduled at least two weeks ahead.", "rules": ["rule-56-24", "addendum-20-63"]},
+    {"ids": ["convoys.{01-24}.other"], "type": "text", "basis": "printed", "purpose": "Other replacements.", "unit": "Replacement Points", "timing": "Axis pool shipments scheduled at least two weeks ahead.", "rules": ["rule-56-24", "addendum-20-63"]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Field Commander Control Sheet",
+  "page": 181,
+  "panel": "103",
+  "review": "data/logs/reviews/field-commander.md",
+  "role": "Field Commander and frontline combat players",
+  "purpose": "Coordinate a row per controlled map counter and estimate collective Stores.",
+  "rules": ["rule-4-52", "rule-6-14", "rule-11-36"],
+  "timing": null,
+  "visibility_evidence": "Parent strengths are hidden until attack. Land combat generally discloses totals without identifying contributors. Truck numbers and types are secret.",
+  "issues": ["§4.52 describes Barrage Actual Points. The sheet prints Breakdown Points and has no separate Barrage column.", "The front line and other Stores estimates are approximate. No formula or total is printed."],
+  "unmapped": ["No dedicated Barrage space identified."],
+  "september": [],
+  "families": [
+    {"ids": ["stores.total"], "type": "text", "basis": "unlabelled", "purpose": "Left area under Stores. Its specific use is unknown.", "unit": null, "timing": "Once per game-week for units collectively. Prisoners have a separate per-Operations Stage requirement.", "rules": ["rule-51-11", "rule-51-12"], "issue": "The catalog calls this Total without a printed Total label."},
+    {"ids": ["stores.front_line"], "type": "text", "basis": "printed", "purpose": "Approximate front line Stores requirement.", "unit": "Stores Points", "timing": "Once per game-week for units collectively. Prisoners have a separate per-Operations Stage requirement.", "rules": ["rule-51-11", "rule-51-12"], "issue": "The catalog omits the printed “(approx)” qualifier."},
+    {"ids": ["stores.other"], "type": "text", "basis": "printed", "purpose": "Approximate other Stores requirement.", "unit": "Stores Points", "timing": "Once per game-week for units collectively. Prisoners have a separate per-Operations Stage requirement.", "rules": ["rule-51-11", "rule-51-12"], "issue": "The catalog omits the printed “(approx)” qualifier."},
+    {"ids": ["units.{01-15}.unit"], "type": "text", "basis": "printed", "purpose": "Identity of the controlled counter.", "unit": null, "timing": null, "rules": []},
+    {"ids": ["units.{01-15}.cpa"], "type": "text", "basis": "printed", "purpose": "Capability Point Allowance.", "unit": "Capability Points", "timing": "Across both players’ portions of the Operations Stage.", "rules": ["rule-6-11", "rule-6-14"]},
+    {"ids": ["units.{01-15}.cp_expended"], "type": "text", "basis": "printed", "purpose": "Capability Points spent by this unit. The TOE sheet is also permitted.", "unit": "Capability Points", "timing": "Across both players’ portions of the Operations Stage.", "rules": ["rule-6-14"]},
+    {"ids": ["units.{01-15}.cohesion"], "type": "text", "basis": "printed", "purpose": "Current cohesion level.", "unit": "Cohesion level", "timing": null, "rules": []},
+    {"ids": ["units.{01-15}.breakdown_points"], "type": "text", "basis": "conflict", "purpose": "Breakdown accumulated from terrain and crossings.", "unit": "Breakdown Points", "timing": "Across both players’ portions of the Operations Stage.", "rules": ["rule-21-21", "rule-21-25", "rule-21-26"], "issue": "Do not substitute the Barrage space described by §4.52."},
+    {"ids": ["units.{01-15}.offense"], "type": "text", "basis": "printed", "purpose": "Actual points for offensive Close Assault.", "unit": "Actual Points", "timing": null, "rules": ["rule-11-36"]},
+    {"ids": ["units.{01-15}.defense"], "type": "text", "basis": "printed", "purpose": "Actual points for defensive Close Assault.", "unit": "Actual Points", "timing": null, "rules": ["rule-11-36"]},
+    {"ids": ["units.{01-15}.ammo"], "type": "text", "basis": "printed", "purpose": "Ammunition reserves.", "unit": "Ammunition Points", "timing": "§50.15 expends ammunition when used and calls for reducing the corresponding level.", "rules": ["rule-50-0", "rule-50-11", "rule-50-15"]},
+    {"ids": ["units.{01-15}.fuel"], "type": "text", "basis": "printed", "purpose": "Fuel reserves.", "unit": "Fuel Points", "timing": "§49.0 recommends immediately recording fuel level changes from use, evaporation, spillage or arrivals.", "rules": ["rule-49-0", "rule-49-11"]},
+    {"ids": ["remarks.{01-02}.left", "remarks.{01-02}.center", "remarks.{01-02}.right"], "type": "text", "basis": "unlabelled", "purpose": "Open bottom space. §4.52 suggests notes about attached units.", "unit": null, "timing": null, "rules": [], "issue": "No printed Remarks label or separate meaning for the six positions."}
+  ]
+}

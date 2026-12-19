@@ -1,0 +1,19 @@
+{
+  "title": "Air Mission Control Sheet",
+  "page": 181,
+  "panel": "102",
+  "review": "data/logs/reviews/air.md",
+  "role": "Air Marshal",
+  "purpose": "Coordinate missions by hex and contributing squadron.",
+  "rules": ["rule-4-54", "rule-39-12", "rule-39-13", "rule-39-14"],
+  "timing": "Assignments for the Operations Stage or Game-Turn. Tactical support is per stage and strategic missions are in the Strategic Air Phase.",
+  "visibility_evidence": "Exact opposing makes are disclosed in air-to-air combat. Pilot ratings are secret until combat. Land units without anti-air TOE strength or an SGSU in a bombed or strafed hex learn only the mission type.",
+  "issues": ["The heading is Air Mission Control Sheet. §4.54 describes an Air Mission Log Sheet. The p. 180 contents also use Air Mission Log Sheet.", "No printed convention links a base column to a contributing squadron. Preserve that association separately if known."],
+  "unmapped": ["No dedicated squadron identifier or stage column."],
+  "september": [],
+  "families": [
+    {"ids": ["missions.{01-25}.target_hex"], "type": "text", "basis": "positional", "purpose": "Target hex for this row.", "unit": null, "timing": null, "rules": [], "issue": "The Target Hex strip is unruled. The 25 divisions are imposed by the catalog."},
+    {"ids": ["missions.{01-25}.mission_type"], "type": "text", "basis": "printed", "purpose": "Mission type for this row.", "unit": null, "timing": null, "rules": ["rule-39-13", "rule-39-14"]},
+    {"ids": ["missions.{01-25}.base_{01-25}"], "type": "text", "basis": "positional", "purpose": "Position in the Base of Origin grid. Cell contents are unknown.", "unit": null, "timing": null, "rules": [], "issue": "No individual base identities or cell notation are printed. The column number conveys position only."}
+  ]
+}

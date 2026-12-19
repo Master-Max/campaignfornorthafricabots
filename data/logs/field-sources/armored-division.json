@@ -1,0 +1,31 @@
+{
+  "title": "Armored Division Log Sheet",
+  "page": 180,
+  "panel": "000",
+  "review": "data/logs/reviews/land-units.md",
+  "role": "Field Commander and frontline combat players",
+  "purpose": "Record a German division or an Allied or Italian armored division with its component strengths, ratings, attached trucks and supplies.",
+  "rules": ["rule-4-52", "addendum-3-1", "rule-6-14", "rule-8-96", "rule-11-36", "rule-19-14", "rule-19-3", "rule-19-5", "rule-19-45", "rule-19-62", "addendum-19-62", "rule-19-66", "rule-53-11", "rule-32-2", "rule-2-2", "rule-9-21", "rule-11-0", "rule-12-12", "rule-16-12", "rule-19-2", "rule-49-17"],
+  "timing": "Record new assignments or reassignments in the player’s Reorganization Segment. Track CP spending through both players’ portions of the Operations Stage.",
+  "visibility_evidence": "Parent strengths are hidden until attack. Land combat generally discloses totals without identifying contributors. Truck numbers and types are secret. Players secretly record gun positions on a TOE sheet or other paper at the start of a Combat Segment. In an emergency siphoning request §49.17 calls for the enemy to supply the available Fuel Point count.",
+  "issues": ["A detached assigned unit retains its organizational place. Additional attachments are separate. A multi-weapon unit can occupy multiple boxes.", "§4.52 calls the attachment chart Formation Attachment. §19.5 calls it Maximum Attachment. Compare September §§19.14 and 19.5.", "Control under §8.96 when assignment and attachment differ remains disputed. September §59.45 qualifies initial loading.", "The bottom strip has no printed Reserves heading. The catalog prefix does not establish reserve status.", "Under abstract logistics §32.2 allows dump, truck convoy and TOE records for supply unit Ammo and Fuel Points.", "Temporary detachment differs from elimination. The §19.62 addition addresses a place already taken when a unit is recreated. It does not require automatic loss of the place."],
+  "unmapped": ["No specific CP expenditure box.", "No dedicated spaces for gun positions, patrol assignments or resulting casualties. §16.12 calls for the latter two on the TOE sheet."],
+  "september": ["sep1979-045", "sep1979-046", "sep1979-110"],
+  "toe": true,
+  "families": [
+    {"ids": ["division"], "type": "text", "basis": "printed", "purpose": "Historical division identity.", "unit": null, "timing": null, "rules": []},
+    {"ids": ["basic_morale"], "type": "text", "basis": "printed", "purpose": "Basic morale rating.", "unit": "Morale rating", "timing": null, "rules": []},
+    {"ids": ["headquarters"], "type": "text", "basis": "symbol", "purpose": "Headquarters details in the HQ symbol.", "unit": null, "timing": null, "rules": []},
+    {"ids": ["reserves.gun_points"], "type": "text", "basis": "printed", "purpose": "Gun points in the bottom strip.", "unit": "Gun Points", "timing": null, "rules": []},
+    {"ids": ["reserves.infantry_points"], "type": "text", "basis": "printed", "purpose": "Infantry points in the bottom strip.", "unit": "Infantry Points", "timing": null, "rules": []},
+    {"ids": ["reserves.trucks"], "type": "text", "basis": "printed", "purpose": "Truck entry in the bottom strip.", "unit": null, "timing": null, "rules": [], "issue": "The form does not specify how to subdivide this entry."},
+    {"ids": ["maneuver_support.{01-21}.unit"], "type": "text", "basis": "printed", "purpose": "Maneuver or support unit identity, strength, weapons and ratings in a free-form group.", "unit": null, "timing": null, "rules": [], "issue": "No fixed allocation between maneuver and support."},
+    {"ids": ["augmentation.{01-06}.unit"], "type": "text", "basis": "printed", "purpose": "Attachments above the normal organization.", "unit": null, "timing": null, "rules": ["rule-19-3", "rule-19-5"]},
+    {"ids": ["trucks.total.light"], "type": "text", "basis": "printed", "purpose": "Total attached light trucks.", "unit": "Truck Points", "timing": "Attachment changes normally occur in Organization.", "rules": ["rule-8-95", "rule-8-97", "rule-53-11"]},
+    {"ids": ["trucks.total.medium"], "type": "text", "basis": "printed", "purpose": "Total attached medium trucks.", "unit": "Truck Points", "timing": "Attachment changes normally occur in Organization.", "rules": ["rule-8-95", "rule-8-97", "rule-53-11"]},
+    {"ids": ["trucks.total.heavy"], "type": "text", "basis": "printed", "purpose": "Total attached heavy trucks.", "unit": "Truck Points", "timing": "Attachment changes normally occur in Organization.", "rules": ["rule-8-95", "rule-8-97", "rule-53-11"]},
+    {"ids": ["trucks.empty.light"], "type": "text", "basis": "printed", "purpose": "Empty attached light trucks.", "unit": "Truck Points", "timing": "Attachment changes normally occur in Organization.", "rules": ["rule-8-95", "rule-8-97", "rule-53-11"]},
+    {"ids": ["trucks.empty.medium"], "type": "text", "basis": "printed", "purpose": "Empty attached medium trucks.", "unit": "Truck Points", "timing": "Attachment changes normally occur in Organization.", "rules": ["rule-8-95", "rule-8-97", "rule-53-11"]},
+    {"ids": ["trucks.empty.heavy"], "type": "text", "basis": "printed", "purpose": "Empty attached heavy trucks.", "unit": "Truck Points", "timing": "Attachment changes normally occur in Organization.", "rules": ["rule-8-95", "rule-8-97", "rule-53-11"]}
+  ]
+}

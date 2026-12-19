@@ -1,0 +1,25 @@
+{
+  "title": "POW Control Sheet",
+  "page": 181,
+  "panel": "100",
+  "review": "data/logs/reviews/convoy-pow.md",
+  "role": "Rear Area Commander",
+  "purpose": "Track prisoners in camps and under escort, with separate guard and prisoner counts and expenditure.",
+  "rules": ["rule-4-53", "rule-28-11", "rule-28-13", "rule-28-14", "rule-28-17", "rule-28-22", "rule-28-23", "rule-28-24"],
+  "timing": "Track changes on surrender, escape, departure and guard return. Ordinary prisoner movement occurs in the captor’s Convoy Movement Segment.",
+  "visibility_evidence": "POW, camp and guard numbers and Axis nationality are secret.",
+  "issues": ["The lower columns continue the upper guard and prisoner order.", "§28.17 prints one Guard Point per 1 Prisoner Points when moving. September p. 2 substitutes five for one. Camp guards are a separate requirement."],
+  "unmapped": ["No separate guard infantry type column. Unit of origin alone does not identify type."],
+  "september": ["sep1979-062"],
+  "families": [
+    {"ids": ["camps.{01-06}.hex", "markers.{01-14}.hex"], "type": "text", "basis": "printed", "purpose": "Hex of the camp or marker pair.", "unit": null, "timing": null, "rules": ["rule-28-14"]},
+    {"ids": ["camps.{01-06}.camp"], "type": "text", "basis": "printed", "purpose": "Detention camp identifier.", "unit": null, "timing": null, "rules": ["rule-28-14", "rule-28-17"]},
+    {"ids": ["markers.{01-14}.guard_marker"], "type": "text", "basis": "printed", "purpose": "Guard marker identity.", "unit": null, "timing": null, "rules": ["rule-28-22"]},
+    {"ids": ["markers.{01-14}.prisoner_marker"], "type": "text", "basis": "printed", "purpose": "Prisoner marker identity.", "unit": null, "timing": null, "rules": ["rule-28-11", "rule-28-14"]},
+    {"ids": ["camps.{01-06}.guard_points", "markers.{01-14}.guard_points"], "type": "text", "basis": "printed", "purpose": "Guard strength.", "unit": "Guard Points", "timing": null, "rules": ["rule-28-17", "rule-28-22"], "issue": "Compare September §28.17 for the moving guard ratio."},
+    {"ids": ["camps.{01-06}.guard_cp", "markers.{01-14}.guard_cp"], "type": "text", "basis": "printed", "purpose": "Capability Points spent by guards.", "unit": "Capability Points", "timing": null, "rules": ["rule-28-22"]},
+    {"ids": ["camps.{01-06}.origin", "markers.{01-14}.origin"], "type": "text", "basis": "printed", "purpose": "Unit or units from which the guards were drawn.", "unit": null, "timing": "Unused Guard Points may return to their unit of origin.", "rules": ["rule-28-22"]},
+    {"ids": ["camps.{01-06}.prisoner_points", "markers.{01-14}.prisoner_points"], "type": "text", "basis": "printed", "purpose": "Captive strength.", "unit": "Prisoner Points", "timing": "Prisoner Stores apply per Operations Stage. Remove prisoners reaching their departure point.", "rules": ["rule-28-11", "rule-28-15", "rule-28-16", "rule-28-23", "rule-51-12"]},
+    {"ids": ["camps.{01-06}.prisoner_cp", "markers.{01-14}.prisoner_cp"], "type": "text", "basis": "printed", "purpose": "Capability Points spent by prisoners.", "unit": "Capability Points", "timing": "Movement in the captor’s Convoy Movement Segment. Separate free movement immediately on surrender.", "rules": ["rule-28-12", "rule-28-13"]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Truck and Major End Items Control Sheet",
+  "page": 180,
+  "panel": "010",
+  "review": "data/logs/reviews/vehicles.md",
+  "role": "Logistics Commander. Rear Area Commander usually also uses this sheet.",
+  "purpose": "Record truck convoy counters, loads, empty trucks and exchanged items. Three cargo lines correspond to each truck row in order, starting with 01–03 for row 01.",
+  "rules": ["rule-4-55", "rule-4-53", "rule-8-95", "rule-8-99", "rule-53-0", "rule-53-11", "rule-53-12", "rule-53-13", "rule-53-21", "rule-32-2", "rule-49-0", "rule-50-15", "rule-49-17"],
+  "timing": "Unattached convoy movement occurs in the Truck Convoy Movement Segment. First-line trucks are recorded on the parent TOE sheet.",
+  "visibility_evidence": "Truck and replacement numbers and types are secret. Patrol does not disclose attached trucks beyond motorization or reveal supply status. In an emergency siphoning request §49.17 calls for the enemy to supply the available Fuel Point count.",
+  "issues": ["The three middle lines have no printed assignment to specific types or loads. The capacity key is reference material.", "Compare September §59.45 for loading available trucks at scenario start.", "Under abstract logistics §32.2 allows dump, truck convoy and TOE records for supply unit Ammo and Fuel Points.", "§4.55 uses Trucks in the title. §49.0 calls for convoy fuel entries on a Truck Convoy Sheet. Its exact correspondence and the field for Fuel Points remain open."],
+  "unmapped": ["No writable fields in the capacity key. No dedicated notes or exchanged-items column.", "The capacity key gives na for light trucks carrying guns. This does not specify zero."],
+  "september": ["sep1979-110"],
+  "families": [
+    {"ids": ["trucks.{01-11}.hex"], "type": "text", "basis": "printed", "purpose": "Current truck counter hex.", "unit": null, "timing": null, "rules": ["rule-8-99", "rule-53-12"]},
+    {"ids": ["trucks.{01-11}.cp_expended"], "type": "text", "basis": "printed", "purpose": "Capability Points spent by the convoy.", "unit": "Capability Points", "timing": "Across both players’ portions of the Operations Stage.", "rules": ["rule-6-14", "rule-53-21", "rule-53-22"]},
+    {"ids": ["trucks.{01-11}.number"], "type": "text", "basis": "printed", "purpose": "Truck counter identifier.", "unit": null, "timing": null, "rules": ["rule-8-99", "rule-53-12"]},
+    {"ids": ["cargo.{01-33}.light"], "type": "text", "basis": "printed", "purpose": "Total light Truck Points.", "unit": "Truck Points", "timing": null, "rules": ["rule-53-0", "rule-53-12"]},
+    {"ids": ["cargo.{01-33}.medium"], "type": "text", "basis": "printed", "purpose": "Total medium Truck Points.", "unit": "Truck Points", "timing": null, "rules": ["rule-53-0", "rule-53-12"]},
+    {"ids": ["cargo.{01-33}.heavy"], "type": "text", "basis": "printed", "purpose": "Total heavy Truck Points.", "unit": "Truck Points", "timing": null, "rules": ["rule-53-0", "rule-53-12"]},
+    {"ids": ["cargo.{01-33}.ammo"], "type": "text", "basis": "printed", "purpose": "Trucks carrying ammunition.", "unit": null, "timing": "§50.15 requires unloading convoy ammunition before use.", "rules": ["rule-8-95", "rule-53-0", "rule-50-15"], "issue": "Printed “Trucks with” qualifies this column. The entry convention is unspecified. Do not read it as a supply point total."},
+    {"ids": ["cargo.{01-33}.fuel"], "type": "text", "basis": "printed", "purpose": "Trucks carrying fuel.", "unit": null, "timing": "§49.0 recommends immediately recording fuel level changes from use, evaporation, spillage or arrivals.", "rules": ["rule-8-95", "rule-53-0"], "issue": "Printed “Trucks with” qualifies this column. The entry convention is unspecified. Do not read it as a supply point total."},
+    {"ids": ["cargo.{01-33}.stores"], "type": "text", "basis": "printed", "purpose": "Trucks carrying stores.", "unit": null, "timing": null, "rules": ["rule-8-95", "rule-53-0"], "issue": "Printed “Trucks with” qualifies this column. The entry convention is unspecified. Do not read it as a supply point total."},
+    {"ids": ["cargo.{01-33}.water"], "type": "text", "basis": "printed", "purpose": "Trucks carrying water.", "unit": null, "timing": null, "rules": ["rule-8-95", "rule-53-0"], "issue": "Printed “Trucks with” qualifies this column. The entry convention is unspecified. Do not read it as a supply point total."},
+    {"ids": ["cargo.{01-33}.combat_arms_prisoners"], "type": "text", "basis": "printed", "purpose": "Combat arms or prisoners aboard.", "unit": null, "timing": null, "rules": ["rule-8-95", "rule-28-11"], "issue": "No single unit or prescribed split for this combined column."},
+    {"ids": ["empty.{01-11}.light"], "type": "text", "basis": "printed", "purpose": "Empty light trucks.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-0"]},
+    {"ids": ["empty.{01-11}.medium"], "type": "text", "basis": "printed", "purpose": "Empty medium trucks.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-0"]},
+    {"ids": ["empty.{01-11}.heavy"], "type": "text", "basis": "printed", "purpose": "Empty heavy trucks.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-0"]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Supply Requisition Form",
+  "page": 180,
+  "panel": "011",
+  "review": "data/logs/reviews/supplies.md",
+  "role": "Logistics Commander distributes forms to Field Commanders and Air Marshals.",
+  "purpose": "Request supplies, trucks and replacements for a unit.",
+  "rules": ["rule-4-55"],
+  "timing": null,
+  "visibility_evidence": "Patrol does not reveal supply state. Truck and replacement numbers and types are secret.",
+  "issues": ["Distribution of the blank form establishes neither delivery nor a timetable for fulfilling requests."],
+  "unmapped": ["No separate shipped or delivered column."],
+  "september": [],
+  "families": [
+    {"ids": ["requests.{01-07}.unit"], "type": "text", "basis": "printed", "purpose": "Unit for this request.", "unit": null, "timing": null, "rules": []},
+    {"ids": ["requests.{01-07}.empty_trucks"], "type": "text", "basis": "printed", "purpose": "“Empty” trucks on the requisition.", "unit": "Truck Points", "timing": null, "rules": ["rule-8-95", "rule-53-0"], "issue": "The quotation marks are printed. The form does not specify whether trucks are requested or offered."},
+    {"ids": ["requests.{01-07}.ammo"], "type": "text", "basis": "printed", "purpose": "Ammunition requested.", "unit": "Ammunition Points", "timing": null, "rules": ["rule-50-0", "rule-50-11"]},
+    {"ids": ["requests.{01-07}.fuel"], "type": "text", "basis": "printed", "purpose": "Fuel requested.", "unit": "Fuel Points", "timing": null, "rules": ["rule-49-0", "rule-49-11"]},
+    {"ids": ["requests.{01-07}.stores"], "type": "text", "basis": "printed", "purpose": "Stores requested.", "unit": "Stores Points", "timing": null, "rules": ["rule-51-0", "rule-51-11", "rule-51-12"]},
+    {"ids": ["requests.{01-07}.water"], "type": "text", "basis": "printed", "purpose": "Water requested.", "unit": "Water Points", "timing": null, "rules": ["rule-52-41", "rule-52-42"]},
+    {"ids": ["requests.{01-07}.replacement_points"], "type": "text", "basis": "printed", "purpose": "Replacements requested.", "unit": "Replacement Points", "timing": null, "rules": []}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Squadron Ground Support Unit Sheet",
+  "page": 181,
+  "panel": "112",
+  "review": "data/logs/reviews/air.md",
+  "role": "Air Marshal",
+  "purpose": "Track SGSU location, squadron composition, aircraft condition, pilots and assignments.",
+  "rules": ["rule-4-54", "rule-35-0", "rule-35-21", "rule-35-23", "rule-35-25", "rule-36-14", "rule-38-0", "rule-39-12", "rule-34-72", "rule-34-74", "rule-36-5", "rule-44-15"],
+  "timing": "Non-flying assignment and transfer take place in Organization. Flying transfer takes place in Mission Deployment. Adjust totals for eliminated planes. Record moves between Malta fields before missions at stage start.",
+  "visibility_evidence": "Exact opposing makes are disclosed in air-to-air combat. Pilot ratings are secret until combat. Land units without anti-air TOE strength or an SGSU in a bombed or strafed hex learn only the mission type. Commonwealth need not report §44.15 Malta field changes to Axis.",
+  "issues": ["§35.0 uses Squadron Composition Sheet. The printed Squadron Ground Support Unit Sheet has six blocks. Six SGSU berths do not guarantee six operating squadrons. The exact link to a separate Composition Sheet per squadron remains open. §36.5 allows higher off-map limits.", "Upper blocks have 24 rows each, lower blocks 18. §35.23 allows up to 24. September §35.23 changes initial British capacity from 15 ready and 5 reserve to 12 ready and 4 reserve.", "September §34.72 distinguishes grounded aircraft location from aircraft identity."],
+  "unmapped": ["Aircraft row numbers are preprinted. No separate pilot rating or reserve column."],
+  "september": ["sep1979-071", "sep1979-072"],
+  "families": [
+    {"ids": ["sgsu_{01-06}.name"], "type": "text", "basis": "inferred", "purpose": "SGSU identifier.", "unit": null, "timing": null, "rules": ["rule-35-0"], "issue": "The printed line says SGSU. Name is a catalog interpretation."},
+    {"ids": ["sgsu_{01-06}.hex"], "type": "text", "basis": "printed", "purpose": "SGSU counter location by hex.", "unit": null, "timing": null, "rules": ["rule-35-0", "rule-36-14"]},
+    {"ids": ["sgsu_{01-06}.aircraft_type"], "type": "text", "basis": "printed", "purpose": "Aircraft type for the squadron.", "unit": null, "timing": null, "rules": ["rule-35-21"], "issue": "A single type is recommended. Class restrictions and exceptions are distinct."},
+    {"ids": ["sgsu_{01-03}.{01-24}.pilot", "sgsu_{04-06}.{01-18}.pilot"], "type": "text", "basis": "printed", "purpose": "Pilot associated with the aircraft when flying.", "unit": null, "timing": "Fighter and fighter-bomber pilots are assigned to squadrons and receive specific planes for missions.", "rules": ["rule-35-24"]},
+    {"ids": ["sgsu_{01-03}.{01-24}.fuel", "sgsu_{04-06}.{01-18}.fuel"], "type": "check", "basis": "printed", "purpose": "Refueled status for this aircraft.", "unit": null, "timing": "Tactical Maintenance Segment or Strategic Maintenance Phase according to mission.", "rules": ["rule-38-21", "rule-38-24", "rule-38-25"]},
+    {"ids": ["sgsu_{01-03}.{01-24}.ready", "sgsu_{04-06}.{01-18}.ready"], "type": "check", "basis": "printed", "purpose": "Readiness mark. §38.0 describes a readied plane as refitted and fueled.", "unit": null, "timing": "Tactical Maintenance Segment or Strategic Maintenance Phase according to mission.", "rules": ["rule-38-0", "rule-38-1", "rule-38-31", "rule-38-32"], "issue": "The form has no separate Refit box. Check transfer exceptions before interpreting a mark."},
+    {"ids": ["sgsu_{01-03}.{01-24}.ammo", "sgsu_{04-06}.{01-18}.ammo"], "type": "text", "basis": "printed", "purpose": "Aircraft armament status.", "unit": null, "timing": "Tactical Maintenance Segment or Strategic Maintenance Phase according to mission.", "rules": ["rule-38-42", "rule-38-43", "rule-38-44", "rule-38-46"], "issue": "Squadron and bomb costs use Ammunition Points. The aircraft line prescribes no numeric encoding."},
+    {"ids": ["sgsu_{01-03}.{01-24}.mission", "sgsu_{04-06}.{01-18}.mission"], "type": "text", "basis": "printed", "purpose": "Mission assigned to this aircraft in player-chosen shorthand.", "unit": null, "timing": "Operations Stage or Strategic Air Phase.", "rules": ["rule-39-11", "rule-39-12", "rule-39-13", "rule-39-14", "rule-40-21", "rule-42-15"], "issue": "§40.21 gives CAP and target hex with offensive or defensive status. §42.15 uses “Transfer to” and the destination hex on a Squadron Control Sheet."}
+  ]
+}
