@@ -1,0 +1,274 @@
+{
+  "reader": "b",
+  "page": 96,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "f96b3900844cf36f9a062e97c8707aaec58125918734125281d7dbb82ea9a76c",
+  "charts": {
+    "6.3": {
+      "title": "CAPABILITY POINT EXPENDITURE SUMMARY",
+      "groups": [],
+      "columns": [
+        "Action",
+        "Capability Point Expenditure"
+      ],
+      "rows": [
+        [
+          "Detach a unit (Parent Formation and detaching unit)",
+          "1"
+        ],
+        [
+          "Attach an assigned unit (Parent Formation and attaching unit)",
+          "1"
+        ],
+        [
+          "Attach an unassigned unit (Parent Formation and attaching unit)",
+          "2"
+        ],
+        [
+          "Absorb 2 TOE Replacement Strength Points (PF + absorbing unit)",
+          "1"
+        ],
+        [
+          "Enter a non-minefield hex",
+          "TEC"
+        ],
+        [
+          "Enter a friendly minefield hex:",
+          ""
+        ],
+        [
+          "Any unit with an Eng unit",
+          "0 + TEC"
+        ],
+        [
+          "Non-motorized unit, no Eng unit",
+          "1 + TEC"
+        ],
+        [
+          "Motorized unit, no Eng unit",
+          "4 + TEC"
+        ],
+        [
+          "Enter an enemy minefield hex:",
+          ""
+        ],
+        [
+          "Non-motorized unit with an Eng unit",
+          "2 + TEC"
+        ],
+        [
+          "Motorized unit with an Eng unit",
+          "4 + TEC"
+        ],
+        [
+          "Non-motorized unit, no Eng unit",
+          "4 + TEC"
+        ],
+        [
+          "Motorized unit, no Eng unit",
+          "CPA + TEC"
+        ],
+        [
+          "Break Contact",
+          "2"
+        ],
+        [
+          "Disengage",
+          "4"
+        ],
+        [
+          "Be placed in Reserve",
+          "0"
+        ],
+        [
+          "Phasing unit:",
+          ""
+        ],
+        [
+          "Barrage and/or an Assault other than a Probe",
+          "5"
+        ],
+        [
+          "Undergo a Barrage",
+          "3"
+        ],
+        [
+          "Probe",
+          "2"
+        ],
+        [
+          "Non-Phasing unit:",
+          ""
+        ],
+        [
+          "Barrage and/or undergo a Barrage and/or defend against an Assault other than a Probe",
+          "3*"
+        ],
+        [
+          "Defend against a Probe",
+          "2*"
+        ],
+        [
+          "Patrol",
+          "0"
+        ],
+        [
+          "Desert Raider Raid",
+          "5"
+        ],
+        [
+          "Attempt to Poison a water source",
+          "1"
+        ],
+        [
+          "Attempt to sweeten a poisoned water source",
+          "5"
+        ],
+        [
+          "Attempt to blow a supply dump",
+          "1/3 CPA"
+        ],
+        [
+          "Draw water, load/unload troops and/or supplies on trucks during an Organization Phase",
+          "0"
+        ],
+        [
+          "Draw Water other than during an Organization Phase",
+          "1"
+        ],
+        [
+          "Load/Unload troops and/or supplies on trucks other than during an Organization Phase",
+          "2"
+        ],
+        [
+          "Construct a Real or Dummy/Non-Dump Supply Dump",
+          "3/2"
+        ],
+        [
+          "Construction/Demolition of items other than Supply Dumps",
+          "0"
+        ],
+        [
+          "Railroad or inter port transport of troops",
+          "0"
+        ],
+        [
+          "Transport of troops by air",
+          "0"
+        ],
+        [
+          "Paradrop paratroops",
+          "0"
+        ],
+        [
+          "Paradrop commandos",
+          "5"
+        ],
+        [
+          "Commando amphibious landing",
+          "5 or 10 + TEC"
+        ],
+        [
+          "Ready airplanes",
+          "10"
+        ]
+      ],
+      "notes": [
+        "TEC = Expenditure listed on the Terrain Effects Chart for the hex’s terrain type.",
+        "CPA = The unit’s Capability Point Allowance.",
+        "*If the final adjusted differential is −4 or worse, the defending units ‘reacquire’ two of the capability points they originally expended in order to defend if the units were not barraged nor engaged in barrage. Note that certain actions, while not requiring the expenditure of capability points, restrict a unit’s ability to expend Capability Points."
+      ],
+      "uncertainties": []
+    },
+    "15.53": {
+      "title": "ORGANIZATION SIZE CLOSE ASSAULT MODIFICATIONS CHART",
+      "groups": [
+        "Largest Unit On:"
+      ],
+      "columns": [
+        "Larger Side Is",
+        "Smaller Side Is",
+        "Adjustment"
+      ],
+      "rows": [
+        [
+          "5 SP’s",
+          "3 SP’s",
+          "1"
+        ],
+        [
+          "5 SP’s",
+          "2 SP’s",
+          "2"
+        ],
+        [
+          "5 SP’s",
+          "1 SP",
+          "4"
+        ],
+        [
+          "5 SP’s",
+          "0 SP",
+          "8"
+        ],
+        [
+          "3 SP’s",
+          "2 SP’s",
+          "0"
+        ],
+        [
+          "2 or 3 SP’s",
+          "1 SP",
+          "2"
+        ],
+        [
+          "2 or 3 SP’s",
+          "0 SP",
+          "4"
+        ],
+        [
+          "1 SP",
+          "0 SP",
+          "2"
+        ]
+      ],
+      "notes": [
+        "Largest Unit On = Each Player’s largest unit, in size-equivalents, actually taking part in the combat in the hex. Note that only those TOE Strength Points actually partaking of combat (although not necessarily Close Assault) in that hex contribute toward determining size-equivalency. If, for example, a battalion did not contribute at least 50% of its maximum TOE Strength Point Limit (due to being understrength, engaging in a Probe, contributing to attacks in other hexes, whatever), that battalion is considered a shell, and may therefore affect the size-equivalent of any brigade or division it is currently attached to.",
+        "Larger Side Is/Smaller Size Is = Either Player may possess the largest unit in that combat. Note that the numbers of the various size-equivalent units engaging in this Close Assault do not matter. Only the size of the largest unit.",
+        "5,3,2,1,0 SP’s = The largest unit’s size in Stacking Points.",
+        "Adjustment = The number of columns to be shifted in the Larger Size Player’s favor in that Close Assault."
+      ],
+      "uncertainties": []
+    },
+    "16.6": {
+      "title": "PATROL SURVIVAL TABLE",
+      "groups": [],
+      "columns": [
+        "DIE *",
+        "TOE Strength Point of Patrolling Force Killed / Captured"
+      ],
+      "rows": [
+        [
+          "0...3",
+          "0 / 0"
+        ],
+        [
+          "4",
+          "0 / 1"
+        ],
+        [
+          "5",
+          "1 / 0"
+        ],
+        [
+          "6",
+          "1 / 1"
+        ]
+      ],
+      "notes": [
+        "*If all Patrolling TOE Strength Points are from Recce units, subtract one from the die roll."
+      ],
+      "uncertainties": []
+    }
+  }
+}
