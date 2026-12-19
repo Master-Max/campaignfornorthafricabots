@@ -1,0 +1,1423 @@
+{
+  "addendum-3-6": {
+    "author": "information-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "intelligence",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          34,
+          628,
+          212,
+          696
+        ],
+        "verbatim": "[3.6] LIMITED INTELLIGENCE\n(addition)\nCNA relies heavily on the Players’ willingness to trust one another. Virtually all of the information in the game is kept hidden from your opponent. Even in land combat, only the totals are revealed, not the units producing them.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "trust",
+        "readings": [
+          "intelligence"
+        ],
+        "modality": "commentary",
+        "normalized": "The game relies on mutual trust.",
+        "scope": "Limited intelligence across the game",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Throughout play",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Virtually all game information stays hidden from the opponent.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "combat-totals",
+        "readings": [
+          "intelligence"
+        ],
+        "modality": "requirement",
+        "normalized": "Reveal combat totals to the opponent.",
+        "scope": "Land combat reporting",
+        "actor": [
+          "Player reporting combat totals"
+        ],
+        "timing": "In land combat",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent learns the totals.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "contributors",
+        "readings": [
+          "intelligence"
+        ],
+        "modality": "prohibition",
+        "normalized": "Withhold the identities of the units producing the totals.",
+        "scope": "Land combat reporting",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "In land combat",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The totals do not identify the contributing units.",
+        "exceptions": [
+          "§3.62 separately allows specified type and presence details in particular combats."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "General limit on opposing counter knowledge."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Specific combat disclosures qualify the totals-only summary."
+      },
+      {
+        "target": "rule-4-5",
+        "relation": "context",
+        "reason": "Log sheets hold extensive information away from counters. Secrecy is one reason for the arrangement."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "Grouping sheets by nominal owner is presentational and establishes no teammate access rule."
+      }
+    ],
+    "addenda": [
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The reading copy substitutes “(addendum)” for the separate printed “(addition)” and breaks the introductory paragraph before “Even”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-3-61": {
+    "author": "information-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "entitlement",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          34,
+          697,
+          212,
+          735
+        ],
+        "verbatim": "[3.61] Players are not entitled to any knowledge of the status, composition, or any other attributes of any opposing counter in CNA except as expressly indicated in the rules.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "status",
+        "readings": [
+          "entitlement"
+        ],
+        "modality": "prohibition",
+        "normalized": "A Player has no default entitlement to know the status of an opposing counter.",
+        "scope": "Any opposing counter in CNA",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Throughout play",
+        "preconditions": [
+          "The counter belongs to the opposing side."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The counter’s status remain outside the Player’s entitlement.",
+        "exceptions": [
+          "Only as expressly indicated in the rules."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "composition",
+        "readings": [
+          "entitlement"
+        ],
+        "modality": "prohibition",
+        "normalized": "A Player has no default entitlement to know the composition of an opposing counter.",
+        "scope": "Any opposing counter in CNA",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Throughout play",
+        "preconditions": [
+          "The counter belongs to the opposing side."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The counter’s composition remain outside the Player’s entitlement.",
+        "exceptions": [
+          "Only as expressly indicated in the rules."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "other-attributes",
+        "readings": [
+          "entitlement"
+        ],
+        "modality": "prohibition",
+        "normalized": "A Player has no default entitlement to know the other attributes of an opposing counter.",
+        "scope": "Any opposing counter in CNA",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Throughout play",
+        "preconditions": [
+          "The counter belongs to the opposing side."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The counter’s other attributes remain outside the Player’s entitlement.",
+        "exceptions": [
+          "Only as expressly indicated in the rules."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Sets out the general principle of limited intelligence."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Partial list of express permissions and limits."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "Nominal form ownership does not determine actual use. This restriction addresses opposing counters only."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "Raw OCR opens the number with a brace. The scan reads [3.61]. “Addendum” is an editorial heading in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-3-62": {
+    "author": "information-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "list",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          34,
+          737,
+          212,
+          758
+        ],
+        "verbatim": "[3.62] The following is a partial listing of the information available to opposing Players:",
+        "confidence": "high"
+      },
+      {
+        "id": "map",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          30,
+          400,
+          59
+        ],
+        "verbatim": "Map. A Player may examine any stack of counters on the game map. What is in those counters is another story.",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          61,
+          400,
+          116
+        ],
+        "verbatim": "Anti-armor Fire. The types of tanks and self-propelled guns, presence of armored recce-type and/or halftracks actively participating in Assault in a hex but not the numbers, hex(es) of origin or which TOE Strength Points absorbed the Damage Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "close",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          118,
+          400,
+          156
+        ],
+        "verbatim": "Close Assault. The unit types actively participating in Close Assault (or forced into it via Overrun) but not the numbers, weapon systems, what took losses, etc.",
+        "confidence": "high"
+      },
+      {
+        "id": "prisoners",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          158,
+          400,
+          177
+        ],
+        "verbatim": "Prisoners. Nothing. All you get is the prisoners and captured equipment; they may not be quizzed.",
+        "confidence": "high"
+      },
+      {
+        "id": "patrol",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          185,
+          400,
+          214
+        ],
+        "verbatim": "Patrol. No mention of the state of supplies or attached trucks (other than whether the unit is motorized).",
+        "confidence": "high"
+      },
+      {
+        "id": "vehicles",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          216,
+          400,
+          235
+        ],
+        "verbatim": "Broken down vehicles/destroyed tanks/abandoned vehicles. The contents of the marker is secret.",
+        "confidence": "high"
+      },
+      {
+        "id": "pow",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          237,
+          400,
+          256
+        ],
+        "verbatim": "POW’s/POW Camps/Guards. The numbers (and nationality, if Axis) are secret.",
+        "confidence": "high"
+      },
+      {
+        "id": "construction",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          259,
+          400,
+          277
+        ],
+        "verbatim": "Construction. The item undergoing construction/demolition is secret.",
+        "confidence": "high"
+      },
+      {
+        "id": "resources",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          279,
+          400,
+          298
+        ],
+        "verbatim": "Trucks & Replacement Points. The numbers, types, etc., are secret.",
+        "confidence": "high"
+      },
+      {
+        "id": "recon",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          299,
+          400,
+          310
+        ],
+        "verbatim": "Air reconnaissance. Even less detail than Patrol.",
+        "confidence": "high"
+      },
+      {
+        "id": "planes",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          312,
+          400,
+          395
+        ],
+        "verbatim": "Planes. The Players are entitled to know the exact makes of opposing planes engaged in air-air combat but the pilot ratings are secret up to the instant of combat. Land units without any Anti-air TOE Strength Points or an SGSU in a hex in which a bombing or strafing mission occurs are not entitled to know the numbers or types of planes engaged in the mission(s), only the type of mission being performed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "partial",
+        "readings": [
+          "list"
+        ],
+        "modality": "definition",
+        "normalized": "The list covers only some information available to opposing Players.",
+        "scope": "Opposing Players in applicable situations",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "Throughout play",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Other express rules may also supply information.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "inspect",
+        "readings": [
+          "map"
+        ],
+        "modality": "permission",
+        "normalized": "A Player may examine any stack of counters on the map.",
+        "scope": "Stacks on the game map",
+        "actor": [
+          "Player"
+        ],
+        "timing": "On map inspection",
+        "preconditions": [],
+        "legal_choices": [
+          "Examine any map stack."
+        ],
+        "costs": [],
+        "effects": null,
+        "visibility": "The stack itself is open to inspection.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "contents",
+        "readings": [
+          "map"
+        ],
+        "modality": "prohibition",
+        "normalized": "Stack inspection alone gives no right to the contents represented by each counter.",
+        "scope": "Stacks on the game map",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "On map inspection",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Underlying counter contents remain protected.",
+        "exceptions": [
+          "An express rule may disclose specific attributes."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "armor-tank-types",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "permission",
+        "normalized": "The opponent may learn tank types.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Available to the opponent — tank types.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "armor-gun-types",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "permission",
+        "normalized": "The opponent may learn self-propelled gun types.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Available to the opponent — self-propelled gun types.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "armor-recce",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "permission",
+        "normalized": "The opponent may learn presence of armored recce-type participants.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Available to the opponent — presence of armored recce-type participants.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "armor-halftracks",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "permission",
+        "normalized": "The opponent may learn presence of halftracks.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Available to the opponent — presence of halftracks.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "armor-numbers",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "prohibition",
+        "normalized": "The opponent is not entitled to learn numbers of participants.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld from the opponent — numbers of participants.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "armor-origins",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "prohibition",
+        "normalized": "The opponent is not entitled to learn hexes of origin.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld from the opponent — hexes of origin.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "armor-damage",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "prohibition",
+        "normalized": "The opponent is not entitled to learn which TOE Strength Points absorbed Damage Points.",
+        "scope": "Anti-armor Fire",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Anti-armor Fire",
+        "preconditions": [
+          "Active participation in Assault in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld from the opponent — which TOE Strength Points absorbed Damage Points.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "close-types",
+        "readings": [
+          "close"
+        ],
+        "modality": "permission",
+        "normalized": "The opponent may learn participating unit types.",
+        "scope": "Close Assault",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Close Assault",
+        "preconditions": [
+          "The units actively participate or are forced into Close Assault via Overrun."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Disclosed in Close Assault — unit types.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "close-numbers",
+        "readings": [
+          "close"
+        ],
+        "modality": "prohibition",
+        "normalized": "The opponent is not entitled to learn numbers.",
+        "scope": "Close Assault",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Close Assault",
+        "preconditions": [
+          "The units actively participate or are forced into Close Assault via Overrun."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld in Close Assault — numbers.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "close-weapons",
+        "readings": [
+          "close"
+        ],
+        "modality": "prohibition",
+        "normalized": "The opponent is not entitled to learn weapon systems.",
+        "scope": "Close Assault",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Close Assault",
+        "preconditions": [
+          "The units actively participate or are forced into Close Assault via Overrun."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld in Close Assault — weapon systems.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "close-losses",
+        "readings": [
+          "close"
+        ],
+        "modality": "prohibition",
+        "normalized": "The opponent is not entitled to learn what took losses.",
+        "scope": "Close Assault",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Close Assault",
+        "preconditions": [
+          "The units actively participate or are forced into Close Assault via Overrun."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld in Close Assault — what took losses.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "overrun-types",
+        "readings": [
+          "close"
+        ],
+        "modality": "permission",
+        "normalized": "Forced participation via Overrun also exposes unit types.",
+        "scope": "Close Assault",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Close Assault",
+        "preconditions": [
+          "Overrun forces the units into Close Assault."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent learns the types of units forced into Close Assault.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "close-other",
+        "readings": [
+          "close"
+        ],
+        "modality": "prohibition",
+        "normalized": "The printed list of withheld Close Assault details is non-exhaustive.",
+        "scope": "Close Assault",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "During Close Assault",
+        "preconditions": [
+          "Active participation or forced participation via Overrun."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "“Etc.” identifies no further specific fields.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "capture",
+        "readings": [
+          "prisoners"
+        ],
+        "modality": "consequence",
+        "normalized": "Capture yields only the prisoners and captured equipment.",
+        "scope": "Prisoners and captured equipment",
+        "actor": [
+          "Capturing Player"
+        ],
+        "timing": "On capture",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": [
+          "Receive prisoners and captured equipment."
+        ],
+        "visibility": "No intelligence accompanies capture.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "questioning",
+        "readings": [
+          "prisoners"
+        ],
+        "modality": "prohibition",
+        "normalized": "The captor may not quiz prisoners.",
+        "scope": "Prisoners and captured equipment",
+        "actor": [
+          "Capturing Player"
+        ],
+        "timing": "After capture",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "No questioning for intelligence.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "supplies",
+        "readings": [
+          "patrol"
+        ],
+        "modality": "prohibition",
+        "normalized": "Omit the state of supplies.",
+        "scope": "Patrol reports",
+        "actor": [
+          "Player reporting Patrol results"
+        ],
+        "timing": "When reporting Patrol results",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Supply status stays hidden.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "attached-trucks",
+        "readings": [
+          "patrol"
+        ],
+        "modality": "prohibition",
+        "normalized": "Omit attached truck details.",
+        "scope": "Patrol reports",
+        "actor": [
+          "Player reporting Patrol results"
+        ],
+        "timing": "When reporting Patrol results",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Truck attachments stay hidden.",
+        "exceptions": [
+          "Whether the unit is motorized may be reported."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "motorization",
+        "readings": [
+          "patrol"
+        ],
+        "modality": "permission",
+        "normalized": "The patrolling Player may learn whether the reported unit is motorized.",
+        "scope": "Patrol reports",
+        "actor": [
+          "Patrolling Player"
+        ],
+        "timing": "When reporting Patrol results",
+        "preconditions": [
+          "The unit is subject to a Patrol report."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Motorized status only within the attached truck exception.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "vehicles"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the contents of the broken down vehicle marker secret.",
+        "scope": "Broken down vehicles, destroyed tanks and abandoned vehicles",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "While the marker represents vehicles",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn marker contents from the marker.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "destroyed",
+        "readings": [
+          "vehicles"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the contents of the destroyed tank marker secret.",
+        "scope": "Broken down vehicles, destroyed tanks and abandoned vehicles",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "While the marker represents vehicles",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn marker contents from the marker.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "abandoned",
+        "readings": [
+          "vehicles"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the contents of the abandoned vehicle marker secret.",
+        "scope": "Broken down vehicles, destroyed tanks and abandoned vehicles",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "While the marker represents vehicles",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn marker contents from the marker.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "prisoner-numbers",
+        "readings": [
+          "pow"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep numbers secret for POWs.",
+        "scope": "POWs, POW Camps and Guards",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking POWs",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Numbers are hidden from the opponent.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "prisoner-nationality",
+        "readings": [
+          "pow"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep nationality secret for POWs if Axis.",
+        "scope": "POWs, POW Camps and Guards",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking POWs",
+        "preconditions": [
+          "The printed “if Axis” qualification applies."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Axis nationality is hidden. No converse entitlement is stated.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "camp-numbers",
+        "readings": [
+          "pow"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep numbers secret for POW Camps.",
+        "scope": "POWs, POW Camps and Guards",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking POW Camps",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Numbers are hidden from the opponent.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "camp-nationality",
+        "readings": [
+          "pow"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep nationality secret for POW Camps if Axis.",
+        "scope": "POWs, POW Camps and Guards",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking POW Camps",
+        "preconditions": [
+          "The printed “if Axis” qualification applies."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Axis nationality is hidden. No converse entitlement is stated.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "guard-numbers",
+        "readings": [
+          "pow"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep numbers secret for Guards.",
+        "scope": "POWs, POW Camps and Guards",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking Guards",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Numbers are hidden from the opponent.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "guard-nationality",
+        "readings": [
+          "pow"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep nationality secret for Guards if Axis.",
+        "scope": "POWs, POW Camps and Guards",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking Guards",
+        "preconditions": [
+          "The printed “if Axis” qualification applies."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Axis nationality is hidden. No converse entitlement is stated.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "construction-item",
+        "readings": [
+          "construction"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the item undergoing construction secret.",
+        "scope": "Construction and demolition",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "During construction",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot identify the item from the work.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "demolition-item",
+        "readings": [
+          "construction"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the item undergoing demolition secret.",
+        "scope": "Construction and demolition",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "During demolition",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot identify the item from the work.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "trucks-numbers",
+        "readings": [
+          "resources"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the numbers of trucks secret.",
+        "scope": "Trucks and Replacement Points",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking trucks",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn numbers of trucks.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "trucks-types",
+        "readings": [
+          "resources"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the types of trucks secret.",
+        "scope": "Trucks and Replacement Points",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking trucks",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn types of trucks.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "replacements-numbers",
+        "readings": [
+          "resources"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the numbers of Replacement Points secret.",
+        "scope": "Trucks and Replacement Points",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking Replacement Points",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn numbers of Replacement Points.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "replacements-types",
+        "readings": [
+          "resources"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep the types of Replacement Points secret.",
+        "scope": "Trucks and Replacement Points",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "When tracking Replacement Points",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent cannot learn types of Replacement Points.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "other-details",
+        "readings": [
+          "resources"
+        ],
+        "modality": "prohibition",
+        "normalized": "The list of secret truck and Replacement Point details is open-ended.",
+        "scope": "Trucks and Replacement Points",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "When tracking trucks and Replacement Points",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "“Etc.” leaves further details unspecified.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "less-detail",
+        "readings": [
+          "recon"
+        ],
+        "modality": "definition",
+        "normalized": "Air reconnaissance gives less detail than Patrol.",
+        "scope": "Air reconnaissance compared with Patrol",
+        "actor": [
+          "Player flying reconnaissance"
+        ],
+        "timing": "When reporting air reconnaissance",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The comparison supplies no independent list of fields.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "makes",
+        "readings": [
+          "planes"
+        ],
+        "modality": "permission",
+        "normalized": "Players may know the exact makes of opposing planes engaged in air-air combat.",
+        "scope": "Air-air combat",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "In air-air combat",
+        "preconditions": [
+          "The opposing planes are engaged."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Exact makes are available to the opponent.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "ratings",
+        "readings": [
+          "planes"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep pilot ratings secret up to the instant of combat.",
+        "scope": "Air-air combat",
+        "actor": [
+          "Player holding the information"
+        ],
+        "timing": "Until the instant of air-air combat",
+        "preconditions": [],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "The opponent does not know pilot ratings beforehand.",
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "mission",
+        "readings": [
+          "planes"
+        ],
+        "modality": "permission",
+        "normalized": "The land unit may know only the type of mission being performed.",
+        "scope": "Bombing or strafing in the land unit’s hex",
+        "actor": [
+          "Land unit in the mission hex"
+        ],
+        "timing": "When bombing or strafing occurs in the hex",
+        "preconditions": [
+          "The land unit is “without any Anti-air TOE Strength Points or an SGSU” in that hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Known for the land unit — type of mission being performed.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "plane-count",
+        "readings": [
+          "planes"
+        ],
+        "modality": "prohibition",
+        "normalized": "The land unit is not entitled to know the number of planes engaged.",
+        "scope": "Bombing or strafing in the land unit’s hex",
+        "actor": [
+          "Land unit in the mission hex"
+        ],
+        "timing": "When bombing or strafing occurs in the hex",
+        "preconditions": [
+          "The land unit is “without any Anti-air TOE Strength Points or an SGSU” in that hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld for the land unit — number of planes engaged.",
+        "exceptions": [],
+        "confidence": "medium"
+      },
+      {
+        "id": "plane-types",
+        "readings": [
+          "planes"
+        ],
+        "modality": "prohibition",
+        "normalized": "The land unit is not entitled to know the types of planes engaged.",
+        "scope": "Bombing or strafing in the land unit’s hex",
+        "actor": [
+          "Land unit in the mission hex"
+        ],
+        "timing": "When bombing or strafing occurs in the hex",
+        "preconditions": [
+          "The land unit is “without any Anti-air TOE Strength Points or an SGSU” in that hex."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": null,
+        "visibility": "Withheld for the land unit — types of planes engaged.",
+        "exceptions": [],
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "General combat totals and secrecy principle."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Default restriction applies beyond the listed disclosures."
+      },
+      {
+        "target": "rule-4-5",
+        "relation": "context",
+        "reason": "Map counters carry limited information. Records contain additional details."
+      },
+      {
+        "target": "rule-4-51",
+        "relation": "context",
+        "reason": "The groups of forms do not allocate access among teammates."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "Either Player can attack or defend in Anti-armor fire."
+      },
+      {
+        "target": "rule-16-51",
+        "relation": "context",
+        "reason": "The Patrol report includes motorization. September item 042 concerns eligible patrol units in §16.11 only."
+      },
+      {
+        "target": "addendum-16-51",
+        "relation": "addendum",
+        "reason": "The Patrolling Player does not identify component TOE Strength Point types."
+      },
+      {
+        "target": "rule-42-24",
+        "relation": "context",
+        "reason": "Separate land Recon reporting conditions specify type and TOE strength."
+      },
+      {
+        "target": "rule-45-22",
+        "relation": "context",
+        "reason": "Defender states fighter type and withholds pilot rating during placement."
+      },
+      {
+        "target": "rule-45-24",
+        "relation": "context",
+        "reason": "Individual match-ups can be resolved in any order."
+      },
+      {
+        "target": "rule-34-72",
+        "relation": "context",
+        "reason": "September item 071 distinguishes the SGSU location marker from aircraft. It does not define the mission disclosure test."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-14-0",
+      "addendum-16-51"
+    ],
+    "discrepancies": [
+      "The scan has “Construction.” where raw OCR has “Construction,”. “Addendum” is editorial. The list continues from column 1 to column 2 on p. 45 and ends before [12.0]."
+    ],
+    "issues": [
+      {
+        "id": "axis-qualifier",
+        "reading": "pow",
+        "description": "The phrase “if Axis” does not name its referent for POWs, camps and guards.",
+        "alternatives": [
+          "Apply the condition to the side holding the records.",
+          "Apply it to the nationality or affiliation of those represented."
+        ],
+        "proposed": null,
+        "impact": "Changes which nationality information is specifically protected for captured personnel.",
+        "addenda": [
+          "addendum-3-61"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "rating-boundary",
+        "reading": "planes",
+        "description": "The instant of combat is not tied here to a particular step.",
+        "alternatives": [
+          "End secrecy when all pairings are fixed.",
+          "End secrecy separately as each engagement is resolved."
+        ],
+        "proposed": null,
+        "impact": "Affects when ratings can inform combat decisions. The end of secrecy alone specifies no reporting procedure.",
+        "addenda": [
+          "addendum-3-61"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "air-defense-scope",
+        "reading": "planes",
+        "description": "The phrase “without any Anti-air TOE Strength Points or an SGSU in a hex” leaves the level of the defense check unclear.",
+        "alternatives": [
+          "Check the land unit’s own Anti-air TOE Strength Points and whether an SGSU is in the hex.",
+          "Check for either form of anti-air presence across the whole hex."
+        ],
+        "proposed": null,
+        "impact": "Affects other units sharing a defended hex. No converse grant of plane details follows.",
+        "addenda": [
+          "addendum-3-61"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
