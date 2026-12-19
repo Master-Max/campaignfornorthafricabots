@@ -1,6 +1,6 @@
 # Campaign work queue
 
-**Current gate — G0 in review. G1 is closed.** The scan is the source of evidence. No game execution, event viewer, scripted gameplay, or bot work is authorized by this checklist until the applicable gate passes. A/B comparisons and blank or filled source forms are extraction checks. The unfinished viewer snapshot in commit `7d075d0` predates the hold. Keep it dormant.
+**Current gate — G0 accepted for the archive snapshot. G1 verification is in progress. Engine work is blocked.** The scan is the source of evidence. No game execution, event viewer, scripted gameplay, or bot work is authorized by this checklist until the applicable gate passes. A/B comparisons and blank or filled source forms are extraction checks. The unfinished viewer snapshot in commit `7d075d0` predates the hold. Keep it dormant.
 
 See the [architecture plan](architecture.md), [rulebook](rules.md), [map](map.md) and [counter inventory](counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
 
@@ -20,21 +20,23 @@ The orchestrator owns dependencies and acceptance. Each implementation task goes
 - [x] A03 Preserve raw OCR and produce page-linked text, Markdown, numbered outline and addenda. Dependency A02. See [the index](../data/rules/index.json).
 - [x] A04 Extract the five scan layers, grid addresses, seam aliases and terrain estimates. Keep Malta distinct. Dependency A02. See [the atlas](../data/map/atlas.json).
 - [x] A05 Inventory all 1,800 physical pieces, front and supplied reverse images, primary labels and scan-backed exports. Dependency A02. See [the counter index](../data/counters/index.json).
-- [x] A06 Compare six pieces, Tobruk and a sheet join [side by side](../review.html). Dependencies A04–A05.
+- [x] A06 Compare six pieces and four sheet joins [side by side](../review.html). Dependencies A04–A05.
 - [x] A07 Index common, Commonwealth and Axis charts, including guides and rotated panels. Require links back to original pages and readable OCR with risks flagged. Dependency A02.
 - [x] A08 Reconstruct 13 log forms and field references. Round-trip entries, corrections, player notes and a filled SVG example against the originals. Dependency A02.
 - [x] A09 Review and fix false color bands, filled lettering and weak strokes seen in A06. Regenerate the comparisons. Dependencies A05–A06.
-- [ ] A10 Verify a fresh checkout with documented dependencies. Check source hash, page partition, all image extents, coverage and IDs, output references and deterministic rebuilds. Dependencies A03–A09, A11–A13.
-- [ ] A11 Fit all four sheet joins from shared hexes, inspect local registration, retain each source reading and provide a tiled mosaic with provenance. Dependency A04.
-- [ ] A12 Route agent tasks through bounded queries, link to exact pages and report evidence status. Dependencies A03–A08.
-- [ ] A13 Export separate headless records for hexes and pieces. Verify without graphics files or rendering libraries. Dependencies A04–A05.
-- [ ] **Accept G0** when another reader can retrieve the evidence for every output from a clean local checkout. Record any asset limitations for G1.
+- [x] A10 Verify a fresh checkout with documented dependencies. Check source hash, page partition, all image extents, coverage and IDs, output references and deterministic rebuilds. Dependencies A03–A09, A11–A13.
+- [x] A11 Fit all four sheet joins from shared hexes, inspect local registration, retain each source reading and provide a tiled mosaic with provenance. Dependency A04.
+- [x] A12 Route agent tasks through bounded queries, link to exact pages and report evidence status. Dependencies A03–A08.
+- [x] A13 Export separate headless records for hexes and pieces. Verify without graphics files or rendering libraries. Dependencies A04–A05.
+- [x] **Accept G0** when another reader can retrieve the evidence for every output from a clean local checkout. Record any asset limitations for G1.
 
 ## G1 · Reviewed rules and semantic game definition
 
+For direct extraction and visual review use the [review assignment guide](review-assignments.md). Work on map features can proceed from A04 and A11. S04 and S05 sign-off still requires the independent checks below.
+
 A source inventory is the prerequisite for each batch. Review can start as soon as that inventory exists. No execution work starts until all batches and the G1 sign-off are complete.
 
-- [ ] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
+- [x] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
 - [ ] S02 Reconcile the two contents lists, 65 major sections, every subcase, worked example, note, diagram, addendum and printing discrepancy. Identify omitted or duplicate clauses by page and column. Dependencies S01, A03.
 - [ ] S03 Catalog charts by rule, row, column and units. Independently double-enter each gameplay cell, including ditto marks, dashes, fractions, footnotes, modifiers, limits, overflow and rounding. Reconcile duplicates across booklets. Dependencies S01, A07.
 - [ ] S04 Verify all map addresses against printed hexes, including sea, boundaries, sheet joins, off-map areas and Malta. Resolve p7 against p72 and the actual panels. Dependencies S01, A04.
@@ -101,3 +103,5 @@ Every task below depends on G1. Follow [the engine plan](architecture.md). Keep 
 - 2026-12-19 · Chart directory and rotation checks landed in `36d48c8`. An isolated archive of `255b559` passed source verification and 23 tests. This checkpoint predates the final asset changes and does not close A10.
 - 2026-12-19 · [Architecture](architecture.md) recorded in `a93487a`. The dormant prototype is on local branch `draft/inspector`, removed from main by `f8bbfd0`. New work stays within extraction, archival review and the semantic evidence system.
 - 2026-12-19 · A09 resolved by using original cropped artwork for the counter atlas (`0db6d98`, `8b496c7`). A08 now supports editable SVG text and geometry or original form backgrounds with live entries (`a16b32d`). Preserve source pixels for fidelity. Benchmark redraw separately from decoding. Keep visual files and inferred gameplay facts separate.
+- 2026-12-19 · G0 accepted at `d8c9e8c` for the archived source and its documented derivatives. A clean Git archive with the frozen environment passed 40 tests, then the entire documented rebuild from preserved OCR and the PDF. The before/after SHA-256 lists matched for 810 files across data, assets, documentation and comparisons. This did not rerun OCR or certify semantic readings. Ten scoped queries in an isolated Python standard-library directory with no PDF, art or third-party packages succeeded. Native map joins use 91 control pairs, with worst held-out error 8.06 pixels. The 31,631 × 10,616 joined image is evidence, separate from the 7,079-cell semantic inventory.
+- 2026-12-19 · S01 inventory `6c035ee` passed structural review. Independent [pilot findings](pilot-review.md) at `6a6f496` led to wording corrections in `5e4423b`. Both interpretations still await acceptance. The two §52.6 disputes remain open. New feature candidates require separate review and do not inherit G0 acceptance.
