@@ -4,6 +4,8 @@ Use **Terra** by default for high-volume manual inspection, transcription, compa
 
 Use **Luna** for small, bounded checks. Reserve **Astra** at high reasoning effort for small method studies and difficult adjudication when needed. Model agreement alone never establishes correctness. Every batch still needs a separate reader.
 
+Follow the [unattended worker guidance](../AGENTS.md). Use focused commands such as `cargo test --locked --offline --test seat_move` from `bots/` with existing build paths. Avoid cleanup traps, recursive removal and combined deletion commands. Never request approval, escalation or manual intervention, access child T3 threads or repackage a denied operation. Choose a permitted independent check or report the blocker and continue other work.
+
 ## Review a Rust mechanic
 
 Use only [focused extracted evidence](index.md#choose-evidence-first) for routine implementation, blind expected-result design, independent review and practice bots. Supply the relevant rule and continuation, corrections, chart cells with headings and notes, and any affected map or unit records. Keep citations to the extracted locations and their original page numbers.
@@ -14,7 +16,7 @@ If specific data are missing, a transcription looks wrong or an interpretation r
 2. **Work in parallel.** While the implementer codes, the lead gives a blind designer neutral starting conditions, proposed actions and the focused extracts. The agent derives outcomes and uncertainties before seeing code, tests or suggested answers. Keep those results for comparison.
 3. **Make a bounded claim.** Run source-derived tests. State what passed, assumptions, limitations and remaining disputes. In ordinary test names, comments or brief notes distinguish a printed example, a specific chart cell, a derived result, a provisional ruling with its [ambiguity ID](ambiguities.md), and a structural check such as atomic rejection. No separate form is needed.
 4. **Critique after the claim.** The lead assigns a fresh independent reviewer to check **completeness** and **validity** together for related cases. Compare the implemented behavior and tests with the blind outcomes. Challenge missing boundaries, interactions and counterexamples as well as citations, units, calculations and assumptions. Fix findings, rerun affected tests and obtain an independent recheck.
-5. **Escalate unresolved outcomes.** Compare the disputed result once against the focused evidence. If the difference still changes play, send both readings, their consequences and the ambiguity ID to the lead for a ruling. Reopen only the affected cases and their dependent checks. Continue independent work.
+5. **Report unresolved outcomes.** Compare the disputed result once against the focused evidence. If the difference still changes play, include both readings, their consequences and the ambiguity ID in the assignment result for the lead. Reopen only the affected cases and their dependent checks. Continue independent work.
 
 After bounded acceptance, exercise a basic policy through the authorized seat interface. Check automatic effects through a downstream bot’s permitted observations. When mechanics share state, require interaction tests. Compare split and whole actions where legal, including differences caused by rounding or timing. Check conservation, no partial changes on rejection, replay equivalence and privacy wherever information is restricted.
 
