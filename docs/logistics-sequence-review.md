@@ -1,0 +1,17 @@
+# S08 · Independent review of §48.0
+
+On 2026-12-19, `s08-logistics-sequence-independent-reader` read [PDF pp. 66–67](../source/CampaignNorthAfrica.pdf#page=66) before comparing all 61 readings and 77 clauses in the [annotation](../data/evidence/annotations/logistics-sequence.json) at `f32969e`. **Changes requested.** Keep all 11 issues open. The printed sequence supports the transcription, including the weather and mission joins across columns, the Reserve 1 figure and the maintenance join across pages.
+
+## Order and exceptions
+
+Only II, III.B.1–2, V.F and VIII carry the Air restriction. III.B.3 remains unmarked. IV precedes the three Operations Stages. Each repeats the role declaration, with free order among the seven Organization segments. The voluntary movement restrictions last through the stage. The two abort opportunities, transfer exception and optional tactical maintenance differ from VIII’s conditional return and required maintenance attempt.
+
+A may repeat complete H.1–4 cycles. The combat steps preserve secret plotting and assignment, B’s retreat, simultaneous anti-armor fire and disclosure of probes after each resolution. H goes directly to J. K depends on Commonwealth A. L excludes vehicles towed in that phase from repair. M tests for no combat in the stage and leads directly to VI. VI and VII repeat V in full.
+
+[Land pp. 11–12](../source/CampaignNorthAfrica.pdf#page=11) and [Air pp. 50–51](../source/CampaignNorthAfrica.pdf#page=50) specify unattached trucks, B for reaction, §8.7 for rail and an assault test for patrols. Air also cites §8.6 for reaction. Land swaps both letters for F–L. Air repeats G, H, J, K, L and M with A read as B. Neither supplies missing text for Logistics, which prints trucks without qualification, non-phasing A and rail §8.9.
+
+## Amendment findings
+
+[At-press pp. 45–46](../source/CampaignNorthAfrica.pdf#page=45) and the [September scan](september-scan.md), pp. 1–4, contain no direct §48 amendment. The six cited at-press entries support the disclosure, patrol, breakdown, partial towing and replacement qualifications. Compare the Axis Schedule example with the [§20.63 Arrival example](../source/CampaignNorthAfrica.pdf#page=32). September §§8.71 and 8.86 affect Axis rail and arriving reinforcements. §§41.65G and 56.25 leave convoy landing versus stage availability unresolved.
+
+**Correct the §20.72 context link before acceptance.** Land II.A gives two turns at Schedule, Air IV.D one month at Arrival and Logistics V.D two months at Arrival. Separate the lead time from the table date. [Printed §20.72](../source/CampaignNorthAfrica.pdf#page=32) uses the desired arrival month and gives a July Schedule example for August. September p. 2 left changes the lead to one month and emphasizes “plans” in “the Month/Turn in which the CW Player plans his arrivals.” It expressly reverses the printed table instruction. The annotation attributes the original arrival-month rule to September. Preserve both readings and record planning versus arrival month separately from the horizon dispute.

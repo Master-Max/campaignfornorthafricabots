@@ -2796,6 +2796,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-logistics-sequence-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Correct the §20.72 context link. September p. 2 left reverses the printed arrival-month table instruction and emphasizes when the player plans. Separate table date from lead time and retain all 11 open disputes. See docs/logistics-sequence-review.md.",
+      "at": "2026-12-19T20:57:09+00:00",
+      "digest": "c96fa18a8ef06ea6d23f8f6d714702ca35118448e2a7b9da110155451d9b3ebe"
+    }
   }
 }
