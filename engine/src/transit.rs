@@ -193,14 +193,16 @@ impl Transit {
             let spent = initial.remaining_half_cp - receipt.after.remaining_half_cp;
             let accumulated = movement::quote(&[spent as u16], self.scenario.profile.rate(), 1)
                 .map_err(|_| Error::Movement(Reject::InvalidCost))?;
-            let paid = initial.onboard_fuel - self.current.onboard_fuel;
-            if accumulated.fuel != paid + receipt.spent_fuel {
-                return Err(Error::UnresolvedFuelSegments);
-            }
+            // Rounding up once is a lower bound on rounding each segment.
+            // If even this bill fails, neither reading allows the move.
             receipt.after.onboard_fuel = initial
                 .onboard_fuel
                 .checked_sub(accumulated.fuel)
                 .ok_or(Error::Movement(Reject::InsufficientFuel))?;
+            let paid = initial.onboard_fuel - self.current.onboard_fuel;
+            if accumulated.fuel != paid + receipt.spent_fuel {
+                return Err(Error::UnresolvedFuelSegments);
+            }
         }
 
         // §§21.24–27: add this path once, check at cessation only. Stage
@@ -496,6 +498,39 @@ mod tests {
         );
         assert_eq!(host.view("01").unwrap(), before);
         assert_eq!(host.draws, 1);
+    }
+
+    #[test]
+    fn three_plus_three_entries_reject_when_neither_total_fits() {
+        // Valentine: 6 + 6 CP costs 9 FP accumulated or 12 FP per segment.
+        for (fuel, error) in [
+            (6, Error::Movement(Reject::InsufficientFuel)),
+            (9, Error::UnresolvedFuelSegments),
+        ] {
+            let mut host = Transit::new(Setup {
+                fuel_policy: FuelPolicy::RequireAgreement,
+                onboard_fuel: fuel,
+                dice: vec![[1, 1], [6, 6]],
+                ..setup()
+            })
+            .unwrap();
+            host.open(window(1)).unwrap();
+            host.submit("01", order(1, &Board::example_path()[..=3]))
+                .unwrap();
+            host.open(window(2)).unwrap();
+            let before = host.view("01").unwrap();
+            let history = host.history().to_vec();
+            let stage = host.stage;
+            assert_eq!(before.movement.onboard_fuel, fuel - 6);
+            assert_eq!(
+                host.submit("01", order(3, &Board::example_path()[3..])),
+                Err(error)
+            );
+            assert_eq!(host.view("01").unwrap(), before);
+            assert_eq!(host.history(), history);
+            assert_eq!(host.stage, stage);
+            assert_eq!(host.draws, 1);
+        }
     }
 
     #[test]
