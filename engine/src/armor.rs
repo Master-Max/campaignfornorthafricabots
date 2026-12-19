@@ -14,7 +14,11 @@
 //! As in §11.0 and the p.25 example, Anti-Armor-only commitments are
 //! exposed to return fire despite §14.12's ambiguous “assaulting”.
 //!
-//! Keep Exchange and Settlement on the host. Bind each policy to a Seat
+//! §14.43's "at least" leaves voluntary extra losses open. This exercise
+//! supports exactly the minimum sufficient whole points of one protection
+//! rating. The owner chooses the split only after both shots are fixed.
+//!
+//! Keep Exchange, Settlement and Audit on the host. Bind each policy to a Seat
 //! using its authenticated actor. All paired arrays are Axis, Commonwealth.
 
 mod chart;
@@ -42,13 +46,16 @@ pub struct Tanks {
     pub dump: u32,
 }
 
+/// Owner's private response to the required loss count. Counts are from
+/// the two disjoint §14.26 commitments, never from withheld points.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
-pub enum FirstLoss {
-    AntiArmor,
-    Assault,
+pub struct Allocation {
+    pub serial: u64,
+    pub fire: u8,
+    pub assault: u8,
 }
 
-/// Owner preselects casualty priority within the homogeneous group.
+/// Force assignment only. No casualty priority is committed before fire.
 /// Remaining ready points are withheld. Pinned and retreated units submit
 /// zero for both roles, but only the latter are compulsorily exposed.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -56,7 +63,6 @@ pub struct Order {
     pub serial: u64,
     pub fire: u8,
     pub assault: u8,
-    pub first_loss: FirstLoss,
 }
 
 impl Order {
@@ -77,6 +83,8 @@ pub enum Error {
     MissingOrder,
     WrongDiceCount,
     InvalidDie,
+    InvalidAllocation,
+    InvalidReplay,
 }
 
 /// Private host audit of a single attack. Row is one-based after adjustment.
@@ -128,27 +136,29 @@ pub struct Report {
     pub dump_remaining: u32,
 }
 
+/// Derived independently for each owner from the frozen commitments.
+/// A forced loss has only one possible distribution and needs no reply.
+#[derive(Clone, Copy)]
+struct Damage {
+    exposed: u8,
+    destroyed: u8,
+    choice: bool,
+}
+
 impl Tanks {
-    fn assess(&self, order: Order, incoming: Option<Shot>) -> Report {
+    fn damage(&self, order: Order, incoming: Option<Shot>) -> Damage {
         let exposed = match self.status {
             Status::Ready => order.fire + order.assault,
             Status::Pinned => 0,           // §12.44 and p.25 Stuarts
             Status::Retreated => self.toe, // §§13.28, 14.12
         };
-        // §§14.41–45. Minimum whole TOE covering damage (p.25
-        // Crusaders), discarding excess. Never debit withheld points.
+        // §§14.41–45. Discard excess only after exhausting exposed TOE.
         let damage = incoming.map_or(0, |s| s.damage);
         let destroyed = damage.div_ceil(self.protection).min(exposed);
-        let assault_loss = match order.first_loss {
-            FirstLoss::AntiArmor => destroyed.saturating_sub(order.fire),
-            FirstLoss::Assault => destroyed,
-        };
-        Report {
+        Damage {
             exposed,
             destroyed,
-            surviving: self.toe - destroyed,
-            surviving_assault: order.assault.saturating_sub(assault_loss),
-            dump_remaining: self.dump - order.cost(),
+            choice: order.fire > 0 && order.assault > 0 && destroyed > 0 && destroyed < exposed,
         }
     }
 }
@@ -160,13 +170,36 @@ pub struct Settlement {
     pub combat_hex: String,
 }
 
-/// §3.62 and §11.36. Read active Assault as either committed role under
-/// §11.0. Mere compulsory exposure does not disclose a type. None for
-/// actual means no fire, distinct from a shot on 0*.
+/// Completed private receipt. No player receives the opponent's order,
+/// random input, allocation, losses, identity or stock.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct Audit {
+    pub serial: u64,
+    pub phasing: Side,
+    pub actors: [String; 2],
+    pub tanks: [Tanks; 2],
+    pub orders: [Order; 2],
+    pub dice: [Option<[u8; 2]>; 2],
+    /// None only for forced distributions, including zero loss.
+    pub allocations: [Option<Allocation>; 2],
+    pub outcome: Settlement,
+}
+
+/// §11.36 refers to revealing strengths upon attack. The §3.62 addendum
+/// permits participating types but protects numbers. Even a disclosed
+/// 0* can identify one firing TOE. Withhold all numerical strengths while
+/// this conflict remains unresolved, including whether a shot was rolled.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum StrengthDisclosure {
+    Disputed,
+}
+
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Announcement {
+    /// Read active participation as either committed role under §11.0.
+    /// Mere compulsory exposure does not disclose a type.
     pub equipment: Option<String>,
-    pub actual: Option<u16>,
+    pub strength: StrengthDisclosure,
 }
 
 #[derive(Clone, Debug, Eq, PartialEq)]
@@ -177,6 +210,9 @@ pub struct View {
     pub combat_hex: String,
     pub own: Tanks,
     pub committed: Option<Order>,
+    /// Required total only while this owner has more than one legal split.
+    pub allocate: Option<u8>,
+    /// Independent of whether the other owner owes or submitted a choice.
     pub result: Option<(Report, Announcement)>,
 }
 
@@ -186,7 +222,8 @@ pub struct Exchange {
     actors: [String; 2],
     tanks: [Tanks; 2],
     orders: [Option<Order>; 2],
-    settled: Option<Settlement>,
+    shots: Option<[Option<Shot>; 2]>,
+    allocations: [Option<Allocation>; 2],
 }
 
 pub struct Seat<'a> {
@@ -230,7 +267,8 @@ impl Exchange {
             actors: actors.map(str::to_owned),
             tanks,
             orders: [None; 2],
-            settled: None,
+            shots: None,
+            allocations: [None; 2],
         })
     }
 
@@ -248,7 +286,7 @@ impl Exchange {
     }
 
     fn committed(&self) -> Result<[Order; 2], Error> {
-        if self.settled.is_some() {
+        if self.shots.is_some() {
             return Err(Error::Closed);
         }
         match self.orders {
@@ -264,19 +302,93 @@ impl Exchange {
 
     /// Atomically validate both pairs and compute both shots from frozen
     /// inputs before assessing either loss. Never expose this audit to seats.
-    pub fn resolve(&mut self, dice: [Option<[u8; 2]>; 2]) -> Result<&Settlement, Error> {
+    /// Once successful the dice and ammunition are fixed, even while
+    /// waiting for a private allocation. Read settlement() for completion.
+    pub fn resolve(&mut self, dice: [Option<[u8; 2]>; 2]) -> Result<(), Error> {
         let orders = self.committed()?;
         let fire = |i: usize| {
             let raw = u16::from(orders[i].fire) * u16::from(self.tanks[i].anti_armor);
             shoot(raw, self.phasing == SIDES[i], dice[i])
         };
-        let shots = [fire(0)?, fire(1)?];
-        let reports = std::array::from_fn(|i| self.tanks[i].assess(orders[i], shots[1 - i]));
-        Ok(self.settled.insert(Settlement {
-            shots,
-            reports,
+        self.shots = Some([fire(0)?, fire(1)?]);
+        Ok(())
+    }
+
+    fn damage(&self, i: usize) -> Option<Damage> {
+        Some(self.tanks[i].damage(self.orders[i]?, self.shots?[1 - i]))
+    }
+
+    fn pending(&self, i: usize) -> Option<u8> {
+        let damage = self.damage(i)?;
+        (damage.choice && self.allocations[i].is_none()).then_some(damage.destroyed)
+    }
+
+    fn report(&self, i: usize) -> Option<Report> {
+        let damage = self.damage(i)?;
+        let order = self.orders[i]?;
+        let assault_loss = if damage.choice {
+            self.allocations[i]?.assault
+        } else {
+            // A single active role, zero loss, total destruction or
+            // compulsory exposure after retreat (no committed roles).
+            order.assault.min(damage.destroyed)
+        };
+        Some(Report {
+            exposed: damage.exposed,
+            destroyed: damage.destroyed,
+            surviving: self.tanks[i].toe - damage.destroyed,
+            surviving_assault: order.assault - assault_loss,
+            dump_remaining: self.tanks[i].dump - order.cost(),
+        })
+    }
+
+    /// Host only. Both losses must be assigned before advancing.
+    pub fn settlement(&self) -> Option<Settlement> {
+        Some(Settlement {
+            shots: self.shots?,
+            reports: [self.report(0)?, self.report(1)?],
             combat_hex: self.combat_hex().to_owned(),
-        }))
+        })
+    }
+
+    pub fn audit(&self) -> Option<Audit> {
+        let outcome = self.settlement()?;
+        Some(Audit {
+            serial: self.serial,
+            phasing: self.phasing,
+            actors: self.actors.clone(),
+            tanks: self.tanks.clone(),
+            orders: [self.orders[0]?, self.orders[1]?],
+            dice: outcome.shots.map(|s| s.map(|shot| shot.dice)),
+            allocations: self.allocations,
+            outcome,
+        })
+    }
+
+    /// Reapply a completed exchange to the host's fresh setup without
+    /// consulting policies. Both orders precede either loss decision.
+    pub fn replay(mut self, record: &Audit) -> Result<Self, Error> {
+        if self.serial != record.serial
+            || self.phasing != record.phasing
+            || self.actors != record.actors
+            || self.tanks != record.tanks
+            || self.orders != [None; 2]
+        {
+            return Err(Error::InvalidReplay);
+        }
+        for (actor, order) in record.actors.iter().zip(record.orders) {
+            self.seat(actor)?.submit(order)?;
+        }
+        self.resolve(record.dice)?;
+        for (actor, choice) in record.actors.iter().zip(record.allocations) {
+            if let Some(loss) = choice {
+                self.seat(actor)?.allocate(loss)?;
+            }
+        }
+        if self.audit().as_ref() != Some(record) {
+            return Err(Error::InvalidReplay);
+        }
+        Ok(self)
     }
 }
 
@@ -292,17 +404,38 @@ impl Seat<'_> {
             combat_hex: h.combat_hex().to_owned(),
             own: h.tanks[i].clone(),
             committed: h.orders[i],
-            result: h.settled.as_ref().map(|s| {
+            allocate: h.pending(i),
+            result: h.report(i).map(|report| {
                 let active = h.orders[enemy].is_some_and(|o| o.fire > 0 || o.assault > 0);
                 (
-                    s.reports[i],
+                    report,
                     Announcement {
                         equipment: active.then(|| h.tanks[enemy].equipment.clone()),
-                        actual: s.shots[enemy].map(|shot| shot.actual),
+                        strength: StrengthDisclosure::Disputed,
                     },
                 )
             }),
         }
+    }
+
+    /// §§14.43–44. Reject an incorrect total or an oversubscribed role
+    /// without changing either seat, spending again or reopening fire.
+    pub fn allocate(&mut self, loss: Allocation) -> Result<(), Error> {
+        let h = &mut self.host;
+        let i = self.index;
+        if loss.serial != h.serial {
+            return Err(Error::Stale);
+        }
+        let required = h.pending(i).ok_or(Error::Closed)?;
+        let order = h.orders[i].ok_or(Error::Closed)?;
+        if loss.fire > order.fire
+            || loss.assault > order.assault
+            || loss.fire.checked_add(loss.assault) != Some(required)
+        {
+            return Err(Error::InvalidAllocation);
+        }
+        h.allocations[i] = Some(loss);
+        Ok(())
     }
 
     pub fn submit(&mut self, order: Order) -> Result<(), Error> {
