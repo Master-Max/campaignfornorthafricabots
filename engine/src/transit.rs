@@ -174,16 +174,6 @@ impl Transit {
             .scenario
             .prepare(&before, seat, order)
             .map_err(Error::Movement)?;
-        let Some(Event::Opened(window)) = self.history.last() else {
-            return Err(Error::Movement(Reject::SegmentClosed));
-        };
-        for (i, id) in movement.path.iter().enumerate().skip(1) {
-            if window.blocked.contains(id)
-                || (i + 1 < movement.path.len() && window.must_stop.contains(id))
-            {
-                return Err(Error::Blocked);
-            }
-        }
 
         // §§49.15–16: without replenishment the alternative is one quote
         // since the start. Compare *total* debits, including earlier stops.
@@ -202,6 +192,18 @@ impl Transit {
             let paid = initial.onboard_fuel - self.current.onboard_fuel;
             if accumulated.fuel != paid + receipt.spent_fuel {
                 return Err(Error::UnresolvedFuelSegments);
+            }
+        }
+
+        // Resolve public fuel errors before consulting private route restrictions.
+        let Some(Event::Opened(window)) = self.history.last() else {
+            return Err(Error::Movement(Reject::SegmentClosed));
+        };
+        for (i, id) in movement.path.iter().enumerate().skip(1) {
+            if window.blocked.contains(id)
+                || (i + 1 < movement.path.len() && window.must_stop.contains(id))
+            {
+                return Err(Error::Blocked);
             }
         }
 
@@ -501,35 +503,68 @@ mod tests {
     }
 
     #[test]
-    fn three_plus_three_entries_reject_when_neither_total_fits() {
-        // Valentine: 6 + 6 CP costs 9 FP accumulated or 12 FP per segment.
-        for (fuel, error) in [
-            (6, Error::Movement(Reject::InsufficientFuel)),
-            (9, Error::UnresolvedFuelSegments),
+    fn strict_fuel_errors_do_not_disclose_private_route_restrictions() {
+        let path = Board::example_path();
+        let blocked = Window {
+            blocked: vec!["B1225".into()],
+            ..window(2)
+        };
+        let must_stop = Window {
+            must_stop: vec!["B1224".into()],
+            ..window(2)
+        };
+        for (profile, rate) in [
+            (TankProfile::ValentineMkII, 3),
+            (TankProfile::A10Cruiser, 2),
         ] {
-            let mut host = Transit::new(Setup {
-                fuel_policy: FuelPolicy::RequireAgreement,
-                onboard_fuel: fuel,
-                dice: vec![[1, 1], [6, 6]],
-                ..setup()
-            })
-            .unwrap();
-            host.open(window(1)).unwrap();
-            host.submit("01", order(1, &Board::example_path()[..=3]))
-                .unwrap();
-            host.open(window(2)).unwrap();
-            let before = host.view("01").unwrap();
-            let history = host.history().to_vec();
-            let stage = host.stage;
-            assert_eq!(before.movement.onboard_fuel, fuel - 6);
-            assert_eq!(
-                host.submit("01", order(3, &Board::example_path()[3..])),
-                Err(error)
-            );
-            assert_eq!(host.view("01").unwrap(), before);
-            assert_eq!(host.history(), history);
-            assert_eq!(host.stage, stage);
-            assert_eq!(host.draws, 1);
+            // All first stops cost two groups. Six entries cost three total,
+            // but splitting 3+3 costs four when rounded per segment.
+            let insufficient = Error::Movement(Reject::InsufficientFuel);
+            for (split, groups, error) in [
+                (5, 2, Some(insufficient)),
+                (3, 2, Some(insufficient)),
+                (3, 3, Some(Error::UnresolvedFuelSegments)),
+                (4, 3, None), // 4+2 is affordable under both readings.
+            ] {
+                let mut windows = vec![window(2), blocked.clone()];
+                if split < 5 {
+                    // B1224 must be an intermediate entry to force a stop.
+                    windows.push(must_stop.clone());
+                }
+                let mut public_view = None;
+                for second in windows {
+                    let mut host = Transit::new(Setup {
+                        profile,
+                        fuel_policy: FuelPolicy::RequireAgreement,
+                        onboard_fuel: groups * rate,
+                        dice: vec![[1, 1], [1, 1]],
+                        ..setup()
+                    })
+                    .unwrap();
+                    host.open(window(1)).unwrap();
+                    host.submit("01", order(1, &path[..=split])).unwrap();
+                    let restricted = second != window(2);
+                    host.open(second).unwrap();
+                    let before = host.view("01").unwrap();
+                    assert_eq!(before.movement.revision, 3);
+                    assert_eq!(before.movement.onboard_fuel, (groups - 2) * rate);
+                    assert_eq!(&before, public_view.get_or_insert(before.clone()));
+                    // Each private history retains its own opening unchanged.
+                    let history = host.history().to_vec();
+                    let stage = host.stage;
+                    let result = host.submit("01", order(3, &path[split..]));
+                    if let Some(expected) = error.or(restricted.then_some(Error::Blocked)) {
+                        assert_eq!(result, Err(expected), "{profile:?}, split at {split}");
+                        assert_eq!(host.view("01").unwrap(), before);
+                        assert_eq!(host.history(), history);
+                        assert_eq!(host.stage, stage);
+                        assert_eq!(host.draws, 1);
+                    } else {
+                        assert_eq!(result.unwrap().movement.after.hex, "B1225");
+                        assert_eq!(host.draws, 2);
+                    }
+                }
+            }
         }
     }
 
