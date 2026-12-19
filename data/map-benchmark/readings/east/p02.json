@@ -1,0 +1,142 @@
+{
+  "packet": "p02",
+  "reader": "east",
+  "notes": "The Nile and road/railway occupy a crowded edge area. The road crosses E1129/E1130 near its lower end; the railroad crosses the adjoining southern diagonal. The Nile follows E1130/E1131.",
+  "vocabulary": {
+    "fill": [
+      "clear",
+      "salt_marsh",
+      "desert",
+      "rock_gravel",
+      "rough",
+      "mountain",
+      "heavy_vegetation",
+      "delta",
+      "swamp",
+      "sea",
+      "coast"
+    ],
+    "point": [
+      "port",
+      "village_bir",
+      "oasis",
+      "major_city",
+      "airfield",
+      "flying_boat_basin",
+      "flying_boat_alighting_area",
+      "training_area"
+    ],
+    "route": [
+      "road",
+      "unfinished_road",
+      "track",
+      "railroad",
+      "unfinished_railroad"
+    ],
+    "water": [
+      "wadi",
+      "major_river",
+      "minor_river"
+    ],
+    "relief": [
+      "slope",
+      "ridge",
+      "escarpment"
+    ],
+    "border": [
+      "border"
+    ]
+  },
+  "cells": {
+    "E1129": {
+      "fill": [
+        "clear"
+      ],
+      "point": "absent"
+    },
+    "E1130": {
+      "fill": [
+        "delta"
+      ],
+      "point": "absent"
+    }
+  },
+  "sides": {
+    "E1028/E1129": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1029/E1129": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1029/E1130": {
+      "route": [
+        "road",
+        "railroad"
+      ],
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1030/E1130": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1128/E1129": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1129/E1130": {
+      "route": [
+        "road"
+      ],
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1129/E1228": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1129/E1229": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1130/E1131": {
+      "route": "absent",
+      "water": [
+        "major_river"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1130/E1229": {
+      "route": [
+        "road",
+        "railroad"
+      ],
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "E1130/E1230": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    }
+  }
+}

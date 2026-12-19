@@ -1,0 +1,132 @@
+{
+  "packet": "p04",
+  "reader": "east",
+  "notes": "Both target cells carry desert fill; B0902 includes a pale area along its eastern side.",
+  "vocabulary": {
+    "fill": [
+      "clear",
+      "salt_marsh",
+      "desert",
+      "rock_gravel",
+      "rough",
+      "mountain",
+      "heavy_vegetation",
+      "delta",
+      "swamp",
+      "sea",
+      "coast"
+    ],
+    "point": [
+      "port",
+      "village_bir",
+      "oasis",
+      "major_city",
+      "airfield",
+      "flying_boat_basin",
+      "flying_boat_alighting_area",
+      "training_area"
+    ],
+    "route": [
+      "road",
+      "unfinished_road",
+      "track",
+      "railroad",
+      "unfinished_railroad"
+    ],
+    "water": [
+      "wadi",
+      "major_river",
+      "minor_river"
+    ],
+    "relief": [
+      "slope",
+      "ridge",
+      "escarpment"
+    ],
+    "border": [
+      "border"
+    ]
+  },
+  "cells": {
+    "B0901": {
+      "fill": [
+        "desert"
+      ],
+      "point": "absent"
+    },
+    "B0902": {
+      "fill": [
+        "desert"
+      ],
+      "point": "absent"
+    }
+  },
+  "sides": {
+    "A0833/B0901": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A0933/B0901": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1033/B0901": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0801/B0901": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0801/B0902": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0802/B0902": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0901/B0902": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0901/B1001": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0902/B0903": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0902/B1001": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B0902/B1002": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    }
+  }
+}

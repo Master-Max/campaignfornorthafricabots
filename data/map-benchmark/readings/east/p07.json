@@ -1,0 +1,154 @@
+{
+  "packet": "p07",
+  "reader": "east",
+  "notes": "Charuba has a village dot in B4810. The green wadis follow the outlined sides, and the dashed track crosses the vertical sides. The southeast wadi follows the B4712/B4811 diagonal.",
+  "vocabulary": {
+    "fill": [
+      "clear",
+      "salt_marsh",
+      "desert",
+      "rock_gravel",
+      "rough",
+      "mountain",
+      "heavy_vegetation",
+      "delta",
+      "swamp",
+      "sea",
+      "coast"
+    ],
+    "point": [
+      "port",
+      "village_bir",
+      "oasis",
+      "major_city",
+      "airfield",
+      "flying_boat_basin",
+      "flying_boat_alighting_area",
+      "training_area"
+    ],
+    "route": [
+      "road",
+      "unfinished_road",
+      "track",
+      "railroad",
+      "unfinished_railroad"
+    ],
+    "water": [
+      "wadi",
+      "major_river",
+      "minor_river"
+    ],
+    "relief": [
+      "slope",
+      "ridge",
+      "escarpment"
+    ],
+    "border": [
+      "border"
+    ]
+  },
+  "cells": {
+    "B4810": {
+      "fill": [
+        "rock_gravel"
+      ],
+      "point": [
+        "village_bir"
+      ]
+    },
+    "B4811": {
+      "fill": [
+        "rock_gravel"
+      ],
+      "point": "absent"
+    }
+  },
+  "sides": {
+    "B4710/B4810": {
+      "route": "absent",
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4711/B4810": {
+      "route": "absent",
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4711/B4811": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4712/B4811": {
+      "route": "absent",
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4809/B4810": {
+      "route": [
+        "track"
+      ],
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4810/B4811": {
+      "route": [
+        "track"
+      ],
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4810/B4910": {
+      "route": "absent",
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4810/B4911": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4811/B4812": {
+      "route": [
+        "track"
+      ],
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4811/B4911": {
+      "route": "absent",
+      "water": [
+        "wadi"
+      ],
+      "relief": "absent",
+      "border": "absent"
+    },
+    "B4811/B4912": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    }
+  }
+}
