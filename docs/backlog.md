@@ -241,3 +241,27 @@ The [seeded Land schedule](../bots/tests/land_turn.rs) at `29ab004` passed for a
 2026-12-19 · The lead accepted [fuel F1–F4 and ammunition A1, A2 and A4](../engine/fixtures/logistics-costs.md) for practice policies. Supply whole-point fuel bills externally. Ammunition surrender case A3 still needs combat and contact. [Isolated policies](../bots/tests/capacity.rs) at `d581f27` passed for one fixed-efficiency port interval and one land airfield readiness window. Neither has joined the campaign.
 
 [Water and truck policies](../bots/tests/supply.rs) at `af18478` passed except for replay from recorded decisions. The lead accepted the correction at `9ded68b` after independent recheck of all nine tests, including replay of recorded goals and private well draws without disclosure to the opposing seat. Same-stage reload and draw-to-dump integration remain open. No gate changed.
+
+### Opening and Land practice reviews
+
+2026-12-19 · The lead accepted [opening selection and replay](../bots/tests/opening.rs) at `10be545` for private same-hex choices from ten provisional records. A board objective identifies a location to inspect. The exercise grants no movement, stacking or deployment permission.
+
+The lead accepted [contact and allowance together](../bots/tests/land_contact.rs) at `2cf584f` for one eligible motorized unit in a single Movement Segment. Each entry costs 1 CP on the three supplied sites. Fuel, terrain and stacking are assumed legal. The seat can approach or break off, and a rejected order spends nothing. Play stops at the attack obligation before combat, Reaction or breakdown.
+
+[Friendly occupancy](../engine/src/occupancy.rs) at `c17d41f` passed bounded review for practice. Check passage and the final stop for one stack on a complete friendly patch, using [independent examples](../engine/fixtures/occupancy-reserve.md). Separate orders finish sequentially. Simultaneous exchanges, retreat, movement permission and payment remain outside this pass.
+
+The [repeated movement policy](../bots/tests/transit.rs) at `d84ea05` passed provisionally with per-segment billing, authorized repeat windows and recorded commands. Strict mode still needs independent recheck after `e36d73b`. Repeat the [6 and 9 FP cases](#land-costs-and-repeated-stops) with and without private route restrictions. The fuel rejection must stay identical across hidden variants, preserving the first stop and unused dice.
+
+### Supply and campaign practice reviews
+
+2026-12-19 · The lead accepted [resupply and replay](../bots/tests/resupply.rs) at `0270345` for F1–F4 and A1, A2 and A4. The host supplies whole fuel bills, completed offloads and capture facts. Movement, surrender, combat resolution and fractional Hot Weather losses remain open.
+
+[Campaign decisions and replay](../bots/tests/campaign_boundaries.rs) at `49c6e34` passed for dates, weather disagreements, withdrawals, early endings and scoring from supplied snapshots. The host provides occupation, supply and other scoring facts. Intervening turns and the seasonal dispute remain open.
+
+### Reviews in progress
+
+2026-12-19 · The [reserve windows](../engine/src/reserve.rs) at `fe77cae` (wired at `8dc7e84`) remain under review. Use the [existing reserve questions](reserves-review.md) when choosing host interpretations. `held_move` distinguishes schedule exclusion, a normally charged safe step and a free safe step (§18.22). `probe_counts_for_i` controls the first-release assault limit (§18.23). `probe_earns_ii_dp` and `dp_each_engagement` control Probe inclusion and repeat awards (§18.24). `noncombat_counts` affects the ordinary proximity test once the immediate release exception expires (§§18.25 and 8.23). None fixes a default ruling.
+
+The [water convoy join](../bots/tests/water_convoy.rs) at `0a39b7a` remains under review. The [open logistics questions](../data/ambiguities/land-logistics.json) distinguish the 1 CP draw and provisional 2 CP load from the unresolved Bir overflow with room for only 100 points. They also track same-stage reload and fractional Hot Weather fuel loss.
+
+Debugging work continues on [rejected order explanations](../engine/tests/diagnostics.rs) at `b184d6c` and replay of recorded intents. Compare the authorized view, rejection and unchanged revision against the original run. Keep host inputs and dice private, and replay the recorded choice even if today's policy would choose differently. No gate changed.

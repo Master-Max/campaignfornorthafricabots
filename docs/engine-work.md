@@ -24,6 +24,8 @@ python3 tools/engine_work.py --check
 
 For scenario and interaction tests, give simple bots a goal and let them choose each action from the current authorized seat view. Vary the initial positions, balances and conditions so a different legal choice or abstention is observable. Replay recorded decisions and host inputs deterministically and compare the resulting state. Keep fixed moves for focused rule examples, regressions and deliberate rejection tests.
 
+For [debugging and replay](backlog.md#reviews-in-progress), preserve rejected intents alongside accepted orders. Check the seat-visible reason, unchanged balances and revision, and the host draw position on replay. Keep private evidence out of seat diagnostics.
+
 The dependency columns use space-separated IDs or `-`. A gate ID reads its checkbox from the backlog. The checker validates both columns together, including cycles and work advanced past a blocker. It cannot inspect review quality. The last column names the policy test to demonstrate at each handoff.
 
 ## First playable orders
@@ -39,16 +41,16 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 | initiative | integrated | - | - | §7 [full campaign, Rommel absent](backlog.md#land-clock-initiative-and-weather), `2aebb00`. [Scripted schedule pass](backlog.md#patch-and-schedule-policies) `095a93e`. [One-stop integration](backlog.md#one-stop-land-rehearsal) `1b670f7`. | Act on a won choice, observe the opponent’s choice. |
 | weather | integrated | - | - | §29 [44 undisputed weeks](backlog.md#land-clock-initiative-and-weather), stage roll and geography `866182d`. [One-stop integration](backlog.md#one-stop-land-rehearsal) `1b670f7`. | Observe the announced weather before choosing a route. |
 | stack | integrated | - | - | §9 [friendly snapshot](backlog.md#stacking-and-seat-orders) `f0c9921`. [Seat policy and replay](backlog.md#seat-and-schedule-replays) `660e0a9` for one Clear destination. | Act on a legal destination at the limit. |
-| water | join* | - | - | §52.11–17 [post-entry water draw](backlog.md#water-and-truck-transfers) `f6e9f04` and private well discovery. [Policy and replay pass](backlog.md#supply-and-capacity-policies) `9ded68b`. | Act at a well, withhold hidden trouble from the other side. |
-| loads | join* | - | - | §53 [single-commodity same-hex transfer](backlog.md#water-and-truck-transfers) `3ebb041`. [Policy and replay pass](backlog.md#supply-and-capacity-policies) `9ded68b`. | Act on a full load, reject one excess item. |
-| contact | bot* | - | - | §10 [ordinary on-map control, break-off and Holding Off](backlog.md#land-costs-and-repeated-stops) `7415ef1`. Exclude post-assault contact without a ZOC. | Observe contact without exposing hidden strength. |
-| allowance | bot* | - | - | §6 [ordinary stage CP, excess and reorganization](backlog.md#land-costs-and-repeated-stops) `d30865b`, `a858ee1`. No fractional DP ruling. | Act at the boundary of remaining CP. |
-| occupancy | build* | stack | roster | §9 moving stacks, detached units, exceptions and simultaneous occupancy. | Act on passage, observe changed legal destinations. |
+| water | join* | - | - | §52.11–17 [post-entry water draw](backlog.md#water-and-truck-transfers) `f6e9f04` and private well discovery. [Policy and replay pass](backlog.md#supply-and-capacity-policies) `9ded68b`. [Water convoy join under review](backlog.md#reviews-in-progress) `0a39b7a`. | Act at a well, withhold hidden trouble from the other side. |
+| loads | join* | - | - | §53 [single-commodity same-hex transfer](backlog.md#water-and-truck-transfers) `3ebb041`. [Policy and replay pass](backlog.md#supply-and-capacity-policies) `9ded68b`. [Water convoy join under review](backlog.md#reviews-in-progress) `0a39b7a`. | Act on a full load, reject one excess item. |
+| contact | integrated | - | - | §10 [ordinary on-map control, break-off and Holding Off](backlog.md#land-costs-and-repeated-stops) `7415ef1`. Exclude post-assault contact without a ZOC. [1 CP entry integration](backlog.md#opening-and-land-practice-reviews) `2cf584f`. | Observe contact without exposing hidden strength. |
+| allowance | integrated | - | - | §6 [ordinary stage CP, excess and reorganization](backlog.md#land-costs-and-repeated-stops) `d30865b`, `a858ee1`. No fractional DP ruling. [1 CP entry integration](backlog.md#opening-and-land-practice-reviews) `2cf584f`. | Act at the boundary of remaining CP. |
+| occupancy | bot | stack | roster | §9 [sequential friendly passage and stop](backlog.md#opening-and-land-practice-reviews) `c17d41f`. No simultaneous exchanges or retreat. | Act on passage, observe changed legal destinations. |
 | stop-record | join | stop | records allowance | §21.41–44 [first stop](backlog.md#first-stop-record) `6759168`. [Owner observation](backlog.md#seat-and-schedule-replays) `660e0a9` covers numbered repair facts. Wider logs and usable CP still need a join. | Observe a stranded unit, deny a second order and protect marker contents. |
-| transit | review* | stop patch profiles | allowance occupancy contact weather stop-record fuel | §8 [provisional repeated stops](backlog.md#land-costs-and-repeated-stops) `28aa216` for one Clear-patch tank. Recheck strict fuel rejection at `087a7bc` before relying on its reasons. | Act on a legal multi-hex route, then react to a blocked path. |
+| transit | review* | stop patch profiles | allowance occupancy contact weather stop-record fuel | §8 [repeated stops](backlog.md#land-costs-and-repeated-stops) `28aa216`. [Per-segment policy](backlog.md#opening-and-land-practice-reviews) `d84ea05` provisional. Recheck strict affordability and privacy at `e36d73b`. | Act on a legal multi-hex route, then react to a blocked path. |
 | routes | build | transit board | geography | §8 terrain and route costs, §49 source combinations, [rounding disputes](ambiguities.md) and breakdown across wider routes. | Act on a detour after terrain or supplies change. |
-| response | build | land-clock contact | transit | §8 Reaction, forced movement, repeated windows and §10 control exceptions including post-assault contact without a ZOC. | Act or decline during the opposing move. |
-| reserve | build* | land-clock | response | §18 reserve status, release and restrictions. | Act on the first eligible release window. |
+| response | build* | land-clock contact | transit | §8 Reaction, forced movement, repeated windows and §10 control exceptions including post-assault contact without a ZOC. Initial [Reaction guard](../engine/src/response.rs) `165b1c8` pending verification. | Act or decline during the opposing move. |
+| reserve | review* | land-clock | response | §18 [designation, release and restrictions](backlog.md#reviews-in-progress) `fe77cae`, wired at `8dc7e84`. Explicit host readings only. | Act on the first eligible release window. |
 | local | build | transit land-clock | response reserve initiative routes | One opposed Land cycle with legal choices, BP carry and stage reset. | Act for both sides from separate views and finish the cycle. |
 
 ## Authority, map and campaign inputs
@@ -57,17 +59,17 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 |---|---|---|---|---|---|
 | orders | integrated | move | - | [Authenticated single-stop retries](backlog.md#stacking-and-seat-orders) `89413af`. [Seat policy and recovery](backlog.md#seat-and-schedule-replays) `660e0a9`. | Act twice with one request ID, observe one commit. |
 | contracts | build | orders | modes | [K01–04](backlog.md#g2--rust-authority-and-replay-contracts) versioned inputs, validation, cancellation, atomic commands and audited draws across windows. | Act on expired and current requests with separate revisions. |
-| secrets | build | orders | - | §3.6 and p. 45, simultaneous commitments and audience-specific views. | Observe identical outputs when only undisclosed enemy facts change. |
+| secrets | build* | orders | - | §3.6 and p. 45, simultaneous commitments and audience-specific views. | Observe identical outputs when only undisclosed enemy facts change. |
 | recovery | build | orders | secrets stop contracts | K06–07 durable journal including full stop and draw history, checkpoints, protocol bounds and restart. | Observe identical authorized history after reconnect. |
 | records | build | secrets | - | §4.5 [paper entries](../game/logs.md), private notes and controlled handoffs. | Act on own log, deny another seat’s private notes. |
 | seats | build | secrets | records recovery | §2.3 five jobs per side, ten isolated clients, budgets and communication. | Act through each seat and check substitutions, disconnects and denied access. |
-| board | bot* | patch | - | §3 [atlas geometry](backlog.md#campaign-inputs-and-ending) `aa005ff`. Canonical hexes, seam aliases and adjacency only. | Observe a sheet crossing and reject duplicate locations. |
+| board | join | patch | - | §3 [atlas geometry](backlog.md#campaign-inputs-and-ending) `aa005ff`. Canonical hexes, seam aliases and adjacency only. [Same-hex policy only](backlog.md#opening-and-land-practice-reviews) `10be545`. | Observe a sheet crossing and reject duplicate locations. |
 | geography | build | board | - | §3 terrain and edge features across five sheets, sea, off-map and Malta. Keep unverified fill explicit. | Act across a verified seam and stop at an unsupported feature. |
-| roster | bot* | profiles | - | §3 and §4 [ten provisional opening records](backlog.md#campaign-inputs-and-ending) `a4ba504`. Owner projection only. | Observe only the controlled side’s provisional candidates. |
+| roster | join | profiles | - | §3 and §4 [ten provisional opening records](backlog.md#campaign-inputs-and-ending) `a4ba504`. Owner projection only. [Same-hex policy only](backlog.md#opening-and-land-practice-reviews) `10be545`. | Observe only the controlled side’s provisional candidates. |
 | forces | build | roster | - | §3 and §4 complete counter identity, faces, TOE, attachments, nationality, equipment and dates. | Observe which owned units can receive an order. |
 | formation | build | roster | records forces | §19 reorganization, transfer and parent strength conservation. | Act on a detachment and rejoin it. |
 | setup | build | roster board | formation secrets geography forces | §59 scenario loader, deployment restrictions, forces, stock, works and hidden initial views. | Act on one allowed deployment, deny an opponent’s move. |
-| calendar | bot* | weather | land-clock | §29.1 and §64 [turns 1–111 and alternative seasons](backlog.md#campaign-inputs-and-ending) `7b16bce`. Turn 111 date extrapolated. | Observe a shared result or stop before a disputed location roll. |
+| calendar | join | weather | land-clock | §29.1 and §64 [turns 1–111 and alternative seasons](backlog.md#campaign-inputs-and-ending) `7b16bce`. Turn 111 date extrapolated. [Snapshot policy pass](backlog.md#supply-and-campaign-practice-reviews) `49c6e34`. | Observe a shared result or stop before a disputed location roll. |
 | seasons | build | calendar | - | Resolve week III of March, June, September and December, including §64 turn 1. Preserve [September items 063–064](../data/external/sep1979-crosswalk.json) and the November discrepancy. | Observe the selected interpretation and replay each boundary. |
 | modes | build | land-clock | initiative weather | §1 and §2 module selection, §33 and §48 phase clocks, planning horizons and simultaneous windows. | Act through each [schedule](../game/sequence.md) without an extra phase. |
 | events | build | initiative | modes | §31 Rommel, other [initiative conditions](initiative-sources.md), scenario overrides and restrictions. | Observe the right decision owner when a restriction expires. |
@@ -76,8 +78,8 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 
 | ID | Next | Build after | Join after | Scope and evidence | Basic bot test |
 |---|---|---|---|---|---|
-| fuel | bot* | move | loads | §49 [F1–F4 payment, replenishment and loss](backlog.md#supply-and-capacity-policies) `9e0f710` for a supplied whole-point bill. | Act on an eligible source, conserve the supplied bill. |
-| ammo | bot* | - | - | §50 [A1, A2 and A4](backlog.md#supply-and-capacity-policies) `5040320`. One event or capture, without surrender. | Act on a shot with the last eligible round. |
+| fuel | join | move | loads | §49 [F1–F4 payment, replenishment and loss](backlog.md#supply-and-capacity-policies) `9e0f710` for a supplied whole-point bill. [Ledger policy pass](backlog.md#supply-and-campaign-practice-reviews) `0270345`. | Act on an eligible source, conserve the supplied bill. |
+| ammo | join | - | - | §50 [A1, A2 and A4](backlog.md#supply-and-capacity-policies) `5040320`. One event or capture, without surrender. [Ledger policy pass](backlog.md#supply-and-campaign-practice-reviews) `0270345`. | Act on a shot with the last eligible round. |
 | sources | build | water | board | §52 other sources, distribution, pipes, poisoning and shared depletion. | Act at a depleted source without learning hidden stocks. |
 | stores | build | water | weather sources | §51 and §52 demand, shortages, losses and cohesion. | Act on scarce stores, observe downstream strength. |
 | freight | build | loads allowance | transit fuel routes | §53 mixed loads, relay accounting and convoy movement, §8 rail and unloading. | Act on a delivery without duplicating cargo. |
@@ -99,7 +101,7 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 | fire | build | ammo | secrets | §11 combat order and §12 simultaneous barrage, modifiers and expenditure. | Act on hidden fire commitments, reveal results at resolution. |
 | retreat | build | contact stack | response | §13 retreat before assault, destination and failure. | Act on a legal escape or stay when barred. |
 | armor | build | profiles ammo | fire | §14 simultaneous anti-armor fire, targets and casualties. | Act with both sides before applying losses. |
-| morale | bot | - | - | §17.2 and §17.4 [one assault or probe](backlog.md#land-costs-and-repeated-stops) `1851506`. Preserve [missing roll 56](ambiguities.md#chart-questions) at −4. | Observe the morale outcome or a missing result. |
+| morale | bot* | - | - | §17.2 and §17.4 [one assault or probe](backlog.md#land-costs-and-repeated-stops) `1851506`. Preserve [missing roll 56](ambiguities.md#chart-questions) at −4. [Practice test](../bots/tests/morale.rs) `2a4b681` pending review. | Observe the morale outcome or a missing result. |
 | assault | build | armor morale retreat | engineers | §15 assault differential, losses and advance, §17 cohesion effects, ammunition surrender case A3 and p. 99 exceptions. | Act on an assault and choose a legal advance. |
 | prisoners | build | assault | stores | §28 capture, guards, transfers and escape. | Act on a prisoner escort and conserve counts. |
 | raids | build | patrol | events dumps | §27 desert raiders and commandos, targets and return. | Act on a permitted raid without hidden target data. |
@@ -127,7 +129,7 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 | fox | build | setup | events | §61 Desert Fox, delayed start, arrivals and objectives. | Act from the printed mid-turn position. |
 | crusader | build | setup | initiative | §62 Operation Crusader variants, timing and scoring. | Act at a special initiative boundary. |
 | alamein | build | setup | initiative | §63 El Alamein scenarios and retreat victory tests. | Act on control of a scoring location. |
-| victory | bot* | - | arrivals dumps | §64.7 [host snapshot scoring and endings](backlog.md#campaign-inputs-and-ending) `a0c7c22` with withdrawal validation `2e0b6b8`. | Observe the first eligible ending and the final score. |
+| victory | join | - | arrivals dumps | §64.7 [host snapshot scoring and endings](backlog.md#campaign-inputs-and-ending) `a0c7c22` with withdrawal validation `2e0b6b8`. [Snapshot policy pass](backlog.md#supply-and-campaign-practice-reviews) `49c6e34`. | Observe the first eligible ending and the final score. |
 | scenarios | build | italians fox crusader alamein | simplified turn | §59–63 playable starts through their own endings across applicable modes. | Act to each ending with scenario-specific restrictions. |
 | campaign | build | italians fox victory | turn seats calendar seasons | §64.2–6 starts at turn 1 stage 1 or turn 26 stage 3. Apply production changes through turn 111 stage 3 or an earlier victory. | Act through both starts, compare scores and histories after restart. |
 | endurance | build | campaign | scenarios | E06–07 long runs, concurrency, privacy probes, fault injection and independent conformance. Classify §65 closing material. | Observe matching serial and concurrent results under repeated recovery. |

@@ -1,0 +1,76 @@
+{
+  "water/draw-loading": {
+    "rules": ["6.3", "52.13", "52.45", "53.24"],
+    "pages": [68, 69, 96],
+    "chart": "data/chart-readings/p096/assessment.json",
+    "september": ["sep1979-102"],
+    "issue": {
+      "description": "Does a successful truck draw put the water aboard for the draw cost alone? Outside Organization, §6.3 lists 1 CP to draw and 2 CP to load. Neither §52.13 nor the September capacity clarification specifies where the yield first goes.",
+      "impact": "With 2 CP left after entry, a medium convoy could take 100 Water Points aboard directly for 1 CP but could not afford a separate load. Booking the yield to a dump first would also require room there.",
+      "working_example": "The water_convoy exercise provisionally requires 3 CP before discovery. Pay 1 CP to draw, then 2 CP to load a positive yield. A dry attempt costs only 1 CP. Only an explicit unload credits the dump.",
+      "disposition": null
+    }
+  },
+  "water/bir-overflow": {
+    "rules": ["52.13", "52.14", "52.45", "52.7", "54.2"],
+    "pages": [68, 69, 74, 109],
+    "chart": "data/chart-readings/p109/assessment.json",
+    "september": ["sep1979-102"],
+    "issue": {
+      "description": "September limits Major City and oasis draws to carrying capacity. For a Bir, must the convoy have room for the largest possible yield before rolling, or may it attempt the draw and handle excess separately?",
+      "impact": "With room for 100 Water Points, a 2 fits exactly. A 4 yields 200 and calls for a secret depletion roll. Allowing the attempt would require deciding whether to leave, lose or store the extra 100 and how to apply depletion.",
+      "working_example": "The water_convoy exercise requires room for all 400 possible points before a Bir attempt. It leaves the 100-room case unresolved without consulting the hidden roll.",
+      "disposition": null
+    }
+  },
+  "trucks/same-stage-reload": {
+    "rules": ["53.22", "53.24", "53.25"],
+    "pages": [69],
+    "issue": {
+      "description": "§53.24 requires off-loading before a second truck loads. §53.25 prohibits leapfrogging in one Movement Segment and limits cargo to the first carrier's CPA over the Operations Stage. Is one same-stage handoff within that budget permitted, and which handling costs follow the cargo?",
+      "impact": "If a medium carrier has used 28 of 30 CP through unloading, charging another truck's 2 CP load to the cargo leaves no onward movement. Counting only travel could leave room for another step. A blanket ban prevents even pickup.",
+      "working_example": "The isolated transfer keeps stock unloaded this stage separate and returns UnsupportedReload when a load would need it. This excludes possible legal transfers pending relay accounting.",
+      "disposition": null
+    }
+  },
+  "fuel/hot-weather-fraction": {
+    "rules": ["29.34", "49.3"],
+    "pages": [41, 67],
+    "issue": {
+      "description": "§49.3 rounds down the regular Stores Expenditure loss. Does this also round down the separate 5% loss at Hot Weather determination? §29.34 specifies exposed stocks without giving a rounding rule.",
+      "impact": "A dump holding 30 FP would lose 1 FP if rounded down or 1.5 FP if fractions carry. The whole-point fuel ledger reports FractionalHotLoss pending a ruling. An exposed 40 FP loses exactly 2 FP either way.",
+      "disposition": null
+    }
+  },
+  "rule-18-22/schedule": {
+    "rules": ["5.2", "33.0", "48.0"],
+    "pages": [12, 50, 51, 66]
+  },
+  "rule-18-22/expenditure": {
+    "rules": ["8.21", "18.26"],
+    "pages": [14]
+  },
+  "rule-18-23/probe": {
+    "rules": ["15.25", "15.91", "18.24"],
+    "pages": [23, 25],
+    "september": ["sep1979-033"]
+  },
+  "rule-18-24/probe": {
+    "rules": ["15.25", "15.91"],
+    "pages": [23, 25],
+    "september": ["sep1979-033"]
+  },
+  "rule-18-24/frequency": {
+    "rules": ["6.21", "8.22"],
+    "pages": [13, 14]
+  },
+  "rule-18-25/enemy-type": {
+    "rules": ["8.23"],
+    "pages": [14]
+  },
+  "rule-18-25/reference": {
+    "rules": ["8.22", "8.23"],
+    "pages": [14],
+    "september": ["sep1979-020"]
+  }
+}
