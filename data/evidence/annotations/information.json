@@ -111,7 +111,13 @@
       "The reading copy substitutes “(addendum)” for the separate printed “(addition)” and breaks the introductory paragraph before “Even”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-information-recheck-reader",
+      "at": "2026-12-19T16:04:26-05:00",
+      "outcome": "accepted",
+      "notes": "Rechecked p. 45 column 1. The player giving the land combat totals also withholds contributor identities, subject to the specific §3.62 disclosures. Prior review retained for unchanged material.",
+      "digest": "e0ef466f6c116540759df9166ee946cdba64b4e18dc147e2362629f048cb2bed"
+    }
   },
   "addendum-3-61": {
     "author": "information-source-reader",
@@ -1485,6 +1491,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-information-recheck-reader",
+      "at": "2026-12-19T16:04:26-05:00",
+      "outcome": "changes_requested",
+      "notes": "The revised Patrol actor, land Recon report, simplified convoy totals and fighter placement are supported. Retain axis-qualifier, rating-boundary and air-defense-scope pending disposition. Reconcile the separate §46.0 target-group report and §45.0 aircraft identification example with the latter two issues before acceptance. See docs/information-review.md.",
+      "digest": "4b6316c42cd82387f0e53bf8685566ccf683bd9d3551a96b1be981f6e7e60379"
+    }
   }
 }
