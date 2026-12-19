@@ -730,7 +730,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-four-case-independent-recheck-astra",
+      "outcome": "changes_requested",
+      "notes": "All eight samples agree. Preserve the p. 7 designation band and p. 182 type-line stripe separately for 31 GaF. §2A names 30 GaF. Record the §9.11 title and printed 4.22 locator separately before closing both issues. The p. 183 SGSU reads 2nd, 20.",
+      "at": "2026-12-19T21:16:11+00:00",
+      "digest": "251816b17f947364be41881b393ae622d3569f357775438f8b14045d62254d22"
+    }
   },
   "rule-4-22": {
     "author": "s08-map-counter-source-reader",
@@ -1290,7 +1296,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-four-case-independent-recheck-astra",
+      "outcome": "changes_requested",
+      "notes": "Confirmed 31 symbols in seven families against twelve §3.21 categories. Keep the manifest locator with its coverage limit. Distinguish the III and dash on 288 Son from the five parent lines and brigade-level example. §9.4 also allows a full battle group at 2. Both distinctions still need dispositions.",
+      "at": "2026-12-19T21:16:11+00:00",
+      "digest": "074186ea725927aaf04798630dce5cd0e4247e22753e91ba3d029712d17cf534"
+    }
   },
   "rule-4-23": {
     "author": "s08-map-counter-source-reader",
@@ -1808,7 +1820,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-four-case-independent-recheck-astra",
+      "outcome": "changes_requested",
+      "notes": "The twelve rows and numbered mirrors on pp. 186–187 support Axis fronts and CW backs for POWs and guards. Record a face-specific disposition for §9A retaining the printed ALLIES legend. §3.62 concerns secrecy.",
+      "at": "2026-12-19T21:16:11+00:00",
+      "digest": "d98a18da84b806d4bc54cb34c8f153abc28210b4f6b30270a4682cd3b34b2d1a"
+    }
   },
   "rule-4-24": {
     "author": "s08-map-counter-source-reader",
@@ -3277,7 +3295,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-four-case-independent-recheck-astra",
+      "outcome": "changes_requested",
+      "notes": "Confirmed 39 rows. Record dispositions for eight destroyed pipeline fronts, five destroyed railroad and ten destroyed road backs using the illustrated pairs. Keep the unbroken strips inferential and the tap-and-skull reverse descriptive. §§52.14–16 give no flip instruction.",
+      "at": "2026-12-19T21:16:11+00:00",
+      "digest": "48fd59752f84b42907a450631c82a9c9c99b50a245cb65c34c6c9f46d81cfae4"
+    }
   },
   "rule-4-25": {
     "author": "s08-map-counter-source-reader",
