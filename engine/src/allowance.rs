@@ -98,6 +98,16 @@ impl Allowance {
         self.cohesion <= -26
     }
 
+    /// §§11.21–26. A firing hex pays once per Combat Segment, including
+    /// silent occupants. The opposite portion is outside §8.17's own limit.
+    /// Host excludes Probes, prior combat charges and adjustments (§11.27).
+    pub fn spend_barrage(&self, phasing: bool) -> Result<Self, Error> {
+        if self.disorganized() {
+            return Err(Error::Disorganized);
+        }
+        self.charge(if phasing { 10 } else { 6 }, !phasing)
+    }
+
     /// §6.22 applies the new DP before resolving combat. A single action
     /// may pass −26. A later action must check the updated value.
     pub fn spend(&self, action: Action, half_cp: u32) -> Result<Self, Error> {
@@ -107,12 +117,16 @@ impl Allowance {
         if half_cp == 0 || (action == Action::Assault && half_cp != 10) {
             return Err(Error::InvalidCost);
         }
+        self.charge(half_cp, action == Action::ExemptMove)
+    }
+
+    fn charge(&self, half_cp: u32, exempt: bool) -> Result<Self, Error> {
         let mut next = *self;
         next.spent_half_cp = self
             .spent_half_cp
             .checked_add(half_cp)
             .ok_or(Error::Overflow)?;
-        if action == Action::ExemptMove {
+        if exempt {
             // Subset of total expenditure, so this cannot overflow.
             next.exempt_half_cp += half_cp;
         } else if self.basic_cp <= 10 {
@@ -170,6 +184,17 @@ mod tests {
 
     fn unit(cp: u16, cohesion: i32) -> Allowance {
         Allowance::new(1, cp, cohesion).unwrap()
+    }
+
+    #[test]
+    fn barrage_charges_apply_immediate_dp_and_only_the_own_portion_cap() {
+        let first = unit(10, 0).spend(OwnVoluntaryMove, 20).unwrap();
+        let own = first.spend_barrage(true).unwrap();
+        assert_eq!((own.spent_half_cp(), own.cohesion()), (30, -5));
+        assert_eq!(own.spend_barrage(true), Err(VoluntaryLimit));
+        let other = own.spend_barrage(false).unwrap();
+        assert_eq!((other.spent_half_cp(), other.cohesion()), (36, -8));
+        assert_eq!(unit(10, -26).spend_barrage(false), Err(Disorganized));
     }
 
     #[test]

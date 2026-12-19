@@ -88,7 +88,8 @@ pub enum Error {
     MissingPlot,
 }
 
-struct Player {
+/// Private pre-loss commitments shared by the detailed and Land-only hosts.
+pub(crate) struct Player {
     actor: String,
     roster: Vec<(Target, Unit)>,
     actual_points: u16,
@@ -96,7 +97,7 @@ struct Player {
 }
 
 impl Player {
-    fn new(actor: &str, stacks: &[(&'static str, &Stack)]) -> Result<Self, Error> {
+    pub(crate) fn new(actor: &str, stacks: &[(&'static str, &Stack)]) -> Result<Self, Error> {
         // Fixture bound (the largest group in the example has five targets).
         const NUMBERS: [&str; 5] = ["1", "2", "3", "4", "5"];
         let valid = |id: &str| !id.is_empty() && id.len() <= MAX_ID_BYTES;
@@ -153,6 +154,50 @@ impl Player {
             plot: None,
         })
     }
+
+    pub(crate) fn owns(&self, actor: &str) -> bool {
+        self.actor == actor
+    }
+
+    pub(crate) fn targets(&self) -> Vec<Target> {
+        self.roster.iter().map(|(target, _)| *target).collect()
+    }
+
+    pub(crate) fn plot(&self) -> Option<Target> {
+        self.plot
+    }
+
+    pub(crate) fn announce(&self, firing_side: Side) -> Result<Announcement, Error> {
+        Ok(Announcement {
+            firing_side,
+            target: self.plot.ok_or(Error::MissingPlot)?,
+            actual_points: self.actual_points,
+        })
+    }
+
+    pub(crate) fn submit(
+        &mut self,
+        order: Order,
+        revision: u64,
+        plotting: bool,
+        targets: &[Target],
+    ) -> Result<(), Error> {
+        if order.expected_revision != revision {
+            return Err(Error::StaleRevision);
+        }
+        if !plotting {
+            return Err(Error::WrongPhase);
+        }
+        if self.plot.is_some() {
+            return Err(Error::AlreadyPlotted);
+        }
+        let target = targets
+            .iter()
+            .find(|&&t| t == order.target)
+            .ok_or(Error::InvalidTarget)?;
+        self.plot = Some(*target);
+        Ok(())
+    }
 }
 
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -207,16 +252,16 @@ impl Referee {
     }
 
     pub fn seat(&mut self, authenticated_actor: &str) -> Result<Seat<'_>, Error> {
-        let (side, player, enemy) = if authenticated_actor == self.axis.actor {
+        let (side, player, enemy) = if self.axis.owns(authenticated_actor) {
             (Side::Axis, &mut self.axis, &self.commonwealth)
-        } else if authenticated_actor == self.commonwealth.actor {
+        } else if self.commonwealth.owns(authenticated_actor) {
             (Side::Commonwealth, &mut self.commonwealth, &self.axis)
         } else {
             return Err(Error::WrongSeat);
         };
         let targets = match self.phase {
             Phase::Map => Vec::new(),
-            _ => enemy.roster.iter().map(|(target, _)| *target).collect(),
+            _ => enemy.targets(),
         };
         Ok(Seat {
             side,
@@ -233,16 +278,9 @@ impl Referee {
         if self.phase != Phase::Plotting {
             return Err(Error::WrongPhase);
         }
-        let announce = |firing_side, player: &Player| {
-            Ok(Announcement {
-                firing_side,
-                target: player.plot.ok_or(Error::MissingPlot)?,
-                actual_points: player.actual_points,
-            })
-        };
         let reports = [
-            announce(Side::Axis, &self.axis)?,
-            announce(Side::Commonwealth, &self.commonwealth)?,
+            self.axis.announce(Side::Axis)?,
+            self.commonwealth.announce(Side::Commonwealth)?,
         ];
         self.phase = Phase::Settled(reports);
         Ok(reports)
@@ -270,7 +308,7 @@ impl Seat<'_> {
                 (_, Side::Commonwealth) => &["B", "C"],
             },
             targets: self.targets.clone(),
-            own_plot: self.player.plot,
+            own_plot: self.player.plot(),
             announcements: match self.phase {
                 Phase::Settled(reports) => Some(reports),
                 _ => None,
@@ -279,22 +317,12 @@ impl Seat<'_> {
     }
 
     pub fn submit(&mut self, order: Order) -> Result<(), Error> {
-        if order.expected_revision != self.revision() {
-            return Err(Error::StaleRevision);
-        }
-        if self.phase != Phase::Plotting {
-            return Err(Error::WrongPhase);
-        }
-        if self.player.plot.is_some() {
-            return Err(Error::AlreadyPlotted);
-        }
-        let target = self
-            .targets
-            .iter()
-            .find(|&&t| t == order.target)
-            .ok_or(Error::InvalidTarget)?;
-        self.player.plot = Some(*target);
-        Ok(())
+        self.player.submit(
+            order,
+            self.revision(),
+            self.phase == Phase::Plotting,
+            &self.targets,
+        )
     }
 }
 
