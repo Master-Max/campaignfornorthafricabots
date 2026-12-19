@@ -19,6 +19,7 @@ pub mod equipment;
 pub mod fire;
 pub mod foot_assault;
 pub mod fuel;
+pub mod full_clock;
 pub mod geography;
 pub mod halfaya;
 pub mod initiative;
