@@ -87,7 +87,7 @@ def rule_hits(query, section=False):
         if not section:
             extra['excerpt'] = excerpt(r)
         yield hit(r['kind'], r['anchor'], r['title'], r['page'],
-                  f"data/rules/{category}.md#{r['anchor']}", 'transcription, check scan', **extra)
+                  f"data/rules/{category}.md#{r['anchor']}", 'extracted transcription', **extra)
     if not section:
         yield from chart_hits(query, by_number=True)
 
@@ -97,7 +97,7 @@ def chart_hits(query, by_number=False):
         for row in data('rules/index.json'):
             if row['kind'] == 'chart' and (row['number'] == query or query.casefold() in row['title'].casefold()):
                 yield hit('chart', row['number'], row['title'], row['page'],
-                          'data/rules/reference.md#' + row['anchor'], 'manual transcription, check scan')
+                          'data/rules/reference.md#' + row['anchor'], 'extracted manual transcription')
     for entry in data('charts/index.json'):
         for item in entry['items']:
             number = item['number']

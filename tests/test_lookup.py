@@ -21,6 +21,13 @@ class LookupTests(unittest.TestCase):
         self.assertEqual(lookup('counter', '16 Pist')['results'][0]['page'], 182)
         self.assertEqual([r['page'] for r in lookup('counter', 's09-r01-c11')['results']], [186, 187])
 
+    def test_transcription_labels(self):
+        for domain, key, label in [('rule', '8.31', 'extracted transcription'),
+                                   ('section', '21', 'extracted transcription'),
+                                   ('chart', '8.37', 'extracted manual transcription')]:
+            with self.subTest(domain=domain, key=key):
+                self.assertEqual(lookup(domain, key)['results'][0]['certainty'], label)
+
     def test_sources(self):
         self.assertEqual([r['page'] for r in lookup('rule', '12.0')['results']], [19, 45])
         pasta = lookup('rule', '52.6')['results'][0]
