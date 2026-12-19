@@ -1,0 +1,1444 @@
+{
+  "rule-18-0": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "commentary",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          149,
+          394,
+          297
+        ],
+        "verbatim": "[18.0] RESERVE STATUS COMMENTARY: The Reserve Rule was prompted by the unusual Time-in-Space problems encountered using the Capability Point Allowance System and Continual Movement. It protects the Defender from having the Phasing Player perform feats of incredible speed and agility far out of synch with the Laws of Motion, Time, and Inertia while, at the same time, enabling the Phasing Player to hold back certain units to exploit holes in the line. In essence, units in Reserve — not moving while the other units are — are still consuming “time” while they stand. Thus their capability to move and fight is reduced according to how long they spend in Reserve.",
+        "confidence": "high"
+      },
+      {
+        "id": "general",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          301,
+          394,
+          404
+        ],
+        "verbatim": "GENERAL RULE: Reserve is a status which enables units to circumvent the rule that states a unit must be within two hexes of an Enemy unit to take advantage of the Continual Movement Concept. Units are placed in Reserve Status in the Friendly Reserve Designation Phase. At varying times during the Movement/Combat Phase the Player has the opportunity to pull a unit out of Reserve and use it, with varying degrees of restrictions, dependent on the length of stay in Reserve.",
+        "confidence": "high"
+      },
+      {
+        "id": "cases",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          411,
+          264,
+          423
+        ],
+        "verbatim": "CASES:",
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          355,
+          404,
+          395,
+          445
+        ],
+        "verbatim": "Reserve 1",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "purpose",
+        "readings": [
+          "commentary"
+        ],
+        "modality": "commentary",
+        "normalized": "Holding units back to exploit gaps consumes time even while they stand. Reduced freedom to move and fight protects the Defender against unrealistic speed.",
+        "scope": "Reserve Status and Continual Movement",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Movement/Combat Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "proximity",
+        "readings": [
+          "general"
+        ],
+        "modality": "definition",
+        "normalized": "Reserve provides an exception to the usual requirement to be within two hexes of an Enemy unit to continue movement.",
+        "scope": "Reserve Status and Continual Movement",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Movement/Combat Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§18.25 confines the release exception to the immediately subsequent Movement Segment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "general"
+        ],
+        "modality": "requirement",
+        "normalized": "Designate units for Reserve in the friendly designation phase.",
+        "scope": "Reserve Status and Continual Movement",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Friendly Reserve Designation Phase of the Operations Stage",
+        "preconditions": [
+          "The player elects to hold units in Reserve."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The selected units enter Reserve Status."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "release",
+        "readings": [
+          "general"
+        ],
+        "modality": "permission",
+        "normalized": "The player may release a unit at designated points during movement and combat.",
+        "scope": "Reserve Status and Continual Movement",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Movement/Combat Phase",
+        "preconditions": [
+          "Unit in Reserve."
+        ],
+        "legal_choices": [
+          "Release at an eligible opportunity.",
+          "Keep in Reserve subject to §18.13."
+        ],
+        "costs": null,
+        "effects": [
+          "Restrictions on subsequent use depend on time held."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "illustration",
+        "readings": [
+          "cases",
+          "marker"
+        ],
+        "modality": "definition",
+        "normalized": "The cases are illustrated with a marker labelled Reserve 1.",
+        "scope": "Reserve Status and Continual Movement",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "incoming",
+        "reason": "Land III.F–G assigns designation to Player A before movement and permits release in segment 4."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "incoming",
+        "reason": "Land/Air IV.G–H assigns designation to Player A before movement and permits release in segment 4."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "incoming",
+        "reason": "Logistics G–H assigns designation to Player A before movement and permits release in segment 4."
+      },
+      {
+        "target": "rule-8-23",
+        "relation": "incoming",
+        "reason": "Cites §18.0 in the restriction on moving again. The two sentences use different enemy categories."
+      },
+      {
+        "target": "rule-18-25",
+        "relation": "context",
+        "reason": "Specifies the duration of the proximity exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy joins “Reserve” to CASES: and drops the numeral. The adjacent marker reads “Reserve 1”. The prose uses Reserve I."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-1": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          426,
+          352,
+          446
+        ],
+        "verbatim": "[18.1] WHICH UNITS MAY BE PLACED IN RESERVE",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces eligibility for Reserve placement.",
+        "scope": "§§18.11–18.15",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-11": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          448,
+          394,
+          476
+        ],
+        "verbatim": "[18.11] Any units belonging to the Phasing Player may be placed in Reserve. The non-Phasing Player may not place units in Reserve.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "own",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Phasing Player may designate any of their own units.",
+        "scope": "Ownership of units designated for Reserve",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Friendly Reserve Designation Phase of the Operations Stage",
+        "preconditions": [
+          "The unit belongs to the Phasing Player."
+        ],
+        "legal_choices": [
+          "Select the unit.",
+          "Leave it outside Reserve."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opponent",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "The non-Phasing Player cannot place units in Reserve.",
+        "scope": "Ownership of units designated for Reserve",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "Friendly Reserve Designation Phase of the Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-15",
+        "relation": "context",
+        "reason": "Limits when the Phasing Player can exercise this choice."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-12": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          478,
+          394,
+          515
+        ],
+        "verbatim": "[18.12] Units assigned to Reserve Status must be so designated in the Reserve Designation Phase of the Operations Stage. Units are so designated by placing a Reserve I marker on top of them.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "designate",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Identify each unit assigned to Reserve during the Operations Stage’s designation phase.",
+        "scope": "Initial Reserve designation",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Friendly Reserve Designation Phase of the Operations Stage",
+        "preconditions": [
+          "Unit selected for Reserve."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Place a Reserve I marker on top of the unit."
+        ],
+        "visibility": "Reserve I is indicated on top of the designated units.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-24",
+        "relation": "context",
+        "reason": "Lists the two marker faces as Reserve 1 / Reserve 2."
+      },
+      {
+        "target": "rule-18-21",
+        "relation": "context",
+        "reason": "The marker indicates the current state."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "The Land schedule specifies the Reserve I marker."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-13": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          517,
+          394,
+          563
+        ],
+        "verbatim": "[18.13] Units still in Reserve during the first Reserve Release Segment of each Movement/Combat Phase, must either be released or have their Reserve I marker flipped over to its Reserve II side.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "decision",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "For each unit still held, choose release or turn the Reserve I marker over to Reserve II.",
+        "scope": "Disposition of units still held at first release",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "First Reserve Release Segment of the Movement/Combat Phase",
+        "preconditions": [
+          "Unit still in Reserve I."
+        ],
+        "legal_choices": [
+          "Release under §18.23.",
+          "Flip the marker to Reserve II."
+        ],
+        "costs": null,
+        "effects": [
+          "Released units take the Reserve I release restrictions.",
+          "Retained units enter Reserve II."
+        ],
+        "visibility": "The reverse face indicates continued Reserve II status.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-23",
+        "relation": "context",
+        "reason": "First release follows the first movement of other units."
+      },
+      {
+        "target": "rule-18-14",
+        "relation": "context",
+        "reason": "Defines how long the reverse face applies."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Release follows combat resolution and precedes any return to movement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-14": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          565,
+          394,
+          602
+        ],
+        "verbatim": "[18.14] Units in Reserve II Status remain in that status until either they are released in a subsequent Reserve Release Segment of that Operations Stage or the Operations Stage ends.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "duration",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Reserve II continues until later release or the end of the Operations Stage, whichever occurs first.",
+        "scope": "Persistence of Reserve II",
+        "actor": [
+          "Reserve II unit"
+        ],
+        "timing": "Any subsequent Reserve Release Segment of the same Operations Stage or stage end",
+        "preconditions": [
+          "Unit retained at first release."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reserve II does not carry over to the next Operations Stage."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-24",
+        "relation": "context",
+        "reason": "The later release restrictions attach to units actually released."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-15": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          604,
+          394,
+          632
+        ],
+        "verbatim": "[18.15] Units may be placed in Reserve only in the Reserve Designation Phase. No unit may be placed in Reserve during the Movement/Combat Phase.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "only",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Confine all Reserve placement to the Reserve Designation Phase.",
+        "scope": "Exclusive placement window",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Friendly Reserve Designation Phase of the Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bar",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "No unit may enter Reserve during movement and combat.",
+        "scope": "Exclusive placement window",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Movement/Combat Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-1",
+        "relation": "context",
+        "reason": "The printed Pinned definition places a bomb-pinned Player A unit in Reserve 1."
+      },
+      {
+        "target": "rule-41-9",
+        "relation": "context",
+        "reason": "Explicitly supersedes the §3.1 bombing definition."
+      },
+      {
+        "target": "rule-41-91",
+        "relation": "context",
+        "reason": "Lists Player A bombing restrictions without automatic Reserve placement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 printed addenda p. 1, column 1, §3.0 explicitly rejects the bombing Pin definition concerning reserve placement and directs readers to §41.9. This corrects the definition separately from §18.15."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-2": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          636,
+          394,
+          648
+        ],
+        "verbatim": "[18.2] EFFECTS OF RESERVE STATUS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the effects of Reserve Status.",
+        "scope": "§§18.21–18.26",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-21": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          649,
+          394,
+          677
+        ],
+        "verbatim": "[18.21] There are two states of Reserve: Reserve I and Reserve II. The Reserve marker on top of the units indicate their current Reserve Status.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "states",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The two states are Reserve I and Reserve II.",
+        "scope": "Current Reserve state",
+        "actor": [
+          "Units in Reserve"
+        ],
+        "timing": "While held in Reserve",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The marker on top of the units indicates their current state.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-12",
+        "relation": "context",
+        "reason": "Designation starts on the Reserve I face."
+      },
+      {
+        "target": "rule-18-13",
+        "relation": "context",
+        "reason": "Retention at first release changes the face to Reserve II."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-18-22": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          679,
+          394,
+          725
+        ],
+        "verbatim": "[18.22] In a Movement Segment, units in Reserve I status may move one hex (regardless of Capability Point expenditure) as long as they do not enter an Enemy-controlled hex. Units in Reserve II status may never move.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "one-hex",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A unit still in Reserve I may move one hex regardless of CP expenditure.",
+        "scope": "Movement while still in Reserve",
+        "actor": [
+          "Reserve I unit"
+        ],
+        "timing": "A Movement Segment",
+        "preconditions": [
+          "The destination is not Enemy-controlled."
+        ],
+        "legal_choices": [
+          "Remain in place.",
+          "Move one hex."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The ordinary movement lists exclude reserves."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not enter an Enemy-controlled hex on the Reserve I move.",
+        "scope": "Movement while still in Reserve",
+        "actor": [
+          "Reserve I unit"
+        ],
+        "timing": "During the one-hex move",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "immobile",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit may never move while in Reserve II.",
+        "scope": "Movement while still in Reserve",
+        "actor": [
+          "Reserve II unit"
+        ],
+        "timing": "While Reserve II persists",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land III.F–G limits ordinary movement to eligible units outside reserve. Compare the specific Reserve I allowance."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Land/Air IV.G–H limits ordinary movement to eligible units outside reserve. Compare the specific Reserve I allowance."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Logistics G–H limits ordinary movement to eligible units outside reserve. Compare the specific Reserve I allowance."
+      },
+      {
+        "target": "rule-18-26",
+        "relation": "context",
+        "reason": "The express CP waiver covers placement and release."
+      },
+      {
+        "target": "rule-8-21",
+        "relation": "context",
+        "reason": "Ordinary actions expend CPs."
+      },
+      {
+        "target": "rule-18-13",
+        "relation": "context",
+        "reason": "At first release the unit must leave Reserve I."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "schedule",
+        "reading": "body",
+        "description": "The Movement Segment lists exclude reserves while §18.22 grants a one-hex move.",
+        "alternatives": [
+          "Apply the general exclusion to all units still in Reserve.",
+          "Treat Reserve I as a specific exception to the movement lists."
+        ],
+        "proposed": null,
+        "impact": "Determines whether a unit may reposition before first release.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "expenditure",
+        "reading": "body",
+        "description": "The one-hex permission says “regardless of Capability Point expenditure” without stating the debit.",
+        "alternatives": [
+          "Charge normal movement CPs but retain the one-hex limit regardless of cost.",
+          "Allow the one-hex move without charging CPs."
+        ],
+        "proposed": null,
+        "impact": "Changes stage CP usage and the allowance remaining after release.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-18-23": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          727,
+          394,
+          747
+        ],
+        "verbatim": "[18.23] A unit in Reserve I status may be released from such status in the Reserve Release Segment in",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          21,
+          581,
+          67
+        ],
+        "verbatim": "the first Reserve Release Segment in that Operations Stage; i.e., after other units have been moved once. Such a released unit may then move and fight in the ensuing Movement and Combat Segments with the following restrictions:",
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          69,
+          581,
+          107
+        ],
+        "verbatim": "1. It may not voluntarily exceed its Capability PointAllowance in that Operations Stage; and 2. It may engage in only one offensive Close Assault in that Operation State.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "release",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "Release a Reserve I unit at the first Reserve Release Segment, after other units have moved once.",
+        "scope": "Release from Reserve I",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "First Reserve Release Segment of that Operations Stage",
+        "preconditions": [
+          "Unit in Reserve I."
+        ],
+        "legal_choices": [
+          "Release the unit.",
+          "Retain it by flipping to Reserve II under §18.13."
+        ],
+        "costs": null,
+        "effects": [
+          "On release the unit may move and fight in ensuing Movement and Combat Segments subject to both limits."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "continuation",
+          "limits"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not voluntarily exceed the unit’s CPA for the stage.",
+        "scope": "Release from Reserve I",
+        "actor": [
+          "Unit released from Reserve I"
+        ],
+        "timing": "During the Operations Stage of release",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attack",
+        "readings": [
+          "continuation",
+          "limits"
+        ],
+        "modality": "prohibition",
+        "normalized": "Limit the unit to one offensive Close Assault in the stage.",
+        "scope": "Release from Reserve I",
+        "actor": [
+          "Unit released from Reserve I"
+        ],
+        "timing": "During the Operations Stage of release",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-13",
+        "relation": "context",
+        "reason": "The first release decision is compulsory for units still held."
+      },
+      {
+        "target": "rule-6-14",
+        "relation": "context",
+        "reason": "The CPA applies across both players’ portions of the stage."
+      },
+      {
+        "target": "rule-18-24",
+        "relation": "context",
+        "reason": "The later release limit explicitly includes a Probe."
+      },
+      {
+        "target": "rule-15-91",
+        "relation": "context",
+        "reason": "Defines a Probe as a Close Assault with limited participation."
+      },
+      {
+        "target": "rule-15-25",
+        "relation": "context",
+        "reason": "Contrasts an automatic Probe with a normal Close Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The repeated “in the Reserve Release Segment in the first Reserve Release Segment” crosses columns. Item 1 prints “PointAllowance” and item 2 ends “Operation State.” The opening and item 1 use Operations Stage."
+    ],
+    "issues": [
+      {
+        "id": "probe",
+        "reading": "limits",
+        "description": "Only the Reserve II offensive limit expressly includes Probes.",
+        "alternatives": [
+          "Count a Probe as the single offensive Close Assault under §15.91.",
+          "Apply the Reserve I limit only to a full offensive Close Assault."
+        ],
+        "proposed": null,
+        "impact": "Determines whether a Probe consumes the Reserve I attack allowance.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-18-24": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "release",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          109,
+          581,
+          155
+        ],
+        "verbatim": "[18.24] A unit in Reserve II Status may be released in any Reserve Release Segment subsequent to the first Reserve Release Segment of a given Operations Stage. Such a unit may then move and fight with the following restrictions:",
+        "confidence": "high"
+      },
+      {
+        "id": "allowance",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          157,
+          581,
+          212
+        ],
+        "verbatim": "1. It may not voluntarily exceed one-half its Capability Point Allowance (rounded down) in that Operations Stage. Thus, a non-motorized infantry unit emerging from Reserve II Status would have a CPA of ‘5’ that Operations Stage, which it could not voluntarily exceed; and",
+        "confidence": "high"
+      },
+      {
+        "id": "attack",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          213,
+          581,
+          240
+        ],
+        "verbatim": "2. It may engage in only one offensive Close Assault (or Probe), within the restrictions of (1), above, in that Operation Stage; and",
+        "confidence": "high"
+      },
+      {
+        "id": "penalty",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          241,
+          581,
+          278
+        ],
+        "verbatim": "3. If it does voluntarily engage in any Close Assault, Anti-Armor or Barrage that Operations Stage it automatically earns one Disorganization Point, in addition to any others it might earn.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "release",
+        "readings": [
+          "release"
+        ],
+        "modality": "permission",
+        "normalized": "Release a Reserve II unit in any release segment after the first in the same stage.",
+        "scope": "Release from Reserve II",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Any subsequent Reserve Release Segment of the same Operations Stage",
+        "preconditions": [
+          "Unit still in Reserve II."
+        ],
+        "legal_choices": [
+          "Release now.",
+          "Continue holding the unit."
+        ],
+        "costs": null,
+        "effects": [
+          "On release the unit may move and fight under the three listed restrictions."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "allowance"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not voluntarily exceed 1/2 of the unit’s CPA, rounded down.",
+        "scope": "Release from Reserve II",
+        "actor": [
+          "Unit released from Reserve II"
+        ],
+        "timing": "During the Operations Stage of release",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "allowance"
+        ],
+        "modality": "example",
+        "normalized": "The printed example gives non-motorized infantry a voluntary ceiling of 5 CPs for that stage.",
+        "scope": "Release from Reserve II",
+        "actor": [
+          "Non-motorized infantry released from Reserve II"
+        ],
+        "timing": "During the Operations Stage of release",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attack",
+        "readings": [
+          "allowance",
+          "attack"
+        ],
+        "modality": "prohibition",
+        "normalized": "Allow at most one offensive Close Assault or Probe in total, within the rounded half-CPA ceiling.",
+        "scope": "Release from Reserve II",
+        "actor": [
+          "Unit released from Reserve II"
+        ],
+        "timing": "During the Operations Stage of release",
+        "preconditions": null,
+        "legal_choices": [
+          "Forego offensive assault.",
+          "Make one offensive Close Assault or one Probe within the limit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "extra-point",
+        "readings": [
+          "penalty"
+        ],
+        "modality": "consequence",
+        "normalized": "Voluntarily engaging in Close Assault, Anti-Armor or Barrage automatically adds one Disorganization Point.",
+        "scope": "Release from Reserve II",
+        "actor": [
+          "Unit released from Reserve II"
+        ],
+        "timing": "During the Operations Stage of release",
+        "preconditions": [
+          "The unit voluntarily engages in at least one listed form of combat."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Add 1 Disorganization Point in addition to any others earned."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-14",
+        "relation": "context",
+        "reason": "A unit may remain held until stage end."
+      },
+      {
+        "target": "rule-6-14",
+        "relation": "context",
+        "reason": "The stage CP account spans both players’ portions."
+      },
+      {
+        "target": "rule-15-91",
+        "relation": "context",
+        "reason": "A Probe is defined as a form of Close Assault."
+      },
+      {
+        "target": "rule-15-25",
+        "relation": "context",
+        "reason": "Distinguishes a Probe from a full assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Item 2 prints “Operation Stage” while the opening and items 1 and 3 use “Operations Stage”. The explicit “(or Probe)” in item 2 is absent in item 3."
+    ],
+    "issues": [
+      {
+        "id": "frequency",
+        "reading": "penalty",
+        "description": "Item 3 uses “any” and awards one point without specifying repeat awards.",
+        "alternatives": [
+          "Award one additional point for the stage if any listed voluntary combat occurs.",
+          "Award one additional point for each qualifying voluntary engagement."
+        ],
+        "proposed": null,
+        "impact": "Changes total disorganization when several engagements occur.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "probe",
+        "reading": "penalty",
+        "description": "Item 2 names Probes separately while item 3 lists Close Assault without the parenthesis.",
+        "alternatives": [
+          "Include voluntary Probes as Close Assault under §15.91.",
+          "Limit the Close Assault trigger to full assaults."
+        ],
+        "proposed": null,
+        "impact": "Determines whether a voluntary Probe alone adds a point.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-18-25": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          280,
+          581,
+          317
+        ],
+        "verbatim": "[18.25] Units released from Reserve may be moved (in the immediately subsequent Movement Segment only) even if they are not within two hexes of an Enemy unit, which is an exception to Case 8.23.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "distance",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Move a released unit even when it is not within two hexes of an Enemy unit.",
+        "scope": "Proximity exception after either release",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Only the Movement Segment immediately following release",
+        "preconditions": [
+          "Unit released from Reserve I or II."
+        ],
+        "legal_choices": [
+          "Move under the applicable release limits.",
+          "Decline movement."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Waives the §8.23 proximity condition for this segment alone."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-23",
+        "relation": "explicit",
+        "reason": "The printed exception names this case. Its opening refers to an enemy unit and its prohibition to an enemy combat unit."
+      },
+      {
+        "target": "rule-8-22",
+        "relation": "context",
+        "reason": "The closing note of §8.23 originally names this movement and combat cycle."
+      },
+      {
+        "target": "rule-18-23",
+        "relation": "context",
+        "reason": "Reserve I release retains the CPA and offensive assault limits."
+      },
+      {
+        "target": "rule-18-24",
+        "relation": "context",
+        "reason": "Reserve II release has its own movement and combat restrictions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Base p. 14 column 2 §8.23 [221,207,397,298] ends with 8.22. Printed September 1979 addenda p. 1 column 2 §8.23 [217,352,391,372] (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e) reads “The reference should be to 8.23, not 8.22.” The separate correction agrees with the target printed here."
+    ],
+    "issues": [
+      {
+        "id": "reference",
+        "reading": "body",
+        "description": "The closing reference in the base §8.23 differs from §18.25 and the September correction.",
+        "alternatives": [
+          "Retain §8.22 as printed in the base closing note.",
+          "Read the note as referring to §8.23 following the September correction."
+        ],
+        "proposed": null,
+        "impact": "Changes whether the note concerns the sequence or the distance condition.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "enemy-type",
+        "reading": "body",
+        "description": "§18.25 uses Enemy unit while §8.23 alternates between enemy unit and enemy combat unit.",
+        "alternatives": [
+          "Use any enemy unit for ordinary proximity.",
+          "Require an enemy combat unit for ordinary proximity."
+        ],
+        "proposed": null,
+        "impact": "Changes eligibility after the immediate exception expires if only a noncombat unit is close.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-18-26": {
+    "author": "s10-reserve-status-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          319,
+          581,
+          346
+        ],
+        "verbatim": "[18.26] Placing a unit in and releasing it from Reserve Status does not cost any Capability Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "placement",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Placing a unit in Reserve costs no CPs.",
+        "scope": "Capability Point cost of Reserve status changes",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Friendly Reserve Designation Phase of the Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "unit placement"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "release",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Releasing a unit from Reserve costs no CPs.",
+        "scope": "Capability Point cost of Reserve status changes",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Applicable Reserve Release Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "unit release"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-18-22",
+        "relation": "context",
+        "reason": "The one-hex movement provision addresses expenditure separately."
+      },
+      {
+        "target": "rule-18-24",
+        "relation": "context",
+        "reason": "The later combat consequence concerns disorganization rather than release CPs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
