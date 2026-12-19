@@ -4,6 +4,14 @@
 
 See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules.md), [map](../game/map.md) and [counter inventory](../visualization/counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
 
+## Campaign scope
+
+Build only the [full §64 campaign](../data/rulebook/rulebook.md#rule-64-2). Begin with the Italian opening in September 1940 at Game-Turn 1, Operations Stage 1. Run Land, Air and detailed Logistics together under [§48](../data/rulebook/rulebook.md#rule-48-0), including every Air Game Only step. Continue through Game-Turn 111, Operations Stage 3 unless [§64.71 or §64.72](../data/rulebook/rulebook.md#rule-64-71) ends play earlier.
+
+Follow all applicable cross-references, corrections and data wherever printed. §§64.3–4 import §60 for the initial land, sea and air forces, supplies, construction and initiative. Italy holds initiative for GT1, then normal determination starts in GT2. Apply §§64.51–52 to normal actions and Malta air availability. Use §64.7 for victory.
+
+Retain the complete archive, disputes, review history and existing component regressions. Exclude the shorter campaign, standalone scenarios, alternate openings and simplified module combinations from new implementation, bot work and release requirements. These exclusions cover the shorter campaign’s production adjustments in §§64.53–54 and the substitutions in §64.6 and §§32, 47 and 58. An archival discrepancy blocks gameplay acceptance only if it can affect this campaign. Check shared rules, tables and setup dependencies before excluding it.
+
 ### Active work
 
 Use the [engine dependency table](engine-work.md) as the single dispatch list. Run `python3 tools/engine_work.py --ready` for independent work or `--ready join` for integration. This queue retains formal acceptance criteria and the decision history. A row can pass for one fixture while a broader gate remains open.
@@ -12,17 +20,17 @@ Use [extracted documents](index.md#choose-evidence-first) for all agents, includ
 
 Assign a blind case designer in parallel with implementation. Verify the claim, arrange [fresh independent review](review-assignments.md#review-a-rust-mechanic), fix and recheck findings. After bounded acceptance, exercise a basic policy through an authorized seat. Check automatic effects through a downstream policy. Recheck joined state, conservation, atomic rejection, privacy and replay. Keep chart extraction moving alongside the engine and track disputed interpretations in the [ambiguity register](ambiguities.md).
 
-For scenario and interaction tests, use simple repeatable bots that respond to the current seat view. Vary the starting state, check the choices and replay the recorded decisions deterministically. Keep scripted moves for focused rule checks, prior regressions and negative cases. Compare the [one-stop rehearsal](#one-stop-land-rehearsal) with the [seeded schedule and seat tests](#seat-and-schedule-replays).
+For campaign and interaction tests, use simple repeatable bots that respond to the current seat view. Vary legal deployments, decisions, host inputs and saved positions from the same opening. Check the choices and replay recorded decisions deterministically. Keep scripted moves for focused rule checks, prior regressions and negative cases. The [one-stop rehearsal](#one-stop-land-rehearsal) and [seeded schedule and seat tests](#seat-and-schedule-replays) document earlier component checks.
 
 ### Where review stands
 
 **S02 text extraction is complete.** Read the 90-page [combined rulebook](rulebook.md) in [Markdown](../data/rulebook/rulebook.md), [TXT](../data/rulebook/rulebook.txt) or [JSONL](../data/rulebook/blocks.jsonl). The [brief reports](../data/rule-briefs/reviews/) cover summaries. The [formal evidence counts](../data/evidence/coverage.json) and [section breakdown](evidence-index.md) describe the existing annotations. They do not measure implementation readiness. The number of printed blocks remains unknown.
 
 1. **Resolve §8 movement disputes under S09 and S03.** The [truck recheck](motorized-review.md) accepted revised §8.98. For disputed §8.96, determine who controls trucks when attachment and assignment give different parents. Reconcile the [movement charts](movement-charts-review.md) and [uncertain terrain positions](terrain-review.md) separately from interpretation disputes. Use [live coverage](../data/evidence/coverage.json) for current counts.
-2. **Reconcile the S08 schedules.** Independent readers accepted the §5.0 heading and definition and requested changes to [§5.2 Land](land-sequence-review.md), [§33 Land/Air](air-sequence-review.md) and [§48 Logistics](logistics-sequence-review.md). Compare the [three schedules](../game/sequence.md) for convoy and replacement timing, Reaction references and the missing Player B repeat after Patrol in §48. The [§48 quotation recheck](logistics-sequence-review.md) is complete. Keep the planning horizon separate from the month used for the production table.
-3. **Continue S02 reconciliation.** The [112 flagged runs](rule-inventory.md#review-of-the-112-differences) are accounted for and both [unnumbered joins](rulebook.md#page-continuations) are confirmed. The [130 marker signals](rule-inventory.md#review-of-the-130-marker-signals) are also accounted for. The [p. 90 scale and §65 review boundary](#map-bibliography-and-review-scope) passed recheck. Compare remaining [scan regions](scan-inventory.md), examples and figures with [page notes](../data/rule-corrections/notes/). Check [affected reviews](review-impact.md) after corrections.
+2. **Resolve the S08 [§48 sequence](logistics-sequence-review.md) with Air included.** Track convoy and replacement timing, Reaction references and the missing Player B repeat after Patrol. Use [§5.2 Land](land-sequence-review.md) and [§33 Land/Air](air-sequence-review.md) as comparison evidence for ambiguities. The §48 quotation recheck is complete. Keep the planning horizon separate from the month used for the production table.
+3. **Continue S02 reconciliation.** The [112 flagged runs](rule-inventory.md#review-of-the-112-differences) are accounted for and both [unnumbered joins](rulebook.md#page-continuations) are confirmed. The [130 marker signals](rule-inventory.md#review-of-the-130-marker-signals) are also accounted for. The [p. 90 scale and §65 review boundary](#map-bibliography-and-review-scope) passed recheck. Compare remaining campaign-relevant [regions](scan-inventory.md), examples and figures with [page notes](../data/rule-corrections/notes/) under the [evidence policy](index.md#choose-evidence-first). Check [affected reviews](review-impact.md) after corrections.
 4. **Finish S07 field mapping.** Use the [field lookup review](../data/logs/reviews/field-sources.md) and [six form reviews](../visualization/logs.md#s07-review-scope) to reconcile labels, quantities, access and handoffs against the rules and amendments.
-5. **Carry the five [§7.2 questions](initiative-sources.md) into S09 and S15–S16.** Resolve Axis rating conditions and Rommel timing across §§7 and 31, then reconcile scenario roll timing in §§62.7 and 63.6. See the [decision record](#decision-record) for the accepted source scope.
+5. **Resolve campaign [initiative questions](initiative-sources.md) under S09 and S15–S16.** Verify the transition from fixed GT1 initiative to normal GT2 rolls, Axis rating conditions and Rommel timing across §§7 and 31. Preserve the §§62.7 and 63.6 timing questions with the standalone scenario evidence.
 
 For later corrections, use the [source locators](../ingestion/source-followup.md) and [September scan comparison](september-scan.md). The prose comparison still needs independent review. Keep the at-press addenda, September print and later retyping distinct.
 
@@ -56,7 +64,7 @@ The orchestrator owns dependencies and acceptance. Assign each implementation ba
 
 ## G1 · Reviewed rules and semantic game definition
 
-The dependencies below govern **final task sign-off**. Review source packets in parallel with Rust implementation. Use the S08–S16 list as a conformance checklist for mechanics and their interactions. A rule citation, independently checked tests and any necessary ambiguity record can document a mechanic without a separate structured prose record.
+The dependencies below govern **final task sign-off** for the [full campaign](#campaign-scope). Review source packets in parallel with Rust implementation. Use the S08–S16 list as a conformance checklist for mechanics and their interactions. A rule citation, independently checked tests and any necessary ambiguity record can document a mechanic without a separate structured prose record.
 
 Track four decisions within each G1 task using the [assignment guide](review-assignments.md) and [critic’s checks](critic.md).
 
@@ -67,23 +75,23 @@ Track four decisions within each G1 task using the [assignment guide](review-ass
 
 - [x] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
 - [x] S02 initial extraction · Combine the ten reading copies for pp. 1–90 and supply full text and summaries for all indexed anchors.
-- [ ] S02 reconciliation · Reconcile the two contents lists, 65 major sections, every subcase, worked example, note, diagram, addendum and printing discrepancy. Identify omitted or duplicate clauses by page and column. Dependencies S01, A03.
-- [ ] S03 Catalog charts by rule, row, column and units. Use existing independent readings. For primary capture of missing charts, compare independent entries for gameplay cells including ditto marks, dashes, fractions, footnotes, modifiers, limits, overflow and rounding. Reconcile duplicates across booklets. Dependencies S01, A07.
+- [ ] S02 reconciliation · Reconcile the contents lists and all sections, subcases, worked examples, notes, diagrams, addenda and printing discrepancies that can affect the full campaign. Identify omissions and duplicate clauses by page and column. Preserve the full 65-section extraction. Dependencies S01, A03.
+- [ ] S03 Catalog all campaign charts by rule, row, column and units. Use existing independent readings. For missing charts, compare independent entries for every applicable cell including ditto marks, dashes, fractions, footnotes, modifiers, limits, overflow and rounding. Reconcile duplicates across booklets. Dependencies S01, A07.
 - [ ] S04 Verify all map addresses against printed hexes, including sea, boundaries, sheet joins, off-map areas and Malta. Resolve p7 against p72 and the actual panels. Dependencies S01, A04.
 - [ ] S05 Verify every terrain fill, place, facility, garrison, victory location, boundary and initial construction state. Record both ends of roads, tracks, rail, water, slopes, ridges and directional escarpments. Check topology reciprocally and keep scenario overlays separate. Dependencies S04, S03.
 - [ ] S06 Reconcile pieces with the replacement guides, corrections, organization and arrival charts, parent formations, strength points, equipment, ratings, nationality, side, dates, reverse faces and markers. Record non-unique labels and non-counter units explicitly. Dependencies S01, A05, A07.
 - [ ] S07 Map the 13 log forms to §4.5, ownership, allowed knowledge, timing, notes, authoritative quantities and historical changes. The [catalog comparison and persistence checks](../visualization/logs.md#s07-review-scope) passed. Verify gameplay capacities separately. Dependencies S01, A08.
-- [ ] S08 Verify game modes, responsibilities, setup and sequence of play for §§1–5, 33, 48, 59. Cross-check phase order, timing and simultaneous commitments. Dependencies S01–S02.
+- [ ] S08 Verify responsibilities, setup and shared rules in §§1–5 and 59. Follow §48 from initiative through strategic air planning, convoy resolution, stores expenditure, all three Operations Stages, strategic air recovery and turn end. Check phase order, timing, roles, repeated actions and simultaneous commitments. Dependencies S01–S02.
 - [ ] S09 Verify capability, initiative, movement, stacking and control §§6–10, with edge cases for terrain and supply. Dependencies S03, S05, S08.
 - [ ] S10 Verify fire, retreat, assault, patrols, morale and reserves §§11–18. Dependencies S03, S06, S09.
 - [ ] S11 Verify organization, replacements, breakdown, repair, engineers, construction, fortifications and mines §§19–26. Dependencies S03, S05–S09.
-- [ ] S12 Verify raids, POWs, weather, fleet, Rommel and simplified rules §§27–32. Dependencies S09–S11.
-- [ ] S13 Verify aircraft, squadrons, facilities, range, missions, Malta, air combat, flak and simplified logistics §§34–47. Dependencies S03, S05–S08.
-- [ ] S14 Verify fuel, ammunition, stores, water, transport, dumps, ports, convoys, Commonwealth supply and abstract air §§49–58. Dependencies S03, S05–S08.
-- [ ] S15 Reconcile mode-specific substitutions, errata, schedules, joint operations and circular references across S08–S14. Preserve units, dice distributions and the order of every rounding step.
-- [ ] S16 Check each scenario §§60–64 independently. Record initial placements, formations, strengths, reinforcements, dates, modifiers, special rules and victory tests. Classify §65 and other non-operative material. Dependencies S05–S06, S15.
+- [ ] S12 Verify raids, POWs, weather, fleet and Rommel under §§27–31. Dependencies S09–S11.
+- [ ] S13 Verify aircraft, squadrons, facilities, range, missions, Malta, air combat and flak under §§34–46. Dependencies S03, S05–S08.
+- [ ] S14 Verify fuel, ammunition, stores, water, transport, dumps, ports, convoys and Commonwealth supply under §§49–57. Dependencies S03, S05–S08.
+- [ ] S15 Reconcile errata, timing, joint operations and circular references across S08–S14 under §48. Verify interactions between Land, Air and detailed Logistics. Preserve units, dice distributions and the order of every rounding step.
+- [ ] S16 Verify the §64 full campaign and every applicable cross-reference, including the §§64.3–4 imports from §60. Check placements, formations, strengths, supplies, construction, reinforcements, dates, initiative, modifiers, special rules and all §64.7 victory tests. Distinguish non-operative material from rules affecting play. Dependencies S05–S06, S15.
 - [ ] S17 Derive examples and expected results from the primary sources. Use them directly in Rust tests as each mechanic is built. Cover negative cases, timing, exceptions, hidden facts and losses. Check interactions across S15–S16 for final sign-off.
-- [ ] S18 Independently audit S01–S17 against the implemented behavior, cited sources, chart data, map features and scenarios. Check gaps and cross-references in both directions. Publish results, unresolved decisions and versioned data digests.
+- [ ] S18 Independently audit S01–S17 against the implemented full campaign, cited sources, chart data, map features, opening and endings. Check gaps and cross-references in both directions, including material shared with excluded starts or modes. Publish results, unresolved decisions and versioned data digests.
 - [ ] **Accept G1** only after G0, S18, zero unresolved gameplay-affecting issues and recorded orchestrator approval. A green test run alone cannot open this gate.
 
 ## G2 · Rust authority and replay contracts
@@ -91,7 +99,7 @@ Track four decisions within each G1 task using the [assignment guide](review-ass
 Develop the [headless contracts](engine-work.md#authority-map-and-campaign-inputs) in small tested steps. The K dependencies describe completion of the general contracts. G1 review proceeds alongside this work. Follow [the engine plan](../engine/architecture.md) and keep implementation separate from independent conformance review.
 
 - [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings. Build and test the Rust engine with no presentation dependencies or artwork present.
-- [ ] K02 Load versioned data for the supported scope and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
+- [ ] K02 Load versioned campaign data and reject mismatches, missing records, conflicting edges or invalid campaign setups. Depends on K01.
 - [ ] K03 Implement deterministic clocks, phases, decision windows, ordering and audited randomness. Depends on K01–K02.
 - [ ] K04 Implement isolated command validation, capability checks, revision checks, idempotence, cancellation and atomic commits. Depends on K03.
 - [ ] K05 Build audience-specific queries, event projections and private notebooks. Verify indistinguishability when only hidden state differs. Depends on K04.
@@ -113,12 +121,12 @@ The gameplay client starts after G1 and G2 acceptance. The user requested review
 
 Develop individual mechanics now. These dependencies govern integration and release of the whole game. No headless mechanic depends on a renderer.
 
-- [ ] E01 Implement setup, turn windows and verified mode switches. Depends on G2.
+- [ ] E01 Implement the §64 Italian opening at GT1 Stage 1 and the full §48 turn sequence with Land, Air and detailed Logistics, including repeated stages and turn rollover. Depends on G2.
 - [ ] E02 Implement map movement, costs, contact and stacking. Integrate with E01 and the K04 order contract.
 - [ ] E03 Implement organization, maintenance and logistics accounting with conservation tests. Depends on E01.
 - [ ] E04 Implement ground combat, fire, retreat, morale and losses. Depends on E02–E03.
 - [ ] E05 Implement air and naval operations, special units, weather and joint effects. Depends on E02–E04.
-- [ ] E06 Complete five scenario groups, endings and scoring. Cross-check every S17 example and map each implemented rule to a passing case. Depends on E01–E05.
+- [ ] E06 Run the full campaign to GT111 Stage 3 and exercise both early victories under §§64.71–72. Verify occupation and supply, unused replacements, withdrawals, returns and the final victory ratio under §§64.73–76. Cross-check every S17 example and map each implemented rule to a passing case. Depends on E01–E05.
 - [ ] E07 Run restart, replay, concurrency, privacy and long-duration tests. Profile memory and throughput. Parallelize pure computations only where equality to the serial baseline is demonstrated. Depends on E06.
 - [ ] **Accept G4** after G1–G3 and independent whole-game conformance review. Resolve all divergence, authority, privacy and reliability failures before competitive bot work.
 
@@ -128,8 +136,8 @@ Earlier practice policies exercise individually accepted behavior. G5 covers for
 
 - [ ] B01 Provide external protocol examples, command budgets and per-seat persistence. Depends on G4.
 - [ ] B02 Assign commander-in-chief, logistics, rear area, air and front-line seats on each side under §2.3. Verify handoffs, communication and private logs. Depends on B01.
-- [ ] B03 Run a baseline ten-process campaign with scripted policies, disconnections, reconnects and archived replays. Depends on B02.
-- [ ] B04 Add strategy agents behind the same interface. Compare policies with fixed scenario sets, paired seats and held-out seeds. Investigate apparent exploits before counting wins. Depends on B03.
+- [ ] B03 Run a baseline ten-process §64 campaign from GT1 Stage 1 with repeatable seat policies, disconnections, reconnects and archived replays. Exercise the GT111 Stage 3 finish and earlier victory paths. Depends on B02.
+- [ ] B04 Add strategy agents behind the same interface. Compare policies from the same campaign opening with paired seats and held-out seeds. Investigate apparent exploits before counting wins. Depends on B03.
 - [ ] **Accept G5** after an independently replayed full campaign, no outstanding correctness defects and measured performance under sustained load.
 
 ## Decision record
