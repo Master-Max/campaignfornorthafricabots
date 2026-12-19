@@ -1,0 +1,134 @@
+//! Trusted host for one Commonwealth tank point's first stop on sheet B.
+use cna_bots::{
+    movement::routing::{choose, Graph},
+    Cost, Intent, Observation,
+};
+use cna_engine::{
+    movement::quote,
+    protocol::{Move, Reject, StopReceipt, View},
+    referee::{Scenario, StopReferee, StopScenario, TankProfile},
+    route::Board,
+};
+
+pub const OWNER: &str = "tank-owner";
+// PDF p. 189. Board supplies the crossings, including their direction and cost.
+pub const CELLS: [&str; 21] = [
+    "B1119", "B1120", "B1121", "B1122", "B1123", "B1124", "B1125", "B1219", "B1220", "B1221",
+    "B1222", "B1223", "B1224", "B1225", "B1319", "B1320", "B1321", "B1322", "B1323", "B1324",
+    "B1325",
+];
+
+pub struct PublicPatch {
+    pub graph: Graph<'static>,
+    pub totals: Vec<Cost>,
+}
+
+pub fn setup(
+    profile: TankProfile,
+    origin: &str,
+    half_cp: u32,
+    fuel: u32,
+    dice: [u8; 2],
+) -> (StopScenario, PublicPatch) {
+    // §4.47 p. 138. The engine keeps its profile rates private.
+    let rate = match profile {
+        TankProfile::A10Cruiser => 2,
+        TankProfile::ValentineMkII => 3,
+        TankProfile::ChurchillII => 7,
+        TankProfile::Synthetic => panic!("expected a Commonwealth profile"),
+    };
+    let board = Board::route_patch();
+    let entry = board.edge_cost("B1119", "B1120").unwrap();
+    let mut graph = Graph::new();
+    for from in CELLS {
+        assert!(board.contains(from));
+        let mut neighbors = Vec::new();
+        for to in CELLS {
+            if let Some(cost) = board.edge_cost(from, to) {
+                assert_eq!(cost, entry, "expected uniform Clear crossings");
+                neighbors.push(to);
+            }
+        }
+        graph.insert(from, neighbors);
+    }
+    let entries = [entry; CELLS.len() - 1];
+    let totals = (1..=entries.len())
+        .map(|n| {
+            let bill = quote(&entries[..n], rate, 1).unwrap();
+            Cost {
+                half_cp: bill.half_cp,
+                fuel: bill.fuel,
+            }
+        })
+        .collect();
+    let scenario = Scenario::with_profile(board, OWNER, origin, half_cp, fuel, profile).unwrap();
+    (
+        StopScenario::new(scenario, dice).unwrap(),
+        PublicPatch { graph, totals },
+    )
+}
+
+impl PublicPatch {
+    pub fn plan(&self, view: &View, goal: &str) -> Intent<'static> {
+        choose(
+            Observation {
+                revision: view.revision,
+                hex: &view.hex,
+                remaining_half_cp: view.remaining_half_cp,
+                onboard_fuel: view.onboard_fuel,
+                segment_closed: view.segment_closed,
+            },
+            &self.graph,
+            &self.totals,
+            goal,
+        )
+    }
+}
+
+pub fn submit(
+    game: &mut StopReferee,
+    seat: &str,
+    intent: &Intent<'_>,
+) -> Result<Option<StopReceipt>, Reject> {
+    match intent {
+        Intent::Abstain => Ok(None),
+        Intent::Move {
+            expected_revision,
+            path,
+        } => game
+            .submit(
+                seat,
+                Move {
+                    expected_revision: *expected_revision,
+                    path,
+                },
+            )
+            .map(Some),
+    }
+}
+
+pub fn main() {
+    for profile in [
+        TankProfile::A10Cruiser,
+        TankProfile::ValentineMkII,
+        TankProfile::ChurchillII,
+    ] {
+        let (scenario, patch) = setup(profile, "B1119", 30, 6, [5, 4]);
+        let mut game = StopReferee::new(scenario.clone());
+        let intent = patch.plan(&game.view(OWNER).unwrap().movement, "B1325");
+        let result = submit(&mut game, OWNER, &intent).unwrap();
+        let after = game.view(OWNER).unwrap();
+        if let Some(receipt) = result {
+            let replay =
+                StopReferee::replay(scenario, game.history(), after.movement.revision).unwrap();
+            assert_eq!(replay.view(OWNER).unwrap(), after);
+            println!(
+                "{profile:?} {intent:?} spent {} fuel, replay matched",
+                receipt.movement.spent_fuel
+            );
+        } else {
+            assert!(game.history().is_empty());
+            println!("{profile:?} abstained");
+        }
+    }
+}

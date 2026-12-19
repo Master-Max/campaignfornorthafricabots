@@ -1,3 +1,5 @@
+pub mod routing;
+
 use crate::{ClearRoute, Intent, Observation};
 
 /// Advance as far as affordable, stopping at the objective.
