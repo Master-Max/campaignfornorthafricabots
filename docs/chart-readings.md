@@ -1,28 +1,59 @@
 # Rectangular charts · S03
 
-Run from the repository root with the supplied PDF and the pinned PyMuPDF environment. All commands work offline and leave the packet untouched.
+Query seven charts across [PDF p. 96](../source/CampaignNorthAfrica.pdf#page=96) and [PDF p. 97](../source/CampaignNorthAfrica.pdf#page=97). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
 
 ```sh
+.venv/bin/python -m campaign.chart_readings --page 96
 .venv/bin/python -m campaign.chart_readings --page 97
+.venv/bin/python -m campaign.chart_readings --page 97 --panel lower
+.venv/bin/python -m campaign.chart_readings 6.3 23 2
+.venv/bin/python -m campaign.chart_readings 15.53 5
+.venv/bin/python -m campaign.chart_readings 16.6 1 1
 .venv/bin/python -m campaign.chart_readings 7.2 4
 .venv/bin/python -m campaign.chart_readings 9.4 6 3
+.venv/bin/python -m campaign.chart_readings 11.4 2 2
+.venv/bin/python -m campaign.chart_readings 12.6 2 6
 .venv/bin/python -m unittest tests.test_chart_readings
 ```
 
-The default packet covers only the two upper panels of [PDF p. 97](../source/CampaignNorthAfrica.pdf#page=97). A check counts **13 rows, 39 body cells, 3 notes and 0 reader differences**. Every column counts, including labels. Supply the exact chart ID, then optionally a one-based body row and column. The last query returns the full convoy row, its header context, the literal rate and both chart notes. Line wraps become spaces except within hyphenated words. No rate, dash or situation is evaluated.
+An exact chart ID selects its packet. Optionally supply a one-based body row, then a column. The result retains the whole row, chart context, notes, source crop, reader digests and applicable assessment findings. With no ID, the default and `--page 97` both summarize the upper panels. Use `--panel lower` for the other p. 97 packet. Inconsistent selectors fail.
 
-## What was checked
+| Scan packet | Charts | Rows | Body positions | Note blocks | Different reader fields |
+|---|---|---:|---:|---:|---:|
+| [96](../data/chart-readings/p096/assessment.json) | 6.3, 15.53, 16.6 | 52 | 112 | 3 | 7 |
+| [97 upper](../data/chart-readings/p097/assessment.json) | 7.2, 9.4 | 13 | 39 | 3 | 0 |
+| [97 lower](../data/chart-readings/p097/lower-assessment.json) | 11.4, 12.6 | 16 | 149 | 1 | 0 |
+| **Total** | **7** | **81** | **300** | **7** | **7** |
 
-I inspected the original crop before comparing [A](../data/chart-readings/p097/a.json) and [B](../data/chart-readings/p097/b.json). The [assessment](../data/chart-readings/p097/assessment.json) records the extra layout evidence. The two readers entered the group name only. Its inclusive span over Full and Shell comes from this scan check. The asterisks are local to their respective panels.
+Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both strings in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
-- **7.2** has 18 cells. [7.13–7.15 and 7.2](../data/rules/land.md#rule-7-13) on p. 13 describe date dependence, the roll and the scenario exception. The chart gives dates for Commonwealth and map conditions for Axis. Keep both wordings and the Tripoli/Tunisia exclusion. No priority ruling follows.
-- **9.4** has 21 cells. Compare [9.22](../data/rules/land.md#rule-9-22), [9.25–9.29](../data/rules/land.md#rule-9-25), [9.33](../data/rules/land.md#rule-9-33) and [9.4](../data/rules/land.md#rule-9-4) on p. 17 for unit equivalents, HQ, shells and road space. The Shell lines in rows 4 and 5 remain joined without invented separators. Row 6 alone carries †. Row 7 has a whole point per five or fraction. No expansion of the Shell lists or rounding procedure is adopted.
-- The [at-press addenda](../data/rules/land.md#addendum-3-62) on pp. 45–46 have no direct 7.2 or 9.4 entry. The 3.62 information restriction mentions trucks and replacement points. On [September 1979 scan](../ingestion/sources.md) p. 1, middle column, 9.16 corrects a paragraph letter. Compare [sep1979-027](../data/external/september-1979.json), whose retyping uses a different column. Neither changes a recorded cell here.
+## Page 96
 
-## Adding a packet
+The [first](../data/chart-readings/p096/a.json) and [second](../data/chart-readings/p096/b.json) readers agreed on all body positions. The [scan assessment](../data/chart-readings/p096/assessment.json) preserves one paragraph each for §§6.3 and 15.53. Joining the second reader’s three and four note segments respectively with single spaces must reproduce the first reader’s paragraphs exactly. Those two boundaries account for the seven differing field addresses.
 
-Use one directory per one-based page, such as `data/chart-readings/p097`. Freeze two independent entries under distinct reader IDs `a` and `b` before comparison. Use the same JSON layout as the linked entries. A body blank is `""`, a printed dash is `"-"`, zero is `"0"`. Record uncertain readings explicitly in the uncertainties list. Keep IDs and values as strings.
+- **6.3** has 40 rows. Rows 6, 10, 18 and 22 head groups with blank charges. Rows 23 and 24 read `3*` and `2*`. The condition appears inside the paragraph after the TEC and CPA definitions. Row 29 reads `1/3 CPA`, row 33 reads `3/2` and row 39 reads `5 or 10 + TEC`.
+- **15.53** gives adjustments by the largest unit on each side. The first two columns share the heading “Largest Unit On:”. The column says “Smaller Side Is” and the key says “Smaller Size Is”. Compare the [body case](../data/rules/land.md#rule-15-53) and [September item 037](../data/external/september-1979.json) separately.
+- **16.6** places the asterisk after DIE in the first column heading. The initial interval reads `0...3`. The paired values list killed before captured. The Recce condition belongs to the header.
 
-After checking print, record the SHA-256 of each original JSON file and the crop in the assessment. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. The checker verifies the original PDF against the archive digest first. Record row and column counts, ordered nonoverlapping header spans, and marker locations as one-based row/column pairs in reading order. Marker keys follow note order. This format covers rectangular bodies with a single group tier and body-linked notes.
+## Page 97 upper panels
 
-The assessment pins reader bytes. Never refresh hashes to hide an edit. On a valid rectangular disagreement the command exits with an error showing both strings and the field address. Missing optional list elements appear as JSON null. Structural failures, stale digests and outstanding uncertainties also block queries. Preserve both readings and obtain a separate source review before changing any disposition. An agreement cannot detect a shared omission. Duplicate booklets, other panels, interpretations and gate acceptance remain open.
+The [assessment](../data/chart-readings/p097/assessment.json) records the group span and marker coordinates checked separately against the scan. [Reader A](../data/chart-readings/p097/a.json) and [reader B](../data/chart-readings/p097/b.json) recorded identical fields. The asterisks are local to their respective panels.
+
+- **7.2** has 18 cells. [7.13–7.15 and 7.2](../data/rules/land.md#rule-7-13) describe date dependence, the roll and the scenario exception. The chart gives dates for Commonwealth and map conditions for Axis. Keep the Tripoli/Tunisia exclusion and the [open questions](initiative-sources.md).
+- **9.4** has 21 cells. Compare [9.22](../data/rules/land.md#rule-9-22), [9.25–9.29](../data/rules/land.md#rule-9-25), [9.33](../data/rules/land.md#rule-9-33) and [9.4](../data/rules/land.md#rule-9-4) for unit equivalents, HQ, shells and road space. “Unit Equivalent” spans Full and Shell. The Shell lines in rows 4 and 5 remain joined without invented separators. Row 6 alone carries †. Row 7 has a whole point per five or fraction.
+- The [at-press addenda](../data/rules/land.md#addendum-3-62) have no direct 7.2 or 9.4 entry. The 3.62 information restriction mentions trucks and replacement points. On [September 1979 scan](../ingestion/sources.md) p. 1, middle column, 9.16 corrects a paragraph letter. Compare [sep1979-027](../data/external/september-1979.json), whose retyping uses a different column. Neither changes a recorded cell here.
+
+## Page 97 lower panels
+
+The [scan assessment](../data/chart-readings/p097/lower-assessment.json) records two conventions shared by [reader A](../data/chart-readings/p097/lower-a.json) and [reader B](../data/chart-readings/p097/lower-b.json).
+
+- **11.4** has three prose sections. The lookup labels `Type` and `Text` appear in `lookup_columns` only. The scan shows no printed column headings, so `columns` is empty and individual cells return `heading: null` alongside `lookup_heading`. The calculations print × and ÷ 10. Compare [§11.32](../data/rules/land.md#rule-11-32) separately.
+- **12.6** has nine numbered columns followed by Target Class and Result. Only the 85 ranges in rows 1–13, columns 1–9 change from two dots in the captures to three dots in the output. The 31 dashes and lone `66` at row 3, column 3 stay literal. The Infantry asterisk occurs in the result key. The four class labels occupy rows 2, 6, 9 and 12. Blank class cells stay blank. Tests verify the printed intervals cover each of the 36 sequential two-die labels once per class and column, including the consecutive transitions `16` to `21` and `56` to `61`. This is a check of printed coverage only. Compare [the barrage clarification](../data/rules/land.md#addendum-12-0) separately.
+
+## Recheck a packet
+
+Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
+
+The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, ordered nonoverlapping header spans and marker locations using one-based coordinates. Body, header and note references are distinct.
+
+Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.

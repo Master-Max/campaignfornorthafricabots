@@ -1,8 +1,10 @@
-"""Compare frozen rectangular chart readings without choosing a winning value."""
+"""Query frozen chart readings with only their recorded scan corrections."""
 import argparse
+from copy import deepcopy
 import hashlib
 import json
 from pathlib import Path
+import re
 
 import pymupdf
 
@@ -10,6 +12,16 @@ from .split import DIGEST, check_source
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = {"title", "groups", "columns", "rows", "notes", "uncertainties"}
+# Bind the assessment as well as the two reader hashes it carries. A simultaneous
+# change to the captures and assessment must reopen this limited scan check.
+PACKETS = {
+    (96, "full"): (("6.3", "15.53", "16.6"),
+                   "cb63e16dcbde2677111964c1b3deb60b74843ca927d86b62ca71931fcfa7855e"),
+    (97, "upper"): (("7.2", "9.4"),
+                    "89e24ecc7242c17c16741a35f647ac4e24495ea8e422e4451aaca89817757cf0"),
+    (97, "lower"): (("11.4", "12.6"),
+                    "94a5f339cb44842b1cb0e0427e763487e8ea2ba9ffc17cb9cae5d504f7e999bd"),
+}
 
 
 def require(condition, message):
@@ -75,19 +87,92 @@ def compare(specs, a, b):
 
 
 def check_notes(chart, spec):
-    markers = spec["markers"]
-    require(isinstance(markers, dict) and len(markers) == len(chart["notes"]), "note count")
-    for marker, note in zip(markers, chart["notes"]):
-        require(marker and note.startswith(marker), "note marker")
-        locations = [[i, j] for i, row in enumerate(chart["rows"], 1)
-                     for j, value in enumerate(row, 1) if marker in value]
-        require(locations and all(pair(p) for p in markers[marker])
-                and locations == markers[marker], f"marker locations for {marker}")
+    """Check body, header and result-key references without inventing new notes."""
+    body, headers = spec["markers"], spec.get("header_markers", {})
+    key = spec.get("note_markers", {})
+    for marker in {"*", "†"} | body.keys() | headers.keys() | key.keys():
+        cells = [[i, j] for i, row in enumerate(chart["rows"], 1)
+                 for j, value in enumerate(row, 1) if marker in value]
+        columns = [i for i, value in enumerate(chart["columns"], 1) if marker in value]
+        notes = [f"notes/{i}" for i, text in enumerate(chart["notes"], 1) if marker in text]
+        require(cells == body.get(marker, []) and all(pair(p) for p in body.get(marker, [])),
+                f"marker locations for {marker}")
+        require(columns == headers.get(marker, []), f"header marker locations for {marker}")
+        if cells or columns:
+            require(len(notes) == 1, f"missing or repeated note marker {marker}")
+        else:
+            require(notes == key.get(marker, []), f"result key marker locations for {marker}")
+    if spec.get("cases", [None])[-1] in ("7.2", "9.4"):
+        require(len(body) == len(chart["notes"]), "note count")
+        for marker, note in zip(body, chart["notes"]):
+            require(note.startswith(marker), "note marker")
 
 
-def load(page=97, root=ROOT):
+def reconcile(meta, charts, differences):
+    """Apply the assessed scope in memory. No arbitrary per-field override is allowed."""
+    require(meta.get("canonical_reader", "a") == "a", "unsupported canonical reader")
+    result = deepcopy(charts["a"])
+    remaining = {(d["chart"], d["field"]) for d in differences}
+    resolved = set()
+    for item in meta.get("resolutions", []):
+        case, field = item["chart"], item["field"]
+        require((case, field) not in resolved and item["reason"].strip(), "invalid resolution")
+        resolved.add((case, field))
+        left, right = (charts[r][case] for r in "ab")
+        if case in ("6.3", "15.53") and field == "notes":
+            # Only note boundaries may differ. Even a one-character change is material.
+            count = 3 if case == "6.3" else 4
+            paths = [f"notes/{i}" for i in range(1, count + 1)]
+            require(item["a"] == ["notes/1"] and item["b"] == paths
+                    and item["scan"] == "a:notes/1" and len(right["notes"]) == count
+                    and left["notes"] == [" ".join(right["notes"])], "note segmentation differs")
+            for path in paths:
+                require((case, path) in remaining, "stale note resolution")
+                remaining.remove((case, path))
+        elif (case, field) == ("11.4", "columns"):
+            require(left[field] == right[field] == item["a"] == item["b"] == ["Type", "Text"]
+                    and item["scan"] == [], "unexpected lookup headings")
+            result[case]["lookup_columns"] = result[case]["columns"]
+            result[case]["columns"] = []
+        elif (case, field) == ("12.6", "rows/1-13/1-9"):
+            require(item["a"] == item["b"] == ".." and item["scan"] == "...",
+                    "unexpected range correction")
+            ranges = dashes = 0
+            for i, row in enumerate(result[case]["rows"], 1):
+                for j, value in enumerate(row[:9], 1):
+                    if (i, j) == (3, 3):
+                        require(value == "66", "expected the single 66")
+                    elif value == "-":
+                        dashes += 1
+                    else:
+                        require(re.fullmatch(r"[1-6]{2}\.\.[1-6]{2}", value), "invalid range")
+                        row[j - 1] = value.replace("..", "...")
+                        ranges += 1
+            require((ranges, dashes) == (85, 31), "unexpected range count")
+        else:
+            raise ValueError(f"unrecognized resolution {case} {field}")
+    require(not remaining, "unaccounted disagreements " + json.dumps(differences, ensure_ascii=False))
+    expected = {"6.3", "15.53", "11.4", "12.6"} & result.keys()
+    require({case for case, _ in resolved} == expected, "missing scan resolution")
+    return result
+
+
+def load(page=None, root=ROOT, *, case=None, panel=None):
+    """Keep the upper p. 97 default. A case selects its own packet unless constrained."""
+    require(page is None or type(page) is int, "invalid page")
+    choices = [key for key, (ids, _) in PACKETS.items()
+               if (case is None or case in ids) and (page is None or page == key[0])
+               and (panel is None or panel == key[1])]
+    if case is None and panel is None:
+        choices = [(96, "full")] if page == 96 else [k for k in choices if k[1] == "upper"]
+    require(len(choices) == 1, "unknown chart or incompatible page/panel")
+    page, panel = choices[0]
+    ids, digest = PACKETS[page, panel]
     folder = root / "data/chart-readings" / f"p{page:03d}"
-    meta = json.loads((folder / "assessment.json").read_bytes(), object_pairs_hook=unique)
+    prefix = "lower-" if panel == "lower" else ""
+    path = folder / f"{prefix}assessment.json"
+    assessment = path.read_bytes()
+    meta = json.loads(assessment, object_pairs_hook=unique)
     require(type(meta["page"]) is int and meta["page"] == page and page > 0, "wrong page")
     require(meta["readers"].keys() == {"a", "b"}, "expected readers a and b")
     require(meta["charts"] and meta["disposition"].strip(), "empty assessment")
@@ -100,10 +185,12 @@ def load(page=97, root=ROOT):
         pixels = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip).samples
     crop = hashlib.sha256(pixels).hexdigest()
     require(crop == meta["crop_sha256"], "crop digest mismatch")
+    require(hashlib.sha256(assessment).hexdigest() == digest, "changed assessment digest")
+    require(tuple(meta["charts"]) == ids, "wrong charts for packet")
     charts = {}
     changed = []
     for reader in ("a", "b"):
-        raw = (folder / f"{reader}.json").read_bytes()
+        raw = (folder / f"{prefix}{reader}.json").read_bytes()
         if hashlib.sha256(raw).hexdigest() != meta["readers"][reader]:
             changed.append(reader)
         entry = json.loads(raw, object_pairs_hook=unique)
@@ -112,7 +199,7 @@ def load(page=97, root=ROOT):
             "reader": reader, "page": page, "source_sha256": DIGEST, "crop_sha256": crop
         }, f"wrong identity or source for {reader}")
     differences = compare(meta["charts"], **charts)
-    if differences or changed:
+    if changed:
         raise ValueError(f"changed reader digests {changed}, disagreements "
                          + json.dumps(differences, ensure_ascii=False))
     for case, spec in meta["charts"].items():
@@ -121,42 +208,54 @@ def load(page=97, root=ROOT):
                 and spec["unit"].strip() and spec["finding"].strip(), "missing chart context")
         require(not chart["uncertainties"], f"{case} unresolved: {chart['uncertainties']}")
         check_notes(chart, spec)
-    return meta, charts["a"]
+    meta.update(panel=panel, assessment=path.relative_to(root).as_posix(),
+                assessment_sha256=digest, reader_differences=differences)
+    return meta, reconcile(meta, charts, differences)
 
 
 def report(meta, charts, case=None, row=None, column=None):
-    result = {"page": meta["page"], "disposition": meta["disposition"]}
+    result = {"page": meta["page"], "panel": meta["panel"], "disposition": meta["disposition"],
+              "assessment": meta["assessment"], "assessment_sha256": meta["assessment_sha256"]}
     if case is None:
         require(row is None and column is None, "specify a chart")
         return dict(result, charts=len(charts), rows=sum(len(c["rows"]) for c in charts.values()),
                     cells=sum(len(r) for c in charts.values() for r in c["rows"]),
-                    notes=sum(len(c["notes"]) for c in charts.values()), disagreements=0)
+                    notes=sum(len(c["notes"]) for c in charts.values()),
+                    reader_differences=len(meta["reader_differences"]),
+                    resolutions=len(meta.get("resolutions", [])), disagreements=0)
     require(case in charts, "unknown chart")
     chart = charts[case]
     result.update(chart, case=case, **meta["charts"][case])
     result["source"] = {"pdf": "source/CampaignNorthAfrica.pdf", "sha256": DIGEST,
                         "clip": meta["clip"], "crop_sha256": meta["crop_sha256"]}
     result["readers"] = meta["readers"]
+    result["reader_differences"] = [d for d in meta["reader_differences"] if d["chart"] == case]
+    result["resolutions"] = [r for r in meta.get("resolutions", []) if r["chart"] == case]
     if row is not None:
         require(1 <= row <= len(chart["rows"]), "row out of range")
         result["row"] = row
         result["values"] = result.pop("rows")[row - 1]
     if column is not None:
-        require(row is not None and 1 <= column <= len(chart["columns"]), "invalid row/column")
-        result.update(column=column, heading=chart["columns"][column - 1],
-                      value=result["values"][column - 1])
+        require(row is not None and 1 <= column <= len(result["values"]), "invalid row/column")
+        result.update(column=column, value=result["values"][column - 1])
+        if "lookup_columns" in chart:
+            result.update(heading=None, lookup_heading=chart["lookup_columns"][column - 1])
+        else:
+            result["heading"] = chart["columns"][column - 1]
     return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--page", type=int, default=97)
+    parser.add_argument("--page", type=int)
+    parser.add_argument("--panel", choices=("full", "upper", "lower"))
     parser.add_argument("case", nargs="?")
     parser.add_argument("row", nargs="?", type=int)
     parser.add_argument("column", nargs="?", type=int)
     args = parser.parse_args()
     try:
-        out = report(*load(args.page), args.case, args.row, args.column)
+        packet = load(args.page, case=args.case, panel=args.panel)
+        out = report(*packet, args.case, args.row, args.column)
     except (ValueError, KeyError, TypeError, AttributeError, IndexError, OSError) as exc:
         parser.error(str(exc))
     print(json.dumps(out, ensure_ascii=False, indent=2))
