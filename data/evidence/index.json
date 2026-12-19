@@ -6917,16 +6917,86 @@
             ],
             "verbatim": "AIRPLANE CLASS MARKER\nBOMBER\n(Sub-) Class of Airplane",
             "confidence": "high"
+          },
+          {
+            "id": "gaf-sheet",
+            "page": 182,
+            "column": 1,
+            "box_pt": [
+              14,
+              901,
+              51,
+              939
+            ],
+            "verbatim": "EG III\n(2)\n31 GaF\nTobruk",
+            "confidence": "high"
+          },
+          {
+            "id": "gaf-guide",
+            "page": 91,
+            "column": 1,
+            "box_pt": [
+              34,
+              698,
+              61,
+              730
+            ],
+            "verbatim": "EG III\n(2)\n31 GaF\nTobruk",
+            "confidence": "high"
+          },
+          {
+            "id": "bardia",
+            "page": 182,
+            "column": 2,
+            "box_pt": [
+              481,
+              540,
+              519,
+              578
+            ],
+            "verbatim": "EG III\n(2)\n30 GaF\nBardia",
+            "confidence": "high"
+          },
+          {
+            "id": "stripe-errata",
+            "page": 46,
+            "column": 1,
+            "box_pt": [
+              27,
+              19,
+              214,
+              81
+            ],
+            "verbatim": "Counter Section Nr. 2\nA. The following units are missing the head-\nquarters stripe: 30 GaF (Bardia), 10 Brs, Libyan,\n54 Ter (Derna), and 4/10 Army.",
+            "confidence": "high"
+          },
+          {
+            "id": "sample-locator",
+            "page": 16,
+            "column": 3,
+            "box_pt": [
+              407,
+              695,
+              588,
+              736
+            ],
+            "verbatim": "(See Sample Units, 4.22).",
+            "confidence": "high"
           }
         ],
         "clauses": [
           {
             "id": "hq",
             "readings": [
-              "hq"
+              "hq",
+              "gaf-sheet",
+              "gaf-guide",
+              "bardia",
+              "stripe-errata",
+              "sample-locator"
             ],
             "modality": "example",
-            "normalized": "E indicates engineering capability, G garrison, III organization size, and (2) HQ status and stacking value. The crossed rectangle gives type, 31 GaF is the designation on the shaded band and italic Tobruk occupies the parent line as the garrison location.",
+            "normalized": "E indicates engineering capability, G garrison, III organization size, and (2) HQ status and stacking value. The crossed rectangle gives type, 31 GaF is the designation on the shaded band and italic Tobruk occupies the parent line as the garrison location. On s02-r09-c01 the yellow stripe runs through (2) and the crossed rectangle. The p. 91 monochrome guide confirms the lettering but cannot establish stripe color. The adjacent case §4.22 supplies the key, while the stacking arrows named by §9.11 are here.",
             "scope": "Headquarters unit",
             "actor": null,
             "timing": null,
@@ -7075,12 +7145,18 @@
             "target": "rule-9-11",
             "relation": "incoming",
             "reason": "Names Sample Units but prints 4.22 as its locator."
+          },
+          {
+            "target": "rule-9-12",
+            "relation": "context",
+            "reason": "Parentheses distinguish the represented formation’s stacking value from the value of an HQ with no combat units attached."
           }
         ],
         "addenda": [],
         "discrepancies": [
           "The text transcription paraphrases arrows and faces. The p. 7 HQ band crosses the designation, whereas on p. 182 s02-r09-c01 the stripe crosses (2) and the symbol. The counter retains EG, III, 31 GaF and italic Tobruk. At-press Counter Addenda pp. 45–46 list missing or erroneous stripes, including 30 GaF, not a change to 31 GaF.",
-          "The 2nd SGSU with 20 is visible on p. 183 s03-r10-c09 despite the shortened archive label SGSU 2. September p. 2 §34.72 distinguishes the location of grounded planes from the planes themselves."
+          "The 2nd SGSU with 20 is visible on p. 183 s03-r10-c09 despite the shortened archive label SGSU 2. September p. 2 §34.72 distinguishes the location of grounded planes from the planes themselves.",
+          "Other face matches on pp. 182–184 include III/1LbM s02-r04-c10, 1000 ton B s05-r09-c07, QnElizabeth s06-r09-c12 and airfield 6 A s05-r01-c19. A matching example need not be unique."
         ],
         "issues": [
           {
@@ -7091,7 +7167,7 @@
               "Treat the designation band as a fixed part of the sample layout.",
               "Recognize the physical stripe across the stacking and type line as the same HQ cue."
             ],
-            "proposed": "Preserve both layouts and check individual stripe exceptions against Counter Addenda.",
+            "proposed": "Match 31 GaF by designation, Tobruk, EG, III and (2) across both layouts. Preserve the stripe position per image. The missing stripe in §2A concerns s02-r01-c13, 30 GaF at Bardia. The same erratum expressly leaves 54 Ter and 4/10 Army without parentheses.",
             "impact": "A position-specific reader could miss HQ status or misidentify the designation.",
             "addenda": [],
             "disposition": null
@@ -7110,13 +7186,7 @@
             "disposition": null
           }
         ],
-        "review": {
-          "reviewer": "s08-map-counter-independent-scan-reviewer",
-          "outcome": "changes_requested",
-          "notes": "All eight examples match the arrow labels. The 31 GaF stripe crosses the designation here and the stacking and type line on s02-r09-c01. Resolve the stripe convention and the §9.11 title versus number mismatch separately.",
-          "at": "2026-12-19T21:04:41+00:00",
-          "digest": "8fb7e045aa45c72edf092193d8d0e3066df15901223d6be0f8cb075f0dc05da2"
-        }
+        "review": null
       }
     },
     {
@@ -7269,6 +7339,84 @@
             ],
             "verbatim": "Parent Formation Line. Italics indicate garrison; “-” indicates independent (no Parent Formation); “*” indicates that Parent Formation did not see service in North Africa; Maletti (e.g.) indicates Parent Formation; Tul/LTC (e.g.) indicates brigade/division Level Parent Formation; 288 SonIII (e.g.) indicates independent brigade-level Parent Formation.",
             "confidence": "high"
+          },
+          {
+            "id": "manifest-claim",
+            "page": 5,
+            "column": 3,
+            "box_pt": [
+              390,
+              637,
+              578,
+              731
+            ],
+            "verbatim": "The counters comprising each type are indicated in the Counter Manifest (4.22) with the exception of Dummy Tank Formations, which do not possess a counter.",
+            "confidence": "high"
+          },
+          {
+            "id": "son-guide",
+            "page": 92,
+            "column": 1,
+            "box_pt": [
+              35,
+              656,
+              64,
+              688
+            ],
+            "verbatim": "III\n(2)\n288 Son\n–",
+            "confidence": "high"
+          },
+          {
+            "id": "son-hq",
+            "page": 183,
+            "column": 1,
+            "box_pt": [
+              16,
+              847,
+              54,
+              885
+            ],
+            "verbatim": "III\n(2)\n288 Son\n–",
+            "confidence": "high"
+          },
+          {
+            "id": "son-child",
+            "page": 183,
+            "column": 1,
+            "box_pt": [
+              53,
+              847,
+              89,
+              885
+            ],
+            "verbatim": "II\n1\n2\n288Son III",
+            "confidence": "high"
+          },
+          {
+            "id": "level-test",
+            "page": 17,
+            "column": 1,
+            "box_pt": [
+              26,
+              612,
+              211,
+              675
+            ],
+            "verbatim": "Players should be guided through this maze not by the unit designation on the counter or the unit’s name but rather through the printed Stacking Point value.",
+            "confidence": "high"
+          },
+          {
+            "id": "full-equivalent",
+            "page": 97,
+            "column": 2,
+            "box_pt": [
+              317,
+              17,
+              590,
+              120
+            ],
+            "verbatim": "[9.4] STACKING POINT VALUES\n(Standard) Brigade,\nBattle Group\n–\n2",
+            "confidence": "high"
           }
         ],
         "clauses": [
@@ -7276,7 +7424,8 @@
             "id": "infantry",
             "readings": [
               "infantry",
-              "continued"
+              "continued",
+              "manifest-claim"
             ],
             "modality": "definition",
             "normalized": "The first three crossed rectangles distinguish mechanized (oval), motorized (outer wheels) and motorcycle (paired central wheels) infantry. Continue with motorized machinegun, heavy weapons and marines, ordinary infantry, commandos, motorized mountain infantry, airborne infantry, machinegun, heavy weapons and marines. The page break does not start a new family. On p. 8 a vertical arrow marks machinegun, a dark left bar heavy weapons and an anchor marines, each shown with and without motorization wheels. The plain cross denotes infantry, upper arrowheads commandos, a lower triangle with wheels motorized mountain infantry and paired lower arcs airborne infantry.",
@@ -7510,10 +7659,15 @@
           {
             "id": "brigade",
             "readings": [
-              "parent"
+              "parent",
+              "son-guide",
+              "son-hq",
+              "son-child",
+              "level-test",
+              "full-equivalent"
             ],
             "modality": "example",
-            "normalized": "288 SonIII illustrates an independent brigade-level Parent Formation.",
+            "normalized": "288 SonIII illustrates an independent brigade-level Parent Formation. The independent HQ s04-r08-c01 has III and a dash. Its subordinates s04-r08-c02 through s04-r08-c06 print 288Son III as parent. Under §§9.22 and 9.4 the full formation’s (2) is consistent with a standard brigade or battle group. The parent example specifies brigade-level. III still means regiment.",
             "scope": "Parent Formation line",
             "actor": null,
             "timing": null,
@@ -7551,6 +7705,21 @@
             "target": "addendum-3-4",
             "relation": "addendum",
             "reason": "Names alone do not identify the operational category of coast defense guns."
+          },
+          {
+            "target": "rule-4-21",
+            "relation": "context",
+            "reason": "The HQ example combines a type symbol with a separate headquarters indicator."
+          },
+          {
+            "target": "rule-9-4",
+            "relation": "context",
+            "reason": "The heading on p. 17 points to the separate chart on p. 97. The full standard brigade and battle group share the value 2."
+          },
+          {
+            "target": "rule-9-12",
+            "relation": "context",
+            "reason": "A bare HQ with no combat units attached counts zero. Its parenthesized value describes the formation it represents."
           }
         ],
         "addenda": [
@@ -7558,7 +7727,8 @@
           "addendum-3-4"
         ],
         "discrepancies": [
-          "The text copy lists captions but omits symbol geometry. Counter Addenda pp. 45–46 §§1–8 correct individual type, stripe, size, stacking, engineering and parent indicators. Section 8A specifically replaces 18 In X with a dash for the attached but unassigned 13th DCL Armored Car Regiment. September p. 1 §4.44b concerns OA and related entries, not a replacement key."
+          "The text copy lists captions but omits symbol geometry. Counter Addenda pp. 45–46 §§1–8 correct individual type, stripe, size, stacking, engineering and parent indicators. Section 8A specifically replaces 18 In X with a dash for the attached but unassigned 13th DCL Armored Car Regiment. September p. 1 §4.44b concerns OA and related entries, not a replacement key.",
+          "Keep face and amendment separate. On p. 183 s04-r09-c17 shows ordinary AA for 368, corrected to heavy AA by p. 46 §4B. On p. 184 s05-r09-c12 shows a tank for 2NZ Cv, corrected to armored recon by §5A. On p. 185 s08-r06-c03 still reads 18 In X under 13DCL despite §8A. None changes the family count."
         ],
         "issues": [
           {
@@ -7569,7 +7739,7 @@
               "Use III as the printed regimental size.",
               "Read brigade-level as game equivalence and III as the regimental designation of that parent."
             ],
-            "proposed": "Keep printed size separate from game level pending the §9.22 stacking cross-check.",
+            "proposed": "Record regimental size and independent brigade-level equivalence separately. The chart alone cannot distinguish both full formations at 2 or establish current attachments.",
             "impact": "Affects hierarchy matching and classification of independent parents.",
             "addenda": [
               "addendum-3-1",
@@ -7580,12 +7750,12 @@
           {
             "id": "manifest",
             "reading": "infantry",
-            "description": "§3.21 points to 4.22 for every represented type. This figure has eight families and no separate HQ, truck, recovery or SGSU family.",
+            "description": "§3.21 names twelve categories and calls 4.22 the Counter Manifest. Seven families cover 31 rows in order across pp. 7–8. Infantry has 3 + 10, Tank 1, Recce 5, Artillery 4, Anti-tank 3, Anti-air 2 and Engineer 3. Headquarters, tank recovery, SGSUs and trucks lack separate families. Dummy tank formations expressly have no counter.",
             "alternatives": [
               "Treat 4.22 alone as the complete manifest.",
               "Read the symbol key alongside the separate examples and counter summary."
             ],
-            "proposed": "Preserve the locator and use §§4.21 and 4.23 for the additional pictured types.",
+            "proposed": "Use the seven families as a symbol key. Retain §3.21’s broader list and printed locator. Compare HQ s02-r09-c01 in §4.21 and tank recovery s04-r01-c14, SGSU s04-r03-c13 and truck s05-r04-c01 against §4.23.",
             "impact": "An exhaustive interpretation would omit physical counter classes.",
             "addenda": [
               "addendum-3-1",
@@ -7594,13 +7764,7 @@
             "disposition": null
           }
         ],
-        "review": {
-          "reviewer": "s08-map-counter-independent-scan-reviewer",
-          "outcome": "changes_requested",
-          "notes": "Correct the manifest issue from eight to seven printed families. Infantry continues across the page break. The 31 symbol rows and size and parent examples are supported. Keep the §3.21 scope and 288 SonIII game level open pending reconciliation with §§9.22 and 9.4.",
-          "at": "2026-12-19T21:04:41+00:00",
-          "digest": "a75fc109008ad1a1f4fa78e427508125f0fd19304b061e19f8e5db1ee9c4140b"
-        }
+        "review": null
       }
     },
     {
@@ -7779,6 +7943,97 @@
             ],
             "verbatim": "D\nTank Replacement Points",
             "confidence": "high"
+          },
+          {
+            "id": "front-legends",
+            "page": 186,
+            "column": 1,
+            "box_pt": [
+              90,
+              284,
+              347,
+              307
+            ],
+            "verbatim": "AXIS\nALLIES",
+            "confidence": "high"
+          },
+          {
+            "id": "back-legends",
+            "page": 187,
+            "column": 2,
+            "box_pt": [
+              492,
+              105,
+              626,
+              310
+            ],
+            "verbatim": "AXIS\nALLIES",
+            "confidence": "high"
+          },
+          {
+            "id": "sheet-correction",
+            "page": 46,
+            "column": 3,
+            "box_pt": [
+              401,
+              198,
+              586,
+              248
+            ],
+            "verbatim": "Counter Section Nr. 9 (back and front)\nA. The Minefield, POW, Guard, and POW\nCamp counters should be labelled as “Com-\nmonwealth” and not “Allies.”",
+            "confidence": "high"
+          },
+          {
+            "id": "pow-front",
+            "page": 186,
+            "column": 1,
+            "box_pt": [
+              162,
+              306,
+              202,
+              345
+            ],
+            "verbatim": "POW\n1",
+            "confidence": "high"
+          },
+          {
+            "id": "pow-back",
+            "page": 187,
+            "column": 2,
+            "box_pt": [
+              586,
+              307,
+              626,
+              346
+            ],
+            "verbatim": "POW\n1",
+            "confidence": "high"
+          },
+          {
+            "id": "guards-front",
+            "page": 186,
+            "column": 1,
+            "box_pt": [
+              18,
+              125,
+              58,
+              164
+            ],
+            "verbatim": "PRISON\nGUARD\n1",
+            "confidence": "high"
+          },
+          {
+            "id": "guards-back",
+            "page": 187,
+            "column": 2,
+            "box_pt": [
+              731,
+              125,
+              771,
+              164
+            ],
+            "verbatim": "PRISON\nGUARD\n1",
+            "confidence": "high"
           }
         ],
         "clauses": [
@@ -7857,10 +8112,15 @@
           {
             "id": "pow",
             "readings": [
-              "pow"
+              "pow",
+              "front-legends",
+              "back-legends",
+              "sheet-correction",
+              "pow-front",
+              "pow-back"
             ],
             "modality": "example",
-            "normalized": "POW 1 pairs an Axis front with a Commonwealth reverse.",
+            "normalized": "POW 1 pairs an Axis front with a Commonwealth reverse. The guide on p. 95 and s09-r07-c05 on pp. 186–187 agree on number 1. The original reverse is in column 16 of the same row.",
             "scope": "Counter Summary — POWs",
             "actor": null,
             "timing": null,
@@ -7875,10 +8135,15 @@
           {
             "id": "guards",
             "readings": [
-              "guards"
+              "guards",
+              "front-legends",
+              "back-legends",
+              "sheet-correction",
+              "guards-front",
+              "guards-back"
             ],
             "modality": "example",
-            "normalized": "Prison guard 1 pairs an Axis front with a Commonwealth reverse.",
+            "normalized": "Prison guard 1 pairs an Axis front with a Commonwealth reverse. The guide on p. 95 and s09-r03-c01 on pp. 186–187 agree on number 1. The original reverse is in column 20 of the same row.",
             "scope": "Counter Summary — guards",
             "actor": null,
             "timing": null,
@@ -8015,7 +8280,8 @@
           "addendum-3-62"
         ],
         "discrepancies": [
-          "The transcript supplies parentheses and slashes for layout. Only POW and guard rows show printed reverse faces. Sections 1–8 lack reverse scans, so empty drawings cannot independently verify their backs. September p. 1 §20.3 excludes SGSUs from replacement costs and p. 2 §34.72 explains their location function."
+          "The transcript supplies parentheses and slashes for layout. Only POW and guard rows show printed reverse faces. Sections 1–8 lack reverse scans, so empty drawings cannot independently verify their backs. September p. 1 §20.3 excludes SGSUs from replacement costs and p. 2 §34.72 explains their location function.",
+          "On pp. 183–184 compare 8/III JG 53 s04-r03-c13, 127RAF s06-r07-c06, TNKDEL A s06-r08-c19, separate TANK RECOVERY s04-r01-c14, LRDG 1 s06-r01-c14, York s06-r09-c15 and shipping A s05-r03-c10. Truck 1 occurs at s05-r04-c01 and s06-r02-c17. Replacement examples include s03-r10-c01 (INF A), s06-r02-c15 (GUN C) and s06-r02-c12 (tank D). The drawings alone do not select a unique copy."
         ],
         "issues": [
           {
@@ -8026,7 +8292,7 @@
               "Retain Allies as the sheet grouping.",
               "Read the counterpart as Commonwealth per the caption and correction."
             ],
-            "proposed": "Keep the printed grouping as provenance and use the corrected side for the summary.",
+            "proposed": "Preserve AXIS and ALLIES on the guide and scans. Apply §9A to the ALLIES group on either face. Keep the Axis front and read CW on the reverse as Commonwealth. The archive’s Axis field describes the front.",
             "impact": "Affects side labels and front/back matching for POW and guard counters.",
             "addenda": [
               "addendum-3-62"
@@ -8034,13 +8300,7 @@
             "disposition": null
           }
         ],
-        "review": {
-          "reviewer": "s08-map-counter-independent-scan-reviewer",
-          "outcome": "changes_requested",
-          "notes": "All twelve examples match, including the two illustrated CW backs. Reconcile the sheet side label with p. 46 Counter Section 9A and retain the original wording. Empty back boxes alone cannot verify physical backs.",
-          "at": "2026-12-19T21:04:41+00:00",
-          "digest": "53332f1085034e72b9f50537d0931a4f1ee76a475991b29425fff9c04b9569dd"
-        }
+        "review": null
       }
     },
     {
@@ -8570,6 +8830,136 @@
             ],
             "verbatim": "Eng\nEngaged\nIn Contact\nContact",
             "confidence": "high"
+          },
+          {
+            "id": "pipeline-backs",
+            "page": 187,
+            "column": 1,
+            "box_pt": [
+              42,
+              251,
+              336,
+              290
+            ],
+            "verbatim": "In Training\nIn Training\nIn Training\nIn Training\nOff Road\nOff Road\nOff Road\nOff Road",
+            "confidence": "high"
+          },
+          {
+            "id": "pipeline-counters",
+            "page": 68,
+            "column": 3,
+            "box_pt": [
+              400,
+              359,
+              585,
+              390
+            ],
+            "verbatim": "Pipeline and destroyed pipeline counters are provided.",
+            "confidence": "high"
+          },
+          {
+            "id": "road-markers",
+            "page": 37,
+            "column": 1,
+            "box_pt": [
+              31,
+              222,
+              213,
+              253
+            ],
+            "verbatim": "[24.52] Unfinished road hexes and destroyed road hexes (noted by markers for destroyed roads) are treated as tracks for all purposes.",
+            "confidence": "high"
+          },
+          {
+            "id": "rail-marker",
+            "page": 37,
+            "column": 2,
+            "box_pt": [
+              216,
+              153,
+              397,
+              189
+            ],
+            "verbatim": "Destroyed railroad hexes are indicated by placing a Destroyed RR Hex marker on the hex in question.",
+            "confidence": "high"
+          },
+          {
+            "id": "depl-sheet",
+            "page": 186,
+            "column": 2,
+            "box_pt": [
+              412,
+              70,
+              452,
+              110
+            ],
+            "verbatim": "Depl",
+            "confidence": "high"
+          },
+          {
+            "id": "sheet-correction",
+            "page": 46,
+            "column": 3,
+            "box_pt": [
+              401,
+              198,
+              586,
+              248
+            ],
+            "verbatim": "Counter Section Nr. 9 (back and front)\nA. The Minefield, POW, Guard, and POW\nCamp counters should be labelled as “Com-\nmonwealth” and not “Allies.”",
+            "confidence": "high"
+          },
+          {
+            "id": "pipeline-strip",
+            "page": 186,
+            "column": 2,
+            "box_pt": [
+              447,
+              250,
+              742,
+              307
+            ],
+            "verbatim": "NEUTRAL",
+            "confidence": "high"
+          },
+          {
+            "id": "neutral-backs",
+            "page": 187,
+            "column": 1,
+            "box_pt": [
+              3,
+              69,
+              378,
+              217
+            ],
+            "verbatim": "NEUTRAL",
+            "confidence": "high"
+          },
+          {
+            "id": "guide-strip",
+            "page": 95,
+            "column": 2,
+            "box_pt": [
+              343,
+              242,
+              558,
+              283
+            ],
+            "verbatim": "NEUTRAL",
+            "confidence": "high"
+          },
+          {
+            "id": "guide-backs",
+            "page": 95,
+            "column": 1,
+            "box_pt": [
+              27,
+              469,
+              301,
+              578
+            ],
+            "verbatim": "NEUTRAL",
+            "confidence": "high"
           }
         ],
         "clauses": [
@@ -8774,7 +9164,8 @@
           {
             "id": "real",
             "readings": [
-              "real"
+              "real",
+              "sheet-correction"
             ],
             "modality": "example",
             "normalized": "The unknown-status dashed ring with central disk pairs with a solid ring and disk for a real minefield.",
@@ -8792,7 +9183,8 @@
           {
             "id": "dummy",
             "readings": [
-              "dummy"
+              "dummy",
+              "sheet-correction"
             ],
             "modality": "example",
             "normalized": "The same unknown-status front pairs with a deliberately blank reverse captioned Dummy Minefield.",
@@ -8864,10 +9256,13 @@
           {
             "id": "road",
             "readings": [
-              "road"
+              "road",
+              "road-markers",
+              "neutral-backs",
+              "guide-backs"
             ],
             "modality": "example",
-            "normalized": "A second crossed-tools example pairs construction underway with a destroyed road.",
+            "normalized": "A second crossed-tools example pairs construction underway with a destroyed road. The crossed tools occupy s09-r04-c11 through s09-r04-c18.",
             "scope": "Informational Marker Summary — construction and destroyed road",
             "actor": null,
             "timing": null,
@@ -8900,10 +9295,13 @@
           {
             "id": "harbor",
             "readings": [
-              "harbor"
+              "harbor",
+              "rail-marker",
+              "neutral-backs",
+              "guide-backs"
             ],
             "modality": "example",
-            "normalized": "Blocked Harbor pairs with destroyed railroad.",
+            "normalized": "Blocked Harbor pairs with destroyed railroad. The five pairs occupy s09-r03-c16 through s09-r03-c20.",
             "scope": "Informational Marker Summary — blocked harbor and destroyed railroad",
             "actor": null,
             "timing": null,
@@ -8918,10 +9316,13 @@
           {
             "id": "repair",
             "readings": [
-              "repair"
+              "repair",
+              "road-markers",
+              "neutral-backs",
+              "guide-backs"
             ],
             "modality": "example",
-            "normalized": "Repair Facility Damagd denotes a damaged repair facility and pairs with destroyed road.",
+            "normalized": "Repair Facility Damagd denotes a damaged repair facility and pairs with destroyed road. The two facilities occupy s09-r04-c19 and s09-r04-c20. Damaged describes the facility on the front.",
             "scope": "Informational Marker Summary — repair",
             "actor": null,
             "timing": null,
@@ -9080,10 +9481,11 @@
           {
             "id": "camp",
             "readings": [
-              "camp"
+              "camp",
+              "sheet-correction"
             ],
             "modality": "example",
-            "normalized": "Prison camp 3 pairs an Axis POW camp with a Commonwealth POW camp.",
+            "normalized": "Prison camp 3 pairs an Axis POW camp with a Commonwealth POW camp. Camp 3 is s09-r07-c01, reverse column 20. Preserve ALLIES on the reverse sheet alongside the §9A correction to Commonwealth.",
             "scope": "Informational Marker Summary — camp",
             "actor": null,
             "timing": null,
@@ -9170,10 +9572,14 @@
           {
             "id": "off-road",
             "readings": [
-              "off-road"
+              "off-road",
+              "pipeline-backs",
+              "pipeline-counters",
+              "pipeline-strip",
+              "guide-strip"
             ],
             "modality": "example",
-            "normalized": "Destroyed pipeline pairs with Off Road, captioned Off Road/Track.",
+            "normalized": "Destroyed pipeline pairs with Off Road, captioned Off Road/Track. s09-r06-c12 through s09-r06-c15 correspond to reverse columns 9 through 6.",
             "scope": "Informational Marker Summary — destroyed pipeline and Off Road/Track",
             "actor": null,
             "timing": null,
@@ -9206,10 +9612,14 @@
           {
             "id": "training",
             "readings": [
-              "training"
+              "training",
+              "pipeline-backs",
+              "pipeline-counters",
+              "pipeline-strip",
+              "guide-strip"
             ],
             "modality": "example",
-            "normalized": "A second destroyed pipeline pairs with In Training.",
+            "normalized": "A second destroyed pipeline pairs with In Training. s09-r06-c16 through s09-r06-c19 correspond to reverse columns 5 through 2.",
             "scope": "Informational Marker Summary — destroyed pipeline and In Training",
             "actor": null,
             "timing": null,
@@ -9242,10 +9652,13 @@
           {
             "id": "well",
             "readings": [
-              "well"
+              "well",
+              "depl-sheet",
+              "neutral-backs",
+              "guide-backs"
             ],
             "modality": "example",
-            "normalized": "The depleted town/village well shows a tap and Depl. Its uncaptioned reverse shows a tap above a skull and crossbones.",
+            "normalized": "The depleted town/village well shows a tap and Depl. Its uncaptioned reverse shows a tap above a skull and crossbones. The same pair occurs on s09-r02-c11 through s09-r02-c20 and s09-r03-c11 through s09-r03-c15. Neither the p. 95 guide nor p. 187 supplies a name for the reverse.",
             "scope": "Informational Marker Summary — town/village well",
             "actor": null,
             "timing": null,
@@ -9296,6 +9709,26 @@
             "target": "addendum-3-62",
             "relation": "addendum",
             "reason": "Marker contents, POW camp information and construction details have separate secrecy rules."
+          },
+          {
+            "target": "rule-24-52",
+            "relation": "context",
+            "reason": "Names markers for destroyed roads. Track treatment concerns the hex."
+          },
+          {
+            "target": "rule-24-66",
+            "relation": "context",
+            "reason": "Names the Destroyed RR Hex marker."
+          },
+          {
+            "target": "rule-52-25",
+            "relation": "context",
+            "reason": "Explicitly distinguishes pipeline and destroyed pipeline counters."
+          },
+          {
+            "target": "rule-9-33",
+            "relation": "context",
+            "reason": "Describes Off-road markers separately from infrastructure destruction."
           }
         ],
         "addenda": [
@@ -9303,7 +9736,9 @@
         ],
         "discrepancies": [
           "The transcript compresses front/back columns and omits the uncaptioned well reverse. Retain Damagd on the face. Blank back drawings alone do not establish physical reverses for sections 1–8. On pp. 186–187 s09-r06-c11 has an actual blank dummy reverse. Counter Addenda p. 46 §9A substitutes Commonwealth for Allies on minefields, POWs, guards and camps.",
-          "September p. 1 §8.99 treats its marker advice as suggestions. September p. 2 §41.31 addresses fortification bombing. Neither changes the pairings. These drawings identify faces without prescribing when to flip a piece."
+          "September p. 1 §8.99 treats its marker advice as suggestions. September p. 2 §41.31 addresses fortification bombing. Neither changes the pairings. These drawings identify faces without prescribing when to flip a piece.",
+          "The p. 95 monochrome guide locates the strips but shows continuous lines where the color sheets show pale bursts. Compare p. 186 row 6 right panel with p. 187 rows 3–4 left panel. The bursts and the p. 8–9 captions distinguish the destroyed pieces from the uninterrupted circles on pp. 92 and 183. Reverse columns are counted from the left on the original scan, before archive alignment.",
+          "NEUTRAL is the adjacent group legend included in the four pictogram regions. The strips and skull faces themselves carry no words."
         ],
         "issues": [
           {
@@ -9314,7 +9749,7 @@
               "Use the archive’s track label.",
               "Read the printed captions on both rows as destroyed pipeline."
             ],
-            "proposed": "Prefer the explicit captions for this legend and flag the S06 labels separately.",
+            "proposed": "Use Destroyed Pipeline for all eight fronts. The repeated circles between parallel lines match the unbroken strip on p. 183, s03-r01-c11 through c20 and s03-r02-c11 through c20, catalogued as Track. §52.25 supports Pipeline for that strip by comparison. The word Track in §4.24 belongs to the Off Road/Track caption.",
             "impact": "Changes the infrastructure class associated with both reverse variants.",
             "addenda": [
               "addendum-3-62"
@@ -9329,7 +9764,7 @@
               "Leave the tap and skull unnamed.",
               "Interpret it as a poisoned well by context from §52.16."
             ],
-            "proposed": "Retain the pictogram without assigning a rule effect pending independent confirmation.",
+            "proposed": "Keep Tap and skull as a visual label only. §52.14 names the depleted marker and §52.16 permits secrecy for poisoning. Neither identifies this reverse or gives a flip instruction.",
             "impact": "Determines whether the reverse can be assigned a specific well state.",
             "addenda": [
               "addendum-3-62"
@@ -9344,7 +9779,7 @@
               "Treat damaged as a descriptive archive label for destroyed artwork.",
               "Distinguish damage from destruction until the repair rules and pieces are reconciled."
             ],
-            "proposed": "Use the printed captions here without inferring repair effects.",
+            "proposed": "Use Destroyed Railroad for the five backs with ties and Destroyed Road for the ten parallel-line backs, consistent with §§24.66 and 24.52. Preserve the damaged facility front. The archive adjectives do not establish a second road or railroad state.",
             "impact": "May change the state attributed to the three reverse types.",
             "addenda": [
               "addendum-3-62"
@@ -9352,13 +9787,7 @@
             "disposition": null
           }
         ],
-        "review": {
-          "reviewer": "s08-map-counter-independent-scan-reviewer",
-          "outcome": "changes_requested",
-          "notes": "The 39 rows preserve both pipeline pairings, the two fortification variants and the uncaptioned tap and skull. Reconcile track versus pipeline and damaged versus destroyed with S06. Keep the well interpretation open. §52.16 supplies context only.",
-          "at": "2026-12-19T21:04:41+00:00",
-          "digest": "8e6609d6574156d6fb52908bd5956f7fe2147de96ab043c5e51bc8b56463b9cb"
-        }
+        "review": null
       }
     },
     {
@@ -12086,7 +12515,7 @@
               27,
               39,
               204,
-              96
+              103
             ],
             "verbatim": "organization structure. (See Section on Unit Organization, 19.0). The method of filling out the boxes in this section is identical to that of Maneuver and Division Assets below. Any unit going i this section is attached to the counter the Log Sheet represents, although it may be assigned to some other unit.",
             "confidence": "high"
@@ -12097,7 +12526,7 @@
             "column": 1,
             "box_pt": [
               27,
-              96,
+              103,
               204,
               139
             ],
@@ -12151,7 +12580,7 @@
               27,
               450,
               204,
-              539
+              541
             ],
             "verbatim": "Brigade TOE Log Sheet: This is used for counters representing Brigade-Eq and smaller units. The formation’s organization limits can be found by using the Formation Organization Chart and the Formation Attachment Chart. It is useful to put these limits in the Notes Section. As this is a multipurpose form, the boxes in the Maneuver Elements and Augmentation sections are unadorned and can be divided in any manner necessary.",
             "confidence": "high"
@@ -12216,9 +12645,11 @@
             "actor": [
               "Players in charge of frontline fighting combat units"
             ],
-            "timing": "Operations Stage",
+            "timing": "One Operations Stage, including both Players’ portions (§6.14)",
             "preconditions": null,
-            "legal_choices": null,
+            "legal_choices": [
+              "Track expenditure on the unit’s TOE Sheet or the Field Commander Control Sheet (§6.14)."
+            ],
             "costs": null,
             "effects": null,
             "visibility": null,
@@ -12341,7 +12772,7 @@
             "legal_choices": null,
             "costs": null,
             "effects": null,
-            "visibility": "Recording strengths does not authorize disclosure to opponents.",
+            "visibility": "§11.36 reveals strengths only upon attack. At-press §§3.6–3.62 normally disclose land combat totals without identifying contributing units. Specific exceptions govern further disclosure.",
             "exceptions": null,
             "confidence": "high"
           },
@@ -12351,7 +12782,7 @@
               "identity"
             ],
             "modality": "guidance",
-            "normalized": "In A at the top, enter historical name, Basic Morale and other useful information such as assigned Parent Unit if any, Garrison location and engineering capability.",
+            "normalized": "Enter the historical name, Basic Morale and useful details such as Garrison location and engineering capability. A says “assigned Parent Unit”. Under at-press §3.1 distinguish the assigned Parent Formation from the Parent Unit to which the counter is attached.",
             "scope": "Frontline combat records",
             "actor": [
               "Players in charge of frontline fighting combat units"
@@ -12816,7 +13247,7 @@
           {
             "target": "addendum-19-62",
             "relation": "addendum",
-            "reason": "An eliminated unit of maximum TOE Limit one or two loses its assigned spot. Recreation after that spot is filled produces an independent unit."
+            "reason": "The addition opens with a fragment about eliminated units of maximum TOE Limit one or two. If the assigned spot has been taken by recreation time, the recreated unit is independent. The fragment establishes neither automatic vacancy nor general permission to rebuild."
           },
           {
             "target": "rule-4-51",
@@ -12831,7 +13262,7 @@
           {
             "target": "rule-19-5",
             "relation": "context",
-            "reason": "Excess attachments and chart limits."
+            "reason": "§4.52 calls the second chart “Formation Attachment Chart”. §19.5 heads it “Maximum Attachment Chart” and covers standard and nonstandard organizations by size and type."
           },
           {
             "target": "rule-6-14",
@@ -12841,12 +13272,37 @@
           {
             "target": "rule-11-36",
             "relation": "context",
-            "reason": "Strength totals and secrecy until attack."
+            "reason": "Running Raw and Actual totals on TOE sheets are recommended. Strengths stay secret until attack, subject to the at-press limits on identifying contributors."
           },
           {
             "target": "rule-21-21",
             "relation": "context",
             "reason": "Breakdown accumulation is distinct from Barrage."
+          },
+          {
+            "target": "rule-19-3",
+            "relation": "explicit",
+            "reason": "Formation Organization Chart gives normal assignment limits by type. Singular organizations follow their OA restrictions."
+          },
+          {
+            "target": "rule-19-45",
+            "relation": "context",
+            "reason": "A substitute may be attached within the missing unit’s organizational limits when assignments fall short. The text specifies absence from the game or reassignment and the example uses elimination."
+          },
+          {
+            "target": "rule-19-62",
+            "relation": "context",
+            "reason": "Complete elimination through attrition or combat, as distinct from breakdown, bars rebuilding under the body text. A surviving HQ cadre may receive new battalions up to OA limits after losing all assigned battalions."
+          },
+          {
+            "target": "rule-19-66",
+            "relation": "context",
+            "reason": "After elimination or reassignment of an assigned battalion, a previously unassigned battalion may take its place by assignment. Temporary detachment leaves the space occupied."
+          },
+          {
+            "target": "rule-51-12",
+            "relation": "context",
+            "reason": "Prisoner Stores take priority each Operations Stage at one Stores Point per five Prisoner Points. If none are in the hex, the nearest dump may supply them regardless of distance."
           }
         ],
         "addenda": [
@@ -12860,7 +13316,8 @@
           "The scan retains the mark before Commonwealth, “Any unit going i this section” across the p. 10–11 Augmentation continuation and “other Player’s”. The C paragraph is continuous. Printed order is A, E, F, D, G, C, B.",
           "data/logs/reviews/field-commander.md, p. 181 panel 103. Fifteen rows print Breakdown Points. Six bottom spaces have no captions. Front Line and Other Stores are approximate, with no printed Total on the left or estimate formula.",
           "data/logs/reviews/land-units.md, p. 181 panel 110 and p. 180 panels 001 and 000. Brigade lacks identity and morale boxes and captions for element/support areas and total/empty row positions. Infantry equations include totals, and the two bottom truck cells share a caption without individual meanings. Armored Division is a shorter title than the rule’s coverage. Division forms combine or subdivide information differently. The catalog reserves prefix is inferred.",
-          "At-press §3.1 distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite the wording of A. See also p. 46 Counter Section Nr. 8 A for attachment without assignment. §19.62 concerns elimination, distinct from temporary detachment. September print p. 1 §§19.14 example and 19.5 distinguish assignment from excess attachments. The chart governs the number and types of extra attachments, tracked on TOE sheets in addition to normal assignments even when those units are elsewhere. See also the attached tank examples on pp. 3–4."
+          "At-press §3.1 distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite the wording of A. See also p. 46 Counter Section Nr. 8 A for attachment without assignment. §19.62 concerns elimination, distinct from temporary detachment. September print p. 1 §§19.14 example and 19.5 distinguish assignment from excess attachments. The chart governs the number and types of extra attachments, tracked on TOE sheets in addition to normal assignments even when those units are elsewhere. See also the attached tank examples on pp. 3–4.",
+          "The collective weekly Stores estimate differs from G’s example of Water per Operations Stage and the separate prisoner Stores rule (§51.12). September pp. 3–4 note a places LXII(L) and LXIII(L) in Libyan Tank Command while initially attached to Marmarica and Cirene respectively."
         ],
         "issues": [
           {
@@ -12881,14 +13338,29 @@
               "addendum-19-62"
             ],
             "disposition": null
+          },
+          {
+            "id": "recreation",
+            "reading": "maneuver",
+            "description": "At-press §19.62 lacks a predicate for the eliminated units it names. The next sentence contemplates recreation despite the body restriction.",
+            "alternatives": [
+              "The fragment may introduce a narrow exception for maximum TOE Limit one or two.",
+              "The conditional sentence may govern status only when recreation is independently authorized."
+            ],
+            "proposed": "Retain the conditional independence rule and leave recreation eligibility unresolved. Keep temporary detachment separate.",
+            "impact": "Rebuilding eligibility affects whether a unit returns and which formation may count it.",
+            "addenda": [
+              "addendum-19-62"
+            ],
+            "disposition": null
           }
         ],
         "review": {
-          "reviewer": "s07-independent-record-keeping-scan-reviewer",
+          "reviewer": "s07-independent-record-keeping-recheck",
           "outcome": "changes_requested",
-          "notes": "Extend the p. 11 augmentation crop through “some other unit.” Correct the §19.62 addendum reference, which assumes unconditional loss of an assigned spot. Link the named charts and distinguish §§19.45 and 19.66 from detachment. Resolve the Barrage versus Breakdown mapping separately. See docs/record-keeping-review.md.",
-          "at": "2026-12-19T16:02:53-05:00",
-          "digest": "065bd8ae2e6eb64210498e9c9514ab071e2ed447028ebb9679cf8f222e9186df"
+          "notes": "The revised crops include the ends of D, G and Brigade. Either sheet may track CP across both portions of the stage. Detachment reserves the place. Independence on recreation requires the spot to have been taken. Resolve the incomplete §19.62 eligibility language and locate the Barrage entry separately from Breakdown Points before acceptance.",
+          "at": "2026-12-19T16:09:27-05:00",
+          "digest": "3efc19db4bb2274b7f4482b7e4281b34647d004ed06459aab506133049d92abf"
         }
       }
     },
@@ -13022,7 +13494,9 @@
             "preconditions": null,
             "legal_choices": null,
             "costs": null,
-            "effects": null,
+            "effects": [
+              "When only some broken vehicles in a hex are towed, adjust the sheet and place an additional marker at the new location (at-press §21.63). Neither action discloses marker contents."
+            ],
             "visibility": "At-press §3.62 keeps marker contents secret from opponents.",
             "exceptions": null,
             "confidence": "high"
@@ -13097,7 +13571,7 @@
           {
             "target": "addendum-20-63",
             "relation": "addendum",
-            "reason": "Axis replacement scheduling and convoy tonnage timing affect plans."
+            "reason": "Axis Replacement Pool points sent by convoy must be scheduled at least two weeks ahead. The example determines maximum convoy tonnage in the preceding week."
           },
           {
             "target": "rule-4-51",
@@ -13112,12 +13586,72 @@
           {
             "target": "rule-28-17",
             "relation": "context",
-            "reason": "Moving guard ratio subject to September correction."
+            "reason": "One Guard Point per detention camp. September p. 2 changes the moving ratio from one Guard Point per one Prisoner Point to one per five."
           },
           {
             "target": "rule-56-25",
             "relation": "context",
-            "reason": "Arrival scheduling differs from the convoy plan."
+            "reason": "Original allocation fixes lanes and destinations. September p. 2 §56.25 permits allocation of arriving Axis tonnage to any Operations Stage within that turn unless already designated elsewhere."
+          },
+          {
+            "target": "rule-28-22",
+            "relation": "context",
+            "reason": "Each Guard Point represents one infantry TOE Strength Point. The unit of origin allows return of unused guards but the heading alone does not specify infantry type."
+          },
+          {
+            "target": "rule-28-15",
+            "relation": "context",
+            "reason": "Prisoner Stores are charged per five Prisoner Points in a hex each Operations Stage, ahead of other allocations."
+          },
+          {
+            "target": "rule-51-12",
+            "relation": "context",
+            "reason": "Specifies nearest-dump deduction if the hex has no Stores."
+          },
+          {
+            "target": "rule-56-11",
+            "relation": "context",
+            "reason": "Strategic lanes are identified by origin and destination ports and are absent from the map."
+          },
+          {
+            "target": "rule-56-15",
+            "relation": "context",
+            "reason": "The selected lane is fixed. Capture of the destination by the Commonwealth cancels the convoy before sailing."
+          },
+          {
+            "target": "rule-56-16",
+            "relation": "context",
+            "reason": "Cargo and lane go on a “Convoy Control Sheet”. The lane identifies the arrival port. Correspondence to panel 101 is plausible but the title differs."
+          },
+          {
+            "target": "rule-41-65",
+            "relation": "context",
+            "reason": "September p. 2 §41.65G considers shipments landed when the Axis convoys are completed."
+          },
+          {
+            "target": "rule-41-67",
+            "relation": "context",
+            "reason": "September p. 2 applies the percentage loss to each listed cargo type. The body rounds fractions up."
+          },
+          {
+            "target": "rule-56-28",
+            "relation": "context",
+            "reason": "Immediate unloading on arrival is qualified by “if possible”. Preserve the distinction between planned cargo, survivors, deemed landing and actual unloading."
+          },
+          {
+            "target": "rule-56-31",
+            "relation": "context",
+            "reason": "Axis coastal ship counters move by sea hex. September p. 4 adds four Tripoli–Tunis boxes per Stage."
+          },
+          {
+            "target": "rule-30-52",
+            "relation": "context",
+            "reason": "Commonwealth port transfers occur in the Truck Convoy Movement Phase, limited to one operation per port per Operations Stage."
+          },
+          {
+            "target": "rule-30-55",
+            "relation": "context",
+            "reason": "For Commonwealth transfers track start port and landing port separately. September p. 2 gives a bombardment exception to the prior CP restriction."
           }
         ],
         "addenda": [
@@ -13130,19 +13664,19 @@
         ],
         "discrepancies": [
           "data/logs/reviews/vehicles.md, p. 181 panel 111. Vehicle Location, Vehicle Type, Nr. of Vehicles and State occupy 21 rows. The upper line is unlabeled. At-press §21.63 expressly requires a control sheet adjustment on partial towing.",
-          "data/logs/reviews/convoy-pow.md, p. 181 panels 101 and 100. NAVAL LOG CONVOY SHEET reverses the rule’s word order. Its 24 rows group Game Turn and Op Stage under Arrives and Infantry and Other under Replacement Points. Lane does not expressly identify location or destination. Planned, surviving and unloaded cargo may differ. POW rows distinguish camps and moving markers, separate guard and prisoner points and CP expenditure, and identify guard origin. Guard infantry type has no separate heading.",
-          "At-press p. 46 Counter Section Nr. 9 corrects Allies to Commonwealth on Minefield, POW, Guard and POW Camp counters. September p. 2 §28.17 changes line four from 1 to 5, relevant to the moving guard denominator flagged in convoy-pow.md. §56.25 permits allocation of arriving Axis tonnage to any stage unless otherwise designated. September p. 4 §§56.29 and 56.31 address optional scheduling and coastal shipping. These changes do not prescribe sheet fields."
+          "data/logs/reviews/convoy-pow.md, p. 181 panels 101 and 100. NAVAL LOG CONVOY SHEET reverses the word order of Naval Convoy Log Sheet in §4.53 and the p. 180 contents. Its 24 rows group Game Turn and Op Stage under Arrives and Infantry and Other under Replacement Points. Lane does not expressly identify location or destination. Planned, surviving and unloaded cargo may differ. POW rows distinguish camps and moving markers, separate guard and prisoner points and CP expenditure, and identify guard origin. Guard infantry type has no separate heading.",
+          "At-press p. 46 Counter Section Nr. 9 corrects Allies to Commonwealth on Minefield, POW, Guard and POW Camp counters. September p. 4 §56.29 offers optional rearrangement of monthly convoy levels subject to frequency and succession limits. It gives no new log columns."
         ],
         "issues": [
           {
             "id": "shipping-position",
             "reading": "naval",
-            "description": "The prose calls for location and destination tracking without corresponding column labels.",
+            "description": "Panel 101 has Lane and Arrives but no express location, destination or transit headings. A strategic lane identifies its ports without recording current position or progress.",
             "alternatives": [
-              "Lane and arrival data may suffice for some strategic routes.",
-              "Separate tracking may be needed, particularly for tactical shipping."
+              "Use a lane lookup for strategic destinations and supplement the row for transit status and location.",
+              "Maintain a separate transport record linked to the row for each applicable shipping mode."
             ],
-            "proposed": "Preserve the printed headings and leave the mapping open.",
+            "proposed": "Keep strategic lane, destination port, transit status and arrival distinct. For tactical transfers preserve current location, intended port and progress by ship hex or box for Axis coastal movement and by port and transfer stage for Commonwealth troops. No printed cell convention is established.",
             "impact": "A lane entry cannot safely stand for every ship’s location and destination.",
             "addenda": [
               "addendum-3-6",
@@ -13156,11 +13690,11 @@
           }
         ],
         "review": {
-          "reviewer": "s07-independent-record-keeping-scan-reviewer",
+          "reviewer": "s07-independent-record-keeping-recheck",
           "outcome": "changes_requested",
-          "notes": "The roles and marker secrecy agree with print. Distinguish the September p. 2 §56.25 arrival clarification from the original lane and port allocation rule. Keep naval position and destination unresolved pending a tactical shipping comparison. See docs/record-keeping-review.md.",
-          "at": "2026-12-19T16:02:53-05:00",
-          "digest": "a053829a396bf14649f5bfb9f26b1d1f5aabf3d506f5012bc23cea74939a4dfe"
+          "notes": "Partial towing, guard ratios and convoy timing agree with the amendments. A strategic lane identifies ports, but the form still lacks an explicit way to track location and transit across strategic and tactical shipping. Establish the mapping before treating the row as a complete transport record.",
+          "at": "2026-12-19T16:09:27-05:00",
+          "digest": "8d031c8ca77779f87778a86882f8ed8becd96c74f612c4e8b8c6a8696ace1fe3"
         }
       }
     },
@@ -13263,7 +13797,9 @@
             "costs": null,
             "effects": null,
             "visibility": null,
-            "exceptions": null,
+            "exceptions": [
+              "Operating capacity may be lower than six (§36.14). Off-map SGSU limits can be higher (§36.5)."
+            ],
             "confidence": "high"
           },
           {
@@ -13336,12 +13872,42 @@
           {
             "target": "rule-35-23",
             "relation": "context",
-            "reason": "Squadron capacities require comparison with the September correction."
+            "reason": "September p. 2 corrects initial British capacity from 15 ready and 5 reserve to 12 ready and 4 reserve. The later Commonwealth line remains 18 and 6."
           },
           {
             "target": "rule-36-14",
             "relation": "context",
-            "reason": "Operating capacity and SGSU berthing differ."
+            "reason": "Reduced operating capacity can leave some of six SGSUs unable to function. Zero capacity destroys the ordinary airfield."
+          },
+          {
+            "target": "rule-34-72",
+            "relation": "context",
+            "reason": "September p. 2 clarifies that the SGSU shows where grounded planes are. Aircraft types and numbers remain on the Squadron Composition Sheet."
+          },
+          {
+            "target": "rule-35-0",
+            "relation": "context",
+            "reason": "Each squadron has an SGSU and a Squadron Composition Sheet. The latter title differs from panel 112, which holds multiple squadron blocks."
+          },
+          {
+            "target": "rule-35-24",
+            "relation": "context",
+            "reason": "Fighter and fighter-bomber pilots belong to squadrons and receive particular planes when flying."
+          },
+          {
+            "target": "rule-36-5",
+            "relation": "context",
+            "reason": "Off-map facilities may exceed the usual SGSU limit up to the listed field limit and cannot be destroyed by bombing."
+          },
+          {
+            "target": "rule-39-12",
+            "relation": "context",
+            "reason": "Player-chosen mission shorthand goes beside the plane on the Squadron Composition Sheet for an Operations Stage or Strategic Air Phase. This does not prescribe Base of Origin grid entries."
+          },
+          {
+            "target": "rule-39-16",
+            "relation": "context",
+            "reason": "Several squadrons may contribute to a mission and one squadron may supply several missions, without splitting it between strategic and land support missions."
           }
         ],
         "addenda": [
@@ -13351,7 +13917,8 @@
         ],
         "discrepancies": [
           "data/logs/reviews/air.md, p. 181 panels 112 and 102. Three upper squadron blocks have 24 aircraft rows each and three lower blocks have 18 each. Pilot, Fuel, Ready, Ammo and Mission entries do not establish permanent pilot assignment or an aircraft limit. September print p. 2 §34.72 distinguishes SGSU location from planes themselves and §35.23 corrects British initial capacity to 12/4 from 15/5.",
-          "AIR MISSION CONTROL SHEET differs from Air Mission Log Sheet. The Target Hex strip is unruled, despite 25 catalog subdivisions. Mission Type and a 25 by 25 Base of Origin grid do not specify a squadron key or cell contents."
+          "AIR MISSION CONTROL SHEET differs from Air Mission Log Sheet. The Target Hex strip is unruled, despite 25 catalog subdivisions. Mission Type and a 25 by 25 Base of Origin grid do not specify a squadron key or cell contents.",
+          "The cover on p. 180 lists Squadron Ground Support Unit Sheet and Air Mission Log Sheet. Panel 112 has per-plane Mission lines consistent with §39.12, but the Composition Sheet title and one-sheet-per-squadron wording leave exact form correspondence open."
         ],
         "issues": [
           {
@@ -13362,7 +13929,7 @@
               "The grid could encode contributing squadrons in its cells.",
               "Squadron details could be coordinated through another record."
             ],
-            "proposed": "Keep both terms and leave cell conventions unresolved.",
+            "proposed": "Retain a separate link from each mission and target hex in its assigned Operations Stage/Game-Turn to each contributing squadron and its plane entries. Preserve Base of Origin independently until a grid convention is documented.",
             "impact": "Base and squadron identity cannot be assumed interchangeable.",
             "addenda": [
               "addendum-3-6",
@@ -13373,11 +13940,11 @@
           }
         ],
         "review": {
-          "reviewer": "s07-independent-record-keeping-scan-reviewer",
+          "reviewer": "s07-independent-record-keeping-recheck",
           "outcome": "changes_requested",
-          "notes": "Assignment timing and air intelligence conditions agree with print. Preserve the distinction between six berths and operating capacity. Resolve the missing squadron key in the Base of Origin grid before equating those identifiers. See docs/record-keeping-review.md.",
-          "at": "2026-12-19T16:02:53-05:00",
-          "digest": "eceacd9028f7e46e987fa39fcc540a08304b1c1931bcc4b7700151c0651de76b"
+          "notes": "Berths, operating limits and corrected initial British capacity are distinct. Per-plane shorthand does not identify every contributing squadron in the Base of Origin grid. Establish the mission-to-squadron convention before acceptance.",
+          "at": "2026-12-19T16:09:27-05:00",
+          "digest": "b4e640c9b6a76bb3b47bc0a0b43239230251ab30cc5804cab867881a0b6ccab7"
         }
       }
     },
@@ -13525,7 +14092,7 @@
             "legal_choices": null,
             "costs": null,
             "effects": null,
-            "visibility": null,
+            "visibility": "§54.12 reveals an empty dummy only on enemy entry, bombing or strafing of its hex and removes it upon revelation.",
             "exceptions": null,
             "confidence": "high"
           },
@@ -13646,22 +14213,37 @@
           {
             "target": "rule-53-12",
             "relation": "context",
-            "reason": "Second-line truck records and movement timing."
+            "reason": "Counter-represented second-line trucks use Truck and Major End Items sheets and move in the Truck Convoy Movement Segment."
           },
           {
             "target": "rule-54-12",
             "relation": "context",
-            "reason": "Dummy dump disclosure depends on enemy entry or bombing or strafing."
+            "reason": "Dummy dumps hold no supplies. Reveal only on enemy entry into the hex or enemy bombing or strafing of it, then remove the dummy counter."
           },
           {
             "target": "rule-49-0",
             "relation": "context",
-            "reason": "Fuel tracking also involves TOE records."
+            "reason": "Available fuel must be tracked. Dump and unit TOE sheets may record it. Fuel in truck convoys goes on the Truck Convoy Sheet. Changes should be recorded immediately, including losses and arrivals."
           },
           {
             "target": "rule-50-0",
             "relation": "context",
             "reason": "Ammunition tracking uses TOE Strength Points."
+          },
+          {
+            "target": "rule-53-11",
+            "relation": "context",
+            "reason": "Attached first-line trucks and their loads belong on the parent TOE without counters. Detachment in Organization changes them to counter representation and ends first-line status."
+          },
+          {
+            "target": "rule-53-13",
+            "relation": "context",
+            "reason": "Third-line trucks follow second-line rules under another name. Their usual port-to-dump role permits direct transport to combat units."
+          },
+          {
+            "target": "rule-51-12",
+            "relation": "context",
+            "reason": "Prisoner Stores are a separate per-Operations-Stage charge with priority over other allocations."
           }
         ],
         "addenda": [
@@ -13672,7 +14254,8 @@
         "discrepancies": [
           "data/logs/reviews/vehicles.md, p. 180 panel 010. Truck and Major End Items Control Sheet uses singular Truck. Eleven rows each have three cargo lines. “Trucks with” headings do not directly express supply quantities. The printed capacity key is separate and “na” is not zero. Returned items lack individual dedicated columns.",
           "data/logs/reviews/supplies.md, pp. 180–181 panels 011 and 113. Supply Dump Control Sheet uses singular Dump as in §4.54. Twelve rows include a dump number despite its lack of effect. Seven requisition rows include “Empty” Trucks and Replacement Points. Requests establish neither dispatch nor receipt. Duplicated quantities have no precedence rule here.",
-          "Forces Supply Summary separates needs from seven rows of availability by dump or trucks. Its per-Opstage heading includes explicitly weekly Stores. September print p. 4 §59.45 concerns initial truck loading beyond listed supply, without changing the form descriptions."
+          "Forces Supply Summary separates needs from seven rows of availability by dump or trucks. Its per-Opstage heading includes explicitly weekly Stores. September print p. 4 §59.45 concerns initial truck loading beyond listed supply, without changing the form descriptions.",
+          "The p. 180 contents list “Forces Supply Summary Sheet” and panel 011 is headed “FORCES SUPPLY SUMMARY”. Neither names General Supply Net. Needed per Opstage excepts weekly Stores. Currently Available by dump or trucks supplies no explicit inbound quantity or forecast horizon. The Truck Convoy Sheet of §49.0 may correspond to panel 010, but no precedence among TOE, dump and convoy records follows from §§49.0 and 53.11–53.13 or September p. 4 §59.45."
         ],
         "issues": [
           {
@@ -13683,7 +14266,7 @@
               "The summary may be the intended aid under a different title.",
               "The described net record may require a distinct or supplemental aid."
             ],
-            "proposed": "Keep both titles and avoid assigning a printed field to incoming supply without further evidence.",
+            "proposed": "Retain separate records for the described net forecast and the printed summary. Keep incoming quantities distinct from current availability and expected use pending evidence of a field or title equivalence.",
             "impact": "Equating the titles could merge available, incoming and expected quantities.",
             "addenda": [
               "addendum-3-6",
@@ -13694,11 +14277,11 @@
           }
         ],
         "review": {
-          "reviewer": "s07-independent-record-keeping-scan-reviewer",
+          "reviewer": "s07-independent-record-keeping-recheck",
           "outcome": "changes_requested",
-          "notes": "Form distribution, usual users and suggested separation of dumps agree with print. Resolve the unmatched General Supply Net title and incoming quantity before treating Forces Supply Summary as an equivalent record. See docs/record-keeping-review.md.",
-          "at": "2026-12-19T16:02:53-05:00",
-          "digest": "50996e938346e1ae22451b937f756d8e1f6e96b2754c2692de51eaeea31aa836"
+          "notes": "Weekly Stores, dump revelation and truck record roles agree with print. The summary has needs and current availability. Establish whether it represents General Supply Net and where incoming amounts are recorded. No cited rule gives one copy precedence.",
+          "at": "2026-12-19T16:09:27-05:00",
+          "digest": "1639fd41511d06c6f2083cdbaba9a7f10c98fea2cdef9e416576e3ec8c8cebbd"
         }
       }
     },
@@ -13707,7 +14290,7 @@
       "number": "4.6",
       "title": "Inventory of Game Parts",
       "kind": "rule",
-      "status": "disputed",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 11,
@@ -13757,7 +14340,7 @@
               397,
               143,
               576,
-              305
+              327
             ],
             "verbatim": "THE LAND GAME\nIn the Land Game, the Players deal with the fine distinctions of terrain and local and variable weather encountered by the actual combatants. The interlocking and detailed movement and combat systems permit the Players to recreate real time and space “continuous” movement and combat. The organization and equipment rules create voluminous options, allowing the Players to deploy and maneuver company level and larger forces with equal ease while at the same time differentiating between raw, poorly motivated, or badly armed units and veteran, well motivated, well equipped forces as well as changes in the same unit from one state to the other.",
             "confidence": "high"
@@ -13893,7 +14476,7 @@
             ],
             "modality": "commentary",
             "normalized": "The separate Land Game introduction describes terrain and local weather, continuous movement and combat, company-level and larger forces, differences in experience, motivation and equipment and changes in unit condition.",
-            "scope": "Physical game inventory and replacement instructions",
+            "scope": "Unnumbered introduction to The Land Game following §4.6",
             "actor": [
               "Land Game Players"
             ],
@@ -13921,11 +14504,11 @@
         ],
         "issues": [],
         "review": {
-          "reviewer": "s07-independent-record-keeping-scan-reviewer",
-          "outcome": "changes_requested",
-          "notes": "Inventory quantities and historical replacement conditions agree with print. Extend introduction on p. 11 through the final two lines and give the land clause a scope separate from parts and replacement. See docs/record-keeping-review.md.",
-          "at": "2026-12-19T16:02:53-05:00",
-          "digest": "9dd3336b3fb0e51f8e09ce350fb44fdf2826eccda09c7f2cfa5ae23e43cc8962"
+          "reviewer": "s07-independent-record-keeping-recheck",
+          "outcome": "accepted",
+          "notes": "The revised p. 11 crop includes “one state to the other.” The unnumbered Land Game introduction is scoped separately from inventory and replacement instructions. September §4.3 concerns loose charts.",
+          "at": "2026-12-19T16:09:27-05:00",
+          "digest": "b06101d9f818d546a12a5c85b2edbd6af500d6a306add1704cc58eab08be13eb"
         }
       }
     },
@@ -16058,7 +16641,7 @@
       "number": "6.0",
       "title": "THE CAPABILITY POINT SYSTEM",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 12,
@@ -16209,7 +16792,13 @@
           "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, §8.17 [217,331,391,351] pt, replaces “%50” with “%150”. The supplied p. 14 reads 50% but gives 8 → 12 and 10 → 15. The corrected voluntary limit is 3/2 of base CPA in the unit’s own portion. Reaction and Retreat Before Assault in the other portion still count under §6.14."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The two columns join at “might / not ordinarily”. Conditional excess is consistent with the September §8.17 correction to 150% for voluntary expenditure in the unit’s own portion and with the narrower convoy and reserve limits.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "b3011da0c8582c8338a99bb34468211c6e55f83c714b1210c094f3fc456c59ab"
+        }
       }
     },
     {
@@ -16217,7 +16806,7 @@
       "number": "6.1",
       "title": "How the CPA System Works",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 12,
@@ -16273,7 +16862,13 @@
           "The transcript uses title case for the all-capital heading."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The heading alone precedes §6.11. The grouping adds no expenditure rule.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "cf39b61b09e387f4797f7cf0a274430599757fd9d2d27cc647bcd8fd51c96b7b"
+        }
       }
     },
     {
@@ -16392,7 +16987,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Retain gun-scope. The general non-movement 10 and §3.4 combat-only 10 differ. The p. 45 mobility categories alone do not settle noncombat work.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "43fd3531a781f627672975d6013ac0fc9747312cf7332fb723b6bf0be27f1d2c"
+        }
       }
     },
     {
@@ -16400,7 +17001,7 @@
       "number": "6.12",
       "title": "How the CPA System Works",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 12,
@@ -16464,7 +17065,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The express exceptions and §6.3 pointer survive the variation in the table title.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "2b01323b28920a23141c89b11d54d37e7523220324b5b9f0ea34f5aa2f5ea82c"
+        }
       }
     },
     {
@@ -16472,7 +17079,7 @@
       "number": "6.13",
       "title": "How the CPA System Works",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 12,
@@ -16560,7 +17167,13 @@
           "The scan actually prints “Capability Poins”. The normalized clause uses CP."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Confirmed the printed “Poins” at high magnification and 25 CP without expenditure DP in one Stage. Combat DP remain separate.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "175c7d7a0552ddb43ce5f23f5b539908b2a8009d7a653d77fe915530893dc674"
+        }
       }
     },
     {
@@ -16568,7 +17181,7 @@
       "number": "6.14",
       "title": "How the CPA System Works",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 12,
@@ -16724,7 +17337,13 @@
           "Raw OCR corrupts “last” and reads “Ist” for “1st”. A small mark follows “non-motorized” where OCR supplies a comma. The reading copy omits it."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Both portions share the allowance. The example spends 6 of 8 CP before the Commonwealth portion, with no defense or Close Assault charge. The two sheet choices confer no disclosure right.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "bfec5742906c33ccd8d63753cbcb3bac745cb5f0dda0d6ca8f379cdc6194fd43"
+        }
       }
     },
     {
@@ -16841,7 +17460,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Retain membership. The untrucked 1st KRRC establishes 10 in the example. Reconcile assigned Parent Formation membership on p. 45 with attached units in §3.32 before generalizing.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "9c040a62fc549c967f5e0ce2952d74ba04e45ddbe3c4f50c7fa589e2a37b3d8a"
+        }
       }
     },
     {
@@ -16849,7 +17474,7 @@
       "number": "6.16",
       "title": "How the CPA System Works",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 12,
@@ -16957,7 +17582,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The boundary discards unspent CP and retains Cohesion. Assuming a truck rating does not transfer points.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "32dba8f145483fe4eeba6267f17119bbeb8cd767b7bf21ac70822269b008774f"
+        }
       }
     },
     {
@@ -16965,7 +17596,7 @@
       "number": "6.17",
       "title": "How the CPA System Works",
       "kind": "rule",
-      "status": "draft",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 12,
@@ -17131,7 +17762,13 @@
           "The sentence ending on p. 13 starts with “Anti-air units with listed CPAs of” on p. 12. The printed plus is part of 0+."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "The figure is 20 replacing 8. The p. 13 continuation confirms 0+ and one Medium or Heavy Truck Point per TOE Strength Point of Artillery. Qualify the carrier rating with September p. 2 §49.4 for fuel-less motorized infantry in defense and the dismount condition for Close Assault. Preserve §8.94 separately.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "9eb11380ca94ba5764e1dad6bbdc96ffff91bc982ed8ab27540ec47c9dd6e10a"
+        }
       }
     },
     {
@@ -17139,7 +17776,7 @@
       "number": "6.2",
       "title": "Cohesion",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -17225,7 +17862,13 @@
           "Print gives “0” where OCR suggests Q. The heading is in capitals."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The three level descriptions and combat-time Morale effect match p. 13. No fixed modifier follows from the sign alone.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "e4bba6526a08a650696b5c4592a3a2637f943570d7a2a875615a9a28180834ed"
+        }
       }
     },
     {
@@ -17415,7 +18058,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Retain the loss basis, unlettered §15.29 bullets and fractional excess issues. §15.87 uses committed TOE as denominator even when losses include uncommitted units. Keep the one-DP-per-CP rate separate from the three-DP award.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "9b4b22c3572ab2bd2a60328cd55976f1eda394493adcd0df814a535fc88aa2e5"
+        }
       }
     },
     {
@@ -17423,7 +18072,7 @@
       "number": "6.22",
       "title": "Cohesion",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -17556,7 +18205,13 @@
           "The scan gives “1st RNF” in each instance where OCR reads “Ist RNF”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Immediate accumulation and the RNF calculation agree. Spending 5 + 5 against 8 applies 2 DP before resolution and takes −2 to −4.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "c534b5cfbe6367859c16363c60446e8e42652ceef624a35e7e709ed6fa581802"
+        }
       }
     },
     {
@@ -17564,7 +18219,7 @@
       "number": "6.23",
       "title": "Cohesion",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -17670,7 +18325,13 @@
           "Print reads “a units Cohesion Level” without a possessive apostrophe."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Immediate RP, the general +10 ceiling and −3 plus 5 giving +2 agree. The zero-expenditure ceiling belongs to §6.24.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "b6802220a1b0945377c919dc7432bcf872f896a380ff604c9ed60307bd8327ab"
+        }
       }
     },
     {
@@ -17847,7 +18508,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Keep the broken §18.3 locator open. Both Training roles are excluded from the 5 RP recovery capped at zero. The separate 3 RP victory requires direct complete evacuation. September §8.73 excludes both awards for the railroad Stage.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "c81bb3161d477337a3681055209f43d81cf26414974e357d31d8d7942bb7de38"
+        }
       }
     },
     {
@@ -17855,7 +18522,7 @@
       "number": "6.25",
       "title": "Cohesion",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -17950,7 +18617,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The positive and negative examples are conditional. §17.21 confirms the instant of Assault and includes a Probe.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "9fbb1787fa6eaf8b1f84d64ca68d7f03300c8e9b905014d526e3eb832c4b7c1d"
+        }
       }
     },
     {
@@ -18178,7 +18851,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Retain crossing-action. The column join completes Surrenders. September §15.88 distinguishes assault at −17 from enemy combat movement into adjacency at −26. Neither resolves an attack crossing the limit before resolution.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "b4817a4a7ad17466f18c4533528248f76db70746a57bf2e35b13035b9db5581c"
+        }
       }
     },
     {
@@ -18340,7 +19019,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Retain rounding-tie. Stacking Points identify the largest units and the example rounds −2/3 to −1 without illustrating a half.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "b969e67f71f8b1c295701e6f30b661e320aea05badb126140a970daac645ad1b"
+        }
       }
     },
     {
@@ -18348,7 +19033,7 @@
       "number": "6.28",
       "title": "Cohesion",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -18446,7 +19131,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "The nested example determines the brigade containing three battalions first. Acceptance covers the order and reference to §6.27, leaving membership and half ties open.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "bf7d4567b571ea44d2503f9aafd1381fee1184e157a0293b28c55c1d0fb2b056"
+        }
       }
     },
     {
@@ -18454,7 +19145,7 @@
       "number": "6.29",
       "title": "Cohesion",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -18548,7 +19239,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Individual tracking survives both combined calculations. The expectation of common levels is commentary. At-press §3.61 protects opponent information.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "7be45a8dfcf3bb1d56b0cb7ddb9d7da40ecd0c8021e7b4519e6420abb0bd1cac"
+        }
       }
     },
     {
@@ -19939,7 +20636,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "capability-independent-scan-reviewer",
+          "outcome": "changes_requested",
+          "notes": "Retain the defense, refund timing and landing issues. Flag row 33’s 3/2 against §24.9 on p. 37, which charges 3 CP for either dump. Compare rows 37–38 with September p. 2 §42.47, which deems air-dropped units to have used 5 CP already. Distinguish the action charge from expenditure credited to the unit.",
+          "at": "2026-12-19T16:07:02-05:00",
+          "digest": "0e830c943e8c793d10c9aad946e74fcd44561a7f28077ca996cae304287c8759"
+        }
       }
     },
     {
@@ -33004,7 +33707,7 @@
       "number": "9.0",
       "title": "STACKING",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 16,
@@ -33093,7 +33796,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 16 defines stacking and terrain capacity for hexes. §8.87 on the same page exempts the Tripoli/Tunisia and In Transit boxes. §32.9 and §47.81 (printed 42.81) waive only route restrictions.",
+          "digest": "95ee8638896d76cefcd1ab9914fd07ae789b87ed11925588b7495e27d08a82d4"
+        }
       }
     },
     {
@@ -33101,7 +33810,7 @@
       "number": "9.1",
       "title": "The Stacking Point System",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 16,
@@ -33157,7 +33866,13 @@
           "The heading is in capitals in print and title case in the reading copy."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 16 column 3 confirms the heading and its scope. No operative rule is added.",
+          "digest": "84ec97579b0be320e69a2d54a8151321a3c647f2803e87718ecc8fc423e0c3bb"
+        }
       }
     },
     {
@@ -33165,7 +33880,7 @@
       "number": "9.11",
       "title": "The Stacking Point System",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 16,
@@ -33251,7 +33966,13 @@
           "Counter addenda on p. 46, section 7C, supply the missing “1” Stacking Point indicator for the 61st Heavy AA counter."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 16 gives the face value and the 1/8 Panzer Battalion example. P. 46 counter correction 7C supplies the missing 1 on the 61st Heavy AA counter.",
+          "digest": "8b9ceb2553823568ea7e523147d5711417f31afbadc139fab6230b4864774103"
+        }
       }
     },
     {
@@ -33259,7 +33980,7 @@
       "number": "9.12",
       "title": "The Stacking Point System",
       "kind": "rule",
-      "status": "draft",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 16,
@@ -33388,7 +34109,13 @@
           "PDF p. 46 counter addenda distinguish the missing closing parenthesis on the 5th Light Panzer Division (4D) from the intentional lack of parentheses on the 5th and 4/10 Army counters (2A)."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "changes_requested",
+          "notes": "The p. 16–17 continuation and three clauses agree. Correct the discrepancy note. P. 46 counter addenda 2A names 54 Ter (Derna) and 4/10 Army as intentionally unparenthesized. The 5th Light Panzer Division in 4D lacks a closing parenthesis.",
+          "digest": "50ac73f264220fb54124adedb4877f8bfe883718e0798fcad2f92fed45ddeae2"
+        }
       }
     },
     {
@@ -33396,7 +34123,7 @@
       "number": "9.13",
       "title": "The Stacking Point System",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -33478,7 +34205,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 distinguishes organizational capacity from manpower and gives 5 for a full division even when component values exceed 5. P. 97 row 1 agrees.",
+          "digest": "4e93fd5753817f8b947450cae18abc35f060df13f7f3a2591a5a9efa46ecd433"
+        }
       }
     },
     {
@@ -33651,7 +34384,7 @@
       "number": "9.15",
       "title": "The Stacking Point System",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -33710,7 +34443,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 gives informational markers and all air units no value. The clause preserves that distinction from counters bearing a printed zero.",
+          "digest": "34f40fc97802b8e1409a4fb11b6cc407f9fadbae61eec4d00aee517b3ab613a5"
+        }
       }
     },
     {
@@ -33999,7 +34738,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "changes_requested",
+          "notes": "Preserve the incomplete third paragraph and the September letter correction. Add the competing eligibility tests on p. 64. §46.11 uses the AA symbol as in §9.16, while §46.17 specifies only AA Points. Note 1 on p. 70 uses broader wording. The Major City, strip and airfield allowances agree.",
+          "digest": "7cab5eb7bd6ab669b050b3806a71e40c83beb337bf4c41b2429f5175c2137ee5"
+        }
       }
     },
     {
@@ -34007,7 +34752,7 @@
       "number": "9.2",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -34089,7 +34834,13 @@
           "The heading is in capitals in print and title case in the reading copy."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 column 1 confirms the heading. Its scope introduces the equivalents without imposing a size test of its own.",
+          "digest": "716cdf55ceedcfddd2a1a1eb4fa02095e242e7207864032dac50a6ac3c58f164"
+        }
       }
     },
     {
@@ -34226,7 +34977,7 @@
       "number": "9.22",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -34348,7 +35099,13 @@
           "The unusual spelling “organizatioinal” in the reading copy is visible in the scan."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 confirms the Italian regimental equivalence, contrasting British 7th examples and printed-value lookup against §9.4. The unusual spelling is visible.",
+          "digest": "249e7b49b5c44227954b8997f63480978c39b50cc767466b7f859f184ea394b3"
+        }
       }
     },
     {
@@ -34356,7 +35113,7 @@
       "number": "9.23",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -34432,7 +35189,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 identifies the infantry and tank battalion equivalent and advises checking the value when titles mislead.",
+          "digest": "2bc30144e0000c7b77e47e3383c2acb022dba97442f7e134dfff464310798bea"
+        }
       }
     },
     {
@@ -34566,7 +35329,7 @@
       "number": "9.25",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 17,
@@ -34713,7 +35476,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "changes_requested",
+          "notes": "Record the timing conflict with §9.32 as an issue. Does “may ever be stacked” bar a sixth qualifying zero-point unit passing through, or only when movement ceases? The combined five, parent exceptions, Major City exception and empty HQ agree with p. 17.",
+          "digest": "97961517bb56781c1f54054d3a118d29ac5edf0cba6e22f356527ffa079fcb19"
+        }
       }
     },
     {
@@ -34721,7 +35490,7 @@
       "number": "9.26",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -34917,7 +35686,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 supports ≤ 1/2 for divisions, < 2/3 for brigades, < 1/2 for ordinary battalions and < 1/4 for artillery. The two-battalion exception requires both attached and at least one non-shell. Independent battalions do not enter the division example.",
+          "digest": "62e7abe08805065d8b8f019b544d10b9d3876180446371a15417f7c4090ada23"
+        }
       }
     },
     {
@@ -34925,7 +35700,7 @@
       "number": "9.27",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -35011,7 +35786,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 excludes shells from qualifying subordinates. Only one of three brigades qualifies in the example. The §9.26 two-battalion exception is preserved.",
+          "digest": "7d7ff1ed299761d77c191d5bae1cdd17dcca7242353daa6c92e227475f631d9b"
+        }
       }
     },
     {
@@ -35019,7 +35800,7 @@
       "number": "9.28",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -35154,7 +35935,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 applies the one-level reduction to Close Assault differentiation and all size tests. All three transitions agree. The separate p. 97 division shell entry gives 3 points.",
+          "digest": "200dc40f1a1f8d37ad017d33315490b9af50a3713fd77aaeaadb31a1173ab616"
+        }
       }
     },
     {
@@ -35162,7 +35949,7 @@
       "number": "9.29",
       "title": "Unit Equivalents",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -35277,7 +36064,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 excludes first-line attached trucks from size and route space. Unattached convoys count only for road space. The p. 97 dagger limits the rate to route cost eligibility. §32.9 and §47.81 waive route limits under abstract logistics. §3.62 protects numbers and types.",
+          "digest": "b436f53a599d3d61ec54c92338ed420f39a308001fccc390b2a3f426fd79df20"
+        }
       }
     },
     {
@@ -35285,7 +36078,7 @@
       "number": "9.3",
       "title": "The Effects of Stacking",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -35408,7 +36201,13 @@
           "The heading is in capitals in print and title case in the reading copy."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 confirms both endpoints, motorized route passage and involuntary retreat. P. 45 §32.9 and p. 65 printed §42.81 (indexed §47.81) waive route limits alone in the abstract rules.",
+          "digest": "03c2553730952b4b30bff6ff585f9c2b2b2fa30000424be6ebab56ddc8d404ce"
+        }
       }
     },
     {
@@ -35512,7 +36311,7 @@
       "number": "9.32",
       "title": "The Effects of Stacking",
       "kind": "rule",
-      "status": "draft",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 17,
@@ -35612,7 +36411,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "changes_requested",
+          "notes": "Preserve the two express exceptions, but cross-link the unresolved §9.25 “may ever be stacked” limit on zero-point companies and batteries. The all-stopped test also remains in tension with §9.31. Do not settle transient occupancy by implication.",
+          "digest": "b9b3cdd73d0b858ec83a4f966595f64a7157a3cb810a38f34044a18597c83137"
+        }
       }
     },
     {
@@ -35620,7 +36425,7 @@
       "number": "9.33",
       "title": "The Effects of Stacking",
       "kind": "rule",
-      "status": "draft",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 17,
@@ -35904,7 +36709,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "changes_requested",
+          "notes": "Pp. 17 and 70 support the five-point instantaneous route test, separate convoys, bypass qualification and optional marker. Add the p. 36 conflict. §24.12 excludes construction units from route limits while §24.15 subjects them to all stacking rules. Include the parallel abstract waiver on p. 65, printed §42.81 (indexed §47.81).",
+          "digest": "f22314fddc1f3b48fdb5358b8733124ca726c4060899c964729294d0d97defe3"
+        }
       }
     },
     {
@@ -35912,7 +36723,7 @@
       "number": "9.34",
       "title": "The Effects of Stacking",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -36012,7 +36823,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 bars splitting and recombining to evade §9.33 and identifies blocking Friendly units on either side of a track crossing. The restriction depends on the route limit, waived under §§32.9 and 47.81.",
+          "digest": "a12edad5d898f078971f4390142fa20d9b34988aba69e11e18b55f482f5dfc05"
+        }
       }
     },
     {
@@ -36020,7 +36837,7 @@
       "number": "9.35",
       "title": "The Effects of Stacking",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -36171,7 +36988,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-stacking-independent-scan-reader",
+          "at": "2026-12-19T16:07:52-05:00",
+          "outcome": "accepted",
+          "notes": "P. 17 confirms intermediate-hex checks, separate retreat paths and Stand for a blocked mandatory portion. P. 24 §15.82 permits ignoring the result or remainder in a major city and imposes 10% additional loss per unfulfilled mandatory hex.",
+          "digest": "e9a9791dc98c8053abcfa531983d8969111522be25687dc2788dce20fda053fe"
+        }
       }
     },
     {
@@ -36693,7 +37516,7 @@
       "number": "10.0",
       "title": "ZONES OF CONTROL",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -36813,7 +37636,13 @@
           "The unlabelled diagram above the heading on p. 17, column 3 (515, 405, 577, 468 pt), shows six outward arrows around a central counter. It supplies no additional wording."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The six adjoining hexes match the unnumbered diagram. Eligibility and terrain limit projection. The stop is subject to §§10.26 and 27.34.",
+          "digest": "ca0748fa654c23c873d6f6616b7254d30a7e573e9158a8ff0651ff1b8db59dcd"
+        }
       }
     },
     {
@@ -36821,7 +37650,7 @@
       "number": "10.1",
       "title": "Which Units Exert a Zone of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -36877,7 +37706,13 @@
           "The reading copy changes the capitalization of the printed heading."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The two-line heading introduces eligibility. No independent threshold appears here.",
+          "digest": "79e609da8365b87b3d97ebe0331a8833a408986fb77536204865c8b2384f64c0"
+        }
       }
     },
     {
@@ -37052,7 +37887,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Preserve both strict >1 tests and the separate convoy and bare HQ exclusions. Resolve whether non-projectors contribute to either mixed-stack total before accepting.",
+          "digest": "6fe05b64a294ab7ef85ba75318c6480b795001f9353384937fd79d69f3a1aff6"
+        }
       }
     },
     {
@@ -37060,7 +37901,7 @@
       "number": "10.12",
       "title": "Which Units Exert a Zone of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -37126,7 +37967,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "All three listed classes are excluded, including Squadron Ground Support units.",
+          "digest": "30a820a1d538847abc6cb9455785f097fd3b36a347cc3b72ea7afbc13974d0b2"
+        }
       }
     },
     {
@@ -37134,7 +37981,7 @@
       "number": "10.13",
       "title": "Which Units Exert a Zone of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -37200,7 +38047,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The three marker examples are illustrative. The prohibition covers informational markers generally.",
+          "digest": "dcc1a0aabaa24169eeb5638719b9fd82d25aae3cba35bbf478c0dec948cf375c"
+        }
       }
     },
     {
@@ -37208,7 +38061,7 @@
       "number": "10.14",
       "title": "Which Units Exert a Zone of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -37284,7 +38137,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The exclusion includes −26 itself. September §15.88 distinguishes the separate surrender triggers and leaves this threshold intact.",
+          "digest": "b3441a7f8460102be2909179b3dfec4c334d28465ecd15f871da1ffc5d4382a3"
+        }
       }
     },
     {
@@ -37292,7 +38151,7 @@
       "number": "10.15",
       "title": "Which Units Exert a Zone of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 17,
@@ -37411,7 +38270,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The page break joins Raw Defensive Close to Assault Points. The bar is below ten regardless of size. The anti-tank assumption is local to this calculation.",
+          "digest": "97ebd132bc03dd4b8156ff07d859a59c99e4317226f8a8b2b4fb6409652e79b5"
+        }
       }
     },
     {
@@ -37419,7 +38284,7 @@
       "number": "10.16",
       "title": "Which Units Exert a Zone of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -37499,7 +38364,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "Both segment-start presence and entry trigger the possible-projector test. A yes or no answer is owed per unit. At-press §§3.61–3.62 do not require revealing strengths.",
+          "digest": "f606ca87be0ca40592d4ea6af8dc8103a2137cc3e8e9b09a6853a83f2670b24f"
+        }
       }
     },
     {
@@ -37507,7 +38378,7 @@
       "number": "10.2",
       "title": "Effects of Zones of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -37563,7 +38434,13 @@
           "The reading copy changes the capitalization of the printed heading."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "Heading only. Both lines are within the cited left-column region.",
+          "digest": "41d76801b095f10bd52dd9f467bc9b41f6bf1672ec3e3ee78fa37e545cacba5b"
+        }
       }
     },
     {
@@ -37743,7 +38620,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "The four absolute hexside exclusions and the conditional Salt Marsh example match. Reconcile §8.13 occupancy with §10.27 before deciding what inability to enter includes.",
+          "digest": "f291753c99c4339cdffbcaff16a1d078872730be5152867a2f651a207167cf46"
+        }
       }
     },
     {
@@ -37751,7 +38634,7 @@
       "number": "10.22",
       "title": "Effects of Zones of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -37839,7 +38722,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "Zero applies to the control surcharge only. Normal terrain expenditure and §10.3 obligations survive.",
+          "digest": "099fe27a83b3ba15f49ead711add431fc88e99aaeb7ca65e8c7768364433ac42"
+        }
       }
     },
     {
@@ -38113,7 +39002,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Keep the printed rail pointer. Compare §8.24 Phase start against §§8.62–8.66 Segment start and §15.81 post-assault Contact. Carry §27.34 through the wait clause too. Distinguish §§13.21–13.27 voluntary withdrawal from forced retreat, §10.26 and the Rommel exception.",
+          "digest": "66314148af45d6503360ef055b7af45d5f5c39624d4a40a3041ea7484476b5cd"
+        }
       }
     },
     {
@@ -38121,7 +39016,7 @@
       "number": "10.24",
       "title": "Effects of Zones of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -38244,7 +39139,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The three causes, adjacency, terrain, ensuing Movement Segment and CP expenditure all match. This exception supplies no immediate advance or blanket waiver of Break Off.",
+          "digest": "ddd0c846d942feb4613a8234eb17b883e4fcfe1cba8a57c574c672a63738551a"
+        }
       }
     },
     {
@@ -38252,7 +39153,7 @@
       "number": "10.25",
       "title": "Effects of Zones of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -38333,7 +39234,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The permission concerns this particular Enemy projector. Other control and ordinary movement restrictions still apply.",
+          "digest": "efef536f725b18be6f0e60fa854175a7de817fa2fcfa9a91bd9ab6d08660e51c"
+        }
       }
     },
     {
@@ -38500,7 +39407,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Resolve whose presence counts and when. Keep movement negation separate from combat control and Engaged status. Check the special Reaction, rail and §10.36 bans independently.",
+          "digest": "c8f9a3ee9323c5cb30fadf2115923654085507894729e1b55738ad8094d498bf"
+        }
       }
     },
     {
@@ -38508,7 +39421,7 @@
       "number": "10.27",
       "title": "Effects of Zones of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -38608,7 +39521,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "Reciprocal projection and shared control of a third hex are distinct. Neither cancels the opposing projection.",
+          "digest": "5f60f9e18d080a142252b582a26845442516992e0865f559dcc69d65675fa4b9"
+        }
       }
     },
     {
@@ -38616,7 +39535,7 @@
       "number": "10.28",
       "title": "Effects of Zones of Control",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -38692,7 +39611,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "Overlap adds no receiving-hex effect. Separate attacking obligations can still arise for multiple source hexes.",
+          "digest": "36614c821b5a7ea5b4bc458beeac8940c5f76203e9f99301b1caaef7a83b0cbf"
+        }
       }
     },
     {
@@ -38857,7 +39782,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Preserve prior combat occupancy for convoys and the voluntary-entry qualifier for non-combat units. Reconcile alone and Enemy phase timing with immediate HQ capture. September §§3.36 and 23.11 distinguish valued HQs and Friendly-occupied Engineer destinations.",
+          "digest": "35f997fe1454a98c3c6efd8ffc052b3801c05a1d85bafec2205f2e8eb22e84eb"
+        }
       }
     },
     {
@@ -38865,7 +39796,7 @@
       "number": "10.3",
       "title": "ZOC Combat Requirements (Holding Off)",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -38948,7 +39879,13 @@
           "No direct §10 amendment on supplied pp. 45–46. September 1979 printed addenda, p. 1 middle column, item sep1979-028 (retyping locator differs), reads “[10.3] (clarification) This Case does not apply to the non-Phasing player.” This limits §§10.31–10.36 to the Phasing side. The supplied heading alone does not specify a side."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "Heading and September p. 1 middle scope confirmed. The normalized zOC capitalization is cosmetic. The exclusion of the non-Phasing player from the obligation leaves §11.21 target costs intact.",
+          "digest": "dad03245f15e66777507ea4af24d0dc7a10da7bd7edb8fe4d22eebc38acd9d42"
+        }
       }
     },
     {
@@ -38956,7 +39893,7 @@
       "number": "10.31",
       "title": "ZOC Combat Requirements (Holding Off)",
       "kind": "rule",
-      "status": "draft",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 18,
@@ -39124,7 +40061,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Both columns support the per-hex duty and basic −4 inclusive Probe test. Record when to reassess a required attack after pins or withdrawal and what follows if the eventual Probe fails the test. Compare §§11.0, 15.26–15.27, 15.94 and 10.36.",
+          "digest": "037b328c3d0ba3b24d06497cfa84d33da226d6ccb26aa5cbec879a829e15b7e9"
+        }
       }
     },
     {
@@ -39262,7 +40205,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Preserve 12.42 as printed. §12.44 and its September clarification pin only the specific target. Address when to retest the exemption after simultaneous Barrage results, before Assault allocation.",
+          "digest": "19afecad500ccdc40d7ad58d96d5fa90a6415c710922d93639b334bdb8d339b1"
+        }
       }
     },
     {
@@ -39270,7 +40219,7 @@
       "number": "10.33",
       "title": "ZOC Combat Requirements (Holding Off)",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -39410,7 +40359,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The split example allows different methods for different Enemy hexes. Barrage Step timing covers the Holding Off choice. Close Assault resolves later. Normal §12 procedure and §11 costs remain applicable.",
+          "digest": "3ff85802ede6ddce2c5e2f4656d6421d87d53ef1b2568dd397b131ee7ec2bd4e"
+        }
       }
     },
     {
@@ -39615,7 +40570,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "Confirmed ÷ 10, Gun and sub-one exclusions, and the eleven-point example. Reconcile September §11.32 with §§11.3, 11.34–11.35. Distinguish a hex minimum from specific-target allocation under §§12.22–12.23 and September §12.44.",
+          "digest": "db89d9da1dffa4dba047dc551f8337b98896d5ac7dd0ad3fbf678b3a351c661c"
+        }
       }
     },
     {
@@ -39623,7 +40584,7 @@
       "number": "10.35",
       "title": "ZOC Combat Requirements (Holding Off)",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 18,
@@ -39759,7 +40720,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "accepted",
+          "notes": "The fallback names the Phasing Player and preserves §10.32. No point floor does not remove the Probe differential test or turn zero allocation into an Assault.",
+          "digest": "addae325c6b115ae9bcd4ab53f519451b08e3809146565548ad89361d27c69d1"
+        }
       }
     },
     {
@@ -39996,7 +40963,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "s09-control-independent-reader",
+          "at": "2026-12-19T16:07:29-05:00",
+          "outcome": "changes_requested",
+          "notes": "The scan says playing. Keep payment provisional. Reconcile the three-hex move, final separation and additional three DP with §15.34 relief and distance, §10.26 protection and §15.29 non-allocation. Specify when inability is tested, including after pins, before imposing retreat or surrender.",
+          "digest": "223bedf6d9880d7271e063bc081b35b22a1758fa4de7ba4f578a8ad851f622c4"
+        }
       }
     },
     {
@@ -41163,7 +42136,7 @@
       "number": "13.0",
       "title": "RETREAT BEFORE ASSAULT",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 21,
@@ -41175,14 +42148,158 @@
         "markdown": "data/rules/land.md#rule-13-0",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              230,
+              209,
+              336
+            ],
+            "verbatim": "[13.0] RETREAT BEFORE ASSAULT GENERAL RULE: Retreat Before Assault takes place after all Barrages have been completed. Any non-Phasing units that are not Pinned may Retreat Before Assault in the step designated for such movement. Retreat Before Assault is movement and consumes CP’s; it should not be confused with Reaction (8.5).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "window",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "An unpinned non-Phasing unit may retreat in the designated step after all Barrages.",
+            "scope": "Retreat Before Assault after Barrage",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "After all Barrages, before Anti-Armor and Close Assault",
+            "preconditions": [
+              "All Barrages are complete.",
+              "The unit is not Pinned."
+            ],
+            "legal_choices": [
+              "Retreat if eligible.",
+              "Stay in place."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "§13.1 bars Cohesion −26 or worse."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "movement",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Retreat Before Assault is movement distinct from Reaction.",
+            "scope": "Retreat Before Assault after Barrage",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "expense",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Expend CPs for Retreat Before Assault.",
+            "scope": "Retreat Before Assault after Barrage",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-5",
+            "relation": "explicit",
+            "reason": "Reaction is a separate response during movement."
+          },
+          {
+            "target": "rule-8-53",
+            "relation": "incoming",
+            "reason": "The motorized infantry facing CPA 45 Recce in the example cannot React but can still Retreat Before Assault. The Reaction speed test and its figurative “pin” do not establish a Barrage Pin."
+          },
+          {
+            "target": "rule-11-0",
+            "relation": "incoming",
+            "reason": "Resolve Barrage casualties and Pins after all Barrages, then allow retreat before assigning Anti-Armor and Close Assault. The general rule also calls this Retreat Before Combat."
+          },
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "Player B may move eligible units in the Retreat Before Assault Step."
+          },
+          {
+            "target": "rule-33-0",
+            "relation": "incoming",
+            "reason": "Player B may move eligible units in the Retreat Before Assault Step."
+          },
+          {
+            "target": "rule-48-0",
+            "relation": "context",
+            "reason": "Player B may move eligible units in the Retreat Before Assault Step."
+          },
+          {
+            "target": "rule-6-14",
+            "relation": "context",
+            "reason": "Retreat CPs count against the same Operations Stage CPA across both players’ portions. In the no-Barrage example the 1st RNF retreats three hexes for six CPs. Neither side spends Close Assault CPs and the battalion has two CPs left before exceeding CPA."
+          },
+          {
+            "target": "rule-6-24",
+            "relation": "context",
+            "reason": "Vacating by this movement does not qualify the opponent for the three RP award for a victorious Close Assault."
+          },
+          {
+            "target": "rule-12-45",
+            "relation": "context",
+            "reason": "Take numerical Barrage casualties after all Barrages are complete."
+          },
+          {
+            "target": "rule-8-55",
+            "relation": "context",
+            "reason": "Reaction forbids entry into Enemy control outright. Compare the stop on entry in §13.26."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-13-1",
       "number": "13.1",
       "title": "Which Units May Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 21,
@@ -41194,14 +42311,139 @@
         "markdown": "data/rules/land.md#rule-13-1",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              340,
+              209,
+              398
+            ],
+            "verbatim": "[13.1] WHICH UNITS MAY RETREAT BEFORE ASSAULT Any non-Phasing Unit that is not Pinned may Retreat Before Assault. Units with a Cohesion Level of — 26 or worse may not Retreat Before Assault.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "eligibility",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "Any unpinned non-Phasing unit may elect to retreat.",
+            "scope": "Eligibility for voluntary Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "The unit is not Pinned."
+            ],
+            "legal_choices": [
+              "Retreat subject to the movement restrictions.",
+              "Decline."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Cohesion −26 or worse precludes retreat."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "cohesion",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "A unit at Cohesion −26 or worse may not Retreat Before Assault.",
+            "scope": "Eligibility for voluntary Retreat Before Assault",
+            "actor": [
+              "Unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "Cohesion Level ≤ −26."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-12-44",
+            "relation": "context",
+            "reason": "A Barrage P bars movement for the remainder of the Combat Segment. Gun-class units and Artillery HQ units do not receive Barrage Pins. September print p. 1 col. 2, sep1979-030, limits the Pin to the targeted battalion-equivalent, not its division or hex."
+          },
+          {
+            "target": "addendum-12-0",
+            "relation": "addendum",
+            "reason": "At-press clarification extends §12 artillery references to units composed of TOE Strength Points with a Barrage Rating."
+          },
+          {
+            "target": "rule-41-92",
+            "relation": "context",
+            "reason": "A Player B air Pin bars voluntary movement during A’s OpStage. September print p. 1 col. 1, §3.0, directs air Pin questions to §41.9."
+          },
+          {
+            "target": "rule-8-17",
+            "relation": "context",
+            "reason": "The movement bar includes exactly −26."
+          },
+          {
+            "target": "rule-6-26",
+            "relation": "context",
+            "reason": "Separate surrender trigger on Enemy combat adjacency at −26 or worse. September print p. 1 col. 3, §15.88, distinguishes a −17 assault surrender example."
+          },
+          {
+            "target": "rule-21-63",
+            "relation": "context",
+            "reason": "Broken Down Vehicle and Destroyed Tank markers move only in Repair and cannot Retreat Before Combat."
+          },
+          {
+            "target": "addendum-21-63",
+            "relation": "addendum",
+            "reason": "Partial towing clarification concerns markers in Repair."
+          },
+          {
+            "target": "rule-28-22",
+            "relation": "context",
+            "reason": "Prisoners do not follow their guards on a retreat before combat."
+          },
+          {
+            "target": "rule-31-0",
+            "relation": "context",
+            "reason": "Rommel’s special approach permission excludes an LRDG."
+          }
+        ],
+        "addenda": [
+          "addendum-12-0",
+          "addendum-21-63"
+        ],
+        "discrepancies": [
+          "The reading copy normalizes the spaced dash before 26 to a minus sign and uses title case for the uppercase heading."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-13-2",
       "number": "13.2",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 21,
@@ -41213,14 +42455,59 @@
         "markdown": "data/rules/land.md#rule-13-2",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              402,
+              209,
+              421
+            ],
+            "verbatim": "[13.2] HOW TO RETREAT BEFORE ASSAULT",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "heading",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Heading for the Retreat Before Assault procedure in §§13.21–13.28.",
+            "scope": "§13.2 heading",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [],
+        "addenda": [],
+        "discrepancies": [
+          "The reading copy uses title case for the uppercase heading."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-13-21",
       "number": "13.21",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 21,
@@ -41232,14 +42519,144 @@
         "markdown": "data/rules/land.md#rule-13-21",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              423,
+              209,
+              477
+            ],
+            "verbatim": "[13.21] Retreat Before Assault is Voluntary Movement and is handled exactly as other types of Movement. It expends CP’s (and Fuel, for vehicles), and vehicles are subject to Breakdown. In addition, there are certain other restrictions, as listed below.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "voluntary",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Treat this as Voluntary Movement under the ordinary movement rules, with the additional restrictions below.",
+            "scope": "Ordinary movement rules during Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Apply §§13.22–13.28."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "movement-cost",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Expend CPs for movement.",
+            "scope": "Ordinary movement rules during Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "vehicles",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Vehicles also consume Fuel and are subject to Breakdown.",
+            "scope": "Ordinary movement rules during Retreat Before Assault",
+            "actor": [
+              "Non-Phasing vehicle"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Check for Breakdown under the vehicle rules."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-0",
+            "relation": "context",
+            "reason": "General movement permits any direction or combination subject to CPA, terrain, control and vehicle restrictions. §13 states no compulsory bearing toward supply or away from an attacker."
+          },
+          {
+            "target": "rule-8-11",
+            "relation": "context",
+            "reason": "Voluntary movement must follow the sequence. Vehicles check for Breakdown."
+          },
+          {
+            "target": "rule-8-13",
+            "relation": "context",
+            "reason": "Use consecutive hexes without skipping. Enemy occupation bars entry subject to the printed §27.4 qualification."
+          },
+          {
+            "target": "rule-8-19",
+            "relation": "context",
+            "reason": "Commonwealth Land units may never move west of Marble Arch A2109."
+          },
+          {
+            "target": "rule-8-31",
+            "relation": "context",
+            "reason": "Unit, hex and hexside determine actual movement costs."
+          },
+          {
+            "target": "rule-8-32",
+            "relation": "context",
+            "reason": "Prohibited terrain still applies. A road or track can change the Salt Marsh example."
+          },
+          {
+            "target": "rule-32-23",
+            "relation": "context",
+            "reason": "In simplified supply, first land movement and exceeding CPA trigger Fuel expenditures. A new step alone does not set a flat Fuel charge."
+          },
+          {
+            "target": "rule-13-26",
+            "relation": "context",
+            "reason": "Stopping and direct movement restrictions continue to constrain direction."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-13-22",
       "number": "13.22",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 21,
@@ -41251,14 +42668,176 @@
         "markdown": "data/rules/land.md#rule-13-22",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              480,
+              209,
+              509
+            ],
+            "verbatim": "[13.22] Non-Phasing units in the Zone of Control of an Enemy unit must pay the cost to Break Off (Contact or Engaged) as stated in Case 8.6.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "break-off",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Non-Phasing units in an Enemy ZOC must pay to Break Off under §8.6 before retreating.",
+            "scope": "Breaking Off for Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Before movement in Retreat Before Assault",
+            "preconditions": [
+              "In an Enemy ZOC."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "contact",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Pay the §8.6 Contact Break Off cost of 2 CPs before moving.",
+            "scope": "Breaking Off for Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Before movement in Retreat Before Assault",
+            "preconditions": [
+              "In an Enemy ZOC.",
+              "Break Off status is Contact."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability Points",
+                "quantity": "2",
+                "unit": "CP",
+                "per": "unit Breaking Off (Contact)"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "engaged",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Pay the §8.6 Engaged Break Off cost of 4 CPs before moving.",
+            "scope": "Breaking Off for Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Before movement in Retreat Before Assault",
+            "preconditions": [
+              "In an Enemy ZOC.",
+              "Break Off status is Engaged."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability Points",
+                "quantity": "4",
+                "unit": "CP",
+                "per": "unit Breaking Off (Engaged)"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-6",
+            "relation": "explicit",
+            "reason": "Printed Break Off reference for both statuses."
+          },
+          {
+            "target": "rule-8-62",
+            "relation": "context",
+            "reason": "Contact is defined at Movement Segment start. New adjacency during that segment need not establish that earlier condition."
+          },
+          {
+            "target": "rule-8-63",
+            "relation": "context",
+            "reason": "Engaged can exist outside Enemy control."
+          },
+          {
+            "target": "rule-8-64",
+            "relation": "context",
+            "reason": "Requires payment for Contact or Engaged at the beginning of Retreat Before Assault, even though Reaction is excluded."
+          },
+          {
+            "target": "rule-8-65",
+            "relation": "context",
+            "reason": "Contact costs two CPs."
+          },
+          {
+            "target": "rule-8-66",
+            "relation": "context",
+            "reason": "Engaged costs four CPs."
+          },
+          {
+            "target": "rule-8-68",
+            "relation": "context",
+            "reason": "An existing marker does not attach to later arrivals."
+          },
+          {
+            "target": "rule-10-23",
+            "relation": "context",
+            "reason": "Print points to §8.7 for Movement Segment Break Off. §13.22 explicitly cites §8.6."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [
+          {
+            "id": "new-control",
+            "reading": "body",
+            "description": "A unit newly in an Enemy ZOC at the retreat step may lack either §8.6 status.",
+            "alternatives": [
+              "Require payment from every unit in Enemy control, treating new unengaged control as Contact.",
+              "Charge only units meeting the separately defined Contact or Engaged conditions."
+            ],
+            "proposed": null,
+            "impact": "Changes CPs required before a newly approached unit can retreat.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-13-23",
       "number": "13.23",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 21,
@@ -41270,14 +42849,92 @@
         "markdown": "data/rules/land.md#rule-13-23",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              528,
+              209,
+              565
+            ],
+            "verbatim": "[13.23] Non-Phasing units that begin a Retreat Before Assault Step adjacent to an Enemy combat unit may expend as many CP’s in Retreating as desired.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "adjacent",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "The unit may expend as many CPs in retreat as desired.",
+            "scope": "Retreat starting adjacent to an Enemy combat unit",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "Adjacent to an Enemy combat unit at the start of the step."
+            ],
+            "legal_choices": [
+              "Choose retreat expenditure subject to applicable movement rules."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "§13.26 still constrains the route.",
+              "Air-transported personnel have a separate §42.34 restriction."
+            ],
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-13-24",
+            "relation": "context",
+            "reason": "Only the nonadjacent branch states a four-CP or one-hex limit."
+          },
+          {
+            "target": "rule-10-21",
+            "relation": "context",
+            "reason": "An Escarpment can block control across an adjacent side. Adjacency alone does not establish the §13.22 ZOC condition."
+          },
+          {
+            "target": "rule-8-16",
+            "relation": "context",
+            "reason": "Exceeding CPA affects Cohesion."
+          },
+          {
+            "target": "rule-8-17",
+            "relation": "context",
+            "reason": "The non-motorized own-portion limit does not describe this step in the opponent’s portion. September print p. 1 col. 2 corrects that percentage to 150%. The −26 movement bar remains."
+          },
+          {
+            "target": "rule-42-34",
+            "relation": "context",
+            "reason": "Air-transported personnel may not voluntarily exceed basic CPA through Retreat Before Assault and may not move voluntarily in the transport OpStage."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-13-24",
       "number": "13.24",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 21,
@@ -41289,14 +42946,105 @@
         "markdown": "data/rules/land.md#rule-13-24",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              568,
+              209,
+              613
+            ],
+            "verbatim": "[13.24] Non-Phasing units that do not begin a Retreat Before Assault Step adjacent to an Enemy combat unit may not expend more than four CP’s (or move one hex, whichever is greater) in a Retreat Before Assault.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "limit",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "Do not exceed four CPs or one hex of movement, whichever is greater.",
+            "scope": "Retreat starting without adjacent Enemy combat units",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "No Enemy combat unit adjacent at step start."
+            ],
+            "legal_choices": [
+              "Move within four CPs, or move one otherwise legal hex if that allows more."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "One hex may cost more than four CPs. The alternatives are not cumulative."
+            ],
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-13-23",
+            "relation": "context",
+            "reason": "Test adjacency at the beginning of the step. An adjacent Enemy non-combat unit alone does not meet the combat-unit condition."
+          },
+          {
+            "target": "rule-8-31",
+            "relation": "context",
+            "reason": "Costs vary. Four CPs need not mean four hexes."
+          },
+          {
+            "target": "rule-8-32",
+            "relation": "context",
+            "reason": "The one-hex alternative does not authorize prohibited terrain."
+          },
+          {
+            "target": "rule-13-25",
+            "relation": "context",
+            "reason": "Dump demolition can require separate expenditure in this step."
+          },
+          {
+            "target": "rule-8-63",
+            "relation": "context",
+            "reason": "An Engaged unit can be outside Enemy control. Check §8.64 separately."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [
+          {
+            "id": "allowance",
+            "reading": "body",
+            "description": "§13.24 limits CPs in a retreat while §§13.22 and 13.25 also allow or require non-traversal spending.",
+            "alternatives": [
+              "Count all CPs spent as part of the retreat against the limit.",
+              "Apply the limit to movement distance and charge qualifying ancillary costs separately."
+            ],
+            "proposed": null,
+            "impact": "Changes remaining movement after a dump attempt or an applicable Break Off.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-13-25",
       "number": "13.25",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 21,
@@ -41308,14 +43056,129 @@
         "markdown": "data/rules/land.md#rule-13-25",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              616,
+              209,
+              653
+            ],
+            "verbatim": "[13.25] During a Retreat Before Assault units may expend CP’s only to move; they may not perform any other function except blowing supply dumps (see Cases 54.14 and 32.3).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "movement-only",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "Spend CPs only to move and perform no other function except blowing supply dumps.",
+            "scope": "Functions allowed during Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Supply dump demolition."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "demolition",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "A retreating unit may attempt to blow a supply dump under the applicable supply rules.",
+            "scope": "Functions allowed during Retreat Before Assault",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "For §54.14 the unit must be a non-gun unit occupying the dump hex."
+            ],
+            "legal_choices": [
+              "Attempt demolition or leave the dump intact."
+            ],
+            "costs": [
+              {
+                "resource": "Capability Points",
+                "quantity": "1/3",
+                "unit": "basic CPA",
+                "per": "§54.14 retreat demolition attempt, rounded up"
+              }
+            ],
+            "effects": [
+              "Under §54.14 vacate the hex regardless of the result."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-54-14",
+            "relation": "explicit",
+            "reason": "PDF pp. 69 and 74. The same-hex retreat before combat provision allows only one-third basic CPA, with mandatory departure. The general rule rounds up, prohibits exceeding CPA and limits Phasing attempts. Its extra die-roll expenditures are not part of the retreat allowance."
+          },
+          {
+            "target": "rule-32-3",
+            "relation": "explicit",
+            "reason": "Printed citation leads to Movement of Supply Units in simplified logistics."
+          },
+          {
+            "target": "rule-32-17",
+            "relation": "context",
+            "reason": "Destruction of co-located Supply Units uses half the CPA of all units in the hex rounded up before movement, once per Supply Unit per sub-segment. This is a candidate reference only."
+          },
+          {
+            "target": "rule-54-17",
+            "relation": "context",
+            "reason": "September print p. 2 col. 3, sep1979-103, corrects demolition table endpoints to 0% at −1 and 100% at +7."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [
+          {
+            "id": "simplified-supply",
+            "reading": "body",
+            "description": "The printed §32.3 concerns transport, whereas §32.17 addresses destruction of Supply Units.",
+            "alternatives": [
+              "Keep the exception limited to supply dumps without inferring a parallel simplified procedure.",
+              "Read the simplified reference as pointing to §32.17 destruction before movement."
+            ],
+            "proposed": null,
+            "impact": "Changes whether simplified Supply Units can be destroyed during this step and at what cost.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-13-26",
       "number": "13.26",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 21,
@@ -41327,14 +43190,179 @@
         "markdown": "data/rules/land.md#rule-13-26",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              660,
+              209,
+              714
+            ],
+            "verbatim": "[13.26] As in normal Movement, units must cease Retreat Before Assault when they enter an Enemy Zone of Control. They may not Retreat directly from one Enemy ZOC into another, and if they cannot avoid this restriction they may not Retreat Before Assault.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "stop",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "End Retreat Before Assault upon entering an Enemy ZOC.",
+            "scope": "Enemy control along a Retreat Before Assault route",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "On entry",
+            "preconditions": [
+              "The unit enters an Enemy ZOC."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "No further retreat movement."
+            ],
+            "visibility": null,
+            "exceptions": [
+              "Check Friendly combat presence under §10.26 and Rommel under §31.0."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "direct",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "Do not retreat directly from one Enemy ZOC into another.",
+            "scope": "Enemy control along a Retreat Before Assault route",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "The proposed move links two Enemy-controlled hexes."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Check the effect of §10.26 and Rommel’s special rule."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "blocked",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "A unit unable to avoid the prohibited crossing may not Retreat Before Assault.",
+            "scope": "Enemy control along a Retreat Before Assault route",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": [
+              "No route avoids direct Enemy ZOC to Enemy ZOC movement."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-14",
+            "relation": "context",
+            "reason": "Ordinary movement stops on entry. September print p. 1 col. 2, §10.3, excludes the non-Phasing player from that combat requirement."
+          },
+          {
+            "target": "rule-10-23",
+            "relation": "context",
+            "reason": "Bars retreat into Enemy control except under §10.26. Compare its movement stop and exit timing with the specific stop here."
+          },
+          {
+            "target": "rule-10-24",
+            "relation": "context",
+            "reason": "The terrain-permitting, paid advance into an adjacent hex vacated by retreat belongs to the ensuing Movement Segment. It supplies no immediate retreat route."
+          },
+          {
+            "target": "rule-10-25",
+            "relation": "context",
+            "reason": "An adjacent hex outside the Enemy unit’s control can be traversed."
+          },
+          {
+            "target": "rule-10-26",
+            "relation": "context",
+            "reason": "A Friendly combat unit negates Enemy ZOC effects for movement. Friendly occupancy in §13.28 is worded more broadly."
+          },
+          {
+            "target": "rule-10-29",
+            "relation": "context",
+            "reason": "Truck Convoys need a Friendly combat unit already present to enter Enemy control. Non-combat units may not voluntarily enter an unoccupied hex in Enemy control."
+          },
+          {
+            "target": "rule-13-28",
+            "relation": "context",
+            "reason": "Addresses Friendly-occupied Enemy-controlled destinations. Combat exposure alone does not authorize entry."
+          },
+          {
+            "target": "rule-31-0",
+            "relation": "context",
+            "reason": "Rommel may retreat through Enemy control with impunity. His Retreat Before Assault permission when approached excepts LRDG."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [
+          {
+            "id": "retreat-entry",
+            "reading": "body",
+            "description": "§10.23 bars retreat into Enemy control except under §10.26, while §13.26 requires a stop upon entry.",
+            "alternatives": [
+              "Apply §10.23 to mandatory retreats and permit otherwise legal voluntary entry from outside control with a stop.",
+              "Apply §10.23 to both types and require its exception for entry."
+            ],
+            "proposed": null,
+            "impact": "Determines whether an ordinary combat unit can end this retreat in an empty Enemy-controlled hex.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "friendly-presence",
+            "reading": "body",
+            "description": "§10.26 negates control effects for movement in the presence of a Friendly combat unit. §13.26 states both restrictions without that qualification.",
+            "alternatives": [
+              "Negate both the direct-crossing ban and the stop where Friendly combat presence applies.",
+              "Retain the specific §13.26 route and stop restrictions even where Friendly combat presence permits entry."
+            ],
+            "proposed": null,
+            "impact": "Changes movement through Friendly-held hexes and whether a unit is blocked.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-13-27",
       "number": "13.27",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 21,
@@ -41346,14 +43374,82 @@
         "markdown": "data/rules/land.md#rule-13-27",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 1,
+            "box_pt": [
+              33,
+              717,
+              209,
+              754
+            ],
+            "verbatim": "[13.27] Retreat Before Assault is voluntary; as such it is handled somewhat differently from retreats mandated by the Close Assault CRT (Case 15.82).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "distinction",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Retreat Before Assault is voluntary and differs from retreat mandated by the Close Assault CRT.",
+            "scope": "Voluntary versus Close Assault CRT retreat",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Retreat Before Assault Step",
+            "preconditions": null,
+            "legal_choices": [
+              "Decline the voluntary retreat."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-15-82",
+            "relation": "explicit",
+            "reason": "The CRT specifies minimum distance away from the inflicting Enemy, including withheld units, and recommends the path of least resistance toward the nearest Supply Dump or City. It charges CPs, adds 10% loss per unfulfilled hex and permits ignoring remaining retreat in a major city. §13 gives no such distance, bearing or shortfall penalty."
+          },
+          {
+            "target": "rule-8-12",
+            "relation": "context",
+            "reason": "Forced movement also costs CPs and entails Breakdown checks."
+          },
+          {
+            "target": "rule-9-35",
+            "relation": "context",
+            "reason": "Involuntary retreat stacking, splitting and Stand consequences are stated for CRT retreats."
+          },
+          {
+            "target": "rule-13-24",
+            "relation": "context",
+            "reason": "For nonadjacent starts one hex is an alternative expenditure limit, not a mandatory retreat distance."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-13-28",
       "number": "13.28",
       "title": "How to Retreat Before Assault",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 21,
@@ -41365,7 +43461,200 @@
         "markdown": "data/rules/land.md#rule-13-28",
         "ocr": "data/ocr/021.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s10-retreat-before-assault-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 21,
+            "column": 2,
+            "box_pt": [
+              219,
+              28,
+              394,
+              138
+            ],
+            "verbatim": "[13.28] Units that Retreat Before Assault into Friendly-occupied Enemy-controlled hexes, or into any hex that is attacked in the ensuing Anti-Armor and Close Assault sub-segments are affected by such combat. They will take — and are susceptible to — Anti-Armor Fire, but they may not direct Anti-Armor fire against Enemy units. They may not add their Offensive or Defensive Close Assault Ratings into the Assault combat in that hex, but their TOE Strength Points are included when taking percentage losses from that Assault.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "exposure",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "The retreating units are affected by the ensuing combat in that hex.",
+            "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Ensuing Anti-Armor and Close Assault sub-segments",
+            "preconditions": [
+              "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "receive",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "Retreating units are susceptible to and take Anti-Armor Fire.",
+            "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Ensuing Anti-Armor Fire",
+            "preconditions": [
+              "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Apply applicable Anti-Armor target and loss rules."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "no-fire",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "Retreating units may not direct Anti-Armor fire against Enemy units.",
+            "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Ensuing Anti-Armor Fire",
+            "preconditions": [
+              "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "no-ratings",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "Do not add either Offensive or Defensive Close Assault Ratings of retreating units to that Assault.",
+            "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Ensuing Close Assault",
+            "preconditions": [
+              "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "losses",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Include their TOE Strength Points when taking percentage losses from that Assault.",
+            "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+            "actor": [
+              "Non-Phasing unit"
+            ],
+            "timing": "Assessing ensuing Close Assault losses",
+            "preconditions": [
+              "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "The exclusion of combat ratings does not exempt these units from percentage losses."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "addendum-14-0",
+            "relation": "addendum",
+            "reason": "At-press clarification places fire in a non-Phasing occupied hex and allows either Player to attack or defend."
+          },
+          {
+            "target": "rule-14-12",
+            "relation": "context",
+            "reason": "For units that retreated into a hex receiving Anti-Armor fire, withholding is forbidden and return fire barred. This rule does not require a Close Assault as well."
+          },
+          {
+            "target": "rule-14-44",
+            "relation": "incoming",
+            "reason": "Ordinarily withheld armor is exempt. The case cites §13.28 and limits armor losses to units with Armor Protection Ratings."
+          },
+          {
+            "target": "rule-14-47",
+            "relation": "context",
+            "reason": "September print p. 1 col. 3, sep1979-031, gives SP guns ordinary armor protection but excludes those barraging Back from absorbing or suffering Anti-Armor fire."
+          },
+          {
+            "target": "rule-14-48",
+            "relation": "context",
+            "reason": "September print p. 1 col. 3, sep1979-032, caps halftrack-motorized losses at two TOE points per Anti-Armor segment."
+          },
+          {
+            "target": "rule-15-12",
+            "relation": "context",
+            "reason": "Independently addresses entry into a hex under Close Assault. Non-Phasing defenders contribute no defensive ratings but count toward casualties."
+          },
+          {
+            "target": "rule-15-83",
+            "relation": "context",
+            "reason": "The defender adds previously retreated units’ Raw Assault Strength Points in the percentage calculation, then removes TOE to absorb Raw Points. The final absorption list names participants, pinned or withheld defenders."
+          }
+        ],
+        "addenda": [
+          "addendum-14-0"
+        ],
+        "discrepancies": [],
+        "issues": [
+          {
+            "id": "loss-basis",
+            "reading": "body",
+            "description": "§13.28 and §15.12 refer to TOE Strength Points while §15.83 uses Raw Assault Strength Points for the loss base.",
+            "alternatives": [
+              "Include retreated TOE directly in a percentage of TOE as described in §15.12.",
+              "Use retreated TOE to derive Raw Assault Strength for the percentage under §15.83, then convert losses to TOE."
+            ],
+            "proposed": null,
+            "impact": "Different ratings per TOE can change how many points the defender loses.",
+            "addenda": [
+              "addendum-14-0"
+            ],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-14-0",

@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "146edbcde4241cfc6a82f1b114b919ad4ae2f19ef8df459ca8172c733fe147ee",
+  "index_sha256": "2e9f57fcecbab7e83fbca40ce3deb53e5fb6ec4a651ed428bb0f1470b655dbef",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
-    "indexed": 1515,
-    "draft": 49,
-    "disputed": 79,
-    "reviewed": 122
+    "indexed": 1504,
+    "draft": 6,
+    "disputed": 89,
+    "reviewed": 166
   },
   "kind": {
     "rule": 1737,
     "addendum": 21,
     "chart": 7
   },
-  "clauses": 1253,
-  "open_issues": 148,
+  "clauses": 1278,
+  "open_issues": 155,
   "sections": {
     "1": {
       "title": "INTRODUCTION",
@@ -93,14 +93,14 @@
       "status": {
         "indexed": 0,
         "draft": 0,
-        "disputed": 12,
-        "reviewed": 15
+        "disputed": 11,
+        "reviewed": 16
       },
       "kind": {
         "rule": 27
       },
       "clauses": 196,
-      "open_issues": 14
+      "open_issues": 15
     },
     "5": {
       "title": "THE SEQUENCE OF PLAY (Land Game)",
@@ -131,9 +131,9 @@
       "total": 20,
       "status": {
         "indexed": 0,
-        "draft": 13,
-        "disputed": 7,
-        "reviewed": 0
+        "draft": 0,
+        "disputed": 8,
+        "reviewed": 12
       },
       "kind": {
         "rule": 20
@@ -195,9 +195,9 @@
       "total": 25,
       "status": {
         "indexed": 0,
-        "draft": 19,
-        "disputed": 6,
-        "reviewed": 0
+        "draft": 0,
+        "disputed": 10,
+        "reviewed": 15
       },
       "kind": {
         "rule": 25
@@ -215,9 +215,9 @@
       "total": 25,
       "status": {
         "indexed": 0,
-        "draft": 17,
-        "disputed": 8,
-        "reviewed": 0
+        "draft": 0,
+        "disputed": 9,
+        "reviewed": 16
       },
       "kind": {
         "rule": 25
@@ -276,16 +276,16 @@
       ],
       "total": 11,
       "status": {
-        "indexed": 11,
-        "draft": 0,
-        "disputed": 0,
+        "indexed": 0,
+        "draft": 6,
+        "disputed": 5,
         "reviewed": 0
       },
       "kind": {
         "rule": 11
       },
-      "clauses": 0,
-      "open_issues": 0
+      "clauses": 25,
+      "open_issues": 6
     },
     "14": {
       "title": "ANTI-ARMOR COMBAT",
@@ -1372,27 +1372,14 @@
     "rule-4-53",
     "rule-4-54",
     "rule-4-55",
-    "rule-4-6",
     "rule-5-2",
-    "rule-6-0",
-    "rule-6-1",
     "rule-6-11",
-    "rule-6-12",
-    "rule-6-13",
-    "rule-6-14",
     "rule-6-15",
-    "rule-6-16",
     "rule-6-17",
-    "rule-6-2",
     "rule-6-21",
-    "rule-6-22",
-    "rule-6-23",
     "rule-6-24",
-    "rule-6-25",
     "rule-6-26",
     "rule-6-27",
-    "rule-6-28",
-    "rule-6-29",
     "rule-6-3",
     "rule-7-2",
     "rule-8-17",
@@ -1421,56 +1408,36 @@
     "rule-8-96",
     "rule-8-97",
     "rule-8-99",
-    "rule-9-0",
-    "rule-9-1",
-    "rule-9-11",
     "rule-9-12",
-    "rule-9-13",
     "rule-9-14",
-    "rule-9-15",
     "rule-9-16",
-    "rule-9-2",
     "rule-9-21",
-    "rule-9-22",
-    "rule-9-23",
     "rule-9-24",
     "rule-9-25",
-    "rule-9-26",
-    "rule-9-27",
-    "rule-9-28",
-    "rule-9-29",
-    "rule-9-3",
     "rule-9-31",
     "rule-9-32",
     "rule-9-33",
-    "rule-9-34",
-    "rule-9-35",
     "rule-9-4",
-    "rule-10-0",
-    "rule-10-1",
     "rule-10-11",
-    "rule-10-12",
-    "rule-10-13",
-    "rule-10-14",
-    "rule-10-15",
-    "rule-10-16",
-    "rule-10-2",
     "rule-10-21",
-    "rule-10-22",
     "rule-10-23",
-    "rule-10-24",
-    "rule-10-25",
     "rule-10-26",
-    "rule-10-27",
-    "rule-10-28",
     "rule-10-29",
-    "rule-10-3",
     "rule-10-31",
     "rule-10-32",
-    "rule-10-33",
     "rule-10-34",
-    "rule-10-35",
     "rule-10-36",
+    "rule-13-0",
+    "rule-13-1",
+    "rule-13-2",
+    "rule-13-21",
+    "rule-13-22",
+    "rule-13-23",
+    "rule-13-24",
+    "rule-13-25",
+    "rule-13-26",
+    "rule-13-27",
+    "rule-13-28",
     "addendum-3-4",
     "addendum-3-62",
     "rule-33-0",
