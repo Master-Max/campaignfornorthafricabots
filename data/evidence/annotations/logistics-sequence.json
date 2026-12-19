@@ -2809,6 +2809,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-logistics-fc5eac0-scan-rechecker",
+      "outcome": "changes_requested",
+      "notes": "Correct the quotation in production-table-date. September p. 2 left prints italic “plants” in “plants his arrivals.” The planning Month/Turn interpretation follows from the express reversal of §20.72. The correction gives one month and names no replacement phase for §48. Keep all 12 issues open. See docs/logistics-sequence-review.md.",
+      "at": "2026-12-19T20:59:38+00:00",
+      "digest": "f6437bba41954ee97fdd4e1782d35d840c536ee90c6a421fa2b6a87aaa33a081"
+    }
   }
 }

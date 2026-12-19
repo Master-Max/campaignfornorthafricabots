@@ -21,3 +21,13 @@ A may repeat complete H.1–4 cycles. The combat steps preserve secret plotting 
 I rechecked [§48 V.D on p. 66](../source/CampaignNorthAfrica.pdf#page=66), [§20.72 on p. 32](../source/CampaignNorthAfrica.pdf#page=32) and the September scan, p. 2 left. I corrected the context link and separated table selection from lead time. In the printed July–August example, the original instruction selects August’s table. The September correction selects July’s table because the player makes the plan in July. It also changes §20.72’s lead time to one month. It does not specify a new phase for §48.
 
 The review at `62a2962` remains above. All 11 original issues remain open, along with the new `production-table-date` issue. I retained V.D’s printed two months at Arrival and cleared the prior review from the revised annotation for independent reassessment.
+
+## Independent recheck of `fc5eac0` · 2026-12-19
+
+`s08-logistics-fc5eac0-scan-rechecker` compared the revised §20.72 link and both production issues with the scans. **Changes requested** for the quotation in `production-table-date`. All 12 issues remain open.
+
+The [September scan](september-scan.md) matches the registered SHA-256. On p. 2 left, a 900 dpi rendering of the line (crop x 760, y 1850, width 1060, height 165 pixels from the top left) shows a distinct italic *t* between *n* and *s*. The print reads “the CW Player *plants* his arrivals.” This corrects the earlier review’s quotation above. The first sentence separately uses “plan”.
+
+- **Phase.** [§48 V.D](../source/CampaignNorthAfrica.pdf#page=66) specifies the Commonwealth player’s first Naval Convoy Arrival Phase each month. VI and VII on p. 67 repeat V without changing that condition. [§20.72](../source/CampaignNorthAfrica.pdf#page=32) illustrates planning in the first July 1942 Naval Convoy Schedule Phase. September names no phase and does not expressly amend §48.
+- **Lead time.** V.D and printed §20.72 give two months, with a scenario exception in §20.72. The July–August example spans one month. September explicitly corrects §20.72 to one month.
+- **Table basis.** V.D gives no table date. Printed §20.72 chooses the desired arrival month (August). September says the case states the opposite of the correction. That reversal supports reading *plants* as *plans* and selecting the planning Month/Turn (July). This is an interpretation of the printed wording.
