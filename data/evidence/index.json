@@ -84,7 +84,7 @@
       "number": "2.3",
       "title": "How to Run a Game of CNA",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 4,
@@ -419,14 +419,22 @@
             "reason": "Truck tiers are described separately."
           }
         ],
-        "addenda": null,
+        "addenda": [
+          "addendum-3-6"
+        ],
         "discrepancies": [
           "The reading copy adds a hyphen to the dash between “ten” and “four” and a colon after “all intelligence”. Neither is present on the scan.",
           "The copy splits paragraphs for the chief, logistics and rear roles. The scan continues each paragraph across those line endings.",
           "A stray 7 after “competently.” in the reading copy is absent from the scan. The scan continues with the tank replacement example."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "54ecd20febd84af8cdf39a1ffbe3c86c3087943ab3d95a126b0fdd972e1ae562"
+        }
       }
     },
     {
@@ -1270,7 +1278,7 @@
       "number": "5.1",
       "title": "The Game-Turn",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 11,
@@ -1377,7 +1385,13 @@
           "The copy changes heading case and breaks the continuous text before “Thus” and “Certain”. The scan uses both “Operation Stage” and “Operations Stage”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "eb6e7a2486801d3314ce8608a30d5f7e4a59ed6d3aa459feaca9bef2879044db"
+        }
       }
     },
     {
@@ -1822,7 +1836,7 @@
       "number": "7.11",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -1901,7 +1915,13 @@
           "The OCR and copy introduce stray quotation marks before “Initiative”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "b5e297ae21d4302c71bfbd57040c1f4ada97f1ddb788f0b2165a1f58b6b69840"
+        }
       }
     },
     {
@@ -1909,7 +1929,7 @@
       "number": "7.12",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2030,7 +2050,13 @@
           "The scan itself prints “keepts”. The copy adds quotation marks around “turns”. OCR joins “in a” as “ina”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "47eff3665e47b4acf87e3b4f08c9e79df2850ec49995d6edcc0c465761a01fbf"
+        }
       }
     },
     {
@@ -2038,7 +2064,7 @@
       "number": "7.13",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2112,7 +2138,13 @@
           "OCR reads “{7.13}”. The standalone 13 following the case in the reading copy is the page number at the upper right."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "a3b92a88f553adf01d1ed959e1eea0088bc61f17e3c2387ad9612f8cf03f9707"
+        }
       }
     },
     {
@@ -2120,7 +2152,7 @@
       "number": "7.14",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2293,7 +2325,13 @@
           "The copy joins both instances of “roll a”, corrupts ‘4’ to ‘47 in the Commonwealth total and adds a stray apostrophe after “Phase,”. The scan prints 3 + 1 = 4."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "4e78042415aea5a5e75867dca2cbe00212d52c09de0ce9d18bde652166e0fb1f"
+        }
       }
     },
     {
@@ -2301,7 +2339,7 @@
       "number": "7.15",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2370,7 +2408,13 @@
           "OCR reads “(7.15]”. The scan has a full stop after “predetermined” where the copy has a comma."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "8e6a669aa8e3c65c70454ad2821b49df696443b51fe0fed468d086f71b5d9b59"
+        }
       }
     },
     {
@@ -2378,7 +2422,7 @@
       "number": "7.16",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2470,7 +2514,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "dcbef11fd5fc6bc872d722542e18aac340ddd399cc0c1bb4da3f7c6295b60749"
+        }
       }
     },
     {
@@ -3123,7 +3173,7 @@
       "number": "8.35",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3317,7 +3367,13 @@
           "The diagram shows idealized profiles. The separate Terrain Key reference has no numbered target here. A particular map side remains unknown where splash contours cannot be identified."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "foundations-independent-scan-reviewer",
+          "outcome": "accepted",
+          "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+          "at": "2026-12-19T15:08:03-05:00",
+          "digest": "0439387f4069ef670af3f07b469557f069695bd841eed0b4afda98dbed1d6ce0"
+        }
       }
     },
     {

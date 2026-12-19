@@ -322,14 +322,22 @@
         "reason": "Truck tiers are described separately."
       }
     ],
-    "addenda": null,
+    "addenda": [
+      "addendum-3-6"
+    ],
     "discrepancies": [
       "The reading copy adds a hyphen to the dash between “ten” and “four” and a colon after “all intelligence”. Neither is present on the scan.",
       "The copy splits paragraphs for the chief, logistics and rear roles. The scan continues each paragraph across those line endings.",
       "A stray 7 after “competently.” in the reading copy is absent from the scan. The scan continues with the tank replacement example."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "foundations-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Independently read the specified printed page and region, then compared wording, boxes, clauses and at-press addenda; later errata transcription checked separately. See docs/foundations-review.md for scope and limits.",
+      "at": "2026-12-19T15:08:03-05:00",
+      "digest": "54ecd20febd84af8cdf39a1ffbe3c86c3087943ab3d95a126b0fdd972e1ae562"
+    }
   },
   "rule-52-6": {
     "author": "first-reader-counters",

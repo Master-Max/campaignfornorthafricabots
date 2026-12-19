@@ -41,8 +41,9 @@ class EvidenceTests(unittest.TestCase):
     def test_pilot(self):
         team = self.by_id["rule-2-3"]
         pasta = self.by_id["rule-52-6"]
-        self.assertEqual(team["status"], "draft")
-        self.assertIsNone(team["annotation"]["review"])
+        self.assertEqual(team["status"], "reviewed")
+        self.assertEqual(team["annotation"]["review"]["outcome"], "accepted")
+        self.assertIn("addendum-3-6", team["annotation"]["addenda"])
         self.assertEqual(team["source"]["page"], 4)
         self.assertEqual(pasta["source"]["page"], 69)
         self.assertEqual(pasta["status"], "disputed")
