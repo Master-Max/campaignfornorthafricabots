@@ -12,12 +12,14 @@
 //! the abstract rules were untested.
 //!
 //! The host binds each call to the authenticated side and game. Only View,
-//! Action and the submit response belong on the seat interface. Counter
-//! locations are visible (§§3.61–62 addenda), enemy contents are private.
+//! ReactionView, Action, Feedback and the owner's settled stop belong on
+//! the seat interface. Counter locations are visible (§§3.61–62 addenda),
+//! enemy contents are private.
 //! No generic phase acknowledgments. Halt before crossing unresolved work.
-//! Compare engine/fixtures/{land-turn,transit,land-costs}.md.
+//! Compare engine/fixtures/{land-turn,transit,land-costs,opposed-land}.md.
 
 mod column;
+mod reaction;
 use crate::{
     clock::{Decision, LandClock, Required, Stage, Work},
     initiative::{self, Choice, GermanCombat, Initiative, MapFacts, Rommel},
@@ -30,6 +32,7 @@ use crate::{
     Side::{self, Axis, Commonwealth},
 };
 use column::Column;
+pub use reaction::ReactionView;
 
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct SupplyUnit {
@@ -140,10 +143,15 @@ pub struct Feedback {
     pub supply: Option<SupplyUnit>,
     /// Only at an actual entry into a potentially controlled hex (§10.16).
     pub controlled: Option<bool>,
+    /// The adjacent entry has committed. CP, BP and supply are current,
+    /// but mobility is still the pre-check value until Reaction is settled.
+    /// This is not a report of the opponent's eligibility or decision.
+    pub pending_response: bool,
 }
 
 /// A host stopping point, not permission to skip Reaction, combat, marker
-/// placement or repair. All applicable causes are retained even if concurrent.
+/// placement or repair. While reaction_check is true, breakdown has not
+/// been declared. A missing reaction_actor then means unresolved eligibility.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum Boundary {
     Weather(Weather),
@@ -177,6 +185,7 @@ pub struct Audit {
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Attempt {
     pub actor: Side,
+    pub reaction_reply: bool,
     pub revision: u64,
     pub action: Action,
     pub result: Result<Feedback, Reject>,
@@ -195,6 +204,8 @@ pub struct LandCycle {
     weather: Option<Weather>,
     may_repeat: bool,
     boundary: Option<Boundary>,
+    pending: Option<reaction::Pending>,
+    offer_ids: [u64; 2],
     audit: Audit,
 }
 
@@ -242,6 +253,8 @@ impl LandCycle {
             weather: None,
             may_repeat: false,
             boundary: None,
+            pending: None,
+            offer_ids: [0; 2],
             audit: Audit {
                 setup,
                 holder,
@@ -396,22 +409,48 @@ impl LandCycle {
         revision: u64,
         action: Action,
     ) -> Result<Feedback, Reject> {
-        let result = self.execute(actor, revision, &action);
+        self.record(actor, revision, action, false)
+    }
+
+    fn record(
+        &mut self,
+        actor: Side,
+        revision: u64,
+        action: Action,
+        reaction_reply: bool,
+    ) -> Result<Feedback, Reject> {
+        let before = self.columns[index(actor)].tank().tank;
+        let result = if reaction_reply {
+            self.execute_response(actor, revision, &action)
+        } else {
+            self.execute(actor, revision, &action)
+        };
         let stop = result.as_ref().ok().copied().flatten();
         let weather_draw = if result.is_ok() && matches!(action, Action::Order(_)) {
             Some(self.audit.setup.weather[self.stage()].clone())
         } else {
             None
         };
-        let result = result.map(|_| Feedback {
-            tank: self.columns[index(actor)].tank(),
-            supply: self.columns[index(actor)].supply.clone(),
-            controlled: stop.and_then(|_| {
-                self.columns[index(actor)].on_entry(&self.columns[index(actor.other())])
-            }),
+        let result = result.map(|_| {
+            let own = &self.columns[index(actor)];
+            let mut tank = own.tank();
+            let pending_response = stop.is_some_and(|s| s.reaction);
+            if pending_response {
+                tank.tank.mobile = before.mobile;
+                tank.tank.broken = before.broken;
+            }
+            Feedback {
+                tank,
+                supply: own.supply.clone(),
+                controlled: stop
+                    .filter(|_| !reaction_reply)
+                    .and_then(|_| own.on_entry(&self.columns[index(actor.other())])),
+                pending_response,
+            }
         });
         self.audit.attempts.push(Attempt {
             actor,
+            reaction_reply,
             revision,
             action,
             result: result.clone(),
@@ -460,8 +499,11 @@ impl LandCycle {
                     self.boundary = Some(Boundary::AfterStop {
                         reaction_check: stop.reaction,
                         enemy_control: stop.controlled,
-                        breakdown: stop.broken,
+                        breakdown: !stop.reaction && stop.broken,
                     });
+                    if stop.reaction {
+                        self.prepare_reaction(actor, path);
+                    }
                 } else {
                     self.may_repeat = own.may_repeat(enemy);
                     self.complete(Work::Movement);
@@ -502,7 +544,12 @@ impl LandCycle {
             return Err(0);
         }
         for (i, expected) in audit.attempts.iter().enumerate() {
-            let _ = game.submit(expected.actor, expected.revision, expected.action.clone());
+            let _ = game.record(
+                expected.actor,
+                expected.revision,
+                expected.action.clone(),
+                expected.reaction_reply,
+            );
             if &game.audit.attempts[i] != expected {
                 return Err(i + 1);
             }

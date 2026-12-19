@@ -34,7 +34,7 @@ pub(super) struct Column {
     pub(super) foot: String,
     pub(super) supply: Option<SupplyUnit>,
     profile: TankProfile,
-    allowance: Allowance,
+    pub(super) allowance: Allowance,
     transit: Transit,
     used: usize,
 }
@@ -167,14 +167,23 @@ impl Column {
             .filter(|dest| self.step(enemy, dest) == Progress::Stopped || adjacent(dest, &tank))
             .map(str::to_owned)
             .collect();
+        self.open_window(revision, [tank, foot], must_stop);
+    }
+
+    pub(super) fn open_window(
+        &mut self,
+        revision: u64,
+        blocked: [String; 2],
+        must_stop: Vec<String>,
+    ) {
         self.transit
             .open(Window {
                 ordinal: revision,
                 eligible: true,
-                blocked: vec![tank, foot],
+                blocked: blocked.into(),
                 must_stop,
             })
-            .expect("first move or eligible repeat in a fresh clock window");
+            .expect("fresh movement or Reaction window");
     }
 
     pub(super) fn pass(&mut self, revision: u64) {
@@ -184,15 +193,18 @@ impl Column {
     // The only possible enemy ZOC source here is a combined stack. Both
     // counters carry ammunition and are organized. Synthetic raw defense
     // values are scenario inputs, not ratings inferred from a tank model.
-    fn control(&self, hex: &str) -> Control {
-        let [tank, foot] = self.positions();
+    pub(super) fn control(&self, hex: &str) -> Control {
+        self.control_from(&self.tank().movement.hex, hex)
+    }
+
+    pub(super) fn control_from(&self, tank: &str, hex: &str) -> Control {
         let source = |raw_defense| contact::Source::Combat {
             stacking: 1,
             raw_defense,
             cohesion: 0,
             access: contact::Access::Enterable,
         };
-        if tank == foot && adjacent(&tank, hex) {
+        if tank == self.foot && adjacent(tank, hex) {
             contact::project(contact::Edge::Ordinary, &[source(1), source(10)]).unwrap()
         } else {
             Control::Clear
@@ -208,20 +220,24 @@ impl Column {
         )
     }
 
+    pub(super) fn site(&self, control: Control, dest: &str) -> Site {
+        Site {
+            enemy: control,
+            occupancy: if dest == self.foot {
+                contact::Occupancy::FriendlyCombat
+            } else {
+                contact::Occupancy::Empty
+            },
+        }
+    }
+
     fn step(&self, enemy: &Column, dest: &str) -> Progress {
         // A controlled origin would already have suspended this exercise.
         contact::step(
             contact::Mode::Movement(contact::Vacancy::None),
             contact::Mover::Combat,
             Progress::Continuing,
-            Site {
-                enemy: enemy.control(dest),
-                occupancy: if dest == self.foot {
-                    contact::Occupancy::FriendlyCombat
-                } else {
-                    contact::Occupancy::Empty
-                },
-            },
+            self.site(enemy.control(dest), dest),
         )
         .expect("ordinary Clear entry")
         .next
@@ -288,6 +304,19 @@ impl Column {
                 .spend(Spend::OwnVoluntaryMove, u32::from(cost))
                 .map_err(|_| Reject::Path)?;
         }
+        self.commit_stop(path, enemy, staged, true)
+    }
+
+    /// Ordinary movement uses OwnVoluntaryMove. Reaction's guard has
+    /// already applied ExemptMove to this same allowance for every entry.
+    pub(super) fn commit_stop(
+        &mut self,
+        path: &[String],
+        enemy: &Column,
+        staged: Allowance,
+        phasing: bool,
+    ) -> Result<Stop, Reject> {
+        let tank = self.tank();
         self.check_stack(path)?;
         let payment = self.stage_payment(&path[0], enemy)?;
         let refs: Vec<_> = path.iter().map(String::as_str).collect();
@@ -323,8 +352,8 @@ impl Column {
         };
         self.used += usize::from(dice.is_some());
         let dest = &receipt.movement.after.hex;
-        let controlled = self.step(enemy, dest) == Progress::Stopped;
-        let reaction = adjacent(dest, &enemy.tank().movement.hex);
+        let controlled = phasing && self.step(enemy, dest) == Progress::Stopped;
+        let reaction = phasing && adjacent(dest, &enemy.tank().movement.hex);
         Ok(Stop {
             dice: *dice,
             column: *column,

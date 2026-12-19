@@ -347,3 +347,278 @@ fn supply_mode_never_authorizes_free_moves_over_the_detailed_interface() {
     );
     assert_eq!(t.view("seat").unwrap(), before);
 }
+
+fn approach(setup: Setup) -> (LandCycle, Feedback) {
+    let mut g = first(setup);
+    let f = act(
+        &mut g,
+        Axis,
+        path(&["B1219", "B1220", "B1221", "B1222", "B1223", "B1224"]),
+    );
+    (g, f)
+}
+
+fn reply(g: &mut LandCycle, defender: Side, action: Action) -> Feedback {
+    let revision = g.reaction_view(defender).unwrap().revision;
+    g.respond(defender, revision, action).unwrap()
+}
+
+#[test]
+fn safe_and_breaking_private_checks_have_identical_views_until_commit() {
+    let mut setup = Setup::practice();
+    setup.axis.dice[0] = [6, 6];
+    let (mut broken, before_loss) = approach(setup);
+    let (mut safe, before_safe) = approach(Setup::practice());
+    assert_eq!(before_loss, before_safe);
+    assert!(before_loss.pending_response);
+    assert_eq!(before_loss.tank.tank.broken, 0);
+    assert_eq!(before_loss.tank.usable_half_cp(), 10);
+    assert_eq!(before_loss.tank.tank.cumulative_half_bp, 40);
+    assert_eq!(safe.boundary(), broken.boundary());
+    assert_eq!(
+        safe.reaction_view(Commonwealth),
+        broken.reaction_view(Commonwealth)
+    );
+    for g in [&mut safe, &mut broken] {
+        assert_eq!(g.actor(), None);
+        assert_eq!(g.reaction_actor(), Some(Commonwealth));
+        assert!(g.reaction_view(Axis).is_none());
+        for side in [Axis, Commonwealth] {
+            assert!(g.view(side).is_none());
+            assert!(g.settled_stop(side).is_none());
+        }
+        assert_eq!(g.submit(Axis, 0, Finish), Err(Reject::WrongSeat));
+    }
+    let escape = path(&["B1225", "B1125"]);
+    assert_eq!(
+        reply(&mut safe, Commonwealth, escape.clone()),
+        reply(&mut broken, Commonwealth, escape)
+    );
+    assert_eq!(safe.actor(), Some(Axis));
+    assert_eq!(broken.actor(), None);
+    assert_eq!(broken.settled_stop(Axis).unwrap().tank.broken, 1);
+    assert_eq!(
+        broken.boundary(),
+        Some(Boundary::AfterStop {
+            reaction_check: false,
+            enemy_control: false,
+            breakdown: true
+        })
+    );
+}
+
+#[test]
+fn private_defender_order_charges_once_then_real_own_movement_uses_same_ledger() {
+    let mut setup = Setup::practice();
+    setup.commonwealth.dice = vec![[1, 2], [1, 3]];
+    let (mut g, _) = approach(setup.clone());
+    let view = g.reaction_view(Commonwealth).unwrap();
+    assert_eq!(view.enemy_hexes, ["B1221", "B1224"]);
+    assert!(!view.paid);
+    let reply = reply(&mut g, Commonwealth, path(&["B1225", "B1125", "B1124"]));
+    assert_eq!(reply.controlled, None);
+    assert!(!reply.pending_response);
+    assert_eq!(reply.tank.movement.hex, "B1124");
+    assert_eq!(reply.tank.movement.remaining_half_cp, 22);
+    assert_eq!(reply.tank.tank.cumulative_half_bp, 16);
+    assert_eq!(reply.supply.as_ref().unwrap().fuel, 58);
+    let last = g.audit().attempts.last().unwrap();
+    assert!(last.reaction_reply);
+    assert_eq!(last.stop.unwrap().dice, Some([1, 2]));
+    assert_eq!(g.view(Axis).unwrap().enemy_hexes, ["B1124", "B1325"]);
+    assert_eq!(g.reaction_actor(), None);
+    assert_eq!(
+        g.respond(Commonwealth, view.revision, Pass),
+        Err(Reject::WrongSeat)
+    );
+    act(&mut g, Axis, Finish);
+    let current = g.view(Commonwealth).unwrap();
+    assert!(current.paid);
+    assert_eq!(current.tank.tank, reply.tank.tank);
+    let movement = act(&mut g, Commonwealth, path(&["B1124", "B1123"]));
+    assert_eq!(movement.supply, reply.supply);
+    assert_eq!(movement.tank.movement.remaining_half_cp, 18);
+    assert_eq!(movement.tank.tank.cumulative_half_bp, 24);
+    assert_eq!(
+        g.audit().attempts.last().unwrap().stop.unwrap().dice,
+        Some([1, 3])
+    );
+    act(&mut g, Commonwealth, Finish);
+    act(&mut g, Axis, Order(Choice::Second));
+    let next = g.view(Commonwealth).unwrap();
+    assert_eq!(next.stage, Stage::Second);
+    assert_eq!(next.tank.movement.hex, "B1123");
+    assert_eq!(next.supply, reply.supply);
+    assert_eq!(next.tank.tank.cumulative_half_bp, 0);
+    assert_eq!(next.tank.movement.remaining_half_cp, 30);
+    assert!(!next.paid);
+    assert_eq!(
+        LandCycle::replay(setup.clone(), g.audit()).unwrap().audit(),
+        g.audit()
+    );
+    let mut altered = g.audit().clone();
+    altered.attempts[2].reaction_reply = false;
+    assert_eq!(LandCycle::replay(setup, &altered).err(), Some(3));
+}
+
+#[test]
+fn holding_keeps_control_while_departure_lifts_it_and_joining_can_create_it() {
+    let blocked = Some(Boundary::AfterStop {
+        reaction_check: false,
+        enemy_control: true,
+        breakdown: false,
+    });
+    for stay in [true, false] {
+        let mut g = first(Setup::practice());
+        act(&mut g, Axis, path(&["B1219", "B1220", "B1221"]));
+        act(&mut g, Axis, Finish);
+        let stop = act(
+            &mut g,
+            Commonwealth,
+            path(&["B1225", "B1224", "B1223", "B1222"]),
+        );
+        assert_eq!(stop.controlled, Some(true));
+        let offer = g.reaction_view(Axis).unwrap();
+        assert!(offer.paid);
+        let order = if stay {
+            Pass
+        } else {
+            path(&["B1221", "B1220"])
+        };
+        let result = reply(&mut g, Axis, order);
+        assert_eq!(result.supply.unwrap().fuel, 58);
+        if stay {
+            assert_eq!(result.tank.tank, offer.tank.tank);
+            assert_eq!(result.tank.movement.remaining_half_cp, 22);
+            assert!(g.audit().attempts.last().unwrap().stop.is_none());
+            assert_eq!(g.boundary(), blocked);
+        } else {
+            assert_eq!(result.tank.movement.remaining_half_cp, 18);
+            assert_eq!(result.tank.tank.cumulative_half_bp, 24);
+            assert_eq!(
+                g.view(Commonwealth).unwrap().enemy_hexes,
+                ["B1220", "B1221"]
+            );
+            assert_eq!(g.boundary(), None);
+        }
+    }
+    let (mut g, movement) = approach(Setup::practice());
+    assert_eq!(movement.controlled, Some(false));
+    reply(&mut g, Commonwealth, path(&["B1225", "B1325"]));
+    assert_eq!(g.boundary(), blocked);
+}
+
+#[test]
+fn failed_replies_preserve_live_offer_and_replay_with_same_draw() {
+    let (mut g, _) = approach(Setup::practice());
+    let offer = g.reaction_view(Commonwealth).unwrap();
+    let r = offer.revision;
+    for (side, revision, action, expected) in [
+        (Axis, r, Pass, Reject::WrongSeat),
+        (Commonwealth, r - 1, Pass, Reject::Stale),
+        (Commonwealth, r, Repeat, Reject::OutsideWindow),
+        (
+            Commonwealth,
+            r,
+            path(&["B1225", "B1224", "B1223"]),
+            Reject::Path,
+        ),
+        (
+            Commonwealth,
+            r,
+            path(&["B1225", "B1125", "B1124", "B1123", "B1122", "B1221"]),
+            Reject::Path,
+        ),
+        (
+            Commonwealth,
+            r,
+            path(&[
+                "B1225", "B1125", "B1225", "B1125", "B1225", "B1125", "B1225", "B1125", "B1225",
+            ]),
+            Reject::Transit(transit::Error::Movement(
+                crate::protocol::Reject::OverBudget,
+            )),
+        ),
+    ] {
+        assert_eq!(g.respond(side, revision, action), Err(expected));
+        assert_eq!(g.reaction_view(Commonwealth).unwrap(), offer);
+        let a = g.audit().attempts.last().unwrap();
+        assert!(a.stop.is_none() && a.weather_draw.is_none());
+        assert_eq!(a.tanks, g.audit().attempts[1].tanks);
+        assert_eq!(a.supplies, g.audit().attempts[1].supplies);
+    }
+    let mut replay = LandCycle::replay(Setup::practice(), g.audit()).unwrap();
+    assert_eq!(replay.reaction_view(Commonwealth).unwrap(), offer);
+    for game in [&mut g, &mut replay] {
+        reply(game, Commonwealth, path(&["B1225", "B1125", "B1124"]));
+        act(game, Axis, Repeat);
+        act(game, Axis, path(&["B1224", "B1223"]));
+        let fresh = game.reaction_view(Commonwealth).unwrap();
+        assert!(fresh.revision > r);
+        assert_eq!(game.respond(Commonwealth, r, Pass), Err(Reject::Stale));
+        let second = reply(game, Commonwealth, path(&["B1124", "B1125"]));
+        assert_eq!(second.tank.tank.cumulative_half_bp, 24);
+        assert_eq!(second.supply.unwrap().fuel, 58);
+    }
+    assert_eq!(replay.audit(), g.audit());
+}
+
+#[test]
+fn failed_payment_or_draw_cannot_charge_reaction_and_defender_loss_suspends() {
+    for err in [Reject::InsufficientSupply, Reject::Referee] {
+        let mut s = Setup::practice();
+        if err == Reject::Referee {
+            s.commonwealth.dice.clear();
+        } else {
+            s.commonwealth.supply.as_mut().unwrap().fuel = 1;
+        }
+        let (mut g, _) = approach(s);
+        let offer = g.reaction_view(Commonwealth).unwrap();
+        assert_eq!(
+            g.respond(Commonwealth, offer.revision, path(&["B1225", "B1125"])),
+            Err(err)
+        );
+        assert_eq!(g.reaction_view(Commonwealth).unwrap(), offer);
+        let held = reply(&mut g, Commonwealth, Pass);
+        assert_eq!(held.supply, offer.supply);
+        assert_eq!(held.tank.tank, offer.tank.tank);
+        assert_eq!(g.actor(), Some(Axis));
+    }
+    let mut s = Setup::practice();
+    s.commonwealth.dice[0] = [6, 6];
+    let (mut g, _) = approach(s);
+    let moved = reply(&mut g, Commonwealth, path(&["B1225", "B1125"]));
+    assert_eq!(moved.tank.tank.broken, 1);
+    assert_eq!(moved.tank.usable_half_cp(), 0);
+    assert_eq!(moved.tank.movement.remaining_half_cp, 26);
+    assert_eq!(g.settled_stop(Commonwealth), Some(moved.tank));
+    assert_eq!(g.actor(), None);
+    assert_eq!(g.reaction_actor(), None);
+}
+
+#[test]
+fn an_approaching_stack_newly_projecting_control_stays_unresolved() {
+    let mut g = first(Setup::practice());
+    act(&mut g, Axis, Pass);
+    act(&mut g, Axis, Finish);
+    act(
+        &mut g,
+        Commonwealth,
+        path(&["B1225", "B1224", "B1223", "B1222"]),
+    );
+    act(&mut g, Commonwealth, Finish);
+    act(&mut g, Axis, Order(Choice::First));
+    let f = act(&mut g, Axis, path(&["B1219", "B1220", "B1221"]));
+    assert!(f.pending_response);
+    assert_eq!(g.reaction_actor(), None);
+    assert_eq!(g.actor(), None);
+    assert_eq!(g.respond(Commonwealth, 1, Pass), Err(Reject::WrongSeat));
+    assert_eq!(g.settled_stop(Axis), None);
+    assert!(matches!(
+        g.boundary(),
+        Some(Boundary::AfterStop {
+            reaction_check: true,
+            ..
+        })
+    ));
+}
