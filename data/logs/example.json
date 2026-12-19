@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "form": "vehicle-repair",
+  "entries": [
+    {
+      "actor": "Example clerk",
+      "turn": "1",
+      "stage": "A",
+      "values": {
+        "vehicles.01.location": "Workshop A",
+        "vehicles.01.type": "Light truck",
+        "vehicles.01.count": "3",
+        "vehicles.01.state": "Inspection",
+        "vehicles.02.location": "Workshop B",
+        "vehicles.02.type": "Heavy truck",
+        "vehicles.02.count": "1",
+        "vehicles.02.state": "Awaiting parts"
+      },
+      "note": "Sample entries for checking the form. Verify the remaining vehicle count.",
+      "at": "2026-01-01T12:00:00+00:00"
+    },
+    {
+      "actor": "Example reviewer",
+      "turn": "1",
+      "stage": "B",
+      "values": {
+        "vehicles.01.count": "2"
+      },
+      "note": "Count corrected from three to two.",
+      "at": "2026-01-01T12:15:00+00:00"
+    }
+  ]
+}
