@@ -1,18 +1,18 @@
 # Evidence by section
 
-1765 indexed items · 17 independently reviewed · 17 open issues in the annotated subset.
+1765 indexed items · 17 independently reviewed · 22 open issues in the annotated subset.
 
 Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states, headings and source anchors. Use `show rule-52-6` for one full record. [Status guide](evidence.md) · [Coverage](../data/evidence/coverage.json)
 
 | Section | PDF start | Items | Draft | Disputed | Reviewed |
 |---|---:|---:|---:|---:|---:|
-| [1 · INTRODUCTION](../data/rules/land.md#rule-1-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 1 | 0 | 0 | 0 |
-| [2 · HOW TO PLAY THE GAME](../data/rules/land.md#rule-2-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 5 | 0 | 0 | 1 |
+| [1 · INTRODUCTION](../data/rules/land.md#rule-1-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 1 | 1 | 0 | 0 |
+| [2 · HOW TO PLAY THE GAME](../data/rules/land.md#rule-2-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 5 | 4 | 0 | 1 |
 | [3 · GLOSSARY AND UNIT DEFINITIONS](../data/rules/land.md#rule-3-0) | [5](../source/CampaignNorthAfrica.pdf#page=5) | 20 | 0 | 0 | 0 |
 | [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 0 | 0 | 0 |
 | [5 · THE SEQUENCE OF PLAY (Land Game)](../data/rules/land.md#rule-5-0) | [11](../source/CampaignNorthAfrica.pdf#page=11) | 3 | 0 | 0 | 1 |
 | [6 · THE CAPABILITY POINT SYSTEM](../data/rules/land.md#rule-6-0) | [12](../source/CampaignNorthAfrica.pdf#page=12) | 20 | 0 | 0 | 0 |
-| [7 · INITIATIVE](../data/rules/land.md#rule-7-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 9 | 0 | 0 | 6 |
+| [7 · INITIATIVE](../data/rules/land.md#rule-7-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 9 | 2 | 1 | 6 |
 | [8 · LAND MOVEMENT](../data/rules/land.md#rule-8-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 82 | 10 | 10 | 9 |
 | [9 · STACKING](../data/rules/land.md#rule-9-0) | [16](../source/CampaignNorthAfrica.pdf#page=16) | 25 | 0 | 0 | 0 |
 | [10 · ZONES OF CONTROL](../data/rules/land.md#rule-10-0) | [17](../source/CampaignNorthAfrica.pdf#page=17) | 25 | 0 | 0 | 0 |

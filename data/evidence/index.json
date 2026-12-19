@@ -8,7 +8,7 @@
       "number": "1.0",
       "title": "INTRODUCTION",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 4,
@@ -20,14 +20,167 @@
         "markdown": "data/rules/land.md#rule-1-0",
         "ocr": "data/ocr/004.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "orientation-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "purpose",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              26,
+              220,
+              218
+            ],
+            "verbatim": "[1.0] INTRODUCTION\nThe Campaign for North Africa is a simulation of operations in Libya and Egypt from 1940 through early 1943. CNA was designed as a definitive simulation; it was intended for the sophisticated wargamer and the serious student of history. As such, CNA is the most logistically-oriented game ever designed and may be considered by some to be overly complex. Actually, the game system itself is quickly absorbed and most experienced Players will have little problem understanding how to play the game. At the same time, there is a ferocious amount of information for the Players to digest and use, and the assimilation and coordination of all this information is what makes CNA so formative, so challenging, and so (hopefully) enlightening. Very little has been abstracted; CNA contains more hard information on the subject than any other single source encountered by the SPI design staff.",
+            "confidence": "high"
+          },
+          {
+            "id": "staffing",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              218,
+              220,
+              302
+            ],
+            "verbatim": "The Campaign for North Africa is not a game for one, two, or even three players. This is a multi-Player game in the true sense of the word. It is recommended, for maximum playability and efficiency, that, on each side, one person be assigned to Logistics, one person to Air Forces command, and at least three Players to Land Forces command (again per side). It is also firmly suggested that there be at least one calculator available.",
+            "confidence": "high"
+          },
+          {
+            "id": "teaching",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              302,
+              220,
+              351
+            ],
+            "verbatim": "It should be stated here that although the rules are quite long, CNA is quite an easy game to explain to somebody. By this, we mean that someone who is familiar with the rules can tell other Players how to play with remarkable ease.",
+            "confidence": "high"
+          },
+          {
+            "id": "scale",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              351,
+              220,
+              390
+            ],
+            "verbatim": "Each hex represents approximately eight kilometers; each Game-Turn represents one week of “real” time. Units range in size from companies (approximately 100 men) to divisions (15,000).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "subject",
+            "readings": [
+              "purpose",
+              "teaching"
+            ],
+            "modality": "commentary",
+            "normalized": "CNA covers operations in Libya and Egypt from 1940 through early 1943. The designers emphasize logistics and coordinating information, and say a reader familiar with the rules can explain play easily.",
+            "scope": "Subject, audience and learning the system",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "staffing",
+            "readings": [
+              "staffing"
+            ],
+            "modality": "guidance",
+            "normalized": "The introduction discourages play by one to three people. For each side it recommends one person for Logistics, one for Air Forces command and at least three for Land Forces command. It also recommends having at least one calculator available.",
+            "scope": "Organizing a multiplayer game",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Before play",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "map-time",
+            "readings": [
+              "scale"
+            ],
+            "modality": "definition",
+            "normalized": "A hex represents approximately eight kilometers. A Game-Turn represents one week of real time.",
+            "scope": "Map and simulated time scales",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "unit-size",
+            "readings": [
+              "scale"
+            ],
+            "modality": "definition",
+            "normalized": "Units range from companies of approximately 100 men to divisions of 15,000.",
+            "scope": "Unit scale",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-2-3",
+            "relation": "context",
+            "reason": "The playtesters give a separate recommendation of four to five people per side."
+          },
+          {
+            "target": "rule-5-1",
+            "relation": "context",
+            "reason": "The Game-Turn description qualifies the simulated week as approximate."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR uses parentheses for the section number and garbles the quotation marks around “real”. The reading copy restores the printed brackets and quotation marks.",
+          "A small mark before “familiar” on the scan appears to be noise. The reading copy omits it."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-2-0",
       "number": "2.0",
       "title": "HOW TO PLAY THE GAME",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 4,
@@ -39,14 +192,63 @@
         "markdown": "data/rules/land.md#rule-2-0",
         "ocr": "data/ocr/004.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "orientation-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "opening",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              411,
+              220,
+              516
+            ],
+            "verbatim": "[2.0] HOW TO PLAY THE GAME\nCOMMENTARY:\nCNA is a game unlike any other that SPI has published in the past. This Section serves as an orientation for the prospective Player (or, at least, rules reader), to provide a basic overview of what is involved in the game and how it is organized.\nCASES:",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "purpose",
+            "readings": [
+              "opening"
+            ],
+            "modality": "commentary",
+            "normalized": "Section 2 introduces prospective players and readers to what the game involves and how it is organized.",
+            "scope": "Orientation preceding the numbered cases",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-2-1",
+            "relation": "context",
+            "reason": "The first case describes the structure and suggested reading order."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-2-1",
       "number": "2.1",
       "title": "Organization of the Rules and How They Should Be Read",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 4,
@@ -58,14 +260,306 @@
         "markdown": "data/rules/land.md#rule-2-1",
         "ocr": "data/ocr/004.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "orientation-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "organization",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              517,
+              220,
+              625
+            ],
+            "verbatim": "[2.1] ORGANIZATION OF THE RULES AND HOW THEY SHOULD BE READ\nThis Section of the rules (2.0) is divided into three parts. The second part discusses how the game is set-up. The third part explains what is involved in actually playing the game. Things are explained in very general terms; the intention of this Section is to give Players a broad overview of what the game is like and what sort of effort is required to learn and play it.",
+            "confidence": "high"
+          },
+          {
+            "id": "glossary",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              625,
+              220,
+              709
+            ],
+            "verbatim": "Section 3.0 is a glossary which is intended to both explain terms utilized in the play of the game and to explain their relationship to each other. The glossary should be perused before the rest of the rules, but some definitions will not be completely clear until the reader has absorbed pertinent Sections of the rules. The glossary is intended to serve both as an introduction and as a constant guide to Players in reference to specific Sections.",
+            "confidence": "high"
+          },
+          {
+            "id": "equipment",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              709,
+              220,
+              730
+            ],
+            "verbatim": "Section 4.0 describes the game equipment and details how the game should be set-up.",
+            "confidence": "high"
+          },
+          {
+            "id": "sequence-start",
+            "page": 4,
+            "column": 1,
+            "box_pt": [
+              38,
+              730,
+              220,
+              751
+            ],
+            "verbatim": "Section 5.0 includes the “Sequence of Play.” This is basically an outline of a single Game-Turn. It",
+            "confidence": "high"
+          },
+          {
+            "id": "sequence-end",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              23,
+              407,
+              52
+            ],
+            "verbatim": "should also be read before the rest of the rules, but will be most useful as a guide to the Players in their actual play of the game.",
+            "confidence": "high"
+          },
+          {
+            "id": "modules",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              52,
+              407,
+              245
+            ],
+            "verbatim": "Sections 6.0 to 32.0 include all of the rules necessary to play the Land Game. The Land Game includes abstracted and relatively simple supply rules, and very simple air power rules. Sections 33.0 to 47.0 encompass the Air Game, which involves individual planes and pilots, and all of the effects of their presence. Sections 48.0 to 58.0 constitute the Logistics Game, which substitutes a highly realistic and intensive supply system to replace the abstract utilized if the Land Game alone is played. It is possible to play the Land Game on its own, or to combine the Land and Air Games, or to combine the Logistics Game with either the Land Game or with the Land and Air Games. Sections 59.0 to 65.0 are the five Scenario Groups. One Scenario is the entire 111 Game-Turn campaign from September 1940 (date of the Italian invasion of Egypt) on. Other Scenarios are smaller “slices” of the complete Campaign Game which can be played to a decision in considerably less time than the entire game.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "overview",
+            "readings": [
+              "organization"
+            ],
+            "modality": "commentary",
+            "normalized": "The text describes §2.0 in three parts, with setup second and actual play third. It gives a general sense of the effort involved in learning and playing.",
+            "scope": "Printed description of §2.0",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "glossary",
+            "readings": [
+              "glossary"
+            ],
+            "modality": "guidance",
+            "normalized": "Read the §3.0 glossary first and consult it throughout play. Some definitions become clear only after reading the relevant sections.",
+            "scope": "Terms and their relationships",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Before reading the remaining rules and as a reference",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "equipment",
+            "readings": [
+              "equipment"
+            ],
+            "modality": "commentary",
+            "normalized": "Section 4.0 describes equipment and setup.",
+            "scope": "Rulebook organization",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "sequence",
+            "readings": [
+              "sequence-start",
+              "sequence-end"
+            ],
+            "modality": "guidance",
+            "normalized": "Read the §5.0 Sequence of Play before the rest of the rules. Use its outline of one Game-Turn as a guide during play.",
+            "scope": "Learning the sequence",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Before reading the remaining rules and during play",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "rule-groups",
+            "readings": [
+              "modules"
+            ],
+            "modality": "definition",
+            "normalized": "The Land Game (§§6.0–32.0) includes simplified supply and air rules. The Air Game (§§33.0–47.0) covers individual aircraft, pilots and their effects. The Logistics Game (§§48.0–58.0) replaces abstract supply with a detailed system.",
+            "scope": "Rule groups described in the orientation",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "combinations",
+            "readings": [
+              "modules"
+            ],
+            "modality": "permission",
+            "normalized": "The Land Game may be played alone or with either or both of the Air and Logistics Games.",
+            "scope": "Game combinations",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Choosing which games to combine",
+            "preconditions": null,
+            "legal_choices": [
+              "Land",
+              "Land and Air",
+              "Land and Logistics",
+              "Land, Air and Logistics"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "scenarios",
+            "readings": [
+              "modules"
+            ],
+            "modality": "commentary",
+            "normalized": "The text describes §§59.0–65.0 as five Scenario Groups. The full campaign spans 111 Game-Turns beginning in September 1940, when Italy invaded Egypt. Other scenarios cover shorter portions of the campaign.",
+            "scope": "Overview of scenarios and campaign length",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-2-0",
+            "relation": "explicit",
+            "reason": "The case describes the organization of its own section."
+          },
+          {
+            "target": "rule-3-0",
+            "relation": "explicit",
+            "reason": "Glossary and unit definitions."
+          },
+          {
+            "target": "rule-4-0",
+            "relation": "explicit",
+            "reason": "Equipment and setup."
+          },
+          {
+            "target": "rule-5-0",
+            "relation": "explicit",
+            "reason": "Sequence of Play."
+          },
+          {
+            "target": "rule-6-0",
+            "relation": "explicit",
+            "reason": "Start of the stated Land Game range."
+          },
+          {
+            "target": "rule-32-0",
+            "relation": "explicit",
+            "reason": "End of the stated Land Game range."
+          },
+          {
+            "target": "rule-33-0",
+            "relation": "explicit",
+            "reason": "Start of the stated Air Game range."
+          },
+          {
+            "target": "rule-47-0",
+            "relation": "explicit",
+            "reason": "End of the stated Air Game range."
+          },
+          {
+            "target": "rule-48-0",
+            "relation": "explicit",
+            "reason": "Start of the stated Logistics Game range."
+          },
+          {
+            "target": "rule-58-0",
+            "relation": "explicit",
+            "reason": "End of the stated Logistics Game range."
+          },
+          {
+            "target": "rule-59-0",
+            "relation": "explicit",
+            "reason": "Start of the stated scenario range."
+          },
+          {
+            "target": "rule-65-0",
+            "relation": "explicit",
+            "reason": "End of the stated scenario range."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The reading copy uses title case for the uppercase heading. Raw OCR adds a dot after “the” in “the rest of the rules”, reads “includes” as “incltides” and garbles the closing quotation marks around “slices”.",
+          "The scan describes three parts but prints four numbered cases through §2.4. The description is retained without dropping the separate Playing Time case."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-2-2",
       "number": "2.2",
       "title": "How the Game Is Set Up",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 4,
@@ -77,7 +571,332 @@
         "markdown": "data/rules/land.md#rule-2-2",
         "ocr": "data/ocr/004.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "orientation-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "preparation",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              247,
+              407,
+              337
+            ],
+            "verbatim": "[2.2] HOW THE GAME IS SET UP\nThere are two basic — and vital — prerequisites for playing CNA: time and people.\nPreparing to play a game of CNA will take a great deal of effort. Indeed, this game cannot be played without considerable preparation, both in preparing the parts of the game for play and also in planning strategies and organizing a workable division of labor and logistics system.",
+            "confidence": "high"
+          },
+          {
+            "id": "status",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              337,
+              407,
+              485
+            ],
+            "verbatim": "Basically, there are very few counters representing units in play on the map at any one time. However, unlike many other SPI games, the counter on the map does not include all of the information about the unit it represents is necessary to play CNA. Au contraire!! In order to play CNA, the Players are required to keep track, on paper, of a myriad of details concerning the status of their units, including (but not limited to) the current strength of that unit, subsidiary units attached to that unit, the unit’s current morale level and its supply status, and numerous concomitant factors. (For example, under the category “supply status,” a current record of how many trucks one must keep carrying water, fuel, ammo and stores are attached to a given unit.)",
+            "confidence": "high"
+          },
+          {
+            "id": "logs",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              489,
+              407,
+              627
+            ],
+            "verbatim": "Setting up the game involves compiling the information pertaining to each unit needed in the scenario. Provided with the game are three TOE Log Sheets; these forms are designed to store all such necessary information. Each of the three types of TOE Log Sheets is designed for a specific type or size of unit. In order to play CNA, it will be necessary for the Players to manufacture additional Log Sheets; they may wish to design their own or simply copy those provided. Most of the information that must be written on the Log Sheets will be found on the Organization/Arrival Chart (4.45) and within the Scenario Rules Section itself. One Log Sheet will be required for each counter on the map.",
+            "confidence": "high"
+          },
+          {
+            "id": "materials",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              627,
+              407,
+              685
+            ],
+            "verbatim": "Aside from getting all the components set up and all the TOE and supply sheets filled out, Players should be aware that they will need a goodly number of pencils (with erasers) and a hefty supply of scratch paper. A large supply of stamina might also come in handy.",
+            "confidence": "high"
+          },
+          {
+            "id": "study-start",
+            "page": 4,
+            "column": 2,
+            "box_pt": [
+              221,
+              685,
+              407,
+              751
+            ],
+            "verbatim": "In getting ready to play a Scenario, all the Players should have a fairly good working knowledge of the rules before they start. To do that, look through the charts and tables — and especially the TOE and OA Sheets — and familiarize yourself with them. The first few sections of the rules (1.0 through 5.0) are written to familiarize the Player",
+            "confidence": "high"
+          },
+          {
+            "id": "study-end",
+            "page": 4,
+            "column": 3,
+            "box_pt": [
+              410,
+              22,
+              590,
+              32
+            ],
+            "verbatim": "with game terms and the system of play in general.",
+            "confidence": "high"
+          },
+          {
+            "id": "practice",
+            "page": 4,
+            "column": 3,
+            "box_pt": [
+              410,
+              32,
+              590,
+              134
+            ],
+            "verbatim": "Do not be fazed by the sheer weight of the game; play actually flows quite smoothly once the system is digested. Above all, get everyone organized; it is difficult to overstate the necessity for this. For those just wishing to see how the game works, it is suggested that they use the first Scenario, The Italian Offensive (60.0). Set it up, work out your TOE Log Sheets, and push the counters around to see what is supposed to happen. At the end of an hour or two you should be fairly fluent in the system.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "preparation",
+            "readings": [
+              "preparation",
+              "materials"
+            ],
+            "modality": "guidance",
+            "normalized": "Allow time and people to prepare the components, plan strategy, divide work, organize logistics and fill out TOE and supply sheets. Have pencils with erasers and scratch paper available.",
+            "scope": "Preparing to play",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Before play",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "unit-status",
+            "readings": [
+              "status"
+            ],
+            "modality": "requirement",
+            "normalized": "Keep current paper records for each unit. These must cover at least its strength, attached subsidiary units, morale and supply status. The counter alone gives incomplete information.",
+            "scope": "Players’ own units",
+            "actor": [
+              "Players"
+            ],
+            "timing": "During play",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "truck-example",
+            "readings": [
+              "status"
+            ],
+            "modality": "example",
+            "normalized": "The supply example concerns the current number of trucks attached to a unit carrying water, fuel, ammunition and stores.",
+            "scope": "Paper records of supply status",
+            "actor": [
+              "Players"
+            ],
+            "timing": "During play",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "scenario-data",
+            "readings": [
+              "logs"
+            ],
+            "modality": "requirement",
+            "normalized": "Compile information for each unit the scenario needs. The Organization/Arrival Chart (§4.45) and the scenario rules provide most of the information for the logs.",
+            "scope": "Unit information for the chosen scenario",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Setup",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "log-types",
+            "readings": [
+              "logs"
+            ],
+            "modality": "definition",
+            "normalized": "The three supplied TOE Log Sheet types each serve a particular unit type or size.",
+            "scope": "TOE Log Sheets",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "log-count",
+            "readings": [
+              "logs"
+            ],
+            "modality": "requirement",
+            "normalized": "Prepare additional Log Sheets. One Log Sheet is required for each counter on the map.",
+            "scope": "Log Sheet provision",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Setup",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "log-design",
+            "readings": [
+              "logs"
+            ],
+            "modality": "permission",
+            "normalized": "Players may design their own Log Sheets or copy the supplied ones.",
+            "scope": "Preparing additional Log Sheets",
+            "actor": [
+              "Players"
+            ],
+            "timing": "Setup",
+            "preconditions": null,
+            "legal_choices": [
+              "Design original sheets",
+              "Copy supplied sheets"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "study",
+            "readings": [
+              "study-start",
+              "study-end",
+              "practice"
+            ],
+            "modality": "guidance",
+            "normalized": "Organize the group and learn the rules before starting. Review the charts and tables, especially the TOE and OA Sheets. Sections 1.0 through 5.0 introduce terminology and the system of play.",
+            "scope": "Preparing for a scenario",
+            "actor": [
+              "All Players"
+            ],
+            "timing": "Before starting the scenario",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "practice",
+            "readings": [
+              "practice"
+            ],
+            "modality": "guidance",
+            "normalized": "For an introduction, the authors suggest setting up The Italian Offensive (§60.0), preparing TOE logs and moving counters to learn the system. They estimate an hour or two to become familiar with it.",
+            "scope": "Learning exercise",
+            "actor": [
+              "Players"
+            ],
+            "timing": "When learning the system",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-4-45",
+            "relation": "explicit",
+            "reason": "The text points to the Organization/Arrival Chart for log information."
+          },
+          {
+            "target": "rule-1-0",
+            "relation": "explicit",
+            "reason": "Start of the introductory reading range."
+          },
+          {
+            "target": "rule-5-0",
+            "relation": "explicit",
+            "reason": "End of the introductory reading range."
+          },
+          {
+            "target": "rule-60-0",
+            "relation": "explicit",
+            "reason": "The orientation calls its suggested introduction “The Italian Offensive” and cites this scenario group."
+          },
+          {
+            "target": "addendum-3-61",
+            "relation": "addendum",
+            "reason": "The obligation to record unit status grants no general access to opposing counter information."
+          },
+          {
+            "target": "addendum-3-62",
+            "relation": "addendum",
+            "reason": "The limited intelligence list covers trucks and supply information."
+          }
+        ],
+        "addenda": [
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "discrepancies": [
+          "The reading copy uses title case for the uppercase heading. It joins the separate paragraph beginning “Setting up the game” to the preceding example, reads “to a given unit” as “toa given unit” and inserts a space at the line break in “Organization/Arrival”.",
+          "The scan itself has the awkward phrases “the unit it represents is necessary” and “how many trucks one must keep carrying water, fuel, ammo and stores are attached”. Both are retained.",
+          "Raw OCR includes stray marks in the right margin and at the column break before “with game terms”. The introductory sentence continues from the middle column into the right column."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-2-3",
@@ -442,7 +1261,7 @@
       "number": "2.4",
       "title": "Playing Time",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 4,
@@ -454,7 +1273,108 @@
         "markdown": "data/rules/land.md#rule-2-4",
         "ocr": "data/ocr/004.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "orientation-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "estimates",
+            "page": 4,
+            "column": 3,
+            "box_pt": [
+              410,
+              681,
+              590,
+              750
+            ],
+            "verbatim": "[2.4] PLAYING TIME\nTo play the entire course of Campaign for North Africa will take at least twelve hundred hours (that’s 1200)! Probably more, and that’s just playing time. Each Game-Turn takes about 10 hours, perhaps less when there is little movement or combat (we have completed a full Game-Turn in under",
+            "confidence": "high"
+          },
+          {
+            "id": "continuation",
+            "page": 5,
+            "column": 1,
+            "box_pt": [
+              22,
+              28,
+              204,
+              95
+            ],
+            "verbatim": "two hours, but that was because both sides were logistically exhausted). This is a long game. It takes a lot of involvement to play, but we feel that the involvement will be worthwhile because CNA allows the players to make all the operational and strategic decisions that the original commanders had to make.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "duration",
+            "readings": [
+              "estimates"
+            ],
+            "modality": "commentary",
+            "normalized": "The authors estimate at least 1,200 hours of playing time for the full campaign and about 10 hours per Game-Turn. Less movement or combat may shorten a turn.",
+            "scope": "Real-world playing time",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "short-turn",
+            "readings": [
+              "estimates",
+              "continuation"
+            ],
+            "modality": "example",
+            "normalized": "The authors completed a full Game-Turn in under two hours because both sides were logistically exhausted.",
+            "scope": "Reported playing time for one full Game-Turn",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "involvement",
+            "readings": [
+              "continuation"
+            ],
+            "modality": "commentary",
+            "normalized": "The authors consider the time worthwhile because players can make all the operational and strategic decisions faced by the original commanders.",
+            "scope": "Authors’ assessment of the time commitment",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-5-1",
+            "relation": "context",
+            "reason": "The simulated duration of a Game-Turn is distinct from playing time."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The reading copy uses title case for the uppercase heading. On p. 5, raw OCR and the reading copy render a mark before “takes” as a quotation mark and italic “all” as “a//”. The example continues directly from “under” on p. 4 to “two hours” on p. 5."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-3-0",
@@ -1798,7 +2718,7 @@
       "number": "7.0",
       "title": "INITIATIVE",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1810,14 +2730,95 @@
         "markdown": "data/rules/land.md#rule-7-0",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "initiative-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "general",
+            "page": 13,
+            "column": 2,
+            "box_pt": [
+              214,
+              492,
+              389,
+              605
+            ],
+            "verbatim": "[7.0] INITIATIVE GENERAL RULE: Initiative is an abstract, numerical rating representative of the strategic leadership capabilities of a given army. It is used, in the game, to determine who has the choice to act first within a given Operations Stage. The fact that a Player has the ability to choose when he will move is a great advantage, and the army with better initiative will often find that it has the upper hand operationally — if not materially.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "rating",
+            "readings": [
+              "general"
+            ],
+            "modality": "definition",
+            "normalized": "Initiative is a numerical abstraction of an army’s strategic leadership. It determines who has the choice to act first within an Operations Stage.",
+            "scope": "Initiative",
+            "actor": [
+              "Player"
+            ],
+            "timing": "Within a given Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "advantage",
+            "readings": [
+              "general"
+            ],
+            "modality": "commentary",
+            "normalized": "The author describes choosing when to move as an operational advantage that need not imply material superiority.",
+            "scope": "General explanation",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-11",
+            "reason": "The holder can choose first or last.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-12",
+            "reason": "The same holder chooses separately for all three stages of the Game-Turn.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-2",
+            "reason": "The separate chart supplies the ratings.",
+            "relation": "context"
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR reads “17.0]” and inserts an apostrophe before “given army.” The scan reads “[7.0]” and “of a given army.”"
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-1",
       "number": "7.1",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1829,7 +2830,81 @@
         "markdown": "data/rules/land.md#rule-7-1",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "initiative-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "heading",
+            "page": 13,
+            "column": 2,
+            "box_pt": [
+              214,
+              609,
+              387,
+              622
+            ],
+            "verbatim": "[7.1] THE MECHANICS OF INITIATIVE",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "heading",
+            "readings": [
+              "heading"
+            ],
+            "modality": "commentary",
+            "normalized": "This heading groups cases 7.11 through 7.16. It contains no separate instruction.",
+            "scope": "Section structure",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-11",
+            "reason": "Choice of move order.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-12",
+            "reason": "Game-Turn duration.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-13",
+            "reason": "Rating dependence.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-14",
+            "reason": "Roll, ties and example.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-15",
+            "reason": "Scenario openings.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-16",
+            "reason": "Player A and Player B.",
+            "relation": "context"
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-11",
@@ -2528,7 +3603,7 @@
       "number": "7.2",
       "title": "Initiative Ratings Chart",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 13,
@@ -2540,7 +3615,510 @@
         "markdown": "data/rules/land.md#rule-7-2",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "initiative-source-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "pointer",
+            "page": 13,
+            "column": 3,
+            "box_pt": [
+              400,
+              278,
+              577,
+              320
+            ],
+            "verbatim": "[7.2] INITIATIVE RATINGS CHART This chart lists the Axis and CW initiative ratings for all units at any given point in the game. (See Separate Sheets)",
+            "confidence": "high"
+          },
+          {
+            "id": "chart",
+            "page": 97,
+            "column": 1,
+            "box_pt": [
+              41,
+              33,
+              293,
+              222
+            ],
+            "verbatim": "[7.2] INITIATIVE RATINGS CHART\nPlayer Situation Initiative Rating\nCommonwealth Game-Turns 1 thru 42 incl. 3\nCommonwealth Game-Turns 43 thru 90 incl. 4\nCommonwealth Game-Turns 91 thru 111 incl. 5\nAxis Rommel counter on the Game-Maps* 6\nAxis German land combat units but no Rommel counter on the Game-Maps* 3\nAxis No German combat units or Rommel counter on the Game-Maps* 1\n*The Holding Boxes on Game-Map A for Tripoli/Tunisia region are not part of the Game-Maps for this purpose.",
+            "confidence": "high"
+          },
+          {
+            "id": "absence",
+            "page": 42,
+            "column": 3,
+            "box_pt": [
+              403,
+              598,
+              579,
+              682
+            ],
+            "verbatim": "In addition to the above, there is a chance that Rommel has been called back to Berlin or has flown to Germany for health reasons. At the beginning of each Game-Turn that Rommel is present the Axis Player rolls two dice. If he rolls a 12 Rommel is in Germany, and the Axis Initiative falls to 3 for that Game-Turn. Rommel returns the next Game-Turn (unless the Player throws another 12).",
+            "confidence": "high"
+          },
+          {
+            "id": "opening-60",
+            "page": 79,
+            "column": 2,
+            "box_pt": [
+              219,
+              649,
+              395,
+              701
+            ],
+            "verbatim": "[60.6] INITIATIVE For this Scenario Group, the Italian Player has the Initiative for the entire first Game-Turn. Starting with the second Game-Turn, players determine Initiative as per the rules for such.",
+            "confidence": "high"
+          },
+          {
+            "id": "opening-61",
+            "page": 81,
+            "column": 3,
+            "box_pt": [
+              406,
+              181,
+              583,
+              224
+            ],
+            "verbatim": "[61.5] INITIATIVE The Axis Player has the Initiative through the end of Game-turn 27. Players roll for Initiative starting with Game-Turn 28.",
+            "confidence": "high"
+          },
+          {
+            "id": "opening-62",
+            "page": 84,
+            "column": 2,
+            "box_pt": [
+              211,
+              427,
+              389,
+              496
+            ],
+            "verbatim": "[62.7] INITIATIVE Historically, the Commonwealth Player should have the Initiative for the first OpStage. However, the Players may roll in the normal manner to determine who has initiative in that OpStageif they prefer. In each OpStage after the first, the Players roll the die as per normal procedure.",
+            "confidence": "high"
+          },
+          {
+            "id": "opening-63",
+            "page": 87,
+            "column": 2,
+            "box_pt": [
+              218,
+              192,
+              394,
+              270
+            ],
+            "verbatim": "[63.6] INITIATIVE Historically, the Germans had the initiative during the first OpStage of this scenario. However, the Players may at their discretion roll the die to determine who has the iniative on the first OpStage. (If the Commonwealth Player gains the initiative for the fist week, it will be even more depressing than usual for the Axis Player, of course.)",
+            "confidence": "high"
+          },
+          {
+            "id": "opening-64",
+            "page": 88,
+            "column": 2,
+            "box_pt": [
+              216,
+              248,
+              393,
+              309
+            ],
+            "verbatim": "[64.4] INITIATIVE The Players determine Initiative using the information provided in Section 60.0 or 61.0 depending upon where they are starting their campaign. Iniative is determined normally once the restrictions in the appropriate section expire.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "source",
+            "readings": [
+              "pointer",
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "The separate sheet lists Axis and CW Initiative Ratings for all units at any given point in the game. PDF p. 97, upper left, is chart 7.2 in data/chart-readings/p097/assessment.json. The chart reading reuses the matching a.json and b.json cells and note in that directory, in row order. The assessment covers print and marker placement only.",
+            "scope": "Chart identification and provenance",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cw-1",
+            "readings": [
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "Commonwealth rating 3 applies from Game-Turn 1 through 42 inclusive.",
+            "scope": "Commonwealth Initiative Rating",
+            "actor": [
+              "Commonwealth"
+            ],
+            "timing": "Game-Turns 1–42 inclusive",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cw-43",
+            "readings": [
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "Commonwealth rating 4 applies from Game-Turn 43 through 90 inclusive.",
+            "scope": "Commonwealth Initiative Rating",
+            "actor": [
+              "Commonwealth"
+            ],
+            "timing": "Game-Turns 43–90 inclusive",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cw-91",
+            "readings": [
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "Commonwealth rating 5 applies from Game-Turn 91 through 111 inclusive.",
+            "scope": "Commonwealth Initiative Rating",
+            "actor": [
+              "Commonwealth"
+            ],
+            "timing": "Game-Turns 91–111 inclusive",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "axis-6",
+            "readings": [
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "Axis rating 6.",
+            "scope": "Axis Initiative Rating",
+            "actor": [
+              "Axis"
+            ],
+            "timing": null,
+            "preconditions": [
+              "The Rommel counter is on the Game-Maps."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Exclude the Holding Boxes on Game-Map A for the Tripoli/Tunisia region from the Game-Maps for this purpose."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "axis-3",
+            "readings": [
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "Axis rating 3.",
+            "scope": "Axis Initiative Rating",
+            "actor": [
+              "Axis"
+            ],
+            "timing": null,
+            "preconditions": [
+              "German land combat units are on the Game-Maps and the Rommel counter is absent from the Game-Maps."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Exclude the Holding Boxes on Game-Map A for the Tripoli/Tunisia region from the Game-Maps for this purpose."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "axis-1",
+            "readings": [
+              "chart"
+            ],
+            "modality": "definition",
+            "normalized": "Axis rating 1.",
+            "scope": "Axis Initiative Rating",
+            "actor": [
+              "Axis"
+            ],
+            "timing": null,
+            "preconditions": [
+              "Neither German combat units nor the Rommel counter are on the Game-Maps."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Exclude the Holding Boxes on Game-Map A for the Tripoli/Tunisia region from the Game-Maps for this purpose."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "germany",
+            "readings": [
+              "absence"
+            ],
+            "modality": "requirement",
+            "normalized": "Roll two dice at the beginning of each Game-Turn that Rommel is present.",
+            "scope": "Related event in 31.0",
+            "actor": [
+              "Axis Player"
+            ],
+            "timing": "Beginning of each Game-Turn",
+            "preconditions": [
+              "Rommel is present."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "On 12 Rommel is in Germany and Axis Initiative falls to 3 for that Game-Turn.",
+              "Rommel returns the next Game-Turn unless another 12 is thrown."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "opening-60",
+            "readings": [
+              "opening-60"
+            ],
+            "modality": "commentary",
+            "normalized": "Italian Initiative for the entire first Game-Turn. Normal determination begins on the second.",
+            "scope": "Scenario context from 60.6",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "opening-61",
+            "readings": [
+              "opening-61"
+            ],
+            "modality": "commentary",
+            "normalized": "Axis Initiative through the end of Game-turn 27. Rolls begin on Game-Turn 28.",
+            "scope": "Scenario context from 61.5",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "opening-62",
+            "readings": [
+              "opening-62"
+            ],
+            "modality": "commentary",
+            "normalized": "Commonwealth historically recommended for the first OpStage, with an optional normal roll. The text calls for a roll in each subsequent OpStage.",
+            "scope": "Scenario context from 62.7",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "opening-63",
+            "readings": [
+              "opening-63"
+            ],
+            "modality": "commentary",
+            "normalized": "The Germans historically had the first OpStage. Players may roll for that stage. The parenthesis refers to the “fist week” in print.",
+            "scope": "Scenario context from 63.6",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "opening-64",
+            "readings": [
+              "opening-64"
+            ],
+            "modality": "commentary",
+            "normalized": "Campaign start determines whether Section 60.0 or 61.0 supplies the opening. Normal determination resumes when those restrictions expire.",
+            "scope": "Scenario context from 64.4",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-60-6",
+            "reason": "Opening conditions on PDF p. 79.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-61-5",
+            "reason": "Opening conditions on PDF p. 81.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-62-7",
+            "reason": "Opening conditions on PDF p. 84.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-63-6",
+            "reason": "Opening conditions on PDF p. 87.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-64-4",
+            "reason": "Opening conditions on PDF p. 88.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-13",
+            "reason": "Both sides are described as date dependent and the case explicitly cites 7.2.",
+            "relation": "incoming"
+          },
+          {
+            "target": "rule-7-14",
+            "reason": "The applicable rating is added to one die for each side.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-12",
+            "reason": "Normal determination is once per Game-Turn for all three Operations Stages.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-7-15",
+            "reason": "The scenario supplies the opening conditions.",
+            "relation": "context"
+          },
+          {
+            "target": "rule-31-0",
+            "reason": "Rommel’s absence event affects Axis Initiative at the beginning of the Game-Turn.",
+            "relation": "context"
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The chart distinguishes “German land combat units” in row 5 from “German combat units” in row 6. The wording is preserved.",
+          "The scenario readings retain “OpStageif” in 62.7, “iniative” and “fist week” in 63.6 and “Iniative” in 64.4.",
+          "No direct initiative amendment found in the at-press addenda on PDF pp. 45–46 or the separate September 1979 scan (spi-sep1979-scan) and retyping (spi-sep1979). The introductory use of “initiative” addresses how readers handle errors."
+        ],
+        "issues": [
+          {
+            "id": "axis-date",
+            "reading": "chart",
+            "description": "7.13 makes each side’s rating date dependent. Only the Commonwealth rows give Game-Turn ranges.",
+            "alternatives": [
+              "Read 7.13 as general background and use the three Axis map situations.",
+              "Require a date basis for both sides under 7.13. No Axis date schedule appears here."
+            ],
+            "proposed": null,
+            "impact": "Determines whether the printed map conditions suffice to choose the Axis modifier.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "axis-scope",
+            "reading": "chart",
+            "description": "Rows 5 and 6 use different descriptions of German combat units.",
+            "alternatives": [
+              "Read both rows as referring to land combat units.",
+              "Keep the broader wording in row 6, leaving a possible gap if only non-land German combat units count and Rommel is absent."
+            ],
+            "proposed": null,
+            "impact": "Affects whether rating 1 applies in that situation.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "rommel-order",
+            "reading": "absence",
+            "description": "31.0 and 7.12 both refer to the beginning of the Game-Turn. The chart excludes the holding boxes only for its map tests.",
+            "alternatives": [
+              "Resolve the absence roll first and apply the stated 3 for the turn on a 12.",
+              "Determine initiative from the chart first, leaving the effect of a subsequent 12 on that determination unresolved."
+            ],
+            "proposed": null,
+            "impact": "Changes the modifier when the map would give another value. The scope of “present” for 31.0 also needs checking.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "later-stages",
+            "reading": "opening-62",
+            "description": "62.7 calls for a roll in each later OpStage but 7.12 retains initiative for three stages.",
+            "alternatives": [
+              "Treat each later OpStage as a scenario-specific roll.",
+              "Read “normal procedure” as returning to Game-Turn determination under 7.12."
+            ],
+            "proposed": null,
+            "impact": "The holder could change within a Game-Turn.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "first-stage",
+            "reading": "opening-63",
+            "description": "63.6 specifies the first OpStage and then refers to a week without stating when to roll again.",
+            "alternatives": [
+              "Limit the opening determination to the first OpStage.",
+              "Retain the first result for the Game-Turn under 7.12."
+            ],
+            "proposed": null,
+            "impact": "Determines who has the choice in the remaining opening stages.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-0",

@@ -1,0 +1,663 @@
+{
+  "rule-7-0": {
+    "author": "initiative-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "general",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          492,
+          389,
+          605
+        ],
+        "verbatim": "[7.0] INITIATIVE GENERAL RULE: Initiative is an abstract, numerical rating representative of the strategic leadership capabilities of a given army. It is used, in the game, to determine who has the choice to act first within a given Operations Stage. The fact that a Player has the ability to choose when he will move is a great advantage, and the army with better initiative will often find that it has the upper hand operationally — if not materially.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rating",
+        "readings": [
+          "general"
+        ],
+        "modality": "definition",
+        "normalized": "Initiative is a numerical abstraction of an army’s strategic leadership. It determines who has the choice to act first within an Operations Stage.",
+        "scope": "Initiative",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Within a given Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "advantage",
+        "readings": [
+          "general"
+        ],
+        "modality": "commentary",
+        "normalized": "The author describes choosing when to move as an operational advantage that need not imply material superiority.",
+        "scope": "General explanation",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-7-11",
+        "reason": "The holder can choose first or last.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-12",
+        "reason": "The same holder chooses separately for all three stages of the Game-Turn.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-2",
+        "reason": "The separate chart supplies the ratings.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR reads “17.0]” and inserts an apostrophe before “given army.” The scan reads “[7.0]” and “of a given army.”"
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-7-1": {
+    "author": "initiative-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          609,
+          387,
+          622
+        ],
+        "verbatim": "[7.1] THE MECHANICS OF INITIATIVE",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "commentary",
+        "normalized": "This heading groups cases 7.11 through 7.16. It contains no separate instruction.",
+        "scope": "Section structure",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-7-11",
+        "reason": "Choice of move order.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-12",
+        "reason": "Game-Turn duration.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-13",
+        "reason": "Rating dependence.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-14",
+        "reason": "Roll, ties and example.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-15",
+        "reason": "Scenario openings.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-16",
+        "reason": "Player A and Player B.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-7-2": {
+    "author": "initiative-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "pointer",
+        "page": 13,
+        "column": 3,
+        "box_pt": [
+          400,
+          278,
+          577,
+          320
+        ],
+        "verbatim": "[7.2] INITIATIVE RATINGS CHART This chart lists the Axis and CW initiative ratings for all units at any given point in the game. (See Separate Sheets)",
+        "confidence": "high"
+      },
+      {
+        "id": "chart",
+        "page": 97,
+        "column": 1,
+        "box_pt": [
+          41,
+          33,
+          293,
+          222
+        ],
+        "verbatim": "[7.2] INITIATIVE RATINGS CHART\nPlayer Situation Initiative Rating\nCommonwealth Game-Turns 1 thru 42 incl. 3\nCommonwealth Game-Turns 43 thru 90 incl. 4\nCommonwealth Game-Turns 91 thru 111 incl. 5\nAxis Rommel counter on the Game-Maps* 6\nAxis German land combat units but no Rommel counter on the Game-Maps* 3\nAxis No German combat units or Rommel counter on the Game-Maps* 1\n*The Holding Boxes on Game-Map A for Tripoli/Tunisia region are not part of the Game-Maps for this purpose.",
+        "confidence": "high"
+      },
+      {
+        "id": "absence",
+        "page": 42,
+        "column": 3,
+        "box_pt": [
+          403,
+          598,
+          579,
+          682
+        ],
+        "verbatim": "In addition to the above, there is a chance that Rommel has been called back to Berlin or has flown to Germany for health reasons. At the beginning of each Game-Turn that Rommel is present the Axis Player rolls two dice. If he rolls a 12 Rommel is in Germany, and the Axis Initiative falls to 3 for that Game-Turn. Rommel returns the next Game-Turn (unless the Player throws another 12).",
+        "confidence": "high"
+      },
+      {
+        "id": "opening-60",
+        "page": 79,
+        "column": 2,
+        "box_pt": [
+          219,
+          649,
+          395,
+          701
+        ],
+        "verbatim": "[60.6] INITIATIVE For this Scenario Group, the Italian Player has the Initiative for the entire first Game-Turn. Starting with the second Game-Turn, players determine Initiative as per the rules for such.",
+        "confidence": "high"
+      },
+      {
+        "id": "opening-61",
+        "page": 81,
+        "column": 3,
+        "box_pt": [
+          406,
+          181,
+          583,
+          224
+        ],
+        "verbatim": "[61.5] INITIATIVE The Axis Player has the Initiative through the end of Game-turn 27. Players roll for Initiative starting with Game-Turn 28.",
+        "confidence": "high"
+      },
+      {
+        "id": "opening-62",
+        "page": 84,
+        "column": 2,
+        "box_pt": [
+          211,
+          427,
+          389,
+          496
+        ],
+        "verbatim": "[62.7] INITIATIVE Historically, the Commonwealth Player should have the Initiative for the first OpStage. However, the Players may roll in the normal manner to determine who has initiative in that OpStageif they prefer. In each OpStage after the first, the Players roll the die as per normal procedure.",
+        "confidence": "high"
+      },
+      {
+        "id": "opening-63",
+        "page": 87,
+        "column": 2,
+        "box_pt": [
+          218,
+          192,
+          394,
+          270
+        ],
+        "verbatim": "[63.6] INITIATIVE Historically, the Germans had the initiative during the first OpStage of this scenario. However, the Players may at their discretion roll the die to determine who has the iniative on the first OpStage. (If the Commonwealth Player gains the initiative for the fist week, it will be even more depressing than usual for the Axis Player, of course.)",
+        "confidence": "high"
+      },
+      {
+        "id": "opening-64",
+        "page": 88,
+        "column": 2,
+        "box_pt": [
+          216,
+          248,
+          393,
+          309
+        ],
+        "verbatim": "[64.4] INITIATIVE The Players determine Initiative using the information provided in Section 60.0 or 61.0 depending upon where they are starting their campaign. Iniative is determined normally once the restrictions in the appropriate section expire.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "source",
+        "readings": [
+          "pointer",
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "The separate sheet lists Axis and CW Initiative Ratings for all units at any given point in the game. PDF p. 97, upper left, is chart 7.2 in data/chart-readings/p097/assessment.json. The chart reading reuses the matching a.json and b.json cells and note in that directory, in row order. The assessment covers print and marker placement only.",
+        "scope": "Chart identification and provenance",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cw-1",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Commonwealth rating 3 applies from Game-Turn 1 through 42 inclusive.",
+        "scope": "Commonwealth Initiative Rating",
+        "actor": [
+          "Commonwealth"
+        ],
+        "timing": "Game-Turns 1–42 inclusive",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cw-43",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Commonwealth rating 4 applies from Game-Turn 43 through 90 inclusive.",
+        "scope": "Commonwealth Initiative Rating",
+        "actor": [
+          "Commonwealth"
+        ],
+        "timing": "Game-Turns 43–90 inclusive",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cw-91",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Commonwealth rating 5 applies from Game-Turn 91 through 111 inclusive.",
+        "scope": "Commonwealth Initiative Rating",
+        "actor": [
+          "Commonwealth"
+        ],
+        "timing": "Game-Turns 91–111 inclusive",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis-6",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Axis rating 6.",
+        "scope": "Axis Initiative Rating",
+        "actor": [
+          "Axis"
+        ],
+        "timing": null,
+        "preconditions": [
+          "The Rommel counter is on the Game-Maps."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Exclude the Holding Boxes on Game-Map A for the Tripoli/Tunisia region from the Game-Maps for this purpose."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "axis-3",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Axis rating 3.",
+        "scope": "Axis Initiative Rating",
+        "actor": [
+          "Axis"
+        ],
+        "timing": null,
+        "preconditions": [
+          "German land combat units are on the Game-Maps and the Rommel counter is absent from the Game-Maps."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Exclude the Holding Boxes on Game-Map A for the Tripoli/Tunisia region from the Game-Maps for this purpose."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "axis-1",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Axis rating 1.",
+        "scope": "Axis Initiative Rating",
+        "actor": [
+          "Axis"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Neither German combat units nor the Rommel counter are on the Game-Maps."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Exclude the Holding Boxes on Game-Map A for the Tripoli/Tunisia region from the Game-Maps for this purpose."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "germany",
+        "readings": [
+          "absence"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll two dice at the beginning of each Game-Turn that Rommel is present.",
+        "scope": "Related event in 31.0",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Beginning of each Game-Turn",
+        "preconditions": [
+          "Rommel is present."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "On 12 Rommel is in Germany and Axis Initiative falls to 3 for that Game-Turn.",
+          "Rommel returns the next Game-Turn unless another 12 is thrown."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opening-60",
+        "readings": [
+          "opening-60"
+        ],
+        "modality": "commentary",
+        "normalized": "Italian Initiative for the entire first Game-Turn. Normal determination begins on the second.",
+        "scope": "Scenario context from 60.6",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opening-61",
+        "readings": [
+          "opening-61"
+        ],
+        "modality": "commentary",
+        "normalized": "Axis Initiative through the end of Game-turn 27. Rolls begin on Game-Turn 28.",
+        "scope": "Scenario context from 61.5",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opening-62",
+        "readings": [
+          "opening-62"
+        ],
+        "modality": "commentary",
+        "normalized": "Commonwealth historically recommended for the first OpStage, with an optional normal roll. The text calls for a roll in each subsequent OpStage.",
+        "scope": "Scenario context from 62.7",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opening-63",
+        "readings": [
+          "opening-63"
+        ],
+        "modality": "commentary",
+        "normalized": "The Germans historically had the first OpStage. Players may roll for that stage. The parenthesis refers to the “fist week” in print.",
+        "scope": "Scenario context from 63.6",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opening-64",
+        "readings": [
+          "opening-64"
+        ],
+        "modality": "commentary",
+        "normalized": "Campaign start determines whether Section 60.0 or 61.0 supplies the opening. Normal determination resumes when those restrictions expire.",
+        "scope": "Scenario context from 64.4",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-60-6",
+        "reason": "Opening conditions on PDF p. 79.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-61-5",
+        "reason": "Opening conditions on PDF p. 81.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-62-7",
+        "reason": "Opening conditions on PDF p. 84.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-63-6",
+        "reason": "Opening conditions on PDF p. 87.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-64-4",
+        "reason": "Opening conditions on PDF p. 88.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-13",
+        "reason": "Both sides are described as date dependent and the case explicitly cites 7.2.",
+        "relation": "incoming"
+      },
+      {
+        "target": "rule-7-14",
+        "reason": "The applicable rating is added to one die for each side.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-12",
+        "reason": "Normal determination is once per Game-Turn for all three Operations Stages.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-7-15",
+        "reason": "The scenario supplies the opening conditions.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-31-0",
+        "reason": "Rommel’s absence event affects Axis Initiative at the beginning of the Game-Turn.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The chart distinguishes “German land combat units” in row 5 from “German combat units” in row 6. The wording is preserved.",
+      "The scenario readings retain “OpStageif” in 62.7, “iniative” and “fist week” in 63.6 and “Iniative” in 64.4.",
+      "No direct initiative amendment found in the at-press addenda on PDF pp. 45–46 or the separate September 1979 scan (spi-sep1979-scan) and retyping (spi-sep1979). The introductory use of “initiative” addresses how readers handle errors."
+    ],
+    "issues": [
+      {
+        "id": "axis-date",
+        "reading": "chart",
+        "description": "7.13 makes each side’s rating date dependent. Only the Commonwealth rows give Game-Turn ranges.",
+        "alternatives": [
+          "Read 7.13 as general background and use the three Axis map situations.",
+          "Require a date basis for both sides under 7.13. No Axis date schedule appears here."
+        ],
+        "proposed": null,
+        "impact": "Determines whether the printed map conditions suffice to choose the Axis modifier.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "axis-scope",
+        "reading": "chart",
+        "description": "Rows 5 and 6 use different descriptions of German combat units.",
+        "alternatives": [
+          "Read both rows as referring to land combat units.",
+          "Keep the broader wording in row 6, leaving a possible gap if only non-land German combat units count and Rommel is absent."
+        ],
+        "proposed": null,
+        "impact": "Affects whether rating 1 applies in that situation.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "rommel-order",
+        "reading": "absence",
+        "description": "31.0 and 7.12 both refer to the beginning of the Game-Turn. The chart excludes the holding boxes only for its map tests.",
+        "alternatives": [
+          "Resolve the absence roll first and apply the stated 3 for the turn on a 12.",
+          "Determine initiative from the chart first, leaving the effect of a subsequent 12 on that determination unresolved."
+        ],
+        "proposed": null,
+        "impact": "Changes the modifier when the map would give another value. The scope of “present” for 31.0 also needs checking.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "later-stages",
+        "reading": "opening-62",
+        "description": "62.7 calls for a roll in each later OpStage but 7.12 retains initiative for three stages.",
+        "alternatives": [
+          "Treat each later OpStage as a scenario-specific roll.",
+          "Read “normal procedure” as returning to Game-Turn determination under 7.12."
+        ],
+        "proposed": null,
+        "impact": "The holder could change within a Game-Turn.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "first-stage",
+        "reading": "opening-63",
+        "description": "63.6 specifies the first OpStage and then refers to a week without stating when to roll again.",
+        "alternatives": [
+          "Limit the opening determination to the first OpStage.",
+          "Retain the first result for the Game-Turn under 7.12."
+        ],
+        "proposed": null,
+        "impact": "Determines who has the choice in the remaining opening stages.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
