@@ -13,7 +13,7 @@ import pymupdf
 from PIL import Image
 
 from .counters_tags import metadata, reverse_label
-from .counters_vector import rebuild
+from campaign.counters_vector import rebuild
 
 TILE = 192
 # Native pixel coordinates. Each section has two blocks of five double rows.

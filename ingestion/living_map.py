@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from urllib.request import urlopen
 
-from . import lookup
+from campaign import lookup
 
 DIRECTORY = lookup.ROOT / 'data/comparison/living-map'
 MANIFEST = json.loads((DIRECTORY / 'manifest.json').read_bytes())

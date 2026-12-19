@@ -97,7 +97,7 @@ def build():
         pieces = ''.join(counters(doc))
         areas = ''.join(joins(doc))
 
-    Path('review.html').write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8">
+    Path('visualization/review.html').write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Campaign for North Africa · Asset comparison</title>
 <style>{STYLE}</style><body>
 <header><h2>Counter faces</h2><div class="key"><span><strong>A</strong> PDF crop · left</span><span><strong>B</strong> Atlas export · right</span></div></header>

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from PIL import ImageDraw, ImageFont
 
-from . import stitch_crop
+from campaign import stitch_crop
 
 ROOT = Path(__file__).resolve().parents[1]
 FILLS = dict(clear='#faedc4', salt_marsh='#e8d481', desert='#edbc42',
@@ -350,7 +350,7 @@ def main():
             parser.error(f'Missing feature inputs {index.missing}')
         (ROOT/'assets/map/reconstructed.svg').write_text(index.svg())
         (ROOT/'data/features/coverage.json').write_text(json.dumps(report,indent=2)+'\n')
-        (ROOT/'map-review.html').write_text(comparison(index,report))
+        (ROOT/'visualization/map-review.html').write_text(comparison(index,report))
 
 
 if __name__=='__main__':

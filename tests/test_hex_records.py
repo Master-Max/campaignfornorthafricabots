@@ -40,6 +40,6 @@ with open(sys.argv[2]) as stream:
 with open(sys.argv[3]) as stream:
     assert expected == [json.loads(line) for line in stream]
 '''
-        subprocess.run([sys.executable, '-I', '-S', '-c', script, ROOT/'campaign/hex_records.py',
+        subprocess.run([sys.executable, '-I', '-S', '-c', script, ROOT/'game/hex_records.py',
                         ROOT/'data/map/atlas.json', ROOT/'data/semantic/hexes.jsonl'],
                        cwd=Path(sys.executable).parent, check=True)

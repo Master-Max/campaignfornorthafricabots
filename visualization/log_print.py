@@ -4,6 +4,8 @@ from xml.etree import ElementTree as ET
 
 import pymupdf
 
+from .fonts import font_css
+
 SERIF = "Tinos, 'Times New Roman', 'Liberation Serif', serif"
 SANS = "Arimo, Arial, 'Liberation Sans', sans-serif"
 DISPLAY = "Jost, 'Arial Black', 'DejaVu Sans', sans-serif"
@@ -598,3 +600,26 @@ class Paper:
         ):
             symbol(x, 438 if x < 380 else 432, kind)
         symbol(316, 530, "infantry")
+
+
+def template(form):
+    w, h = form["width"], form["height"]
+    svg = ET.Element(
+        "svg",
+        xmlns="http://www.w3.org/2000/svg",
+        viewBox=f"0 0 {w} {h}",
+        width=str(w),
+        height=str(h),
+    )
+    ET.SubElement(svg, "title").text = form["title"]
+    ET.SubElement(svg, "rect", width="100%", height="100%", fill="white")
+    ET.SubElement(svg, "style").text = font_css("serif", "sans", "display")
+    Paper(svg, form).print_form()
+    fields = ET.SubElement(svg, "g", id="fields", fill="none")
+    for f in form["fields"]:
+        x, y, width, height = map(str, f["box"])
+        cell = ET.SubElement(
+            fields, "rect", id=f["id"], x=x, y=y, width=width, height=height
+        )
+        ET.SubElement(cell, "title").text = f["label"]
+    return ET.tostring(svg, encoding="unicode")

@@ -1,6 +1,6 @@
 """Exploratory color and shape probes for three fixed radius-one source crops only.
 
-Run from the repository root after exporting the packets in docs/map-methods.md.
+Run from the repository root after exporting the packets in ingestion/map-methods.md.
 All coordinates are (x, y) from the upper left. No review records are inputs.
 """
 

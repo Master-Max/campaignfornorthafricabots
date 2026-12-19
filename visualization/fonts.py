@@ -1,4 +1,4 @@
-"""Open-licensed type for offline SVG and HTML exports. See docs/fonts.md."""
+"""Open-licensed type for offline SVG and HTML exports. See visualization/fonts.md."""
 from base64 import b64encode
 from functools import cache
 from pathlib import Path

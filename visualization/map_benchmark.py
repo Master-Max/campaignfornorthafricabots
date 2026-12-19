@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from . import stitch_crop
+from campaign import stitch_crop
 from .map_review import FILLS, POINTS, ROUTES, SIDES, ROOT
 
 BASE = ROOT / 'data/map-benchmark'

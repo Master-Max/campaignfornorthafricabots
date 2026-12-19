@@ -6,8 +6,9 @@ from xml.etree import ElementTree as ET
 import pymupdf
 
 from .compare import image_tag
-from .log_build import source_image
-from .logs import append, forms, new, render, save
+from campaign.log_build import source_image
+from campaign.logs import append, forms, new, save
+from .log_render import render
 
 
 def build():
@@ -72,7 +73,7 @@ h2{{font:600 14px/1.5 var(--font-sans,system-ui,sans-serif);margin:16px 0 6px}}
 <div class="pair"><div class="zoom">{before}</div><div class="zoom"><svg viewBox="38 165 325 120" aria-label="Enlarged location and type fields"><use href="#print"/><use href="#entries"/></svg></div></div>
 <p>Blue text is sample data. The two views show the same portion of the original sheet. The example file keeps the correction history and notes below the form.</p>
 </main></body></html>"""
-    Path("review-logs.html").write_text(html, encoding="utf-8")
+    Path("visualization/review-logs.html").write_text(html, encoding="utf-8")
 
 
 if __name__ == "__main__":

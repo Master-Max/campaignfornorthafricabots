@@ -39,7 +39,7 @@ class MapReviewTests(unittest.TestCase):
         expected = [f'{path}:{n+1}' for path in report['input_records']
                     for n,_ in enumerate((ROOT/path).read_text().splitlines())]
         self.assertCountEqual(refs,expected)
-        self.assertEqual(comparison(self.index,report),(ROOT/'map-review.html').read_text())
+        self.assertEqual(comparison(self.index,report),(ROOT/'visualization/map-review.html').read_text())
 
     def test_crop_and_alias(self):
         i = self.index

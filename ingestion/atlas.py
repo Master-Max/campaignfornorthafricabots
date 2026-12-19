@@ -8,7 +8,8 @@ import cv2
 import numpy as np
 import pymupdf
 
-from .map import HexMap, render_svg
+from campaign.map import HexMap
+from campaign.map_render import render_svg
 
 # Inclusive runs of numbered sea and land hexes, transcribed at the coast.
 # All rows farther south are full. Even rows stop at xx33.

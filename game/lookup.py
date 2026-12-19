@@ -134,15 +134,15 @@ def page_hits(query):
         extra['rotation_clockwise'] = row['rotation_clockwise']
         extra['related_pages'] = row.get('related_pages', [])
     elif page <= 181:
-        path = 'docs/logs.md'
+        path = 'visualization/logs.md'
         extra['forms'] = [v['id'] for v in data('logs/forms.json')['forms'] if v['page'] == page]
     elif page <= 187:
-        path = 'docs/counters.md'
+        path = 'visualization/counters.md'
         extra['sheets'] = [f's{n:02}' for n in range(1, 10) if 182+(n-1)//2 == page]
         if page == 187:
             extra['sheets'] = ['s09-back']
     else:
-        path = 'docs/map.md'
+        path = 'game/map.md'
         extra['panel'] = 'ABCDE'[page-188]
     yield hit('page', str(page), category, page, path, 'source page, derivatives unverified', **extra)
 

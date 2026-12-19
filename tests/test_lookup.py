@@ -33,7 +33,9 @@ class LookupTests(unittest.TestCase):
         self.assertEqual(lookup('log', 'supply-dump')['results'][0]['fields'], 72)
         self.assertEqual(lookup('log', 'supply-dump:dumps.01.hex')['results'][0]['field_type'], 'text')
         for n in range(1, 193):
-            self.assertEqual(lookup('page', str(n))['results'][0]['page'], n)
+            page = lookup('page', str(n))['results'][0]
+            self.assertEqual(page['page'], n)
+            self.assertTrue(Path(page['path']).is_file(), page['path'])
 
     def test_headless(self):
         for key, expected in [('C4807', 'C4807'), ('Tobruk', 'C4807'), ('A0134', 'B0101')]:

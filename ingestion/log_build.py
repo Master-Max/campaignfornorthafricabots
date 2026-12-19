@@ -2,15 +2,13 @@
 
 import argparse
 import json
-import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import pymupdf
 from PIL import Image
 
-from .fonts import font_css
 from .log_forms import catalog
-from .log_print import Paper
+from campaign.log_print import template
 
 
 def source_image(doc, form):
@@ -36,29 +34,6 @@ def source_image(doc, form):
             )
         )
     return image
-
-
-def template(form):
-    w, h = form["width"], form["height"]
-    svg = ET.Element(
-        "svg",
-        xmlns="http://www.w3.org/2000/svg",
-        viewBox=f"0 0 {w} {h}",
-        width=str(w),
-        height=str(h),
-    )
-    ET.SubElement(svg, "title").text = form["title"]
-    ET.SubElement(svg, "rect", width="100%", height="100%", fill="white")
-    ET.SubElement(svg, "style").text = font_css("serif", "sans", "display")
-    Paper(svg, form).print_form()
-    fields = ET.SubElement(svg, "g", id="fields", fill="none")
-    for f in form["fields"]:
-        x, y, width, height = map(str, f["box"])
-        cell = ET.SubElement(
-            fields, "rect", id=f["id"], x=x, y=y, width=width, height=height
-        )
-        ET.SubElement(cell, "title").text = f["label"]
-    return ET.tostring(svg, encoding="unicode")
 
 
 def build(pdf, root):
