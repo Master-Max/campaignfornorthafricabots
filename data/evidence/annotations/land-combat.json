@@ -888,7 +888,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed the p. 18–19 un-pinned join, secret assignments, delayed Barrage effects and loss order. Reconcile all-Pinned defense (§15.29 and September §15.56) and Probe disclosure (§§15.22, 15.94).",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "880f0ebd6273560ebe8db51d552f765ba21bb93cf9cc4deabf803da92d8e8c66"
+    }
   },
   "rule-11-1": {
     "author": "s10-land-combat-first-reader",
@@ -940,7 +946,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed seven characteristics and the OA Sheet versus counter distinction.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "03a46b955fed99ebbe42b4813157e0b7e8f0e2f05816f74e4304b0eeb95e09d0"
+    }
   },
   "rule-11-11": {
     "author": "s10-land-combat-first-reader",
@@ -999,7 +1011,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed indirect fire and the Artillery qualification. The at-press expansion of Artillery is scoped to §12.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "2dbdd07f842a2513fd4349723a694f07586f479e852bf55565ead280cc7cffc2"
+    }
   },
   "rule-11-12": {
     "author": "s10-land-combat-first-reader",
@@ -1059,7 +1077,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed both aspects of Vulnerability and the printed Artillery and Anti-Tank list.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "a2d9af6f1014446fe4bcd7e968e178c666808a1ef6f7952ed51f5aa6a6aeee17"
+    }
   },
   "rule-11-13": {
     "author": "s10-land-combat-first-reader",
@@ -1111,7 +1135,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed direct fire against opposing Armored units. At-press §14.15 qualifies use of parenthesized ratings.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "e1f9c26f9dbcd1f6a4dc2909f3601b9d57c54d8a64786e0c858340476f5e88c6"
+    }
   },
   "rule-11-14": {
     "author": "s10-land-combat-first-reader",
@@ -1170,7 +1200,13 @@
       "September 1979 p. 1 right, §14.47 replaces combined Armor Protection and Vulnerability for SP guns with ordinary Armor Protection. A gun barraging Back cannot absorb or be affected by Anti-Armor fire."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed the qualified list of armor bearers and the September §14.47 distinction for SP guns barraging Back.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "47a453e9de8584b332edba44902df235d4cf1f5c90070be0d976c48f06f09600"
+    }
   },
   "rule-11-15": {
     "author": "s10-land-combat-first-reader",
@@ -1232,7 +1268,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed separate offensive and defensive measures for Close Assault.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "09c11514c97b239308947748d9c1e6b9a594adbc6015b55dcbfa2a93b3d269f9"
+    }
   },
   "rule-11-16": {
     "author": "s10-land-combat-first-reader",
@@ -1282,7 +1324,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed the AA/Flak qualification and the Tank and HQ examples.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "5649000c930a702d1bfe70af5b616337d4c33108957dab3aeab1903f62d58e89"
+    }
   },
   "rule-11-2": {
     "author": "s10-land-combat-first-reader",
@@ -1337,7 +1385,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed the heading and the scope of the following seven cases.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "1e493f5b7f4095574cab929a81f3ef201190650658fc1f3f6c5416d22361c01e"
+    }
   },
   "rule-11-21": {
     "author": "s10-land-combat-first-reader",
@@ -1549,7 +1603,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed three triggers across the column break, two CP for Probe and the §11.27 exception. Resolve ordinary incoming Barrage outside Holding Off.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "6cc372938171c843e2716c747598485574c4de12482fae8b76f8c51f8a20077f"
+    }
   },
   "rule-11-22": {
     "author": "s10-land-combat-first-reader",
@@ -1641,7 +1701,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed five CP for non-Probe attacks, the per-combat ceiling and possible further expenditure in a new round, subject to §11.24.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "9037cf83cf247a8d7f2edd1ee847cc449a344f704b528ad2c762ef8b8a7ff676"
+    }
   },
   "rule-11-23": {
     "author": "s10-land-combat-first-reader",
@@ -1754,7 +1820,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed two CP to Probe and three to receive Barrage. The list does not specify how to combine them.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "1df59c75fa9333c925e5cb44e9944290bcdc7623ccee784aca17e775bc61607b"
+    }
   },
   "rule-11-24": {
     "author": "s10-land-combat-first-reader",
@@ -1863,7 +1935,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed segment ceilings of three and five. Clarify how the non-Phasing ceiling interacts with §13 retreat movement charges.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "c57c41ca766b3c3ca9bc986c2c3a2c8efe1799b56103c28f222f8024b2d66ce5"
+    }
   },
   "rule-11-25": {
     "author": "s10-land-combat-first-reader",
@@ -1967,7 +2045,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed both sides, nonparticipants and both five-CP examples including the same-hex condition.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "3bee2421022f27c2ce1721aaeda1b59d111299a82d8b04b899d97c5225e7ea6f"
+    }
   },
   "rule-11-26": {
     "author": "s10-land-combat-first-reader",
@@ -2107,7 +2191,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed usual five and three CP. Resolve the scope of “those units” against the hex-wide charge in §11.25.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "31ed480620ac890cc6d46a0edc6d36e047b01e5787f24f281aa33e6710d1803c"
+    }
   },
   "rule-11-27": {
     "author": "s10-land-combat-first-reader",
@@ -2200,7 +2290,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed one CP for full non-Probe defense at final differential −4 or worse. Resolve interaction with independent charges.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "49fccf3f77ef4e9dbc4613e0b1162df155952f808c1925b3adab94d0b9136d7b"
+    }
   },
   "rule-11-3": {
     "author": "s10-land-combat-first-reader",
@@ -2310,7 +2406,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed multiplication then division by ten, the AA exception and the two ratings outside TOE conversion. The §11.32 conflict remains separate.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "4c8b09214abd2e2aff02a3f7e483cb674c14f4b53e765b8be3c4345865f9e559"
+    }
   },
   "rule-11-31": {
     "author": "s10-land-combat-first-reader",
@@ -2389,7 +2491,13 @@
       "The print has “Stength” and a small raised mark between “noted” and “below”, represented here by ’. Its exact shape is unclear."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed the printed Stength and unclear raised mark, direct versus compared strengths and the §12.54 exception.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "c005da8e22cbb3bf611d09f8a50935cba5bc52b5e0607a83666e67c2944a22cc"
+    }
   },
   "rule-11-32": {
     "author": "s10-land-combat-first-reader",
@@ -2685,7 +2793,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed + 10 on p. 19, September substitution of × and all three ÷ 10 expressions on p. 97. Retain the operator dispute and reconcile the chart’s rating reduction with §15.4 Actual strength.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "21e60922b14d25d616be5d192c88c890a45a240fa5b19e6ca8e6124904d91df6"
+    }
   },
   "rule-11-33": {
     "author": "s10-land-combat-first-reader",
@@ -2795,7 +2909,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Confirmed both columns. Compare §15.28’s player threshold with the unit wording, §11.34 aggregation and the both-below-ten exception before settling order.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "89ffeb42b29295fa274ad40e73181f98e1e11ceac1f7ff63c2129a67daad4535"
+    }
   },
   "rule-11-34": {
     "author": "s10-land-combat-first-reader",
@@ -2871,7 +2991,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed totaling before division within a hex and across attacking hexes against the same target. The §11.33 ordering question remains open.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "7d1053c45452c0e3b32d627b48d37af4e85f818ecd8565ef2237956f76b7e81b"
+    }
   },
   "rule-11-35": {
     "author": "s10-land-combat-first-reader",
@@ -3088,7 +3214,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed division assumptions, split examples and arithmetic. Barrage gives 27 + 81 = 108 → 11 and offensive infantry gives 42 + 9 + 14 = 65 → 7.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "a2ca9fe89a0f353791f213c5d2e897e99ead91e0a3911d8e7ab05b36106431d7"
+    }
   },
   "rule-11-36": {
     "author": "s10-land-combat-first-reader",
@@ -3192,7 +3324,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed recordkeeping advice and secrecy until attack. At-press §§3.6–3.62 distinguish totals from contributors and limited type disclosures.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "b70a305223723b0f935c964caae0f92d65bf8b0922a0158acc91f4df654de42a"
+    }
   },
   "rule-11-37": {
     "author": "s10-land-combat-first-reader",
@@ -3262,7 +3400,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed no division for AA/Flak and the example 4 × 2 = 8.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "dd86e25c0615d6bbf256e787cf15c975b7357cd6dc154a8c7d5b4865c4cf6d18"
+    }
   },
   "rule-11-38": {
     "author": "s10-land-combat-first-reader",
@@ -3348,6 +3492,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-section-11-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Preserve printed §§14.42 and 15.85. Distinguish §15.84 gun loss assessment from §15.85 conversion of losses to captures before disposing of the citation issue.",
+      "at": "2026-12-19T21:14:41+00:00",
+      "digest": "de124327f58eceecd8922d75ad871d39a3d32b11745236d817c8da1e2eaca5d3"
+    }
   }
 }
