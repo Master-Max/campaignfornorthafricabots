@@ -202,7 +202,13 @@
       "The reading copy joins “Reserve” to CASES: and drops the numeral. The adjacent marker reads “Reserve 1”. The prose uses Reserve I."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Commentary, general rule, CASES and the Reserve 1 illustration match. The three schedules confirm designation before movement and release in segment 4.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "fd6929d4b411d3b1d3d9a75a9406aeabc641919d6868b5fff4c8245b67943e5b"
+    }
   },
   "rule-18-1": {
     "author": "s10-reserve-status-reader",
@@ -246,7 +252,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading covers eligibility and placement through §18.15.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "d1eb05ae8ca1ed56509872b5541ce217f5ab1efeb88b600e2d03dface3fe4094"
+    }
   },
   "rule-18-11": {
     "author": "s10-reserve-status-reader",
@@ -323,7 +335,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Both ownership clauses match the Phasing permission and non-Phasing prohibition.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "b525019ed4552cfe9b3e5dc5df61d4b3defec734f6ee06e3f214e18951f668ac"
+    }
   },
   "rule-18-12": {
     "author": "s10-reserve-status-reader",
@@ -389,7 +407,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Designation timing and Reserve I placement match. The marker summary on p. 9 shows faces 1 and 2.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "7fa8263b5a06a2d42de47ba528712f07a7937ec925e8df1746093c8886918599"
+    }
   },
   "rule-18-13": {
     "author": "s10-reserve-status-reader",
@@ -459,7 +483,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The first release requires either release or a flip for each unit still held. The p. 19 procedure places release after combat.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "591e651c9586db24106399a124fd5eebce7d7fbfb128b549ed8c919fa564a230"
+    }
   },
   "rule-18-14": {
     "author": "s10-reserve-status-reader",
@@ -515,7 +545,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The printed alternatives end Reserve II on later release or at stage end.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "9706c724c9bc893f3e832d3b6262ece578ba8f8ee90af2177acfe17f6107937b"
+    }
   },
   "rule-18-15": {
     "author": "s10-reserve-status-reader",
@@ -599,7 +635,13 @@
       "September 1979 printed addenda p. 1, column 1, §3.0 explicitly rejects the bombing Pin definition concerning reserve placement and directs readers to §41.9. This corrects the definition separately from §18.15."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Both placement limits match. September §3.0 and base §41.9 reject the bombing placement in the earlier definition.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "23308307e94997940c563dde54b20a9a43f50a7c44bf09e5a2784dc4bba1cc6c"
+    }
   },
   "rule-18-2": {
     "author": "s10-reserve-status-reader",
@@ -643,7 +685,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading correctly groups the effects through §18.26.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "1099b67f54d9f7d95e29c572f913196f12da5ae39bcfcdebe17f7796ba37e376"
+    }
   },
   "rule-18-21": {
     "author": "s10-reserve-status-reader",
@@ -700,7 +748,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Both states and the top marker match the printed definition, including the verb “indicate” in the reading.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "df5f7a44d15a6c38e0c0bd9227af31f84f02073aafa1878012dfb067ad7c4c07"
+    }
   },
   "rule-18-22": {
     "author": "s10-reserve-status-reader",
@@ -851,7 +905,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The movement restrictions match. Reconcile the Reserve I move with all three schedules and establish its CP debit separately from placement and release.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "5da790bdb063313e4b092e46190f3fdfd3a458425c00913ce597f73c089e3d09"
+    }
   },
   "rule-18-23": {
     "author": "s10-reserve-status-reader",
@@ -1015,7 +1075,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The column join, first release, voluntary CPA ceiling and single offensive assault match. Resolve the Probe scope against §§15.25 and 15.91.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "08ff738d60b512444624e300f3c0ea52cb40f06685810d9de2e8389414cf360f"
+    }
   },
   "rule-18-24": {
     "author": "s10-reserve-status-reader",
@@ -1245,7 +1311,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Later release, rounded half CPA, example 5, shared assault or Probe limit and extra point match. Resolve award frequency and Probe inclusion in item 3.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "b4d86108f516857fa962a067ed87f23cc1f3e7358e0385239589c4aa1832ae7b"
+    }
   },
   "rule-18-25": {
     "author": "s10-reserve-status-reader",
@@ -1348,7 +1420,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The immediate segment restriction matches. Reconcile the printed §8.22 reference with September §8.23 and resolve the ordinary enemy category.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "5af96e111a189fe918a198d22e92fe2e6f86cf8ee5f426de0bf1cd2b9e543c10"
+    }
   },
   "rule-18-26": {
     "author": "s10-reserve-status-reader",
@@ -1439,6 +1517,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-independent-reserve-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Both zero CP costs match the named actions. The sentence does not specify the cost of the Reserve I move.",
+      "at": "2026-12-19T21:18:45+00:00",
+      "digest": "00493e8b2401a8e271a49cc841a8789f8f5979d16f50662c4b5f8cad4917bfce"
+    }
   }
 }
