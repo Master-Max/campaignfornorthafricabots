@@ -1,0 +1,134 @@
+{
+  "source_revision": "e32a27941cd367921cc9de419a37772c327c1e57",
+  "reader_sha256": {
+    "a": "8d1ec4824a1c5e845bc74b37c15b3c93276b7f5a9b4885a6a19746c9caf139f9",
+    "b": "8a200cd19486d5cb46ec12a7bcf1548997570079064c835defbd43d7df6497a1"
+  },
+  "scan_reading_sha256": "398be13c23f6e7851ecc0942a1368df4b0bbe273401b6d70f04cb7d364dceb7a",
+  "scan": {
+    "headers": ["CP Cost to Enter or Cross", "Combat Adjustment", "Terrain Type", "non-Mot", "Mot", "Breakdown Value", "Barrage", "Anti Armor", "Close Assault", "Stacking[1] Limit"],
+    "rows": [
+      ["Clear", "2", "2", "4", "-", "-", "-", "6"],
+      ["Gravel", "2", "2", "6", "-", "-", "-", "6"],
+      ["Salt Marsh[2]", "3", "2", "6", "-", "-", "R1", "6"],
+      ["Heavy Vegetation", "3", "3", "3.", "-", "L1", "L1", "6"],
+      ["Rough", "3", "4", "8", "L1", "L1", "L2", "6"],
+      ["Mountain", "4", "6", "12", "L2", "L2", "L3", "3"],
+      ["Delta", "2", "4", "2", "-", "-", "-", "6"],
+      ["Desert", "3", "4[3]", "24", "-", "-", "-", "6"],
+      ["Major City", "1", "1/2", "1/2", "See Fortifications", "<", "<", "8"],
+      ["Swamp[4]", "May enter only on road or railroad", "<", "<", "-", "-", "-", "6"],
+      ["Village/Bir/Oasis", "Same as terrain in hex for all purposes", "<", "<", "", "", "", ""],
+      ["Railroad[5]", "Same as terrain in hex for all purposes", "<", "<", "", "", "", ""],
+      ["Road", "1[6]", "1/2[6]", "1/2[6]", "-", "-", "-", "5[7]"],
+      ["Track", "1[8]", "1[8]", "-[8]", "-", "-", "-", "5[7]"],
+      ["Ridge", "+2", "+4", "2", "-", "L2", "L2", "-"],
+      ["Up Slope", "+2", "+4", "2", "-", "L1", "L2", "-"],
+      ["Down Slope", "+1", "+2", "2", "-", "L1", "R1", "-"],
+      ["Up Escarpment", "+6", "P", "-", "-", "P", "L3", "-"],
+      ["Down Escarpment", "+4", "+8[9]", "+6", "-", "L2", "R1", "-"],
+      ["Wadi", "+1[10]", "+4[10]", "+8", "-", "-", "L1", "-"],
+      ["Major River", "+8", "P[11]", "-", "-", "-", "L6", "-"],
+      ["Minor River", "+3", "+6", "+1", "-", "-", "L2", "-"],
+      ["Fortifications", "", "", "", "", "", "", ""],
+      ["Level One", "Same as terrain in hex", "<", "", "L1[12]", "L1", "L2", "-"],
+      ["Level Two", "Same as terrain in hex", "<", "", "L2[12]", "L2", "L3", "-"],
+      ["Level Three", "Same as terrain in hex", "<", "", "L2[12]", "L2", "L4", "-"],
+      ["Friendly Minefield[13]", "+1", "+4", "0", "-", "L1", "L1", "-"],
+      ["Enemy Minefield[13]", "+4", "+CPA", "+2", "-", "-", "-", "-"]
+    ],
+    "legend": ["CP = Capability Point", "Mot = Motorized", "non-Mot = non-Motorized", "P = Prohibited", "L or R = Column Shift(s) to left or right, respectively."],
+    "notes": {
+      "1": "A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.",
+      "2": "Vehicles other than Light Trucks, Recce-type units, and motorcycle infantry may only enter/leave the hex on a track. Motorized units may not engage in combat into/out of a Salt Marsh (Case 8.44).",
+      "3": "Light Trucks, motorcycle reconnaissance units, and motorcycle infantry units may not enter, even via a track.",
+      "4": "Alexandria and Cairo hexes are Level Three Fortifications, all others are Level Two.",
+      "5": "Commonwealth units may be able to use Rail Movement (Case 8.7).",
+      "6": "Negates all hexside terrain feature entry costs and Breakdown Point Values.",
+      "7": "Applies only to the units/truck points in that hex at that time.",
+      "8": "Halves all terrain feature entry costs and all hex/hexside Breakdown Point values except the Capability Points expended and the Breakdown acquired by moving a vehicle down an escarpment.",
+      "9": "Motorized units and trucks may only cross on a track.",
+      "10": "May only be crossed during a Rainstorm if the hexside is crossed by a road or railroad (which is treated as a road for this purpose) at a cost of two additional Capability Points.",
+      "11": "May only be crossed if the hexside is crossed by a road or railroad. A motorized unit may so cross at no additional cost in Capability or Breakdown Points.",
+      "12": "Armor targets receive the defensive benefit only if the hex is a Major City hex.",
+      "13": "Engineer units reduce cost to enter (Case 26.2). If assaulting forces are in an Enemy minefield, the non-Phasing forces receive L1 shifts for Anti-Armor and Close Assault if not already receiving them for occupying a Friendly minefield."
+    }
+  },
+  "correction_scan": {
+    "source_id": "spi-sep1979-scan",
+    "url": "https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf",
+    "sha256": "293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e",
+    "page": 1,
+    "column": 2,
+    "target": "8.37",
+    "status": "Read from the scanned September addenda. Application remains open.",
+    "proposals": [
+      {
+        "description": "Move footnote 4 from Swamp to Major City.",
+        "compare": ["r09.label", "r10.label", "note.4"]
+      },
+      {
+        "description": "Prefer footnote 8 over the printed 1. Track cost is half the terrain cost.",
+        "compare": ["r14.nonmotorized", "r14.motorized", "r14.breakdown", "note.8"],
+        "related": ["rule-8-33", "rule-8-41", "rule-8-42", "rule-8-46", "r19.motorized", "note.9"]
+      }
+    ]
+  },
+  "findings": {
+    "group-headings": {
+      "fields": [
+        "header.nonmotorized",
+        "header.motorized",
+        "header.barrage",
+        "header.anti_armor",
+        "header.close_assault"
+      ],
+      "status": "scan-reading",
+      "reason": "Two italic headers sit above the leaf headers. A gives the leaves only. B repeats the spanning text before each leaf. The colon in B separates tiers and is absent from print."
+    },
+    "heavy-dot": {
+      "fields": [
+        "r04.breakdown"
+      ],
+      "status": "open",
+      "reason": "A small separate dot follows 3 at the baseline. Both readers entered 3. The mark could be a printing or scan artifact. Retain it without assigning a numerical meaning."
+    },
+    "trailing-columns": {
+      "fields": [
+        "r11.barrage",
+        "r11.anti_armor",
+        "r11.close_assault",
+        "r11.stacking",
+        "r12.barrage",
+        "r12.anti_armor",
+        "r12.close_assault",
+        "r12.stacking"
+      ],
+      "status": "open",
+      "uncertainty": "b.2",
+      "reason": "In both rows the text ends in Breakdown before the combat shading. No marks appear in the four remaining columns. Both readers extend the span through Stacking. The words “for all purposes” do not establish a physical merge. Keep blank versus continuation unresolved."
+    },
+    "road-fraction": {
+      "fields": [
+        "r13.breakdown"
+      ],
+      "status": "scan-reading",
+      "reason": "The lower digit has the curve and horizontal base of 2. Compare Major City in the same column and the adjacent Road Mot fraction. A raised 6 follows the fraction."
+    },
+    "enemy-letters": {
+      "fields": [
+        "r28.motorized"
+      ],
+      "status": "scan-reading",
+      "uncertainty": "b.1",
+      "reason": "The enlarged last row shows a plus sign followed by capital C, P and A. Retain +CPA literally. The legend defines CP only."
+    },
+    "note-spelling": {
+      "fields": [
+        "note.1"
+      ],
+      "status": "scan-reading",
+      "reason": "Lines one and three print anit-aircraft. Line two prints anti-aircraft. Retain both spellings."
+    }
+  }
+}

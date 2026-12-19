@@ -1,0 +1,1398 @@
+{
+  "task": "S03",
+  "chart": "8.37",
+  "title": "TERRAIN EFFECTS CHART",
+  "status": "provisional transcription, interpretation pending",
+  "source": {
+    "pdf": "source/CampaignNorthAfrica.pdf",
+    "page": 70,
+    "sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "image_stream_sha256": "4a6b056d7184a0da42996f2ba6511c3ac5b8d63dba84f20c55220ff5c50395bf",
+    "revision": "e32a27941cd367921cc9de419a37772c327c1e57",
+    "reader_sha256": {
+      "a": "8d1ec4824a1c5e845bc74b37c15b3c93276b7f5a9b4885a6a19746c9caf139f9",
+      "b": "8a200cd19486d5cb46ec12a7bcf1548997570079064c835defbd43d7df6497a1"
+    },
+    "resolutions_sha256": "0d3c027208286633082bed354bae256de940708f75f6ad8ff17f5d0bdbd27aa4"
+  },
+  "coverage": {
+    "data_rows": 27,
+    "group_rows": 1,
+    "slots": 224,
+    "kinds": {
+      "print": 138,
+      "dash": 55,
+      "unresolved": 9,
+      "continuation": 11,
+      "blank": 10,
+      "zero": 1
+    },
+    "note_marks": 22
+  },
+  "groups": [
+    {
+      "title": "CP Cost to Enter or Cross",
+      "columns": [
+        "nonmotorized",
+        "motorized"
+      ]
+    },
+    {
+      "title": "Combat Adjustment",
+      "columns": [
+        "barrage",
+        "anti_armor",
+        "close_assault"
+      ]
+    }
+  ],
+  "headers": {
+    "label": {
+      "kind": "print",
+      "literal": "Terrain Type",
+      "unit": null
+    },
+    "nonmotorized": {
+      "kind": "print",
+      "literal": "non-Mot",
+      "finding": "group-headings",
+      "unit": "Capability Point"
+    },
+    "motorized": {
+      "kind": "print",
+      "literal": "Mot",
+      "finding": "group-headings",
+      "unit": "Capability Point"
+    },
+    "breakdown": {
+      "kind": "print",
+      "literal": "Breakdown Value",
+      "unit": "Breakdown Point"
+    },
+    "barrage": {
+      "kind": "print",
+      "literal": "Barrage",
+      "finding": "group-headings",
+      "unit": "Column Shift(s)"
+    },
+    "anti_armor": {
+      "kind": "print",
+      "literal": "Anti Armor",
+      "finding": "group-headings",
+      "unit": "Column Shift(s)"
+    },
+    "close_assault": {
+      "kind": "print",
+      "literal": "Close Assault",
+      "finding": "group-headings",
+      "unit": "Column Shift(s)"
+    },
+    "stacking": {
+      "kind": "print",
+      "literal": "Stacking[1] Limit",
+      "note": "1",
+      "unit": "stacking space"
+    }
+  },
+  "row_groups": {
+    "r23": [
+      "r24",
+      "r25",
+      "r26"
+    ]
+  },
+  "rows": {
+    "r01": {
+      "label": {
+        "kind": "print",
+        "literal": "Clear"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "4"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r02": {
+      "label": {
+        "kind": "print",
+        "literal": "Gravel"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "6"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r03": {
+      "label": {
+        "kind": "print",
+        "literal": "Salt Marsh[2]",
+        "note": "2"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "3"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "6"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "R1"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r04": {
+      "label": {
+        "kind": "print",
+        "literal": "Heavy Vegetation"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "3"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "3"
+      },
+      "breakdown": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "heavy-dot"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r05": {
+      "label": {
+        "kind": "print",
+        "literal": "Rough"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "3"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "4"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "8"
+      },
+      "barrage": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r06": {
+      "label": {
+        "kind": "print",
+        "literal": "Mountain"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "4"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "6"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "12"
+      },
+      "barrage": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L3"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "3"
+      }
+    },
+    "r07": {
+      "label": {
+        "kind": "print",
+        "literal": "Delta"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "4"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r08": {
+      "label": {
+        "kind": "print",
+        "literal": "Desert"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "3"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "4[3]",
+        "note": "3"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "24"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r09": {
+      "label": {
+        "kind": "print",
+        "literal": "Major City"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "1"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "1/2"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "1/2"
+      },
+      "barrage": {
+        "kind": "print",
+        "literal": "See Fortifications"
+      },
+      "anti_armor": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r09.barrage"
+      },
+      "close_assault": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r09.barrage"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "8"
+      }
+    },
+    "r10": {
+      "label": {
+        "kind": "print",
+        "literal": "Swamp[4]",
+        "note": "4"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "May enter only on road or railroad"
+      },
+      "motorized": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r10.nonmotorized"
+      },
+      "breakdown": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r10.nonmotorized"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "6"
+      }
+    },
+    "r11": {
+      "label": {
+        "kind": "print",
+        "literal": "Village/Bir/Oasis"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "Same as terrain in hex for all purposes"
+      },
+      "motorized": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r11.nonmotorized"
+      },
+      "breakdown": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r11.nonmotorized"
+      },
+      "barrage": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      },
+      "anti_armor": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      },
+      "close_assault": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      },
+      "stacking": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      }
+    },
+    "r12": {
+      "label": {
+        "kind": "print",
+        "literal": "Railroad[5]",
+        "note": "5"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "Same as terrain in hex for all purposes"
+      },
+      "motorized": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r12.nonmotorized"
+      },
+      "breakdown": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r12.nonmotorized"
+      },
+      "barrage": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      },
+      "anti_armor": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      },
+      "close_assault": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      },
+      "stacking": {
+        "kind": "unresolved",
+        "literal": null,
+        "finding": "trailing-columns"
+      }
+    },
+    "r13": {
+      "label": {
+        "kind": "print",
+        "literal": "Road"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "1[6]",
+        "note": "6"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "1/2[6]",
+        "note": "6"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "1/2[6]",
+        "note": "6",
+        "finding": "road-fraction"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "5[7]",
+        "note": "7"
+      }
+    },
+    "r14": {
+      "label": {
+        "kind": "print",
+        "literal": "Track"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "1[8]",
+        "note": "8"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "1[8]",
+        "note": "8"
+      },
+      "breakdown": {
+        "kind": "dash",
+        "literal": "-[8]",
+        "note": "8"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "print",
+        "literal": "5[7]",
+        "note": "7"
+      }
+    },
+    "r15": {
+      "label": {
+        "kind": "print",
+        "literal": "Ridge"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+2"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+4"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r16": {
+      "label": {
+        "kind": "print",
+        "literal": "Up Slope"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+2"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+4"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r17": {
+      "label": {
+        "kind": "print",
+        "literal": "Down Slope"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+1"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+2"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "2"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "R1"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r18": {
+      "label": {
+        "kind": "print",
+        "literal": "Up Escarpment"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+6"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "P"
+      },
+      "breakdown": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "P"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L3"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r19": {
+      "label": {
+        "kind": "print",
+        "literal": "Down Escarpment"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+4"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+8[9]",
+        "note": "9"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "+6"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "R1"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r20": {
+      "label": {
+        "kind": "print",
+        "literal": "Wadi"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+1[10]",
+        "note": "10"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+4[10]",
+        "note": "10"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "+8"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r21": {
+      "label": {
+        "kind": "print",
+        "literal": "Major River"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+8"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "P[11]",
+        "note": "11"
+      },
+      "breakdown": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L6"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r22": {
+      "label": {
+        "kind": "print",
+        "literal": "Minor River"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+3"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+6"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "+1"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r23": {
+      "label": {
+        "kind": "print",
+        "literal": "Fortifications"
+      },
+      "nonmotorized": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "motorized": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "breakdown": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "barrage": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "anti_armor": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "close_assault": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "stacking": {
+        "kind": "blank",
+        "literal": ""
+      }
+    },
+    "r24": {
+      "label": {
+        "kind": "print",
+        "literal": "Level One"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "Same as terrain in hex"
+      },
+      "motorized": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r24.nonmotorized"
+      },
+      "breakdown": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "barrage": {
+        "kind": "print",
+        "literal": "L1[12]",
+        "note": "12"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r25": {
+      "label": {
+        "kind": "print",
+        "literal": "Level Two"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "Same as terrain in hex"
+      },
+      "motorized": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r25.nonmotorized"
+      },
+      "breakdown": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "barrage": {
+        "kind": "print",
+        "literal": "L2[12]",
+        "note": "12"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L3"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r26": {
+      "label": {
+        "kind": "print",
+        "literal": "Level Three"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "Same as terrain in hex"
+      },
+      "motorized": {
+        "kind": "continuation",
+        "literal": "<",
+        "from": "r26.nonmotorized"
+      },
+      "breakdown": {
+        "kind": "blank",
+        "literal": ""
+      },
+      "barrage": {
+        "kind": "print",
+        "literal": "L2[12]",
+        "note": "12"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L2"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L4"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r27": {
+      "label": {
+        "kind": "print",
+        "literal": "Friendly Minefield[13]",
+        "note": "13"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+1"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+4"
+      },
+      "breakdown": {
+        "kind": "zero",
+        "literal": "0"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "close_assault": {
+        "kind": "print",
+        "literal": "L1"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    },
+    "r28": {
+      "label": {
+        "kind": "print",
+        "literal": "Enemy Minefield[13]",
+        "note": "13"
+      },
+      "nonmotorized": {
+        "kind": "print",
+        "literal": "+4"
+      },
+      "motorized": {
+        "kind": "print",
+        "literal": "+CPA",
+        "finding": "enemy-letters"
+      },
+      "breakdown": {
+        "kind": "print",
+        "literal": "+2"
+      },
+      "barrage": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "anti_armor": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "close_assault": {
+        "kind": "dash",
+        "literal": "-"
+      },
+      "stacking": {
+        "kind": "dash",
+        "literal": "-"
+      }
+    }
+  },
+  "legend": [
+    "CP = Capability Point",
+    "Mot = Motorized",
+    "non-Mot = non-Motorized",
+    "P = Prohibited",
+    "L or R = Column Shift(s) to left or right, respectively."
+  ],
+  "notes": {
+    "1": {
+      "text": "A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.",
+      "attached_to": [
+        "header.stacking"
+      ]
+    },
+    "2": {
+      "text": "Vehicles other than Light Trucks, Recce-type units, and motorcycle infantry may only enter/leave the hex on a track. Motorized units may not engage in combat into/out of a Salt Marsh (Case 8.44).",
+      "attached_to": [
+        "r03.label"
+      ]
+    },
+    "3": {
+      "text": "Light Trucks, motorcycle reconnaissance units, and motorcycle infantry units may not enter, even via a track.",
+      "attached_to": [
+        "r08.motorized"
+      ]
+    },
+    "4": {
+      "text": "Alexandria and Cairo hexes are Level Three Fortifications, all others are Level Two.",
+      "attached_to": [
+        "r10.label"
+      ]
+    },
+    "5": {
+      "text": "Commonwealth units may be able to use Rail Movement (Case 8.7).",
+      "attached_to": [
+        "r12.label"
+      ]
+    },
+    "6": {
+      "text": "Negates all hexside terrain feature entry costs and Breakdown Point Values.",
+      "attached_to": [
+        "r13.nonmotorized",
+        "r13.motorized",
+        "r13.breakdown"
+      ]
+    },
+    "7": {
+      "text": "Applies only to the units/truck points in that hex at that time.",
+      "attached_to": [
+        "r13.stacking",
+        "r14.stacking"
+      ]
+    },
+    "8": {
+      "text": "Halves all terrain feature entry costs and all hex/hexside Breakdown Point values except the Capability Points expended and the Breakdown acquired by moving a vehicle down an escarpment.",
+      "attached_to": [
+        "r14.nonmotorized",
+        "r14.motorized",
+        "r14.breakdown"
+      ]
+    },
+    "9": {
+      "text": "Motorized units and trucks may only cross on a track.",
+      "attached_to": [
+        "r19.motorized"
+      ]
+    },
+    "10": {
+      "text": "May only be crossed during a Rainstorm if the hexside is crossed by a road or railroad (which is treated as a road for this purpose) at a cost of two additional Capability Points.",
+      "attached_to": [
+        "r20.nonmotorized",
+        "r20.motorized"
+      ]
+    },
+    "11": {
+      "text": "May only be crossed if the hexside is crossed by a road or railroad. A motorized unit may so cross at no additional cost in Capability or Breakdown Points.",
+      "attached_to": [
+        "r21.motorized"
+      ]
+    },
+    "12": {
+      "text": "Armor targets receive the defensive benefit only if the hex is a Major City hex.",
+      "attached_to": [
+        "r24.barrage",
+        "r25.barrage",
+        "r26.barrage"
+      ]
+    },
+    "13": {
+      "text": "Engineer units reduce cost to enter (Case 26.2). If assaulting forces are in an Enemy minefield, the non-Phasing forces receive L1 shifts for Anti-Armor and Close Assault if not already receiving them for occupying a Friendly minefield.",
+      "attached_to": [
+        "r27.label",
+        "r28.label"
+      ]
+    }
+  },
+  "findings": {
+    "group-headings": {
+      "status": "scan-reading",
+      "reason": "Two italic headers sit above the leaf headers. A gives the leaves only. B repeats the spanning text before each leaf. The colon in B separates tiers and is absent from print.",
+      "fields": {
+        "header.nonmotorized": {
+          "a": "non-Mot",
+          "b": "CP Cost to Enter or Cross: non-Mot",
+          "scan": "CP Cost to Enter or Cross: non-Mot"
+        },
+        "header.motorized": {
+          "a": "Mot",
+          "b": "CP Cost to Enter or Cross: Mot",
+          "scan": "CP Cost to Enter or Cross: Mot"
+        },
+        "header.barrage": {
+          "a": "Barrage",
+          "b": "Combat Adjustment: Barrage",
+          "scan": "Combat Adjustment: Barrage"
+        },
+        "header.anti_armor": {
+          "a": "Anti Armor",
+          "b": "Combat Adjustment: Anti Armor",
+          "scan": "Combat Adjustment: Anti Armor"
+        },
+        "header.close_assault": {
+          "a": "Close Assault",
+          "b": "Combat Adjustment: Close Assault",
+          "scan": "Combat Adjustment: Close Assault"
+        }
+      }
+    },
+    "heavy-dot": {
+      "status": "open",
+      "reason": "A small separate dot follows 3 at the baseline. Both readers entered 3. The mark could be a printing or scan artifact. Retain it without assigning a numerical meaning.",
+      "fields": {
+        "r04.breakdown": {
+          "a": "3",
+          "b": "3",
+          "scan": "3."
+        }
+      }
+    },
+    "trailing-columns": {
+      "status": "open",
+      "reason": "In both rows the text ends in Breakdown before the combat shading. No marks appear in the four remaining columns. Both readers extend the span through Stacking. The words “for all purposes” do not establish a physical merge. Keep blank versus continuation unresolved.",
+      "fields": {
+        "r11.barrage": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r11.anti_armor": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r11.close_assault": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r11.stacking": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r12.barrage": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r12.anti_armor": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r12.close_assault": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        },
+        "r12.stacking": {
+          "a": "<",
+          "b": "<",
+          "scan": ""
+        }
+      },
+      "uncertainty": {
+        "b.2": "Village/Bir/Oasis and Railroad spanning extent is uncertain."
+      }
+    },
+    "road-fraction": {
+      "status": "scan-reading",
+      "reason": "The lower digit has the curve and horizontal base of 2. Compare Major City in the same column and the adjacent Road Mot fraction. A raised 6 follows the fraction.",
+      "fields": {
+        "r13.breakdown": {
+          "a": "1/2[6]",
+          "b": "1/4[6]",
+          "scan": "1/2[6]"
+        }
+      }
+    },
+    "enemy-letters": {
+      "status": "scan-reading",
+      "reason": "The enlarged last row shows a plus sign followed by capital C, P and A. Retain +CPA literally. The legend defines CP only.",
+      "fields": {
+        "r28.motorized": {
+          "a": "+CPA",
+          "b": "+CPA",
+          "scan": "+CPA"
+        }
+      },
+      "uncertainty": {
+        "b.1": "Enemy Minefield motorized entry appears as +CPA; exact characters uncertain."
+      }
+    },
+    "note-spelling": {
+      "status": "scan-reading",
+      "reason": "Lines one and three print anit-aircraft. Line two prints anti-aircraft. Retain both spellings.",
+      "fields": {
+        "note.1": {
+          "a": "A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.",
+          "b": "A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anti-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anti-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.",
+          "scan": "A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space."
+        }
+      }
+    }
+  },
+  "later_lead": {
+    "adopted": false,
+    "scan": {
+      "source_id": "spi-sep1979-scan",
+      "url": "https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf",
+      "sha256": "293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e",
+      "page": 1,
+      "column": 2,
+      "target": "8.37",
+      "status": "Read from the scanned September addenda. Application remains open.",
+      "proposals": [
+        {
+          "description": "Move footnote 4 from Swamp to Major City.",
+          "compare": [
+            "r09.label",
+            "r10.label",
+            "note.4"
+          ]
+        },
+        {
+          "description": "Prefer footnote 8 over the printed 1. Track cost is half the terrain cost.",
+          "compare": [
+            "r14.nonmotorized",
+            "r14.motorized",
+            "r14.breakdown",
+            "note.8"
+          ],
+          "related": [
+            "rule-8-33",
+            "rule-8-41",
+            "rule-8-42",
+            "rule-8-46",
+            "r19.motorized",
+            "note.9"
+          ]
+        }
+      ]
+    },
+    "retyping": {
+      "index": "data/external/september-1979.json",
+      "entry_sha256": "faecef2c0c5cc878a74e0214712ea2285379475026774cb21594b9ced9c91dc4",
+      "source_id": "spi-sep1979",
+      "source_sha256": "5db539e1fac4aea3ef152370fb732f1938307fe4b2d47ad93eb605db0a09f0fb",
+      "entry": {
+        "id": "sep1979-021",
+        "page": 1,
+        "column": 3,
+        "kind": "chart",
+        "target": "8.37",
+        "description": "Terrain chart footnote 4 belongs to Major City, not Swamp; footnote 8 replaces 1; tracks halve terrain cost rather than cost 1 CP.",
+        "local_anchors": [
+          "rule-8-37",
+          "chart-8-37",
+          "rule-8-46"
+        ]
+      }
+    },
+    "compare": [
+      "r09.label",
+      "r10.label",
+      "note.4",
+      "r14.nonmotorized",
+      "r14.motorized",
+      "r14.breakdown",
+      "note.8"
+    ],
+    "rule_pages": {
+      "rule-8-37": 14,
+      "chart-8-37": 70,
+      "rule-8-46": 15
+    }
+  }
+}
