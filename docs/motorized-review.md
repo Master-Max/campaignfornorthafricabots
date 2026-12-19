@@ -1,0 +1,14 @@
+# Independent review of motorized units and trucks
+
+2026-12-19 · S09 · `s09-motorized-independent-scan-reviewer`
+
+I read [p. 16, columns 2–3](../source/CampaignNorthAfrica.pdf#page=16) before opening the [annotations](../data/evidence/annotations/movement-8-9.json) from `c7d889a`. I checked all ten readings and 38 clauses against print, their references, the [at-press addenda](../source/CampaignNorthAfrica.pdf#page=45) and [September print](september-scan.md) p. 1, middle column. The September PDF SHA-256 was `293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e`.
+
+Six records (§8.9 and §§8.91–8.95, 16 clauses) passed. Four records covering 22 clauses remain disputed. Two have digest-bound change requests. The other two retain null reviews and three unresolved issues. The author's readings and proposals are unchanged.
+
+| Case | Outstanding finding |
+|---|---|
+| 8.96 | Add at-press §3.1. The text gives control to the highest Parent Formation by current attachment. The addendum distinguishes assignment to a Parent Formation from attachment to a Parent Unit. Which controls if the chains differ? The brigade example gives only one chain. §3.62 protects numbers and types. |
+| 8.97 | Preserve “Operations State” and the missing verb. September item 025 allows trucks to accompany detached units but leaves the allocation limit open. Keep the complete-detachment ban at −5 or worse. Reconcile Organization Phase, Organization Segment (§8.18) and Reorganization Segment (§5.2) before fixing the window. |
+| 8.98 | The attached clause omits §8.18’s direct attachment to and membership in a combat unit or HQ for normal Movement Segments. Preserve the distinction between a phase and its segments. §5.2 H permits convoy movement, so the phase requirement should not compel movement. The capture condition, grouping tests, split example and §19.44 comparison agree. |
+| 8.99 | September item 026 calls most of the passage suggestion. It does not settle whether the unattached truck count limits markers for repaired vehicles or eligible replacements when no trucks are present. Preserve the Infantry Replacement transport exception, Tank-only exclusion and §3.62 secrecy. |

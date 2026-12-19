@@ -59,7 +59,13 @@
       "The scan sets the heading in capitals. The reading copy uses title case."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "accepted",
+      "notes": "Page 16, column 2 confirms the heading. §§6.17, 8.18 and 8.31 point here. The last citation does not make this heading a terrain chart.",
+      "digest": "6d52ce24dd26836a02bc34dfa38fa0c467164b70a3c912fd92f91edbdcc64bd0"
+    }
   },
   "rule-8-91": {
     "author": "movement-8-9-first-reader",
@@ -167,7 +173,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "accepted",
+      "notes": "The whole unit must fit as one entity. The vehicle list and two classes agree with print. The normal removal restriction applies to inherent transport only.",
+      "digest": "532ed964e6b714fc9060256d7b4825c0502aeedef35bc6cd03c4d8e7e17dfbdd"
+    }
   },
   "rule-8-92": {
     "author": "movement-8-9-first-reader",
@@ -256,7 +268,13 @@
       "Print retains “visa versa”, “addition/(subtraction)” and an unmatched opening parenthesis before “i.e.”"
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "accepted",
+      "notes": "The unmatched parenthesis and “visa versa” are printed. Both directions require sufficient Truck Points. The camel exception and substitution of the transporting truck’s CPA are preserved. See §6.17 for eligibility.",
+      "digest": "1ea5ca1f3496e863a878d7c1de0247c499e34adbd7413a37b92fbbc1e6fe3502"
+    }
   },
   "rule-8-93": {
     "author": "movement-8-9-first-reader",
@@ -333,7 +351,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "accepted",
+      "notes": "The plus follows CPA and marks historical provision for the whole unit. Both printed references agree, including the 10+ example in §19.92 and the priority in §32.54.",
+      "digest": "9607115eac41b19085bdceab0899999b93d41f698a3d623702ffc2f7676f7715"
+    }
   },
   "rule-8-94": {
     "author": "movement-8-9-first-reader",
@@ -401,7 +425,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "accepted",
+      "notes": "CPA is retained during the action. Barrage, fortification benefits and salt marsh assault are illustrations of retention, without separate grants of permission.",
+      "digest": "f9ab65ee5f2f05126ddfeaec77e773b633fcd7740508c26c3e40a1db09bd4229"
+    }
   },
   "rule-8-95": {
     "author": "movement-8-9-first-reader",
@@ -536,7 +566,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "accepted",
+      "notes": "Individual duties apply even under one counter. The six-point battalion has ten of each class and uses four light, two medium and one heavy in the example. Empty movement remains optional.",
+      "digest": "41ce1dc202e37b9591cf9a60d97641f56980ad0de577ee0cfa00a0bad613f91c"
+    }
   },
   "rule-8-96": {
     "author": "movement-8-9-first-reader",
@@ -687,7 +723,13 @@
       "The scan reads “A Truck Point ... become the property of that brigade.”"
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "changes_requested",
+      "notes": "The text and brigade example agree, including “become”. Add the at-press §3.1 distinction between attached counters (Parent Unit) and assigned counters (Parent Formation). The control clause combines “Parent Formation” with current attachment. Record how to identify the controller if assignment and attachment differ, or leave that question open. §3.62 supports secrecy.",
+      "digest": "971943f23de30dbf15d840bfaed2d098f372cac8fe5dfc200275b08726e71068"
+    }
   },
   "rule-8-97": {
     "author": "movement-8-9-first-reader",
@@ -1092,7 +1134,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-independent-scan-reviewer",
+      "at": "2026-12-19T15:50:59-05:00",
+      "outcome": "changes_requested",
+      "notes": "The convoy CPA and capture conditions, conditional opposing turn, three grouping tests, 50/20/30 split and §19.44 comparison agree. Qualify attached movement against §8.18, which restricts normal Movement Segments to trucks directly attached to and part of a combat unit or HQ. Attachment alone is broader. Distinguish phase allocation from compulsory movement in convoy, since §5.2 H permits movement.",
+      "digest": "36577d085b316f650923208008d78b125b96aef08b711130bb02430246f4fc97"
+    }
   },
   "rule-8-99": {
     "author": "movement-8-9-first-reader",
