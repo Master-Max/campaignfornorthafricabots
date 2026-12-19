@@ -138,7 +138,13 @@
       "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, §8.17 [217,331,391,351] pt, replaces “%50” with “%150”. The supplied p. 14 reads 50% but gives 8 → 12 and 10 → 15. The corrected voluntary limit is 3/2 of base CPA in the unit’s own portion. Reaction and Retreat Before Assault in the other portion still count under §6.14."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The two columns join at “might / not ordinarily”. Conditional excess is consistent with the September §8.17 correction to 150% for voluntary expenditure in the unit’s own portion and with the narrower convoy and reserve limits.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "b3011da0c8582c8338a99bb34468211c6e55f83c714b1210c094f3fc456c59ab"
+    }
   },
   "rule-6-1": {
     "author": "capability-source-reader",
@@ -184,7 +190,13 @@
       "The transcript uses title case for the all-capital heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading alone precedes §6.11. The grouping adds no expenditure rule.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "cf39b61b09e387f4797f7cf0a274430599757fd9d2d27cc647bcd8fd51c96b7b"
+    }
   },
   "rule-6-11": {
     "author": "capability-source-reader",
@@ -285,7 +297,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain gun-scope. The general non-movement 10 and §3.4 combat-only 10 differ. The p. 45 mobility categories alone do not settle noncombat work.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "43fd3531a781f627672975d6013ac0fc9747312cf7332fb723b6bf0be27f1d2c"
+    }
   },
   "rule-6-12": {
     "author": "capability-source-reader",
@@ -339,7 +357,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The express exceptions and §6.3 pointer survive the variation in the table title.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "2b01323b28920a23141c89b11d54d37e7523220324b5b9f0ea34f5aa2f5ea82c"
+    }
   },
   "rule-6-13": {
     "author": "capability-source-reader",
@@ -417,7 +441,13 @@
       "The scan actually prints “Capability Poins”. The normalized clause uses CP."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed the printed “Poins” at high magnification and 25 CP without expenditure DP in one Stage. Combat DP remain separate.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "175c7d7a0552ddb43ce5f23f5b539908b2a8009d7a653d77fe915530893dc674"
+    }
   },
   "rule-6-14": {
     "author": "capability-source-reader",
@@ -563,7 +593,13 @@
       "Raw OCR corrupts “last” and reads “Ist” for “1st”. A small mark follows “non-motorized” where OCR supplies a comma. The reading copy omits it."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Both portions share the allowance. The example spends 6 of 8 CP before the Commonwealth portion, with no defense or Close Assault charge. The two sheet choices confer no disclosure right.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "bfec5742906c33ccd8d63753cbcb3bac745cb5f0dda0d6ca8f379cdc6194fd43"
+    }
   },
   "rule-6-15": {
     "author": "capability-source-reader",
@@ -662,7 +698,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain membership. The untrucked 1st KRRC establishes 10 in the example. Reconcile assigned Parent Formation membership on p. 45 with attached units in §3.32 before generalizing.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "9c040a62fc549c967f5e0ce2952d74ba04e45ddbe3c4f50c7fa589e2a37b3d8a"
+    }
   },
   "rule-6-16": {
     "author": "capability-source-reader",
@@ -760,7 +802,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The boundary discards unspent CP and retains Cohesion. Assuming a truck rating does not transfer points.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "32dba8f145483fe4eeba6267f17119bbeb8cd767b7bf21ac70822269b008774f"
+    }
   },
   "rule-6-17": {
     "author": "capability-source-reader",
@@ -916,7 +964,13 @@
       "The sentence ending on p. 13 starts with “Anti-air units with listed CPAs of” on p. 12. The printed plus is part of 0+."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The figure is 20 replacing 8. The p. 13 continuation confirms 0+ and one Medium or Heavy Truck Point per TOE Strength Point of Artillery. Qualify the carrier rating with September p. 2 §49.4 for fuel-less motorized infantry in defense and the dismount condition for Close Assault. Preserve §8.94 separately.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "9eb11380ca94ba5764e1dad6bbdc96ffff91bc982ed8ab27540ec47c9dd6e10a"
+    }
   },
   "rule-6-2": {
     "author": "capability-source-reader",
@@ -992,7 +1046,13 @@
       "Print gives “0” where OCR suggests Q. The heading is in capitals."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The three level descriptions and combat-time Morale effect match p. 13. No fixed modifier follows from the sign alone.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "e4bba6526a08a650696b5c4592a3a2637f943570d7a2a875615a9a28180834ed"
+    }
   },
   "rule-6-21": {
     "author": "capability-source-reader",
@@ -1164,7 +1224,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain the loss basis, unlettered §15.29 bullets and fractional excess issues. §15.87 uses committed TOE as denominator even when losses include uncommitted units. Keep the one-DP-per-CP rate separate from the three-DP award.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "9b4b22c3572ab2bd2a60328cd55976f1eda394493adcd0df814a535fc88aa2e5"
+    }
   },
   "rule-6-22": {
     "author": "capability-source-reader",
@@ -1287,7 +1353,13 @@
       "The scan gives “1st RNF” in each instance where OCR reads “Ist RNF”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Immediate accumulation and the RNF calculation agree. Spending 5 + 5 against 8 applies 2 DP before resolution and takes −2 to −4.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "c534b5cfbe6367859c16363c60446e8e42652ceef624a35e7e709ed6fa581802"
+    }
   },
   "rule-6-23": {
     "author": "capability-source-reader",
@@ -1383,7 +1455,13 @@
       "Print reads “a units Cohesion Level” without a possessive apostrophe."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Immediate RP, the general +10 ceiling and −3 plus 5 giving +2 agree. The zero-expenditure ceiling belongs to §6.24.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "b6802220a1b0945377c919dc7432bcf872f896a380ff604c9ed60307bd8327ab"
+    }
   },
   "rule-6-24": {
     "author": "capability-source-reader",
@@ -1542,7 +1620,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Keep the broken §18.3 locator open. Both Training roles are excluded from the 5 RP recovery capped at zero. The separate 3 RP victory requires direct complete evacuation. September §8.73 excludes both awards for the railroad Stage.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "c81bb3161d477337a3681055209f43d81cf26414974e357d31d8d7942bb7de38"
+    }
   },
   "rule-6-25": {
     "author": "capability-source-reader",
@@ -1627,7 +1711,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The positive and negative examples are conditional. §17.21 confirms the instant of Assault and includes a Probe.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "9fbb1787fa6eaf8b1f84d64ca68d7f03300c8e9b905014d526e3eb832c4b7c1d"
+    }
   },
   "rule-6-26": {
     "author": "capability-source-reader",
@@ -1837,7 +1927,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain crossing-action. The column join completes Surrenders. September §15.88 distinguishes assault at −17 from enemy combat movement into adjacency at −26. Neither resolves an attack crossing the limit before resolution.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "b4817a4a7ad17466f18c4533528248f76db70746a57bf2e35b13035b9db5581c"
+    }
   },
   "rule-6-27": {
     "author": "capability-source-reader",
@@ -1981,7 +2077,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain rounding-tie. Stacking Points identify the largest units and the example rounds −2/3 to −1 without illustrating a half.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "b969e67f71f8b1c295701e6f30b661e320aea05badb126140a970daac645ad1b"
+    }
   },
   "rule-6-28": {
     "author": "capability-source-reader",
@@ -2069,7 +2171,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The nested example determines the brigade containing three battalions first. Acceptance covers the order and reference to §6.27, leaving membership and half ties open.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "bf7d4567b571ea44d2503f9aafd1381fee1184e157a0293b28c55c1d0fb2b056"
+    }
   },
   "rule-6-29": {
     "author": "capability-source-reader",
@@ -2153,7 +2261,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Individual tracking survives both combined calculations. The expectation of common levels is commentary. At-press §3.61 protects opponent information.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "7be45a8dfcf3bb1d56b0cb7ddb9d7da40ecd0c8021e7b4519e6420abb0bd1cac"
+    }
   },
   "rule-6-3": {
     "author": "capability-source-reader",
@@ -3526,6 +3640,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "capability-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain the defense, refund timing and landing issues. Flag row 33’s 3/2 against §24.9 on p. 37, which charges 3 CP for either dump. Compare rows 37–38 with September p. 2 §42.47, which deems air-dropped units to have used 5 CP already. Distinguish the action charge from expenditure credited to the unit.",
+      "at": "2026-12-19T16:07:02-05:00",
+      "digest": "0e830c943e8c793d10c9aad946e74fcd44561a7f28077ca996cae304287c8759"
+    }
   }
 }
