@@ -1,0 +1,138 @@
+A.
+
+[20.784] Commonwealth
+Truck Production Table
+
+Game-Turns 1...30
+
+DIE   Light Medium Heavy   Light Medium
+0
+2     2     12     0     5    38
+i. rt—<C—t—s—‘—s—s—sS*s*s*si‘“‘C SCN
+4     4      15       3       11      48
+5 Fie 8    i
+6   5    20    4    14   60
+
+[20.78] COMMONWEALTH PRODUCTION SYSTEM
+
+Game-Turns 31...107
+
+Heavy
+
+3.
+4
+6
+8
+lo
+13
+
+#= That number of that type of truck arrives four Game-Turns hence. Note
+that there are three die rolls per Truck Production, one for each truck type. No
+more than 25% of the total trucks produced may arrive at Alexandria during
+the Game-Turn. Game-Turns 31+ reflects the increased US Lend-Lease situa-
+tion. Note that trucks produced by this table have no effect on (and are not af-
+fected by) trucks arriving as reinforcements.
+
+pice Result
+2         Altemp3 |
+= RDG din.
+he        No effect
+LRDG elim
+           No effect
+tl RDG cin |.
+              Al perm 3
+
+ LRDG  cin ihe  Desert  Raider  Unit is
+
+| eliminated unless there are no combat and/or
+a    | AO ums in the Hex. Al temp 3 —
+
+[| iuative Rating is 3 during the next two Game-
+
+mo
+| Historical " description prlerols
+
+2.  The Raid is Partially successfullas Rommel
+as wounded:  4 = the Raid succeeds except
+
+goes home. enipty-Handed: Somy! 10 = The
+Raid succeeds but Rommel is disguised as a
+| Polish solider and goes unnoticed. The LRDG
+| goes home empty-handed. Sony! 12 = The
+Raid succeeds and Rommel is captured! The
+| LRDG escapes with the Desert Fox.
+
+__ [27.54] RAID ON ROMMEL TABLE
+
+Axis [n-
+
+| Turns Initiative determination. Al perm 3 =
+_ Remove the Ronimel counter fom the ele
+
+  Rommel isin Berlin for a brief visit. The LRDG
+
+[20.78C] COMMONWEALTH PRODUCTION
+CHART
+Availability
+Item         ee         Number Max      Date(s)
+“Armored Recce/Armored Car 90 : 2     38
+Light AA                                75           1              7
+Hayy AA =
+25- pounders —                     250        4         ll
+45GB
+5.5” Howitzers        _         12         1          83
+issmmHowizers        1 sis
+2-pounders                                                 60                  5*                    5/86
+opounders =
+SP 6-pounders _         .           7         3 6
+ipondas|           103
+Mark VI Light         15           3*            3/38
+SoCue as
+A10 Cruiser                             10           3%            3/38
+Aljcuse = =          9/38
+Crusader Mk IT”       35     Se         31/76
+Crusader Mk II          ee         41/78
+Crusader Mk ag  _              18  ee  6T         88
+Maida (a
+Valentine                          20         3*         39
+Sut te       / 35/54
+Grant                              56         8*         66
+Sherman _       oe
+Churchill                            1        -      90
+#= Total number of replacement points of that type that may be brought in.
+Max= maximum number of replacement points of that type that may be
+brought in per Game-Turn (however, see below). Date(s) = Nr/Nr: First/last
+Game-Turn on which the replacement point may be planned. * = The max-
+imum number of points of that type that may be brought in per month
+(Note: by months, not four week cycles from original week of availability).
++= The maximum number that may be brought in every two weeks (i.e., in
+the period of the first and second weeks of a month and the period of the
+third and fourth weeks of a month).
+Note that the ‘‘Tiger’’ Convoy (GT 32), a shipment of tanks and planes, is in
+addition to any replacements listed on this chart.
+
+0. 788]  COMMONWEALTH INF ANTRY
+PRODUCTION TABLE
+
+           Game-Turn |     a
+pice 3,..30 31...46 47..,102 _103...107
+2    none   none     §     none
+3  Bo 4  3
+4     15     10     25       3
+‘Snore
+
+6     5     1328      1
+7       6.     15 20     none |
+8     4     8     16      13
+
+9     5    18    30k
+10     8     20     19       5
+
+io   BB
+— 22   20  none   8
+
+Date= [he Game Turn on which infantry Replacement _
+Points are planned for (and therefore arrive four Game-
+Turns later). Note that the infantry Replacement Points
+arriving during a Game-Turn must all be placed in the
+“samecity.

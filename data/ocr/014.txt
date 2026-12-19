@@ -1,0 +1,226 @@
+14
+ing Player does not move by his own choice but
+rather as a direct result of combat. However, in-
+voluntary movement also requires expenditure of
+CP’s and checks for Breakdown.
+[8.13] A unit may never enter a hex containing an
+enemy unit (see, however, Case 27.4). Further-
+more, movement from hex to hex must be con-
+secutive; units may not skip hexes. (There are, of
+course, different rules for aircraft.)                      :
+[8.14] If a unit moves into an enemy Zone of Con-
+trol (10.0) it must stop immediately. It may move
+no further in that Movement Segment and will
+probably have to attack, in some form, the enemy
+unit exerting that Zone of Control.
+[8.15] A unit that begins a Movement Segment in
+an enemy Zone of Control may move out of that
+hex and continue movement under the following
+conditions:
+1. It may not move directly into an enemy Zone of
+Control (however, see Case 10.24); and
+2. It must pay a cost of two CP’s if the units are in
+““Contact’’ (see Case 8.62); or
+3. It must pay a cost of four CP’s if the units are
+“Engaged’’ (see Case 8.63).
+[8.16] Units may continue to move and fight as
+long as they wish, with certain restrictions (see
+Case 8.2). They may exceed their CPA in an
+Operations Stage; however this will affect their
+Cohesion Level.
+[8.17] Non-motorized units — those units with
+CPA’s of fen or less — may never voluntarily ex-
+pend CP’s greater than 50% of their base CPA
+            during their portion of the Operations Stage (An
+|            ‘8’ could not go higher than ‘12’, a ‘10’ no higher
+than ‘15’). Remember, Reaction and Retreat
+Before Assault are not voluntary movement in
+your own portion of an Operations Stage; they oc-
+cur in the other player’s portion of the Operations
+Stage. Furthermore, no unit with a Cohesion Level
+of — 26 or worse may move.
+[8.18] Second and Third Line Trucks (i.e., Truck
+Convoys; see Section 8.9) have their own Move-
+ment Phase: The Truck Convoy Movement Phase.
+Such trucks may not move (voluntarily) in the nor-
+mal movement segments. Only trucks directly at-
+tached to, and part of, a combat unit or HQ may
+move in the normal Movement Segments. Trucks
+become attached and/or detached in the Organiza-
+tion Segment of the Sequence of Play.
+[8.19] No Commonwealth Land unit may be mov-
+ed west of Marble Arch (A2109) at any time, for
+any reason. (This solves a great number of play-
+ing problems, and also reflects Commonwealth
+operations considerations and strategy.)
+[8.2] THE CONCEPT OF
+CONTINUAL MOVEMENT
+CNA uses a concept called ‘‘Continual
+Movement’’. Under this concept a given unit does
+not possess a set Movement Allowance which it
+may never exceed, as in most wargames. Rather a
+unit has a Capability Point Allowance. If a Phas-
+ing Player wishes to push his units past their CPA
+he may do so, knowing that it will affect that unit’s
+Cohesion. In Continual Movement a unit may
+continue to move after it has engaged in combat,
+moving and fighting as long as the Phasing Player
+wishes, within certain limits.
+Continual Movement generates certain problems
+in terms of Time-and-Space Relationships. The
+rules attempt to account for the fact that time
+passes while one unit is moving; that other units
+are not standing still.
+[8.21] Units are not limited as to the number of
+times they may move and engage in combat during
+a given Operations Stage except for Cases 6.26,
+me
+
+8.17, and 8.23. Thus, a unit may move adjacent to
+an Enemy unit, engage it in combat, move away
+(or stay), engage the same or another unit in com-
+bat, etc., as the Phasing Player wishes. The unit
+simply expends CP’s for a//actions it performs.
+[8.22] Within a given Movement/Combat Phase
+there may be several segments of Movement and
+Combat. These are, to a certain extent, regi-
+mented. In essence, the Phasing Player moves his
+units. He then, after all such movement is com-
+pleted, resolves any combat. He may then again
+move any of his units (within the exceptions men-
+tioned in 8.21); after all movement at that time is
+‘ completed any combat necessitated or desired is
+resolved. This cycle is repeated until the Phasing
+Player no longer wishes to move his units or have
+combat. Remember, no combat occurs until a@//
+movement has ceased within each Sequence of
+Movement and Combat.
+[8.23] Only those Phasing units that have finished
+a Movement Segment within two hexes of an
+enemy unit are free to move again. A Phasing unit
+that finishes its movement more than two hexes
+from an enemy combat unit may not continue to
+move during that Movement Phase, regardless of
+- the number of CP’s remaining, unless that is a unit
+that has been placed in Reserve Status (18.0).
+Players should note that Reserve Status is an ex-
+ception to 8.22.
+[8.24] A Phasing unit that begins any Move-
+ment/Combat Phase in the Zone of Control of an
+Enemy unit must expend fwo CP’s to break ‘‘Con-
+tact’? — or four CP’s, if such position was brought
+about by an ‘‘Engaged”’ result on the Assault CRT
+— if it wishes to move. (Note, that in the case of an
+Engaged result, the presence of an enemy ZOC
+does not matter.)
+[8.25] A Friendly unit may attack a given Enemy
+unit more than once in a given Operations Stage,
+with neither unit ever moving! However, each
+combat occurs after all movement of other units
+cease. If there is no movement by any units, com-
+bat may still proceed for as long as the Phasing
+Player wishes, providing he has the necessary Am-
+munition and wishes to expend the required
+number of CP’s.
+[8.3] TERRAIN EFFECTS
+ON MOVEMENT
+{8.31] Units expend a varying number of CP’s to
+enter hexes or cross certain hexsides, depending
+upon the type of unit and/or what type of hex or
+hexside is involved. The costs range from % CP
+for roads (for motorized units) to + 8 for a vehicle
+to move down an escarpment via a track or an
+infantry-type unit to cross The Nile without a
+“‘bridge’’. See the Terrain Effects Chart for all ef-
+fects (8.9).
+[8.32] Certain types of hexes and/or hexsides are
+prohibited to certain types of units. E.g., certain
+vehicles may never enter a Salt Marsh hex, unless it
+is onaroad or track.
+[8.33] Roads and Tracks may be used to facilitate
+movement through terrain obstacles and speed
+movement over the entire game-map. For a unit to
+gain any benefit from movement on a Road or
+Track if must move from one Road/Track hex
+directly into an adjacent, connecting Road/Track
+hex through a Road/Track hexside. Units which
+are moving along Roads or Tracks ignore, for
+movement purposes, any other terrain in the hex
+or hexside, with the exception of vehicles crossing
+Escarpments (see 8.42).
+[8.34] A unit comprised (at least in part) of
+vehicles (i.e., tanks, trucks, artillery, etc.) that is
+moving along a Road or Track is limited in its
+ability to move through other Friendly units on the
+Road or Track in that hex; see Case 9.33. Such
+SETTLES DTT RIDES IST TINA IIIT LIS ETL A NTN INN NT ODI NSS ase issoME INSETS SEI
+
+moving units may always pass around Friendly
+units that are on a Road or Track by moving
+through the terrain in the hex, i.e., bypassing the
+units on the road by moving off the road and
+around them, going back on the road in the next
+hex.
+[8.35] Most of the terrain in CNA is self-
+explanatory, especially when the Terrain Effects
+Chart is consulted. However, at this point it would
+help to be able to visualize the difference between
+slopes, ridges and escarpments. An idealized side-
+view of each of the above types of terrain is provid-
+ed below so that players can see what is being
+abstracted:
+Slope             Ridge            Escarpment
+Slopes and Escarpments always have an ‘‘up’’ side
+and a ‘‘down’’ side (see the Terrain Key). The
+splash contours of the respective terrain symbols
+are always on the ‘‘down’’ side of the slope or
+escarpment. Thus, when a unit is crossing a slope
+or escarpment hexside it is moving either up the
+slope/escarpment or down the slope/escarpment.
+Ridges have no ‘‘direction’’; crossing a Ridge hex-
+side has the same effect regardless of which direc-
+tion the unit is coming from. In essence, ridges are
+two-sided slopes.
+[8.36] Certain types of terrain restrict combat or
+give the attacker or defender a combat benefit.
+These benefits are discussed throughout the sec-
+tions on Combat, but they are all summarized on
+the Terrain Effects Chart.
+[8.37] Terrain Effects Chart
+(see Charts and Tables)
+(8.4) SPECIAL TERRAIN EFFECTS
+ON MOVEMENT
+For those gamers used to Panzerarmee Afrika and
+Afrika Korps, the game-map of CNA will come as
+something of a shock and a revelation: there is ter-
+rain in all those empty spaces. And much of this
+terrain is unlike that of anywhere else on earth, br-
+inging with it special problems for both designer
+and player. The most important of these are
+discussed below.
+(8.41] Wadis. Wadis are, in essence, dried-out
+river beds. There are several major areas of wadis
+in North Africa. While the series of wadis that
+‘‘guards’? the Libyan Sand Desert, south of
+Cyrenaica, is the largest group, perhaps the most
+important series of wadis are those extending like
+_ fingers from the Jebel Akhdar (game-map B).
+Along with the other difficult terrain in the area,
+the wadis of the Jebel Akhdar greatly hinder rapid
+movement.
+Allunits expend CP’s to cross a Wadi hexside. (All
+wadis in CNA have been placed along hexsides,
+with the exception of the Wadi Natrun, just west
+of the Nile Delta, which is treated, for game-
+purposes, as if it were Salt Marsh.) In addition,
+there is a Breakdown Factor of eight for vehicles
+crossing a wadi hexside. Roads negate wadis for
+movement purposes, while Tracks halve the cost to
+cross. Vehicles crossing a Wadi on a Road use the
+Road Breakdown Rate (% BP), while vehicles
+crossing on Tracks garner four BP’s, not eight.
+Players should note that in an Operations Stage in
+which the Weather is Rainstorm wadis in affected
+map sections are impassable at ail points, except
+where they are traversed by roads. The cost to
+cross a rain-swollen wadi by Road is +2 CP’s;

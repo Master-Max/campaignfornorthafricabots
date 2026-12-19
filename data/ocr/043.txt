@@ -1,0 +1,251 @@
+ERE EEEEDISSSSSSZS CSCS
+[32.0] ABSTRACT LOGISTICS
+AND AIR RULES
+
+COMMENTARY:
+The design thrust of CNA is logistics: the
+availability and proper use of supplies and trucks.
+As a simple experiment to test the efficacy of this,
+try motorizing all Italian divisions in 1940, doubl-
+ing Italian initial supply outlay and arrival. Watch
+them winter in Cairo. However, both designer and
+developer, men of some mercy, felt that there were
+those who might want to try CNA from a purely
+military viewpoint. To this end, they have for-
+mulated the rules below, enabling players to work
+within a simpler logistics format. The game is not
+really simplified, it is just a lot less work; it should
+also cut playing time in half (from endless to simp-
+ly horrendous).Moreover, because virtually all of
+the design effort went into the stardard game, us-
+ing these rules will have some effect on game
+balance. How much is up to how well and how
+historically the players perform. (see Section
+65.0).
+GENERAL RULE:
+This Section applies if the Players are playing the
+Land Game without the Air and Logistics Games.
+All supply expenditures in the Land and Air
+‘Games rules are ignored and are replaced by those
+Ammo andFuel costs listed in this section. Players
+will not receive any trucks but rather receive
+Motorization Points which may beused to increase
+the CPA of non-motorized units or to transport
+“Supply Units.’’ Supply Units contain Ammo and
+Fuel Points which must be expended in order for
+units to move and fight. Supply units are received
+in lieu of and, with some adjustments, in the same
+manner as standard supplies.
+[32.1] SUPPLY UNITS AND SUPPLY
+[32.11] The Players ignore all references to usage
+and expenditure of Ammo, Fuel, Stores and
+Water. (Thus, no unit will ever suffer attrition
+from lack of Stores, etc.). Only those rules for sup-
+ply given below apply.
+O|
+
+i      9
+[32.12] The Players will be receiving Supply
+Units, which are abstract substitutes for all of the
+aforementioned points. A Supply Unit is
+represented by a Supply Dump counter.
+{32.13] A Supply Unit has no combat capabilities.
+If any enemy combat unit enters a Supply Unit’s
+hex, that unit is captured (and its supplies used im-
+mediately and freely).
+[32.14] A Supply Unit possesses a stacking value
+of zero. However, only five such units may be
+placed in a Major City hex while only three units
+may be placed in any other type of hex off-map.
+The boxes of the Tripoli/Tunisia region may con-
+tain an unlimited number of Supply Units.
+[32.15] A Supply Unit initially contains and may
+never contain more than 40 Ammo Points and 60
+Fuel Points. Expenditures will reduce these
+numbers, When both Ammo and Fuel Points are
+at zero, the Supply Unit is removed. Supplies may
+be rearranged (at no cost) among Supply Units oc-
+cupying the same hex during the Organization
+Phase. Movement and combat supply _re-
+quirements may be satisfied by any Friendly Supp-
+ly Unit within range.
+[32.16] A Supply Unit may be drawn upon by any
+Friendly combat unit if it is within one-half (1/2)
+of that combat unit’s CPA. Thus, a non-
+motorized infantry unit would have to be within 5
+CP’s of a Supply Unit, while a heavy weapons unit
+
+ni ma Lr a AE ia SE ILE CE LIA HR
+
+being transported by Motorization Points would
+have to be within 10 CP’s and a typical recce unit
+unit within 23 CP’s. The distance is calculated
+from the unit to the Supply Unit as though it is be-
+ing traversed by a medium Truck unless the unit is
+a non-motorized infantry unit in which case it is
+traced as infantry movement. The supply line may
+not be traced thru impassable terrain or enemy
+ZOC’s unoccupied by Friendly units.
+
+[32.17] Players may attempt to destroy Supply
+Units they are with. To do.so the Player expends
+one-half of the CPA of all units in the hex (roun-
+ding upwards) and rolls one die for each Supply
+Unit in the hex. If he rolls a 1, 2 or 3 the Supply
+Unit is destroyed, any other result and it is unaf-
+fected. If the sum of the Stacking Points in the hex
+during the attempt is one or less, add one to the die
+roll. Attempting destruction of Supply Unit(s) oc-
+curs prior to any movement in a given sub-segment
+of a Movement/Combat Segment. Only one at-
+tempt may be made per Supply Unit per sub-
+Segment.
+
+[32.18] Players may use dummy Supply Units to
+confuse their opponent(s). For every three Supply
+Units a Player receives and/or begins a scenario
+with, a Player may place one dummy Supply Unit
+on the map. It is moved int he same fashion as the
+real thing (although it requires less Motorization
+Points) and is removed upon discovery.
+
+[32.2] SUPPLY EXPENDITURES
+
+The Players will be required to keep track of the
+number of Ammo and Fuel Points in each supply
+unit. The Supply Dump, Truck Convoy and TOE
+Log Sheets may be used for this purpose. Note that
+for this Case’s purposes, the Commonwealth Fleet
+and TOE Strength Points being used to Patrot do
+not require supplies.
+
+[32.21] Ammo Points are expended by the
+number of individual battalion-equivalents sup-
+plied (that is, a five Stacking Point value division
+expends ammo by its component counters — not
+as a whole). A non-Phasing Bn-Eq requires one
+Ammo Point to participate in an Assault and two
+Ammo Points to participate in a Barrage. A Phas-
+ing unit requires twice the appropriate number of
+Ammo Points as a non-Phasing Unit.
+
+[32.22] Ammo Points must be expended at the in-
+stant of combat.
+
+[32.23] Fuel Points are expended per Operations
+State. Basically, each battalion-equivalent ex-
+pends one Fuel Point in any Operations State in
+which it is moved by land (as opposed to rail or
+sea). In each Operations Stage, the first time a fuel
+requiring unit is moved, the required one (or two)
+Fuel Points are expended from a Supply Unit. This
+unit may now be moved up to its CPA in any com-
+bination of movements and halts within that
+Operations State. If the unit exceeds its CPA in
+that OpStage, additional Fuel Points must be ex-
+pended at the instant the unit exceeds its CPA.
+[32.24] Each tank battalion equivalent requires
+two fuel points for movement. Each tank
+Company-Eq requires one fuel point to move, All
+Gun-Class and Recce-type (excluding camel recon-
+naissance) battalion-equivalents require one Fuel
+Point to move. Any Motorization Points transpor-
+ting infantry units (not Replacement Points) or
+gun unit battalion-equivalents or a real Supply
+Unit require one Fuel Point. (Company-
+equivalents or Motorization Points used for pur-
+poses other than listed above do not require Fuel
+Points).
+
+{32.25] Patrolling does not require supply expen-
+diture.
+
+[32.3] MOVEMENT OF SUPPLY UNITS
+[32.31] Supply Units may be moved by land, -rail, _
+
+43
+sea, and air. A Supply Unit may be moved by land
+or rail during the OpStage in which it arrives.
+[32.32] Supply Units may be transported by
+Motorization Points. Thirty Motorization Points
+are required to transport one real supply unit. Six
+Motorization Points are required to transport a
+dummy supply unit. Motorization Points may be
+attached/detached to supply units only during the
+Organization Phase of an OpStage. A supply unit
+not assigned the minimum necessary number of
+Motorization Points may not be moved.
+
+{32.33] A supply unit being transported by
+Motorization Points may be moved in the owning
+Player’s Movement/Combat Phase or Truck Con-
+voy Phase but not both. It may be moved in the
+friendly Movement and Combat Phase only if it
+begins and remains stacked with a Friendly com-
+bat unit. Not that this restriction has no effect on
+the normal non-Phasing movement.
+
+{32.34] The Commonwealth Player may
+transport any two supply units (real and/or dum-
+my) by rail in any one direction as the total load for
+a given Operation Stage. Normal rail movement
+rules apply.
+
+[32.35] The Axis Player may transport supply
+units by Axis Coastal Shipping. Each supply unit
+requires 2000 tons of coastal shipping (he may use
+two ships on one mission).
+
+[32.36] The Commonwealth Player may
+transport a total of one supply unit per OpStage by
+sea to/from the ports of Alexandria, Benghazi,
+and Torbruk. The port of destination must curren-
+ly possess an efficiency level permitting the usage
+of at least 50% of the port’s listed capacity. This
+sea transport occurs during the Naval Convoy Ar-
+rival Phase andis in lieu of any combat unit
+transport from the port of origin and into the port
+of destination.
+
+[32.37] Only supply units may be transported by
+air. Each Player may air transport one supply unit
+per Game-Turn. The air transport occurs during
+the Organization Phase of an OpStage (Motoriza-
+tion Points may be detached in order for the supp-
+ly unit to be air transported). The supply unit is
+simply picked up and placed in a new hex. The hex
+of origin and destination must be a major city,
+village, or Tripoli/Tunisia box. The owning
+Player must expend 12 Fuel Points before
+transport from any supply unit in the hex or
+origin. The supply unit may not be transported
+from a hex if there are any Enemy combat units
+within five hexes of that hex. The supply unit may
+not be transported further east (if Axis), or west (if
+Commonwealth)       than       the       eastern-
+most/westernmot hexrow (respectively) occupied
+by a Friendly division (shell or full). In addition,
+the destination hex must be occupied by a Friendly
+division or brigade (not battle-group) head-
+quarters counter. An air-transported supply unit
+(and its supplies) may not be moved at all by the
+owning Player that OpStage, although it may be
+drawn upon (see Case 32.16).
+
+[32.4] AVAILABLILITY OF
+
+SUPPLY UNITS
+
+[32.41] At the start of each scenario the Players
+receive a specified number of Supply Units (see the
+Simplified Supply case in each scenario). In addi-
+tion, the Players receive Supply Units from the
+Simplified Supply Unit Availability Tables (see
+case 32.46 and 32.47).
+
+[32.42] Supply Units for the Axis Player arrive as
+per convoy, see 32.6 Commonwealth Supply Units
+are placed in Cairo unless more than three are
+received in a single Game-Turn. In sucha case, one
+Supply Unit for every three received may be placed
+in Alexandria.

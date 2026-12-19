@@ -1,0 +1,74 @@
+CP Cost                                  Combat Adjustment
+to Enter-or Cross
+
+Breakdown                  Anti      Clese      Stacking!
+Terrain Type              non-Mot     Mot          ‘Value         Barrage Armor Assault        Limit
+Clear                 2                     4            oo
+Gravel                                                  6                                                   6
+‘Salt Marsh? __                           66                                      6
+Heavy Vegetation                          3.                                    6 :
+Rough                                      8                                                   6
+Mountain                                   12-                                       3
+‘Delta                                   2                                   6
+Desert                                           24                                          . 6 -
+_Major City                                            Vp                                                 3.
+Swamp‘                                             or railroad                                            6
+Village /Bir/Oasis                                      or all purposes
+Railroad’                                               r all purposes
+Road                                            2                                           a
+Track                                                           -8                                                          57
+Ridge                                                  2                                                   a
+Up Slope                                               2                                                   -
+Down Slope                                               2                                                       -
+Up Escarpment                                           -                                                       -
+Down Escarpment                                       +6
+Wadi                                                                     +8                                                                        -
+Major River                                           -                                                   -
+Minor River                                              +1                                                          -
+_ Fortifications
+Level One                                                                                                -
+Level Two                                                                                               =
+Level Three                                                                                              -
+Friendly Minefield”                               _,  .
+‘Enemy Minefield                                             +2                                                                    -
+
+CP = Capability Point; Mot = Motorized; non-Mot =non-Motorized; P = Prohibited; L or R= Column Shift(s) to
+left or right, respectively.
+
+Notes
+
+1. A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft
+units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero
+stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.
+
+2. Vehicles other than Light Trucks, Recce-type units, and motorcycle infantry may only enter/leave the hex on a
+track, Motorized units may not engage in combat into/out of a Salt Marsh (Case 8.44).
+
+. Light Trucks, motorcycle reconnaissance units, and motorcycle infantry units may not enter, even via a track.
+
+. Alexandria and Cairo hexes are Level Three Fortifications, all others are Level Two.
+
+. Commonwealth units may be able to use Rail Movement (Case 8.7).
+
+. Negates all hexside terrain feature entry costs and Breakdown Point Values.
+
+. Applies only to the units/truck points in that hex at that time.
+
+. Halves all terrain feature entry costs and all hex/hexside Breakdown Point values except the Capability Points ex-
+pended and the Breakdown acquired by moving-a vehicle down an escarpment.
+
+9. Motorized units and trucks may only cross on a track.
+
+1@. May only be crossed during a Rainstorm if the hexside is crossed by a road or railroad (which is treated as a road
+for this purpose) at.a cost of two additional Capability Points.
+
+11. May only be crossed if the hexside is crossed by a-road or railroad. A motorized unit may so cross at no additional
+cost in Capability or Breakdown Points.
+
+12. Armor targets receive the defensive benefit only if the hex isa Major City hex.
+
+13. Engineer units reduce cost to enter (Case 26.2). If assaulting forces are in an Enemy minefield, the non-Phasing
+forces receive L1 shifts for Anti-Armor and Close Assault if not already receiving them for occupying a Friendly
+minefield.
+
+con A bw

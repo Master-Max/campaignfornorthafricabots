@@ -1,0 +1,229 @@
+24
+[15.53] The column adjustments for Organiz-
+ational Size Difference, always in favor of the
+larger unit size, are as follows:
+Largest Unit On:
+Larger Side       Smaller Side Adjustment
+Division         3-point          1
+Brigade
+Division         2-point          2
+Brigade
+Division         Battalion        4
+Division         Company       8
+Any Brigade _ Battalion        2
+Any Brigade    Company        4
+Battalion        Company       2
+All of the above are equivalents (9.2).
+[15.54] There are certain combat units that have
+no Defensive Close Assault Ratings (e.g., Com-
+monwealth 5.5” howitzers, German 210mm
+Howitzers). If such a unit is alone in a hex and is
+Close Assaulted by an Enemy unit, such zero-rated
+unit is considered to have a Defensive Close
+Assault Rating of zero. In addition, two other
+adjustments are made: (1) The attacking unit takes
+no casualties; and (2) there is a three-column
+adjustment in favor of the Attacker, in addition to
+any adjustments for 15.53. Case 15.51 does not
+apply to this situation.
+[15.55] For the purposes of this case a brigade is
+attached to a division only if the brigade HQ unit
+(counter) is attached to the division. For example,
+a Commonwealth infantry division with nine in-
+fantry battalions and no infantry brigade head-
+quarters attached is a shell in Close Assault. Note
+that the two Italian infantry brigade counters (ID
+Code ‘‘m’’) represent the entire brigade.
+[15.6] EFFECTS OF MORALE
+ON CLOSE ASSAULT
+The Morale of each side involved in a given Close
+Assault’ will affect the Close Assault Differential.
+A complete discussion of Morale is to be found in
+Section 17.0.
+[15.61] Players first determine their individual
+Adjusted Morale Rating for that assault (Case
+17.2). The Phasing/Assaulting Player then sub-
+tracts the Adjusted Morale Rating of the non-
+Phasing/ Defending units from that of the Phasing
+units. This Final Adjusted Morale number is the
+number by which the Assault Differential Column
+will be adjusted. (See Case 15.64).
+[15.62] A positive (+) Final Adjusted Morale
+Rating adjusts the Assault Differential that
+number of columns to the right (in favor of the
+Phasing Player/Attacker). A negative (—) Final
+Adjusted Morale Rating adjusts the Assault Dif-
+ferential that number of columns to the left (in
+favor of the non-Phasing/ Defending Player).
+[15.63] Players should use the ‘‘largest unit”’ rule,
+as espoused in Case 6.27, to determine Morale
+Ratings for units with different Morale in the same
+assault.
+[15.64] Following is an extended example of how
+Morale would affect a given Close Assault:
+a. The 15th Panzer Division (Morale of +3) and
+the Ariete Division (Morale of +1) are.Close
+Assaulting the
+b. 2nd New Zealand Division (Morale of +1)
+with the Ist RNF battalion (Morale of +2) attach-
+ed.
+c. The Axis Divisions both have a Cohesion Level
+of, say, —4, which will be used to adjust their
+combined Morale Rating of +2 (both are divi-
+sions, so their Morale is combined and divided by
+the number of divisions, +3 +1 + 2 = 2), The
+Axis Player now uses his Cohesion Level to adjust
+
+his Morale Rating (see Case 17.2). Consulting the
+Morale Modification Table (17.4), he rolls a 43 at
+—4 Cohesion Level, obtaining a — 2 adjustment to
+his Morale. Axis Adjusted Morale is now zero (+2
+—2=0).
+d. The Commonwealth Morale for the assault
+depends on that of the 2 NZ Division, as that is the
+largest unit. The 2NZ has a + 1 Morale and, say, a
+Cohesion Level of +2. The Commonwealth
+Player rolls a 63 on the Morale Modification
+Table, so there is no adjustment to the Morale
+Rating of +1.
+e. As the Axis Morale is zero and the Common-
+wealth Morale is +2, the Final Adjusted Morale
+Rating is —\ (Attacker minus Defender). There-
+fore, any assault will be modified (by Morale) one
+column in favor of the defender.
+(15.7] HOW TO USE
+THE CLOSE ASSAULT
+COMBAT RESULTS TABLE
+[15.71] The Close Assault Combat Results Table
+is a massive Combat Results Table that uses, for
+each Player, the roll of two dice added three dif-
+ferent ways to determine a great number of results.
+It is important to remember that each Player
+throws the two dice only once per assault, with one
+minor exception (Case 15.73d). Players should
+consult the Assault Combat Results Table and
+become familiar with it before playing.
+[15.72] The columns of the Assault Combat
+Results Table are the Assault Differentials (see
+Cases 15.26 and 15.27). The rows are percentage
+of losses possible. The numbers in the center of the
+Combat Results Table are the range of numbers
+needed to produce the losses (in the rows) under a
+particular differential (the column). There are ad-
+ditional results at the bottoms of each column:
+Engaged, Retreat (Defender only), and Captured
+Possibilities. These are determined from the same
+diceroll as determines the losses.
+[15.73] The Close Assault Combat Results Table
+uses two dice thrown once for each Player to deter-
+mine all results as follows:
+a. To determine his losses, each Player consults
+the Differential on Ais portion of the Combat
+Results Table (Attacker or Defender), He then
+throws two dice, reading the result sequentially,
+the larger die first. Thus a 2 on the large die anda 5
+on the small die would be a 25. The Player would
+look under the Differential column to find where
+the 25 would fall, then look to his left to find his
+percentage of losses. Example: The Attacker is
+assaulting at +3. He throws a 34 to find his
+percentage of loss. Looking under the +3 Dif-
+ferential Column in the Attacker’s portion of the
+Combat Results Table, we see that 34 falls in the
+5% loss row. The Attacker would suffer losses of
+5% (see Case 15.8).
+b. The same diceroll used in (a) is now used to
+determine Engaged or Retreat results. However,
+here the dice are added together (3 + 4 = 7).
+Engaged results are always found on the At-
+tacker’s portion of the Combat Results Table;
+Retreats on the Defender’s portion. Thus in the
+above example, the same 3 and 4 would now be aa-
+ded to produce a 7. As Engaged results (see Case
+15.8) occur only on throws of 8, 9, 10 or 12 at that
+Differential, the units are not Engaged. However,
+if that 3 and 4 were the Defender’s dice roll, the
+Defender would have to Retreat one hex (or lose
+an additional 10%) as one-hex Retreats occur on
+4,5, 6, and 7 at that Differential.
+c. Using the same procedure as in (b) above, ad-
+ding the dice together, each Player checks (with his
+individual diceroll) to see if any of his percentage
+losses have been Captured. Still using the +3 col-
+umn, there are no Attacking unit Captured possi-
+ble in the column, but there are in the +3
+er eR TT Te SS ES ST
+
+Defender Column. However, the 7 would not
+result ina Defender Captured, as a diceroll of 2 or
+3 is needed to produce Captured units.
+d. If a Captured does result, this means that a
+percentage of the losses is captured. Thus if the
+Defending Player in the example we are using
+threw a 1 and a2 (12), he would suffer 20% losses,
+some of which would be Captured (the ‘‘3’’ of 1 +
+2 = 3). When a Captured results, the Player
+throws one more die and consults the Prisoners
+Captured Results Table (15.89). In this case, if the
+Defender threw a 4, 50% of all his losses rounded
+up (the 20% of his force) would have been Cap-
+tured by the Attacker.                                        i
+[15.74] If, for some reason, botha Retreat and an             |
+Engaged result occurs in the same Close Assault,
+the Retreat takes priority, and the Engaged result          |
+is ignored.
+[18.75] The Attacker and the Defender each roll
+two dice to determine their results. Both Players
+use the same Differential column, but they each
+use their own section of the Combat Results Table.
+[15.76] If the diceroll produces a zero loss result,
+Engaged or Retreat results may still occur.
+{15.77] The +11 to +17 et seq columns of the
+Assault Combat Results Table comprise the Over-
+run section of the Combat Results Table. Overrun
+is not a voluntary action (as in most games). Over-
+run in CNA indicates that the Attacker has amass-
+ed such overwhelming strength that he has broken
+through the defensive line of the Defender, wreak-
+ing comparable losses and enabling him to reach
+and possibly destroy many of the defender’s guns
+(see Cases 15.84 and 15.86). In addition, when
+Overrun, all Defender losses are rounded up.
+[15.78] The Assault Combat Results Table is a
+large and seemingly unwieldy Table. However, it is
+not difficult to work with, and once the Players
+understand the mechanics of the different dicerolls
+and the method of determining losses, they will
+find that the Assault Combat Results Table pro-
+duces an unusually wide variety of results.
+[15.79] Close Assault Combat Results Table
+(see Charts and Tables)
+[15.8] DETERMINING CASUALTIES
+[15.81] An Engaged result means that all units in-
+volved in that assault are locked in combat. There
+are extended Capability Point penalties for an
+Engaged unit leaving an Enemy ZOC (see Case
+8.6). Players should place an Engaged marker on
+all units affected to indicate their status. Engaged          |
+markers are removed at the end of the Operations
+Stage. (Players should note that all units that had         |
+assault and are still adjacent are in Contact, if they
+are not Engaged.)
+[15.82] A Retreat of a specific number of hexes
+means that the affected units (including any units
+in that hex withheld from combat for any reason,
+such as Pinned or out of ammo) must move a
+minimum of that number of hexes away from the
+Enemy unit inflicting the Retreat. They must end
+the Retreat at least that number of hexes away and
+should follow the path of least resistance in the
+direction of their nearest Supply Dump or City.
+For each hex of mandated Retreat that units can-
+not or chooses not to Retreat those units suffer an
+additional 10% loss. Retreats cost Capability
+Points. Units in major cities (or retreated into a
+major city) may ignore retreat results (or the rest
+of any retreat result).
+[15.83] Percentage Losses are determined in the
+following manner:
+a. The Player affected determines the percentage

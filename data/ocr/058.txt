@@ -1,0 +1,231 @@
+nnn
+and ship AA points may be suppressed by fighters.
+Heavy AA points may not be suppressed by
+fighters.
+[40.75] Fighters flying flak suppression expend
+ammunition. The flak units neutralized also ex-
+pend ammunition, as they are firing at the
+fighters!
+[40.76] Anti-aircraft units may only be destroyed
+by bombing; see Case 41.3
+[40.77] Planes may strafe ships to suppress flak, as
+/             a regular flak suppression run. They may not
+|              damage a ship by strafing. Ships may be damaged
+/            by bombing and torpedoes (41.34). Remember
+|            39.2 (Combined missions).
+:          [40.8] STRAFING TABLE
+|                    (see Charts and Tables)
+|          [40.9] NIGHT FIGHTERS
+         [40.91] Night fighters (so indicated on the Air-
+craft Characteristics Chart) have all the
+characteristics or regular fighters, with one excep-
+           tion: night fighters may scramble against a night
+          bombing mission, but when they do, the Player
+:                  rolling for scramble adds two to the die roll.
+            [40.92] The following night fighters have their
+             Maneuver Ratings lowered by 4 points when used
+                during the day: Blenheim IVF, Bf 110, and Ju88c.
+           [40.93] Planes on offensive CAP have no 20C at
+|            night.
+        [40.94] Any CAP must be designated as being
+            flown at night, and such CAP/Escort has no ef-
+             fect on other missions.
+|
+            [41.0] BOMBING MISSIONS
+|                 GENERAL RULE:
+               Any plane with a Bombload Capacity greater than
+|                    “zero”? may engage in a bombing mission. There are
+|                many varieties of bombing missions, delineated by
+the target type. In addition, certain planes have the
+capability of engaging in night bombing missions,
+which decrease the chances of getting attacked by
+            enemy CAP, while lessening the likelihood of
+|           damage to a target. Certain planes can engage in
+            bombing missions while strafing. See 39.2. To
+determine the effect of a bombing mission the
+Player simply totals the Bombload Points (Tons)
+|            delivered to the target and consults the Air Bom-
+                bardment CRT corresponding to the target type to
+                 see what damage, if any, has resulted.
+            PROCEDURE:
+         During the Strategic Air Planning Stage of each
+             Game-Turn, the Players must assign any bombers
+            that they wish to use in that Game-Turn either to
+          land support missions, (not specifying what mis-
+        sions each plane or squadron will perform, but
+|         just assigning them to general.land support mis-
+             sions for that Game-Turn), or to strategic convoy
+reconnaissance and/or bombing missions (com-
+monwealth player only). All such assignments
+|                 should be in writing. Any Malta bombing missions
+|            are resolved immediately, in the Strategic Air
+|               Planning Stage, and any bombers assigned to such
+|                  a mission may not be reassigned or used again until
+|        the next Game-Turn. Any convoy missions are
+resolved during the appropriate Segments of the
+Convoy Resolution Phase of the Naval Convoy
+|                 Stage of each Game-Turm; any bombers assigned a
+convoy mission may not be reassigned or used un-
+til the following Game-Turn. During each Land
+Support Air Phase (there are three in each Game-
+Turn, one in each Operations Stage), both Players
+may assign any eligible bombers assigned to ‘‘land
+
+support missions’’ to specific missions and after
+air-to-air combat and flak fire are resolved, the
+missions themselves are resolved.
+[41.1] RESTRICTIONS ON BOMBERS
+Note: The term ‘‘bombers’’ generally refers to
+planes that do not require pilot points.
+[41.11] Bombers may not scramble, nor do
+bombers have an air zone of control.
+[41.12] Bombers may bomb only one target per
+mission, and that target must be selected prior to
+actual flight. (Sorry, you can’t drop your excess
+bombs on Tobruk on the way back.)
+[41.13] Bombers may abort before dropping their
+bombs on their selected target. (See Case 41.3.)
+However, whether the bombers abort or not, they
+are considered to have dropped their bombs
+somewhere, and thus expend their ammunition.
+[41.14] In order to fly any mission (excepting
+Transfer), a bomber must be refueled and refitted
+(as well as armed).
+[41.15] Players will note that bombers have
+parenthesized TacAir Ratings. This means that
+they may not be used except to fire back at Enemy
+fighters that attack them. See the Section on Air-
+to-Air combat. (45.0).
+[41.16] Certain planes may undertake two mis-
+sions simultaneously (see Case 39.2) dive bombers
+may strafe and bomb the same target and fighters
+with bombload capacities may both strafe and
+bomb a target, if they have a ‘‘D’’ capability.
+However, fighter-bombers may either bomb or
+undertake a fighter mission; they do not have the
+capacity to undertake both types of missions at
+once. If a fighter-bomber is flying a bombing mis-
+sion,it is considered to have a parenthesized
+TacAir Rating (unless it jettisons bombload).
+[41.17] Torpedoes may be used only against ships
+and ports.
+[41.2] LAND SUPPORT MISSION
+PROCEDURE
+[41.21] Land support missions are concerned with
+bombing land installations, ports, personnel and
+equipment in furtherance of operations on land.
+Bombers assigned to land support missions for a
+Game-Turn are assigned a specific mission in a
+specific hex during the Mission Assignment Seg-
+ment of a Land Support Air Phase. Thus, to assign
+a squadron of Wellingtons to bomb the port
+facilities at Tobruk, the Commonwealth Player
+would write ‘‘B-PF/Tobruk’”’? (or any other
+reasonable representation of that intent). A
+counter representing all of the bombers of each
+type assigned to a particular mission in a hex is
+placed in that target hex (players will have to keep
+track on paper of which bombers are represented
+by each counter), unless they are intercepted en
+route by Enemy CAP (see Case 40.27). (That is
+why it is important for a Player to be aware of the
+path of flight; if it passes through an enemy offen-
+sive CAP Air ZOC, the Enemy fighters may attack
+the bombers). Bombers may also be intercepted by
+Enemy fighters assigned to scramble missions.
+[41.22] Once a bomber has reached the target hex,
+any air-to-air combat is resolved. Then any flak
+fire is resolved. Then, after any losses are sub-
+tracted, any remaining bombers may drop their
+bombload, and the opposing Player determines
+the effects of same. He does this by totaling the
+number of bomb tons delivered against the par-
+ticular target and referencing the proper portion of
+the Air Bombardment and Secondary Barrage
+Target Combat Results Table (41.5). He then rolls
+two dice reading sequentially and applies any
+results. Any surviving planes are then returned to
+base (subject to Enemy CAP interception on the
+way).
+
+EEE EE
+11
+[41.3] LAND SUPPORT BOMBING
+MISSIONS
+
+All Land Support bombing missions except ‘‘min-
+ing harbors’’ are resolved using the Air Bombard-
+ment and Secondary Barrage Target Combat
+Results Table (41.5). Mining harbor attempts are
+resolved using the Mining Harbors by Plane Table
+(41.9).
+[41.31] Bombing Personnel (B-CU): The effect of
+the anti-personnel bombing mission is to Pin a
+number of units (battalion-equivalent) in the
+target hex; see Case 41.9 for the explanation of Air
+bombardment pins. The Player totals his bomb
+total and consults the Air Bombardment CRT. He
+rolls two dice, reads the results sequentially, and
+cross-references that diceroll with the bombload
+tonnage. The result is the number of battalion-
+equivalent units Pinned. However,for this pur-
+pose, each tank or gun (artillery/anti-tank) unit is
+worth fwo units (AA/Flak units may be pinned in
+the way). The choice of units to be Pinned is deter-
+mined the same as an artillery barrage (See 12.2).
+There is one exception to this section: Units in Ma-
+jor Cities may not be bombed unless and until the
+fortification level of the city is reduced to one (1)
+or less.
+[41.32] Bombing Truck Convoys (B-TC): The
+results are given in the number of truck units
+destroyed. The defending Player must divide the
+losses as evenly as possible amongst type of trucks
+and types of cargo. Trucks in major cities may not
+be bombed by air until the city is reduced to zero
+(‘0’). In addition, first line trucks (attached) may
+be bombed in similar fashion, except that first line
+trucks may be bombed only by planes with a ‘“‘D”’
+capability. The method and results are the same,
+however.
+[41.33] Flak Destruction (B-FS): The results are in
+terms of the number of TOE strength points with
+an Anti-Air rating that are destroyed. Flak/AA
+may also be pinned; see B-CU above. Flak destruc-
+tion bombing takes place after flak fire, unlike
+fighter flak suppression.
+[41.34] Bombing Ships (B-CF): The result is the
+number of Damage Points inflicted on the ships in
+the hex (See 30.34). Bombing of the Com-
+monwealth Fleet may not be undertaken at night.
+Torpedoes may be used against ships (See 41.7).
+See also 41.6. Axis coastal shipping may not be
+bombed.
+[41.35] Bombing Supply Dumps (B-SD): The
+result is the percentage of each type of supply in
+that dump that is destroyed. In addition, if there
+are any unattached trucks in the hex, for every
+10% of supplies destroyed, one Truck Point is
+lost, choice of defender, dividing losses as evenly
+as possible.
+[41.36] Bombing Air Facilities (B-AF): The result
+is the number of capacity levels. That that facility
+is reduced. In addition, for every level destroyed,.
+remove 10% of the planes on the ground (e.g., 2
+levels, 20% planes), rounded down.
+[41.37] Bombing Major  Cities/Fortifications
+(B-F/C): Any major city or hex with fortifications
+may be bombed. If the target is a major city, the
+mission may be flown at night (41.4). Only one
+level of fortification may be destroyed in any
+Operations Stage. See also 22.35. Players may use
+this mission to neutralize a temporary repair facility
+that is not in a major city hex. If the Player obtains
+a result that would reduce the fortification level by
+one, the temporary facility is neturalized (and may
+not be used) for one Operations Stage.
+[41.38] Bombing Roads or Railroads (B-R or
+B-RR): This is done in the same fashion as Bomb-
+ing Cities, using the same table (but a different
+row, according to the target). Roads may be
+bombed at night if the Road is in a Coastal Hex.

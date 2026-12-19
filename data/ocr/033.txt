@@ -1,0 +1,216 @@
+ans
+simple; it is the record-keeping that will tax the im-
+agination (and patience). Sheets for Breakdown
+and Repairs are provided.
+GENERAL RULE:
+Essentially, all vehicles, except motorcycles and
+those vehicles assigned (abstractly) to gun units
+(Artillery, Anti-Tank, AA/Flak, etc.) are subject
+to Breakdown. Whether a given unit will break
+down depends on the distance traveled and the
+type of terrain encountered in a given Operations
+Stage. Furthermore, certain types of vehicles
+
+!              break down faster than others, and this is taken in-
+to account. In general, each type of terrain has a
+Breakdown Factor, and for each hex entered dur-
+ing movement the moving vehicle accumulates
+Breakdown Points. When the unit ceases move-
+ment, the Player totals the Breakdown Points ac-
+cumulated, consults the Breakdown Table, adjusts
+the Breakdown Point Column for vehicle type, and
+rolis two dice, adding them together. The result is
+the percentage of vehicles (of a given type) in that
+unit that have Broken down. Broken down
+vehicles may not move, defend or attack. They are
+represented by Broken down Unit Counters.
+Broken down units may be captured (by the
+Enemy) or retrieved (by the owning Player). Either
+way, Broken down vehicles may be Towed back to
+a Repair Facility for Maintenance, or they may be
+Repaired in the Field (see Section 22.0 for
+Repairs).
+CASES
+[21.1] WHICH UNITS BREAKDOWN
+[21.11] Only the following vehicles are subject to
+Breakdown: Truck Points, tank, armored recon-
+naissance/armored car and self-propelled gun
+TOE Strength Points whether they comprise part
+of a unit or are Replacement Points.
+[21.12] Each specific type of TOE Strength Point
+has its own Breakdown Adjustment Rating
+(BAR). BAR’s are listed below and in the various
+Tank & Gun Characteristics Charts. For example,
+an Italian M 13/40 has a BAR of 2R while the
+Commonwealth Sherman has a BAR of zero.
+[21.13] The Breakdown Adjustment Rating is us-
+ed to adjust the Breakdown Points column to the
+left or right when rolling to determine Breakdown.
+[21.14] Breakdown Adjustment Summary
+
+Breakdown Adjustment
+Type of Point       Rating
+All Trucks            2 Left
+All Armored Car 1 Left
+ArmRecce
+
+SP Guns            1 Left, 2 Right*
+Tanks               1 Left, 2 Right*
+*Listed individually on the appropriate Tank &
+Gun Characteristics Chart.
+[21.15] Vehicles are never required to check for
+Breakdown when moving to, from or amongst the
+Axis off-map Tripoli/Tunisia boxes.
+[21.2] WHEN BREAKDOWN OCCURS
+[21.21] Each hex (or rather the terrain in the hex)
+possesses a Breakdown Point Value, which is listed
+on the Terrain Effects Chart (8.37). In addition,
+certain types of hexsides (e.g., Wadis) also have
+a Breakdown Point Value. The Breakdown Point
+Value is the number of Breakdown Points a
+motorized unit or vehicle accumulates when mov-
+ing into that type of terrain/hex and/or through
+that type of hexside. Breakdown Point Values for
+given terrain types may be modified by Weather
+(see Section 29.0).
+[21.22] Combat does not cause Breakdown,
+although any movement (Retreat, Reaction, etc.)
+does accumulate Breakdown Points.
+
+aS SL cS SS a a
+[21.23] As a vehicle or motorized unit (see Case
+21.11) moves, it accumulates Breakdown Points.
+All of the vehicles/motorized units in a stack or
+Parent formation accumulate the Breakdown
+Points for given terrain. Example:
+
+(see bottom of this page)
+[21.24] Whenever a vehicular or motorized unit
+ceases movement — whether it has finished its
+Movement for that Operations Stage or will be
+moving again under the Continual Movement
+Rule — the owning Player must check for possible
+Breakdown.
+[21.25] Ali Breakdown Points garnered by a unit
+during a given Operations Stage are accumulated
+until the end of that Stage. Simply because a
+Player checks for Breakdown for a unit does not
+mean those Breakdown Points accumulated up to
+that point are discharged; they continue to ac-
+cumulate up until the end of the Stage (see Case
+21.26). In other words, Breakdown Points are
+cumulative within an Operations Stage — and they
+are cumulative and applicable during both
+Players’ portions of the Operations Stage.
+[21.26] If a unit has had a Breakdown check dur-
+ing an Operations Stage (regardless of whether or
+not it actually suffered any Breakdown), it is re-
+quired to check for Breakdown again only if it has
+accumulated enough Breakdown Points to carry
+over into the next highest Breakdown Point Col-
+umn on the Breakdown Table (21.38). Example:
+The LII (M) Battalion (in Case 21.23) had ac-
+cumulated 15 Breakdown Points the first time it
+moved. During the same Operations Stage it
+moves again, but it moves only one hex, ac-
+cumulating 2 more Breakdown Points for a total
+of 17. As it is still in the same column (21-30;
+because M/13’s adjust +1 columns _ higher
+because of their Breakdown Adjustment Rating),
+it need not check for Breakdown when it stops.
+However, in the same Operations Stage, but in the
+opposing Player’s movement, the LII retreats, ac-
+cumulating 10 more Breakdown Points, for a total
+of 27. As it is now in a new (higher) column, the
+unit must check again for Breakdown. A unit does
+not check for each column; it checks only when it
+stops, if it is in a higher column. Note: the
+Breakdown Rate is virtually geometrically pro-
+gressive — the further you move the worse it gets.
+The Player is penalized for moving, stopping,
+moving, stopping, etc.
+[21.27] A unit does not check for Breakdown until
+it has accumulated more than threee Breakdown
+Points, regardless of that unit’s Breakdown Ad-
+justment Rating.
+{21.28] Breakdown is determined separately for
+each type of unit: Trucks, Tanks (including S.P.
+Guns), or Armored Recce and A/C vehicles.
+Furthermore, if there are tanks and/or Guns
+Lo  Lit    eo
+In the above example, the Italian LI] (M) Tank
+Battalion — containing, for example’s sake, all
+M/13’s — has accumulated 15 Breakdown Points
+for the illustrated movement: % Breakdown Point
+
+33
+within a stack/Parent formation with differing
+Breakdown Adjustment Ratings the Player checks
+separately for each group of tanks andGuns witha
+different Rating. A different Breakdown diceroll
+is used for each separate type.
+
+[21.29] Important: In addition to Case 21.28,
+Players must check separately for each type of unit
+in a stack that is in a different Breakdown Point
+column. Example: A Recce unit moves and ac-
+cumulates 15 Breakdown Points, entering.a hex
+with a second Recce unit (which has not moved),
+
+’ Recce #1 continues to move along with Recce #2,
+both units picking up 23 more Breakdown Points.
+Recce #1 has accumulated 38 Breakdown Points,
+Recce #2, 23. Recce #1 and Recce #2 determine
+their Breakdown separately, because they are us-
+ing different Breakdown Point columns.
+[21.3] HOW BREAKDOWN
+
+/  ISDETERMINED
+[21.31] To determine Breakdown, the Breakdown
+Table (21.38) is used. Each column on the Break-
+down Table corresponds to a Range of Breakdown
+Points accumulated. Thus 31-40 means anywhere
+from 31 to 40 Breakdown Points accumulated at
+the time of Breakdown check (all fractions are
+rounded up: 20.5 = 21). The Breakdown Table
+uses two dice, read sequentially. :
+[21.32] After the Player checking for Breakdown
+notes the Breakdown Points accumulated for a
+given unit, he takes into effect any Breakdown Ad-
+justment Rating (21.13) as well as any adjustments
+to Breakdown Rates because of Weather (see Case
+21.37). These two are cumulative: a 2 column left
+Breakdown Adjustment Rating plus a_ one-
+column-higher shift for Weather makes for a final
+adjustment of one column lower.
+[21.33] Units accumulating more than 71 Break-
+down Points use the 71+ column. You cannot ad-
+just higher than that column, and that column is
+considered as one column for purposes of adjust-
+ment. Units that have their column adjusted lower
+than the 4-10 column do not suffer Breakdown.
+Remember the adjustments are in columns, no? in
+points accumulated.
+[21.34] Having determined the Breakdown Col-
+umn, the Player throws two dice, reading sequen-
+tially , and cross-referencing that diceroll with the
+Breakdown Column. The result is the percentage
+of TOE Strength Points Broken down within the
+units for which the Player is rolling (remember
+Cases 21.28 and 21.29). Each Truck Point is
+equivalent to a TOE Strength Point for this pur-
+pose. (Remember that it is the TOE Strength
+Points that break down, not the units.) Example:
+A stack with 30 Truck Points and 20 TOE Strength
+Points of Crusader I’s accumulates 35 Breakdown
+Points and stops. The Player checks for Break-
+down. The Trucks have a Breakdown Adjustment
+y      oo 2
+H     é       oo
+jeune baeanaanas | aS=>
+
+I        Ww  ~        r         j
+for each of the two Road hexes (it was using Road
+Movement), 8 for entering the Rough terrain hex,
+2 for crossing the Ridge hexside and 4 for entering
+the Clear Terrain hex.

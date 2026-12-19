@@ -1,0 +1,225 @@
+Oi
+In addition the Axis Player receives dumps at
+Gazala (B4933) Rotunda Segnali (B 4432) and any
+three locations on game map section B. Only three
+of these five dumps may be active. A minimum of
+20% of the following total available Supplies of
+700 Ammo, 1,350 Fuel, 150 Stores and 400 Water
+Points must be placed in each active dump.
+
+In addition, the Axis Player receives 150 Ammo,
+350 Fuel, 25 Stores and 50 Water Points at each
+Airfield (excepting Tripoli/Tunesia).
+
+[62.46] All Axis Coastal Shipping units are
+available, and may be distributed among the parts
+of Maps A, BandC.
+[62.47] Axis Player must plan Replacements for
+all November OpStages in advance of starting the
+game. After that, he plans normally.
+[62.5] CONSTRUCTION AT THE START
+OF THE SCENARIO
+There are no minefields. All ports are at full
+(listed) Efficiency. All hexes adjacent to Bardia
+contain Level 1 Fortifications. All hexes adjacent
+to Tobruk contain Level 2 Fortifications.
+The railroad extends past Mersa Matruh.and ends
+in hex C 3430. From that point, the pipeline ex-
+tends in a straight line as far as Birkhamsa (C
+3029). All unfinished roads are built with the ex-
+ception of the Siwa Track, which is completed to
+only twenty hexes from Mersa Matruh (i.e., the
+hex the 1st South African Road Construction Bat-
+talion occupies, D2001).
+There is a Temporary Repair Facility in Tobruk.
+The Commonwealth Player may also place an ad-
+ditional Temporary facility in any village/city he
+wishes. As usual, Alexandria and Cairo contain
+Major Repair facilities.
+| Temp
+| Repair
+Facility |
+There is a Temporary Repair facility in Derna,
+plus one in any other village or city. There is a Ma-
+jor Repair facility in Benghazi.
+[62.6] AIR & LOGISTICS GAMES
+ABSTRACTIONS
+This case covers the adjustments needed in addi-
+to those given in Case 59.6 in order to play this
+scenario without the Air and/or Logistics
+Game(s).
+[62.61] Air Abstracted
+(Land & Logistics Games): None.                .
+[62.62] Air & Logistics Abstracted
+(Land Game Only):
+A. The Players’ ability to bring in Motorization
+Points is equal to their respective ability’s to bring
+in Medium Truck Points (i.e., each Medium Truck
+Point equals one Motorization Point).
+B. Axis Initial Supply Status: Case 62.45 is replac-
+ed by the following:
+Regular     Each with
+Location             Supply Units Ammo Fuel
+Tripoli (box)               2         20       60
+Nofilia (A2703)             3          30       25
+el Agheila (A1816)           1           30        50
+Benghazi (A4827)          4         30       60
+Mechili (B4921)             3          30       60
+Derna (B5925)              4          15       60
+Group 1*               3       30      50
+*These, and in addition 2 dummy supply units, are
+to be placed in any of the following locations in
+any distribution at the Axis Player’s choice:
+Gazala (B4933), Rotunda Segnali (B4432) and any
+location(s) on game map-section ‘‘B’’.
+
+C. Commonwealth Initial Supply Status: Case
+62.35 is replaced by the following:
+Regular     Each with
+Location              Supply Units Ammo +t
+Tobruk (C4807)            4         40       40
+Sidi Baranni (C4131)        3          30        50
+Mersa Matruh:
+(D3714)                  5         40       30
+Giarabub Oasis
+(C1014)                  1         40       50
+Bar Khamsa (C3029)         1           30        60
+Group 1*                4        20      15
+*These, and in addition 2 dummy supply units,
+may be distributed among the following locations
+at the Commonwealth Player’s choice with the
+restriction that no more than one regular supply
+unit may be placed in any hex: Oxford Circus
+(C3532), Bir al Scheferzen (C3419), Sidi Suleiman
+(C3721) and. any two. hexes (other than Mersa
+Matruh) on game-map-section ‘‘D’’. In addition,
+Cairo and Alexandria each contain two regular
+py units, each with 40 Ammo and 60 Fuel Points.
+[62.63] Logistics Abstracted
+(Land & Air Games):
+A. The Players’ ability to bring in Motorization
+Points is equal to their respective abilities to bring
+in Medium plus Heavy Trucks (i.e., each Medium
+and each Heavy Truck is equal to one Motoriza-
+tion Point).
+B. Axis Initial Supplies: As in 62.62 ‘‘B’’ above
+plus 1 regular supply unit at each Axis airfield (ex-
+cept those off-map) with 30 Ammo and 40 Fuel
+Points.
+C. Commonwealth Initial Supplies: As in 62.62
+““C”? above plus | regular supply unit at each air-
+field (except Kabrit) with 30 Ammo and 40 Fuel
+Points and | regular supply unit at each remaining
+air facility (except off-map) each with 5 Ammo
+and 15 Fuel Points.
+[62.7] INITIATIVE
+Historically, the Commonwealth Player should
+have the Initiative for the first OpStage. However,
+the Players may roll in the normal manner to
+determine who has initiative in that OpStageif they
+prefer. In each OpStage after the first, the Players
+roll the die as per normal procedure.
+[62.8] VICTORY CONDITIONS
+Players amass points for controlling geographical
+locations. The Player with the most points sub-
+tracts the other player’s points from his and then
+determines the level of victory, if any.
+The Players receive Victory Points for controlling
+certain cities/villages. The number of points
+depends on the location and the player controlling.
+Control of a city/village means occupying that
+city/village with a combat unit of any strength.
+That unit must have sufficient supplies to exist for
+one month and Ammo for one week (one round
+each OpStage).
+Points     Points
+for Axis for Cw
+City/ Village                   Control Control
+Tobruk                            6           4
+Bardia                             2           3
+Sollum                            2           2
+Halfaya Pass (both hexes)       1           1
+Ft. Maddelenna                 1          2
+Sidi Biranni                       3           0
+Giarabub                          1           1
+Siwa                               2           1
+Ft. Capuzzo                    1          1
+
+33
+
+Point Differential       Level of Victory
+10+                                  Strategic
+6-9                        Decisive
+1-5                                    Tactical
+0                  Draw/Standoff
+Players may wish to compare losses in men and
+tanks (as well as air, although that is not that
+revealing) to see how well they did, in comparison
+to each other, in gaining or not gaining their objec-
+tives. Players may wish to subjectively raise or
+lower their victory level as per this. However,
+losses can be misleading, so this type of condition
+is ‘‘officially’’ left out of the conditions here.
+[63.0] SCENARIO GROUP
+
+FOUR: EL ALAMEIN
+[63.1] GENERAL DESCRIPTION
+There are two scenarios which can be played from
+this scenario Group. The first is a short scenario in
+which the Axis Player has one week (one game-
+Turn) to try to break through the Commonwealth
+lines and reach Alexandria (a relatively impossible
+task). The second scenario is one of survival: can
+the Axis army survive the end of the campaign in-
+tact? For those familiar with El Alamein they will
+realize that both scenarios are, militarily (and in
+terms of game-playing) quite stultifying. They are
+included for historical reference, mostly.
+Playtesting proved them to be as equally dull as            |
+their gaming predecessors. The first scenario has            |
+the advantage of being remarkably short; the other                    :
+scenario is for those who like to retreat or chase
+fleeing troops.
+[63.2] SCENARIO LENGTH AND
+
+DURATION
+
+Both scenarios begin with the Ist OpStage of
+Game-Turn 1OZ. ‘‘The Last Chance’’ Scenario               /
+ends with the completion of the 3rd OpStage of
+Game Turn 102 lst OpStage of Game-Turn 111.
+“The Long Retreat’’ ends at the completion of the
+December 3/IV, 1942 Game-Turn. ‘‘The Last
+Chance’”’ should take about ten hours to play, ex-
+cluding set-up; ‘‘The Long Retreat’’ should take
+from 50to 100 hours.
+[63.3] COMMONWEALTH FORCES
+[63.31] Commonwealth Land Forces Initial
+Deployment
+(Hex: Units)
+E 3101: 9th Aus Div (Det: 24 Aus Bde; Att: 40
+RTR 23/8)
+Trucks: 30 Light, 55 Medium, 15 Heavy.
+E 3001: 24th Aus Bde (9 Aus)
+Trucks: 5 Light, 25 Medium, 6 Heavy.
+D 3033: S5ist Inf Div (Att: 50 RTR 23/8).
+Trucks: 40 Light, 70 Medium, 21 Heavy.
+E 2901: nd New Zeland Div (2nd NZ Cav is now
+TOE Strength of 5 Recce Points and 6 Stuart tank
+Points; Less: 4 NZ Bde; Att: 9th Armored Bde 10;
+Att: 3 Hus, 14th Sherwood Forresters 1)
+Trucks: 30 Light, 90 Medium, 20 Heavy.
+E 2801: Ist South African Div (Less: 50 SA Bde;
+Assg: 3 SA Bde #SA; in its place#; ATt: 8th RTR
+#1 Army#, 1st SA Field Arty #2 SA#, Die Mid-
+delandse MG Regt # SA#, and 2nd Botha #5/1SA )
+Trucks: 35 Light, 85 Medium, 25 Heavy.
+E 2701: 5 In Bde (4 Jn; Less: 1 Royal Fusilier and
+4/6 Rajp Rifles; Assg: 1/4 Essex* and 3/10
+Baluchies in their places); 6th Rajput Rifles MG
+Bn; Ist Field Arty Regt (4 In); 149th AT Regt; 11th
+Field Arty Regt; 32nd Field Arty Regt; 57th Light
+AA Regt HQ: 4th In Div (Less: 11 In Bde, 31st
+Field Arty, and Central In HOrse R; Det: 5th and
+7th In Bdes and ist Field Arty). Trucks: 10 Light,
+25 Medium, 10 Heavy.

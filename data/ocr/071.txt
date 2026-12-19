@@ -1,0 +1,98 @@
+[36.53] ALLIED OFF-MAP AIR
+
+FACILITIES CHART
+Entry/Exit Air             Distance to
+Hex _‘ Facility _Entry/Exit Hex
+E4033. == PortSaid* = 12
+E3433         Abu Seier            7
+E3433    Ismailia
+E1833   Fayid    11
+E1833. -—s-dDeversoir «Ss ssid”
+E1833    Kabrit    —  B
+E0127 ~—s Ethiopiat_ 60
+
+*Flying Boat Basin. {No planes may be based here until the first
+
+OpStage of Game-Turn 35.
+
+(37.4) AIR DISTANCE CHART
+
+A. Axis Off-Map N. African Areas
+
+Tripolitania
+Tripoli
+Gabes
+Tunis
+Malta
+Nofilia
+Benghazi
+
+B. N. Mediterranean Off-Map Areas
+Crete Malta   Sicily    Italy
+
+Malta     1s — 64 PR
+el Nofilia      _P     80    P   P
+Benghazi         62 84 «=—%_—s«i1:38
+Derna        27   108   105   147
+Tobruk      8 6 PP P
+Bardia    sO 144 =P    P
+‘Mersa Matruh 66    PP oP
+Alexandria     84    P    P    P
+
+All    distances    are    in    hexes.
+P =Prohibited; not possible to traverse
+air distance directly between indicated
+points.
+
+[8.89] OF F-MAP LAND UNIT
+
+MOVEMENT
+DISTANCE CHART
+Maximum
+Squadrons nig
+3      Gabes
+9          Tripoli”
+2          Tripolitania
+°       Nofilia      a
+9                            a
+9              Numbers represent number of Operations Stages of con-
+Unlimited      tinuous movement required for a unit to complete its
+
+movement-between indicated places. Number refer respec-
+tively to units with a CPA of 25 or more/15 to 20/ less than
+15. Note that a unit may not exceed its Basic CPA during
+off-map movement.
+
+[56.26] ROAD DISTANCE TABLE
+
+Nofilia_            Marble Arch
+
+Marble Arch             -
+
+El Agheila             10          Benghazi
+Benghazi                 52            -
+
+Derna _                 89 8 7
+Tobruk                 112            60
+Bardia                 (129            qT]
+Mersa Matru          165           113
+Alexandria            204           152
+
+Cairo                   230           178
+
+Determining Shortest Distance
+
+The shortest distance (not the actual flight path) in hexes between any two map
+locations is determined as follows: Choose one hex to be the origin hex and the
+other to be the destination hex. Trace a path of hexes through the origin hex along
+any of the three 60° hex axes (i.e., east-west, northeast-southwest, or northwest-
+southeast) and trace a similar path using a different hex axis through the destina-
+tion hex. At some point, these two paths will converge at a 60° nor 120° angle.
+Count the number of hexes from the hex of origin to the hex in which the con-
+vergence occurs to determine the shortest distance. Example 1: Tobruk to Ben
+Gania. Either 31 hexes west to hex B4809 or 31 hexes southwest to hex B1725 as
+Ben Gania lies along the northwest-southeast axis that intersects both paths. Ex-
+ample 2: Agedabia to Ismailia (Allied off-map airfield). East 33 hexes to B2629 +
+33 hexes to C2629 + 33 hexes to D 2629 + 33 hexes to E2629 + zero hexes nor-
+thwest to E3425 + 8 hexes to E3433 + 9 hexes east to Ismailia. Total distance is
+149 hexes.

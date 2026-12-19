@@ -1,0 +1,229 @@
+26
+from Infantry (7 x 2 x 3 = 42) and 21 Raw from
+his tanks (7 x 3 = 21) for a total of 63 Raw
+Points, or 6 Actual. As he has 21 Infantry TOE
+Points and only 3 Tank TOE Points, he has no
+problems with Combined Arms effects on Assault.
+The Commonwealth Player has 10 Raw Infantry
+Points (5 x 2 = 10) plus 28 from his Crusaders (7
+x 4 = 28) for a total of 38, for a 4 Actual.
+However, as he has two more Tank TOE Points
+than Infantry (7 to 5), he subtracts 1 Actual Point
+for Combined Arms Effects. The Basic Differen-
+tial is thus 6 to 3, or +3 for the Axis.
+Each Player now checks for his actual Morale at
+time of Assault. The Axis Player has a +2 Basic
+Morale with a Cohesion Level of — 2; he consults
+the Morale Modification Table, throws a 21, and
+gets a No Change to his Basic Morale. So his Ad-
+justed Morale is +2. The Commonwealth Player
+has a Basic Morale of + ! with a Cohesion Level of
+— 3, Using his —3 Cohesion he also consults the
+Morale Modifier Table, throwing a 53. This results
+in a modification to his Morale of ~ 2, for an Ad-
+justed Morale of —1. Comparing his Morale to
+that of the Axis Player shows a Finalf Adjusted
+Morale of +3 (+2 — [~1] = +3). This +3
+means that the Axis Player will adjust the Assault
+Differential Column three in his favor. However,
+the Commonwealth units are in Rough Terrain,
+which is a two-column adjustment in their behalf,
+so the final column adjustment is +1 for the Axis.
+(There is no question of a unit Size/Organizational
+Difference here.) Thus, with a Basic Differential
+of +3, and a one-column adjustment for the Axis,
+the assault takes place on the +4 Column.
+Each Player now throws two dice and consults his
+portions of the Assault Combat Results Table to
+determine his losses. The Axis Player throws a 32.
+That means he loses 5% of his Assaulting Force,
+and there are no other results for him (i.e., he is
+not Engaged). The Commonwealth Player throws
+a 21. He has several results from this: (1) He loses
+15%; (2) He has 33% of these Captured (an addi-
+tional die roll of 4); and he must Retreat all his
+units at least one hex (or take an additional 10%
+loss, which would further affect the Captureds).
+The Axis Player Assaulted with 63 Raw Points,
+which he multiplies by his 5% Loss to get 3.15, or 4
+Raw Points (the Attacker always rounds up-
+wards). He removes two Infantry TOE Points
+(onefrom each of two battalions) to absorb the 4
+Raw Points (each of his Infantry has an Assault
+Offensive Rating of 2, so 2 TOE of these equals 4
+Raw Points). In addition, the Axis Player has his
+Artillery forward, so he must remove 50% of his
+Raw Points Lost in terms of Vulnerability Points.
+This means he has lost 2 Points (Vulnerability) of
+Artillery. As each 105mm Gun has a Vulnerability
+of 9, he would have to remove one of his Guns to
+absorb the 2 point loss. The Axis Player’s losses
+are thus 2 TOE Points of Infantry (or about
+200-300 men), 5 Panzers (1 TOE), and 1 TOE of
+105mm guns (or 4 guns, for this type of gun).
+The Commonwealth Player now determines his
+losses. He used 38 Raw Points; but he also has Pin-
+ned Stuarts, which must be included in the total.
+There are 8 TOE of these, with a Defensive Assault
+Rating of 4, for a total of 32 Raw, for a Grand
+Total of 70 Raw Assault Points. His losses are
+15%, or 10.5 Raw Points, rounded down to 10. Of
+these, 33% are captured, or, rounding upwards, 4
+Raw Points Captured. The Commonwealth Player
+has 2 Infantry TOE Points Captured (to absorb
+the 4), and eliminates | TOE of Stuart Tanks (4
+Raw) and 1 more Infantry Point (2 Raw) to satisfy
+the 10 Points lost. He then Retreats his entire
+Force one hex, rather than incur additional losses.
+He has had about 150 men killed, about 300 men
+captured, and lost 5 Stuart and 10 Crusader
+Tanks. He has also lost his position.
+
+The Commonwealth suffers no additional losses
+to his Cohesion Level, aside from those earned in
+moving the one hex (to Retreat), However, the
+Axis Player earns three Reorganization Points for
+pushing the Commonwealth Player out of the hex.
+[16.0] PATROLS AND
+RECONNAISSANCE
+GENERAL RULE:
+Patrols may be conducted in order to determine
+the identification and strength of opposing units.
+In any Operations Stage in which no Anti-Armor
+or Close Assault combat has taken place a Phasing
+Player may ‘‘pull’’ men out of certain types of
+units to patrol in the Patrol Segment. To patrol,
+the Phasing Player announces how many Patrol
+Points are Reconnoitering a given hex. He consults
+the Patrol Survival Table, takes losses, if any, then
+refers to the Reconnaissance Table to see how ef-
+fective his patrol has been. Depending on his suc-
+cess on the Reconnaissance Table, the non-
+Phasing Player must tell him information about a
+given number of units. No units actually move
+during patrol; patrolling is handled abstractly.
+PROCEDURE:
+To patrol, the Phasing Player announces the
+number of Patrol Points he wishes to allocate to a
+given patrol, expends the necessary fuel and am-
+munition, and states which hex is being patrolled.
+He consults the Patrol Survival Table (16.6) and
+rolls one die to determine any Patrol casualties
+(unless no combat units are present in the hex; see
+Case 16.32). If Patrol Points remain (that is, if the
+patrol is not wiped out), the Phasing Player rolls
+one die and cross-references the result with the
+number of remaining Patrol Points on the Recon-
+naissance Table (16.7) to determine what (if any)
+information his patrol garners. The non-Phasing
+Player must now reveal information as required by
+the results of the die roll. Finally, the Phasing
+Player rolls one die and consults the Objective
+Loss Table (16.8) to determine if there are any
+non-Phasing unit casualties and, if so, they are ex-
+tracted.
+CASES:
+[16.1] WHICH UNITS MAY PATROL
+[16.11] Only Recce-type, Light Tank (Italian
+CV/33’s, British Mark VI Lights, or German
+Panzer I’s), or Motorized Infantry may supply
+Patrol Points for Reconnaissance.
+[16.12] The Phasing Player subtracts — or rather
+detaches — TOE Strength Points from the
+unit/TOE types allowable (Case 16.11) and
+designates them as Patrol Points. Example: a
+Phasing Player detaches two Recce TOE Strength
+Points from a Recce battalion in Hex A and
+assigns them as Patrol Points to Reconnoiter
+Enemy-occupied Hex B. The Player notes on his
+TOE Log sheets the assignment and any resultant
+casualties.
+[16.13] No more than 2 TOE Strength Points may
+be assigned as Patrol Points from any one hex,
+regardless of the number of units in that hex..
+[16.14] The maximum number of Patrol Points
+that may be sent to an Enemy-occupied hex is 3,
+with Patrol Points from different hexes having the
+capability of combining forces for a Recon-
+naissance operation.
+[16.15] No unit with a Cohesion Level of —8 or
+worse may assign TOE Strength Points to patrol
+duty.
+[16.16] For each Patrol Point sent out on Recon-
+naissance, the Phasing Player expends one Am-
+ANTS POPSET SSS SEPSIS SSDS STOPES SCSI ESOL SSC STIRS ROTOR SBME IONE ROL SNR IR
+
+munition Point and 2 Fuel Points. These supplies
+must be present in the hex the Patrol Points
+originate from, and they are expended regardless
+of the result of the patrol.
+[16.17] No Patrols may originate from or be
+directed into any hex affected by a Rainstorm or
+Sandstorm.
+(16.2] RESTRICTIONS ON
+PATROLLING
+[16.21] In any Operations Stage that a Phasing
+Player does not engage in Anti-Armor Combat or
+Close Assault against any Enemy units, he may
+patrol. In addition, although a Player may patrol
+if he has used Artillery Barrage during a given
+Operations Stage, he may not Reconnoiter any hex
+which has undergone any type of Barrage or Air
+Bombardment. A Phasing Player may launch as
+many patrols as he wishes.
+[16.22] Patrol. Points may reconnoiter any
+Enemy-occupied hex within five hexes of the hex
+the Patrol Points originate from. The five-hex
+path may not include any terrain impassable to the
+units in the patrol (see Case 16.11), nor may they
+pass through an Enemy-controlled or occupied
+hex other than a hex in the Zone of Control ofthe
+unit being reconnoitered.
+[16.3] PATROL LOSSES
+[16.31] Both Players — the Patroller and the
+Patrollee — must check for any possible combat
+losses from Patrol action, However, each Player
+checks at a different time.
+[16.32] The Phasing Player, after assigning his
+Patrol Points to Reconnoiter a specific hex, con-
+sults the Patrol Survival Table before reconnoiter-
+ing, with one exception. The non-Phasing Player
+must inform him if there are no combat units in the
+hex which is being reconnoitered. If there are no
+combat units in that hex, the Phasing Player skips
+the Patrol Survival Table and suffers no losses.
+AA/Flak and Engineer units are not combat units
+for this purposes.
+[16.33] The Phasing Player now rolls one die and
+consults the Patrol Survival Table. If ¢// his Patrol
+Points are from Recce units he subtracts one from
+the die roll. Any losses — in TOE Strength/Patrol
+Points eliminated or captured by the non-Phasing
+Player (including trucks) — are deducted im-
+mediately (Phasing Player’s choice as to unit
+type), Captured Points become Prisoner Points.
+Ifno Patrol Points survive, the Phasing Player
+goes no further; he gets no information.     :
+[16.34] After the Phasing Player has gotten his in-
+formation, or after having had all his units
+eliminated (whichever comes first) the Phasing
+Player rolls another die to see whether he has in-
+flicted any losses on the non-Phasing Player,
+regardless of the losses he (the Phasing Player) has
+taken. There is one exception to this: if the Phas-
+ing Player’s patrol is eliminated in entirety, the
+Captured result on the Objective Loss Table
+becomes an Eliminated. The choice of loss (in
+TOE Strength Points) is up to the non-Phasing
+Player, but it must come from a combat unit. If
+there are no combat units, the non-Phasing Player
+may eliminate either Truck Points, AA/Flak
+Points, Engineer Points, or HQ Points, in that
+order of priority.
+[16.4] DUMMY TANK FORMATIONS
+Dummy Tank Formations consisted of mock-ups
+of Tanks, usually made from wood or canvas
+covered cars (the Germans used Volkswagons),
+designed to fool Enemy intelligence into thinking
+there were Tank Brigades in places where they
+weren’t.

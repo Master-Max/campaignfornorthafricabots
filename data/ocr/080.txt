@@ -1,0 +1,220 @@
+A ————————————————————— im inanéiiiill
+Derna (B 5925)           1           -        10
+Tripoli (box)             8           5       60
+Dump 1*               3        40      50
+Dump 2*                  3          40       50
+C 0716                     1          20         6
+*In any one hex on map-section ‘‘C’’ in Libya, not
+within four hexes of aCommonwealth unit.
+
+In addition, the Axis Player receives two groups of
+three dummy supply unit counters which may be
+placed according to the rules for Dumps | and 2.
+C. Commonwealth Initial Supply Status: Case
+60.44 is replaced by the following:
+Regular      Each with
+Location          Supply Units Ammo Fuel
+Mersa Matruh
+(D 3714)                5          40       60
+Sidi Baranni
+(C 4131)                 1          40       60
+Dump I*                3        40      30
+*All three in any one hex on map-section ‘‘D’’
+west of Mersa Matruh.
+In addition, the Commonwealth Player receives
+one group of three dummy supply units which may
+be placed according to the rule for Dump 1.
+In addition, Alexandria and Cairo each possess
+three regular supply units, each supply unit con-
+taining 40 Ammo & 60 Fuel.
+[60.93] Logistics Abstracted (Land & Air Games):
+A. The Players’ ability to bring in motorization
+points is equal to their respective abilitys to bring
+in Medium plus Heavy Trucks (i.e., each Medium
+and each Heavy Truck is equal to one motoriza-
+tion point).
+B. Axis Initial Supplies: As in 60.82 ‘‘B’’ above
+and in addition a total of 5 regular supply units,
+each with 40 Ammo and 15 Fuel Points, to be
+distributed among and placed on any Axis air-
+fields(s).
+C. Commonwealth Initial Supply Status: As in
+60.82 ‘‘C’’ above and in addition a total of 2
+regular supply units each with 20 Ammo and 12
+Fuel Points to be distributed among and placed on
+any Commonwealth air facilities.
+[61.0] SCENARIO GROUP
+TWO: THE DESERT
+FOX
+[61.1] GENERAL DESCRIPTION
+The Desert Fox scenario covers the arrival of the
+Germany Africa Korps and General Rommel.
+There are two scenarios that may be played from
+this set-up. The first is the initial arrival of Rom-
+mel and the race for Tobruk. The second is a com-
+plete campaign, starting from the same point.
+[61.2] SCENARIO LENGTH AND
+DURATION
+The race for Tobruk scenario begins with the 3rd
+OpStage of Game-Turn 26 and ends at the conclu-
+sion of the 3rd OpStage of Game-Turn 38. It
+should take from 75 to 125 hours to play.
+[61.3] COMMONWEALTH FORCES
+[61.31] Commonwealth Land Forces
+Initial Deployment (Hex: Units)
+A2022; 3rd Armored Bde (2 Arm); ( Assg: 6th
+RTR [4/7]; 3rd Hus); HQ: 2nd Armored Division;
+Trucks: 20 Medium.
+A2021: 2nd Support Group (2 Arm); Trucks: 25
+Medium, 5 Heavy.
+C4507: 3rd In Motor Bde; Trucks: 5 Light, 25
+Medium.
+
+Msus (84004): Ist Coy French Motor Marines
+Trucks: 3 Medium.
+Any hex within the triangle formed by Tocra
+(B5501), Er Regima (A4830) and Benghazi: 24 Aus
+Bde (9 Aus; Less: 2/32 Bn); 20th Aus Bde (9 Aus
+Bde); 2/3 Aus AT Regt (9 Aus); 51st Field Arty
+Regt; Trucks: 5 Light, 35 Medium.
+Jalo (80513): One unit of the LRDG
+Tobruk (C4807): HQ: 9 Aus Division; 26th Aus
+Bde (9 Aus); Ist RHA; 8th Field Arty Regt; 104th
+RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th
+Heavy AA Regt; 15th Light AA Regt; 57th Light
+AA Regt Trucks: ‘5 light, 5 Medium.
+Anywhere within one hex of:
+Alexandria: 7th Armored Division (see 61.38);
+HQ: 70th Infantry Division; 22nd Gds Bde (I;
+ATT: Ist Buffs; 2nd Scots Gds; 3rd Coldstream
+Gds); 107th RHA; 149th AT Regt; 13th Light AA
+Regt; ‘‘Layforce’’(I).
+Mersa Matruh (D8714): 1st Royal Nor-
+thumberland Fusiliers MG Bn; 7th Medium Arty
+Regt.
+Any hex in Cairo: Polish Bde; 11 Czech Bn; Ist
+Chesire MG Bn; Ist South Staffordshires (I); 2nd
+Kings Own Royal Regt. (I); 8th Medium Field Ar-
+ty; 64th Medium Field Arty; 106th AT Regt; 74th
+Heavy AA Regt, 52nd Light AA Regt; Ist Essex
+(23/70)
+Note: Several units in Egypt at this time have not
+been listed as they did not see action and were
+eventually shipped to Crete or Syria; e.g. 7th RTR,
+1st Hampshires, Ist Welch; 1st Durham Light, in-
+fantry and the entire 16th Bde of the 70th Infantry
+division, among others.
+[61.32] Tank
+The following tanks (in TOE Points) are assigned
+to the given units (which start this scenario assign-
+ed to the 3rd Armored Bde):
+Unit                      Tanks
+3rd Hussars           3 Points MkVI Light
+5 RTR/3d Arm X      1 TOE Points A/9’s;
+
+4 TOE Points A/13’s
+6RTR/3rd Amr X     5 TOE Points of M13/40s
+
+(Captured)
+Tanks of the 7th Armored Division are at max-
+imum TOE, but all are broken down (see Case
+61.38).
+[61.33] Commonwealth North African Air Force
+Planes & SGSU’s:; The following squadrons of
+planes, each being represented by one SGSU, are
+available with all planes refitted:
+
+Plane
+
+Location                             Type                           Available
+Benina (A 4829)      Hurricane I          15
+Agedabia (A 2629) Lysanders               3
+Maraua (B 5410) —_ Blenheim IV        15
+Barce (B 5504)       Lysanders             9
+Tobruk (C 4907) — Hurricane I          16
+Pilots:'1 TWO pilot and 4 ONE Pilots.
+Air Facilities:
+Flying Boat Basins @ Alexandria (E 3614) and
+Port Said (off-map, E 4033).
+Flying Boat Alighting Areas = none.
+Airfields @ Benina (A 4829), Barce (B 5504), Der-
+na (B 5925), Martuba (B 5526), El Adem (C 4507),
+Mersa Matruh (D 3714), Amiriya (E 3212),
+Dekheila (E 3512), Alexandria (E 3613 & 3714),
+Abbassia (E 2132), Aboukir (E 3815), Almaza (E
+2133) plus the four off-map fields to the east (i.e.,
+all except Ethiopia in the south).
+Landing Strips @ Agadabia (A 2629), Antelat (A
+3233), Msus (B 4004), El Abiar (B 4901), Maraua
+
+29
+(B 5410), Gazala (B 4933), Tobruk (C 4807), Gam-
+but (C 4414), Sidi Barrani (C 4131), Gerawla (D
+3516), Sidi Haneish (D 3418), Maaten Baggush (D
+3520), and Fuka (D 3323). In addition the Com-
+monwealth Player may place three Landing Strips
+anywhere on the game map.
+[61.34] Malta: The Commonwealth Player has an
+initial total air facility capacity of 8 which he may
+divide amongst the facilities. He has 26AA Points
+which he may divide amongst the facilities:
+Pilots: 2 TWO’s and 4 One pilots.
+Planes {all are refitted): 24 Hurricane I, 12 Well-
+ington I, 10 Swordfish, 5 Sunderlands, 4
+Marylands.
+He may not begin construction/repair of air
+facilities until the second game-turn of this
+scenario.                            |
+| Be |
+, 8 |
+[61.35] COMMONWEALTH TRUCKS
+The Commonwealth Player receives the following
+Second-Third Line Trucks for distribution to any
+location on game-maps A through D. (Not E).
+This includes trucks for Dumps and Air Facilities.
+Type             Number
+Light                45
+Medium            100
+Heavy               25
+The Commonwealth Player places the following
+Trucks in Alexandria or Cairo:
+Type             Number
+Light                25
+Medium            175
+Heavy               35
+[61.36] Supply
+The Commonwealth Player receives nine Dumps
+and three Dummy Dumps. In addition, both
+Benghazi and Tobruk are supply dumps.
+The Dumps may be placed at any of the following
+locations: Msus (B 4004), Tecnis (B 5407), Mar-
+tuba (B 5526), Mechili (B 4921), Timimi (B 5229),
+El Magrun (A 3729), Barce (B 5504), Mersa Brega’
+(A 2021), Derna (B 5925), Agadabia (A 2629),
+Tocra (B 5501) and Sceledima (A3933). All Dumps
+must be placed. (Historically, the first nine were
+actual dumps, with Msus and Tecnis being the ma-
+jor dumping areas.)
+Benghazi holds 100 Fuel Points, 50 Ammunition
+Points, and 150 Stores. Benghazi also has 10
+Points of Italian Prisoners, a POW Camp, and
+one Commonwealth Guard.
+Tobruk has 500 points of Fuel, 1500 Ammunition
+Points, and 1000 Stores.
+The Commonwealth Player has for distribution to
+his Dumps the following: 2550 Fuel Points, 1700
+Ammunition Points and 1600 Stores. These may
+be distributed as the Commonwealth Player sees
+fit, with one limitation: no more than 25% of the
+total of each item may be placed in a single dump.
+Furthermore, all actual dumps must have at least
+50 points of each item. All First Line Trucks not
+carrying men/equipment may be loaded with
+Fuel/Ammo/Stores and Water as the Players see
+fit. This is in addition to what is supplied above.
+Unlimited supplies in Cairo/Alexandria as per the
+rules.
+The Commonwealth Player has a Temporary
+Repair Facility in Tobruk and one in Mersa
+Matruh. Alexandria (either hex) and Cairo have
+Major Repair Facilities.

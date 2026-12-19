@@ -1,0 +1,286 @@
+as
+there is no additional Breakdown cost (i.e., it is
+still 4% BP).
+
+          [8.42] Escarpments. The escarpments, which
+
+/             were such an integral part of the Desert Campaign,
+
+are at the edge of the Libyan Plateau, which rises
+from the edge of the strip of land that borders the
+
+           Mediterranean. In some places the rise is gradual;
+
+in others it is sharp and severe, virtually uncross-
+
+:          able by vehicles. Movement costs for crossing
+
+:         escarpment hexsides are listed in the Terrain Ef-
+
+i           fects Chart (8.37). However, other factors must be
+
+\            noted. No vehicle may ever move ‘“‘up”’ an escarp-
+
+ment (i.€., cross an escarpment hexside by moving
+from the down side to the up side). If a Track
+crosses an escarpment hexside, vehicles may use
+
+i             the Track to move down the escarpment, but never
+up. The cost for moving down via Track would be
+
++8 CP’s and six Breakdown Points.
+
+:            [8.43] Slopes and Ridges. These were discussed in
+8.35. All units may cross these hexsides at a variety
+
+:             of Movement and Breakdown costs; see 8.37.
+[8.44] Salt Marsh. Salt marshes are depressions
+
+          consisting of very fine and treacherous salty sand
+
+           —a veritable quicksand grave for vehicles, and no
+fun for infantry either. Vehicles, except for Light
+
+            Trucks, Recce-type units, and motorcycle infantry
+
+              may enter or leave a Salt Marsh hex only ona Road
+or Track. A prohibited vehicle that enters a Salt
+Marsh hex without using the Track, whatever the
+reason, is Abandoned (see 5.33). Because most
+
+            vehicles are prohibited from entering Salt Marshes
+        in a normal manner, zo motorized unit or AFV
+          (tank, armored car, etc.) may ever engage in
+          Assault with units defending in a Salt Marsh hex.
+2          The one camel unit in the game (the Italian
+       Meharisti Camel Cavalry) travels as infantry in
+         non-track Salt Marsh hexes, as these hexes could
+             not support /oaded camels.
+       [8.45] Desert. Desert hexes, which comprise the
+       area known as the Libyan Sand Desert, contain
+         soft, shifting sand (as opposed to ‘‘Clear’’ hexes,
+          which have a clay-like substance more supportive
+             of vehicular traffic.) Desert hexes are forbidden to
+:      Light Trucks, Motorcycle infantry, and motor-
+          cycle Recce units whose weight was not sufficient
+           enough to provide the traction necessary for mov-
+        ing vehicles through the soft surface. Such units
+            may not enter any Desert hexes, whether traversed
+              by Tracks or not. See 8.37 for all terrain costs.
+
+          [8.46] Tracks. The major communication net-
+
+:          work of the North African Plateau is the series of
+
+        tracks that criss-cross the entire area. The tracks
+are useful not in that they are easier to walk or ride
+in (in some places they are no easier than the ter-
+
+          rain in the hex); what they do provide is direction
+
+          — i.e., which way to go. Sense of direction in the
+
+              “‘desert’’ is almost non-existent; the tracks provide
+
+             that. Movement along tracks is at 1 CP per hex and
+
+       halves most hexside crossing CP costs. In addi-
+tion, units using a track pay only one-half the nor-
+mal Breakdown cost for that hex.
+
+           [8.47] Railroads and Roads. The use of these two
+are discussed quite succinctly in the body of the
+rules. However, Players should note that, on the
+
+            game-map, there are large sections of railroad and
+some’ roads that are not constructed as of
+
+          September 1940 and must be constructed to exist.
+
+            Specific later scenarios will list the hexes that have
+been constructed by that time. Unconstructed rail-
+road hexes are ignored for all purposes. Uncon-
+structed roads are treated as tracks.
+
+[8.48] Oases do not affect movement, But it might
+be worthwhile to point out here that Oases are con-
+sidered to be nondiminishing Supply Dumps for
+
+             Water and Stores.
+
+[8.49] All of these terrain types also affect com-
+bat. However, such effects are discussed in the
+various combat Sections, especially 15.3.
+
+[8.5] REACTION
+
+Reaction is the capability of a unit to ‘‘get out of
+the way’’ of an attacking unit or units before the
+enemy can launch an attack against the reacting
+unit. Reaction is movement conducted by the non-
+Phasing Player — as defender — in the opposing
+Player’s Movement/Combat Phase, A unit’s abili-
+ty to react is limited to certain specific situations.
+Reaction expends CP’s.
+
+[8.51] Reaction is the process of movement by a
+Friendly, non-Phasing unit in response to an
+Enemy Combat unit moving adjacent to that
+Friendly, non-Phasing combat unit. Reaction
+follows all the standard rules of movement, except
+as stated below.
+
+[8.52] A given unit may React as many times as
+the Player wishes during an Operations Stage. A
+unit ‘‘reacting’’ expends CP’s; however, it does
+not expend CP’s for Breaking Contact/Engaged,
+as defined in 8.24.
+
+{8.53] All units may react, with the following ex-
+ceptions:
+
+a. Non-motorized units, Squadron Ground Sup-
+port Units, and Truck Convoys not stacked with
+Friendly combat units may never React.
+
+b. No unit may React if the Enemy unit moving
+adjacent to it has a CPA six or more points greater
+than that of the non-Phasing unit and the owner of
+the Phasing unit announces there will be a Close
+Assault by his unit against the non-Phasing unit.
+Thus, a motorized infantry battalion may react
+when a tank battalion with a CPA of 25 moves ad-
+jacent to it, because a motorized unit will have a
+minimum CPA of 20 (from its trucks). However,
+if the same motorized battalion were to be moved
+adjacent to by an enemy Recce battalion, with a
+CPA of 45, the motorized battalion could not
+React. (It could still Retreat Before Assault,
+however; see Section 13.0). Furthermore, each
+units is treated individually; thus, Second Line
+Light Trucks stacked with (but not attached to)
+that motorized battalion could retreat (as they
+have an extended CPA of 40, only 5 less than 45).
+c. If a non-phasing unit is already in an enemy
+Zone of Control (usually as a result of (b) above) it
+may not React. In this way, faster units ‘‘pin’’
+slower units.
+
+d. A unit that is in combat or Engaged may not
+react.
+
+[8.54] Notwithstanding anything said in 8.53, no
+battalion size unit may ever pin a division and no
+company-size unit may ever pin a brigade or larger
+unit. The terms used here refer to size, and not
+specifically the unit type/designation. Size of unit
+may be determined by Stacking Points as well as the
+TOE. Thus a division may be but a skeleton force,
+as may other units. The problem should rarely oc-
+cur, as most units are fairly easy to determine as to
+size and type, but if there is a question use your
+Common Sense (or flip a coin if that commodity is
+in short supply). See Section 9.2.
+
+[8.55] Reacting units may never enter an Enemy
+Zone of Control during their Reaction Movement.
+Otherwise, Reaction is undertaken like normal
+movement, with no limit as to how far a unit may
+React/Move.
+
+[8.56] A unit may react, within the restrictions
+listed in 8.53 above, even if it is attached to a
+parent formation. In this case, the CP is expended
+for detachment and the unit may then react. A
+brigade HQ may not be detached from a division
+unless all of the units at present attached to the
+brigade HQ are also detached. In addition, the
+
+15
+detachment of units may not be performed such
+that the parent unit is vow “‘pinned”’ as a result of
+its becoming a shell and having Case 8.54 now ap-
+ply. Attached trucks may be freely divided
+amongst the parent unit and its detaching and
+reacting units. Note that this rule does nor permit a
+parent unit to detach low CPA units in order for
+the parent unit to now be able to react.
+
+[8.6] BREAKING OFF
+
+([8.61] Breaking Off is a function of Movement
+that occurs when a unit beings a Friendly Move-
+ment Segment in Contact or Engaged with an
+Enemy Combat unit. Contact and Engaged
+markers are provided to indicate such status.
+(There has been some discussion of this in 8.24; see
+also Case 15.81).
+
+[8.62] Units are in Conract if they are inan Enemy
+Zone of Control at the beginning of a Movement
+Segment.
+
+[8.63] Units are Engaged directly as a result of
+Close Assault; Engaged is a combat result. Engag-
+ed units do not necessarily have to be in Enemy
+Zones of Control.               ,
+
+[8.64] A unit in Contact or Engaged with an
+Enemy combat unit at the beginning of a Move-
+ment Segment or a Retreat Before Assault (not
+Reaction) may not move until it has paid a cost in
+CP’s to break off such contact. In addition, First
+Line Trucks wishing to detach from an Engaged or
+Contacted parent unit must expend the necessary
+CP’s to so detach. Second/Third Line Trucks
+wishing to attach as First Line Trucks to Engaged
+or Contacted units do not expend additional CP’s
+tosoattach.
+
+[8.65] A unit in Contact must expend two CP’s to
+Break Off before moving.
+
+[8.66] A unit that is Engaged must expend four         |
+CP’s to Break Off before moving.                         |
+[8.67] When all of the Friendly units that were in
+Contact or Engaged with an Enemy combat unit
+Break Off that Enemy unit is no longer Engaged or
+in Contact.
+
+[8.68] Contact and Engaged markers affect only          |
+the combat units in the hex at the time of their
+placement. Units moving into a hex with a Contact
+or Engaged marker are not affected by that
+marker.
+
+[8.7] RAIL MOVEMENT
+
+OF LAND UNITS
+
+[8.71] There are two rail lines in the game. The
+Alexandria-Mersa Matruh line is an active rail-
+road. It may be extended by construction (see Case
+24.6) and may be used only by the Commonwealth
+Player, regardless of the strategic situation. The
+Soluch-Benghazi-Barce rail line is on the game-
+map solely for historical purposes; it may not be
+used for anything and has no effect whatsoever on
+terrain or movement. (It was used by the Italians in
+1940, but not in any way as to affect the game.)
+[8.72] The Commonwealth Player may use Rail
+Movement once per Operations Stage, in the
+Commonwealth Rail Movement Phase. He may
+transport units and/or supplies, and he may move
+one ‘‘stack’’ of these any distance along the rail
+line in each direction. Thus, a unit may be moved
+west from Alexandria to any rail hex along a
+finished rail line as far as (eventually) Tobruk, and
+supplies in Tobruk may be moved eas/to Matruh.
+[8.73] To use Rail Movement a unit must start the
+Operations Stage ona rail hex, it may not have ex-
+pended any CP’s for any other reason during that
+Operations Stage, and it may not be in an Enemy
+ZOC. The unit is then moved to the desired point
+along the line where it stops. It may not enter an
+Enemy ZOC or Enemy-occupied hex at any time
+while using Rail Movement.

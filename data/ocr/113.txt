@@ -1,0 +1,64 @@
+[4.44A] —continued from page one
+
+Bombers, Flying Boats, Transports, Reconnaissance
+
+Aircraft                                         Range              TacAir
+
+Anson Mk. I
+UD
+
+Fighters & Fighter-Bombers = Those planes that require a pilot in order to
+be flown on a mission. Bombers, Flying Boats, Transports and Recon-
+naissance = Those planes that do not require a pilot in order to be flown on
+a mission.Range=In hexes. TacAir= Tactical Air Combat Rating. A
+parenthesized rating indicates that the plane may never be flown ona mis-
+sion permitting it to initiate air-to-air combat.Mamneuver = Maneuver
+Rating. Bomb=Bombload Capacity and torpedo carrying capability, if
+any, in points. ‘‘-’?=May not carry bombs. Only planes possessing an
+“*/T”? may carry torpedos. The number to the left of the stroke is the
+Bombload Capacity. The number to the right of the ‘‘T”’ is the Torpedo
+Capacity.Fuel= Fuel Consumption Rating in the number of Fuel Points
+the plane requires before it may be flown. Mission Capability = The types
+of missions that the plane may be assigned. Note that certain
+characteristics are not compatible with certain missions. I.e., an Anson
+Mk. I (or another plane) armed with bombs may not be flown ona Recon-
+naissance Mission. A plane may not carry bombs and torpedos at the same
+time. F= Offensive or Defensive Combat Air Patrol (CAP) or Strafing
+missions. § = Scramble Mission. F = Reconnaissance (naval and/or land)
+missions. D=Strafe and/or any type of bombing missions (see ‘B’
+below).B= Axis Naval Convoy and Land Support Bombing missions.
+Transport= Transport missions. .=Does not possess this mission
+
+Maneuver
+
+Mission
+Capability
+
+Bomb     Fuel      D R B Transport
+
+Manufacturer
+
+Bristol _
+Bristol |
+Bristol
+
+capability. ! = Does possess this mission capability, but may not be flown
+on night missions. N = Possesses the missions capability and may be flown
+on night missions. A= Possesses the missions capability, and in addition
+may strafe armored vehicles. 6=The Blenheim IVF may be assigned only
+Night Scramble missions, it does not possess daylight Scramble capability.
+The Albacore may only be assigned Night Land Support or Axis Naval
+Convoy Bombing missions. S= May only Strafe, may not be assigned any
+bombing missions. 1/4,1=The number of TOE Strength Points or
+Replacement Points the aircraft may transport. 5,10 = The number of tons
+of supplies the aircraft may transport. Note that the plane may not
+transport troops and supplies at the same time. * = These aircraft are carry-
+ing drop tanks. **=The range if being flown on a transfer mission
+(remember to double this number). or= The plane may be readied so that it
+possesses any one of the two or three possible rows of characteristics.
+Notes: The Sunderland is a flying boat. The Skua is a divebomber. The
+Gladiator, Sea Gladiator, Swordfish and Valentia are biplanes. The
+C714, D.520 and MS406 are French aircraft. MS406, Sea. Gladiator,
+Swordfish and Valentia aircraft are never received as reinforcements. The
+Kittyhawk II was indeed a worse airplane than the Kittyhawk IT. A not
+unusual occurrence during wartime.

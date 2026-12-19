@@ -1,0 +1,305 @@
+40
+[27.76] Layforce ‘‘A’’? may take Replacement
+Points. To replace one lost point requires three In-
+fantry Replacement Points trained for 12 Op-
+Stages with the Lay Force unit in Alexandria.
+[27.77] Layforce may be transported by a unit
+from the Commonwealth Fleet. If such ship (or
+ships) remain in the coastal hex in which Layforce
+was landed, then the Layforce battalion may, if
+necessary, retreat into the ship. Such a retreat
+satisfies any and all mandated retreats. The Com-
+monwealth Player may also freely embark the
+Layforce back onto a ship. Once Layforce has
+been moved into the ship, the ship immediately
+moves back to Alexandria.
+[27.8] COMMANDOS: The Special
+
+Air Service Brigade
+
+The Commonwealth Special Air Service Brigade
+(SAS) was a specially-trained unit whose primary
+function was the disruption and destruction of
+Axis air facilities and planes. It was trained to raid
+by land, sea or air, and in several raids it managed
+to destroy over 50 Axis planes. As such, the SAS
+operated closely with the LRDG, which often ar-
+ranged for transportation of the SAS after its
+raids.
+{27.81] The Special Air Service Brigade is a
+“battalion-size’’ infantry unit with a_ basic
+Capability Point Allowance of 15 (see the OA
+Sheets Section 04.46). It may be motorized;
+however, if being used ona raid where it is trans-
+ported by air or sea it may not be motorized. The
+SAS Brigade may operate as a normal infantry
+unit (a waste) or asa Commando unit.
+[27.82] The SAS Brigade raids Enemy airfields. It
+may raid guarded (with Axis troops) or unguarded
+facilities. It may complete its raid (and roll for
+plane destruction) only if there are no Axis combat
+units in the hex. Thus, if the SAS Brigade raids a
+facility with Axis combat units, it must either
+eliminate such units or force such units to retreat
+in some way. Any such combat is conducted nor-
+mally.
+[27.83] The SAS Brigade may move by land (see
+Case 27.81). If it does so it moves like any other
+land combat unit. It may also be transported by
+any one Commonwealth Ship counter and debark-
+ed in any coastal hex, at a cost of five Capability
+Points to the SAS for every 50 Movement Points
+or fraction thereofused by the ship. It may also be
+airdropped (see Case 42.4) at a cost of 5 Capability
+Points to the SAS unit.
+[27.84] If the SAS Brigade travels by land, it uses
+normal supply restrictions and rules. If it is trans-
+ported by sea or airdropped, it is in supply for
+three consecutive OpStages. This means that the
+unit has all the necessary ammunition, water, and
+stores it needs for those three OpStages (including
+the one of its transportation). After that, it is on its
+own.
+[27.85] The SAS Brigade may attempt to destroy
+planes on any Axis Air Facility that has no Axis
+combat units present at the time the raid is attemp-
+ted (see Case 27.82). The SAS unit may attempt its
+raid in any Movement/Combat Segment.
+{27.86] To destroy Axis Planes by an SAS raid the
+Commonwealth Player consults the SAS Raid
+Table, rolls one die, and removes the resultant
+percentage of each type and make of plane present
+(see Case 27.9). The TOE Strength of the SAS
+Brigade at the time of such raid is irrelevant.
+[27.87] Attempting a raid costs the SAS Brigade
+three Capability Points, in addition to any other
+Capability Points it may have expended during
+that OpStage. Only one such raid may be perform-
+ed per month, and there must be at least six
+OpStages between raids.
+
+[27.88] The SAS Brigade-may move after a raid as
+far as it wishes, within the parameters of continual
+movement and cohesion. However, if the
+Commonwealth Player stacks that SAS Brigade
+unit with an LRDG unit at any time the SAS
+Brigade increases its Capability Point Allowance
+to 30, is removed from ‘‘physical sight’’ (in the
+fashion of an LRDG unit; see Case 00.00) and
+moves as an LRDG unit. The LRDG unit must
+escort the SAS unit to the point where it (the SAS
+Brigade) is placed on the game-map — i.e., it has
+returned home.
+[27.89] The SAS Brigade may replace eliminated
+TOE Strength Points, three Infantry Replacement
+Points trained for a 12 OpStage period for every
+TOE point needing replacement. If the SAS
+Brigade is eliminated entirely, it may not be receiv-
+ed or replaced in any way.
+[27.9] DESERT RAIDER RAIDS TABLES
+(see Charts and Tables)
+[27.91] Desert Raider Raid Table
+(see Charts and Tables)
+[27.92] Raid on Rommel Table
+(see Charts and Tables)
+[27.93] Special Air Service Brigade Raid Table
+(see Charts and Tables)
+(28.0] PRISONERS          Pa
+GENERAL RULE:                      L      —
+At any time that a unit surrenders, it becomes a
+prisoner. Every infantry TOE Strength Point
+becomes one Prisoner Point. Prisoners must be
+fed, kept in detention, and eventually herded to
+aDeparture Point for shipment elsewhere. For the
+latter purposes, guard units may be formed.
+Prisoners may not be massacred; historically, both
+sides in the African Campaign showed a sense of
+chivalry and common decency unknown in any
+other theatre.
+CASES:
+[28.1] THE CARE AND FEEDING
+
+OF PRISONERS
+[28.11] Each Infantry TOE Strength Point that
+Surrenders — not tanks or guns —- becomes a
+Prisoner Point. Prisoner Points are represented by
+counters, which may be used like ‘‘change.’’ They
+are available as needed.
+[28.12] Immediately upon surrendering, all
+Prisoner Points may be moved up to three hexes in
+any direction by the capturing Player. They may
+not enter an Enemy-controlled or Enemy-
+occupied hex or enter or pass through impassable
+terrain during that ‘‘free’? movernent.
+[28.13] Prisoner Points have a Capability Point
+Allowance of eight, which may be used for move-
+ment purposes only. They move in the captor’s
+Convoy Movement Segment. They cannot, of
+course, engage in combat; their Capability Point
+Allowance is used for movement only. Prisoners
+may never exceed their Capability Point
+Allowance. If their guards are forced to retreat,
+they stand still.
+[28.14] The maximum number of prisoners allow-
+ed in any one hex is 40 Points. If there are more
+than five points ‘‘standing’’ (not moving) in a
+given hex, the Player may put a POW Detention
+Camp marker in the hex to indicate that prisoners
+are being held there. Prisoner Point markers
+always remain on the game-map until they reach
+their Point of Departure.
+{28.15] For every five Prisoner Points in a hex, the
+capturing Player must expend one Store Point per
+
+Operations Stage (not Game-Turn). These Stores
+
+are expended before any other stores may be
+
+allocated. They need not be present; they are sub-
+
+tracted from the nearest supply dump, etc.
+
+[28.16] Prisoners can be dealt with by captors in
+
+any fashion they wish, as long as they are fed and
+
+kept alive. The best course, however, is to get them
+
+off the game-map. To do this they are marched to
+
+Departure Points. The Axis Departure Point is the
+
+Sirte box on game-map A; for the Common-
+
+wealth, the Departure Point for their prisoners is
+
+either Alexandria or Cairo. As soon as Prisoner
+
+Points enter their Point of Departure they are       :
+
+removed from the game —- permanently. (They
+
+will not be used in factories to promote your war
+
+effort.)
+
+[28.17] Each detention camp requires the
+
+presence of one Guard Point (see Case 28.2).
+
+When moving, one Guard Point is requried for
+
+each 1 Prisoner Points. Any prisoners without a
+
+guard ‘‘escape’’ (see Case 28.23).
+
+{28.18] Prisoners may be transported by trucks, if
+
+you are feeling profligate with your transport.
+
+[28.2] GUARDS AND ESCAPES
+
+{28.21] Guards are needed to watch and escort
+
+prisoners.
+
+[28.22] Guards may be formed from any infantry-
+
+type unit. Simply subtract a TOE Strength Point
+
+from the combat unit and replace it with a guard
+
+counter, Each Guard Point is an infantry unit wor-
+
+th one TOE Strength Point, with assault ratings of
+
+0/1. Guards have a Capability Point Allowance of
+
+10, but they are usually moving at a rate of 8, the
+
+same as their prisoners. Guards are capable of        :
+
+combat, reaction, etc. Players should note that if          :
+
+guards react or retreat before combat, their           2
+
+prisoners do not. Unused Guard Points may be
+
+returned to their unit of origin.
+
+[28.23] If Guards abandon prisoners at any time,
+
+or there are prisoners in excess of the guard           ;
+
+requirements (see Case 28.17), those prisoners
+
+escape. (There are no organized prison breaks
+
+here; this is Africa, not Colditz).
+
+[28.24] If escaped prisoners are within eight
+
+Capability Points of a Friendly unit — not count-
+
+ing Enemy Zones of Control or units — they are
+
+placed with that Friendly unit. They are then          |
+
+removed from play and one month later aretreated
+
+as Replacement Points, to be brought back for
+
+Training, etc. They may not be used to assign or
+
+attach to units. If the escapees are farther than
+
+eight Capability Points, they may start to move
+
+towards Friendly units. All they require is water. If
+
+they have water, they survive. For every Opera-         |
+
+tions Stage without water, they lose 10% of their          :
+
+strength, rounded up. They stop moving when       |
+
+they reach a Friendly unit or Friendly major city,            ,
+
+or if they are recaptured (an Enemy unit enters
+
+their hex). Escapees move in the Truck Convoy        |
+
+Phase. (Players may not escort Prisoners into the           :
+
+deep desert and then remove their guards in order            :
+
+that the escapees will die of thirst before reaching
+
+safety.)
+
+[28.25] Escapees have no combat values at all.       |
+
+However, they may never be attacked in any way.             |
+
+Escaped prisoners are automatically recaptured if
+
+an Enemy unit is moved into‘a hex containing just
+
+them.
+
+[28.26] The above rules for escapees should be
+
+taken cum grano salis. They are meant as fun; this
+
+is not a game of escape and evasion. Use the rule           |
+
+judiciously and with common sense.                                     |
+
+[28.3] CAPTURED EQUIPMENT                 ,
+
+Note that captured equipment, unlike prisoners,
+
+may be used against their former Player’s units, as              :
+
+long as it has been repaired.
+|

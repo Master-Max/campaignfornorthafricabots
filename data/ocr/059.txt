@@ -1,0 +1,258 @@
+aA
+12
+The results are simply having the road or railroad
+hex destroyed. (Railroads are very easy to repair;
+whether they are worth the effort to destroy is the
+player’s problem.)
+[41.39] A. Mining Harbors (B-MH): Players use
+the Harbor Mining Table, with the Player rolling
+for each six bombers attempting to successfully lay
+the mines. Rolling one die, if the Player succeeds,
+place one mine counter in the port hex. The result
+of a mine is the same as blocking harbors: Note:
+The capacity column refers to the average
+bombload for all six planes (Not this total of six).
+B. Bombing Ports (B-P): The Purpose of this mis-
+sion is to reduce the efficiency level (55.1) of the
+port. Players .total, bombload and _ strafing
+delivered to the hex and consult the Air Bombard-
+ment Table. The number result is the loss in effi-
+ciency rating for that port. (See Case 41.8 for bom-
+bing Tripoli, etc.) Torpedoes may be used against
+ports.
+[41.4] NIGHT BOMBING MISSIONS
+[41.41] Certain bombers may fly night missions.
+Bombers capable of flying and bombing at night
+have a capability code of ‘‘N’’ or ‘‘O”’ in their
+capability column.
+[41.42] In night bombing, accuracy is sacrificed
+for the sake of safety. Only fighters with night
+fighting capacity may escort bombers on night
+missions.
+[41.43] The Player must designate that a given
+bombing mission is a night mission as such:
+B-P(N). See the Air Mission Summary (Case 39.5)
+for a list of which missions may be flown at night.
+[41.44] All regular missions are resolved before
+night missions, and the ‘‘defending’’ Player must
+be informed if a given mission is a night mission
+prior to ali resolving of missions, scramble, etc.
+[41.45] Bombers flying night missions have their
+bombload tonnage halved, rounded .down.
+Torpedoes may not be used at night.
+[41.46] Only Night Fighters may Scramble against
+a Night Bombing Mission (see Case 40.9). Fighters
+without NF capability may be given an offensive
+CAP versus night raid mission, but have no ZOC,
+and may only search for (and thus attack) Enemy
+planes with a mission in the same hex (see Case
+41.96). Night Fighters also go through the search
+procedure in 41.96
+[41.47] Fighters of CAP as well as Enemy night
+fighters scrambling against night bombers must go
+through a search procedure in order to find the
+bombers. The Player rolls one die for each
+Squadron; if he rolls a ‘1’ the fighters have found
+the bombers (and any NF escort). Subtract ‘2’
+from any search die roll involving squadrons of
+night fighters (at night). If the die roll is not good,
+search is unsuccessful and the fighters go home.
+Any air-to-air combat proceeds normally.
+[41.48] Flak/AA fire against night missions is ad-
+justed one column to the left. If already in the
+lowest column, the flak fire is considered ineffec-
+tive.
+[41.49] Night bombers do not get any benefits
+from formation flying (45.36).
+[41.5] AIR BOMBARDMENT TABLES
+(see Charts and Tables)
+[41.51] Air Bombardment & Secondary
+Barrage Table
+[41.52] Mining Harbors by Plane Table
+[41.6] STRATEGIC PHASE BOMBING
+MISSIONS: AXIS NAVAL
+CONVOYS
+[41.61] The Axis Player uses the convoy shipping
+lanes to place his arriving convoys of supplies and
+Lo
+
+personnel (see 55.1). Each of these convoy ship-
+ping lanes has distances in hexes from certain key
+cities listed in the lane. This is the airflight distance
+from that city (see 56.18).
+
+[41.62] Commonwealth bombers assigned to the
+Strategic Air Phase may fly bombing missions
+against Axis naval convoys. This includes Africa-
+based bombers as well as those based on Malta.
+The only requirement is that the distance flown is
+within that plane’s range. In tracing the range
+from Africa-based air facilities, the planes must
+fly to one of the cities listed in the lane and then fly
+to the lane from that point. The two distances are
+added to obtain the full distance.
+
+[41.63] Axis fighters based in North Africa may
+not fly CAP for Axis Naval Convoys. Axis
+fighters based in the Mediteranean may fly CAP
+for any Convoy Lane within range. Com-
+monwealth fighters may fly CAP or Flak Suppres-
+sion missions to any Convoy Lane within range.
+The distances to the Convoy Lanes are given in the
+Axis Naval Convoy Air Distance Chart (Case
+56.18). Note that planes flying from North Africa
+must be able to fly to one of the cities listed plus
+the additional distance from that city to the Con-
+voy Lane.
+
+(41.64] The Commonwealth Player may only at-
+tack Axis Convoys that he has located. Axis Con-
+voys may only be located as a result of a Strategic
+Convoy Reconnaissance Mission.
+
+[41.65] The procedure for resolving attacks
+against Axis Naval Convoys is as follows:
+
+A. The Players divide their planes between those
+assigned to Land Support and those assigned to
+Strategic Missions. The Axis Player subdivides his
+planes to those performing Air Raids on Malta
+and those flying convoy protection.
+
+B. The Commonwealth Player performs his naval
+recon missions. Note that the planes may not be at-
+tracted by air-to-air combat or anti-aircraft fire.
+C. The Axi Player assigns his c6nvoy protection
+aircraft CAP missions in specific Convoy Lanes.
+The Commonwealth Player assigns his planes to a
+CAP, flak suppression, or bombing mission in any
+convoy lane in which a convoy has been located
+(remember range restrictions). If no convoys have
+been located, the planes never take off and
+therefore do not have to undergo readying.
+
+D. Air-to-air combat is resolved in the individual
+convoy lanes.
+
+E. Flak Suppression of the convoy is performed.
+F. Anti-aircraft fire attacks from the convoy are
+resolved.
+
+G. Commonwealth bombing of the convoy is
+resolved. The Axis Naval Convoy Missions are
+now completed. All of the surviving planes will
+return in base during the Strategic Air Recovery
+Stage.
+
+[41.66] Convoy bombing is resolved on the Air
+Bombardment and Secondary Barrage Target
+Results Table. The Commonwealth Player totals
+his attacking bomb points, modifying for torpedos
+if necessary (see Case 41.7), and rolls two dice. The
+cross-indexed result is in tens of percent of the
+cargo in that convoy lost.
+
+[41.67] All losses are evenly divided percentage-
+wise among the various cargo types, rounding
+fractions up. All truck replacement points are con-
+sidered to be one cargo type. All Italian tanks are
+considered to be one cargo type. All German tanks
+are considered to be one cargo type. All Italian
+guns are considered to be one cargo type. All Ger-
+man guns are considered to be one cargo type.
+[41.68] Bombing of Axis Naval convoys never af-
+fects the arrival of listed reinforcements.
+
+[41.7] TORPEDOES
+
+[41.71] Certain planes have the capability of car-             .
+rying torpedoes, which are effective against ships
+and port facilities (See Case 38.47 for arming
+Bombers with Torpedoes.)
+
+[41.72] When Axis planes are carrying torpedoes
+against Enemy ships (this refers to Axis plane vs.
+Commonwealth Fleet) the Axis Player uses the
+torpedo line, not the normal bombload line.
+Thus, if he has a mixture of planes (some carrying
+bombs and some carrying torpedoes) he rolls
+twice for that mission: once for the bomb-carrying
+planes and once for the torpedo-carrying planes.
+[41.73] When Commonwealth planes fly against
+Axis convoys and at least 50% of the planes are
+carrying torpedoes, in determining the level (Case
+41.66), increase the bombing tonnage by 25%,
+rounding upward. Thus, if 160 tons of bombs were
+delivered to convoy route Nr. 3 via 30 planes, 17 of
+which were armed with torpedoes, the tonnage
+would be increased to 200 tons (effective).
+
+[41.74] Torpedoes may be used against port
+facilities, but as such count as normal bombs.
+[41.75] Only planes with ‘‘T’’ capability can carry
+torpedoes.
+
+[41.8] BOMBING TRIPOLI
+
+[41.81] Commonwealth bombers may bomb the
+Tripoli/Tunisia boxes in order to reduce the port
+capacity level and destroy any planes on the
+ground. These are the only two types of missions
+that may be flown against Tripoli, etc.
+
+[41.82] Distances from game-map hexes to
+Tripoli, etc., are printed on the Air Distance Chart
+Add that distance to any actually flown on the
+Game-Map to get the actual flight distance for the
+raid.
+
+[41.83] Bombing missions against Tripoli (the
+port) or Bizerta (Tunis) are conducted as any other
+similar mission, and the results are the same as any
+such mission. (See Case 41.39)
+
+[41.84] Bombing missions against grounded Axis
+planes in Tripoli/Tunisia air facilities are con-
+ducted as a Bombing Air Facilities Mission,
+although the results against the facility are ignored
+(see Case 41.36).
+
+[41.85] The AA/Flak capacity for Tripoli, et al, is
+constant, non-destructable, and printed in the
+respective boxes. CAP coverage depends on the
+Axis Player, but any CAP coverage is for all
+targets in that box.
+
+[41.86] Night missions may be flown against the
+port of Tripoli.
+
+[41.9] PINNED BY BOMBING
+
+The effect of a Pinned result inflicted on a unit by
+Air Bombardment is different from an artillery
+barrage pinned. (This rules Section supercedes the
+somewhat incorrect definition of Pinned given in
+Case 3.1; in essence this case is an early errata.)
+The Pinned by Bombing result depends on
+whether the ‘‘pinned’’ unit belongs to the ‘‘A”’
+Player or the ‘‘B’’ Player.
+
+[41.91] Pinned Unit: ‘“‘A’’ Player
+
+The following results occur from a Pin to a unit
+belonging to the A Player for that OpStage:
+
+1. The unit may voluntarily use only “% (rounded-
+down) of its CPA; and
+
+2. Such unit may not voluntarily enter an Enemy
+ZOC; and
+
+3. If such unit is in an enemy ZOC when Pinned
+such unit may not leave that ZOC; and
+
+4. Such unit may not voluntarily engage in com-
+bat; i.e., it may not barrage or use Offensive Close
+Assault or Anti-Armour.
+
+TT

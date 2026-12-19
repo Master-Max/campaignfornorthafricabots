@@ -1,0 +1,132 @@
+6 [19.5] MAXIMUM ATTACHMENT CHART
+
+Allied Unit Type                          Maximum Attachment(s)
+Armor Division (GT-1-67) _            2 units.
+.       _       :      1 Infantry; no Tank.
+Armor Division (GT 68+)            3 units.
+1 Infantry and/or 1 Tank.
+Infantry Division     a      :        2 units.                   :
+oo    ee        1 Infantry; no Tank.
+Tank Brigade (GT 1-67)               2 units.
+1 Infantry; no Tank.
+Tank Brigade (GT 68+) sd uit.
+crak
+other Brigade                           1 unit.
+any Battalion - oe    1 Company.
+Matruh Garrison (GT 1-12)           6 units
+no tank, 1 gun class
+Selby Forcee(GT 134) ss S units _           -
+ee        | no tank, no recce, 3 infantry
+German Unit Type                       Maximum Attachment(s)
+Armor Divison        1 Brigade and 1 unit or 4 units.
+         oe       oe       NoTank.
+Infantry Division                       1 Brigade or 3 units.
+No Tank.
+Infantry or Armor Regiment          {unit.
+Battle Group                               4 units.
+Artillery Brigade HO.        :           1 Artillery unit,
+any Battalion                          1 Company.
+Italian Unit Type                          Maximum Attachment(s)
+Armor Division/ Tank Group           2 units.
+Infantry Division                          2 units.
+__ 1 Infantry or 1 Tank.
+Brigade/Regiment      ate          -
+Battle Group                            3 units.
+any Battalion             oe           No units.
+
+Unit=Refers to a counter which is at full strength, a Battalion—or Company-
+Equivalent. Tank = Specifically Bn-Eq units composed of tank TOE Strength Points.
+Infantry = All Infantry-type units with the exception of Machinegune and Heavy
+Weapons units (whether or not they are motorized).
+
+Modifications:
+
+Any nation’s Division- and Brigade-equivalent units may attach two non-Shell
+company-Equivalent units at no cost to the maximum attachments. Note that three
+company-eq are equal to one Bn-eq unit and that the company-equivalents must com-
+ply with any restrictions as to the type of units which may be attached to that Division
+or Brigade.
+
+(39.5) ANRCRAFT MISSION SUMMARY
+
+STRATEGIC MISSIONS:
+Commonweath
+
+Reconnaissance of Axis Naval Convoys (Case 42.5)
+Bombing Axis Naval Convoys (Case 41.6)
+
+Defensive CAP over Axis Naval Convoys (Case 41.63)
+Flak Suppression of Axis Naval Convoys (Case 41.63)
+CAP over Malta
+
+Axis
+
+Bombing Maltese air facilities (Case 44.2)
+
+CAP over Malta
+
+Flak suppression of Maltese air facilities (Case 44.2)
+Offensive CAP over Axis Naval Convoys (Case 41.63)
+
+LAND SUPPORT MISSIONS:
+
+Fighter
+Scramble* (Case 40.3)
+Combat Air Patrol* (CAP), Offensive/Defensive (Case 40.2)
+Strafing (Cases 40.5 and 40.6)         ;
+ist Line (attached) Trucks
+Flak Suppresiion
+Grounded Aircraft
+Infantry-type units
+Portst
+Tankst
+Trucks in Convoy (2nd-3rd Line)
+Water Pipeline
+Bombing (Section 41.0)
+Air facilities
+Fortifications/Major Cities*
+Flak Destruction
+Mining Harbors
+Personnel
+Ports*
+Railroad/Road*
+Commonwealth Ships
+Supply Dumps
+Non-Combat
+Airdrop (Case 42.4)
+Reconnaissance of land units (Case 42.2)
+Transfer (Case 42.1)
+Transport (Case 42.3)
+
+*May be performed at Night. fPerformed on the Air Bombardment
+CRT. tOnly Commonwealth Player owned (i.e., non-captured) Hur-
+ricane IID’s, Note that certain planes may be assigned two Land Sup-
+port Missions in the same OpStage (See Combined Missions, Case 39.2
+and the Aircraft Characteristics Charts 4.6)
+
+Season Game-Turm
+
+Spring       1...12  49...60  97...108
+
+Summer 13.24 61...72 _109...110
+Fall  25...36  73...84  -
+
+Winter 37.,.48 85...96 =
+
+11.
+lL,
+11.
+11.
+
+“Proceed to Table 29.62, Foul Weather Location Table
+
+[29.61] WEATHER TABLE _
+
+_ Weather   ‘    _
+| Sand _ Rain
+_ Normal Hot | storm® — storm*
+
+42 43...55 56...64 65...66
+23.2455 56.66 8
+35 36...54 55...61 62...66
+52 aa ee

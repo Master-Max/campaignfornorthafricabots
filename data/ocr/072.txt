@@ -1,0 +1,66 @@
+ae
+
+“ie ee
+
+Nofilia (A2703) _
+Benghazi (A4827)
+
+Soluch (44130) __
+
+‘Ben Gania (B3715)                                                                         Mechili
+Mechili (B4921)                                                           -
+‘Derna (B5925)                                                                         10
+C2803        .                                                                    26
+Tobruk (C4807)                                                                  20
+
+Ft Maddalena (C3019)
+
+[37.42] LAND DISTANCE CHART
+
+El Agheila (A1816)
+Agedabia (A2629)
+
+Barce (B5504)
+
+46
+4i
+
+Giarabub (C1014) _
+
+Bardia (C4321)                                                                   36
+
+‘Bir-el-Qatrani (D2903)                           58            31
+‘Mersa Matruh (D3714)                                                                   65                             4
+Gerawla (D3516)                                    68               A
+Alexandria (E3613)*                                                                                       98                                     78
+‘Wadi Natrun (E2418)
+
+Cairo (E1829)*
+
+Giarabub
+
+Bardia
+
+Alexandria
+
+*One major city hex. Number represents the shortest distance in hexes from one ona map section is always 33 hexes froma hex onan adjacent map section bearing
+location (exclusive) to the other (inclusive). Note that this includes cutting across the same hex number (e.g., D4102 is 33 hexes from C4102 and E4102). See Deter-
+the Mediterranean (assuming an all-sea hex grid) where necessary. A specific hex mining Shortest Distance above.
+
+a bw Nb
+
+[56.18] AXIS NAVAL CONVOY AIR DISTANCE CHART
+
+Rally Points
+Nr. Shipping Lane       Sicily    Italy    Crete   Malta  Benghazi Derna   Tobruk
+WeiSchicBiena 0 © + |} - - #8 #j§@6 68 ii
+West Sicily to Tripoli        45           82          134           35          100          135           160
+Oe ,rs—“—~sS”C~is—CSsS«si‘yNCNC(‘“CRRRRRYVNNYR(CSNCNRNRNN Xz
+Greece to Benghazi   83   117  38  _ 80   27    22    42
+ee rr— ST—“—‘“RENC—“‘<‘“ RR.UDUCUC. CL a CL
+6 Italy to Tobruk       57     101     62     70     39     38     60
+
+Nr.=The Axis Convoy Lane’s description number. Sicily, Italy, Crete= Airplanes flying from any of those boxes.
+Malta = Airplanes flying from any hex on Malta. Values represent distance in hexes from that location to the Shipping Lane.
+Note that in order for a plane to fly a Mission to a Shipping Lane from North Africa it must possess a Range at least equal to
+the number of hexes from its Air Facility to a Rally Point and from that Rally Point to the Shipping Lane.

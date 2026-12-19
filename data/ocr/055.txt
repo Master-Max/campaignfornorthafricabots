@@ -1,0 +1,220 @@
+8
+(readied plus reserve). Therefore, an Italian SGSU
+can handle refueling chores for a total of 12
+planes, regardless of squadron assignment, in a
+given Operations Stage or 12 planes in a given
+Strategic Maintenance Phase.
+[38.24] To refuel a plane the necessary fuel must
+be in the hex containing the air facility (which
+usually acts as a supply dump for its planes). The
+fuel is subtracted from the total supply in the air
+facility, and the plane is marked as refueled on the
+Squadron Composition Sheet. This is done. for
+each plane that a Player wishes to refuel. Refuel-
+ing takes place in the Tactical Maintenance Seg-
+ment or the Strategic Maintenance Phase, depen-
+ding on the class of mission assigned.
+[38.25] Planes do not have to be refueled (if the
+Player does not wish to use them), nor do refueled
+planes have to fly. Planes in reserve for a squadron
+may be refueled. Planes may sit refueled without
+flying for the entire game; fuel never gets stale.
+[38.26] Players will note that certain aircraft have
+the capability of adding to their range by carrying
+extra fuel (or, to be exact, extra fuel tanks). This
+decreases their maneuverability but adds greatly to
+their range. Such tangs may be jettisoned if the
+planes become involved in air-to-air combat, in
+order to increase their maneuverability. In such
+case the Maneuver Rating reverts to its highest
+(normal) value, but the range of the plane also
+reverts to its lower range. This could cause pro-
+blems in terms of getting back to base.
+[38.3] REFITTING AIRCRAFT
+Refitting aircraft is repairing and maintaining
+them so that they can fly another mission. In order
+to fly any mission other than a transfer, a plane
+must be refitted.
+[38.31] At the start of a Scenario, all planes are
+considered refitted, unless otherwise indicated. As
+soon as a plane flies any mission other than
+transfer, it must be refitted again. A plane that is
+not refitted may fly no mission other than
+transfer, even if it is refueled.
+[38.32] Refitting takes place in the Tactical
+Maintenance Segment, for planes assigned tactical
+missions, and in the Strategic Mainteriance Phase,
+‘for planes assigned strategic missions.
+[38.33] Planes are refitted at air facilities by their
+SGSUs. It is the capacity of the SGSU that counts;
+the air facility only limits the number of SGSUs
+allowed. Each SGSU can refit up to the maximum
+planes the SGSU can contain (Ready plus
+Reserve). An SGSU can Refit planes from other
+squadrons; however, when doing so, the Player
+must add one to his refit dieroll if the plane being
+refitted is not assigned to the SGSU doing the
+work.                                  Fr       =—
+SGSU |
+| 274RAF |
+25     |
+[38.34] Refitting is not a guaranteed process, like
+refueling. Players must roll for each squadron
+undergoing refit. If planes not belonging to that
+squadron undergo,a refit attempt, they are rolled
+for separately from the rest of the squadron. The
+Player simply determines the number of aircraft in
+the squadron undergoing refit and throws one die,
+making any adjustments (see Case 38.35) and con-
+sulting the Aircraft Refit Table (38.38). The
+table gives him the percentage of planes successful-
+ly refitted. (Round all fractions up.)
+[38.35] When rolling for refit, the Player adds one
+to his die roll if the planes do not belong to the
+squadron attempting the refit. If the planes at-
+
+tempting refit are Italian, the Player (be he Axis or
+Commonwealth) adds two to the dieroll. If the
+planes are German, add one to the dieroll. The af-
+fects may be cumulative.
+[38.36] For every squadron undergoing an at-
+tempted refit — whether successful or not — the
+Player must have present and actually expend one
+Stores Point. A Player is not required to try to refit
+any plane; the choice to refit or not is up to him.
+[38.37] Twenty percent (rounded up) of all re-
+fitted planes in a hex on the ground in which there
+is a sandstorm must be refitted again before they
+can be flown. Players should distribute this effect
+as equally as possible.
+[38.38] Aircraft Refit Table
+(see Charts and Tables)
+[38.39] Players wishing to use a more painstaking
+if (slightly) more accurate, method of refitting
+planes may roll for each plane individually. The
+Player, in this case, rolls two dice. The Com-
+monwealth Player refits a plane on a roll of 2
+through 8; the Axis Player refits German planes on
+a roll of 2-7, the Italian planes on 2-6. The effects
+of Case” 38.35 are increased to adding two to the
+diceroll to account for the ‘‘wrong’’ squadron.
+(This was, with some minor variations, the method
+used by the Playtesters. I can’t truthfully say they
+lovedit...).
+[38.4] ARMING AIRCRAFT
+[38.41] Aircraft are armed to provide them with
+ammunition for combat and bombing. Arming is
+not necessary for flight; it is necessary to fly a
+bombing mission — and for safety.
+[38.42] Planes are rearmed by SGSU’s with the
+same limits and restrictions as applied to refueling.
+Ammunition comes from the air facility (supply
+dump).
+[38.43] Each squadron requires one Ammunition
+Point to allow its planes to use their TacAir
+Rating. If that point is not supplied, each plane
+has a TacAir Rating of zero and may not fire at
+any Enemy planes (see Case 46.21).
+[38.44] For bomb tonnage, one Ammunition
+Point is required for all bombs loaded onto a
+plane. Thus a bomber with a tonnage capacity of
+15 would need and expend only one Ammunition
+Point to carry its maximum bomb load (see Case
+41.22).
+[38.45] A plane’s bombload, whether used or not,
+is expended during a mission including Emergency
+Flight. (It was dangerous to land with bombs, so if
+unused after an abort they were often dropped in
+the sea or into the desert).
+[38.46] The armament status of a plane may be
+noted on the Squadron Composition Sheet.
+[38.47] The cost in Ammo Points to load a
+bomber with mines (see Case 41.39) or torpedoes
+(see Case 41.7) is one Point.
+[39.0] MISSIONS
+GENERAL RULE:
+No plane may fly without being given.a specific
+mission. A mission is a one or two word descrip-
+tion of the undertaking, the reason the plane is fly-
+ing and what it is supposed to do. Generally, no
+plane may perform more than one mission at any
+one time. Theré are a large variety of missions, and
+they are all dependent on the class of plane and the
+target. The various missions and their descriptions
+are covered in a series of Cases following 39.1,
+which is general in nature. Missions may be
+aborted, or discontinued before completion.
+
+Note: Often players may not know precisely what             /
+is in a hex, but will have to assign missions
+“blindly,’? and only find out what target are pre-           :
+sent when the planes arrive.
+PROCEDURE:                                              :
+Most missions involve different planes going after
+different types of targets. However, virtually all
+missions (except transfer) follow the same pattern.
+The sequence below should be followed for all
+missions, with exceptions taken as specifically           |
+noted in a mission description.                                                  |
+a. All Planes are placed in their mission target
+hex.
+b. Resolve all interception and scramble.
+c. Any air-to-air combat between fighters is
+resolved.
+d. Fighters on CAP that sutvive air-to-air may,        |
+under certain circumstances, attack Enemy non-         |
+fighter planes.                                                                                 |
+e. Any planes remaining in hex after air-to-air       |
+undergo flak fire if there are Enemy AA/Flak       |
+units in that hex.                                                                                  |
+f. Each mission is run in any order the Player        |
+wishes, the opposing Player noting and taking any
+damage inflicted.
+g. Allsurviving planes return to base.
+CASES:
+[39.1] MISSIONS IN GENERAL
+[39.11] Unless a plane is attempting emergency
+flight (see Case 37.3), no plane may fly unless it
+has been assigned a specific mission. Nor may any
+plane be flown if an Enemy land combat unit is ad-
+jacent (see 37.3).
+[39.12] Each Player may use any shorthand he
+wishes to note which mission is which. Each
+Squadron Composition Sheet has a section for
+listing the mission that a specific plane is under-
+taking in a given Operations Stage or Strategic Air
+Phase. The Player simply writes the mission next
+to the plane, and that plane will attempt that mis-
+sion.
+[39.13] There are two major areas of missions:
+strategic air missions and Tactical Land Support.
+The former refers to any Commonwealth Missions
+flown against Axis Naval Convoys as well as any
+Axis Missions flown against Malta. Both of these
+Missions are flown only in the Strategic Air Phase
+of the Sequence of Play; moreover, they are flown
+only once per Game-Turn.
+[39.14] Tactical land support missions are mis-
+sions flown during an Operations Stage of the
+Game-Turn, affecting the movements and usage
+of land (or naval) units. Tactical land support mis-
+sions are numerous in type and they are flown a
+possible three times a Game-Turn (or once an
+Operations Stage).
+[39.15] There is no limit to the number of planes
+that may be assigned to a given mission to a given
+hex. There is a restriction to the type and class of
+plane that can undertake a given mission, as no
+plane may perform a mission for which it does not
+have the Capability. Plane Capabilities are listed
+on the Aircraft Characteristics Chart (34.6).
+[39.16] Planes from different squadrons may be
+assigned to the same mission (or even target), and
+planes from the same squadron may be assigned to
+different missions. However planes from the same
+squadron may not be divided between strategic
+and land support missions.
+[39.17] There is no limit to the number of the type
+of missions that may occur in (or rather over) a
+given hex (limited, of course, by what is in that hex
+ee

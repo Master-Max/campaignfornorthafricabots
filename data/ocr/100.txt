@@ -1,0 +1,57 @@
+[17.4] MORALE MODIFIER TABLE                                              | [17.6] TRAINING CHART
+Disorganization                     Morale Modifier                                   bo
+|   ‘Type of          _ Number of
+Level        +4       +3       +2       +1      NO       -i       —2       -3       ~4     SURR    |     Replacement Point       OpStages _
++84 11..26 31.46 51...65   66    = rrr     =     = = |} Infantry (except Commando)   3
++7   11...16 21...36 41...56 61...66   -    -    -    -    -    -  Tank or Recce      a s |
+36 1112 18.25 2686 4 ee      ~      =      -      = |h Gun     .         i      1]
+45       11 12...21 22...33 34.65 66      -      -      -      -      ~     | Commando       |
+$40 8 La 15.31 32.56 ole   = Commonwealth Unit    64
++3       -    11...13 14...21 22...44 45...66    -      -      -      -      -        oe          -
++2       =       =     11...12 13...36 41..66 —     _    =     oe  ce | at   #= Number of Operations Stages needs   |
++1     —       -     —     11...26 31...66    _    —       _       _       _        ed to train that type of Replacement |
+:      :                       :                          _ Point or raise any type of an untrained
+iu   oe   oe   8    : il   12,..65   66   oe     oF    2   Commonwealth unit's Basic Morale
+—1       -      -      -      _    11...54 55...65    66      -      -      ~     | gue point. [he Commando Replace-
+:       ,             :             ee              2   «|| ment Point. must be trained by its
+72     ee     ao    ae       2    11.46  51...56  61...66    2    ee      2     | assigned unit, Note that the time re __
+-3           -          -          -          -       11...42 43...46 51...66      -          -          -        | quired for training guns is more of an
+eee     [      S      2    ee   os  |   uncrating cost than training necessity.
+—5       -—      -      - -14...23 24.32 33.46 51.66 -      - |t          oo
+36 _ .    oo.   ll  13...25° 26...36 41...63  64.66 =
+-7       -      -      -      -      11 12...16 21...33 34.51 52...63 64...66
+-§ 2     ee
+-9       -      -      -      -      -      ii    12...26 31...41 42...55 56...66
+= 10.      S     -      a    =    11.21 22..34 35...53 54...66    [52.8] POISONING AND
+-11           -          -          -          -      a         -      AL..14   15...33   34...46   51...66                 SWEETENING WELLS
+hr    -.    ee          TABLE
+otk   7      vs ressteuseeson nse    .    7 —    '   i    nae  —  vines    Attempt: Poison Well
+a  2 =. tcc      SS =—=——r—_—hLh©—SseEBW 1 1D 06  31 66    ‘Diel:Wellpoisoned,
+.    ee   7     .     -   —     _ccustaneneaesiemsnense       -   Die 2...6: No effect.
+“46        we      Le    -       Slr Cc rr Ce:
+;        ;              ;   _     7              ——     Attempt: Sweeten (Unpoison) Well
+-17-     -      -      -      -      -      -      -      -      -    11...66
+NGO=No change to the unit’s Basic Morale. SURR=AIl of the units Surrender. (exception: See case   ie oe Well oe wale points.
+17.26). Number = Add (or subtract) that number to the unit’s Basic Morale for that combat. Note limitations on max-  may be drawn as norma          :
+imum and minimum adjusted Basic Morale.                                                                                  Die 4...6: No effect (well still poisoned).
+
+7 a  STRAFING TABLE.
+
+-      :    “Tacir Points _    o.  —
+1. 7 a ae ea ALS 26.,.30 31... 35 36. 40 41.45 40+ Result
+163 11.86 153146 142134256   -   0
+64.66 61...66 54...65 — 43, 63 35.62 26 61 2156 11 SS ae
+- =i H_—C«*S=. 66 64...66  63...66 62...66 61...66 56...65 51.64 2 |
+-  . = &€ se 2
+
+Shift one colar to the right if strafing Trucks i in Convoy.  Shift one column to the fe if Strafing a Supply Dump.
+| Infantry: Shift.one column leftif in a Fortification Level zero or one hex,  two columns left if in a Fortification Level
+"two hex. Armor: Shift one column left tf ina Fortification Level two Tex,   :
+
+:     RESULTS:  Tracks=  That number of Truck Points and their cargo eliminated.  lafanty =  That fuuiber of TOE :    _.
+oe  Strength Points, and their transporting Truck Points, if any, thalare eliminated.  Supply Dump= Multiply by 10% to
+determine the percentage of all types of Supplies in that Dump that are eliminated.  Pipeline = A result of 2’ or 3’
+_ destroys the pipeline. Grounded Airplanes =   The number of dice to be rolled. The sum of the numbers of the dice roll
+_is the number of planes destroyed. Armor = The number of dice to be rolled. The sum of the numbers of the dice roll
+SS othe minimum number of Armor Protection Points eliminated. Notes: Strafing of Ports is conde  ap deter.
+mining results only, fo be ve of any Bombardment Mission gitackine that Port

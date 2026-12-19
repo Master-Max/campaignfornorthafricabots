@@ -1,0 +1,233 @@
+20
+tempt to repair brokendown or destroyed vehicles
+which were not towed in this Phase.
+M. Patrol Phase: If there has been no combat in
+the current Operations Stage, the Phasing Player
+may use patrols for reconnaissance purpose.
+VI. Second Operations Stage:
+Both Players repeat all facets of the First Opera-
+tions Stage.
+VII. Third Operations Stage: Both players repeat
+all facets of the First Operations Stage.
+VIII. Strategic Air Recovery Stage (Air Game
+Only)
+A. Return to Base Phase: All surviving planes
+from missions flown in Stage II are returned to
+their base of origin if possible.
+B. Aircraft Mainterance Phase: Both Players at-
+tempt to ready planes that have flown missions
+during the Strategic Air Stage.
+IX. End of Game-Turn
+You have now completed one full game-turn,
+replete with airplanes fuel sandstorms and the lot!
+Congratulations. You may put in for a transfer,
+but before doing so, keep in mind that the Russian
+Front is the only other active theatre.
+[49.0] FUEL
+GENERAL RULE:
+Almost every vehicle in the game consumes fuel
+when moving. Players wiil consider a vehicle to
+consume fuel unless it specifically states
+somewhere in the rules that it does not. Fuel is con-
+sumed at a consumption rate dependent on the
+vehicle and on the distance travelled. Fuel may
+also be consumed in certain types of construction.
+Players should consult the Section on Construc-
+tion for the rates.
+
+Players must keep track of the amount of fuel
+they have available. This may be done on the Sup-
+ply Dump Sheets as well as the unit TOE Sheets.
+Fuel being transported by truck convoys will be
+noted on the Truck Convoy Sheet. As fuel is con-
+sumed (by usage or evaporation and spillage) or
+increased (by arriving convoys) the Player should
+record the changes in levels immediately.
+
+[49.1] FUEL CONSUMPTION RATES
+[49.11] All Fuel is considered in terms of Fuel
+Points. The Fuel Point is the basic unit of con-
+sumption. A Fuel Point is roughly equivalent to
+250 pounds or 35 gallons of gasoline and auxiliary
+petroleum products: (This rate does not apply to
+the Air Game, where fuel usage has been
+abstracted because of the decrease in the true
+number of sorties flown.)
+[49.12] Every vehicle in the game consumes fuel
+when it moves, except where specifically noted.
+(e.g. desert raiders and patrols among others, have
+slightly different rules.) Fuel users include HQ’s
+with non-parenthesized TOE Strength Points and
+all gun class units. They do not include motor-
+cycles or the towing of tanks and trucks back to
+repair facilities.
+[49.13] Every TOE Strength Point of vehicles has
+a fuel consumption rate and a fuel capability
+rating. The fuel consumption factor is the number
+of Fuel Points consumed for every five Capability
+Points (or fraction thereof) expended by the TOE
+Strength Point for movement (or any type). Note:
+Fuel is not consumed when CP’s are expended for
+combat or any other action that does not involve
+actual movement from one hex to another. Exam-
+ple: One TOE Strength Point of tanks with a fuel
+consumption rate of ‘‘4’’ that moved in such a way
+that expends 12 Capability Points would consume
+12 Fuel Points—‘‘4’’, the fuel consumption rate
+multiplied by ‘’3’’, the number of groups of 5 CP’s
+expended.
+[49.14] The fuel capacity rating is the number of
+be eee
+
+Fuel Points a TOE Strength Point may have, so to
+speak, in its gas tanks. All vehicles’ fuel capacity
+ratings are determined according to the following
+formula:
+Fuel capacity rating = CPA x 1/5 x
+
+fuel consumption rate
+Players will note that a TOE Strength Point always
+has a fuel capacity rating exactly sufficient to
+allow allits CPA to be expended on movement.
+[49.15] For fuel to be consumed, it must be pre-
+sent in the same hex with the consuming unit/TOE
+Strength Point. Generally, movement of a unit will
+be ‘‘counted against’? its fuel capacity
+rating—i.e., the fuel in the unit’s gas tanks, which
+by definition is in the same hex at all times—and
+players will have to record how far each land unit
+has been moved since the last time its fuel supply
+was replenished. See also Case 49.16.
+[49.16] In essence, a unit consumes fuel in the hex
+in which it begins Movement for any Movement
+Segment in the OpStage. It may draw fuel from
+any source in that hex, except for second-third line
+trucks. (Such fuel from convoying trucks must be
+off-loaded first). There is no cost in CP’s to ‘‘gas
+up’’. The Player simply notes how far he is going
+to go in that Movement Segment and then sub-
+tracts the necessary fuel points from whatever
+source is available in the hex. He then moves the
+unit. If such unit were to move again in that
+OpStage, it would have to draw fuel from the new
+hex or from its own Fuel Capacity (49.14).
+[49.17] In an emergency, Players may ‘‘siphon
+gas.’’ That is, if two units are in a hex, one has fuel
+and the other doesn’t, and there is no other fuel
+supply available, the Player may transfer
+some—or all—of the fuel from one unit to the
+other, up to the maximum Fuel Capacity of the
+receiving unit. Such transfer costs 3 CP’s to both
+units. Siphoning may occur in any Movement seg-
+ment. The definition of ‘‘emergency’’ is left to the
+Players. (Note that fuel may be siphoned from
+abandoned or Brokendown enemy vehicles; it may
+not be siphoned from a destroyed vehicle. The
+enemy player should supply the siphoning player
+with the number of fuel points so available—when
+requested.)
+[49.18] Trucks carrying fuel will also consume
+fuel themselves while they are moving. They may
+consider the fuel they are transporting as a source
+of fuel. It is possible for a truck to consume half of
+its cargo getting from a port to a forward area.
+[49.19] Fuel is non-denominational. It can be us-
+ed by either player, making a supply dump a
+worthwhile objective.
+[49.2] TRANSPORTATION OF FUEL
+Fuel may be transported from one place to another
+by trucks, trains and, in some cases, planes. Fuel
+may never be ‘‘transported’’ by tanks or other
+such vehicles. Walking infantry may never
+transport fuel. (How would you like to cross the
+desert carrying a 20 pound jerry-can filled with
+gasoline?) See the Truck Characteristics Chart for
+the amount of Fuel Points that can be carried ona
+truck and Aircraft Characteristics Chart for the
+transport tonnage capacity of planes.
+[49.3] EVAPORATION AND SPILLAGE
+Fuel is subject to loss through evaporation and
+spillage, regardless of where it is kept. During the
+Stores Expenditure Stage of each game-turn,-each
+Player reduces a// fuel levels on the game-map (not
+in convoys at sea) by six percent (6%), rounded
+down. In addition, if the weather for an opera-
+tions stage is ‘“‘hot weather’’, an additional reduc-
+tion of five per-cent (5%) is taken as soon as the
+hot weather is determined. There is one exception
+
+to these rates: from Sept., 1940 until the last
+Game-Turn (inclusive) in August, 1941, the Com-
+monwealth spillage and evaporation rate is mime
+percent (9%) per Game-turn. This is due to the
+poorly constructed containers used by the British;
+it wasn’t until the British copied that German
+‘erry can’’ that their rate was reduced (This rule
+also applies to certain sources of water, see 52.44.)
+[50.0] AMMUNITION
+GENERAL RULE:
+Land units that use their TOE Strength Points in
+combat expend ammunition, as do planes that
+carry bombs and/or engage in air-to-air combat.
+Ammunition is consumed in terms of Ammunition
+Points at rates of consumption dependent on the
+weapon-type firing. A unit without ammunition is
+useless in terms of combat. Players must keep
+track of the ammo supply of each TOE Strength
+Point. Each TOE Strerigth Point may carry (i.e.,
+transport by itself without trucks) only enough
+ammo to fire once. However, units may always use
+ammo present in the hex (either in attached trucks
+orinasupply dump).
+CASES:
+[50.1] CONSUMPTION OF
+AMMUNTION
+{50.11] All ammunition is considered in terms of
+Ammunition Points. Each Ammunition Point is
+(very) roughly the equivalent of four tons. Am-
+munition consumption rates are given in 50.2
+[50.12] Whenever a land unit uses its barrage
+strength, its anti-armour strength, its AA points,
+or any of its assault strengths it consumes am-
+munition. A unit without ammunition of any type
+is useless in combat; it may not even defend
+against assault if it finds itself in an Enemy Zone,
+of Control and/or it is fired upon by an Enemy
+unit, it surrenders and is captured. (Units without
+ammunition have NO ZOC.) A unit without am-
+munition may not enter an Enemy ZOC unless
+stacked with (or entering a hex occupied by) a
+Friendly unit with ammunition or a supply dump.
+[$0.13] Each combat function has an ammunition
+consumption rate, listed in 50.2. Units, such as
+tanks, that have several types of strengths (anti-
+armour as well as assault) use the ammunition con-
+sumption rate of on the combat function chosen.
+[50.14] The ammunition consumption rate is the
+number of Ammunition Points expended for each’
+TOE Strength Point being used in combat. Am-
+munition is expended by guns barraging (or firing
+flak), anti-armour fire, or offensive and defensive
+assault: Thus, four TOE Strength Points of Ger-
+man 150mm guns would expend 16 Ammunition
+Points (4 TOE times the artillery consumption rate
+of 4 = 16), regardless of how many Actual Bar-
+rage Points are being applied. Thus, a Player may
+choose to conserve ammunition by only firing,
+say, 3 out of 6 available TOE Strength Points.
+[50.15] Ammunition is consumed only if present
+in the hex. However, ammunition on truck con-
+voys (2nd or 3rd line trucks) may not be used until
+it is off-loaded. Ammunition is expended the ins-
+tant it is used, and the ammunition level for that
+hex/unit/dump must be reduced accordingly.
+[50.16] Ammunition is specialized for both
+players. Only one-third of all captured Ammo
+Points (rounded up) may be used by the opposing
+Player. The rest are lost. If a supply dump is re-
+captured, only one-third of all remaining Ammo
+Points may be used by the re-capturing Player.
+[50.17] Ammunition may be transported by
+trucks or aircraft; it may be airdropped. It is
+available for use when in first line trucks or supply
+dumps. Ammunition with truck convoys may not

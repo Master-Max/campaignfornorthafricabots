@@ -1,0 +1,61 @@
+ID                Anti-              Anti-     Vulmer- Armor   Assault Maximum
+Unit Type                Code        CPA        Air          Barrage Armor                    Prictn      Off/Def TOE
+(ANiitank SK  oe  - i a —
+Company. |                   -__ may assign up to four anti-tank TOR Strength Points _        a
+‘dd 1S   -     -     -     -     _
+may assign up to two anti-tank TOE Strength Points              2
+Light Antiair               . rrr—“‘“CéOCOCOCSCSs*SC*swsS*C*sws*s*s*sSS
+= =     oo
+ff 15       -        -        -        -        -        -        -
+may assign up to four Light AA TOE Strength Point s           4
+_ BattalonEg = = =. === May assign up to two Heavy AA TOE Strength Points 2
+Reconnaissance hh      45       -        -         1         -        2        3/3       8
+Battalion-Eq
+oe a ae erm ag                   oS          C          a          co        :  o       3/3       8
+-        -        -        -        2        2/3       8
+:                  2...
+-                  -                  3/3      6
+
+Key: CPA =Capability Point Alowance. AA = Anti-air rating.
+Barrage= Barrage Rating. Anti-armor=Anti-armor rating.
+Vulnerability = Vulnerability Rating. Armor Protection=-
+Armor Protection Rating. Close Assault Off/Def = The respec-
+tive Offensive and Defensive Close Assault Ratings. Maximum
+TOE = The maximum number of TOE Strength Points that the
+unit may contain. Note that this may be exceeded only due to the
+unit’s arrival/deployment TOE Strength. -=Not applicable
+(e.g., an infantry unit has no Vulnerability and may therefore
+not be harmed by anti-armor fire). ( )= May not use that rating
+if there are any units in that hex that possess Ammo and non-
+parenthesized numbers for that rating. Note that Replacement
+Points do not prevent the unit from using this Rating. *= The
+unit retains this Capability Point Allowance regardless of the
+CPA of the TOE Strength Points assigned. **=If the unit is
+comprised entirely of US tank TOE Strength Points, its max-
+imum TOE Strength is nine points. See Commonwealth Tank
+and Gun Characteristics Chart (Case 4.47) for a list of US tank
+
+Close
+
+|
+f
+oe ie ws oa
+
+TOE Strength Points. + = The unit was historically supplied
+with enough trucks to entirely motorize its components. Note
+that only commonwealth battalion and company-equivalent
+units may be motorized. If motorized, only the unit’s Capability
+Point Allowance changes during the period of its motorization.
+
+Notes: 1) Beginning with the 1/39 Game-Turm, certain Recon-
+naissance units may be upgraded (see CAse 20.5). 2) Beginning
+with the 1/75 Game-Turn, infantry battalions with ID Codes of
+‘k’ thru ‘t’? inclusive may be augmented by anti-tank TOE
+Strength Points (see Case 19.9). 3) Beginning with the 1/87
+Game-Turn, infantry battalions with ID Codes of ‘n’, ‘p’, ‘r’
+and ‘s’ may be upgraded (see Case 20.77).:4) The two units with
+ID Codes ‘h’ and ‘j’ are non-motorized (although they may be
+motorized by assigning Truck Points and the SAS may be
+motorized by a Commonwealth LDG, Case 27.88), regardless
+of all references in the game-rules to leg infantry giving only
+CPA’s of 8 & 10.

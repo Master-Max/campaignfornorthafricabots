@@ -1,0 +1,251 @@
+"""Build searchable rule texts and a case concordance from the page OCR cache."""
+from pathlib import Path
+import json
+import re
+
+ROOT = Path('data/rules')
+OUTLINE = dict(line.split(' ', 1) for line in (ROOT / 'outline.txt').read_text().splitlines())
+# Misread leading digits and closing brackets. Only change case markers, never
+# embedded references. A pair with a prefix disambiguates two similar markers.
+FIXES = {
+    5: {'3.28': '3.21'}, 13: {'17.0': '7.0'}, 16: {'9.14': '9.11'},
+    17: {'16.14': '10.14'},
+    18: {'18.26': '10.26', '20.29': '10.29', '20.33': '10.33', '16.34': '10.34'},
+    19: {'14.12': '11.12', '14.31': '11.31'}, 22: {'45.13': '15.13'},
+    23: {'415.34': '15.34'}, 24: {'18.75': '15.75'}, 28: {'47.51': '17.51'},
+    29: {'419.14': '19.14', '49.24': '19.24'}, 32: {'26.64': '20.64'},
+    34: {'24.43': '21.43'}, 41: {'28.46': '29.46'},
+    42: {'36.34': '30.34', '36.56': '30.56', '36.57': '30.57'},
+    75: {'53.24': '55.24', '35.3': '55.3', '86.12': '56.12',
+         '86.14': '56.14', '36.24': '56.24', '86.27': '56.27', '86.32': '56.32'},
+    76: {'89.11': '59.11'}, 78: {'69.36': '60.36'}, 87: {'63.31': '63.81'},
+}
+# The four printed 42.x markers on p. 65 conflict with the contents on p. 49.
+PRINTED = {'47.7': '42.7', '47.8': '42.8', '47.81': '42.81', '47.82': '42.82'}
+CASE = re.compile(r'^[({\[]*([0-9§$]{1,3}[.:,][0-9]{1,2})[]})|]\.?\s*(.*)$')
+
+
+def clean(line):
+    line = re.sub(r"^\s*(?:\S{1,2} +){0,1}(?= {5,})", '', line).strip()
+    line = re.sub(r'\s{4,}[|;/!:.,]+$', '', line)
+    line = re.sub(r'^[-(](?=\[|\{)', '', line)
+    return line.replace('[20.761 ', '[20.76] ').replace('‘‘', '“').replace('’’', '”')
+
+
+def marker(page, line):
+    match = CASE.match(line)
+    if not match or (')' in line.split()[0]
+                     and not (line.startswith('(') and ').' not in line and match[2][:1].isupper())):
+        return None
+    number = match[1].translate(str.maketrans('§$,:', '55..'))
+    value = FIXES.get(page, {}).get(number, number)
+    for prefix, corrected in {
+            34: {'[21.35] Captured': '21.55'},
+            38: {'[25.14] Each level': '25.11'},
+            44: {'[32.43] The Commonwealth': '32.45', '[32.53] Motorization Points are used': '32.51'},
+            52: {'[34.74] The aircraft': '34.71'},
+            64: {'[47.13] All': '47.11'},
+            81: {'[61.44] Axis Land': '61.41'},
+    }.get(page, {}).items():
+        if line.startswith(prefix):
+            value = corrected
+    if page == 65:
+        value = {v: k for k, v in PRINTED.items()}.get(value, value)
+    return value, match[2]
+
+
+def cases(page, raw):
+    for line in raw.splitlines():
+        line = clean(line)
+        m = marker(page, line)
+        yield line, m
+
+
+def reference():
+    import csv
+
+    def fixed_table(name):
+        with Path(f'data/{name}.csv').open() as f:
+            rows = list(csv.reader(f))
+        widths = [max(map(len, col)) for col in zip(*rows, strict=True)]
+        return '\n'.join('    ' + '  '.join(v.ljust(w) for v, w in zip(row, widths)).rstrip()
+                         for row in rows)
+
+    source = (ROOT / 'reference-source.txt').read_text()
+    return source.format(terrain=fixed_table('terrain'), locations=fixed_table('locations')).split('\n---\n')
+
+
+def body_lines(page, raw):
+    # Trim scan margins, including the printed page numbers (which restart).
+    if 7 <= page <= 9:
+        legends = (ROOT / 'legends.txt').read_text().split('\n---\n')
+        if page == 7:
+            # Top-right text continues 4.1 above the wide map diagram.
+            before = raw.split('mation out of harm’s way.')[0] + 'mation out of harm’s way.'
+            setup = raw[raw.index('For those Players'):raw.index('etc.).', raw.index('For those Players'))+6]
+            counters = raw[raw.index('[4.2]'):raw.index('[4.21]')]
+            raw = (before.replace('Mae es ee ieee Scale ae ee ee amen', '') + '\n'
+                   + setup.replace('Oixx', '01xx') + '\nMap diagram (west to east): A B C D E.\n'
+                   + counters + legends[0])
+        elif page == 8:
+            raw = '8\n' + legends[1]
+        else:
+            raw = legends[2] + '\n' + raw[raw.index('[4.25]'):].replace('‘A unit', 'A unit')
+    lines = raw.splitlines()
+    if page not in {9, 21, 23, 25, 27, 29}:
+        lines = lines[1:]
+    if page >= 50 and lines and lines[0].isdigit():
+        lines = lines[1:]
+    for line, m in cases(page, '\n'.join(lines)):
+        if re.search(r'[A-Z ]{60,}', ' '.join(line.split())):
+            continue
+        if line and line not in {'i', 'I', 'l', 'SSS Sh aii an a Saha sR'} and re.search(r'\w', line):
+            yield line, m
+
+
+def heading_length(title, lines):
+    # Only consume heading continuations that improve the match to the contents.
+    from difflib import SequenceMatcher
+    def key(s):
+        return re.sub('[^A-Z0-9]', '', s.upper())
+    return max(range(1, len(lines)+1),
+               key=lambda i: SequenceMatcher(None, key(title), key(''.join(lines[:i]))).ratio())
+
+
+def reflow(lines):
+    paragraph = ''
+    for line in lines:
+        label = re.match(r'^(?:[A-Za-z]|[IVX]+|\d{1,2})[.)] |^(?:Example|Note|Exception):', line)
+        table = re.search(r'\S {3,}\S', line) and re.search(r'\d', line)
+        if table or line.isupper() or label or paragraph.endswith(('.', '!', '?', ':', '.”')):
+            if paragraph:
+                yield paragraph
+                paragraph = ''
+        if table:
+            yield '    ' + line
+        elif line.isupper():
+            yield line
+        else:
+            line = ' '.join(line.split())
+            for typo, correction in {
+                    'incltides': 'includes', 'the rest of the.': 'the rest of the',
+                    'one. Water point': 'one Water point', 'in-the desert': 'in the desert',
+                    'doa lot': 'do a lot', 'tules.': 'rules.', 'xo personnel': 'no personnel',
+                    'feontinued from page 22]': '[continued from page 22]',
+                    'a// times': 'all times', 'at.a': 'at a', 'NorthAfrica': 'North Africa',
+                    ' ina ': ' in a ', ' toa ': ' to a ', 'fwo weeks': 'two weeks',
+                    '“slices’?': '“slices”', '‘real’?': '“real”',
+            }.items():
+                line = line.replace(typo, correction)
+            if paragraph.endswith('-') and line[0].islower() and not re.search(
+                    r'(?i)\b(non|anti|off|self|air|all|well|half|to|two|one|three|game)-$', paragraph):
+                paragraph = paragraph[:-1] + line
+            elif paragraph.endswith('-') and line[0].isalpha():
+                paragraph += line
+            else:
+                paragraph = (paragraph + ' ' + line).strip()
+    if paragraph:
+        yield paragraph
+
+
+def blocks(page, raw):
+    """Yield (number, title, kind, paragraphs) without losing page boundaries."""
+    if 70 <= page <= 73:
+        for chunk in re.split(r'(?m)(?=^\[\d+\.)', raw.strip()):
+            if not chunk:
+                continue
+            parts = chunk.strip().split('\n\n')
+            m = marker(page, parts[0])
+            if m:
+                yield *m, 'chart', parts[1:]
+            else:
+                yield None, '', '', parts
+        return
+    if page in {2, 3, 48, 49}:
+        start, end = {2: (1, 19), 3: (19, 33), 48: (33, 45), 49: (45, 66)}[page]
+        titles = [f'{n}  {title}' for n, title in OUTLINE.items()
+                  if start <= int(n.split('.')[0]) < end and n != '3.6']
+        if page == 48:
+            titles[:0] = ['Air & Logistics Games · Rules of Play and Scenarios',
+                          'Copyright © 1979, Simulations Publications, Inc., New York, N.Y., 10010']
+        if page == 49:
+            titles.extend(['Designer’s Notes', 'Bibliography'])
+        yield None, '', '', titles
+        return
+    if page in {1, 47}:
+        if page == 1:
+            raw = raw.replace('THE he', 'THE CAMPAIGN FOR NORTH AFRICA').replace('[6.  53]', '[6.53]')
+        yield None, '', '', [p.strip() for p in raw.strip().split('\n\n') if p.strip()]
+        return
+    groups = [(None, [])]
+    for line, m in body_lines(page, raw):
+        if m:
+            groups.append((m[0], [m[1]]))
+        else:
+            groups[-1][1].append(line)
+    for number, lines in groups:
+        if not number:
+            yield None, '', '', list(reflow(lines))
+            continue
+        kind = 'addendum' if page == 45 and not number.startswith('32.') else 'rule'
+        if number in OUTLINE and (kind == 'rule' or number == '3.6'):
+            title = OUTLINE[number]
+            size = heading_length(title, lines[:5])
+            if any('see charts' in s.lower() for s in lines[:size]):
+                lines.insert(size, '(see Charts and Tables)')
+            lines = lines[size:]
+        else:
+            title = OUTLINE.get(number, OUTLINE.get(number[:-1], ''))
+        yield number, title, kind, list(reflow(lines))
+
+
+def build(cache=Path('data/ocr')):
+    refs = reference()
+    index = []
+    for part in json.loads(Path('data/chunks.json').read_text())['chunks']:
+        name, start, end = part['category'], part['first'], part['last']
+        if start > 90:
+            break
+        title = name.replace('-', ' ').title()
+        md = [f'# {title}', '', '[Rulebook index](../../docs/rules.md)', '']
+        txt = [title, '']
+        for page in range(start, end + 1):
+            raw = refs[page-70] if 70 <= page <= 73 else (cache / f'{page:03}.txt').read_text()
+            label = f'PDF page {page}'
+            md.extend([f'## [{label}](../../source/CampaignNorthAfrica.pdf#page={page})', ''])
+            txt.extend([label, ''])
+            for number, heading, kind, paragraphs in blocks(page, raw):
+                if number:
+                    anchor = kind + '-' + number.replace('.', '-')
+                    rec = dict(number=number, title=heading, category=name, page=page,
+                               line=len(txt)+1, anchor=anchor, kind=kind)
+                    primary = number in OUTLINE and (kind == 'rule' or number == '3.6')
+                    label = f'[{number}]'
+                    if primary or kind == 'chart':
+                        label += ' ' + heading
+                    elif kind == 'addendum':
+                        label += ' Addendum'
+                    if page == 65 and number in PRINTED:
+                        rec['printed_number'] = PRINTED[number]
+                        label += f' (printed as {PRINTED[number]})'
+                    index.append(rec)
+                    txt.extend([label, ''])
+                    level = '###' if number.endswith('.0') else '####'
+                    md.extend([f'<a id="{anchor}"></a>', '',
+                               f'{level} {label}' if primary or kind == 'chart' else f'**{label}**', ''])
+                for p in paragraphs:
+                    if p.startswith('    ') and len(txt) > 1 and txt[-2].startswith('    '):
+                        md.pop()
+                        txt.pop()
+                    txt.extend([*p.splitlines(), ''])
+                    md.extend([p, ''])
+        for ext, lines in [('md', md), ('txt', txt)]:
+            (ROOT / f'{name}.{ext}').write_text('\n'.join(lines).rstrip()+'\n')
+    missing = OUTLINE.keys() - {r['number'] for r in index if r['kind'] != 'chart'}
+    if missing:
+        raise ValueError(f'Missing headings in OCR: {sorted(missing)}')
+    (ROOT / 'index.json').write_text(json.dumps(index, indent=2, ensure_ascii=False)+'\n')
+
+
+if __name__ == '__main__':
+    build()

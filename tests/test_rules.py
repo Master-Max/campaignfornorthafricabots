@@ -1,0 +1,47 @@
+import json
+import re
+import unittest
+from pathlib import Path
+
+from campaign.rules import OUTLINE, ROOT
+
+
+class RulebookTests(unittest.TestCase):
+    def setUp(self):
+        self.entries = json.loads((ROOT / 'index.json').read_text())
+
+    def test_index_targets(self):
+        seen = set()
+        for stem in {row['category'] for row in self.entries}:
+            txt = (ROOT / f'{stem}.txt').read_text().splitlines()
+            md = (ROOT / f'{stem}.md').read_text()
+            for row in self.entries:
+                if row['category'] != stem:
+                    continue
+                index = row['line'] - 1
+                self.assertTrue(txt[index].startswith(f"[{row['number']}]"), row)
+                page = next(s for s in reversed(txt[:index]) if s.startswith('PDF page '))
+                self.assertEqual(page, f"PDF page {row['page']}")
+                self.assertIn(f'id="{row["anchor"]}"', md)
+                self.assertNotIn(row['anchor'], seen)
+                seen.add(row['anchor'])
+
+    def test_coverage(self):
+        self.assertEqual(len(OUTLINE), 386)
+        numbers = {r['number'] for r in self.entries if r['kind'] != 'chart'}
+        self.assertTrue(OUTLINE.keys() <= numbers)
+        self.assertTrue({f'{n}.0' for n in range(1, 66)} <= numbers)
+        pages = []
+        for f in ROOT.glob('*.txt'):
+            pages.extend(map(int, re.findall(r'^PDF page (\d+)$', f.read_text(), re.M)))
+        self.assertEqual(sorted(pages), list(range(1, 91)))
+        for n in range(1, 182):
+            self.assertTrue(Path(f'data/ocr/{n:03}.txt').read_text().strip(), n)
+
+    def test_source_exceptions(self):
+        land = (ROOT / 'land.txt').read_text()
+        self.assertIn('01xx hexrow of a Map Section overlays the 39xx hexrow', land)
+        self.assertIn('San Simeon to play it', land)
+        self.assertEqual([r['page'] for r in self.entries if r['number'] == '12.0'], [19, 45])
+        self.assertEqual([r['printed_number'] for r in self.entries if 'printed_number' in r],
+                         ['42.7', '42.8', '42.81', '42.82'])

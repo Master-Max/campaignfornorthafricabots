@@ -1,0 +1,227 @@
+a
+36
+Each Strip, Flying Boat Basin/Alighting Area has
+20 Ammo points, 25 Fuel points, 10 Stores and 10
+Water Points.
+Trucks may be assigned to the dumps, cities as
+needed fromthe 2nd-3rd Line Trucks available.
+The Axis has a Major Repair Facility in Tobruk,
+and Temporary Repair Facilities in Bardia and
+Mersa Matruh.
+Axis Coastal Shipping (all units/tonnage) is
+available. Ships may be placed at any port between
+Tobruk and Tripoli.
+[63.46] Axis Mediterranean Air Force
+Deployment |
+The Axis Player may transfer 10% of his available
+force to Italy or Sicily but no more. He may not
+have more than 10% of his air power in Italy or
+Sicily. Strategic air attacks against Malta may be
+made only in the Long Retreat scenario (see
+44.41).
+[63.47] Replacements and Reinforcements
+For the ‘‘Last Chance’’ Scenario, ignore all Rein-
+forcements and Replacements.
+For the ‘‘Long Retreat’’ scenario, Reinforcements
+as normal. As for Replacements, Axis Player must
+reduce all his Points Available to 5% (rounded
+down) of what is listed in the Axis Replacement
+Pool. Moreover, any Replacement Points sent
+must be sent to Tripoli and must stay there, unless
+the following occurs: If the Axis Player still holds
+Tobruk, Bardia, or Mersa Matruh by the third
+OpStage of Game-Turn 105, then 25% of Replace-
+ment Points in Tripoli may be released the follow-
+ing OpStage. After that, 25% of all available
+Replacement Points (by type, and rounded up)
+may be released in the first OpStage of Game-Turn
+108.
+This rule takes into effect the Allied Landings
+(feared and actual) to the West, and the historical
+fact that almost all manpower at this time was be-
+ing diverted to Tunisia.
+[63.48] Upgraded Axis Equipment
+A. All eligible Axis armored car and armored
+recce units may be upgraded as per rules for such.
+It is not necessary to use Replacement Points;
+simply upgrade the units as if they had used
+Replacement Points.
+B. Any two of the four following Italian infantry
+divisions may have their assigned artillery units’
+OA Sheet listing of two or three 75mm heavy anti-
+air TOE Strength Points replaced with two 90mm
+heavy anti-air TOE Strength Points: 16 Pistoia,
+17i Pavia, 25 Bologna and 27 Brescia.
+C. The following German anti-tank units have
+their weaponry upgraded replacing their OA Sheet
+listing: The 605th SP of the 21st Panzer has 6 TOE
+Strength Points of Marder SP anti-tank guns. The
+3.7mm anti-tank guns in the 15th and 21st Panzers
+are replaced by the same number of 5cm guns. The
+Scm guns in the 15th and 21st Panzers and 90th
+Light are replaced by the same number of 7.62
+Pak(R) guns.
+D. Any four eligible Italian brigade-level HQ’s
+are ad hoc anti-tank batteries each with 4 TOE
+Strength Points of Italian AT guns. Any two eligi-
+ble German brigade-level HQ’s are ad hoc anti-
+tank batteries, each with 4 TOE Strength Points of
+2.8cm anti-tank guns.
+E. AU Italian artillery units originally assigned to
+a division (i.e., as listed in the OA Chart) have
+their 75/18 Gun-Howitzer TOE Strength Points
+replaced by an equal number of 75/27 guns. The
+two self-propelled artillery units in the Littorio
+and the two in the Ariete each possess 4 TOE
+Strength Points of Semovente 75/18 SP guns.
+
+F. The following German artillery units are
+upgraded: The III/220 and III/220 artillery bat-
+talions of the 164th Division each consist of 3 TOE
+Strength Points of 1S5cmK18 guns and 3 TOE
+Strength Points of 15cm sFH18 guns (replacing
+their OA Sheet artillery). The 149, 526 and 533
+Coastal Defense artillery battalions replace their
+artillery with, respectively, 3 TOE Strength Points
+of 15cm sIG33 guns, 3 TOE Strength Points of
+17cm K18 guns and 3 TOE Strength Points of
+21cm Mrs18 guns.
+[63.5] SPECIAL RULES
+The following rules may not be used:
+A. 10th Italian Light Flotilla
+B. Raid on Rommel
+[63.6] INITATIVE
+Historically, the Germans had the initiative during
+the first OpStage of this scenario. However, the
+Players may at their discretion roll the die to deter-
+mine who has the iniative on the first OpStage. (If
+the Commonwealth Player gains the initiative for
+the fist week, it will be even more depressing than
+usual for the Axis Player, of course.)
+[63.7] CONSTRUCTION
+[63.71] All unfinished Roads have been built.
+[63.72] The entire unfinished railroad complex
+has been built. However, the RR in the three hexes
+immediately west of el Alamein are destroyed.
+[63.73] The only pipeline available is that in
+railroad hexes. The Axis Player may draw water
+through it from Tobruk while the Commonwealth
+Player may draw water through it from Alexan-
+dria.
+[63.74] All ports are at full (listed) Efficiency ex-
+cept Benghazi, at Efficiency Level One, and
+Tobruk at Efficiency Level Five.
+[63.75] Level One Fortifications are placed in the
+four hexes adjacent to Tobruk. In addition, the
+Axis Player may place a total of three Level One
+Fortifications among the four hexes adjacent to
+Bardia.
+[63.76] Commonwealth Player places minefields
+in the following hexes: D3033, and on map-section
+E3101, 2901, 2801, 2701, 2702, 2601, 2501, 2401, 2302
+and other five hexes (on map-section E). Of the fif-
+teen, ten are Real and five are Dummy; the
+distribution is at the Commonwealth Player’s
+choice. All start the scenario at unknown status
+(i.e., face-up).
+[63.77] The Axis Player places minefields in the
+following hexes of map-section D: 3233, 3133,
+3032, 2933, 2833, 2733, 2632, 2633, 2533, 2429,
+2433, 2831, 2832, and 2731. Of the fourteen,
+eleven are Real and three are Dummy; the distribu-
+tion is at the Axis Player’s choice. In addition the
+Axis Player may place up to five Real and two
+Dummy minefields in any eligible hexes within
+three hexes of Tobruk and a maximum of two Real
+and two Dummy minefields in any eligible hexes
+on game map-section A thru C that are not within
+five hexes of Tobruk. (‘‘Eligible’’ refers to the
+ability of the Players’ to construct a minefield in
+that hex under the normal game restrictions.) All
+start the scenario at unknown status (i.e., face-
+up).
+[63.8] AIR & LOGISTICS GAMES
+ABSTRACTIONS
+This case covers the adiustments needed in addi-
+tion to those given in Case 59.6 in order to play
+these scenarios without the Air and/or Logistics
+Game(s).
+[63.31] Air Abstracted (Land & Logistics Games):
+The Commonwealth initial supplies are reduced as
+follows: The Front Line Dumps now total 2250
+
+Ammo, 1750 Fuel, 1500 Stores and 1250 Water
+Points. The other dumps now total 500 Ammo,
+2000 Fuel, 400 Stores and 1600 Water Points (see
+Case 63.35).
+[63.82] Air & Logistics Abstracted
+(Land Game only)
+A. The Players’ ability to bring in Motorization
+Points is equal to their respective abilities to bring
+in Medium Trucks (i.e., each Medium Truck
+equals one Motorization Point).
+B. Axis Initial Supply Status: Case 63.45 is replac-
+ed by the following:
+Regular                                  :
+Supply       Each with
+Location              Units Ammo     Fuel
+“Other Dumps’’
+Supply units*            14           40          20                 :
+‘Map D Dumps’”’
+Supply unitst           2          40          25
+Ghaza (D 3328)         1          40         60
+Mersa Matruh
+(D 3714)                 1          40         60
+Sidi Baranni
+(C 4131)                   1           40          60                :
+Bardia (C 4321)          2          20          60
+Tobruk (C 4807)        3          40         60
+Derna (B 5925)          1          40         60
+Benghazi (A 4827)      2          25          60
+Marble Arch                                                             2
+(A 2109)                    1           40          60
+*These plus 2 dummy supply units may be placed
+in any hexes on maps A thru D at the Axis Player’s               :
+discretion except that no more than a total of four
+supply units (i.e., regular plus dummy) may be
+placed on maps A through C.
++These, and in addition | dummy supply unit, may
+be placed in any hexes on Maps A through C.
+C. Commonwealth Initial Supply Status: Case
+63.35 is replaced by the following: The Com-           2
+monwealth Player receives 13 regular supply units,
+each with 40 Ammo and 20 Fuel Points, to be plac-
+ed at his Front Line in any fashion with the restric-
+tion that at least one regular supply unit must be          :
+placed in each of the following hexes: el Alamein          2
+(E 3002), E 2805 and E 2403. The Front Line is
+defined as hexes E 3002, E 2805, E 2403 and any          :
+hex that is east of and adjacent to an Axis unit. In
+addition, the Commonwealth Player receives 2
+regular supply units, each with 40 Ammo and 60          2
+Fuel Points, which may be placed anywhere on
+map E except that neither may be placed within
+two hexes of the Front Line (this includes Front
+Line hexes not occupied by supply units).
+[63.83] Logistics Abstracted
+(Land & Air Games):
+A. The Players’ ability to bring in motorization
+points is equal to their respective abilities to bring           :
+in Medium plus Heavy Trucks (i.e., each Medium
+and each Heavy Truck is equal to one. Motoriza-
+tion Point).
+B. Axis Initial Supplies: As in 63.72 ‘‘B’’ above
+plus 2 depot supply units, each with 180 Fuel and          .
+40 Ammo Points, one at Mersa Matruh and one at
+Tobruk. In addition, a total of 9 regular supply
+dumps, each with 30 Ammo and 50 Fuel Points, to
+be distributed among and placed on any Axis air
+facilities other than Mersa Matruh and Tobruk.
+C. Commonwealth Initial Supplies: As in 63.72
+“C”’ above plus a total of 2 depots, each with 40          '
+Ammo and 180 Fuel Points, one each at any Com-
+monwealth air facility not within three hexes of a
+Front Line hex.                                                               .
+[63.9] VICTORY CONDITIONS                  :
+[63.91] ‘‘The Last Chance’’ Scenario
+A. The Axis Player wins a Strategic Victory if he           :

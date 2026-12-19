@@ -1,0 +1,241 @@
+16
+
+{8.74] The Commonwealth Player may use his
+railroad lines once in each direction. I.e., he may
+carry one unit (or stack) as far as he wishes in an
+easterly direction and another stack (or perhaps
+supplies) as far as he wishes in a westerly direction.
+[8.75] The maximum number of Stacking Points
+that may be carried by Rail Movement is two.
+(Thus large Brigades must be broken down for
+Rail Movement). For supply maximums, see Sec-
+tion 49,3.
+
+[8.76] Rail hexes that have been destroyed by
+bombing, etc. may not be entered by Rail Move-
+ment until they are repaired. Likewise, the rail
+
+                 hexes not yet in existence (8.47) can not be used un-
+
+til they have been constructed (see Case 24.6).
+-[8.77] Units may be picked up and dropped off
+anywhere along a rail line, as long as the Stacking
+and directional restrictions are always observed
+and no unit using rail has expended CP’s in that
+Operational Stage.
+
+[8.78] No Rail hex west of any rail hex occupied
+by an Axis combat unit may be used by the Allied
+Player for Railroad Movement.
+
+[8.8] TRIPOLI AND TUNISIA
+
+[8.81] The area around Tripoli and Tunisia, both
+important entry ports for Axis troops and sup-
+plies, are represented by a series of four large
+boxes and a number of smaller boxes on the
+western edge of game-map section A. Each large
+box represents a specific region, centered around
+the geographical name in the box: Tripolitania,
+Tripoli, Gabes, and Tunis. References to these
+boxes as a group are indicated by the term
+“Tripoli/Tunisia boxes.’’ The smaller boxes are
+used to represent the location of units in transit
+between the Tripoli/Tunisia boxes.
+
+[8.82] Only Axis units and Commonwealth
+airplanes may enter the Tripoli/Tunisia region.
+No Commonwealth land or sea unit may ever enter
+any of the boxes.
+
+{8.83] Air movement to/from the area is perform-
+ed as per the standard Air Rules, with the distances
+listed in the Air Distance Chart. Land movement
+among the Tripoli/Tunisia boxes and the boxes
+and the North Africa proper of the game map has
+been abstracted. The distance traveled is measured
+by the number of Operation Stages in which a land
+unit must expend its Capability Point Allowance
+in movement. Motorized units are required to con-
+sume fuel but are not required to check for
+breakdown during movement in, to and from this
+off-map region. A unit must expend exactly its
+Capability Point Allowance in each Operations
+Stage of movement in, to, or from the off-map
+region.
+
+[8.84] The number of Operation Stages of move-
+ment required by a specific unit in order to traverse
+the distance between the various Tripoli/Tunisia
+boxes and the map depends upon it Capability
+Point Allowance. The movement ‘‘rates’’ for units
+in the off-map region is listed in the Off-Map Land
+Unit Movement Distance Chart (8.89). A unit be-
+ing moved from one Tripoli/Tunisia box (or hex A
+2802, see Case 8.85) to another that can traverse
+the distance in a single Operations Stage is simply
+placed in its new location and the required fuel is
+expended. If the unit cannot cover the distance ina
+single Operations Stage of movement, it is moved
+one In Transit box for each Operations State it is
+moved until the required number of Operations
+Stages of movement have been completed. Note
+that a unit In Transit is not required to be moved
+each Operation Stage and that such a unit may
+reverse its direction, returning to its original star-
+ting location.
+
+[8.85] For a unit to be moved off the game map
+towards Tripolitania it must sfart that Operations
+
+Stage in hex A2802. A unit entering the game-map
+from the off-map region 1s simply placed in the ©
+Road hex closest to the Tripolitania box. If there
+are more than five Stacking Points that are to be
+brought onto the map, they may be strung out on
+the Road in consecutive hexes (road) from the
+Tripolitania box; e.g., 5 points in hex 2802, 5.
+points in 2803, and 3 points in 2804.
+[8.86] Reinforcements and replacements arriving
+in Tunis or Tripoli may not be moved from that
+box during the Operations Stage of their arrival.
+{8.87] There are no stacking restrictions and
+unlimited Water in the Tripoli/Tunisia boxes and
+the In Transit boxes. In addition, the
+Tripoli/Tunisia boxes are considered to contain
+air facilities, mon-transferrable supplies and
+maintenance crews sufficient for every plane the
+Axis Player has.
+[8.88] The Tripoli/Tunisia boxes are considered
+to be Supply Dumps of unlimited capacity.
+However, a truck or motorization point may not
+be moved in the Operations Stage in which it loads
+and/or unloads supplies.
+[8.89] Off-Map Land Units Movement Distance
+Chart (see Charts and Tables)
+[8.9] MOTORIZED UNITS/TRUCKS
+[8.91] A motorized unit in CNA is one that always
+contains enough vehicles to transport the entire
+unit as a single entity. Motorized units include
+those comprised of mechanized (i.e., tracked)
+vehicles, trucks, and motorcycles. Motorized units
+are divided into those that are inherently motoriz-
+ed (whose transportation vehicles may not normal-
+ly be removed) and those that are being
+transported by truck points assigned to that pur-
+pose.
+[8.92] Non-motorized units (i.e., ‘‘leg’’ infantry
+and a few gun units, with the exception of the
+Meharisti Cavalry (camels), may be transformed
+into motorized units (and visa versa) by the addi-
+tion/(subtraction) of sufficient Truck Points.
+When being transported by trucks, a non-
+motorized unit’s CPA becomes that of the ap-
+propriate rating of the truck that is transporting it.
+[8.93] Certain non-motorized infantry units are
+designated as being historically normally supplied
+with enough vehicles to motorize the entire unit.
+These infantry units are so indicated by a ‘“‘+”’
+symbol after their CPA on the Unit Characteristics
+Chart. These units’ characteristics differ only
+slightly with respect to their historically non-
+motorized brothers (see Cases 19.9 and 32.54).
+[8.94] A motorized unit maintains its CPA even if
+it is performing an action which is impossible
+while actually in a vehicle. Examples: A towed
+(inherently) motorized artillery unit Barraging, an
+infantry unit receiving defensive benefits from for-
+tifications, a motorized infantry unit assaulting in-
+toa salt marsh hex.
+{8.95] Truck Points may be used to transport
+TOE Strength Points or supplies. Truck Points
+represented by a counter (for example: all of the
+Truck Points attached to an infantry division
+which is represented on the game map by its HQ
+counter) are assigned transportation duties in-
+dividually,
+Example: An infantry Battalion of six TOE
+Strength Points with 10 light, 10 Medium and 10
+Heavy Truck Points attached might assign 4 light,
+two medium and one heavy Truck Points to the in-
+fantry in order to completely motorize the unit
+(this is inefficient, but variations on this theme will
+inevitably occur). Note that Truck Points are
+never required to transport anything, they may
+move around empty.
+eae AEST SEIS LEESON SELIM AIRY SUEY EY SCE ISIE OSIRIS GND SUI PeAGIAR No eae RENE Nar oA Ne Cae Neat
+
+{8.96] Truck Points may be attached to any unit in
+CNA bearing a historical designation. When at-
+tached they are represented by the unit’s counter.
+However, trucks are automatically under the con-
+trol of the highest (largest) ranking Parent Forma-
+tion to which they are currently attached. Exam-
+ple: A Truck Point attached to a battalion which is
+subsequently attached to a brigade become the
+property of that brigade. It is not necessary to sub-
+divide the trucks among the brigade’s component
+units.
+[8.97] Trucks may be attached to a unit bearing a
+historical designation only during the Organiza-
+tion Phase of an Operations Stage (unless during
+the Operations State that unit is attached to a
+Parent Unit). Trucks may be detached from sucha
+unit only during the Organization Phase of an
+Operations Stage unless that unit is a Parent Unit
+and detaches any of its attached subsidiary units
+during a Movement and Combat Phase. In sucha
+case any portion of the total number of attached
+trucks to that newly detached unit. No unit witha
+Cohesion Level of minus five or worse may detach
+trucks completely from a unit bearing a historical
+designation.
+[8.98] During the owning Player’s Player-Turn,
+trucks that are attached to units move with those
+units in the Movement and Combat Phase, and
+trucks that are not attached to units are moved in
+the Truck Convoy Phase. In either case, trucks
+may be permitted to move during the opposing
+Player’s Player-Turn (Reaction, etc.) Trucks that
+are moved in the Truck Convoy Phase may not ex-
+ceed their CPA. If forced to through involuntary
+movement, they are captured instead. Truck
+Points being moved in the Truck Convoy Phase
+may be moved in any order, group sub-division,
+stops and starts. The only restriction being that
+Truck Points beginning and ending in the same
+hex and following the same path of travel must be
+moved as a group. Example: Fifty Truck Points
+begin in C2510. They are moved as a group (not re-
+quired) to C2515 at which point 20 are moved to
+C2520 where they end their movement for that
+Truck Convoy Phase. The 30 Truck Points left in
+C2515 may now be moved (and sub-divided fur-
+ther if you wish). Note that this differentiates them
+from units detached from Parent Units (see Case
+19.44)
+[8.99] A Truck marker may represent any of the
+unattached Truck Points in that hex at that point
+in time, unless all of those Truck Points are being
+used to transport Infantry Replacement Points.
+The marker may be used to represent any Replace-
+ment Points or repaired vehicles in that hex (i.e.,
+may not place the marker if just Tank Replace-
+ment Points in the hex). As many markers may be
+placed as there are unattached Truck Points in that
+hex.
+[9.0] STACKING
+GENERAL RULE:
+Stacking refers to the process of placing more than
+one unit in a hex. Each unit is worth a certain
+number of Stacking Points, generally as printed on
+the counter, and each hex, according to the type of
+terrain it encompasses, has a maximum number of
+points that may bein that hex.
+[9.1] THE STACKING POINT SYSTEM
+[9.14] Each unit (or counter) in the game has a
+Stacking Point value printed on the face of the
+unit. (See Sample Units, 4.22). E.g., the 1/8
+Panzer Battalion has 1 Stacking Point.
+[9.12] HQ units, whether Division, Brigade, or
+Regiment, have parenthesized Stacking Point

@@ -1,0 +1,285 @@
+10
+
+There are three identically organized OA Charts,
+one for Allied units, one for German units, and
+one for Italian units. Each chart is subdivided into
+sections hereafter termed sheets. Each sheet con-
+tains game and historical information on a major
+unit or grouping of units (e.g., all unassigned ar-
+tillery units; 50th Infantry Division) of that
+Player’s forces. The sheet is laid out as follows: the
+name of the major unit or regrouping is at the top.
+Below that is the Basic Morale Rating for all of the
+counters comprising that unit (untrained Com-
+monwealth unit’s morale at instant of arrival is in-
+dicated in parentheses where needed). This is
+followed by a list of the counters comprising the
+unit and any notes at the bottom of the sheet. The
+counters comprising the unit are arranged with the
+headquarters unit (if any) for that group at the
+top. Any units assigned directly to that HQ are in-
+dented, and any unit assigned to a subsidiary unit
+is further indented and listed in the rows directly
+below their brigade level parent unit. The explana-
+tion of the information contained under the col-
+umn headings is as follows:
+
+Unit Name: The historical name of that unit. Cer-
+
+tain abbreviations have been made for each na-
+
+tionality and they are listed at the end of the Chart.
+
+Counter Abbreviation: The type as it appears on
+
+the counter.
+
+ID Code: One, two, or three letters which sum-
+
+marize the unit’s characteristics. The unit’s ratings
+
+for a particular ID Code are listed on the Unit
+
+Characteristics Chart for that nationality.
+
+TOE and Weapons Systems: A unit comprised of a
+
+single type of weapons system (i.e., TOE Strength
+
+Points with identical cHaracteristics) bears an
+
+N(ormal), U(nderstrength), or. O(verstrength) in-
+
+dicator. If the unit is normal, it arrives (or begins
+
+deployed) at its maximum possible TOE Strength.
+
+If the unit arrives understrength or overstrength its
+
+TOE Strength at arrival will follow the U or O. If,
+
+on arrival, a unit comprises tank, artillery, or anti-
+
+tank TOE Strength Points, the number and then
+the type of the different TOE Strength Points will
+be listed.’
+
+Arrives: The Operation Stage/Game-Turn on
+|            which the unit arrives. If the unit beings the first
+            scenario already deployed on the map, it is noted
+:            as a D. This column is a check on the Reinforce-
+                   ment Schedule.
+
+The OA Sheets are needed for a purpose other
+
+than pure numerical information. The OA Sheets
+
+list the units originally assigned to a Parent unit.
+
+This is important, as units assigned to a Parent
+
+unit may stack and unstack, attach and detach
+
+themselves quite freely compared to other units be-
+ing attached to that same Parent unit. The OA
+
+Sheets also, on occasion, list units that were
+
+historically attached to a Parent Formation at cer-
+
+tain times during the Campaign.
+
+There are numerous units that are not assigned toa
+
+division. These may be brigades (the Com-
+
+monwealth Player has many of these) or simply
+solitary battalions, artillery regiments, etc. These
+units are grouped on OA Sheets according to their
+most important assignment characteristics (i.e., all
+
+of the British unassigned anti-air units are on a
+
+single OA Sheet).
+
+The designers of CNA have chosen the divi-
+
+sion/brigade/battalion terminology system
+
+because it was (1) the basic system of a majority of
+the units in the campaign, and (2) the system with
+which they were most familiar. In many places it
+does not reflect the actual organizational levels of
+
+a unit. This is further exacerbated by the madden-
+
+ing British desire to calleverything a regiment or a
+
+brigade when, in fact, it is a battalion. Thus, the
+
+7th Rifle Brigade is, in game terms, a battalion (ac-
+tually the 7th Battalion, the Rifle Brigade) and
+bm is TT Se ET ITE
+
+most of the ‘‘Tank Regiments”’ are battalion-size
+units. Most Players familiar with the campaign
+should have little trouble with items such as these
+(few people will think that the 1st King’s Royal Ri-
+fle Corps is, in fact, an actual Corps).
+(4.46] Unit Characteristics Charts
+There are three identically organized Unit
+Characteristics charts, one for Allied units, one
+for German units and one for Italian units. The
+Unit Characteristics Chart lists each ID Code’s
+maximum TOE Strength Points and its values for
+the various Ratings. Unless otherwise indicated on
+the chart, all tank, artillery, anti-tank, and certain
+HQ units may comprise any combination of the
+variety of the weapons systems listed. These units
+take on the characteristics of the assigned TOE
+Strength Points (weapons systems). A unit com-
+prising multiple weapons systems is a single unit
+for all purposes. However, all actions are under-
+taken using the ratings of the individual TOE
+Strength Points (e.g., an artillery unit comprising
+two TOE Strength Points of eighteen pounder
+guns and four TOE Strength Points of twenty-five
+pounder guns engaging in Barrage will fire at two
+times the eighteen pounder gun Barrage Rating
+plus four times the twenty-five pounder gun Bar-
+rage Rating). Note that a unit comprising different
+TOE Strength Points normally possess a CPA of
+that of the slowest TOE Strength Point. The
+characteristics of the individiual weapons systems
+are listed on the appropriate nationality’s Tank
+and Gun Characteristics’ Chart. Certain unit
+posses parenthesized combat ratings. These units
+are discussed in Case 3.4. Certain headquarters
+units’ maximum limit in assigned TOE Strength
+Points are enclosed in parentheses. Any weapons
+system TOE Strength Points assigned to such a
+unit operate with parenthesized combat values.
+Players should note that the maximum number of
+assigned TOE Strength Points for British Tank
+Regiments (battalion-equivalents) changes slightly
+in early 1942, with the influx of the first American
+tanks. Tank regiments with only American tanks
+(Grants and/or Shermans and/or Stuarts) now
+have a maximum of 9 TOE Strength Points, not
+ten. The reason for this decision is not clear; the
+allotment of tanks to a regiment, however, was
+dropped from 52 to 44 when the tanks were
+American. This was readjusted later on.
+[4.47] Commonwealth Tank and Gun
+Characteristics Chart
+(see charts and tables)
+This chart lists the values for TOE Strength Points
+of a specific type of tank or gun. The definitions of
+these characteristics are listed in Case 3.5.
+[4.48] Italian Tank and Gun
+Characteristics Chart
+(see Charts and Tables)
+[4.49] German Tank and Gun
+Characteristics Chart
+(see Charts and Tables)
+[4.5] LOG SHEETS
+Because of the enormous amount of information
+provided with CNA, and because of the game
+system devised for its use, there are a great number
+of Play-aids, in the form of Informational Sheets.
+The playing counters themselves have little combat
+information other than the unit designations and
+Stacking Points, and there are few ‘‘tracks’’ by
+which the Players can keep visual record of
+various supply levels. The reasons for this are
+many: the desire of the designer to include as much
+information as possible; the problem of keeping
+vital information secret from other Players; the
+fact that the game-map itself is so large that having
+a plethora of charts and tracks would make it
+necessary to rent The Hearst Estate at San Simeon
+GES SEAS SES ESSE LESLIE IES STEGER SIS SIN DIT TINGE I AT SAR ABEL NCEE  E IY AOE IUD Et NI BOT DNA BINTA BRUCE NNN NASI SE
+
+to play it, etc. Therefore, players will keep track of
+virtually all the information they need — which is
+quite extensive — on the various sheets. The
+following sections describe these sheets, although
+we hope that they have been so designed that their
+utilization becomes self-evident. Players should
+feel free to devise any other sheets or methods they
+feel necessary to ease the flow of the game; most of
+the sheets in CNA were ‘‘designed’’ by the play-
+testers.
+One copy of each type of Log Sheet is provided
+with CNA. Players should therefore produce as
+many copies of each form as they need, The
+designers suggest you use pencils and write lightly
+to make complete erasures easy.
+[4.51] The Log Sheets have been divided into four
+groups on the basis of their ‘owning’ Player’s
+usage. This is simply a presentation decision and
+has no effect on who actually uses what in a game.
+[4.52] Field Commander’s Group
+These forms are used by the Players in charge of
+frontline fighting combat units.
+Field Commander Control Sheet: This is designed
+to help the Field Commander coordinate his
+forces. Each row on the sheet is meant for each
+counter on the game-map under the Player’s con-
+trol. These counters will normally be Division-Eq,
+and a few Brigade-Eq’s. Space is provided for
+keeping track of the unit’s Capability Point expen-
+diture(s) in that Operations Stage, its Capability
+Point Allowance (CPA), current Cohesion Level,
+Actual Points the unit could contribute to a Bar-
+rage and Offensive and Defensive Close Assault,
+and its reserves of Ammo and Fuel. There is space
+for your ‘‘weekly’’ Stores requirements for the
+units as a whole (Players rarely transport Stores on
+Attached Trucks, because the Stores are required
+only once per game-week). The bottom section of
+the sheet is for notes, normally detailing
+peculiarities of certain of the units attached to the
+counters listed above them on the sheet.
+TOE Log Sheets: There are three of these in order
+to ease handling five basic division formation and
+organization structures and counters representing
+Brigade-Eq and smaller units. The TOE Log
+Sheets are the equivalent, for play purposes, of a
+giant combat unit counter. Each Parent Unit
+possesses its own TOE Log Sheet, and on it the
+Players keep track of the various strengths and
+ratings of the units within that formation, the
+changes to them and the supplies and trucks car-
+ried by and attached to that unit. The sheets can all
+be divided into the following sections or informa-
+tion areas:
+
+A. Counter Identity: This is the area on the top
+of the sheet. The counter’s historical name, its
+Basic Morale, its Current Morale (if 'Common-
+wealth), and any other useful information (such as
+its assigned Parent Unit, if any, Garrison location,
+engineering capability, etc.) should be written in
+this section.
+
+E. Logistics: This is the area marked ‘‘1st Line
+Transport.’’ The area is sub-divided into Trucks
+Available and Supplies. The first grouping con-
+sists of two paired rows of three boxes. They are
+for indicating the total attached Trucks and of
+those trucks, which are currently transporting
+nothing, by division into Heavy, Medium and
+Light trucks. The second grouping is for supplies
+and troops and/or guns being motorized by the at-
+tached trucks by the amount and the number of
+trucks and the type that are carrying them.
+
+F. Combat Information: Boxes for recording
+(usually the maximum) number of actual Points
+that the unit is capable of in each of the categories.
+
+D. Augmentation: This is for recording the
+attachment of units over that formation’s
+
+ST

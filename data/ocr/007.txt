@@ -1,0 +1,211 @@
+rr ————————_
+[3.5] UNIT CHARACTERISTICS
+Each counter comprises a number of TOE
+Strength Points. The unit’s abilities are those of
+the TOE Strength Points comprising it (certain
+counters may exist if there are no TOE Strength
+Points in them; these possess only a Capability
+Point Allowance). The following is a brief ex-
+planation of the units’ characteristics:
+Capability Point Allowance (abbr. CPA): The
+unit’s ability to execute movement and combat,
+stated numerically,
+
+|           Barrage Rating: A combat strength expressing the
+
+       relative capability of that unit to inflict damage
+
+             when firing as an artillery piece (i.e., indirect fire).
+
+!        Vulnerability: A numerical expression of a gun’s
+
+|           susceptibility to being destroyed or captured when
+in a Forward Position (see Case 12.1). It is based
+mostly on the gun’s range and tactical usage doc-
+trine.
+
+           Anti-armor Strength: A numerical expression of a
+
+:             unit’s ability to destroy armored vehicles.
+
+Armor Protection Rating: The ability of an ar-
+
+-mored vehicle to withstand enemy anti-armor fire.
+
+This is based on the vehicle’s armor thickness and
+            excellence of construction.
+
+2             Offensive Close Assault Rating: The ability, stated
+
+:        numerically, of a unit to engage enemy forces in
+
+           “‘*hand-to-hand”’ (i.e., Close Assault) combat.
+
+        Defensive Assault Rating: The ability, stated
+
+       numerically, of a unit to defend against a Close
+
+        Assault.
+
+:         Anti-aircraft Rating: A numerical expression of a
+
+       unit’s ability to shoot down aircraft (this ability
+
+            occurs, aside from anti-aircraft units, only ina few
+headquarters, tanks, and other units).
+
+        Maximum TOE Strength: This is, all things con-
+sidered, the most important number on the sheet
+
+        (see Case 4.46). It is the numerical expression of
+
+       the manpower (for infantry), tank platoons (for
+
+            armored units), or batteries (for guns) in that unit.
+
+          The infantry manpower figures are based roughly
+
+         on anywhere from 100 to 200 men, depending on
+the combat function of the individual and his use
+
+        within the unit. The tank platoons are calculated
+in groups of five to eight vehicles. The gun bat-
+            teries are calculated in groups of four guns.
+
+|           Basic Morale Rating: A numerical (and somewhat
+
+          subjective) expression of a unit’s training, combat
+
+        experience, and esprit d’corps, on a scale of +3
+
+:        (excellent) to — 3 (armed rabble with minimal in-
+terest in anything harmful). Certain Com-
+
+            monwealth units must be Trained in order to reach
+
+|            their listed Basic Morale.
+
+:         Fuel Rate: A simplified reduction of the vehicle’s
+
+:            miles per gallon efficiency.
+
+      Breakdown Adjustment Rating: An expression,
+stated numerically, of the general construction
+and ease of maintenance of a vehicle coupled with
+
+           the level of mechanical competence of the unit per-
+forming the maintenance.
+
+[4.0] GAME EQUIPMENT
+CASES:
+
+[4.1] THE GAME-MAPS
+
+The game-map takes up a great deal of space (it is
+almost ten feet in length), and it is virtually im-
+possible to play any scenario without all the maps.
+This is because of the logistical nature of the game
+and the emphasis on supply lines and transport.
+Players will also find that they will be using areas
+of the game-map for dropping counters, piling
+markers, etc. True, there are areas of the maps
+
+Mae es ee ieee Scale ae ee ee amen
+that will remain virtually untouched by combat
+units. Simply remember what’s in play, and what
+is just being used. Playtesting of CNA, which
+usually took anywhere from six to 12 Players at
+any given time, revealed, among other things, that
+most action took place in one section of the game-
+maps. It can get pretty crowded in that area at
+times, so try to keep your displays and other infor-
+mation out of harm’s way.
+|                   (!
+
+:                   I                   |
+                    i
+|                    I
+i
+| A f B     (
+|                    4
+i                    {
+if
+|                   i
+|                   i
+i                            iE
+i                   ya
+|                          i                          |
+[4.2] THE COUNTERS
+There are actually few counters in play at any one
+given time. However, each division on the game-
+map is comprised of a large number of lesser-sized
+units. These battalions and brigades might be
+brought into use at any given time, so the players
+should sort their counters into divisions, and
+organize their divisions so that they know where
+the individual units of that division are. It may
+even be wise to have a separate table for placement
+of such units.
+[4.21] Sample Units
+HEADQUARTERS UNIT     Garrison Indicator
+Engineering     es                 ization Si
+Capability,    >EG    Organization  Ie
+HQ Indicator and | (2)  Unit Type
+Stacking Point       2 ee
+Value             pak Gab
+     Toor
+Designation“,               hl
+Parent Formation
+(Garrison Location)
+COMBAT UNIT
+Organization Size-|           Tl
+ry         .
+Stacking Point     »|    |  Unit Type
+Value          - il HiLbM     ‘Designation
+Parent Formation        > Maletti
+AXIS COASTAL SHIPPING UNIT
+1000 ton      Naval Transport
+aale
+Designation
+COMMONWEALTH WARSHIP
+;                 Barrage/Anti-
+Warship Type —\mg           Gone      g      air
+pty   |   BB 6/12   | Strength
+—   t
+l
+| QnElzabeth |
+Designation
+
+7
+For those Players experiencing difficulties, the five
+Map Sections are labeled A through E and are laid
+long side by long side from west to east respective-
+ly (see diagram). The Map Sections should be laid
+so that the Oixx hexrow of a Map Section overlays
+the 39xx hexrow of the Map Section whose letter
+immediately preceeds it in the alphabet (that is,
+Map Section E partially overlays Map Section D
+which partially overlays Map Section C, etc.).
+B     D |      |
+|      | E
+SQUADRON GROUND SUPPORT UNIT
+| SGSU |
+Designation mqpmmmmtp ane       j
+20. |
+Capability Point Allowance
+AIR FACILITY MARKER
+op            H                        Capacity Level
+Facility T:           .
+actly f ype    Xx      (Squadrons)
+Designation        :  A        |
+FORTIFICATION MARKER
+         1
+Level of Fortification
+AIRPLANE CLASS MARKER
+(Sub-) Class
+   BOMBER | )  of Airplane
+[4.22] Unit Type Symbols
+infantry-Type
+tea] Mechanized Infantry
+  Motorized Infantry
+ Motorcycle Infantry

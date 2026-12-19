@@ -1,0 +1,265 @@
+[7.2] INITIATIVE RATINGS CHART
+
+Initiative
+. Rating
+3
+
+Situation     :             ;
+Game-Turns | thru 42 incl.
+Game-Turns 43 thru 90 incl.
+Game-Turns 91 thru 111 incl.
+
+Rommel counter on the
+Gaime-Maps*
+German land combat units but
+no Rommel counter on the
+Game-Maps*
+
+Player
+
+_ Commonwealth
+
+- Commonwealth                          4
+Commonwealth                          5
+
+Axis                                        6
+
+Axis
+
+ No German combat units or
+Rommel counter on the Game-
+Maps”
+*The Holding Boxes on. Game-Map A for 7 ipoli/T unisia region are:
+  not Pale ot the Game-Maps fon this purpose,
+
+[9.4] STACKING POINT VALUES
+Unit Equivalent
+
+Stacking
+
+Full                                               Shell                        Point Value
+Division                     a                 5
+Super* Brigade              Division _                3
+(Standard) Brigade,              =                        2
+Battle Group .            ee
+Battalion                     Any Brigade                   1
+
+Battle-Group
+Company.              Battalion, HO           0 -
+
+:  any attached units
+
+Y% for ea. 5 or
+fraction thereoft
+
+I for ea. 5 or
+fraction thereof
+*Term coined in order to distinguish those brigades which were in effect,
+infantry-light divisions from ‘standard’ brigades. Only comes into play
+when determining Road/Track CP movement cost applicability.
+
+Truck Points in
+Convoy
+
+Replacement Points
+
+[11.4] LAND COMBAT CALCULATIONS SUMMARY
+
+Barrage:
+Raw Barrage Points = Sum of the various Ratings x the
+respective assigned TOE Strength Points
+Actual Barrage Points=Raw Points + 10
+
+Ability to combine to attack a single target is affected by
+whether the barraging unit is Forward or Back and/or Italian.
+Terrain may benefit the target.
+
+Anti-armor:
+Raw Anti-armor Points=Sum of the various Ratings x
+the respective assigned TOE Strength Points
+
+Actual Anti-armer Point= Raw Points + 10
+Terrain may benefit either Player.
+Minefields benefit the non-Phasing Player.
+
+Non-phasing Player is benefitted by the Phasing Player’s
+forces having to enter the Non-Phasing Player’s hex.
+
+Close Assault
+
+Raw Close Assault Points = Sum of the Various respective
+Offensive or Defensive Ratings x the respective assigned TOE
+Strength Points
+
+Phasing Player may be restricted because he is performing
+a Probe
+
+Either Player’s Ratings may be reduced because their tank
+TOE Strength Points are not involved in a Combined Arms at-
+tack.
+
+Actual Close Assault Points= Raw Points + 10
+Terrain may benefit either Player.
+Morale may benefit either Player.
+
+Organizational size of the units involved may benefit either
+Player.
+
+2:1 superiority in Raw Close Assault Points may benefit
+either Player.
+
+Minefields may benefit the non-Phasing Player.
+Engineer Units may benefit the Phasing Player.
+
+mm. 3  BARRAGE AGAINST LAND UNITS
+COMBAT RESULTS TABLE
+
+Barrage Points. __
+
+9,10 11,12
+11...24 11...16
+(25...61 21...44
+62...66 45...66
+
+56°
+
+11...41
+
+42.65
+66
+
+34
+11...44
+45.66
+
+42
+—-11...53
+54.66
+
+418
+11...34
+—35...64
+65...66
+
+11...54
+55.66.
+
+11...62
+-63...66.
+
+11...36 11
+
+1154
+55...66
+
+1L..61
+62...66
+
+ll.
+23..
+65...
+
+22
+64
+66
+
+53
+6
+66
+
+11...62
+63...66
+
+11...66
+
+11...64
+65...66
+
+11...55
+56...63
+64...66
+
+AL.
+34.
+64..
+
+61...66
+
+13,14
+
+ii...
+36..
+65.
+
+ll...
+as
+64.
+
+lL.
+
+13..
+él...
+
+tl.
+Sle
+62..
+
+64
+66
+
+63.
+.66
+
+56
+
+46
+61
+.66
+
+           Target Class        Result
+15,16
+ti 32
+33...56
+
+61...66
+
+17+
+-                               No effect
+11...31 Infantry               Pinned
+32...55                                 1
+56...66                2
+
+35
+
+4
+
+11...62
+63...66
+
+-                                        No effect
+i1...54                                   Pinned
+55...66 1
+
+11...54
+55,..66
+
+=                     No effect
+11...36                      1
+—Al...66        :          2
+
+120
+
+66
+11...32                      No effect
+33,61                          ft
+62...66                                2
+
+11...42
+43.,.61
+62...66
+
+Pinned = The unit may. not Retreat Before Assault, may not participate in Assault. T= Infantry*
+or Armor: Lose one TOE Strength Point and Pinned, Guns or Trucks: Lose one TOE Strength
+Point. 2= As above,  except lose two points. *If the Infantry is in Trucks, eliminate one Truck
+
+Point.

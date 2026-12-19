@@ -1,0 +1,279 @@
+a —
+way the Player wishes) the following: 1000 Ammo
+Points, 3000 Fuel Points, 500 Stores, 2000 Water
+Points.
+
+Remember, there is unlimited supply available in
+Alexandria and Cairo. All Trucks not carrying
+men may be loaded with supplies as the Player
+wishes. The Commonwealth has no temporary
+repair facility. Alexandria and Cairo are Major
+Repair Facilities.
+
+[63.36] Commonwealth Fleet
+
+The Commonwealth Player receives the following
+warship counters in Alexandria: 2 Heavy Cruisers,
+3 Light Cruisers, 4 Destroyers.
+
+[63.37] Malta
+
+All Air Facilities are operating at full capacity.
+The following planes are available in Malta:
+
+Type               Number Refitted
+
+Wellington V        5    5
+
+Baltimore I                4       4
+
+Baltimore I                 3        3
+
+Beaufighter IC             2, = §
+
+Beaufighter VIF       8     6
+
+Spitfire VB          54-33
+
+Spitfire VC          18 10
+
+Aturricane LIC              8       8
+
+Albacore              3     3
+
+Swordfish             3     3
+
+48 AA Points are Available for placement as
+desired, The Following Pilots are available:
+Rating         Number
+
+Three              1
+
+Two                5
+
+One                5
+
+[63.38] Reinforcements and Replacements
+
+All Reinforcements are taken as per the Reinforce-
+ment Schedules. Ail Replacements are taken nor-
+mally, except that all available points are reduced
+to 10%, rounded up, of their listed maximum.
+However, the Infantry and Truck Production
+Tables’ output are unaffected. In any case, no
+Replacement points may arrive before the first
+OpStage of Game-Turn 105, and these may be
+planned before the scenarios starts. Replacements
+for the 106th Game-Turn may also be planned at
+the start of the scenario. There are no
+Replacements or Reinforcements for the ‘‘Last
+Chance’’ scenario.
+
+[63.4] AXIS FORCES
+
+[63.41] Axis Land Forces Initial Deployment
+(Hex: Units)
+
+13328: 90th Light Div (Det; 580 Aufklarungs Bn
+{R]); Trucks: 10 Light, 40 Medium, 7 Heavy
+13132: 15th Panzer Div (Less: 200th and 104th
+Regts; Det: 33 Recce; Assg: 2 MG Bn /5 Le);
+Trucks: 15 Light, 40 Medium, 10 Heavy.
+
+13032: 164th Light Div; Trucks: 5 Light, 45
+Medium, 5 Heavy.
+
+12931: 3 Aufklarungs Bn (R; 2/); Trucks: 2 Light.
+12831: 21st Panzer Div (Less: 2nd MG Bn; Assg:
+200th Rifle Regt /15]; which begins the scenario
+detached); Trucks: 7 Light, 20 Medium, 10 Heavy.
+12733: Ramcke Bde; Trucks: None.
+
+D2630: 104th Rifle Regt (Now assigned to the 21
+Panzer); Trucks: 5 Light, 25 Medium.
+
+1D2532: 33 Aufklarungs Bn (R; 15).
+
+12431: 580th Aufklarungs Bn (R; 90 Le); Trucks:
+5 Light.
+
+D 3327: 136th GGFF Div (1) Trucks: 25 Light, 15
+Medium.
+
+D 3326: 101st Trieste Div (I; Det: 21 Arty Regt;
+ATT:III(M) Trucks: 5 Light, 55 Medium, 5
+Heavy.
+D 3325: 16th Pistoia Div (1) TRucks: 30 Light, 30
+Medium.
+D 3232; 133rd Littorio Div (T; Det: 12th Ber-
+saglieri Regt; Less: X(M) and XII(M) tank Bns
+and V and VI Arty Bns self-propelled: Assg: in
+their places, respectively [V(M) and LI(M) tank
+Bns and DLIV and DLVI Arty Bns self-propelled)
+Trucks: 25 Light, 25 Medium, 6 Heavy.
+E 3133: 12th Bersaglieri Regt (I; Littorio( Trucks:
+6 Light, 20 Medium.
+D 2933: 102nd Trento Div (I; Det: 7th Berg Regt)
+Trucks: 68 Medium, 7 Heavy.
+D 2932: 7th Bersaglieri Regt (102 Trn) Trucks: 20
+Medium.
+D 2833; 25th Bologna Div (1); 21st Arty Regt (10/
+Tst) Trucks: 12 Light, 60 Medium, 10 Heavy.
+D 2732: 27th Brescia Div (1) Trucks: 10 Light, 65
+Medium, 7 Heavy.
+D 2632: 132 Ariete Div (T; Less: VII(M) tank Bn;
+Assg: LII(M) tank Bn in its place, V and VI Arty
+Bns self-propelled; Littorio; Att: XIII(M) tank
+Bn; The 132 Arty Regt now contains 3 TOE
+Strength Points of 105/28 guns and 2 TOE
+Strength Points of 90mm Flak guns heavy AA
+Trucks: 25 Light, 45 Medium, 10 Heavy.
+D 2533: 185th Folgore Div (I) Trucks: 30 Light, 30
+Medium.
+D 2432: 17th Pavia Div (I) Trucks: 10 Light, 65
+Medium, 7 Heavy.
+Anywhere on Map D: Italian XXIV Cp Arty; XX-
+VI Cp Arty; 1/2AR Arty Bn; 2/2AR Arty Bn;
+3/2AR Arty Bn; 4/2 AR Arty Bn; RECAM (R);
+III/133 Fanterie Inf Bn I(L) and II(L) tank Bns.
+German: Sonderverband 288 Regt (I); 707th and
+708th Heavy Weapons Coys; 13th Coy of the
+Bandenburg Regt (I).
+Anywhere on Map A thru D: Any four Oasis Coys
+and the 778th Naval Engineers. All remaining
+unassigned German independent (i.e., no parent
+unit) artillery and anti-aircraft units. This includes
+the 1st and 2nd African Arty HQ’s and the 155th
+and Arko 104 Arty Hq’s and their subsidiary
+units.
+Modifications to units strength: A// Axis Infantry-
+type units are reduced to 2/3 (round fractions up)
+of their maximum TOE Strength.
+[63.42] Tank Deployment
+The following are exceptions to the OA Chart
+Listing.
+Unit           Strength
+1/5 Panzer 2 PzII: 4 PzIIIH; 1 PzIIlE; 4
+PzIIIJ Specials
+II/5 Panzer 2PzII; 2PzIIIE; 4PzIIIH; 4PzlliJ
+Specials; 1 PzIVE
+1/8 Panzer    1PzH; 4 PzIIIH; 5 PzillJ
+Specials; 3 PzIVF? Specials
+II/8 Panzer 1PzII, 3PzI1IH, 1PzIl16,5Pzill-
+JSpecial, 1PzIV6,3PzIvF*
+LII/(M)          6M/13/40’s
+VHI/M           6M/13/40’s
+I/(L)              6 L6’s
+II/(L)         41L6’s
+Broken down in Tobruk’s Repair Facility: 3
+PzIIIH’s; 1 PzIVD.
+[63.43] Axis Air Strength
+German Planes
+The following planes may be located at any air
+facility in Africa. Planes not refitted may not be
+readied until the second OpStage of the scenario
+(they are not ready for the first OpStage).
+
+35
+
+Type of Plane       Total Avail         Refitted
+
+Ju87D                       70                   44
+
+Me Bfl09F               83                 40
+
+Me Bf109G                    90                       50
+
+Me Bf109E                    16                         6
+
+Me Bf110C                    16                       10
+
+SGSU’s available: 21
+
+Pilots Available:
+
+Rating                   Available
+
+Four                     4
+
+Three                    4
+
+Two                            11
+
+One                     16
+
+The Axis Player has available in Crete the follow-
+
+ing planes: 75 Ju88’s (60 refitted) and 15 Hel11’s
+
+(10 refitted). No SGSU’s or pilots are needed.
+
+Italian Planes
+
+Type of Plane       TotalA vail       TotalReady
+Cant.Z.1007               14                   14
+Fiat CR42                125                   75                        |
+Fiat G.50                 12                   0                      |
+Macchi C.200            58                 40                      |
+Macchi C.202           139            / 84                      }
+S.M.79                      34                   24                        |
+SGSU’s Available: 27
+
+Pilots Available:
+
+Rating                   Available
+
+Four                     1
+
+Three                    3
+
+Two                    20
+
+One                     18
+
+Air Facilities
+
+The Axis Player has nine Airfields, eight one Fly-
+
+ing Boat Basin and One Flying Boat Alighting
+Area. He may place these wherever he wishes, on
+Maps A-D.
+
+[63.44] Axis Trucks
+
+Second-Third Line Trucks (In Convoy):
+
+May be placed anywhere on game maps A thru D:
+
+115 Light, 350 Medium, 75 Heavy.
+
+The Axis Player receives 50 Light and 100 Medium
+trucks for distribution among his Air Facilities.
+
+[63.45] Axis Supply
+
+The Axis Player receives ten Supply Dumps, three
+
+of which are Dummies. At least five of those
+dumps must be placed on Game-Maps A, B or C.
+The other five may be placed on game-map D (or
+A-C, if desired). In addition, the Axis Plyaer
+receives supplies at several cities/villages, as listed
+below. He may use Supply Dumps for those
+villages listed, in addition to those given to him.
+Location               Ammo Fuel Stores Water
+Map D Dumps*     2700 4000 1500     800
+Other Dumps*          500      500 500 500
+Ghazal(D3328)         200      500        0 500
+Mersa Matruh          500 1500 250 500
+Sidi Barrani            200     500       0     500
+Bardia                    300 1000 250       0
+Tobruk                   800 3000 250       0
+Derna                     200      500        0 500
+Benghazi                 300 1000 250       0
+Marble Arch            200      500 250      500
+*No one dump may contain more than 33%
+of the total supplies of each type listed.
+Each Airfield has 150 Ammo points, 350 Fuel
+points, 25 Stores and 50 Water except
+Tripoli/Tunisia.

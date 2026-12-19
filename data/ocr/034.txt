@@ -1,0 +1,273 @@
+34
+Rating of 2L, and the Weather is Hot, so the
+31-40 column is adjusted one lower (—2 and +1
+= —1). The Player rolls a 33, consults the 21-30
+column and sees that 10% of his Truck Points (or 3
+Truck Points) have Broken down. He then checks
+for his Crusaders: they have a Breakdown Adjust-
+ment Rating of 1R, plus 1 more for the Hot
+Weather, adjusting the 31-40 column up to the
+51-60 column. The Player rolls a 61, and 33% (or
+1/3) of his Crusader I’s — or 7 TOE Strength
+
+Points — have Broken down.
+
+         [21.35] All Breakdown fractions are rounded up,
+      (as the 6.7 Tank TOE Strength Points in Case
+
+21.34 became 7). Exception: If the Player is check-
+
+ing for a unit that has only one TOE Strength
+
+Point, all percentage results of 10% are ignored.
+
+[21.36] All breakdowns must be distributed as
+
+evenly as possible amongst types of vehicles as well
+
+as different units. Thus, if two German Panzer
+battalions, each with different types of tanks (all
+
+German tanks have a Breakdown Adjustment
+
+Rating of zero) suffers 25% Breakdown, the
+
+Breakdown must be distributed proportionally as
+
+to all types of tanks and between the different
+
+Panzer battalions. °
+
+[21.37] Weather affects the Breakdown
+
+Rates/Columns as follows (consult also Section
+
+29.0):
+
+a. Normal Weather: No Effect.
+
+b. Hot Weather: For each Breakdown check,
+adjust one column higher (1R).
+
+c. Rainstorms: All Road Breakdown Point Values
+are treated as Track Breakdown Point Values.
+
+d. Sandstorms: If at least 50% of a unit’s Move-
+ment (calculated in Capability Points expended)
+in a particular Movement Phases, Retreat, Re-
+action, etc., is on a game-map with Sandstorms
+‘adjust the Breakdown column one higher (1R).
+
+[21.38] Breakdown Table
+
+(see Charts and Tables)
+[21.4] BROKEN DOWN VEHICLES
+| 16 |
+)  ae       |
+
+[21.41] Breakdown occurs (for the sake of
+
+simplicity) in the hex in which the units checking
+
+for Breakdown have ceased movement. However,
+if a unit checking for Breakdown started its move-
+ment within two hexes (with no Friendly units,
+
+Friendly ZOC’s; or impassable intervening ter-
+
+rain) of an Enemy combat unit /arger than a single
+
+battalion, then at least 50% of all TOE Strength
+
+Points that Break down must be placed in the hex
+
+in which that unit began movement.
+
+(21.42] When Breakdown occurs, the Player
+
+places a Broken Down Vehicle marker in the hex in
+
+which the Breakdown has occurred and records
+the necessary information on his Broken Down
+
+Vehicles Sheet. Broken Down Vehicle Markers are
+
+numbered so that the Player may keep track of
+
+what is represented by each different marker.
+
+[24.43] When a Truck Breaks down, its cargo
+
+stays with it, unless there are sufficient empty
+
+Trucks to pick up the slack. Players will note that a
+
+Motorized Infantry battalion that loses even one
+
+Truck Point that it cannot replace will become
+
+“‘un-motorized’’ because of the rule that the entire
+
+battalion (all TOE Strength Points) must be in
+
+trucks for the unit to be considered motorized.
+
+{21.44] Broken down vehicles have no Capability
+
+Point Allowance, nor may they participate in com-
+
+bat of any type. Broken down vehicles may be cap-
+tured (by the Enemy) — see Case 21.5 — or retriev-
+ed by the owning Player (see Towing, Case 21.6).
+
+[21.45] Supplies on broken down Trucks may be
+transferred to working Trucks in the same hex at
+the time of Breakdown at a cost of 2 Capability
+Points (the same as to load/unload). Infantry
+TOE Strength Points in broken down trucks may
+‘dismount’? (1 CP) from the trucks and start
+walking. Any Capability Points they have ac-
+cumulated while in a Truck count against their
+non-motorized Allowance of 10 (or 8), with the ex-
+ception that if they have used more than 10 (or 8)
+while motorized they are considered to have used
+only that 10 (or 8) — not more. If the men and/or
+supplies are to be picked up by Truck Points that
+were not attached to the unit which broke down at
+the time of Breakdown, there is a Capability Point
+cost for Loading.
+[21.5] CAPTURING BROKEN DOWN
+VEHICLES
+[21.51] Broken down vehicles may be captured by
+the Enemy. Players should differentiate between
+the capture of Broken down vehicles and (1) the
+capture of Destroyed Tanks (see Case 14.5); as
+well as (2) the Capture of abandoned vehicles.
+(21.52] At any time during movement, if a Friend-
+ly combat unit of battalion-size or larger moves
+adjacent to a Broken Down Vehicle marker that
+vehicle (or vehicles) is captured.
+[21.53] Broken down vehicles that are either
+stacked with Friendly combat units, HQs, or
+Engineers, or in a Friendly-controlled hex may not
+be Captured.
+[21.54] The capturing unit and the broken down
+vehicle must be adjacent through passable terrain;
+i.e., a German Panzer battalion at the bottom of
+an Escarpment could not capture Enemy Broken
+down tanks at the top of the escarpment because
+the German tanks cannot move across and up an
+escarpment hexside.
+[21.35] Captured Broken down vehicles may be
+placed (towed) a maximum of three hexes in any
+direction at the instant of capture. The path of this
+placement, which costs no Capability Points to
+any unit involved, may not be traced through
+Enemy units, Enemy Zones of Control or non-
+passable terrain. (Units being towed are con-
+sidered vehicles). Note: The capturing unit does
+not expend any Capability Points for this activity,
+and may indeed continue to be moved.
+[21.6] TOWING
+[21.61] All vehicles scheduled for repairs at a
+Repair Facility — including Broken down vehicles
+and destroyed tanks, whether retreived by the
+Friendly Player or captured by the Enemy Player
+— may be towed to a Repair Facility in order to
+undergo repairs.
+[21.62] Only vehicles not undergoing Field Repair
+(or any other type of repair) may be towed. All
+towing occurs in the Repair Stage, except for in-
+stances such as Case 21.55.
+[21.63] There are no towing vehicles (however, see
+22.6 and 22.7). Rather, each Broken Down Vehicle
+marker or Destroyed Tank marker may move 10
+Capability Points per Repair Phase. They may
+move only in the Repair Phase, and they may not
+React or Retreat Before Combat, etc. The marker
+is towed as though it is a Medium Truck.
+[21.64] No vehicle may ever be towed if it is in an
+Enemy-controlled hex with the exception of tow-
+ing at the instant of capture (see Cases 21.55 and
+14,53). This restriction applies at a// times during
+the Repair Phase. Friendly units negate Enemy
+Zones of Control.
+[21.65] Towing incurs no costs for Fuel, Stores or
+Water. Towed vehicles do not undergo
+Breakdown.
+pee Te st Oe Te NTT SET EST ST EN TT TL eT SO
+
+[21.66] A Broken down vehicle that unsuccess-        i
+fully undergoes Field Repairs may not be Towed in
+that Repair Phase.                                                            |
+{21.67] Broken down vehicles and destroyed
+“tanks must be towed towards the nearest Tem-
+porary or Major Repair Facility, if they are being            i
+towed.
+[22.0] REPAIR                                        |
+GENERAL RULE:
+Broken down vehicles and destroyed tanks may be               |
+Repaired and returned to action. Repairs may be
+undertaken in the field or at Temporary or Major             '
+Repair Facilities. Vehicle repair expends supplies.
+PROCEDURE:                                               |
+Vehicles may undergo Repair in the Repair Phase
+of the Operations Stage. The Phasing Player rolls
+one die for each type of vehicle he wishes to Repair
+and checks the variety of Repair Schedules, depen-
+dent upon the type of unit, the type of Repair
+(Breakdown or Destroyed Tanks) and the type of
+Facility. The dieroll results in the number of TOE
+Strength Points repaired (Field Repairs) or a
+percentage of the units which are successfully            :
+repaired (Facility Repairs). As Repairs are attemp-                2
+ted, supplies are expended, whether the repairs are
+successful or not. Repaired vehicles are returned to
+play in the form of Truck Points or Replacement
+Points — for Tanks and Recce units — (see Case            :
+20.2).
+CASES:                                                        |
+[22.1] WHICH VEHICLES
+MAY BE REPAIRED
+
+[22.11] A Player may attempt to repair all Broken                :
+down vehicles as well as any tanks destroyed in         :
+combat, whether they are his nationality or not.
+The only requirement is that he control the
+vehicles in question.
+[22.12] All repairs are undertaken in the Repair          |
+Phase of each Operations Stage. Only the Phasing
+Player undertakes repairs.
+[22.13] Repairs may not take place under the            |
+following circumstances:
+a. If the vehicles to be Repaired are in an Enemy-
+controlled hex, regardless of the presence of
+Friendly units in the hex. The only exception to
+this is if the vehicles are in a Major Repair
+Facility, in which case the presence of an Enemy                ,
+Zone of Control has no effect; or                :
+
+b. If there are no supplies available for Repairs          |
+(see Cases 22.2 and 22.3); or
+
+¢. The vehicles have been towed during the Repair                :
+Phase; or                                                      |
+d. The Weather is Rainstorm or Sandstorm for         :
+that hex. This does not apply to Major Repair
+Facilities.                                                      :
+[22.14] The Commonwealth Player may repair all
+his vehicles together (within the further restric-         :
+tions below). However, the Axis Player must
+repair German vehicles separately from Italian
+vehicles. Captured vehicles are also repaired
+separately.                                                        :
+[22.2] FIELD REPAIRS                            :
+[22.21] Players may attempt to repair Broken            |
+down vehicles in the field. Destroyed tanks may
+not be repaired in the field; they must be towed toa                  :
+Facility (exceptions: see Cases 22.6 and 22.7).
+[22.22] Field Repairs may take place in any hex in
+which there is a Broken down vehicle stacked with
+a Friendly unit of any type, even a Squadron             :
+Ground Support Unit (see Case 22.13a). Field             |
+Ne eee

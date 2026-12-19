@@ -1,0 +1,155 @@
+Copyright © 1979, Simulations Publications, Inc., New York, N.Y.,
+
+10010
+
+[6.3] CAPABILITY POINT EXPENDITURE SUMMARY
+
+Action
+
+  Detach aunit (Parent Formation and detaching unit)
+Attach an assigned unit (Parent Formation and attaching unit)
+Attach an unassigned unit (Parent F ormation and attaching unit)
+Absorb 2 TOE Replacement Strength Points (PF + absorbing unit)
+Enter a non-minefield hex
+Enter a friendly minefield hex:
+Any unit with an Eng unit
+Non-motorized unit, no Eng unit
+Motorized unit, no Eng unit
+| Enter an enemy minefield hex:
+_ Non-motorized unit with an Eng unit
+‘Motorized unit with an Eng unit |
+Non-motorized unit, no Eng unit.
+Motorized unit, no Eng unit _
+Break Contact                    -
+| Disengage
+| Be placed in Reserve |
+| Phasing unit:
+_ Barrage and/or an Assault other ee a Probe
+_ Undergo a Barrage
+Probe
+Non-Phasing unit:
+Barrage and/or undergo a Barrage and/or defend against an
+Assault other than a Probe
+Defend against a Probe
+Patrol
+Desert Raider Raid
+Attempt to Poison a water source
+Attempt to sweeten a poisoned water source
+Attempt to blow a supply dump.
+
+Draw water, load/unload troops and/or - supplies on trucks during
+an Organization Phase
+
+‘Draw. Water other than during an Organization Phase _
+
+Load/Unload troops and/or supplies on trucks other than during an
+
+Organization Phase
+
+Construct ; a Real OF Dunimy/Non-Dump Supply Dump.
+Construction/ Demolition of items other than Supply Dumps
+Railroad or inter port transport Of troops
+
+Transport of troops by air
+
+Paradrop paratroops _
+
+Paradrop commandos
+
+Commando amphibious landing
+
+Ready airplanes
+
+Capability
+Point
+Expenditure
+
+op
+
+1
+
+2
+
+1
+TEC
+
+0+ TEC
+1+ TEC
+4+ TEC
+
+24 TEC
+44 TEC
+4 + TEC
+CPA 4+ TEC
+
+5
+1/3 CPA
+
+Sori0 4 TEC ||
+
+10
+
+TEC = Expenditure listed on the Terrain Effects Chart for the hex’s terrain type. CPA=The unit’s
+Capability Point Allowance. *If the final adjusted differential is —4 or worse, the defending units
+‘reacquire’ two of the capability points they originally expended in order to defend if the units were
+
+not barraged nor engaged in barrage. Note that certain actions, while not requiring the expenditure of |   | :
+
+capability points, restrict a unit’s ability to expend Capability Points.
+
+[15.53] ORGANIZATION SIZE CLOSE
+
+ASSAULT MODIFICATIONS
+CHART
+Largest Unit On:
+
+Larger Side Is Smaller Side Ils Adjustment
+5 SP’s           3 SP’s             1
+5SP’s           2 SPs          2
+5 SP’s           1SP              4
+5. SP’s         —OSP |            8
+3 SP’s            2 SP’s              0
+
+2013 SP’s     ISP.      2
+
+2 or 3 SP’s          0 SP                4
+ISP              OSP             2
+
+Largest Unit Om=Each Player’s largest unit, in size-
+equivalents, actually taking part in the combat in the hex.
+Note that only those TOE Strength Points actually partak-
+ing of combat (although not necessarily Close Assault) in
+that hex contribute toward determining size-equivalency.
+If, for example, a battalion did not contribute at least 50%
+of its maximum TOE Strength Point Limit (due to being
+understrength, engaging in a Probe, contributing to at-
+tacks in other hexes, whatever), that battalion is con-
+sidered a shell, and may therefore affect the size-
+equivalent of any brigade or division it is currently attach-
+ed to. Larger Side Is/Smaller Size Is= Either Player may
+possess the largest unit in that combat. Note that the
+numbers of the various size-equivalent units engaging in
+this Close Assault do not matter. Only the size of the
+largest unit. 5,3,2,1,0 SP’s=The largest unit’s size in
+Stacking Points. Adjustment = The number of columns to
+be shifted in the Larger Size Player’s favor in that Close
+Assault.
+
+(16.6) PATROL
+oo  SURVIVAL TABLE
+
+TOE Steneth Point
+of Patrolling Force
+Killed 7 coped
+
+0/0-
+0/1
+1/0
+1/1
+
+ *If all Patrolling TOE Strength Points are
+
+_ from Recce units, subtract one front the
+die roll.
+
+_ 21ap51

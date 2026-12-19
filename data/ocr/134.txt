@@ -1,0 +1,67 @@
+ID                                       Anti-
+
+dd    i = =
+
+Close
+
+Anti-  Vulmer- Armor Assault Maximum
+Unit Type    Code  CPA  Air  Barrage Armor
+
+ability          Prictn         Off/Def TOE
+
+may assign up to two anti-tank TOE Strength Points               2
+
+Reconnaissance            hh              “45                -          es
+Battalion-Eq
+
+kk               45                -                  -
+
+rr                45                -                  -
+
+tt                   35                  1                    -
+
+Key: CPA = Capability Point Alowance. AA = Anti-air rating.
+Barrage= Barrage Rating. Amnti-armor=Anti-armor rating.
+Vulnerability = Vulnerability Rating. Armor Protection=-
+Armor Protection Rating. Close Assault Off/Def = The respec-
+tive Offensive and Defensive Close Assault Ratings. Maximum
+TOE = The maximum number of TOE Strength Points that the
+unit may contain. Note that this may be exceeded only due to the
+unit’s arrival/deployment TOE Strength. -=Not applicable
+(e.g., an infantry unit has no Vulnerability and may therefore
+not be harmed by anti-armor fire). ( )}= May not use that rating
+if there are any units in that hex that possess Ammo and non-
+parenthesized numbers for that rating. Note that Replacement
+Points do not prevent the unit from using this Rating. *The unit
+retains this Capability Point Allowance regardless of the CPA
+of the TOE Strength Points assigned. +If the unit is comprised
+entirely of US tank TOE Strength Points, its maximum TOE
+Strength is nine points. See Commonwealth Tank and Gun
+Characteristics Chart for a list of US tank TOE Strength Points.
+
+-       -       2       2/3. 8
+
+1      -     “20038    6
+
+-          -          2          3/3        4
+
+2                -                3                4/4            3
+
++ = The unit was historically supplied with enough trucks to en-
+tirely motorize its components. Note that only commonwealth
+battalion and company-equivalent units may be motorized. If
+motorized, only the unit’s Capability Point Allowance changes
+during the period of its motorization.
+
+Notes: 1) Beginning with the 1/39 Game-Turn, certain Recon-
+naissance units may be upgraded (see Case 20.5). 2) Beginning
+with the 1/75 Game-Turn, infantry battalions with ID Codes of
+‘k’ thru ‘t’ inclusive may be augmented by anti-tank TOE
+Strength Points (see Case 19.9). 3) Beginning with the 1/87
+Game-Turn, infantry battalions with ID Codes of ‘n’, ‘p’, ‘tr’
+and ‘s’ may be upgraded (see Case 20.77). 4) The two units with
+ID Codes ‘h’ and ‘j’ are non-motorized (although they may be
+motorized by assigning Truck Points and the SAS may be
+motorized by a Commonwealth LDG, Case 27.88), regardless
+of all references inthe game-rules to leg infantry giving only
+CPA’s of 8 & 10.

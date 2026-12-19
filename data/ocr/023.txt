@@ -1,0 +1,246 @@
+to hold off a small Enemy detachment, but it will
+most likely be overrun by anything larger.
+
+[15.2] HOW CLOSE ASSAULT OCCURS
+[15.21] Phasing units with Offensive Close
+Assault Ratings may Close Assault any Enemy
+units in adjacent hexes, unless Assault is pro-
+hibited by terrain (see Case 15.3). Units assigned
+to Anti-Armor may aot participate in Close
+Assault (however, see Case 14.23).
+
+;          [15.22] The Phasing Player announces which
+hexes he is assaulting, and both Players determine
+their respective total Points, The Phasing Player
+states whether his attack constitutes a Close
+
+;           Assault or a Probe (see Case 15.9), and then each
+individual assault is resolved sequentially, with
+results being taken as they occur.
+
+[15.23] An Enemy-occupied hex may be Close
+Assaulted or Probed only once per Combat Seg-
+ment, regardless of the number of units in that
+hex. The Phasing Player may not attack some of
+the units in that hex with one group and some
+others with another group.
+[15.24] As many units from as many hexes as are
+adjacent to an Enemy-occupied hex may attack
+that hex, terrain permitting. Furthermore, a Phas-
+ing unit may Close Assault more than one hex at
+the same time, as long as the assaulted hexes are all
+adjacent to both the hex from which the assault in-
+itiates as well as adjacent to each other. The units
+that may participate are listed in Case 15.1.
+{15.25] Any number of TOE Strength Points
+from a unit may be assigned to a given Close
+Assault (see Case 15.16); however, if the units
+making a given Close Assault have committed less
+than 50% of their available TOE Strength Points,
+that Close Assault is automatically considered a
+Probe and not a Close Assault. You must Close
+Assault with 50% or more of your available
+strength (although some of those Points may be
+directed elsewhere) to attack with a normal Close
+Assault (see Section 16.0).
+Example: A unit with a TOE Strength of 7 uses 2
+Points to assault Hex A and | Point to assault Hex
+B, withholding the other Point because of am-
+munition problems. Neither assault is a full Close
+Assault; both are Probes. If he used 3 Points
+         against Hex A instead of 2, both would be con-
+|        sidered Full Assaults, as he would have used at
+
+;                least 50% of his available strength somewhere.
+
+i            {15.26] Each Player determines which of his units
+
+:        are participating in a given Close Assault. Each
+
+,         Player then determines his Actual Close Assault
+
+Strength Points, as stated in Case 15.4. The defen-
+ding, non-Phasing Player now subtracts his total
+from that of the attacking, Phasing Player to
+achieve the Basic Assault Differential. Thus, if the
+Attacker has 6 points and the Defender eight, the
+Basic Assault Differential would be — 2.
+[15.27] The Basic Assault Differential is now ad-
+justed, where necessary, for Terrain Effects (Case
+15.3), Morale (Case 15.6), or Units Size Differen-
+tial (Case 15.5). These effects result in an adjust-
+ment of the Differential Co/umn (not the Differen-
+tial number) either one way or the other, and the
+cumulative effect of all these upon the Assault Dif-
+ferential produces an Adjusted Assault Differen-
+tial, which is then used to determine the results of
+the Assault. Consult the Procedure, Section 15.0.
+Remember, the two dice are read sequentially (6
+and 2= 62) not mathematically (6 and 2 = 8) in As-
+sault Combat.
+
+[15.28] In Close Assault (and Probe) only, if one
+Player has fewer than 5 Raw Assault Points, he is
+considered to have zero Close Assault Points, and
+the Differential is determined from that figure. If
+each Player has fewer than 10 Raw Strength
+Points, the Raw Assault Strength Points are used
+as if they were Actual Assault Strength Points (see
+also Case 15.51).
+
+[15.29] There is a possibility that one or both
+
+Players do not allocate any units to Assault. In
+
+such cases the following occurs:
+
+° If the Defender/Non-Phasing Player, for any
+reason, allocates no units to an Assault ail his
+units in that hex automatically retreat three
+hexes and earn three Disorganization Points
+(as if it had taken 30% losses) in addition to
+any DP’s earned by the move.
+
+® If the Attacker/Phasing Player does not al-
+locate any units to Assault there is no Assault;
+it is ignored. This can occur only under Case
+10.31 et seq;
+
+[15.3] TERRAIN EFFECTS
+
+ON CLOSE ASSAULT
+
+[15.31] The terrain which a defending unit oc-
+cupies, or which an attacking unit has to cross,
+may increase or decrease the differential in favor
+of the attacker/Phasing Player. Players should
+consult the Terrain Effects Chart (Case 8.37) fora
+complete list of all effects on Assault combat.
+[15.32] The terrain in a hex occupied by a unit is
+defending against full Close Assault or Probe
+either has vo effect on the Differential (e.g., Clear
+Terrain or Sand/Gravel Terrain) or it will decrease
+the Differential vis a vir the Attacker by a specific
+number of columns on. the Assault Differential
+Combat Results Table. Thus a unit defending ina
+Mountain hex against a Close Assault in which the
+Basic Assault Differential is + 4 will be Assaulted
+in the + 1 column, because there is a three column
+shift in favor of the Defender. (Players should
+note that a unit defending in a Salt Marsh hex
+shifts the column one in favor of the Attacker.)
+[15.33] Assaults across certain types of hexsides
+also decrease or increase the Differential vis a vis
+the Attacker/Phasing Player; e.g., a unit attack-
+ing through a Wadi hexside has its Attack Dif-
+ferential decreased by one, in addition to any
+changes for the hex the defender is in. If any units
+are attacking through a given hexside, the Dif-
+ferential is adjusted as if a// units were attacking
+through that hexside.
+{415.34] Certain terrain prohibits full Close
+Assaults or Probes by certain types of units.
+Motorized units may never assault up an Escarp-
+ment, even if it is crossed by a Track. (You may, of
+course, take your infantry out of the Trucks and
+then Assault.) Motorized units may not assault
+units defending in Salt Marshes. Any combat unit
+in the Zone of Control of an Enemy unit which it
+cannot attack must be retreated one hex, unless
+some other unit attacks that Enemy unit.
+
+{15.35] Terrain effects on Close Assault are
+
+cumulataive, with one exception. The defender
+
+may benefit from only one type of hexside (15.33)
+
+unless a unit is actually assaulting through a hex-
+
+side which contains two types of terrain. The latter
+is quite rare, occurring mostly down in the
+southern areas of the game-map where some of the
+wadis run along slope’ hexsides. (See
+B5810-B5809).
+Example: A unit in a Level Two Fortification ina
+
+23
+
+Rough Terrain hex being assaulted through a
+Ridge hexside would shift the Assault Differential
+six columns in favor of the Defender: two for the
+Fortification, two for the Rough Terrain, and two
+for the Ridge hexside. (This is obviously a good
+position, one that should be assaulted only after
+being softened up by Barrage and Air Bombard-
+ment).
+[15.36] Assaults down slopes or down escarp-
+ments benefit the attacker. (See Case 8.37, Terrain
+Effects Chart). If a unit is being attacked through
+both an up slope and a down slope hexside (this is
+quite possible in some areas of the game-map), the
+benefit to the attacker is offset by the benefit to the
+defender. Thus a unit defending in a hex that is
+assaulted through a down slope hex (+1) and an
+up-Escarpment hex (~3) would have an adjust-
+ment of —2 (~3 +1 = ~2) in favor of the
+defender.
+[15.4] COMBINED ARMS EFFECT
+
+ON ASSAULT
+The term ‘‘Combined Arms”? is used to describe
+the mutual support of tanks and infantry. Tanks
+(and tanks only — not recce or self-propelled ar-
+tillery, etc.) must be supported by an equal
+number of infantry to be completely effective.
+Thus, for each TOE Strength Point of tanks
+engaging in Close Assault, there must be an equal
+number of TOE Strength Point of infantry,
+machinegun, or heavy weapons units engaging in
+that Close Assault from the same hex. For every
+one to three TOE Strength Points of unsupported
+tanks, the Actual Close Assault Strength of the
+tanks is reduced by one, Thus, if two TOE Points
+of tanks, each with a Close Assault rating of 7 are
+assaulting unsupported, the Actual Close Assault
+Strength is reduced to zero. If there were four un-
+supported tank TOE Strength Points, their Actual
+Close Assault Strength would be reduced to two.
+In no case may the reduction be more than four
+Actual Assault Points. This applies both offen-
+sively and defensively.
+[15.5] EFFECT OF ASSAULTING FORCE
+
+ORGANIZATIONAL SIZE
+
+ON CLOSE ASSAULT
+Regardless of the Basic Assault Differential, the
+organizational size (battalion, division, etc.) has
+an effect on the relative strength in an assault. The
+greater disparity between the two opposing forces
+in terms of size of organization, the greater the
+benefit (in terms of a Column Shift on the Assault
+Differential Combat Results Table) to the larger
+unit. This is another rule that reflects the effects of
+organization and combined arms.
+[15.51] If, regardless of the Basic Close Assault
+Differential, one side has at least twice the number
+of Raw Close Assault Strength Points as the other,
+the superior side adjusts the Assault Differential
+on the Combat Results Table two columns (not
+numbers) in its favor.
+Example: 24 Raw Close Assault Strength Points (2
+Actual) assaults 12 Raw Close Assault Strength
+Points (or 1 Actual}. Normally, the differential
+(not taking into account any other effects) would
+be +1. However, because the attacker has twice
+the Raw strength of the defender, he would assault
+on the +3 Column. This adjustment always ap-
+plies, regardless of any other adjustment to the
+differential (exception: Case 15.54).
+[15.52] If the /argest (regardless of number of
+units involved) unit in terms of organization of
+one side in an assault is bigger than the largest unit
+organization on the other side there will be a col-
+umn shift benefitting the side with the larger unit.
+Unit equivalents apply here (see Case 9.2).

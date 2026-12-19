@@ -1,0 +1,58 @@
+__ [4.48] ITALIAN TANK AND GUN CHARACTERISTICS CHART
+
+Close Assasult
+
+_ Tonk Weapon Systems
+
+Heavy (90/53) _
+
+ee               oo                   Anti-            Armor          Fuel.
+Type                    CPA     AA       Barrage Armor — Vul       Prictn    Otf/Det. Rate
+CV 33(L3/35)                   25         0           -           0           -           1           1/2        1
+(L640.            25 0       -      4       -       2       2/2     2
+— M 11/39                 20       1        -        2        -        2        3/3      2
+—Mi40      20.    1      Z     3      :     3      3/3    2
+ M14/41                  20       1        -        3                3        3/3      2
+: Gun Weapon Systems
+65/17 Gun            15     -      5      0      3      -      1/1     1
+75/18 Gun Howitzer                is            =               6               0               5               =               1/0            1
+75/18 Gun*               20       -        6        6        4        3        3/3      2
+18/27 Gun.       15      S     6      Qe     4      -      1/1     1
+100/17 Howitzer           15       -        8        0        5        -        1/0      1
+105/28 Gun          15       =       9        1        7        =        i/t      i
+149/13 Howitzer          15      -       15      0       5       -       1/0     i
+Paar                  15           -             2             2             1             -             1/1          1
+149mm Vichy French            15          -            10          1            5            -           0/1         1
+| {85mm Rimhailo(Fr.) 15       -        13      0        3        is        0/0      1
+_ AntiTank
+| 41/32 Mod. 37             15       -        -        4        2        -        1/1      1
+Ant Ar             -
+Light 20mm M/35 Breda) 15          1            -           2           2           -           ad) 1
+Thigh)     “O04      1        =       2       2        -       Q/a) 4
+Heavy (75/46 Mod. 34)          15           2            -            (5)          2            -            avd) 1
+_&P Heavy               0+     2       -      6)      2       -       (D/Q) 0
+15       3        -        9        2        -        aya) 1
+
+:  CPA = Capability Point Allowance. AA= Anti-air Rating, in points. Barrage = Barrage Rating, in points. Vul= Vulnerability
+| Rating, in points. Armor Protection = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offen-
+/ sive and Defensive Close Assault Ratings in points. Fuel Rate= In Points. BAR = Breakdown Adjustment Rating in number of
+column shifts to the right (R’) or none (‘0’) when determining breakdown for these vehicles.-= Not applicable or zero.
+| © )= May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating.
+
+Note that replacement points do not prevent the unit from using this rating, *Semovente self-propelled 75/18 gin. These proved
+
+Jo the one of the best weapons the Italians had. ** The 75/27 guns have an anti-armor rating of zero until the first Operations
+_ Stage in Jan of 11942 (Game-Turn 63), **" This is comprised of 81mm mortars and light (37mm, etc.) anti-tank guns. Itis the on-
+_ dy Italian Gun Weapons System that may be airdropped. ****These 0+ CPA anti-aircraft-TOE Strength Points were without
+
+organic transport rather than being encased in cement bunkers. They may be moved if sufficient truck points are assigned to
+motorize the unit, Note, however, that those assigned to the Tobruk Ist thru 5th CD Artillery Groups are part of immobile units
+
+|_| and may not be moved unless the artillery TOE Strength Points are entirely eliminated. The only 0+ CAP TOE Strength Points
+| inthe entire game of CVA are initially deployed at Lobruk, Benghazi and Benina.
+
+BAR
+2R
+
+IR
+iR

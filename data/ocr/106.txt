@@ -1,0 +1,55 @@
+11
+40.4] SCRAMBLE TABLE
+iva.                      :        oe           oe                 [49.19] FUEL CONSUMPTION CHART
+Distance    0...2      3,4      5,6      7,8      9,10 =11...15
+Scramble 6      5      4     3      3    4    :     CP’s Expended         Vehicle’s Fuel Consumption Rate
+:       :              :                                  8           in Movement       i       2       3       4       5       6       7
+| Distance = Distance in hexes (o the Target Hex. Seramble= A die roll equal to                         :
+| or less than the number listed successfully Scrambles that Squadron’s planes.             1                         0.2       0.4       0.6       0.8       1.0       1.2       ld
+:                          :                     oe                           2                 0.4     0.8     1.2     1.6     2.0     2.4     2.8
+3             0.6    12 18    2.4    3.0   3.6    42
+4                 0.8     1.6     2.4     3.2     4.0     4.8     5.6
+(5                ad       25.3.    4       > 6 7
+10                  2       4       6       8      10      12      14
+15                  3       6. 9.     AZ 15 18      21.
+(42.27, AIR RECONNAISSANCE OF                             20                4       8      12      16      20 AB
+LAND UNITS TABLE                                      25                JS      10      15 20. 2s 30 35
+bie        12 34 56 7 8 9 0 WM 2 134+       a                  :      a      a      oe  ae     5      -
+Reveal 0    1 2    304 8 8    7    8. All     40             “8    16 24.~—SO3:t«wO    48    56
+Add te to the ae roll ie wrery ye Panes completing the Reconnaissance Mis         45                           9.      18        a7        36        45        5A        63
+sions (ignore fractions). Reveal= Number of battalion-equivalents revealed.    .              i         “                  i
+All= Reveal all units in the hex, regardless of size-equivalency.                         50                    10       20       30       40       50       60       70
+#= The number of Fuel Points consumed by each vehicle.
+
+[41.39] MINING HARBOR BY PLANE TABLE
+Bombload Capacity:      0...5    6...10 11...15 16...20 21...25 26...30 31+
+‘Harbor Mined: sO      i 2 Be
+Bombload Capacity: The average Bombload of the six planes attempting to Mine the Harbor.
+Harbor Mined: If the die roll is equal to or less than this number, the Harbor is Mined.                           [46.4]  FLAK ADJUSTMENT
+CHART
+Nr. non-Fighter       Columns Adjusted
+Planes         in Favor
+of Player Firing AA
+oe  _. ee               1 to 23  0
+-    —                           24 to 47   1
+[45.4] AIR-AIR COMBAT MANUEVER                                                      seanemomieatcaas
+          ADJUSTMENT CHART          :        :                  ormore 3
+Manuever Differential: = 00,1..3      7 (8141500 21a
+Adjustment:              0         1         2        3        4        5
+Manuever Differential:  The absolute difference beeen the Manuever Ratings of the two. planes.
+Adjustment;  ‘The amount added to (subtracted from) the TacAir Rennes of the plane with ue es
+ (ower), Manuever Revie) inthe Air-Air compat                                       :
+[45.5] TACAIR KELL
+Adj TacAir Diff:
+918 -5..-12 -2..-4 -1 6 41 42 43 34°45 46 47 48 490 4b ai
+or   So   oe    ee   oe    oo  Or
+less                    SS            :     :      :     oe       more
+Kill; ona            11                 12            13       14       15       16       22       24 26                 34       36       43       46       53            56
+
+Adj TacAir Diff: The result of subtracting the defender’s (modified)
+TacAir Rating from the total of the attacker’s (modified) TacAir Rating
+plus the Manuever Adjustment (which may be a negative number) for
+
+those two planes. Kill: A dice roll, read sequentially, equal to or less than
+that number results in the elimination of the defending plane. na=The
+defending plane may never be eliminated.

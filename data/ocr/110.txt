@@ -1,0 +1,83 @@
+16.
+
+[94.5] EQUIVALENT
+WEIGHTS CHART |
+In Tonnage
+
+Supplies by Naval Convoy, Interport
+Transfer, Railroad or Air Transport:
+
+Equivalent
+
+_ One Point Of        Tonnage
+Ammo                 4
+
+Fuel                     18
+Stores                  1
+Water            1/6.                        |
+One Replacement Point By          Equivalent Tonnage
+Axis Naval Convoy           -        Varies, see Axis Replacement Pool
+Interport or Railroad                   na (See below)
+Air   : :         2"                    :
+Truck/Motorization Point by         Equivalent Tonnage
+Axis Naval Convoy         aries, see Axis Replacement Pool
+Railroad        _                       n/a (see below)
+Interport         a i
+Air                                          P
+oS                    Im Stacking Points _
+
+  Rallroad/Unterport      Stacking Point Equivalent
+Truck/Motorization Point}                    1/10
+
+: Replacement Point = IS
+Squadron Ground Support Unit      1/2
+
+‘Unitof Stacking Points __                 12
+
+Key: n/a = Not applicable. P — Prohibited. * = Note that only infantry-class replace-
+ment points may be transported by air. {=Only applies to unattached points or
+those attached points in excess of the sum total of the TOE Strength Points compris-
+ing the Parent unit to which they are attached. — = Only applies to points being
+transpoited by rail that are unattached or those attached points in excess of the sum
+total of TOR Strength Points comprising the Parent unit to which they are attached,
+
+[55.3] PORT CAPACITY AND EFFICIENCY LEVEL CHART
+
+Stacking Poimts: The number of stacking points of
+items that may be shipped in and may be shipped out
+in one Operations Stage. Maximum Tonnage: The
+
+Stacking Points                                                               total tonnage of supplies that may be shipped in
+
+Efficiency                      Maximum                                                   and/or out in one Operations Stage. Efficiency
+
+Port                    Level       In    Out     Tonnage                                              Level: A rating expressing a port’s ability to absorb
+
+damage without being affected. A loss of one level of
+
+Tripoli                      10           10      15         15,000                                                      efficiency decreases the port’s capacity by a fraction
+
+:                                                           :                                                                              equal to one over the listed efficiency level. Note that
+
+Bizerta*                      10     :      10       15           3,333                                                           reinforcements are never affected by a port’s capaci-
+
+Alexandria                10            §      10        15,000                                                     ty or current efficiency; that the stacking points
+
+:                                                                        handled and tonnage handled by a port have no ef-
+
+Tobrukt               5 :        I      3       1,700                                      fect upon each other; and that replacement points
+
+Benghazi                    3            2       5         2,500                                                    shipped by an Axis Naval Convoy are off-loaded by
+
+Mersa Matruh            |           t       3           250                                                the Stacking Point schedule, not the maximum ton-
+
+:                                                                                                                     nage schedule. *May not be used by the Axis Player
+
+Bardia                           1              Of       1              400                                                              before Game-Turn 35, at which point he may roll for
+
+Solhim                    j          (Os2     J           950                                              activation. }Begins the campaign with an efficiency
+
+below the listed five due to the San Girogio partially
+
+Derna                         1           na        1             300                                                       blocking the harbor. {Any one unit of zero Stacking
+All others                  ]          na     na           100                                                 Points may be shipped in.

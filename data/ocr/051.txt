@@ -1,0 +1,209 @@
+-—
+4
+taneously resolve any anti-armor fire, extract-
+ing any casualties. Destroyed tank markers are
+deployed as required.
+f. Close Assault Step: Close Assaults are resolv-
+ed in any order as determined by Player “A.”
+He announces which of them are actually probes
+after each is resolved.
+4, Reserve Release Segment: Player ‘‘A’’ may
+release any of his reserves that he wishes to. ~
+J. Truck Convoy Movement Phase
+Player ‘“‘A’’. may move his Second and Third Line
+(unattached) Trucks, replacement points and any
+POW’s and Guards.
+K. Commonwealth Rail Movement Phase
+If Player ‘‘A’’ is the Commonwealth Player, he
+may utilize rail movement (see Case 8.7) to move
+land units or supplies. Otherwise this Phase is
+omitted.
+L. Repair Phase
+1. Towing Segment: Player ‘‘A’’ may tow broken
+down and recovered vehicles.
+2. Maintenance Segment: Player ‘‘A’’ may at-
+tempt to repair broken down, or destroyed
+vehicles which were not towed in this Phase.
+M. Patrol Phase
+If the Phasing Player has not engaged in Assault,
+he may use patrols for reconnaissance purposes.
+At this point, Phases G, H, J, K, L, and M are
+repeated, except that for ‘‘Player ‘A’”’ read
+“Player ‘B’’’,
+V¥. SECOND OPERATIONS STAGE
+Both Players repeat all facets of the First Opera-
+tions Stage.
+VI. THIRD OPERATIONS STAGE
+Both Players repeat all facets of the First Opera-
+tions Stage.
+VIL. STRATEGIC AIR RECOVERY STAGE
+A. Return to Base Phase
+All surviving planes from missions flown in Stage
+Il are returned to their base or origin if possible.
+B. Aircraft Maintenance Phase
+Both Players may attempt to ready planes that
+have flown missions during the Strategic Air
+Stage.
+VU. END OF GAME-TURN
+You have now completed one full Game-Turn,
+replete with airplanes and sandstorms and the lot!
+Congratulations. You may put in for a transfer,
+but before doing so, keep in mind that the Russian
+Front is the only other active Theatre.
+[34.0] THE AIRCRAFT
+GENERAL RULE:
+Players will be handling individual aircraft in
+CNA, each type of plane having its own
+characteristics. There are, basically, seven dif-
+ferent types of planes: fighters, fighter-bombers,
+bombers (also classified as to night bombing
+capabilities), dive-bombers, transports, pure rec-
+connaissance (some planes with additional
+capabilities may also fly recon), and flying boats.
+These planes can perform a variety of missions, all
+of which fit into one of the following roles: patrol
+(support of other planes), combat (bombing or
+strafing), recon, or transport.
+Each plane is assigned to a specific squadron,
+whose Squadrons Ground Support Unit (base) is
+placed on the game-map — usually in an air facili-
+ty (airfield, air landing strip, flying boat basin or
+flying boat alighting area). The Squadron Ground
+Support Unit (SGSU) services the planes for that
+squadron. The planes themselves are rated as to
+
+range, tactical air combat, bomb  load and/or
+transport capacity, maneuver capability, fuel con-
+sumption and mission capability. Fighters are also
+assigned individual Pilots. Planes are useful only if
+they have been fueled and refitted after a mission.
+CASES:
+[34.1] AIRCRAFT CAPABILITIES
+{34.11] Range
+A Plane’s range is the maximum distance, in hex-
+es, that it may be flown fo a hex io perform a mis-
+sion. It is also the maximum distance from which it
+may return to a base from a mission. There is one
+exception to this: planes flying a transfer mission
+(simply moving from one air facility to the next)
+may be flown a distance equal to twice that of their
+listed range. Example: An Mel09E based on a
+Landing Strip in hex C3101 may fly to hex C3133
+for a strafing mission — a distance of 32 hexes,
+within its Range of 41 — and then fly back to its
+squadron base at C3101. The Mel09E could not
+be flown from the mission hex to an Axis airfield
+in A0915 for two reasons: it is too far away and,
+generally, all planes must return to their Base of
+origin. Planes may not save hexes not  flown
+(within a plane’s Range) going out and use them
+coming back (e.g., the Me109E flies only 10 hexes
+to a Mission; it still has a Range of 41 on its
+Return, not 41 + 31 — the hexes not used flying fo
+the Mission hex.
+[34.12] Certain aircraft have more than one listed
+Range, usually as a result of an increased fuel
+capacity or bombload. Players are free to choose
+whichever range load they wish.
+[34.13] Tactical Air Combat (TacAir)
+This is the aircraft’s combat rating vis a vis other
+aircraft, based on the number and type of arma-
+ment carried by the plane. A unit with a paren-
+thesized TacAir Rating (3) may not initiate air-to-
+air combat.
+[34.14] Bombload Capacity
+This is the number of Bomb Points, called tonnage
+(but not actually in tons), that a Plane can carry. If
+a Plane can carry torpedoes that fact is listed along
+with the bombload capacity.
+[34.15] Transport Capacity
+This is the capacity of the plane, given in TOE
+Strength Points (infantry) and/or tons of supplies
+(see Case 54.5 for tonnage equivalents).
+[34.16] Maneuver
+This is a somewhat abstract rating that simulates
+the ability of a plane to fly faster, higher, and with
+greater agility than other planes. Maneuver ratings
+are always considered in relation to other planes.
+Maneuver ratings are used to modify Basic TacAir
+Differentials.
+[34.17] Fuel Consumption
+This is the number of Fuel Points a plane requires
+to perform any mission or emergency flight (see
+Case 37.3). All Fuel Points are consumed during a
+mission, regardless of the type or distance of the
+mission.
+[34.18] Mission Capability
+These are the types of missions that the plane can
+undertake. Planes may only undertake missions
+for which they have capability. For a more com-
+plete description, consult the Section on missions,
+39.0.
+[34.19] All aircraft Ratings are listed on the Alr-
+craft Characteristics Chart, 34.6. No aircraft
+counter contains any numbers; players keep track
+of all ratings on their various sheets. ,
+
+[ricrer | | richter | | Fichter | | FIGHTER |
+i        : |        1 | Monoplane |} 4 = Biplane |       /
+|     t   (pry rl.
+[34.2] FIGHTERS          =.
+[34.21] Fighters, as a class of plane, include     :
+fighters (F) as well as fighter-bombers (FB).     :
+Fighter-bombers may fly either as a fighter or      :
+bomber, but not both at the same time. Thus a        :
+fighter-bomber on a bombing mission may not       |
+break off to initiate air-to-air combat, although it
+may defend against such normally.
+(34.22] Fighters and fighter-bombers usually fly
+Combat Air Patrol (CAP) missions; i.e., support
+and protection for bombers or a ground facility.
+Certain fighters may also strafe Enemy
+units/facilities. See the individual missions for
+details.                                         |
+[34.23] Every fighter and fighter-bomber  is
+assigned a pilot (see Case 40.1). Pilots affect the        /
+plane’s air-to-air combat capability.
+[34.24] Certain fighters/fighter-bombers may fly
+reconnaissance misssions. Fighters and fighter-
+bombers flying recon may not initiate air-to-air
+and may not bomb.
+| BOMBER |  | somBER | | _DIVE          :
++      |  Bomber |       ,
+[34.3] BOMBERS
+[34.31] Bombers, as a class of plane, includes      ,
+bombers, dive-bombers and fighter-bombers.                    |
+[34.32] Most Bombing Missions are concerned
+with dropping bombs (air bombardment) on       |
+targets in order to destroy, reduce or otherwise in-           |
+capacitate them. Different bombers have varied
+capabilities ds regards this.                                                |
+[34.33] Bombers, in and of themselves, are usual-
+ly considered as one or sometimes more of the
+following: Bombers, Night Bombers (NB), Dive       |
+Bombers (DB), Torpedo Bombers (TB).
+[34.34] Dive-bombers are the same as regular
+bombers, with one difference: they can perform
+two Missions at once. Dive-bombers may both
+bomb and strafe the same target.
+[34.35] Bombers may never initiate air-to-air
+combat; they may only defend if attacked.
+However, bombers may increase their TacAir
+Ratings if they fly in large formations (see Case
+45.36).
+[34.36] Certain bombers are capable of transpor-
+ting (TT) personnel or supplies.
+| BOAT |    BOAT |
+[34.4] FLYING-BOATS (SEAPLANES)
+Several planes in the game are flying boats, or
+seaplanes (FlyBt). These aircraft have all the nor-
+mal range of capabilities that other planes have,
+with one exception: they may not be based in, take
+off from, or land in airfields or air landing strips.
+They must use flying boat basins or flying boat
+alighting areas.
+[34.5] TRANSPORTS        ——
+[34.51] Both sides are given planes of minimal
+combat value that are used for transporting (TT)
+personnel and/or supplies.
+ee EE TE tT Creo

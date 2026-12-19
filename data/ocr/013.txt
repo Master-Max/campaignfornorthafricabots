@@ -1,0 +1,268 @@
+ee ee
+0+ may be motorized by assigning one Medium or
+one Heavy Truck Point per TOE Strength Point of
+Artillery.
+[6.2] COHESION
+Cohesion represents a unit’s state of exhaustion
+and disintegration (Disorganization) or elation
+(Reorganization). A unit with a Cohesion Level of
+“‘Q’? is its normal self. A unit in Disorganization,
+with a minus Cohesion Level, has probably been
+exerting itself beyond the normal call of duty,
+while a unit with a plus Cohesion Level
+!       (Reorganization) has been winning battles. The
+Cohesion Level of a unit affects its Morale Level at
+          the instant of combat, which in turn will affect its
+            performance in that battle. (See Section 17.0).
+/         [6.21] Whenever a unit exceeds its CPA within a
+:       given Operations Stage it earns Disorganization
+       Points (DP’s). For each Capability Point that a
+             unit uses over its CPA it earns one Disorganization
+            Point. Thus, a unit with a CPA of ‘15° that uses 18
+CP’s in an Operations Stage earns three DP’s. [A
+unit may also earn DP’s as a result of combat.] Ifa
+          unit (Parent Formation as well as all units in that
+           formation) suffers losses of 30% or greater in any
+        one Close Assault it earns three DP’s. (See also
+|          15.29b).
+|       [6.22] DP’s are used to decrease the Cohesion
+           Level of a unit. Thus a unit with a Cohesion Level
+|          of —1 that earns three DP’s now has a Cohesion
+|        Level of — 4. DP’s accumulate from Segment to
+|          Segment; they may be negated only by certain ac-
+        tions on the part of the unit (See 6.23). Further-
+more, DP’s are credited immediately — not at the
+end of an Operations Stage. Example: the Ist
+RNF, with a CPA of ‘8’ and a Cohesion Level of
+— 2 has expended five CP’s in a Movement Seg-
+ment. It then assaults an Italian unit, expending
+the five CP’s necessary to do so. The Ist RNF has
+thus exceeded its CPA by two, earning 2 DP’s and
+reducing its Cohesion Level by that two to —4.
+The decrease in the Cohesion Level takes place
+before the Close Assault is resolved and the Ist
+RNF uses its new Cohesion Level of —4 in com-
+:        puting any changes to Morale.
+         [6.23] A unit’s Cohesion Level may be increased
+|        by earning Reorganization Points (RP’s). Under
+|           no circumstances, however, may a units Cohesion
+       Level ever go higher than plus ten (+10). RP’s
+       earned are added to a unit’s Cohesion Level in
+             such a way as to make it ‘‘better’’. Thus a unit with
+|           a Cohesion Level of — 3 that earns five RP’s has a
+|        new Cohesion Level of +2. RP’s, like DP’s, are
+               applied immediately.
+       [6.24] RP’s are earned under the following cir-
+|     - cumstances:
+:          1. For each Operations Stage in which a unit uses
+        absolutely no CP’s (except for a unit undergoing
+Training or conducting Training; see 18.3) that
+unit earns five RP’s. However, no unit may ever
+increase his Cohesion Level above’ ‘0’ by this
+method. Thus, a unit with a Cohesion Level of —1
+that uses no CP’s for an entire Stage would have a
+Cohesion Level of ‘0’ at the end of that Stage (not
++4),
+2. For each Close Assault in which a unit par-
+ticipates where the defending upit vacates its hex
+completely as a direct result of that Close Assault
+(not Reaction or Retreat Before Assault) that unit
+(victorious) earns fhree RP’s.
+[6.25] A unit with a positive Cohesion Level (e.g.,
++3) may have its Basic Morale increased in a given
+Close Assault, while a unit with a negative Cohe-
+sion Level (e.g., —12) may have its Morale
+lowered for a given combat (see Case 17.2).
+[6.26] A unit with a Cohesion Level of ~26 (or
+worse) may not move, attack, or defend. If an
+enemy combat unit moves adjacent to it it Sur-
+
+renders, regardless of the size of the enemy unit.
+Such ‘‘disorganized’’ units may, however, refuel,
+and they do consume Stores and Water. (Note,
+that a unit may get a level of worse than ~— 26 if it
+performs a sing/e action, such as an attack that
+would jump it past the — 26 level.)
+[6.27] If a Player has more than one unit (or in-
+dividual combat counter) in a given Close Assault,
+and those individual units have different Cohesion
+Levels, then the Cohesion Level of the largest (in
+terms of type: division, brigade, etc.) unit prevails.
+(Use the Stacking Points to determine the
+“Jargest’’ unit.) When determining any adjust-
+ments to Morale through Cohesion Level, if there
+is more than one ‘“‘largest unit’’, then the Cohesion
+Levels of all “largest units’? are added together
+and divided by the number of contributing
+counters.
+Example: Three brigades are assaulting an enemy
+unit. The Cohesion Level of the Brigades is — 4,
+—1 and +3, respectively. The Player adds the
+three together (—4 + (—)1 + 3 = —2, and then
+divides by three (—2 + 3 = —1, rounding to the
+nearest whole number). The Cohesion Level for
+that battle is thus — 1.
+[6.28] If a Parent Formation has many units
+within it that have different Cohesion Levels the
+largest unit within the Parent Formation prevails,
+as per Case 6.27.
+Example: An extreme example — and one not like-
+ly to occur — is one where a Parent Formation has
+three Brigades, all with different Cohesion Levels;
+in addition, one of the Brigades contains three bat-
+talions, each with a different Cohesion Level. The
+Cohesion Level for the latter Brigade would have
+to be determined before averaging the three
+Brigades to get the final Cohesion Level. Again,
+this will rarely — if ever — occur.
+[6.29] Notwithstanding anything said in 6.27 or
+6.28, each unit’s Cohesion Level is kept track of
+individually. As most units ina Parent Formation
+will have the same level at all times, this will not
+prove to be too big a problem.
+[6.3] CAPABILITY POINT
+COST SUMMARY
+(see Charts and Tables)
+17.0] INITIATIVE
+GENERAL RULE:
+Initiative is an abstract, numerical rating represen-
+tative of the strategic leadership capabilities of a
+' given army. It is used, in the game, to determine
+who has the choice to act first within a given
+Operations Stage. The fact that a Player has the
+ability to choose when he will move is a great ad-
+vantage, and the army with better initiative will
+often find that it has the upper hand operationally
+— if not materially.
+[7.1] THE MECHANICS OF INITIATIVE
+[7.11] The Player who has ‘“‘Initiative’’ for a
+Game-Turn may choose whether he wishes to
+move first or last in a given Operations Stage.
+[7.12] The Player who will have the Initiative is
+determined at the beginning of each Game-Turn
+(not Operation Stage). The Player who gains the
+Initiative keepts that Initiative for all three Opera-
+tions Stages in that Game-Turn. Thus, the Player
+with Initiative may choose to move first in the first
+Operations Stage, last in the second stage and then
+first in the third Stage (which would give him, in
+effect, two “‘turns”’ ina row).
+{7.13} Each side possesses an Initiative Rating
+(7.2), which is dependent on the date of the Game-
+Turn.
+
+13
+
+[7.14] To determine which Player has the In-
+
+itiative for a given Game-Turn, each Player, in the
+
+Initiative Determinate Stage, rolls one die and
+
+adds his Initiative Rating to the result of the
+
+thrown die. The Player with the highest total (ties            /
+roll again) gains the Initiative. Thus, in October of              |
+1940, if the Italian Player, with an Initiative           |
+Rating of ‘1’, were to rolla ‘4’ and the Common-
+wealth Player, with an Initiative Rating of ‘3’,        |
+were to rolla ‘1’, the Italian Player would gain the             /
+Initiative by virtue of having a total of five (1 + 4
+
+= 5) to the Commonwealth total of ‘47 (3 + 1 =            |
+4). The Italian Player would now be able to
+
+choose, in his Initiative Declaration Phase,            '
+whether he wants to move first or last in the Opera-                 |
+tions Stage for each of three Operations Stages in            |
+the Game-Turn.                                                                /
+(7.15] The Player with Initiative for the first            |
+Game-Turn of a given scenario is usually predeter-                /
+mined, Check the individual scenarios for who has                 /
+the Initiative for the first Game-Turn.                                  |
+[7.16] For purposes of the Sequence of Play, the           |
+Player who moves first in an Operations Stage is           |
+called ‘‘Player A’’; the Player who moves last in           |
+an Operations Stage is called ‘‘Player B’’.                               |
+[7.2] INITIATIVE RATINGS CHART                       |
+This chart lists the Axis and CW initiative ratings             |
+for all units at any given point in the game. (See           |
+Separate Sheets)                                                     /
+[8.0] LAND MOVEMENT                     |
+GENERAL RULE:                                                        |
+In CNA, Land Movementis a function of the CPA                 |
+of a unit. Most Movement occurs during the            |
+Movement Segment of the Movement/Combat            |
+Phase. During the Movement Segment, the Phas-
+
+ing Player (i.e., the Player who is in the process of
+
+moving) may move as many or as few of his units
+
+as he wishes. They may be moved in any direction
+
+or combination of directions, limited only by their
+
+CPA’s, enemy Zones of Control, Terrain restric-
+
+tions and, in the case of motorized units, Fuel con-
+
+sumption and Breakdown. Under certain con-
+
+ditions (Reaction and Retreat Before Assault) the
+non-Phasing Player may move his units.
+PROCEDURE:
+
+Units are moved one at a time, or in stacks, tracing
+
+a path of contiguous hexes through the hex grid.
+
+As a unit enters each hex it must expend a portion
+
+of its CPA for entering that hex or crossing a par-
+
+ticular hexside. All terrain costs are listed on the
+
+Terrain Effects Chart (8.37). In addition to Move-
+
+ment costs, Players must pay attention to Break-
+
+down costs for vehicles moving through certain
+
+hexes (see Section 21.0).
+
+[8.1]. HOW TO MOVE
+
+UNITS
+
+[8.11] Units may be moved voluntarily only dur-
+
+ing the Movement Segments or Retreat Before
+
+Assault Step. Voluntary movement may never
+
+take place out of the Sequence of Play. Players
+
+should note that while Player A may be the Phas-
+
+ing Player, Player B has several opportunities to
+
+move his units during A’s Segment. All move-
+
+ment, of any type, expends CP’s. Furthermore, if
+
+the unit moving is a vehicle (armored units, self-
+
+propelled artillery and trucks), the Player must
+
+check for possible Breakdown (see Section 21.0).
+
+Units may move freely through Friendly units,
+
+with the exception of movement along roads and
+
+tracks (see Case 8.34).
+
+[8.12] Under certain conditions — usually combat
+— a unit may be forced to Retreat. This is con-
+sidered involuntary movement, in that the retreat-

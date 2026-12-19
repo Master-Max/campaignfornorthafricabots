@@ -1,0 +1,271 @@
+Nie —————————————————
+
+[60.22] Graziani’s Offensive
+
+This scenario starts with Game-Turn 1, OpStage 1;
+it ends with the conclusion of Game-Turn 6,
+OpStage 3. The estimated time of play is anywhere
+from 25 to 50 hours. Victory Conditions are listed
+in Case 60.71.
+
+[60.23]. The Italian Campaign
+
+This scenario starts with Game-Turn 1, OpStage
+1, and proceeds through the end of Game-Turn 20,
+OpStage 3. It includes Operation Compass
+(O’Conner’s counteroffensive). The estimated
+time of play is 90 to 150 hours. Victory Conditions
+are listed in Case 60.72.
+
+[60.3] AXIS FORCES
+
+[60.31] Italian Initial Deployment (Hex; Units)
+C4218: 1 CCNN Div (I; Att: I(M) [T; Ar/LTC]
+Trucks: 10 light, 25 medium, 10 heavy.
+
+C4120: 63 Cirene Div (I; Att: LXIII (L) [T;
+Ar/LTC]; Trucks: 45 medium, 5 heavy.
+
+C4020: 1 Libyan Div (DJ; Trucks: 10 light, 15
+medium.
+
+C3920: 2 Libyan Div (I; Att: IX(L) [T; Tvil/LTC);
+Trucks: 15 light, 15 medium.
+
+C3919; Aresca Regt (T; LTC, Det: all except
+XX); Trucks: 5 medium, 5 heavy.
+
+C3918: 62 Marmarcia Div (I; Att: LXIICL) [T;
+Ar/LTC]; Trucks: 40 medium, 5 heavy.
+
+C3617: Maletti Div (I; Att: II(M) [T, Tvl/LTC];
+Trucks: 5 light, 30 medium, 5 heavy.
+
+C4707: 64 Catanzaro Div (I); Trucks: 30 medium,
+Sheavy.
+
+C4507: 4 CCNN Div (1); Trucks: 10 light, 25
+medium, 10 heavy.
+
+Bardia (C4321): Trivoli Regt (T; LTC; Det: IIQVW)
+and IX(L)); Bardia Garrison; Trucks: 20 medium.
+Tobruk (C4807): HQ: Libyan Tank Command;
+Tobruk Garrison; Trucks: 5 medium.
+
+Benghazi (84827): Benghazi Garrison.
+
+Barce (B5504): Libyan Parachute Regt (I); Trucks:
+5 medium.
+
+Derna (85925): Derna Garrison.
+
+Mechili (B4921): Mechili Garrison.
+
+Giaribub (C1014): Giaribub Garrison.
+
+Bir Scheferzem (C3419): Scheferzen Garrison.
+
+Fort Maddelena (C3019): Fort Maddelena Gar-
+rison.
+
+el Grein (Ci715):.el Grein Garrison.
+
+Benina (A4829): Benina Garrison.
+
+Soluch (A4130): Soluch Garrison; X Cp (Ar).
+Anywhere in Libya: 1/1AR; 2/1AR; 3/1AR;
+4/1AR; XXI Cp; XXVI Cp 4/1AR; XXI Cp (Ar).
+Within 3 Hexes of C0716: Saharan Det (I);
+Trucks: 5 light.
+
+Anywhere on Map A or B: XVIIILib (1; *); XXX-
+IILib (1; *); and (all Ar) 147; 131; 2/24; 5/1; 6
+GaF; 16 GaF; 22 GaF; 42 GaF; 350 GaF.
+
+Tripoli: 2 CCNN Div (D; 3 CCNN Div (D; XXII
+Cp (Ar); XXIII Cp (Ar).
+
+Tripolitania: 4/10 Army (D.
+
+In addition, two TOE strength Points of Autoblin-
+da 40’s (recce, 1D Code ‘‘WW’’) may be attached,
+each point to any unit (but not both to the same)
+ignoring all regular unit composition restrictions.
+Or they may be deployed in Tobruk as regular
+(i.e., trained and fueled) replacement points.
+[60.32] Italian Air Strengths
+The following planes may be placed at any Italian
+airfields, landing strips, flying boat basins, etc.,
+within the capacities of those facilities. However,
+no planes start the game in Italy/Scily. Crete is
+unavailable (it is still British).
+
+Plane          Total Available Total Refitted
+CR 42                        65                  25
+CR 32                      70                28
+Ba 65                         10                   2
+Ba 88                     24                6
+SM 79                    133                 35
+SM 81                   17               4
+Ca 309                     56                 12
+Ro37Bis                   10                  6
+2801                         9                 9
+The Italian Player may not attempt to refit planes
+until Game-Turn 1, OpStage 2.
+Italian Pilots Available:
+Three’s: 3
+Two’s: 10
+One’s: 15
+Htalian SGSU Available: 39.
+[60.33] Italian Second-Third Lime Trucks
+The Italian Player receives the following trucks
+(Points). He may assign them and place them as he
+wishes; within the restrictions listed. (Original
+assignments may, of course, be changed as the
+game progresses).
+Location        Trucks Available
+(in points)
+Tripoli       25 Light
+140 Medium
+40 Heavy
+Anywhere in        30 Light
+Libya       100 Medium
+25 Heavy
+Any Air Fac-        10 Light
+ility         50 Medium
+The Italians have a major repair facility at Tripoli,
+and a temporary facility at Tobruk and Benghazi.
+[60.34] Axis Initial Supply Status: The Axis
+Player receives Dumps with the following supplies
+at the following locations:
+Supply (in points)
+Location             Ammo Fuel Stores Water
+Tobruk (C 4807)       200 2000     500       -
+Bardia (C 4321)         100 1000     200        -
+Benghazi                 100 250      100        -
+Derna (B 5925)            -     250       50       -
+Tripoli (box)             250 5000     250        -
+Dump 1*                1000 1500 1500 §©200
+Dump 2*                1000 1500 1000 200
+C 0716                  100      50      50       -
+*These and two Dummy supply dumps may be
+placed in any hex on map section C in Libya that is
+not within four hexes of a Commonwealth unit.
+In addition the Axis Player receives a total of 1200
+Ammo, 850 Fuel, 100 Stores and 100 Water Points
+which may be freely distributed among his air-
+fields,
+[60.35] The Italian Player may use all Axis coastal
+shipping counters. They start the game in Tripoli.
+[69.36] The Axis Player’s Strategic attacks on
+Malta are restricted to forces called for by
+Availability Level I (see the Axis strategic Com-
+mitment Chart, case 44.41).
+[60.37] The Italian Player must plan convoy runs
+for the remainder of September, 1940, prior to
+starting the game. He may only use lanes 2,3 and 6.
+Consult the Convoy Availability Charts to see
+what shipping the Italian Player has. He receives
+all reinforcements as per the Reinforcement
+Track.
+[60.4] COMMONWEALTH FORCES
+[60.41] Commonwealth Initial Deployment
+(Hex: Units)
+C4131: 2nd Scots Guards (I); 31st Field Arty Regt
+(4 In); Trucks: 10 medium.
+
+2/
+
+C3926: 1st Coy French Motor Marines; Trucks:
+2 medium.
+
+C3922: 3rd Coldstream Gds/(I); Ist Kings
+Royal Rifle Corps (I; 7Spt/7); 4th RHA (7 Spt/7);
+7th Medium Arty Regt; Trucks: 15 Medium, 5
+Heavy.
+
+C3721: 1st Royal Northumberland Fusiliers (I);
+3rd RHA (AT; 7Spt/7); Trucks: 5 medium, 5
+light.
+
+C3520: Ist RTR (7/7); Trucks: 5 medium.
+
+C3320: 2nd Rifle Bde (1; 7Spt/7); Trucks: 10
+medium.                                  ,
+
+C3020: 11th Hus (R; 7Spt/7); Trucks: 3
+Medium.
+
+13714: Matruh Garrison (1; Att: 1 Essex 23/70;
+Ist Durham Lt Inf 23/70; 1st South Stafforshires;
+Trucks: 5 light, 15 medium, 5 heavy.
+
+D3612: 7th Armored Division (Det: all 7 Arm
+Div. units listed above); Trucks: 5 light, 5
+medium, 5 heavy.
+
+13615: 4th Indian Division (Det: 31st Field Arty
+and 7th In Bde); Trucks: 5 light, 20 medium, 2
+heavy.
+
+E1829: 16th Inf Bde (70); Trucks: 20 medium.
+
+Alexandria (E3613 &/or 3714): HQ: 2nd New
+Zealand Division; 4th NZ Bde (2 NZ); 27th NZ
+MG Bn (2 NZ); 2nd NZ Cavalry (2 NZ); 4th NZ
+Fleld Arty Regt (2 NZ); Trucks: 10 light, 15
+medium, 5 heavy.
+
+Cairo and/or Helwan (E 1430): In Training: 6th
+Australian Division (Less: 19 Aus Bdg; 2/1AFld
+Arty; 2/2AFld Arty).
+
+Cairo: 8th Field Arty Regt; Ist Welch (1); Ist
+Cheshire MG Bn; 2nd King’s Own Ryl Regt (1).
+
+Anywhere on Map D or E: 8th Medium Arty           |
+Regt; 65th Anti-tank Regt; 149th Anti-Tank Regt;                 |
+9th Heavy AA; 15th Light AA; 57th Light AA.
+
+Note: lst Welsh counter bears the same colora-
+tion as Indian Units.
+
+Broken Down Vehicles
+Alexandria: 2 TOE of A9 Cruiser Tanks; 1 TOE of                 |
+A10 Cruiser tanks.
+[60.42] Commonwealth North African Air Force
+The following planes, SGSU’s and pilots may be
+placed at any Commonwealth N. African air
+facility, within the capacity of that facility.
+Total
+Plane                          Available       Refitted
+Lysanders                     12                8
+Bombays                      15               12
+Sunderlands                              18                       11
+Blenheim Mk. I’s           26             18
+Blenheim Mk, IV’s         12            12
+Blenheim Mk. IVF’s         9             5
+Gladiators                     36              30
+Hurricane Mk. I’s            6              4
+Morane 406’s*                 4               2
+Potez 63/11*                   2                2
+Valentia’s                       3                1
+*May be in the same squadron (Free French).
+Pilots Available: 1 Three, 5 Two’s and 8 One’s.
+SGSU Available: 14.
+[60.43] Commonwealth Second-Third Line Trucks
+The Commonwealth Player receives the following
+Truck Points; He may assign them and place them
+as he wishes, within the restrictions listed. (These
+will change).                               _
+Location                             Truck Points Available
+Any hex in                           40 Medium
+Cairo                                    10 Heavy
+Alexandria                           10 Light
+20 Medium
+Anywhere, maps                15 Light
+40 Medium
+5 Heavy
+Any Air Fac-                                5 Light
+lity                                     30 Medium
+20 Heavy

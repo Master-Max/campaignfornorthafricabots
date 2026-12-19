@@ -1,0 +1,31 @@
+[4.21] Sample Units
+Headquarters unit. Engineering capability, garrison indicator, HQ indicator and stacking point value, organization size, unit type, designation, parent formation (garrison location).
+Combat unit. Organization size, stacking point value, unit type, designation, parent formation.
+Axis coastal shipping unit. Naval transport capacity and designation.
+Commonwealth warship. Warship type, barrage/anti-air strength and designation.
+Squadron ground support unit. Designation and capability point allowance.
+Air facility marker. Facility type, capacity level (squadrons) and designation.
+Fortification marker. Level of fortification.
+Airplane class marker. (Sub-) class of airplane.
+[4.22] Unit Type Symbols
+Infantry-Type. Mechanized Infantry, Motorized Infantry, Motorcycle Infantry.
+---
+Motorized Machinegun, Motorized Heavy Weapons, Motorized Marines, Infantry, Commandos, Motorized Mountain Infantry, Airborne Infantry, Machinegun, Heavy Weapons, Marines.
+Tank-Type. Tank.
+Recce-Type. Camel Recon, Recon, Motorcycle Recon, Armored Recon, Armored Car.
+Artillery-Type. Artillery, Airborne Artillery, Self-propelled Artillery, Coast Defense Artillery.
+Anti-tank-Type. Anti-tank, Tank Destroyer, Anti-tank/Anti-aircraft.
+Anti-air-Type. Anti-air, Heavy Anti-air.
+Engineer-Type. Engineer, Railroad Engineer, Road Construction.
+Organization Size. I = Coy, Bty; II = Bn; III = Regt; X = Bde; XX = Div; BG = Battlegroup.
+Parent Formation Line. Italics indicate garrison; “-” indicates independent (no Parent Formation); “*” indicates that Parent Formation did not see service in North Africa; Maletti (e.g.) indicates Parent Formation; Tul/LTC (e.g.) indicates brigade/division Level Parent Formation; 288 SonIII (e.g.) indicates independent brigade-level Parent Formation.
+[4.23] Counter Summary
+Front / back labels. Trucks in Convoy (unattached, 2nd/3rd line), German Squadron Ground Support Unit, Commonwealth/Italian Squadron Ground Support Unit, Tank Delivery (CW)/Tank Recovery (Gm) Squadron.
+Axis POW’s / CW POW’s. Axis Prisoner Guards / CW Prisoner Guards.
+Desert Raider, Commonwealth Warship, Axis Coastal Shipping, Infantry Replacement Points, Gun Replacement Points, Tank Replacement Points.
+[4.24] Informational Marker Summary
+Game-Turn, Operations Stage, Initiative, Rain Storm / Sand Storm, Construction Underway, Supply Dump, Airfield, Air Landing Strip, Flying Boat Basin, Flying Boat Alighting Area, Temporary Repair Facility.
+Minefield (status unknown) / Real Minefield, Minefield (status unknown) / Dummy Minefield, Fortification Level 1 / Fortification Level 0, Fortification Level 1 / Fortification Level 2, Pinned / Road Ends, Construction Underway / Destroyed Road, Railhead, Blocked Harbor / Destroyed Railroad.
+---
+Repair Facility Damaged / Destroyed Road, Italian Fighter (single-wing), CW/German Fighter, Italian Fighter (biplane), Bomber, Flying Boat, Dive Bomber, Transport, Mined Harbor, Axis POW Camp / CW POW Camp, Destroyed Tank, Broken Down Vehicle, Abandoned Vehicle, Short of Stores and/or Water, Destroyed Pipeline / Off Road/Track, Air Bombardment/Artillery Barrage Impact.
+Destroyed Pipeline / In Training, Reserve 1 / Reserve 2, Town/Village Well Depleted, Engaged / In Contact.

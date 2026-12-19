@@ -1,0 +1,195 @@
+10
+
+[24.18] DEMOLITION CHART
+
+Item
+Fortification
+
+“Fake Minefield
+Real Minefield
+. Railroad |
+Road
+
+Repair Faciltiy
+
+ Water Pipeline :
+
+Air Facility
+
+Situation
+
+Reduce | Level
+
+Clear
+Clear
+
+Destroy
+
+“Destroy aC
+
+Dismantle
+
+Destroy.
+
+Reduce I Level
+
+Unit Required
+
+   Not allowed
+
+Any unit
+
+Any E or tank bn with 6+
+‘FOE of Scorpions
+
+Any E or inf bn with 3+ TOE
+
+ Not allowed: _
+
+AnyE
+
+HO E or any units with | -
+
+TOR
+
+Not allowed
+
+Port of Tobruk Unblock i Level  EbnorCHQE
+
+Port of Benghazi Unblock 1 Level           Total 2 E bn and/or CHQE
+Port (other)           Unblock 1 Level = EbnorCHOE
+
+Fake Supply Dump _— Destroy               Any unit
+
+Real Supply Dump Blow
+
+Nr. OpStages=Number of Operations Stages required to demolish the
+item. Any E= Any engineer battalion, engineer company, or headquarters
+with engineering capability. E bn=Engineer battalion. HQ E=Head-
+
+Any unit
+
+Nr. Op
+
+Stages
+
+1
+
+upon entry
+% of CP’s
+
+Restrictions/Commentary
+
+May be reduced by air bombardment or bar-
+rage.
+
+Cleared at the end of the Movement Segment
+in which it is entered.
+
+May also be destroyed by air bombardment
+or barrage.
+
+May only be destroyed. by air bombardment
+or barrage,
+
+May also be reduced by barrage or air bom-
+bardment. Recover 25 Fuel and 120 Stores
+when dismantled.
+
+May also be destroyed by barrage,  sttafing,
+and desert raider raids.
+
+Airfields may be reduced, but not destroyed,
+by desert raider raids and may be reduced by
+air bombardment.
+
+As ‘other’ port, except unblocking | Level
+requires 25 Ammo + 10 Stores.
+
+As ‘‘other’’ port, except unblocking 1 Level
+
+requires 100 Ammo + 50 Stores.
+
+This applies whether the port was blocked by
+mines or ships. Air bombardment damage is
+automatic. Requires 50 Ammo + 25 Stores to
+
+unblock 1 Level. .
+May also be eliminated by a desert raider.
+
+May be damaged by a desert raider raid, air
+bombardment, or barrage.
+
+quarters with engineering capability. CHQ E= Allied headquarters with
+engineering capability. Inf bn with 3+ TOE = Any infantry-type unit with
+at least 3 TOE Strength Points.
+
+_  Nationality
+
+5. 23]  SQUADRON CAPACITY
+
+CHART
+
+Ready ‘Reserve.
+
+Italian Squadriglia                                                 9                 3                 12
+
+German Staffel ©                   12         4        le
+Commonwealth Squadron (1940-41)                       4    16
+Commonwealth Squadron ee 43)                        6 24
+
+Total
+
+(38.37, AIRCRAFT REFIT TABLE
+A. By Plane:                    a
+            Commonwealth German Italian —
+
+Dice Roll to Refit         2...8       27 6
+
+#.. #= Plane refitted. Modifier: Add wot the dice roll if the plane
+
+is not assigned to the Squadron Ground Support Unit altcipung
+
+the refit,
+
+B. By Squadron:
+
+Dice Roll:                 123 4 5 67 89
+% of Planes Refitted:       100 80 70 60    50 40 33
+
+Modifiers: German Squadron Ground Support Unit add 1. Italian Ground Sup-
+port Unit add 2. Planes attempting refit not assigned to Squadron Ground
+Suport Unit attempting refit add 1.
+
+DIE             :                  1. 2
+
+. Blak/ Alr-Ar
+
+[45.6] PILOT AND PLANE
+_ RECOVERY TABLE |
+3.6
+
+Strafed:                      R.            R            L
+R&A L&A LEK
+
+Strafed = Any plane lost thru a destroyed result on
+the Strafing CRT may be rolled for. Flak/Air-
+
+‘Aire Only fighter/fehter-bombers and_ their
+
+pilots lost in plane-plane comabt or from Flak Fire
+may be rolled for, R= The plane is repairable.
+I= The plane is permenently eliminated. A= Phe
+pilot survives. K = The pilot is eliminated. Note
+that plane and pilot recovery may only be attemp-
+ted. and { Fuel and 1 Stores Point expended for
+each reparable plane, duriig the first eligible.
+
+_ Maintenance Segment/Phase after the plane was
+
+lost. A repaired plane is considered  unfueled,
+unarmed and unfit and normal maintenance may -
+not be performedon it until one Game-Turn has
+elapsed from this saving die roll, A surviving pilot
+may not be returned to his squadron until one
+Game-Turn after this saving die roll.

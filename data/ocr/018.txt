@@ -1,0 +1,233 @@
+18
+Assault Points do not exert a ZOC, whatever the
+organizational size of the unit. For this purpose,
+anti-tank units are always presumed to be Up
+Front (see Case 12.1).
+[10.16] The non-Phasing Player must inform the
+Phasing Player whether or nota particular unit ex-
+erts a Zone of Control if that unit could exert a
+Zone into a hex and a unit belonging to the Phas-
+ing Player either begins a Movement Segment in
+that hex or is moved into that hex.
+[10.2] EFFECTS OF ZONES
+OF CONTROL
+[10.21] ZOC’s extend into all hexes on the game-
+map, with the following exceptions:
+a. ZOC’s do not extend through All-Sea hexsides,
+Major River hexsides, or Lake hexsides; and
+b. ZOC’s do not extend through Escarpment hex-
+sides; and
+c. ZOC’s do not extend into any adjacent hex into
+which the unit wishing to exert the ZOC could not
+enter from its present location. (Example: a Tank
+Battalion could not exert a ZOC into a Salt Marsh
+hex unless there was a Track or Road connecting
+the two hexes.)
+[10.22] There is no cost in CP’s to enter an Enemy
+ZOC. However, see Section 10.3.
+[10.23] A unit must cease movement upon enter-
+ing an Enemy-controlled hex. The moving unit
+may not exit that Enemy-controlled hex until the
+next Movement Segment (within that Operations
+Stage or in the next Operations Stage). If a unit
+begins a Movement Segment in an Enemy-
+controlled hex it may leave that ZOC, at a cost in
+CP’s to Break Off (8.7). Units may not be
+retreated into a hex in an Enemy ZOC (exception:
+see Case 10.26).
+[10.24] No units may be moved directly from one
+Enemy-controlled hex into another Enemy-
+controlled hex. However, terrain permitting, a
+unit may always ‘‘advance’”’ into an adjacent hex
+vacated by an Enemy unit as a result of Combat,
+Retreat Before Assault, or Reaction. Such ad-
+vance is taken as part of movement in the ensuing
+Movement Segment and costs CP’s. (There is no
+literal Advance After Combat rule in CNA; this
+rule is simply an exception to the no-movement-
+into-Enemy-ZOC’s rule).
+[10.25] Friendly units may move through hexes
+adjacent to an Enemy combat unit that are not
+controlled by that Enemy unit’s ZOC. (See Cases
+10.1 and 10.21).
+[18.26] For al/ movement purposes, the presence
+of a Friendly combat unit in a hex negates the ef-
+fect of an Enemy ZOC. Friendly ZOC’s never af-
+fect Friendly units.
+[10.27] Opposing units exerting ZOC’s on each
+other are considered to be in each other’s ZOC.
+Furthermore, if opposing units exert a ZOC into
+the same hex that hex is considered to be controll-
+ed by both Players.
+{10.28] There is no additional effect when more
+than one unit exerts a ZOC into a given hex.
+[20.29] Truck Convoys may not enter an Enemy
+ZOC unless such hex is already occupied by a
+Friendly combat unit. Furthermore, no non-
+combat unit (i.e., bare HQ’s, Engineers, Air
+Squadron Ground Support Units, etc.) may ever
+enter an unoccupied hex in an enemy ZOC volun-
+tarily. If such a unit is alone in an Enemy ZOC at
+any time during the Enemy Movement/Combat
+Phase and it has no strength of any type, such
+Friendly non-combat unit is Captured.
+[10.3] ZOC COMBAT REQUIREMENTS
+(HOLDING OFF)
+{10.31] All hexes containing Enemy units exerting
+
+Zones of Control on Friendly combat units must
+be attacked—either by Artillery Barrage or by
+Close Assault.
+Note: A Probe (see Case 15.9) satisfies this re-
+quirement if the basic differential is — 4 or better.
+[10.32] As an exception to 10.31, if the Friendly
+units in such Enemy ZOC consist solely of Ar-
+tillery, anti-tank, or anti-aircraft (or non-combat)
+units, or there are other type units but they are pin-
+ned (12.42), these units do not have to attack as in
+Case 10.31.
+[20.33] Players may use a special ‘‘Holding Off’’
+Artillery Barrage to satisfy the requirements of
+10.31. (For experienced gamers, this is a
+sophisticated version of ‘‘Soaking Off’’.) Thus a
+Friendly Division that is in the ZOC of Enemy
+units from two different hexes may choose to Hold
+Off one of those hexes and Close Assault the
+other.
+[16.34] To perform a Holding Off Barrage, a
+Friendly Player must Barrage an Enemy hex with
+at least as many Actual Barrage Strength Points
+(i.e., Barrage Rating x TOE Strength + 10) as
+there are individual non-Gun (i.e., Artillery, Anti-
+Tank or AA units) Enemy battalion-equivalent
+combat units (units with /ess than 1 Stacking Point
+and Gun units do not count) in that hex.
+Remember, an Enemy Division may consist of,
+say, eleven battalion-equivalent units, so the
+Friendly Barraging Player would need 11 Actual
+Barrage Points to perform a Holding Off action
+against such a Division.
+[10.35] If, according to the precepts of 10.34, a
+Friendly Phasing Player can not Hold Off Enemy
+units ina given hex he must Close Assault that hex.
+(Remember Case 10.32). There is no minimum
+point requirement for a Close Assault.
+[10.36] If, for any reason, a unit can neither
+Assault nor Hold Off an Enemy unit, that Friend-
+ly unit must Retreat three hexes (playing all CP’s
+for such movement) and earn three Disorganiza-
+tion Points, in addition to any garnered by the
+retreat. Such retreat must place the retreating unit
+three hexes distant from the Enemy unit (no
+doubling back, etc.) and may not be made through
+any hexes in Enemy Zones of Control. If forced to
+enter an Enemy ZOC the unit Surrenders in entire-
+ty.
+[11.0] THE COMBAT SYSTEM
+COMMENTARY:
+CNA is an operational-level simulation, and it has
+been the history of operational games to have
+combat systems of a generally simple level (cf.
+Panzergruppe Guderian, Battle of the Bulge, even
+War in Europe). However, the combat system in
+CNA is a multi-layered sequence consisting of
+several steps, all of which have been designed to
+take into effect not only the characteristics of the
+individual types of weapons (small arms fire vis a
+vis indirect artillery fire, etc.) but also the unique-
+ness of desert warfare. This imparts a tactical
+flavor to combat without resort to actual play-outs
+of combat on a tactical level. Much has been
+abstracted (the major abstraction being artillery
+ranges), but there is still a wealth of information
+available as to relative strengths, compositions
+and capabilities of the different units. Above all,
+we have attempted to instill a ‘‘combined arms’’
+imperative in the combat system, with the result
+that unit composition is as important as actual
+strength. The CNA combat system requires some
+mathematical dexterity, but most of all it requires
+a good sense of organization and planning. Most
+Sand oP TPMT TEE VIETE RIS DOOMED SONAL ISD ISS BSS SOLES ISS SOE SEIS EDOP INC DRY OORT ESSE ERASERS IA
+
+Players will enter combat “‘blind,’’ knowing little
+about the Enemy. Knowing what to hold back and
+where to assign guns and tanks is all important.
+The Combat System may appear complex, but it is
+simply a matter of following the sequence and
+making the necessary calculations as you progress.
+This section should be referred to when under-
+going combat, at least until the mechanics of the
+sequence are well within the grasp of the Players.
+GENERAL RULE:
+
+During each Combat Segment, combat is man-
+datory between opposing units in adjacent con-
+trolled hexes. There are four basic types of combat
+activity: Barrage, Retreat Before Assault (non-
+Phasing units only), Anti-Armor, and Close
+Assault (offensive for the Phasing Player’s units
+and defensive for the non-Phasing Player’s units).
+Prior to the resolution of each type of combat, the
+Phasing and non-Phasing Players secretly allocate
+units to perform one or more of these activities, as
+they choose. The relative ability of a unit to per-
+form a combat activity is a function of its basic
+rating for that activity modified by its current
+TOE Strength Level (excepting Retreat Before
+Combat, which any unpinned units may perform).
+Each activity necessitates the expenditure of
+Capability Points.
+
+This Section discusses combat in general terms, as
+well as showing how the combat ratings are used.
+Combat resolution for each type of activity is
+discussed specifically in Sections 12.0 (Barrage),        .
+13.0 (Retreat Before Combat), 14.0 (Anti-Armor
+Fire), and 15.0 (Close Assault).
+
+PROCEDURE:
+
+Once all movement has ceased (i.e., the Phasing
+Player’s movement and the non-Phasing Player’s
+reactions), combat may occur. During a Combat
+Segment, the Phasing Player must attack all
+Enemy-occupied hexes which have units exerting
+Zones of Control upon Friendly units (see Case
+10.3). Any other Enemy units in hexes adjacent to
+Friendly units may be attacked subject to terrain
+restrictions on combat. After determining which
+units are undergoing combat, each Player decides
+which Gun-class units in hexes adjacent to Enemy
+units will be placed in a Forward position and
+which will be considered in a Back position (see
+Case 12.1). This is done ‘‘secretly,’’ each Player
+simply noting on either the TOE sheets or some
+other piece of paper the appropriate positions of
+his guns. Gun units remain in their specified posi-
+tions throughout that Combat Segment. Players
+now engage in Barrage. Each Player decides which
+of his units will Barrage which Enemy hexes (see
+Case 12.2), noting the targets secretly on a piece of
+paper. Any adjacent hex containing Enemy units
+may be barraged. Both Players now Barrage in-
+dividually, hex by hex, but casualties and Pinned
+results are taken after a// Barrages have been com-
+pleted. Players should note here any Barrages
+undertaken as Holding Off actions to satisfy ZOC
+combat requirements (see Case 10.3).
+
+The non-Phasing Player may now Retreat Before
+Assault with any of his units that were not Pinned
+during Barrage.
+
+Both Players now (and secretly, again) assign their
+units (including forward Gun-class units) to Anti-
+Armor and/or Close Assault roles. Any unit with
+an Anti-Armor rating may be assigned to the
+former. An individual unit may be assigned to
+both Anti-Armor Assault and Close Assault. This
+is done by dividing the TOE Strength Points of
+that unit between both types of Assault. However,
+an individual TOE Strength Point may never be so
+divided. Players may also choose to withhold un-

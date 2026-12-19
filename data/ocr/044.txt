@@ -1,0 +1,292 @@
+44
+[32.43] At the beginning of each Game-Turn, the
+Players plan for the arrival of their supply units.
+The Axis Player plans two Game-Turns in ad-
+vance, the Commonwealth four Game Turns in
+:        advance. Players may do as much planning as is
+necessary to that, with the exception of the starting
+Game-Turn of a scenario, Supply Units arrive on
+all Game-Turns (if permitted by the planning die
+/           rolls).
+;              [32.44] The Axis Player plans his supply using the
+following procedure. He consults the Axis Naval
+Convoy (00.00) and determines the appropriate
+fi             Availability Chart Tonnage Availability Letter for
+           the month in which he is planning (not the month
+;           in which it is arriving). He then consults the Axis
+Simplified Supply Availability Table. He rolls one
+die and cross indixes the roll with the column mat-
+ching the letter. The result is the number ‘of Real
+Supply Units he may bring in on Axis Naval Con-
+              voys two Game-Turns from then.
+:           [32.43] The Commonwealth Player plans his sup-
+             ply using the following procedure. He consults the
+           Commonwealth Simplified Supply Availability
+        Table and determines the time period involved.
+|              This time period is that of the arrival of the Supply
+               Units, not the one in which they are being planned.
+         He then rolls one die, cross indexing it with the
+          proper column. The result is the number of Real
+Supply Units he receives four Game-Turns hence.
+[32.46] Axis Simplified Supply Availability Table
+(see Charts and Tables)
+[32.47] Commonwealth Simplified Supply
+Availability Table
+(see charts and tables)
+[32.5] MOTORIZATION POINTS
+[32.53] Motorization Points are used in place of
+Truck Points. They are used to transport
+(motorize)units and may also be assigned to
+transport Supply Units. Motorization Points are
+treated in all aspects as Medium Truck Points ex-
+cept as modified in this Major Case.
+[32.52] Each scenario lists the number of
+           Motorization Points initially available to the
+Players. Additional Motorization Points are
+received as reinforcements as per scenario instruc-
+|             tions. In addition, Players may bring in Motoriza-
+tion Points as Replacements at a rate equal to their
+           ability to bring in Mdium Truck Replacement
+Points.
+,           [32.53] Motorization Points may be used to
+|          transport units and all Guns with a CPA of 0+.
+        All normal units are considered to possess their
+              own ‘built-in’ transport, as in the standard game.
+[32.54] All ‘leg’ infantry units may be motorized.
+However, a Player must assign Motorization
+Points sufficient to transport all historically
+motorized infantry units (i.e., those with CPA’s of
+8+ and 10+) before assigning them to any other
+infantry-type units.
+[32.55] Motorization points are not subject to
+Breakdown. All other Breakdown rules apply.
+[32.56] Motorization Points are normally subject
+to loss only if the unit they are assigned to is
+eliminated. If their assigned unit is captured, the
+Motorization Points are also captured and may be
+used by the Enemy. Note that a Barrage Combat
+Result against Trucks never occurs.
+[32.57] Motorization Points are subject to
+(abstract) loss from various factors (mostly Enemy
+aircraft). During the first Naval Convoy Stage of
+each month, Motorization Points losses for the
+previous month are determined. The Players con-
+sult the Abstract Motorization Point Loss Chart
+and read the result for the appropriate month. The
+number to the left of the stroke is the percentage of
+
+Motorization Points lost by the Commonwealth
+
+Player; the number to the right of the stroke the
+
+percentage lost by the Axis Player. The percentage
+
+is that of the total Motorization Points belonging
+to the Player on the map (which includes
+
+Tripolitania-Tunis boxes) at that point in time.
+
+The points lost may be removed from anywhere on
+
+map Section E for the Commonwealth Player or
+
+anywhere on Section A (including the off-map
+region) for the Axis Player.
+
+[32.58] Motorization Points transporting a supp-
+
+ly unit have the following attributes:
+
+A. They possess a CPA of 15.
+
+B.If forced to exceed their CPA for any reason,
+they must be returned to the last hex in which
+they had not exceeded their CPA.
+
+C. Are not required to expend CP’s if stacked with
+combat units participating in combat.
+
+D.May react unless the unit moving adjacent
+possesses a CPA of 35 or more.
+
+[32.59] Abstract Truck/Motorization Loss Chart.
+
+(see Charts and Tables)
+
+[32.6] SIMPLIFIED AXIS
+
+NAVAL CONVOYS
+
+[32.61] In the abstract Logistics game system,
+
+Axis Naval Convoys consist of all Supply Units,
+
+Motorization Points and Replacement Points for
+
+that Game-Turn. These items may be divided and
+
+assigned to any Convoy Lane available, as per
+rules for such assignment (56.0). These are no ton-
+nage limitation.
+
+[32.62] The Axis Player may never assign more
+
+than three Supply Units and twenty Motorization
+
+Points to any one Convoy Lane in any one Naval
+
+Convoy Stage. Note that the Axis Player is limited
+
+by the Replacement Pool’s charts as to the max-
+
+imum number of each type item that may be
+assigned to Axis Naval Convoys (total) for arrival
+during a particular Game-Turn.
+
+[32.63] The Commonwealth Player may attempt
+
+to destroy whatever is being shipped by a par-
+
+ticular convoy. He may attack all convoys
+regardless of the weather on the map. The at-
+tack(s) occur in the Naval Convoy Phase of the
+
+OpStage. The Axis Player announces which con-
+
+voy lanes are being used. The Commonwealth
+
+Player then attacks each arriving convoy separate-
+
+ly.
+
+[32.64] Each attack is carried out as follows: The
+
+Commonwealth Player consults the Simple Axis
+
+Naval Convoy Bombing Chart (32.66) and reads
+
+down the proper Convoy Lane column until
+
+reaching the westernmost location of a qualifying
+
+Commonwealth division. He then reads across
+
+that row to determine the number of Bomb Points
+
+to be used in the attack. The Commonwealth
+
+Player then consults the Air Bombardment Com-
+
+bat Results Table, rolls two dice reading them se-
+
+quentially and refers to the previously determined
+
+Bomb Points column to yield the result. The result
+
+is expressed in percentage of supply units,
+
+Motorization Points and Replacement Points
+
+assigned to that convoy lane that are destroyed.
+
+[32.65] The result obtained above on the Axis
+
+Naval ‘Convoy is modified as follows:
+
+A.A result of 10% applies only to Motorization
+
+Points and Replacement Points, rounding frac-
+
+tions down for the former and rounding fractiongs
+
+up for the latter.
+
+B.A result of 20% or greater applies to all items
+
+being conveyed, rounding fractions down. How-
+
+ever, at least one point of each and Supply Unit is
+always eliminated.
+
+Losses of tanks and guns, within each nationality,
+
+are in percentages of the total, not the individual
+
+rt Es ET oT TST Ta ST TT
+
+types. For example, a convoy carrying one point          ,
+of CV 33’s, two points of PzII’s, two points of        2
+PzIIIJ’s and two points of PzIVH’s that suffers a
+10% loss only has the CV 33 and one German tank              |
+point eliminated (the Axis Player’s choice).                         |
+[32.66] Simple Axis Naval Convoy Bombing Chart
+(see Charts and Tables)
+[32.7] BOMBARDMENT OF THE
+COMMONWEALTH FLEET
+
+[32.71] The Axis Player may perform a limited        |
+number of Bombardment attacks on the Com-
+monwealth Fleet in Alexandria Harbor.
+[32.72] The Axis Player determines the number of
+such attacks he is permitted to make in the
+scenario as follows: He rolls one die secretly, ad-          |
+ding two to the number if playing a Campaign        |
+Game. The result is the number of attacks the Axis               :
+Player may perform against Commonwealth ships              |
+using the Air Bombardment and Secondary Bar-          |
+rage Targets Combat Results Table in that          |
+Scenario.                                                |
+[32.73] The Axis Player may only perform one
+such attack per Operations Stage. Each attack       ;
+must be plotted secretly during the’ Com-          ,
+monwealth Fleet Assignment Segment of an
+Operations Stage. Once planned, it occurs in the         |
+Tactical Naval Movement Segment of that Opera-             |
+tions Stage.
+[32.74] The attack is performed as follows:
+a. The Axis Player determines the strength of the
+attack by consulting the Air Bombardment and
+Secondary Barrage Target Combat Results Table
+and rolling one die, adding two to the die roll if
+playing the Campaign Game. The attack is deter-
+mined on that number of columns in from the left            |
+hand side of the table (that is, a roll of 1 would         |
+result in the attack being performed on the Bomb            |
+Points: 1-20 column, etc.)                                           |
+b. The Axis Player rolls two dice, reading them se-               |
+quentially. He cross-indexes the dice roll with the           |
+proper column to determine the result. The result           |
+is the number of damage points (see the Chariot          |
+Raid Table, 30.46) inflicted upon the ships in       |
+Alexandria Harbor (only). The Axis Player may
+distribute these Damage Points in any manner he
+wishes.
+[32.75] No Bombardment attack may be made if
+Game-map section ‘‘E’’’s weather is either rain
+storm or sand storm.
+[32.8] ANTI-AIR UNIT MODIFICATIONS
+[32.81] The Commonwealth Player removes all
+Anti-air units and all Light and Heavy Anti-air
+TOE Strength Points (regardless of where
+assigned) from play. This includes anti-air
+Replacement Points. Captured Axis anti-air TOE
+Strength Points are immediately removed from
+play.
+[32.82] The Axis Player removes all German anti-
+air units with ID Codes of ‘‘z,”’ and ‘‘bb’’ from
+play. All assigned light anti-air TOE Strength
+Points and Replacement Points are removed from
+play. Heavy anti-air TOE Strength Points and
+Replacement Points are unaffected.
+[32.83] The Axis Player’s Italian forces are af-
+fected as follows:
+1. All anti-air units (.e., those with ID Codes of
+“ss,’? “tt? and ‘‘uu’’) are removed from play.
+2. All anti-air TOE Strength Points assigned to
+emplaced gun units (ID Code ‘‘pp’’) are removed
+from play (just the AA points);
+3. Artillery units that may be assigned anti-air
+points (ID Code ‘‘kk’’) lose all assigned Heavy
+anti-air TOE Strength Points.
+
+ESS TE STIS SSS SST TE

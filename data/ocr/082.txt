@@ -1,0 +1,336 @@
+rr ————————————————
+units, each with 40 Ammo and 25 Fuel Points, and
+
+4 Dummy supply units to be divided among the
+
+following locations with the restriction that no
+
+more than 2 regular supply units may be placed at
+
+any location: Mersa Brega (A 2021), Agadabia (A
+
+2629), Sceledima (A 3933), El Magrun (A 3729),
+
+Msus (B 4004), Tecnis (B 5407), Barce (B 5504),
+
+Tocra (B 5501), Martuba (B 5526), Mechili (B
+
+4921), Timimi (B 5229) and Derna (B 5925)
+
+In addition, Cairo and Alexandria each contain
+
+two regular supply units: each supply unit contains
+
+40 Ammo and 60 Fuel Points.
+
+[61.73] Logistics Abstracted (Land & Air Games):
+
+A. The Players’ ability to bring in motorization
+
+points is equal to their respective abilities to bring
+
+in Medium plus Heavy Truck Points (i.e., éach
+
+Medium and each Heavy Truck Point is equal to
+
+one Motorization Point).
+
+B. Axis Initial Supply Status: As in 61.62 “C”
+
+above and in addition 1 regular supply unit with 20
+
+Ammo and 30 Fuel Points may be placed at any
+
+one Axis air facility.
+
+C. Commonwealth Initial Supply Status: As in
+
+61.72 “‘D”’ above plus 1 regular supply unit with
+
+40 Ammo and 60 Fuel Points which may be placed
+
+at any one Commonwealth air facility.
+
+[61.8] VICTORY CONDITIONS
+
+Victory Conditions for The Race for Tobruk
+
+Scenario are fairly simple. The Player who holds
+
+Tobruk at the end of the scenario wins. If the Axis
+
+Player also holds Bardia (C 4321) he wins a
+
+Decisive Victory. If he holds Benghazi-Tobruk-
+
+Bardia plus any two villages/cities in Egypt he
+
+wins a Strategic Victory. If he holds anything less
+
+than the above, it is a Commonwealth Victory.
+
+Furthermore, if the Commonwealth holds all the
+
+above (including Benghazi) it is a Smashing Vic-
+
+tory.
+
+[62.0] SCENARIO GROUP
+THREE: OPERATION
+CRUSADER
+
+[62.1] GENERAL DESCRIPTION
+
+Operation Crusader covers the events of the
+
+Winter of 1941-2, in which the Commonwealth
+
+forces attempted to relieve Tobruk (under siege by
+
+the Axis) while, at the same time, Rommel had
+planned to strike eastward at the Allied forces in
+
+Egypt. The result was an extended series of battles
+
+in the area between Sollum and Tobruk.
+
+[62.2] SCENARIO LENGTH AND
+
+DURATION
+
+The scenario starts with the 3rd-OpStage of the
+
+57th Game-Turn. The scenario ends with the con-
+
+clusion of the 1st OpStage of the 65th Game-Turn.
+
+The estimated playing time for this scenario is bet-
+
+ween 200 and 250 hours.
+
+[62.3] COMMONWEALTH FORCES
+
+[62.31] Commonwealth Forces Initial
+
+Deployment (Hex: Units)
+
+Within 1 hex of
+
+C4807; 32 Army Tank Bde (2; Assg: Ist RTR
+
+[7/7]; 4th RTR and 7th RTR); Polish Bde; 70th In-
+
+fantry Division (Less: 1 Argyll & Sutherland;
+
+Assg: 2nd Kings Own Rifles [in place of the 1
+
+A&S], Ist Royal Northumberland Fusiliers MG
+
+Bn, Ist RHA; 104th RHA, 107th RHA; ATT:
+
+144th Field Arty, 2/13 Aus Inf Bn [20/9 J); 12/15
+
+Aus In Bn [TOE strength of 4; 0/9]; 13th Light
+
+AA; 14 Light AA; 2nd Light AA and 89th Heavy
+
+AA. Trucks: 20 Light, 135 Medium, 53 Heavy.
+
+C4iil: 7th Armored Bde 7; Assg: 7th Hus /4/7/,
+6th RTR /4/7], 2nd RTR; Less its own 1 RTR and
+8 Hus; Att: 4th RHA /7Spt/7f Trucks: 30
+Medium, 15 Heavy.
+
+C4i3i: Kings Dragoon Gds (R; 2Spt/2); 67th
+Medium Arty; 16th Light AA; Trucks: 6 Light, 10
+Medium, 3 Heavy.
+
+C 3814: 4th South African Armored Car Bn
+Trucks: 2 Light, 3 Medium, 1 Heavy. 4th Armored
+Brigade (7; Independent Bde: no longer con-
+sidered assignedassigned to the 7th Armored Div;
+Less: its 6 RTR and 7 Hus; Assg: 8th Hus /7/7/;
+3rd RTR /1/2); 5th RTR /3/2/; Att: 102nd AT
+Regt; 2nd RHA /2Spt/2)); Trucks: 45 Medium, 15
+Heavy.
+
+C3823: 11 In Bde (4 In; Less: 4/7 Rajp; Assg: 2/5
+Mahratta Light Inf [in it place]); Trucks: 5 Light,
+20 Medium, 5 Heavy.
+
+C3721: Central India Horse Regt (R; TOE
+Strength of 3; 4 Jn)
+
+Trucks: 3 Light, 3 Medium.¢3944: ist South
+African Divison (Det: the three Inf Bdes and 4th
+SA Field Arty); Trucks: 5 Light, 22 Medium, 6
+Heavy.
+
+C3614: 7th Support Group (7; Det: 11 Hus [R] and
+4th RHA; Assg: Ist Light AA and 60th Field Arty)
+Trucks: 30 Medium, 15 Heavy.
+
+C3621: 4th In Division (Det: All three Inf Bdes and
+the Recce Regt); 8th Field Arty; 65th AT Regt;
+57th Light AA; Trucks: 5 Light, 20 Medium, 8
+Heavy
+
+C3532: 2nd South Africa Div (Det: 7 SA Armored
+Car, 2nd SA Field Arty and 2nd SA AT Regt);
+Trucks: 12 Light, 70 Medium, 14 Heavy.
+
+C3521: lst Army Tank Bde
+
+Trucks: 30 Medium, 17 Heavy.
+
+C3530: 73rd AT Regt; 7th Medium Arty; 64th
+Medium Arty; 68th Medium Arty; Trucks: 3
+Light, 25 Medium, 5 Heavy.
+
+C3419: 7th In Bde (4 In); Trucks: 5 Light, 22
+Medium, 5 Heavy.
+
+C3426: Sth In Bde (4 In; Less: 1 Royal Fusilier;
+Assg: 1 Buffs fin its place/); 2nd South Africa AT
+Regt (2 SA); Trucks: 5 Light, 20 Medium, 5
+Heavy.
+
+C3410: 11th Hus (7Spt/7); Trucks: 10 Medium, 3
+Heavy.
+
+C3414: HQ: 7th Armored Division
+
+Trucks: 2 Light, 2 Medium
+
+C3318: 2nd New Zealand Div
+
+Trucks: 15 Light, 75 Medium, 21 Heavy.
+
+C 3212: 22 Armored Bde (now Assg to the 7th Ar-
+mored Div)
+Trucks: 15 Medium, 10 Heavy.
+
+C3111: 1st South African Bde (ISA)
+
+Trucks: 5 Light, 20 Medium, 3 Heavy.
+
+C 3015: 22 Gds Bde (1; Assg: 1st Tower Hamlet
+Rifles Spt/2, 3rd Coldstream Gds; Att: 51st Field
+Arty)
+
+Trucks: 20 Medium, 10 Heavy.
+
+C2712: 5th South Africa Bde (1SA)
+
+Trucks: 5 Light, 20 Medium, 3 Heavy.
+
+C 1014: 6th South African Armored Car Bn; 7th
+SA Recce Bn (2 SA); 29th In Bde (5 In; Less: 6/13
+FFR; Assg: Ist Royal Fusiliers 5/4 In; in its place#;
+Att: 2 South African Field Arty Regt 2 SA)
+
+Trucks: 7 Light, 25 Medium, 6 Heavy.
+
+D 3714: 2nd South African Bde (J SA); 4th SA
+Field Arty (7 SA)
+
+Trucks: 5 Light, 22 Medium, 6 Heavy.
+
+12001: 1st South African Road Construction Bn.
+Trucks: 3 Light .
+
+31
+
+[62.32] Tanks
+
+The units listed below have the following TOE of
+
+tanks (Unit: Tanks).
+
+iRTR G2nd Army, Bde 12): 4 Mk VI Light
+
+4RTR Glnd Army, Bde 12): 10 Matildas
+
+7 RTR Gland Army, Bde 12): 4 Matildas
+
+8 RTR (ist Army, Tank Bde): 10 Valentines
+
+42nd RTR (ist Army, Tank Bde): 3 Matilidas (the
+
+following OpStage, the first of game-turn 58, the
+
+unit receives 7 more TOE of Matildas if it does not
+
+move. If it does, it receives them the second
+
+OpStage of game-turn 58.)
+
+8 Hussars (4/7): 10 Stuarts
+
+3 RTR (4/7): 10 Stuarts
+
+5 RTR (4/7): 10 Stuarts
+
+7 Hussars (7/7): 4 Crusader I’s, 3 A/13’s, 4 A/10’s
+
+6 RTR (7/7): 10 Crusader I’s
+
+2 Hussars (22nd Armor Bde): 9 Crusader I’s, 1          |
+A/10
+4 CLY (22nd Armor Bde): 9 Crusader I’s, 1 A/10                     ,
+In addition to the above tanks, the following tanks                  |
+(in terms of TOE Points) are considered to be               :
+broken down in Repair Shops in Alexandria.                              '
+3x Crusader I; 15x Crusader II; 18x Stuart;
+
+7x Matilda; 8 x Valentine.
+
+Repair on these tanks may not start until the
+
+scenario’s second OpStage.
+
+[62.33] Commonwealth North African Air Force
+Planes: These may be distributed freely amongst
+
+the available air facilities:
+
+Total
+
+Plane                       Available         Refitted
+
+Hurricane I’s               82                64
+
+Hurricane IIA’s            66                60
+
+Hurricane IIB’s           42              36
+
+Blenheim IVF’s           24               16
+
+Tomahawks                  88                 64
+
+Beaufighters                 22                 16
+
+Blenheim IV F’s -          142                  100
+
+Wellington IC’s            110                  80
+
+Bostons                       20                 16
+
+Marylands                    32                 12
+Pilots: 1 FOUR pilot, 5 THREE pilots, 15 TWO
+
+pilots and 20 ONE pilots.
+Air Facilities: 1 Flying Boat Basin anywhere on
+map-section D or E, and Port Said (off-map).
+No Flying Boat Alighting Areas.
+Airfields at Maaten Baggush (D 3520), Fuka (D
+
+3323), Amirya (E 3212), Kabrit (off-map) and
+Tobruk (C 4807).
+Air Landing Strips at any two hexes in the
+Giarabub Oasis (C 1014) complex, Gerawla (D
+3516), Sidi Haneish (D 3418), El Daba (D 3329),
+Qotafiya (D 3227), Abu Seier and Fayid (off-map,
+i.e., both have been reduced to the ability to per-
+form maintenance ona single squadron).
+SGSU’s: As per Air Game rules.

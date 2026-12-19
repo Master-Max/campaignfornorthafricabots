@@ -1,0 +1,199 @@
+Front                               Back
+   Repair   | Repair Facility Damaged        !
+| Facility |                          —e—|
+| Damagd i          Destroyed Road |       i
+| FIGHTER |                  i
+| Monoplane Italian Fighter                 i             |
+|  —_—   | (single-wing)          |
+:      | FIGHTER                   |
+           |   } CW/German Fighter           |
+|      | FIGHTER |   oo            |
+|           | Biplane || Italian Fighter                 |             i
+i        i  a   | (biplane)                 |          :
+   Bomber                  So
+i          rue                          |
+         4    tl     H                          I          i
+        i Owe   Flying Boat
+         i    =    |                          |          H
+| DIVE       :                       |         ;
+   Dive Bomber
+  _                ||
+   —_                   ||
+        A         ;
+:        !         |
+lp       ae                      | PRISON |
+EISON     Axis POW Camp               | “camp |
+     . ~ |       CW POW Camp |
+                  2%    i Destroyed Tank
+1 A
+|           __
+                 1       | Broken Down Vehicle
+i  sel
+  Abandoned Vehicle             |
+ Short of | -Short of Stores
+i Short o  | and/or Water
+Water |
+f             ) Destroyed Pipeline
+Ker te                          | Road
+fl         i                          H    [a
+|        |           Off Road/Track |    3   |
+a |                      a |
+|      |       |  Air Bombardment/ Artillery
+ bum | Barrage Impact
+
+Front                                   Back
+
+          | Destroyed Pipeline            |      i
+
+Pee |              In Training | Training
+  Reserve | Reserve 1                    |  Reserve  |
+   ‘             Reserve 2   2°  |
+/ ~ @ ~      Town/Village Well      [ ~ ey 7
+|           | Depleted                     |          i
+| Depl |                              | & |
+       | Engaged       |
+
+Eng   |                              | Contact |
+
+i                 In Contact |         |
+[4.25] Counter Deployment
+
+‘A unit attached to another unit is not represented
+by a counter on the game map.
+
+For example: The First Greek Infantry Brigade
+Group is comprised of the Ist Greek Brigade HQ
+counter, the Ist Greek Field Artillery Regiment
+counter and the Ist Greek Infantry, 2nd Greek In-
+fantry and 3rd Greek Infantry Battalions
+counters. If the three infantry battalions and the
+artillery regiment were attached to the head-
+quarters unit, the entire brigade would be
+represented on the game map by the headquarters
+counter. Unless specifically stated, all assigned
+units beginning a scenario in the same hex as their
+parent unit are attached to that parent unit. The
+counters representing said units are therefore not
+deployed on the game-map.
+
+[4.26] Holding Boxes
+
+Certain hexes on the game-map “‘attract”’ a large
+number of counters. These hexes are represented
+by Holding Boxes which are nothing more than
+large spaces for deploying all of the counters
+which are actually located in the hex the Holding
+Box is representing.
+
+[4.3]  CHARTS AND TABLES
+
+There are an inordinate number of Charts and
+Tables in CNA. Most of them can be found in the
+Charts and Tables Booklet. However, some are
+located on separate loose sheets of paper or
+printed on the game-map or in the Rules booklets.
+[4.4] ORGANIZATION
+
+AND ARRIVAL SYSTEM
+
+In any given scenario, the Players receive units via
+the Initial Deployment (given in each scenario) and
+via the Reinforcement Schedules. In addition to
+these, Players may plan for Replacement Points to
+augment depleted units; the discussion of these can
+be found in Case 20.2. The Cases below give the
+Players a base for using and understanding the ter-
+minology and location of the terms and tables for
+acquiring and using units.
+[4.41] There are three types of charts which the
+Player will refer to in order to gain information on
+his units. These are the Characteristics Charts,
+which show what capabilities and characteristics
+each unit or unit-type has (in terms of. ratings and
+numbers), the ‘‘OA’’ Sheets, which list the
+organization of units and arrival dates for each
+parent unit (usually division), and the Reinforce-
+ment Schedules, which list the names and dates of
+all newly arriving land units. Air units have
+separate reinforcement charts and tables which
+determine their arrival.
+
+9
+[4.42] The following procedure is used to deter-
+mine which units arrive during a Game-Turn and
+the abilities of those arriving units. The Player
+consults the appropriate Reinforcement Schedule
+and determines the current Operations Stage of the
+Game-Turn in progress; noting the units arriving,
+he finds the OA (Organization at Arrival) Chart
+for each of those units. Parent Formations are
+easy to find (e.g., divisions and brigades); smaller
+detachments arriving piecemeal are usually given
+their parent formation for easy reference to the
+correct OA Sheet. Having located the correct OA
+Sheet for each unit, the Player notes the
+Characteristics Code for each individual unit (that
+has arrived) in that Parent, and refers to the
+Characteristics Charts to determine the
+capabilities of those units. Each Parent unit ar-
+rives with all lesser units listed on the OA Chart,
+unless the unit has a later arrival date and/or is
+listed as excluded on the Reinforcement Track.
+Players should then draw up a TOE Sheet for each
+such Parent Formation (and its lesser units). To
+more clearly understand the above procedure,
+Players should at this time run through a sample
+turn of Reinforcements, using any turn on the
+Track. Such a brief examination will quickly show
+how this process operates.
+Note: The Player is provided with an inter-locking
+series of charts and tables, each dependent on the
+other for information. Although there are a lot of
+tables and the profusion may seem confusing, just
+a brief scanning of these tables and tracks will be
+enough to show how they work. Remember, each
+different table or track provides a piece of infor-
+mation, and the tables and tracks often contain in-
+formation found on the other such tracks or tables
+for purposes of cross-checking. Example: The
+Reinforcement Schedule shows the arrival of the
+18th Australian Brigade. The Commonwealth
+Player, noting that, looks forthe OA Sheet for the
+18th Australian Brigade. The OA Sheet also gives
+the Arrival Date, which is a cross-check with the
+Reinforcement Schedule. The Player now notes
+the units within the brigade, their Characteristic
+Code Letters, and consults the Unit
+Characteristics Charts for those units to determine
+what their capabilities are. This information is
+then placed on the TOE Sheet for the 18th
+Brigade, along with any other information needed
+or desired.
+[4.43] Reinforcement Schedules
+(see Charts and Tables)
+[4.44] Aircraft Characteristics Charts
+There are two identically organized Aircraft
+Characteristics Charts — one for each Player.
+Within each nationality the planes are grouped in-
+to those needing pilots and those not requiring
+pilots. Each plane is listed individually. Certain
+bear two or more rows of information. With these
+planes the owning Player may freely choose which
+line of characteristics and capabilities he will
+assign that plane every time he readies it. The ex-
+planation of the various ratings is discussed in
+Case 34.1 of the Air Game. °
+[4.45] Organization At Arrival Charts (OA)
+A great deal of time (perhaps too much time) was
+spent in arriving at the most accurate Order of Bat-
+tle possible. As with any major campaign, sources
+differed, and the designers were forced, for a
+variety of reasons, to make several decisions which
+abstracted some units (especially anti-aircraft
+units). We feel that CNA has, by far, the most ac-
+curate Order of Battle ever done for the Campaign
+for North Africa. However, if you have informa-
+tion to the contrary about a specific unit, feel free
+to adjust the game to fit that information. If you
+feel like it, we would also like to hear about that in-
+formation.

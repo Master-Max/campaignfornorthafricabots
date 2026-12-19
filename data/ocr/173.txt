@@ -1,0 +1,61 @@
+Le id. 49)  GERMAN TANK AND GUN CHARACTERISTICS CHART
+
+CPA = Capability Point ‘Allowance. Ake Anthair Rating, in points. Barrage— Barrage Rating, in points. “Aateuinor Anti:
+
+: Tank Weapon Systems                      Anat               ee
+    -       oo    ante Amor
+ieee   ;       .   CPA   AA    Barrage Armor | Vul   Prtectn  Of/Der Rate . BAR
+ PZi          24   1    -    0    -    i    2/2   2    0
+Pz     a    0    2   hl le   O°
+- PzIE          25    1     -    4    3     4/4   3    4/4   3
+Pz illu      25     i    .     4     .    a4     aA 8   0
+Pz Ill J(Special)        26     1     -     6     -    4    1/5    3     0
+PzIVD     8     :    68.     -      3     5/4    oe
+PzIVE             25     1      -      6      -      3      5/5    4      0
+Pz IV F, (Special).   3s   1   :   SB   .    4    65 A   oO
+7.5 cm(IG18) Light                ,
+Infantry Gun                        15            ~             6             3**          2             -              i/1           1              -
+10.S5em(K18) Medium
+Gun              15     -      9      1      9      -      1/1     i      -
+10. Scm(leFH18) Light    oe
+‘Field Howitzer    is     8     20 8     We    =
+10.5em SP K18 Gun            15         -          9          2       4 2          v2 22         0
+149mm Vichy French 15    -   “10 1 5 lO   -
+15cm (sIG33) Medium
+Infantry Gun                   15           -            14           1            2            -            1/1          1            -
+(5cm(SFH18) Medium                  oe    oe     a
+‘FiddHowitzer == 18    i    Ol     :
+15cm(K18) Gun                  15          -            15          1            ll          -            V/1         1            -
+Isom SP Gun 5    SS   to 2h   2    O-
+155mm (french                                                        .
+1915short)           15     -      13     0      5      -      1/1     1      -
+17cm (K18) Gun       i Es   0 18     -
+21cm (mrs18) Howitzer    15    -     18     0     8     -     1/0    1     -
+Anti-Tank (Gun) Weapon Systems
+2.8cm s.Pz.B.41 or             :        8            oo                :           _        -
+28/20 Pak    15008    e    4    (2    2 ad   dt     e
+3.7em Pak 35/36                15          -           -           2            1            -            1/1         1            -
+Scm Pak 38   a fs     =    5    2   oe     TAL 4.    -
+7.62cm Pak(R)***         -       -       9       2       -       1/1      1      =
+Pzje 1 (SP)****                30.        a       —       4          2          1 2        i         0
+Marder III (SP)                  -           -           9           2           2           3/2         2           0
+Anti-Air (Gun) Weapon Systems
+Light 20mm &                 ee    oe
+37mm Flak)         15    Te     dd)   OD aa    -
+Heavy (88mm Flak)      15     3      -      13     2     -— oe      -
+Key:
+
+armor Rating, in points. Vul= Vulnerability Rating, in points. Armor Prictn= Armor Protection Raling, in points, Close
+
+Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings, in, points: Fuel Rate=In points.
+BAR = Breakdown Adjustment Rating in number of column shifts to the Right (°R’’) or none (°0”) when determining
+breakdown for these vehicles, -= Not applicable or zero. (. )= May not tse this rating if there are any units in the hex that
+_ possess Ammo end non-parenthesized numbers for this rating, Note that replacement points do not prevent the unit fromusing
+
+this rating. “All German tanks possess a BAR of IR until thee beginning of the 1/31 Game-Turn. “*Uhe 7.5em guns have an
+
+anti-armor rating of zero until the first Operations Stage in Jan of 1942 (Game-Turn 63). *** These are capiueed Russian ant:
+tank guns, ****The Pajei is the German Pz tank chassis with the Czech aa gun mounting.
+
+Notes:               :
+1) The German 7.5cm Light Infantry Gun and 2.  Bom, Anti-tank gun are air transportable and airdropable.
