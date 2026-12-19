@@ -461,16 +461,86 @@
         ],
         "verbatim": "AIRPLANE CLASS MARKER\nBOMBER\n(Sub-) Class of Airplane",
         "confidence": "high"
+      },
+      {
+        "id": "gaf-sheet",
+        "page": 182,
+        "column": 1,
+        "box_pt": [
+          14,
+          901,
+          51,
+          939
+        ],
+        "verbatim": "EG III\n(2)\n31 GaF\nTobruk",
+        "confidence": "high"
+      },
+      {
+        "id": "gaf-guide",
+        "page": 91,
+        "column": 1,
+        "box_pt": [
+          34,
+          698,
+          61,
+          730
+        ],
+        "verbatim": "EG III\n(2)\n31 GaF\nTobruk",
+        "confidence": "high"
+      },
+      {
+        "id": "bardia",
+        "page": 182,
+        "column": 2,
+        "box_pt": [
+          481,
+          540,
+          519,
+          578
+        ],
+        "verbatim": "EG III\n(2)\n30 GaF\nBardia",
+        "confidence": "high"
+      },
+      {
+        "id": "stripe-errata",
+        "page": 46,
+        "column": 1,
+        "box_pt": [
+          27,
+          19,
+          214,
+          81
+        ],
+        "verbatim": "Counter Section Nr. 2\nA. The following units are missing the head-\nquarters stripe: 30 GaF (Bardia), 10 Brs, Libyan,\n54 Ter (Derna), and 4/10 Army.",
+        "confidence": "high"
+      },
+      {
+        "id": "sample-locator",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          407,
+          695,
+          588,
+          736
+        ],
+        "verbatim": "(See Sample Units, 4.22).",
+        "confidence": "high"
       }
     ],
     "clauses": [
       {
         "id": "hq",
         "readings": [
-          "hq"
+          "hq",
+          "gaf-sheet",
+          "gaf-guide",
+          "bardia",
+          "stripe-errata",
+          "sample-locator"
         ],
         "modality": "example",
-        "normalized": "E indicates engineering capability, G garrison, III organization size, and (2) HQ status and stacking value. The crossed rectangle gives type, 31 GaF is the designation on the shaded band and italic Tobruk occupies the parent line as the garrison location.",
+        "normalized": "E indicates engineering capability, G garrison, III organization size, and (2) HQ status and stacking value. The crossed rectangle gives type, 31 GaF is the designation on the shaded band and italic Tobruk occupies the parent line as the garrison location. On s02-r09-c01 the yellow stripe runs through (2) and the crossed rectangle. The p. 91 monochrome guide confirms the lettering but cannot establish stripe color. The adjacent case §4.22 supplies the key, while the stacking arrows named by §9.11 are here.",
         "scope": "Headquarters unit",
         "actor": null,
         "timing": null,
@@ -619,12 +689,18 @@
         "target": "rule-9-11",
         "relation": "incoming",
         "reason": "Names Sample Units but prints 4.22 as its locator."
+      },
+      {
+        "target": "rule-9-12",
+        "relation": "context",
+        "reason": "Parentheses distinguish the represented formation’s stacking value from the value of an HQ with no combat units attached."
       }
     ],
     "addenda": [],
     "discrepancies": [
       "The text transcription paraphrases arrows and faces. The p. 7 HQ band crosses the designation, whereas on p. 182 s02-r09-c01 the stripe crosses (2) and the symbol. The counter retains EG, III, 31 GaF and italic Tobruk. At-press Counter Addenda pp. 45–46 list missing or erroneous stripes, including 30 GaF, not a change to 31 GaF.",
-      "The 2nd SGSU with 20 is visible on p. 183 s03-r10-c09 despite the shortened archive label SGSU 2. September p. 2 §34.72 distinguishes the location of grounded planes from the planes themselves."
+      "The 2nd SGSU with 20 is visible on p. 183 s03-r10-c09 despite the shortened archive label SGSU 2. September p. 2 §34.72 distinguishes the location of grounded planes from the planes themselves.",
+      "Other face matches on pp. 182–184 include III/1LbM s02-r04-c10, 1000 ton B s05-r09-c07, QnElizabeth s06-r09-c12 and airfield 6 A s05-r01-c19. A matching example need not be unique."
     ],
     "issues": [
       {
@@ -635,7 +711,7 @@
           "Treat the designation band as a fixed part of the sample layout.",
           "Recognize the physical stripe across the stacking and type line as the same HQ cue."
         ],
-        "proposed": "Preserve both layouts and check individual stripe exceptions against Counter Addenda.",
+        "proposed": "Match 31 GaF by designation, Tobruk, EG, III and (2) across both layouts. Preserve the stripe position per image. The missing stripe in §2A concerns s02-r01-c13, 30 GaF at Bardia. The same erratum expressly leaves 54 Ter and 4/10 Army without parentheses.",
         "impact": "A position-specific reader could miss HQ status or misidentify the designation.",
         "addenda": [],
         "disposition": null
@@ -654,13 +730,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-map-counter-independent-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "All eight examples match the arrow labels. The 31 GaF stripe crosses the designation here and the stacking and type line on s02-r09-c01. Resolve the stripe convention and the §9.11 title versus number mismatch separately.",
-      "at": "2026-12-19T21:04:41+00:00",
-      "digest": "8fb7e045aa45c72edf092193d8d0e3066df15901223d6be0f8cb075f0dc05da2"
-    }
+    "review": null
   },
   "rule-4-22": {
     "author": "s08-map-counter-source-reader",
@@ -795,6 +865,84 @@
         ],
         "verbatim": "Parent Formation Line. Italics indicate garrison; “-” indicates independent (no Parent Formation); “*” indicates that Parent Formation did not see service in North Africa; Maletti (e.g.) indicates Parent Formation; Tul/LTC (e.g.) indicates brigade/division Level Parent Formation; 288 SonIII (e.g.) indicates independent brigade-level Parent Formation.",
         "confidence": "high"
+      },
+      {
+        "id": "manifest-claim",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          390,
+          637,
+          578,
+          731
+        ],
+        "verbatim": "The counters comprising each type are indicated in the Counter Manifest (4.22) with the exception of Dummy Tank Formations, which do not possess a counter.",
+        "confidence": "high"
+      },
+      {
+        "id": "son-guide",
+        "page": 92,
+        "column": 1,
+        "box_pt": [
+          35,
+          656,
+          64,
+          688
+        ],
+        "verbatim": "III\n(2)\n288 Son\n–",
+        "confidence": "high"
+      },
+      {
+        "id": "son-hq",
+        "page": 183,
+        "column": 1,
+        "box_pt": [
+          16,
+          847,
+          54,
+          885
+        ],
+        "verbatim": "III\n(2)\n288 Son\n–",
+        "confidence": "high"
+      },
+      {
+        "id": "son-child",
+        "page": 183,
+        "column": 1,
+        "box_pt": [
+          53,
+          847,
+          89,
+          885
+        ],
+        "verbatim": "II\n1\n2\n288Son III",
+        "confidence": "high"
+      },
+      {
+        "id": "level-test",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          26,
+          612,
+          211,
+          675
+        ],
+        "verbatim": "Players should be guided through this maze not by the unit designation on the counter or the unit’s name but rather through the printed Stacking Point value.",
+        "confidence": "high"
+      },
+      {
+        "id": "full-equivalent",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          317,
+          17,
+          590,
+          120
+        ],
+        "verbatim": "[9.4] STACKING POINT VALUES\n(Standard) Brigade,\nBattle Group\n–\n2",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -802,7 +950,8 @@
         "id": "infantry",
         "readings": [
           "infantry",
-          "continued"
+          "continued",
+          "manifest-claim"
         ],
         "modality": "definition",
         "normalized": "The first three crossed rectangles distinguish mechanized (oval), motorized (outer wheels) and motorcycle (paired central wheels) infantry. Continue with motorized machinegun, heavy weapons and marines, ordinary infantry, commandos, motorized mountain infantry, airborne infantry, machinegun, heavy weapons and marines. The page break does not start a new family. On p. 8 a vertical arrow marks machinegun, a dark left bar heavy weapons and an anchor marines, each shown with and without motorization wheels. The plain cross denotes infantry, upper arrowheads commandos, a lower triangle with wheels motorized mountain infantry and paired lower arcs airborne infantry.",
@@ -1036,10 +1185,15 @@
       {
         "id": "brigade",
         "readings": [
-          "parent"
+          "parent",
+          "son-guide",
+          "son-hq",
+          "son-child",
+          "level-test",
+          "full-equivalent"
         ],
         "modality": "example",
-        "normalized": "288 SonIII illustrates an independent brigade-level Parent Formation.",
+        "normalized": "288 SonIII illustrates an independent brigade-level Parent Formation. The independent HQ s04-r08-c01 has III and a dash. Its subordinates s04-r08-c02 through s04-r08-c06 print 288Son III as parent. Under §§9.22 and 9.4 the full formation’s (2) is consistent with a standard brigade or battle group. The parent example specifies brigade-level. III still means regiment.",
         "scope": "Parent Formation line",
         "actor": null,
         "timing": null,
@@ -1077,6 +1231,21 @@
         "target": "addendum-3-4",
         "relation": "addendum",
         "reason": "Names alone do not identify the operational category of coast defense guns."
+      },
+      {
+        "target": "rule-4-21",
+        "relation": "context",
+        "reason": "The HQ example combines a type symbol with a separate headquarters indicator."
+      },
+      {
+        "target": "rule-9-4",
+        "relation": "context",
+        "reason": "The heading on p. 17 points to the separate chart on p. 97. The full standard brigade and battle group share the value 2."
+      },
+      {
+        "target": "rule-9-12",
+        "relation": "context",
+        "reason": "A bare HQ with no combat units attached counts zero. Its parenthesized value describes the formation it represents."
       }
     ],
     "addenda": [
@@ -1084,7 +1253,8 @@
       "addendum-3-4"
     ],
     "discrepancies": [
-      "The text copy lists captions but omits symbol geometry. Counter Addenda pp. 45–46 §§1–8 correct individual type, stripe, size, stacking, engineering and parent indicators. Section 8A specifically replaces 18 In X with a dash for the attached but unassigned 13th DCL Armored Car Regiment. September p. 1 §4.44b concerns OA and related entries, not a replacement key."
+      "The text copy lists captions but omits symbol geometry. Counter Addenda pp. 45–46 §§1–8 correct individual type, stripe, size, stacking, engineering and parent indicators. Section 8A specifically replaces 18 In X with a dash for the attached but unassigned 13th DCL Armored Car Regiment. September p. 1 §4.44b concerns OA and related entries, not a replacement key.",
+      "Keep face and amendment separate. On p. 183 s04-r09-c17 shows ordinary AA for 368, corrected to heavy AA by p. 46 §4B. On p. 184 s05-r09-c12 shows a tank for 2NZ Cv, corrected to armored recon by §5A. On p. 185 s08-r06-c03 still reads 18 In X under 13DCL despite §8A. None changes the family count."
     ],
     "issues": [
       {
@@ -1095,7 +1265,7 @@
           "Use III as the printed regimental size.",
           "Read brigade-level as game equivalence and III as the regimental designation of that parent."
         ],
-        "proposed": "Keep printed size separate from game level pending the §9.22 stacking cross-check.",
+        "proposed": "Record regimental size and independent brigade-level equivalence separately. The chart alone cannot distinguish both full formations at 2 or establish current attachments.",
         "impact": "Affects hierarchy matching and classification of independent parents.",
         "addenda": [
           "addendum-3-1",
@@ -1106,12 +1276,12 @@
       {
         "id": "manifest",
         "reading": "infantry",
-        "description": "§3.21 points to 4.22 for every represented type. This figure has eight families and no separate HQ, truck, recovery or SGSU family.",
+        "description": "§3.21 names twelve categories and calls 4.22 the Counter Manifest. Seven families cover 31 rows in order across pp. 7–8. Infantry has 3 + 10, Tank 1, Recce 5, Artillery 4, Anti-tank 3, Anti-air 2 and Engineer 3. Headquarters, tank recovery, SGSUs and trucks lack separate families. Dummy tank formations expressly have no counter.",
         "alternatives": [
           "Treat 4.22 alone as the complete manifest.",
           "Read the symbol key alongside the separate examples and counter summary."
         ],
-        "proposed": "Preserve the locator and use §§4.21 and 4.23 for the additional pictured types.",
+        "proposed": "Use the seven families as a symbol key. Retain §3.21’s broader list and printed locator. Compare HQ s02-r09-c01 in §4.21 and tank recovery s04-r01-c14, SGSU s04-r03-c13 and truck s05-r04-c01 against §4.23.",
         "impact": "An exhaustive interpretation would omit physical counter classes.",
         "addenda": [
           "addendum-3-1",
@@ -1120,13 +1290,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-map-counter-independent-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "Correct the manifest issue from eight to seven printed families. Infantry continues across the page break. The 31 symbol rows and size and parent examples are supported. Keep the §3.21 scope and 288 SonIII game level open pending reconciliation with §§9.22 and 9.4.",
-      "at": "2026-12-19T21:04:41+00:00",
-      "digest": "a75fc109008ad1a1f4fa78e427508125f0fd19304b061e19f8e5db1ee9c4140b"
-    }
+    "review": null
   },
   "rule-4-23": {
     "author": "s08-map-counter-source-reader",
@@ -1287,6 +1451,97 @@
         ],
         "verbatim": "D\nTank Replacement Points",
         "confidence": "high"
+      },
+      {
+        "id": "front-legends",
+        "page": 186,
+        "column": 1,
+        "box_pt": [
+          90,
+          284,
+          347,
+          307
+        ],
+        "verbatim": "AXIS\nALLIES",
+        "confidence": "high"
+      },
+      {
+        "id": "back-legends",
+        "page": 187,
+        "column": 2,
+        "box_pt": [
+          492,
+          105,
+          626,
+          310
+        ],
+        "verbatim": "AXIS\nALLIES",
+        "confidence": "high"
+      },
+      {
+        "id": "sheet-correction",
+        "page": 46,
+        "column": 3,
+        "box_pt": [
+          401,
+          198,
+          586,
+          248
+        ],
+        "verbatim": "Counter Section Nr. 9 (back and front)\nA. The Minefield, POW, Guard, and POW\nCamp counters should be labelled as “Com-\nmonwealth” and not “Allies.”",
+        "confidence": "high"
+      },
+      {
+        "id": "pow-front",
+        "page": 186,
+        "column": 1,
+        "box_pt": [
+          162,
+          306,
+          202,
+          345
+        ],
+        "verbatim": "POW\n1",
+        "confidence": "high"
+      },
+      {
+        "id": "pow-back",
+        "page": 187,
+        "column": 2,
+        "box_pt": [
+          586,
+          307,
+          626,
+          346
+        ],
+        "verbatim": "POW\n1",
+        "confidence": "high"
+      },
+      {
+        "id": "guards-front",
+        "page": 186,
+        "column": 1,
+        "box_pt": [
+          18,
+          125,
+          58,
+          164
+        ],
+        "verbatim": "PRISON\nGUARD\n1",
+        "confidence": "high"
+      },
+      {
+        "id": "guards-back",
+        "page": 187,
+        "column": 2,
+        "box_pt": [
+          731,
+          125,
+          771,
+          164
+        ],
+        "verbatim": "PRISON\nGUARD\n1",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -1365,10 +1620,15 @@
       {
         "id": "pow",
         "readings": [
-          "pow"
+          "pow",
+          "front-legends",
+          "back-legends",
+          "sheet-correction",
+          "pow-front",
+          "pow-back"
         ],
         "modality": "example",
-        "normalized": "POW 1 pairs an Axis front with a Commonwealth reverse.",
+        "normalized": "POW 1 pairs an Axis front with a Commonwealth reverse. The guide on p. 95 and s09-r07-c05 on pp. 186–187 agree on number 1. The original reverse is in column 16 of the same row.",
         "scope": "Counter Summary — POWs",
         "actor": null,
         "timing": null,
@@ -1383,10 +1643,15 @@
       {
         "id": "guards",
         "readings": [
-          "guards"
+          "guards",
+          "front-legends",
+          "back-legends",
+          "sheet-correction",
+          "guards-front",
+          "guards-back"
         ],
         "modality": "example",
-        "normalized": "Prison guard 1 pairs an Axis front with a Commonwealth reverse.",
+        "normalized": "Prison guard 1 pairs an Axis front with a Commonwealth reverse. The guide on p. 95 and s09-r03-c01 on pp. 186–187 agree on number 1. The original reverse is in column 20 of the same row.",
         "scope": "Counter Summary — guards",
         "actor": null,
         "timing": null,
@@ -1523,7 +1788,8 @@
       "addendum-3-62"
     ],
     "discrepancies": [
-      "The transcript supplies parentheses and slashes for layout. Only POW and guard rows show printed reverse faces. Sections 1–8 lack reverse scans, so empty drawings cannot independently verify their backs. September p. 1 §20.3 excludes SGSUs from replacement costs and p. 2 §34.72 explains their location function."
+      "The transcript supplies parentheses and slashes for layout. Only POW and guard rows show printed reverse faces. Sections 1–8 lack reverse scans, so empty drawings cannot independently verify their backs. September p. 1 §20.3 excludes SGSUs from replacement costs and p. 2 §34.72 explains their location function.",
+      "On pp. 183–184 compare 8/III JG 53 s04-r03-c13, 127RAF s06-r07-c06, TNKDEL A s06-r08-c19, separate TANK RECOVERY s04-r01-c14, LRDG 1 s06-r01-c14, York s06-r09-c15 and shipping A s05-r03-c10. Truck 1 occurs at s05-r04-c01 and s06-r02-c17. Replacement examples include s03-r10-c01 (INF A), s06-r02-c15 (GUN C) and s06-r02-c12 (tank D). The drawings alone do not select a unique copy."
     ],
     "issues": [
       {
@@ -1534,7 +1800,7 @@
           "Retain Allies as the sheet grouping.",
           "Read the counterpart as Commonwealth per the caption and correction."
         ],
-        "proposed": "Keep the printed grouping as provenance and use the corrected side for the summary.",
+        "proposed": "Preserve AXIS and ALLIES on the guide and scans. Apply §9A to the ALLIES group on either face. Keep the Axis front and read CW on the reverse as Commonwealth. The archive’s Axis field describes the front.",
         "impact": "Affects side labels and front/back matching for POW and guard counters.",
         "addenda": [
           "addendum-3-62"
@@ -1542,13 +1808,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-map-counter-independent-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "All twelve examples match, including the two illustrated CW backs. Reconcile the sheet side label with p. 46 Counter Section 9A and retain the original wording. Empty back boxes alone cannot verify physical backs.",
-      "at": "2026-12-19T21:04:41+00:00",
-      "digest": "53332f1085034e72b9f50537d0931a4f1ee76a475991b29425fff9c04b9569dd"
-    }
+    "review": null
   },
   "rule-4-24": {
     "author": "s08-map-counter-source-reader",
@@ -2060,6 +2320,136 @@
         ],
         "verbatim": "Eng\nEngaged\nIn Contact\nContact",
         "confidence": "high"
+      },
+      {
+        "id": "pipeline-backs",
+        "page": 187,
+        "column": 1,
+        "box_pt": [
+          42,
+          251,
+          336,
+          290
+        ],
+        "verbatim": "In Training\nIn Training\nIn Training\nIn Training\nOff Road\nOff Road\nOff Road\nOff Road",
+        "confidence": "high"
+      },
+      {
+        "id": "pipeline-counters",
+        "page": 68,
+        "column": 3,
+        "box_pt": [
+          400,
+          359,
+          585,
+          390
+        ],
+        "verbatim": "Pipeline and destroyed pipeline counters are provided.",
+        "confidence": "high"
+      },
+      {
+        "id": "road-markers",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          31,
+          222,
+          213,
+          253
+        ],
+        "verbatim": "[24.52] Unfinished road hexes and destroyed road hexes (noted by markers for destroyed roads) are treated as tracks for all purposes.",
+        "confidence": "high"
+      },
+      {
+        "id": "rail-marker",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          216,
+          153,
+          397,
+          189
+        ],
+        "verbatim": "Destroyed railroad hexes are indicated by placing a Destroyed RR Hex marker on the hex in question.",
+        "confidence": "high"
+      },
+      {
+        "id": "depl-sheet",
+        "page": 186,
+        "column": 2,
+        "box_pt": [
+          412,
+          70,
+          452,
+          110
+        ],
+        "verbatim": "Depl",
+        "confidence": "high"
+      },
+      {
+        "id": "sheet-correction",
+        "page": 46,
+        "column": 3,
+        "box_pt": [
+          401,
+          198,
+          586,
+          248
+        ],
+        "verbatim": "Counter Section Nr. 9 (back and front)\nA. The Minefield, POW, Guard, and POW\nCamp counters should be labelled as “Com-\nmonwealth” and not “Allies.”",
+        "confidence": "high"
+      },
+      {
+        "id": "pipeline-strip",
+        "page": 186,
+        "column": 2,
+        "box_pt": [
+          447,
+          250,
+          742,
+          307
+        ],
+        "verbatim": "NEUTRAL",
+        "confidence": "high"
+      },
+      {
+        "id": "neutral-backs",
+        "page": 187,
+        "column": 1,
+        "box_pt": [
+          3,
+          69,
+          378,
+          217
+        ],
+        "verbatim": "NEUTRAL",
+        "confidence": "high"
+      },
+      {
+        "id": "guide-strip",
+        "page": 95,
+        "column": 2,
+        "box_pt": [
+          343,
+          242,
+          558,
+          283
+        ],
+        "verbatim": "NEUTRAL",
+        "confidence": "high"
+      },
+      {
+        "id": "guide-backs",
+        "page": 95,
+        "column": 1,
+        "box_pt": [
+          27,
+          469,
+          301,
+          578
+        ],
+        "verbatim": "NEUTRAL",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -2264,7 +2654,8 @@
       {
         "id": "real",
         "readings": [
-          "real"
+          "real",
+          "sheet-correction"
         ],
         "modality": "example",
         "normalized": "The unknown-status dashed ring with central disk pairs with a solid ring and disk for a real minefield.",
@@ -2282,7 +2673,8 @@
       {
         "id": "dummy",
         "readings": [
-          "dummy"
+          "dummy",
+          "sheet-correction"
         ],
         "modality": "example",
         "normalized": "The same unknown-status front pairs with a deliberately blank reverse captioned Dummy Minefield.",
@@ -2354,10 +2746,13 @@
       {
         "id": "road",
         "readings": [
-          "road"
+          "road",
+          "road-markers",
+          "neutral-backs",
+          "guide-backs"
         ],
         "modality": "example",
-        "normalized": "A second crossed-tools example pairs construction underway with a destroyed road.",
+        "normalized": "A second crossed-tools example pairs construction underway with a destroyed road. The crossed tools occupy s09-r04-c11 through s09-r04-c18.",
         "scope": "Informational Marker Summary — construction and destroyed road",
         "actor": null,
         "timing": null,
@@ -2390,10 +2785,13 @@
       {
         "id": "harbor",
         "readings": [
-          "harbor"
+          "harbor",
+          "rail-marker",
+          "neutral-backs",
+          "guide-backs"
         ],
         "modality": "example",
-        "normalized": "Blocked Harbor pairs with destroyed railroad.",
+        "normalized": "Blocked Harbor pairs with destroyed railroad. The five pairs occupy s09-r03-c16 through s09-r03-c20.",
         "scope": "Informational Marker Summary — blocked harbor and destroyed railroad",
         "actor": null,
         "timing": null,
@@ -2408,10 +2806,13 @@
       {
         "id": "repair",
         "readings": [
-          "repair"
+          "repair",
+          "road-markers",
+          "neutral-backs",
+          "guide-backs"
         ],
         "modality": "example",
-        "normalized": "Repair Facility Damagd denotes a damaged repair facility and pairs with destroyed road.",
+        "normalized": "Repair Facility Damagd denotes a damaged repair facility and pairs with destroyed road. The two facilities occupy s09-r04-c19 and s09-r04-c20. Damaged describes the facility on the front.",
         "scope": "Informational Marker Summary — repair",
         "actor": null,
         "timing": null,
@@ -2570,10 +2971,11 @@
       {
         "id": "camp",
         "readings": [
-          "camp"
+          "camp",
+          "sheet-correction"
         ],
         "modality": "example",
-        "normalized": "Prison camp 3 pairs an Axis POW camp with a Commonwealth POW camp.",
+        "normalized": "Prison camp 3 pairs an Axis POW camp with a Commonwealth POW camp. Camp 3 is s09-r07-c01, reverse column 20. Preserve ALLIES on the reverse sheet alongside the §9A correction to Commonwealth.",
         "scope": "Informational Marker Summary — camp",
         "actor": null,
         "timing": null,
@@ -2660,10 +3062,14 @@
       {
         "id": "off-road",
         "readings": [
-          "off-road"
+          "off-road",
+          "pipeline-backs",
+          "pipeline-counters",
+          "pipeline-strip",
+          "guide-strip"
         ],
         "modality": "example",
-        "normalized": "Destroyed pipeline pairs with Off Road, captioned Off Road/Track.",
+        "normalized": "Destroyed pipeline pairs with Off Road, captioned Off Road/Track. s09-r06-c12 through s09-r06-c15 correspond to reverse columns 9 through 6.",
         "scope": "Informational Marker Summary — destroyed pipeline and Off Road/Track",
         "actor": null,
         "timing": null,
@@ -2696,10 +3102,14 @@
       {
         "id": "training",
         "readings": [
-          "training"
+          "training",
+          "pipeline-backs",
+          "pipeline-counters",
+          "pipeline-strip",
+          "guide-strip"
         ],
         "modality": "example",
-        "normalized": "A second destroyed pipeline pairs with In Training.",
+        "normalized": "A second destroyed pipeline pairs with In Training. s09-r06-c16 through s09-r06-c19 correspond to reverse columns 5 through 2.",
         "scope": "Informational Marker Summary — destroyed pipeline and In Training",
         "actor": null,
         "timing": null,
@@ -2732,10 +3142,13 @@
       {
         "id": "well",
         "readings": [
-          "well"
+          "well",
+          "depl-sheet",
+          "neutral-backs",
+          "guide-backs"
         ],
         "modality": "example",
-        "normalized": "The depleted town/village well shows a tap and Depl. Its uncaptioned reverse shows a tap above a skull and crossbones.",
+        "normalized": "The depleted town/village well shows a tap and Depl. Its uncaptioned reverse shows a tap above a skull and crossbones. The same pair occurs on s09-r02-c11 through s09-r02-c20 and s09-r03-c11 through s09-r03-c15. Neither the p. 95 guide nor p. 187 supplies a name for the reverse.",
         "scope": "Informational Marker Summary — town/village well",
         "actor": null,
         "timing": null,
@@ -2786,6 +3199,26 @@
         "target": "addendum-3-62",
         "relation": "addendum",
         "reason": "Marker contents, POW camp information and construction details have separate secrecy rules."
+      },
+      {
+        "target": "rule-24-52",
+        "relation": "context",
+        "reason": "Names markers for destroyed roads. Track treatment concerns the hex."
+      },
+      {
+        "target": "rule-24-66",
+        "relation": "context",
+        "reason": "Names the Destroyed RR Hex marker."
+      },
+      {
+        "target": "rule-52-25",
+        "relation": "context",
+        "reason": "Explicitly distinguishes pipeline and destroyed pipeline counters."
+      },
+      {
+        "target": "rule-9-33",
+        "relation": "context",
+        "reason": "Describes Off-road markers separately from infrastructure destruction."
       }
     ],
     "addenda": [
@@ -2793,7 +3226,9 @@
     ],
     "discrepancies": [
       "The transcript compresses front/back columns and omits the uncaptioned well reverse. Retain Damagd on the face. Blank back drawings alone do not establish physical reverses for sections 1–8. On pp. 186–187 s09-r06-c11 has an actual blank dummy reverse. Counter Addenda p. 46 §9A substitutes Commonwealth for Allies on minefields, POWs, guards and camps.",
-      "September p. 1 §8.99 treats its marker advice as suggestions. September p. 2 §41.31 addresses fortification bombing. Neither changes the pairings. These drawings identify faces without prescribing when to flip a piece."
+      "September p. 1 §8.99 treats its marker advice as suggestions. September p. 2 §41.31 addresses fortification bombing. Neither changes the pairings. These drawings identify faces without prescribing when to flip a piece.",
+      "The p. 95 monochrome guide locates the strips but shows continuous lines where the color sheets show pale bursts. Compare p. 186 row 6 right panel with p. 187 rows 3–4 left panel. The bursts and the p. 8–9 captions distinguish the destroyed pieces from the uninterrupted circles on pp. 92 and 183. Reverse columns are counted from the left on the original scan, before archive alignment.",
+      "NEUTRAL is the adjacent group legend included in the four pictogram regions. The strips and skull faces themselves carry no words."
     ],
     "issues": [
       {
@@ -2804,7 +3239,7 @@
           "Use the archive’s track label.",
           "Read the printed captions on both rows as destroyed pipeline."
         ],
-        "proposed": "Prefer the explicit captions for this legend and flag the S06 labels separately.",
+        "proposed": "Use Destroyed Pipeline for all eight fronts. The repeated circles between parallel lines match the unbroken strip on p. 183, s03-r01-c11 through c20 and s03-r02-c11 through c20, catalogued as Track. §52.25 supports Pipeline for that strip by comparison. The word Track in §4.24 belongs to the Off Road/Track caption.",
         "impact": "Changes the infrastructure class associated with both reverse variants.",
         "addenda": [
           "addendum-3-62"
@@ -2819,7 +3254,7 @@
           "Leave the tap and skull unnamed.",
           "Interpret it as a poisoned well by context from §52.16."
         ],
-        "proposed": "Retain the pictogram without assigning a rule effect pending independent confirmation.",
+        "proposed": "Keep Tap and skull as a visual label only. §52.14 names the depleted marker and §52.16 permits secrecy for poisoning. Neither identifies this reverse or gives a flip instruction.",
         "impact": "Determines whether the reverse can be assigned a specific well state.",
         "addenda": [
           "addendum-3-62"
@@ -2834,7 +3269,7 @@
           "Treat damaged as a descriptive archive label for destroyed artwork.",
           "Distinguish damage from destruction until the repair rules and pieces are reconciled."
         ],
-        "proposed": "Use the printed captions here without inferring repair effects.",
+        "proposed": "Use Destroyed Railroad for the five backs with ties and Destroyed Road for the ten parallel-line backs, consistent with §§24.66 and 24.52. Preserve the damaged facility front. The archive adjectives do not establish a second road or railroad state.",
         "impact": "May change the state attributed to the three reverse types.",
         "addenda": [
           "addendum-3-62"
@@ -2842,13 +3277,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-map-counter-independent-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "The 39 rows preserve both pipeline pairings, the two fortification variants and the uncaptioned tap and skull. Reconcile track versus pipeline and damaged versus destroyed with S06. Keep the well interpretation open. §52.16 supplies context only.",
-      "at": "2026-12-19T21:04:41+00:00",
-      "digest": "8e6609d6574156d6fb52908bd5956f7fe2147de96ab043c5e51bc8b56463b9cb"
-    }
+    "review": null
   },
   "rule-4-25": {
     "author": "s08-map-counter-source-reader",
