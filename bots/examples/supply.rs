@@ -37,7 +37,7 @@ fn visit(well: &mut Well, side: Side, script: &[u8]) -> Visit {
     }
 }
 
-pub fn visits(secret: u8) -> [Visit; 2] {
+pub fn visits(secret: u8) -> [Visit; 3] {
     let mut well = Well::new("Bir", Source::Bir, Condition::Usable).unwrap();
     let first = visit(&mut well, Axis, &[4, secret]);
     // Discovery of an existing secret requires payment but no roll.
@@ -45,7 +45,10 @@ pub fn visits(secret: u8) -> [Visit; 2] {
         Knowledge::Known(_) => &[],
         _ => &[2],
     };
-    [first, visit(&mut well, Commonwealth, script)]
+    let discovery = visit(&mut well, Commonwealth, script);
+    // A new eligible arrival by the same side can use what it learned.
+    let later = visit(&mut well, Commonwealth, &[2]);
+    [first, discovery, later]
 }
 
 /// A single Axis Truck Point at an existing real dump, independent of visits().
@@ -57,7 +60,7 @@ pub struct Convoy {
 pub struct Seat<'a>(&'a mut Convoy);
 
 impl Convoy {
-    pub fn new(truck: Truck) -> Self {
+    pub fn new(truck: Truck, balances: Balances) -> Self {
         Self {
             transfer: Transfer {
                 group: Group::SecondLine,
@@ -69,12 +72,7 @@ impl Convoy {
                 supply: Supply::Water,
                 window: Window::OwnTruckConvoyMovement,
             },
-            balances: Balances {
-                stock: 250,
-                aboard: 0,
-                unloaded_this_stage: 0,
-                cp_spent: 0,
-            },
+            balances,
         }
     }
 
@@ -91,6 +89,8 @@ impl Seat<'_> {
             capacity: t.truck.capacity(t.supply, t.truck_points).unwrap(),
             remaining_cp: t.truck.convoy_cpa() - b.cp_spent,
             stock: b.stock,
+            // Other terrain, §54.12 water column (PDF p. 109).
+            dump_room: 1000 - b.stock,
             aboard: b.aboard,
             unloaded_this_stage: b.unloaded_this_stage,
         }
@@ -106,40 +106,53 @@ impl Seat<'_> {
     }
 }
 
-pub fn round_trip(truck: Truck) -> [ConvoyView; 3] {
-    let mut convoy = Convoy::new(truck);
-    let mut seat = convoy.seat(Axis).unwrap();
-    let start = seat.view();
-    // Deliberately exceed capacity before letting the policy act.
-    assert_eq!(
-        seat.submit(Handling::Load(start.capacity + 1)),
-        Err(Error::TruckCapacity)
-    );
-    assert_eq!(seat.view(), start);
-    seat.submit(handle(start).unwrap()).unwrap();
-    let loaded = seat.view();
-    seat.submit(handle(loaded).unwrap()).unwrap();
-    [start, loaded, seat.view()]
+/// Include the terminal observation and the decision to stop in the audit.
+pub fn provision(seat: &mut Seat<'_>, goal: u32) -> Vec<(ConvoyView, Option<Handling>)> {
+    let mut trace = Vec::new();
+    loop {
+        let before = seat.view();
+        let order = handle(before, goal);
+        trace.push((before, order));
+        let Some(order) = order else { return trace };
+        seat.submit(order).unwrap();
+        assert!(seat.view().aboard.abs_diff(goal) < before.aboard.abs_diff(goal));
+    }
 }
 
 #[cfg(not(test))]
 fn main() {
     println!("Private host audit. Separate Bir visits and convoy exercises.");
     for secret in [1, 2] {
-        let [first, second] = visits(secret);
+        let [first, second, later] = visits(secret);
         println!(
-            "At the Bir, Axis gained {} Water for {} CP. Commonwealth gained {} Water for {} CP.",
-            first.water_after,
-            first.before.cp - first.cp_after,
-            second.water_after,
-            second.before.cp - second.cp_after
+            "Bir gains for Axis and Commonwealth were {} and {}. On a later arrival Commonwealth {}.",
+            first.water_after, second.water_after,
+            if later.attempted { "drew again" } else { "skipped the known depleted well" }
         );
     }
-    for truck in [Truck::Light, Truck::Medium, Truck::Heavy] {
-        let trip = round_trip(truck);
-        println!(
-            "{truck:?} rejected the excess load. (dump, aboard, CP left) {:?}",
-            trip.map(|v| (v.stock, v.aboard, v.remaining_cp))
+    for (truck, stock, aboard, goal) in [
+        (Truck::Light, 250, 0, 75),
+        (Truck::Medium, 250, 10, 75),
+        (Truck::Heavy, 25, 10, 75),
+        (Truck::Heavy, 250, 120, 75),
+    ] {
+        let mut convoy = Convoy::new(
+            truck,
+            Balances {
+                stock,
+                aboard,
+                unloaded_this_stage: 0,
+                cp_spent: 0,
+            },
         );
+        for (view, order) in provision(&mut convoy.seat(Axis).unwrap(), goal) {
+            println!(
+                "{truck:?} goal {goal}, dump {}, aboard {}, CP left {}. {}",
+                view.stock,
+                view.aboard,
+                view.remaining_cp,
+                order.map_or_else(|| "Stop".to_string(), |o| format!("{o:?}"))
+            );
+        }
     }
 }

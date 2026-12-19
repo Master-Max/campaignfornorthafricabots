@@ -4,11 +4,11 @@ mod demo;
 
 use cna_bots::supply::{handle, try_draw, BirView, Handling};
 use cna_engine::{
-    trucks::{Error, Truck::*},
+    trucks::{Balances, Error, Truck::*},
     water::{Knowledge::*, Trouble::Depleted},
     Side::{Axis, Commonwealth},
 };
-use demo::{round_trip, visits, Convoy};
+use demo::{provision, visits, Convoy};
 
 #[test]
 fn private_depletion_changes_neither_opponent_input_nor_attempt_until_payment() {
@@ -16,7 +16,7 @@ fn private_depletion_changes_neither_opponent_input_nor_attempt_until_payment() 
     let usable = visits(2);
     assert_eq!(depleted, visits(1));
     assert_eq!(usable, visits(2));
-    for [owner, opponent] in [depleted, usable] {
+    for [owner, opponent, _] in [depleted, usable] {
         assert_eq!((owner.water_after, owner.cp_after), (200, 0));
         assert!(owner.attempted);
         assert_eq!(
@@ -30,6 +30,10 @@ fn private_depletion_changes_neither_opponent_input_nor_attempt_until_payment() 
         assert!(opponent.attempted);
         assert_eq!(opponent.cp_after, 0);
     }
+    assert!(depleted[2].before.known_unavailable);
+    assert!(!depleted[2].attempted);
+    assert_eq!((depleted[2].cp_after, depleted[2].water_after), (1, 0));
+    assert_eq!(usable[2], usable[1]);
     assert_eq!(depleted[0].knowledge_after, Known(Depleted));
     assert_eq!(usable[0].knowledge_after, Unconfirmed);
     assert_eq!(
@@ -57,11 +61,110 @@ fn no_attempt_at_known_trouble_or_outside_the_supported_draw() {
     assert!(!try_draw(BirView { room: 399, ..view }));
 }
 
+fn inventory(stock: u32, aboard: u32) -> Balances {
+    Balances {
+        stock,
+        aboard,
+        unloaded_this_stage: 0,
+        cp_spent: 0,
+    }
+}
+
+#[test]
+fn same_goal_adapts_to_observed_limits_and_stops_even_with_cp_left() {
+    use Handling::*;
+    for (truck, initial, expected, final_aboard) in [
+        (Light, inventory(250, 10), Some(Load(30)), 40),
+        (Medium, inventory(250, 10), Some(Load(65)), 75),
+        (Medium, inventory(25, 10), Some(Load(25)), 35),
+        (Medium, inventory(0, 10), None, 10),
+        (Medium, inventory(250, 75), None, 75),
+        (Heavy, inventory(250, 120), Some(Unload(45)), 75),
+        (Heavy, inventory(990, 120), Some(Unload(10)), 110),
+        (Heavy, inventory(1000, 120), None, 120),
+        (
+            Medium,
+            Balances {
+                cp_spent: 29,
+                ..inventory(250, 10)
+            },
+            None,
+            10,
+        ),
+        (
+            Medium,
+            Balances {
+                cp_spent: 28,
+                ..inventory(250, 10)
+            },
+            Some(Load(65)),
+            75,
+        ),
+    ] {
+        let run = || {
+            let mut convoy = Convoy::new(truck, initial);
+            let mut seat = convoy.seat(Axis).unwrap();
+            let trace = provision(&mut seat, 75);
+            assert_eq!(provision(&mut seat, 75), [(seat.view(), None)]);
+            trace
+        };
+        let trace = run();
+        assert_eq!(trace, run());
+        assert_eq!(trace[0].1, expected);
+        assert_eq!(trace.len(), 1 + usize::from(expected.is_some()));
+        let &(end, stop) = trace.last().unwrap();
+        assert_eq!(stop, None);
+        assert_eq!(end.aboard, final_aboard);
+        assert_eq!(end.stock + end.aboard, initial.stock + initial.aboard);
+        assert_eq!(
+            end.unloaded_this_stage,
+            initial.aboard.saturating_sub(final_aboard)
+        );
+        assert_eq!(
+            end.remaining_cp,
+            truck.convoy_cpa() - initial.cp_spent - 2 * u32::from(expected.is_some())
+        );
+    }
+}
+
+#[test]
+fn changed_goal_can_pick_up_only_untouched_stock() {
+    let run = || {
+        let mut convoy = Convoy::new(Heavy, inventory(50, 200));
+        let mut seat = convoy.seat(Axis).unwrap();
+        let reduce = provision(&mut seat, 30);
+        let replenish = provision(&mut seat, 200);
+        (reduce, replenish)
+    };
+    let (reduce, replenish) = run();
+    assert_eq!(reduce[0].1, Some(Handling::Unload(170)));
+    assert_eq!(reduce[1], (replenish[0].0, None));
+    assert_eq!(replenish[0].1, Some(Handling::Load(50)));
+    let (end, stop) = replenish[1];
+    assert_eq!(
+        (
+            end.stock,
+            end.aboard,
+            end.unloaded_this_stage,
+            end.remaining_cp
+        ),
+        (170, 80, 170, 26)
+    );
+    assert_eq!(stop, None);
+    assert_eq!((reduce, replenish), run());
+}
+
 #[test]
 fn full_loads_and_returns_conserve_stock_and_retain_stage_history() {
     for (truck, capacity, cp) in [(Light, 40, 40), (Medium, 100, 30), (Heavy, 200, 30)] {
-        let trip = round_trip(truck);
-        assert_eq!(trip, round_trip(truck));
+        // Direct fixture check, independent of the bot's inventory objective.
+        let mut convoy = Convoy::new(truck, inventory(250, 0));
+        let mut seat = convoy.seat(Axis).unwrap();
+        let start = seat.view();
+        seat.submit(Handling::Load(capacity)).unwrap();
+        let loaded = seat.view();
+        seat.submit(Handling::Unload(capacity)).unwrap();
+        let trip = [start, loaded, seat.view()];
         assert_eq!(
             trip.map(|v| (v.stock, v.aboard, v.remaining_cp, v.unloaded_this_stage)),
             [
@@ -70,29 +173,25 @@ fn full_loads_and_returns_conserve_stock_and_retain_stage_history() {
                 (250, 0, cp - 4, capacity),
             ]
         );
-        assert_eq!(handle(trip[0]), Some(Handling::Load(capacity)));
-        assert_eq!(handle(trip[1]), Some(Handling::Unload(capacity)));
         for view in trip {
             assert_eq!(view.stock + view.aboard, 250);
         }
     }
-    // The heavy convoy returned 200. Only the untouched 50 are eligible.
-    assert_eq!(handle(round_trip(Heavy)[2]), None);
 }
 
 #[test]
 fn only_owner_can_act_and_one_point_excess_spends_nothing() {
-    let mut convoy = Convoy::new(Light);
+    let mut convoy = Convoy::new(Light, inventory(250, 0));
     assert!(convoy.seat(Commonwealth).is_none());
     let mut seat = convoy.seat(Axis).unwrap();
     let before = seat.view();
     assert_eq!(seat.submit(Handling::Load(41)), Err(Error::TruckCapacity));
     assert_eq!(seat.view(), before);
-    seat.submit(handle(before).unwrap()).unwrap();
+    seat.submit(handle(before, 40).unwrap()).unwrap();
     let loaded = seat.view();
     let mut short = loaded;
     short.remaining_cp = 1;
-    assert_eq!(handle(short), None);
+    assert_eq!(handle(short, 0), None);
     assert_eq!(
         seat.submit(Handling::Unload(41)),
         Err(Error::InsufficientCargo)
