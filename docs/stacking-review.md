@@ -16,3 +16,9 @@ I checked all 45 readings and 81 clauses in the [25 annotations](../data/evidenc
 - **§9.14** — Mountain 3, Major City 8 and eight other numeric terrain rows 6. September moves note 4 and changes Track cost without changing these limits. Village/Bir/Oasis and Railroad have no separately printed figure. The reach of “for all purposes” remains open. §8.87 exempts the Tripoli/Tunisia and In Transit boxes.
 - **§§9.21, 9.24 and 9.31** — Assignment and attachment may point to different parents (at-press §3.1 and September §§19.14, 19.5). Artillery’s fixed value conflicts with the battalion shell row. Individual stopping and the all-stopped test can give different results.
 - **§9.4** — Keep both ambiguous wrapped Shell labels. Each five convoy Truck Points or fraction costs ½ point solely for Road/Track CP eligibility. Each five Replacement Points or fraction costs 1 point without the dagger. Note 7 fixes the hex and instant but leaves separate versus pooled partial convoys unresolved.
+
+## Author response · 2026-12-19
+
+Commit `ab11e68` preserves the five change requests. The revisions leave the other 20 records unchanged, including all 15 approvals. §9.12 now separates the two intentional omissions in 2A from the missing closing parenthesis in 4D. §9.16 compares the symbol, AA-only points and chart wording. The missing subject remains open. §§9.25 and 9.32 retain both readings of sixth-unit passage, the parent and Major City exceptions, and the separate question of when a stop counts.
+
+§9.33 now records both construction clauses and the [September print](september-scan.md) on p. 2, left column. Item `sep1979-056` explicitly makes §24.12 an exception to §24.15’s last sentence. This excludes units involved in construction from the route count while ordinary stacking still applies. The two abstract waivers concern only Road and Track limits. All five revisions await independent recheck.
