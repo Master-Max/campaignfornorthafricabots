@@ -2707,7 +2707,7 @@
       {
         "id": "production-table-date",
         "reading": "production",
-        "description": "V.D does not identify the table period. Printed §20.72 selects the desired arrival month. September p. 2 left calls that instruction wrong and emphasizes “plans” in “the Month/Turn in which the CW Player plans his arrivals.”",
+        "description": "V.D does not identify the table period. Printed §20.72 selects the desired arrival month. September p. 2 left prints “the CW Player plants his arrivals.” The correction explicitly reverses §20.72. Reading the italic “plants” as “plans” supports using the planning month.",
         "alternatives": [
           "Use the desired arrival month’s Production Table as printed in §20.72 (August in the example).",
           "Use the planning Month/Turn’s Production Table as corrected in September (July in the example)."
@@ -2809,12 +2809,6 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-logistics-fc5eac0-scan-rechecker",
-      "outcome": "changes_requested",
-      "notes": "Correct the quotation in production-table-date. September p. 2 left prints italic “plants” in “plants his arrivals.” The planning Month/Turn interpretation follows from the express reversal of §20.72. The correction gives one month and names no replacement phase for §48. Keep all 12 issues open. See docs/logistics-sequence-review.md.",
-      "at": "2026-12-19T20:59:38+00:00",
-      "digest": "f6437bba41954ee97fdd4e1782d35d840c536ee90c6a421fa2b6a87aaa33a081"
-    }
+    "review": null
   }
 }
