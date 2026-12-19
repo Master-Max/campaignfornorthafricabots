@@ -15,6 +15,7 @@ pub mod fire;
 pub mod fuel;
 pub mod geography;
 pub mod initiative;
+pub mod logistics_clock;
 pub mod morale;
 pub mod movement;
 pub mod occupancy;
