@@ -394,7 +394,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep the incomplete general rule and A illustration. Resolve the p. 19 plus before 10 and September §11.32 multiplication against §11.34 pooling and division before rounding.",
+      "digest": "3e4c5bc400322664b487c649444aa78a03e7518296190b0b73143c82e47ee2cf"
+    }
   },
   "rule-14-1": {
     "author": "s10-anti-armor-first-reader",
@@ -446,7 +452,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Participation heading matches p. 21 and leads into §14.11.",
+      "digest": "32d1714efbf687c65baae6fcfe6405a06cf3ac282fc737ed0133764d4700d4be"
+    }
   },
   "rule-14-11": {
     "author": "s10-anti-armor-first-reader",
@@ -538,7 +550,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Assignment controls firing. Commitment to either combat exposes protected units, subject to the retreat exception.",
+      "digest": "d9c8304352bf7ec3ec7a95361864323fd601686db6b603701dd0fa42a787da07"
+    }
   },
   "rule-14-12": {
     "author": "s10-anti-armor-first-reader",
@@ -671,7 +689,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Clarify whether assaulting Armor Class units include Anti-Armor-only commitments. Preserve the adjacent whole-hex target and mandatory retreat exposure.",
+      "digest": "2eba2962ab5f959211835d374b7a3c3da27681a7f21a916943c171da566f2e5d"
+    }
   },
   "rule-14-13": {
     "author": "s10-anti-armor-first-reader",
@@ -762,7 +786,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Back artillery with the indicated rating neither fires nor suffers fire. Firing Anti-Armor guns are Forward.",
+      "digest": "5d6e58d4a1dec4805ecfa973c53e209acc6cbf819463a3ffc9c490038fda5df6"
+    }
   },
   "rule-14-14": {
     "author": "s10-anti-armor-first-reader",
@@ -823,7 +853,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Automatic Vulnerability 2 agrees with §12.19. September §14.47 changes absorption separately.",
+      "digest": "d4cc43626a36921ae49540d29785e53519b54f04355a2121aa76f75ba35eb628"
+    }
   },
   "rule-14-2": {
     "author": "s10-anti-armor-first-reader",
@@ -875,7 +911,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Restrictions heading matches p. 21 and precedes §14.21.",
+      "digest": "3011647c62257be87dbae17adfb75d8703614d2e645e0b864228f629f6cfc705"
+    }
   },
   "rule-14-21": {
     "author": "s10-anti-armor-first-reader",
@@ -939,7 +981,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Both-combat withholding exempts units from this fire. Defending units may still suffer Close Assault effects.",
+      "digest": "45a973ec41384113f1b70c2dca6f9c998fbb8ee77acb5dd7183d0ed7cd2671b3"
+    }
   },
   "rule-14-22": {
     "author": "s10-anti-armor-first-reader",
@@ -1030,7 +1078,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "One attack per hex per Combat Segment permits combined strength from multiple origins.",
+      "digest": "5c657c5f731b143aa7aecd7949cf89372b6cbd2f57ce88709554fe82e5350ea3"
+    }
   },
   "rule-14-23": {
     "author": "s10-anti-armor-first-reader",
@@ -1161,7 +1215,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Identify the pool for the rounded-down half and the effect of withheld armor on the absence test. Keep §3.62 disclosure limits.",
+      "digest": "62f8611c598ffcab2cfb9c7e3d1eb8b3601d133bef02062b94163b8aaa2fd23c"
+    }
   },
   "rule-14-24": {
     "author": "s10-anti-armor-first-reader",
@@ -1222,7 +1282,13 @@
       "September scan p. 2 col. 3 distinguishes §50.12 surrender on assault (including anti-armor) from mere ZOC or barrage and adds one Ammo Point per infantry TOE point used in §50.2. No universal rate is printed in §14.24."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Expenditure timing agrees. September §§50.12 and 50.2 address surrender and infantry consumption separately.",
+      "digest": "117d66d2e424e0ea66549eab2177a54c64259612aef736e752aa57a1f4e18b6c"
+    }
   },
   "rule-14-25": {
     "author": "s10-anti-armor-first-reader",
@@ -1288,7 +1354,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "All terrain column adjustments precede firing. Both printed references agree.",
+      "digest": "5dd71c076e007e429013a8df29c8cc024d299615b4cf3f12053fd184a5f53617"
+    }
   },
   "rule-14-26": {
     "author": "s10-anti-armor-first-reader",
@@ -1386,7 +1458,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The split is by TOE Strength Point with single use per Segment. All three Force Assignment steps specify secrecy.",
+      "digest": "ab261bea314f7ad0b455711676284a6a69376fffb406633097753d4b04ae76f7"
+    }
   },
   "rule-14-3": {
     "author": "s10-anti-armor-first-reader",
@@ -1430,7 +1508,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Terrain heading agrees with p. 21 column 3.",
+      "digest": "c6ef23d8f3fbe5ff71873efac72b69a48c265257cd3b003ba9fcb3a0d8cc4b4f"
+    }
   },
   "rule-14-31": {
     "author": "s10-anti-armor-first-reader",
@@ -1487,7 +1571,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The introductory distinction between modified effectiveness and prohibited fire is preserved.",
+      "digest": "95282390b135fe744d24d1ee448ca85eb0b317c378841556527defdd6d5b91ea"
+    }
   },
   "rule-14-32": {
     "author": "s10-anti-armor-first-reader",
@@ -1596,7 +1686,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Rough shifts 9 to 8. Reconcile defender with the chart’s non-Phasing occupant in light of the §14.0 clarification.",
+      "digest": "233968edd387ff5d59b91acc5afc68e6be6f4c90b5e93c381f2dc20b9cc9db23"
+    }
   },
   "rule-14-33": {
     "author": "s10-anti-armor-first-reader",
@@ -1674,7 +1770,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Choose the best in-hex effect including fortifications, then add applicable hexside effects.",
+      "digest": "22ca690c1980758e241ddda5959f426ce5cc8c74a4c05fde872d887c46b1476b"
+    }
   },
   "rule-14-34": {
     "author": "s10-anti-armor-first-reader",
@@ -1809,7 +1911,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "The continuation confirms Track alone for downward escarpment. Reconcile the two-way prohibitions with p. 98 shifts and attacker protection.",
+      "digest": "ba92167429d789778ac84d556e13e8608ade5a85e1f013ba19733e1a235a37e4"
+    }
   },
   "rule-14-35": {
     "author": "s10-anti-armor-first-reader",
@@ -1883,7 +1991,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve printed Row despite the strength columns. Reconcile below-1 use of zero with the pre-terrain 0* restriction.",
+      "digest": "b287be13af30603e9bcc52415b00302d4a6d2960c959c41ed70e70c9158db299"
+    }
   },
   "rule-14-4": {
     "author": "s10-anti-armor-first-reader",
@@ -1927,7 +2041,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Damage heading matches p. 22 column 1.",
+      "digest": "8f09a378756faaa2a69adf504dd9a0aac6401a6faf4be19e72db12edb6e7c0e6"
+    }
   },
   "rule-14-41": {
     "author": "s10-anti-armor-first-reader",
@@ -2000,7 +2120,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Reconcile Damage Points with Armor Protection Points lost on p. 98, including totals that cannot be matched exactly.",
+      "digest": "6fa811f1d270187151e1db605eca57c9f000cf09b2a1a0f141feb3e43ccc6c8d"
+    }
   },
   "rule-14-42": {
     "author": "s10-anti-armor-first-reader",
@@ -2089,7 +2215,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The absorption definition and printed anti-tank wording agree. The clause retains qualified exposure.",
+      "digest": "40c70338379e6a780dc6c2cd0c680918c4df0a7213c9557115a58b11978e05c3"
+    }
   },
   "rule-14-43": {
     "author": "s10-anti-armor-first-reader",
@@ -2251,7 +2383,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Both relevant rows give 7 at strength 5. The exact 3 + 4 example leaves discretionary excess removal unresolved. Preserve both illustrated counters.",
+      "digest": "ac26d7760cdcae8e1a6175755f97765c6a45ff9aa511b8335d54a49110dc163b"
+    }
   },
   "rule-14-44": {
     "author": "s10-anti-armor-first-reader",
@@ -2322,7 +2460,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Both assignments qualify, with the withholding exclusion, §13.28 retreat exception and §3.62 limits on revealing losses.",
+      "digest": "13394346833c9a79ed6a397b9d6bffebc745e3b2db529f6fee961e0de1ca3422"
+    }
   },
   "rule-14-45": {
     "author": "s10-anti-armor-first-reader",
@@ -2383,7 +2527,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The excess rule applies after enough damage to destroy all armor. It does not decide residual damage under the September cap.",
+      "digest": "c4b554bc9cde0c2a98524186bf312e720ac97f4023c228c3521255d02e90e1a0"
+    }
   },
   "rule-14-46": {
     "author": "s10-anti-armor-first-reader",
@@ -2512,7 +2662,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Reconcile retrieval in the Repair Segment with §14.54 towing in the Repair Phase. Marker secrecy agrees with §3.62.",
+      "digest": "cefa0b5d8a9266c431759209ab00e8ea31ae42f61c6f715f40332bdae53a9fdf"
+    }
   },
   "rule-14-47": {
     "author": "s10-anti-armor-first-reader",
@@ -2598,7 +2754,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Retain the printed sum separately from September item 031, which rejects it and excludes SP guns barraging Back from absorption and exposure.",
+      "digest": "2a8d8016d81b5bdc83dba738031ff911ae806df66b38cc74847601f998ca0435"
+    }
   },
   "rule-14-48": {
     "author": "s10-anti-armor-first-reader",
@@ -2699,7 +2861,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Retain doubling and linked transport loss. Specify aggregation and residual damage treatment for September item 032’s two-TOE segment cap.",
+      "digest": "28f3c9d45c44af58265038c57649803bb71f29aa85d8b9d2f0a1b55983e102ca"
+    }
   },
   "rule-14-5": {
     "author": "s10-anti-armor-first-reader",
@@ -2743,7 +2911,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Capture heading matches p. 22 column 1.",
+      "digest": "b745d94448824ed8bd4d5167eadb532bfba791ea1d7f93ad3a0bbe464f5a6ca9"
+    }
   },
   "rule-14-51": {
     "author": "s10-anti-armor-first-reader",
@@ -2831,7 +3005,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "Capture and repair concern destroyed enemy tanks. Other destroyed vehicles are removed immediately.",
+      "digest": "ce4f6b96b67c74bcdad93f3603358d7ecd37bc3a2c98662dbfb8c946ed59de74"
+    }
   },
   "rule-14-52": {
     "author": "s10-anti-armor-first-reader",
@@ -2912,7 +3092,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Resolve when marker contents become available relative to the immediate choice on unguarded entry under §3.62 secrecy.",
+      "digest": "409600bab446cbf193057a5cd767a8879a2599a78961f543935f705f0a46653f"
+    }
   },
   "rule-14-53": {
     "author": "s10-anti-armor-first-reader",
@@ -2990,7 +3176,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "The distance is three hexes. Resolve whether shorter moves qualify while preserving all three path exclusions.",
+      "digest": "2644fae7a302694c0904fda0ec915f16c7ef93d565f816dc73c3f03a2a344198"
+    }
   },
   "rule-14-54": {
     "author": "s10-anti-armor-first-reader",
@@ -3069,7 +3261,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The capture exception and optional Maintenance tow in the Phasing Player’s Repair Phase agree. No equivalence with §14.46 timing inferred.",
+      "digest": "8755dc9da6d0b71af3220bf131f11b713b180cc6760652ab48334fe63edc02a0"
+    }
   },
   "rule-14-55": {
     "author": "s10-anti-armor-first-reader",
@@ -3121,7 +3319,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The text directs readers to §21.5 for the distinction from broken down vehicles.",
+      "digest": "bf4dbb1f3d06cafb08c6740d5dabe17908f485833f05431039828588c108a38e"
+    }
   },
   "rule-14-6": {
     "author": "s10-anti-armor-first-reader",
@@ -3438,7 +3642,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve FIRE in the chart title and the 11/12 exception. Reconcile 0*, terrain shifts, protected downhill attackers and Armor Protection Points with §§14.32–35 and 14.41.",
+      "digest": "ee687e74c5c38de3355bfbc48b6f4d0e43e284a16c6bf0150de438cd5ff8548a"
+    }
   },
   "addendum-14-0": {
     "author": "s10-anti-armor-first-reader",
@@ -3504,7 +3714,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "accepted",
+      "notes": "The non-Phasing hex fixes location. Either player may attack, defend or do both.",
+      "digest": "b233a66e7ee6ee7dc0e985ae7869428afcc234688056ec11546d923cca2729ca"
+    }
   },
   "addendum-14-15": {
     "author": "s10-anti-armor-first-reader",
@@ -3579,7 +3795,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "Separate the scope of the non-parenthesized rating test from September §3.4’s attacked-unit condition. Preserve the replacement exception.",
+      "digest": "556c888c4a5e3a1ee069f4643502213ceac5529fe135b56f869f98f55aaa4305"
+    }
   },
   "addendum-14-27": {
     "author": "s10-anti-armor-first-reader",
@@ -3656,6 +3878,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-anti-armor-independent-scan-reviewer",
+      "at": "2026-12-19T16:15:13-05:00",
+      "outcome": "changes_requested",
+      "notes": "The normalized sentence agrees. Change both legal choices to split TOE Strength Points assigned to the named combat among hexes. The clarification grants no independent division of Anti-Armor or Close Assault point totals.",
+      "digest": "1afeba8706dc550dc7a1dc164b25249ef3434d239088821cb45e5b7986c1534d"
+    }
   }
 }
