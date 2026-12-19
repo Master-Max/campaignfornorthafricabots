@@ -1,0 +1,219 @@
+[
+  {
+    "page": 66,
+    "line": 111,
+    "position": "after",
+    "kind": "figure",
+    "text": "The square counter shows “Reserve” above 1."
+  },
+  {
+    "page": 68,
+    "line": 295,
+    "position": "after",
+    "kind": "figure",
+    "text": "The square counter shows “POW” above 10."
+  },
+  {
+    "page": 69,
+    "line": 509,
+    "position": "before",
+    "kind": "figure",
+    "text": "A truck silhouette faces right above the number on the counter."
+  },
+  {
+    "page": 70,
+    "line": 7,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“CP Cost to Enter or Cross” spans non-Mot and Mot. “Combat Adjustment” spans Barrage, Anti Armor and Close Assault."
+  },
+  {
+    "page": 70,
+    "line": 36,
+    "position": "before",
+    "kind": "print-note",
+    "text": "A possible dot follows the Heavy Vegetation Breakdown Value of 3. The Village/Bir/Oasis and Railroad entries extend through Breakdown Value. Their scope in the combat and stacking columns is unclear."
+  },
+  {
+    "page": 70,
+    "line": 38,
+    "position": "before",
+    "kind": "heading",
+    "text": "Notes"
+  },
+  {
+    "page": 71,
+    "line": 119,
+    "position": "before",
+    "kind": "print-note",
+    "text": "The stepped headings for columns 8 and 9 read “Mersa” and “Alexan”."
+  },
+  {
+    "page": 72,
+    "line": 171,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Rally Points” spans Benghazi, Derna and Tobruk."
+  },
+  {
+    "page": 74,
+    "line": 31,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[54.3] THE COMMONWEALTH RAILROAD: Supplies”."
+  },
+  {
+    "page": 75,
+    "line": 157,
+    "position": "after",
+    "kind": "figure",
+    "text": "A ship silhouette separates the rating above from the ship’s name below."
+  },
+  {
+    "page": 76,
+    "line": 21,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[57.0] COMMONWEALTH SUPPLY BASE”."
+  },
+  {
+    "page": 76,
+    "line": 35,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[58.1] EFFECT ON AXIS NAVAL UNITS”."
+  },
+  {
+    "page": 76,
+    "line": 69,
+    "position": "before",
+    "kind": "heading",
+    "text": "SCENARIOS"
+  },
+  {
+    "page": 77,
+    "line": 195,
+    "position": "after",
+    "kind": "figure",
+    "text": "The counter shows a circle shaded on the left above 12."
+  },
+  {
+    "page": 77,
+    "line": 255,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[60.0] SCENARIO GROUP ONE: The Italians”."
+  },
+  {
+    "page": 78,
+    "line": 387,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Supply (in points)” spans Ammo, Fuel, Stores and Water."
+  },
+  {
+    "page": 78,
+    "line": 460,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Total” spans Available and Refitted."
+  },
+  {
+    "page": 79,
+    "line": 505,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“(Factors” spans Ammo, Fuel and Stores."
+  },
+  {
+    "page": 79,
+    "line": 699,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Each with” spans Ammo and Fuel."
+  },
+  {
+    "page": 80,
+    "line": 719,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Each with” spans Ammo and Fuel."
+  },
+  {
+    "page": 80,
+    "line": 801,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Plane” spans Type and Available."
+  },
+  {
+    "page": 80,
+    "line": 831,
+    "position": "before",
+    "kind": "figure",
+    "text": "A truck silhouette faces right above the number on the counter."
+  },
+  {
+    "page": 81,
+    "line": 929,
+    "position": "before",
+    "kind": "figure",
+    "text": "A truck silhouette faces right above the number on the counter."
+  },
+  {
+    "page": 81,
+    "line": 975,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[61.6] CONSTRUCTION ON THE MAP AT THE START OF SCENARIO”."
+  },
+  {
+    "page": 82,
+    "line": 1107,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Total” spans Available and Refitted."
+  },
+  {
+    "page": 84,
+    "line": 1359,
+    "position": "before",
+    "kind": "figure",
+    "text": "The three words “Temp Repair Facility” are stacked inside a square counter above the Derna paragraph."
+  },
+  {
+    "page": 84,
+    "line": 1377,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Each with” spans Ammo and Fuel."
+  },
+  {
+    "page": 84,
+    "line": 1393,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Each with” spans Ammo and the damaged final heading. Only the end of that heading is visible. [Fuel] is inferred from the Axis table above."
+  },
+  {
+    "page": 87,
+    "line": 1958,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[63.6] INITATIVE”."
+  },
+  {
+    "page": 87,
+    "line": 2014,
+    "position": "before",
+    "kind": "print-note",
+    "text": "“Each with” spans Ammo and Fuel."
+  },
+  {
+    "page": 88,
+    "line": 2168,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[64.6] AIR & LOGISTICS GAMES’ ABSTRACTIONS”."
+  }
+]
