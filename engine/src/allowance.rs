@@ -128,7 +128,7 @@ impl Allowance {
             }
         }
         let incurred = next.excess_half_cp() - self.excess_half_cp();
-        if incurred % 2 != 0 {
+        if !incurred.is_multiple_of(2) {
             return Err(Error::FractionalExcess);
         }
         next.cohesion -= i64::from(incurred / 2);
