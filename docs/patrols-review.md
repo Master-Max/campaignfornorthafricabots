@@ -1,0 +1,14 @@
+# S10 independent review of §16
+
+At `a36f154`, the independent reader `s10-patrols-independent-scan-reviewer` checked all 35 [entries](../data/evidence/annotations/patrols.json), covering 41 readings and 71 clauses. **24 accepted, 11 changes requested.** Each decision binds the unchanged author record. No gate or interpretation was approved.
+
+The comparison covered [pp. 26–27](../source/CampaignNorthAfrica.pdf#page=26), both column joins, [pp. 45–46](../source/CampaignNorthAfrica.pdf#page=45), all three chart panels on [p. 96](../source/CampaignNorthAfrica.pdf#page=96) and [p. 98](../source/CampaignNorthAfrica.pdf#page=98), and the [September scan](september-scan.md). September item 042 on p. 1, right column adds Italian L/6’s, Commonwealth Stuarts and anyone’s mechanized infantry or Panzergrenadiers. Counter correction 2C changes two Desert Patrol symbols to recon, relevant to the all-Recce −1. Patrol costs zero capability points. The local ammunition and fuel charges have a separate abstract logistics exception.
+
+## Changes requested
+
+- **§§16.13, 16.14, 16.21.** Unlimited patrols leave the reset period for the two-point origin and three-point objective limits unclear. Land L and Land/Air M test the phasing player’s Assault. Logistics M tests any combat in the stage and omits the Player B repeat (PDF pp. 12, 51, 67). §16.0 uses stage-wide Anti-Armor or Close Assault wording. §16.21 names the phasing player, permits artillery barrage elsewhere and excludes barraged or air-bombarded objectives.
+- **§§16.33, 16.34, 16.6.** A wipeout ends intelligence collection. The explicit objective roll and starred 5 support converting capture to a kill even then. Record a disposition for “goes no further.” Resolve a survival 6 against one point and whether the noncombat elimination priority changes a capture when patrollers survive.
+- **§§16.42, 16.46.** Account for §32.11 ignoring Stores (p. 43) without assuming free placement. The dummy-only ban on switching fire to Assault names no side. Both players fire and §14.23 names the firing player (pp. 21, 45). Justify or remove the phasing-only restriction.
+- **§§16.55, 16.7 and addendum 16.51.** Resolve insufficient eligible reports after exclusions and how battalion equivalents count when no battalions are present. All 18 chart cells agree. The clarification names the patroller while the base rule makes the non-phasing player report. Its eight-point example reports six without component models. Preserve designation, unit type, motorization and strength within two, subject to dummy deception. §§3.61–3.62 withhold supply state and attached truck details beyond motorization. A no-combat notice under §16.32 does not disclose the roster.
+
+In-memory assembly and validation passed. Removing the reviews reproduced the original author data.

@@ -201,7 +201,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "General rule and procedure match, including the stage-wide wording, abstract assignment, declaration, survival exception, survivor-only intelligence and final objective roll. Eligibility conflict stays with §16.21.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "1aa974eab7db8860d065f2ebf7a0c98e512c07fc1505284325fe8eb6091fdce6"
+    }
   },
   "rule-16-1": {
     "author": "s10-patrols-reader",
@@ -245,7 +251,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The p. 26 heading introduces contributor rules only.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "736a1ee7434b3d92541f47f74f1a1e93052fdd3ad6755b34cfabc8519c6e39c2"
+    }
   },
   "rule-16-11": {
     "author": "s10-patrols-reader",
@@ -308,7 +320,13 @@
       "At-press Counter Section Nr. 2 C, PDF p. 46 left column, changes the 5th and 23rd Desert Patrol symbols from motorized infantry to recon. Both types qualify here. The distinction matters for §16.33."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Original list and September p. 1 col. 3 additions agree. Counter correction 2C affects the all-Recce test even where both symbols qualify.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "6311f98dc14cfeef97a37574052627f1fa784841457d0ba14e2341183deb3473"
+    }
   },
   "rule-16-12": {
     "author": "s10-patrols-reader",
@@ -386,7 +404,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Detachment, designation and the two-point A to B example with TOE Log entries agree.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "6e4b7ad0a16a3176c84946c2390e5d2512c54b983d22ebf06e539a54a75e5272"
+    }
   },
   "rule-16-13": {
     "author": "s10-patrols-reader",
@@ -454,7 +478,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Two per origin across units is correct. Resolve the reset period for repeated patrols under §16.21.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "358900e6138dc992cd2840378fd046f0ca210f1350343cbda0899f45e8d548d0"
+    }
   },
   "rule-16-14": {
     "author": "s10-patrols-reader",
@@ -544,7 +574,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Three per objective and combining origins agree. Resolve whether successive patrols share this ceiling.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "3d287f6a9060e1d70fbbae14e73cdd5c370c11576b9144d1bca24ba1a02489e8"
+    }
   },
   "rule-16-15": {
     "author": "s10-patrols-reader",
@@ -592,7 +628,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The prohibition includes exactly −8 and all worse Cohesion levels.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "9dd7ece334e91fbe02571b1cba02f6f973c40fdcd886c9d6f3fecb9af4fec113"
+    }
   },
   "rule-16-16": {
     "author": "s10-patrols-reader",
@@ -685,7 +727,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The column join confirms one Ammunition and two Fuel per point at origin regardless of outcome. Abstract supply exception verified on p. 43.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "1f486b400071259752ab90292d99298ad36b8a0306280d9c03e384c2ecb4b0d0"
+    }
   },
   "rule-16-17": {
     "author": "s10-patrols-reader",
@@ -733,7 +781,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Rainstorm and Sandstorm bar both endpoints. No path-wide weather ban is printed here.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "4c5a9a35c3b1dd758bd08d552e6e502abcd2353e5aab5cb53b5102e774f6d094"
+    }
   },
   "rule-16-2": {
     "author": "s10-patrols-reader",
@@ -777,7 +831,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading correctly scopes the two restriction cases.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "f331ea7767480b624b48a156d9766fa42c5dee514bcb107b951feac7f88b406e"
+    }
   },
   "rule-16-21": {
     "author": "s10-patrols-reader",
@@ -886,7 +946,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Reconcile the actor and combat tests on pp. 12, 26, 51 and 67. Preserve unlimited patrols, the allowance for Artillery Barrage elsewhere and both target exclusions.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "92a9faf35217dddbcd596ea7fd0125975970c774921e7091978f08ae40172d0c"
+    }
   },
   "rule-16-22": {
     "author": "s10-patrols-reader",
@@ -984,7 +1050,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Five hexes from origin, enemy occupation, passability and the target unit’s ZOC exception all agree.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "9274c5734375607eb10fb7ad3b6c736692c1be62386272b0e1e212268df8c145"
+    }
   },
   "rule-16-3": {
     "author": "s10-patrols-reader",
@@ -1028,7 +1100,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading correctly introduces patrol losses.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "03766a9dd04b4eb4946f1a82a54ac5a2a7c5b2150147d0853ca5f0abcbdb4792"
+    }
   },
   "rule-16-31": {
     "author": "s10-patrols-reader",
@@ -1086,7 +1164,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The text requires checks at separate times for both sides. The specific cases assign the rolls to the Phasing Player.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "4cfe3ff096a52737cdab1d1b69ef2e1a605a09ab657257127a3cdbb099d6e6d7"
+    }
   },
   "rule-16-32": {
     "author": "s10-patrols-reader",
@@ -1182,7 +1266,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Notice, skipped survival and no loss agree. AA/Flak and Engineers are excluded for this check.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "530c5162268d1f87060c8f229516cbf4aa8d25c637a8111d5fa2a1a9e314be65"
+    }
   },
   "rule-16-33": {
     "author": "s10-patrols-reader",
@@ -1329,7 +1419,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Immediate deductions, trucks, prisoner conversion and all-Recce −1 agree. Dispose of the stop-scope issue against §16.34 and the starred §16.8 result.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "4c9604c1b30dc9b0d7c1d72b8c8665530d1137f1a6fb7276f041cc86933ccbd1"
+    }
   },
   "rule-16-34": {
     "author": "s10-patrols-reader",
@@ -1473,7 +1569,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The roll survives a wipeout. Resolve whether the noncombat priority list changes a capture to elimination when patrollers survive.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "a3abeb0455d56f23766c99bc40386509b3ade4b4942350b25f2f0b6bf604acff"
+    }
   },
   "rule-16-4": {
     "author": "s10-patrols-reader",
@@ -1517,7 +1619,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Historical description and deception purpose agree with the bottom of p. 26.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "d09cb20a6a9675fe02a4a73b6ffa9add751f71da1ed93e9735ced68f864dc32b"
+    }
   },
   "rule-16-41": {
     "author": "s10-patrols-reader",
@@ -1597,7 +1705,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Battalion size, zero combat value, CPA zero and the Italian restriction are preserved.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "80a4f59818ae27b3e93d1d69fce114113e2df05ab4c3ba4f73536facead77313"
+    }
   },
   "rule-16-42": {
     "author": "s10-patrols-reader",
@@ -1674,7 +1788,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The local 10 Stores cost, timing and absence of counters agree. Qualify the cost for §32.11 (p. 43), which expressly ignores Stores. Do not infer whether placement remains possible there.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "b42ebe1c05a6c75820e2f7dddf873a5fc40e0fdef569a0ea6ca0dfa4da70bfda"
+    }
   },
   "rule-16-43": {
     "author": "s10-patrols-reader",
@@ -1762,7 +1882,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Three per player, one per hex and the Italian prohibition even in mixed formations agree.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "fcd0b3082e500e02e7e283b3a2416f359a4d50367c06617c57cc9bf6fa6d5950"
+    }
   },
   "rule-16-44": {
     "author": "s10-patrols-reader",
@@ -1830,7 +1956,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Duplicate identification is permitted and the 4 RTR example agrees.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "90f1b92e94414234ece543b1eec7abf2dea96c71072aeee4f523fcdc306e72f2"
+    }
   },
   "rule-16-45": {
     "author": "s10-patrols-reader",
@@ -1911,7 +2043,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The claim is optional when reporting a present dummy. Any claimed strength and concealment until attack are supported.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "4c0e0bd83fd060a5efb735dda88d1ffc0885cbe9b986ec382bf0c755ec285ac0"
+    }
   },
   "rule-16-46": {
     "author": "s10-patrols-reader",
@@ -2007,7 +2145,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Both elimination triggers agree. The switch prohibition does not specify only the Phasing Player. Use the firing player or justify narrowing it against §§14.0, 14.12, 14.23 and the p. 45 clarification.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "fc85cf0dcca89a7098b9f38f5073dcf4ccbcb54a9e40544b6435e371abfc1879"
+    }
   },
   "rule-16-47": {
     "author": "s10-patrols-reader",
@@ -2051,7 +2195,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The historical role and reason for omission from OA Sheets agree.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "3784810aa17e59edff696a44db003ad36b5fd2b9bf4612f8caa8b238cc23f967"
+    }
   },
   "rule-16-5": {
     "author": "s10-patrols-reader",
@@ -2125,7 +2275,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The example agrees with the p. 98 cell for two net points and die 4. Equivalence remains open under §16.7.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "8aa9580332562d54ae03fbafc0f94e41d95d1678f4de28ffc714a1c6b7e4524e"
+    }
   },
   "rule-16-51": {
     "author": "s10-patrols-reader",
@@ -2225,7 +2381,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The four base fields, ±2 at patrol time, dummy exception and limits on supply and truck disclosures agree. The clarification’s actor remains separately disputed.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "f0d27d1a956c791c1252829bd774e76fb515686bf12ca2e9e52a2ca3f6349b31"
+    }
   },
   "rule-16-52": {
     "author": "s10-patrols-reader",
@@ -2300,7 +2462,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Choice requires excess units and remains subject to all three following restrictions.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "086fe075daa54e49a97bcbcea4ea66f80ecfa3a969562ed512eedb6f3273145c"
+    }
   },
   "rule-16-53": {
     "author": "s10-patrols-reader",
@@ -2348,7 +2516,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Battalion reporting is mandatory unless only smaller or larger units are present. No conversion is supplied here.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "a86c35042c5b8e4d094ad7254c53bf4d8a0996ebe2c98204458d89fa5a806e4b"
+    }
   },
   "rule-16-54": {
     "author": "s10-patrols-reader",
@@ -2424,7 +2598,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "HQ and AA/Flak restriction, no-combat exception and separate Engineer permission agree.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "779012690049aecd8985c454ebd17e3bf8b2c6a5ac4fd2823cf157bc0c5d5bc3"
+    }
   },
   "rule-16-55": {
     "author": "s10-patrols-reader",
@@ -2561,7 +2741,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Both columns support exclusion and the ban on counting excluded units. Resolve a shortfall without making prior knowledge mandatory.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "6357819ebaa14e938353b059e0f2a51dfcbc0be837550fd7e32c501db99367cf"
+    }
   },
   "rule-16-6": {
     "author": "s10-patrols-reader",
@@ -2690,7 +2876,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "All four die bands and the Recce modifier agree. Determine how a one-point patrol absorbs the two outcomes on 6 before assigning prisoner credit.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "3d884284bc4a412380016317cad7368f2b3baeb15cd6537d26ef0acd6a350182"
+    }
   },
   "rule-16-7": {
     "author": "s10-patrols-reader",
@@ -2800,7 +2992,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "All 18 cells including All agree. Resolve battalion size-equivalents against §16.53 before converting other sizes.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "58df572a083e7504f47e6973132a4185547087279406d160f86ca4b7fa5d55f3"
+    }
   },
   "rule-16-8": {
     "author": "s10-patrols-reader",
@@ -2889,7 +3087,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "All three bands agree. The star attaches to capture on 5 only and converts it to one killed after complete patrol elimination.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "b401997293855e129baf42dd6e4e9d6ca40b4f57ca8d7e66692e7e92c9734824"
+    }
   },
   "addendum-16-51": {
     "author": "s10-patrols-reader",
@@ -2991,6 +3195,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-patrols-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The print names the Patrolling Player while the base reporter is non-Phasing. Resolve that mismatch without treating the 8-to-6 example as permission to suppress required fields.",
+      "at": "2026-12-19T21:20:36+00:00",
+      "digest": "083ecbfe526b8fcd61513d4f9d847ef6ed147aca33e2ee35760d65f4ba32f252"
+    }
   }
 }
