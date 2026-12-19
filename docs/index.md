@@ -33,6 +33,6 @@ For a `hex` result, `features` contains place-level flags. The separate `feature
 
 ## Graphics and source inspection only
 
-Use [map review](map-review.md) for the [offline comparisons](../map-review.html), [reconstructed grid](../assets/map/reconstructed.svg), source crops and excluded observations. See [rebuild order](../README.md#rebuild-the-archive) before regenerating these checks.
+Read [map extraction methods](map-methods.md) for the layer-by-layer approach. Use [map review](map-review.md) for the [offline comparisons](../map-review.html), [reconstructed grid](../assets/map/reconstructed.svg), source crops and excluded observations. See [rebuild order](../README.md#rebuild-the-archive) before regenerating these checks.
 
 For a crop or print-quality question use the [counter atlas](counters.md), [map sheets](map.md), [paper forms](logs.md) or [font provenance](fonts.md). Inspect [counter comparisons](../review.html) and [log comparisons](../review-logs.html) offline. The [PDF manifest](../data/chunks.json) maps all ranges. Open only the returned source pages or matching [raw OCR](../data/ocr/) files. Keep image coordinates and rendering choices out of headless records.

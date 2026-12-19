@@ -13,10 +13,20 @@ Run from the repository root. The command without arguments rebuilds all three d
 
 Lookup accepts aliases and returns incident records in either direction. Export writes untouched registered pixels in `source.png`, a copy with canonical labels and optional opposing side pointers in `labeled.png`, a nominally aligned `reconstructed.svg`, and `records.json` with pages, source line references, excluded readings and clipped margin cells including their incident records. Radius is 0–12. Start a blind check from the untouched crop. Use the labeled copy to resolve addresses. Compare against the reconstruction afterward and retain discrepancies. At a join consult both original pages using the [registration guide](stitch.md). M identifiers are synthetic.
 
+## Current coverage and gaps
+
+The grid draws **31 of 32 legend categories**. A single candidate can represent a category. This count says nothing about the share of printed marks recovered or their accuracy. Off-map airbases remain in the separate [box inventory](../data/features/point-boxes.csv). Of 7,079 cells, 6,920 have no point symbol recorded. Of 20,740 shared sides, 16,532 have no mark recorded. These gaps remain unknown.
+
+The [coverage report](../data/features/coverage.json) counts 4,641 distinct marks. Of these, 4,339 are candidates, 301 are direct observations and one is disputed (the E3714 anchor). Neither the 6,999 inferred terrain fills nor the two conflicting seam readings at B5501 and C4501 are resolved by drawing the whole grid.
+
+- [Landforms](landforms.md) contributes 1,183 records. Use `scan_id` for printed addresses. For slopes, ridges and escarpments, `ink_faces` reports which side shows ink. Elevation remains unresolved. The sheet C border identification is provisional.
+- [Waterways](waterways.md) contributes 1,038 candidates alongside the three [earlier wadi observations](relief.md). Sheet E wadi detections were withheld because rail and river margins produced misleading green marks. Inspect curved channels, overprints and joins on the original scans.
+- All 37 readings in the [first Nile batch](../data/features/observations/luna-nile.jsonl) remain quarantined for misplaced features. The report preserves their references and exclusion reasons. The new waterway candidates were extracted separately.
+
 ## What to check in the samples
 
 - Tobruk has a curved blue rail approach and a road turning southeast. The drawing misses the rail and shows uncertain dotted connections. The coast flag cannot reproduce the shoreline or its cliffs.
-- Cairo has a broad blue channel between city blocks, bridges and multiple overprinted routes. The first Nile batch contains misplaced addresses, including the central river. It is preserved in the report and withheld from the drawing until rechecked.
+- Cairo has a broad blue channel between city blocks, bridges and multiple overprinted routes. Check the new major-river candidate at E1829/E1830 against both banks. The drawing omits the quarantined batch.
 - At A1934/B1901 the diagonal track can be compared across the join. Adjacent green and brown edge shading is incomplete. One registered view cannot confirm both original addresses.
 - In Malta check the printed airfield numerals and the nearby alighting symbol. The simplified badges omit numerals, and coast fills omit the inset’s shoreline.
 - At A0106 three recorded wadi sides provide a local check. The sheet margin cuts off the surrounding area. No other side is cleared by this sample.

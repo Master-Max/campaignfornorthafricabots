@@ -33,16 +33,18 @@
     "data/features/points.jsonl": 183,
     "data/features/routes.jsonl": 2234,
     "data/features/relief.jsonl": 3,
-    "data/features/observations/luna-nile.jsonl": 37
+    "data/features/observations/landforms.jsonl": 1183,
+    "data/features/observations/luna-nile.jsonl": 37,
+    "data/features/observations/waterways.jsonl": 1038
   },
   "missing_inputs": [],
-  "included_records": 2420,
-  "unique_marks": 2420,
+  "included_records": 4641,
+  "unique_marks": 4641,
   "duplicate_groups": [],
   "projected_status": {
-    "observed": 215,
+    "observed": 301,
     "disputed": 1,
-    "candidate": 2204
+    "candidate": 4339
   },
   "projected_kinds": {
     "village_bir": 130,
@@ -59,7 +61,13 @@
     "unfinished_road": 35,
     "railroad": 51,
     "unfinished_railroad": 53,
-    "wadi": 3
+    "wadi": 705,
+    "slope": 717,
+    "escarpment": 206,
+    "border": 83,
+    "ridge": 177,
+    "major_river": 103,
+    "minor_river": 233
   },
   "disputed": [
     {
@@ -99,29 +107,23 @@
     "track": 1733,
     "railroad": 51,
     "unfinished_railroad": 53,
-    "wadi": 3,
-    "major_river": 0,
-    "minor_river": 0,
-    "slope": 0,
-    "ridge": 0,
-    "escarpment": 0,
-    "border": 0,
+    "wadi": 705,
+    "major_river": 103,
+    "minor_river": 233,
+    "slope": 717,
+    "ridge": 177,
+    "escarpment": 206,
+    "border": 83,
     "off_map_airbases": 0
   },
-  "represented": 25,
+  "represented": 31,
   "missing_categories": [
-    "major_river",
-    "minor_river",
-    "slope",
-    "ridge",
-    "escarpment",
-    "border",
     "off_map_airbases"
   ],
   "gaps": {
     "cells_without_point": 6920,
     "total_sides": 20740,
-    "sides_without_marks": 18546
+    "sides_without_marks": 16532
   },
   "exclusions": [
     "relief-leads.jsonl is an ink search index",
