@@ -3,6 +3,8 @@
 //! Regenerate with python -m campaign.campaign_setup. See fixtures/setup.md.
 //! Only the trusted host owns Setup and binds the authenticated side.
 
+pub mod air_stocks;
+
 use crate::board::{CampaignBoard, Grid};
 use crate::calendar::CampaignDate;
 use crate::Side;
