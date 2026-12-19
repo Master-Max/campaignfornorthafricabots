@@ -1,0 +1,11 @@
+front_candidate	side	nationality	label	arrives	hex	parent	regiment	attached_to	toe	source
+s01-r10-c04	Axis	Italian	62 Mrm	D	C3918	-	-	-	N	sep1979-62-01
+s02-r06-c03	Axis	Italian	LXII(L)	D	C3918	Libyan Tank Command	Aresca	s01-r10-c04	9 x CV33	sep1979-62-14+p149
+s01-r01-c17	Axis	Italian	63 Cir	D	C4120	-	-	-	N	sep1979-63-01
+s02-r06-c04	Axis	Italian	LXIII(L)	D	C4120	Libyan Tank Command	Aresca	s01-r01-c17	9 x CV33	sep1979-63-15+p149
+s01-r08-c10	Axis	Italian	61 Srt	3/10	-	-	-	-	N	sep1979-61-01
+s07-r04-c03	Commonwealth	British	1 RTR	D	C3520	7/7	-	-	7 x A9	60.41+p117
+s07-r04-c05	Commonwealth	British	1 KRRC	D	C3922	7Spt/7	-	-	N	60.41+p117
+s07-r04-c08	Commonwealth	British	3 RHA	D	C3721	7Spt/7	-	-	6 x 2-pounders	60.41+p117
+s07-r04-c09	Commonwealth	British	4 RHA	D	C3922	7Spt/7	-	-	6 x 18/25-pounders	60.41+p117
+s07-r04-c07	Commonwealth	British	11 Hus	D	C3020	7Spt/7	-	-	-	60.41+p117
