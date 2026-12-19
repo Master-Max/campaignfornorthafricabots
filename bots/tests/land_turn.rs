@@ -134,7 +134,11 @@ fn trace_matches_paper_schedule_and_replays() {
     for (i, (clock, event)) in trace.0.iter().enumerate() {
         assert_eq!(clock.revision(), i.saturating_sub(1) as u64);
         match *event {
-            Event::ScriptedAcknowledgment(work) => {
+            Event::ScriptedAcknowledgment(work, ref window) => {
+                assert_eq!(
+                    window.is_some(),
+                    work == Movement && clock.phasing() == Some(Cw)
+                );
                 actual.push((clock.stage(), clock.phasing(), clock.cycle(), work))
             }
             Event::Player(view, Input::Seat(side, intent)) => {
@@ -260,4 +264,133 @@ fn second_mover_sees_the_declaration_but_cannot_repeat_without_an_offer() {
         intent.action = Finish;
         host.submit(seat, intent).unwrap();
     }
+}
+
+fn windows(trace: &demo::Trace) -> Vec<&demo::TankWindow> {
+    trace
+        .0
+        .iter()
+        .filter_map(|(clock, event)| {
+            let Event::ScriptedAcknowledgment(Movement, Some(window)) = event else {
+                return None;
+            };
+            assert_eq!(clock.required(), Required::Host(Movement));
+            assert_eq!(clock.phasing(), Some(Cw));
+            let Input::Tank { clock_revision, .. } = window.input else {
+                panic!("expected tank order")
+            };
+            assert_eq!(clock_revision, clock.revision());
+            Some(window.as_ref())
+        })
+        .collect()
+}
+
+fn assert_pass(window: &demo::TankWindow) {
+    assert!(
+        matches!(&window.input, Input::Tank { order, .. } if **order == cna_bots::Intent::Abstain)
+    );
+    assert_eq!(window.before, window.after);
+    assert!(window.stop.is_none());
+}
+
+#[test]
+fn local_b_weather_and_one_committed_stop_across_the_schedule() {
+    let trace = run(None);
+    let turns = windows(&trace);
+    let [hot, normal, rain] = turns.as_slice() else {
+        panic!("expected three windows")
+    };
+    assert_eq!(
+        [hot.local, normal.local, rain.local],
+        [Weather::Hot, Weather::Normal, Weather::Rainstorm]
+    );
+    assert_pass(hot);
+    assert_pass(rain);
+    assert_eq!(hot.after, normal.before);
+    assert_eq!(normal.after, rain.before);
+    let stop = normal.stop.as_ref().unwrap();
+    assert_eq!(stop.movement.seat, "tank-owner");
+    assert_eq!(stop.movement.expected_revision, 0);
+    assert_eq!(
+        stop.movement.path,
+        ["B1219", "B1220", "B1221", "B1222", "B1223", "B1224", "B1225"]
+    );
+    let receipt = &stop.movement.receipt;
+    assert_eq!((receipt.spent_half_cp, receipt.spent_fuel), (24, 6));
+    let after = &normal.after.movement;
+    assert_eq!(after, &receipt.after);
+    assert_eq!(after.hex, "B1225");
+    assert_eq!(
+        (after.remaining_half_cp, after.onboard_fuel, after.revision),
+        (6, 0, 1)
+    );
+    assert!(after.segment_closed);
+    assert_eq!((stop.draw_count, stop.dice), (1, [5, 4]));
+    assert_eq!(normal.after.tank, stop.tank);
+    assert_eq!(
+        (
+            stop.tank.cumulative_half_bp,
+            stop.tank.mobile,
+            stop.tank.broken
+        ),
+        (48, 0, 1)
+    );
+    assert_eq!(stop.repair.as_ref().unwrap().location, "B1225");
+    assert_eq!(
+        trace
+            .inputs()
+            .iter()
+            .filter(|i| matches!(i, Input::Breakdown(_)))
+            .count(),
+        1
+    );
+}
+
+#[test]
+fn moving_the_same_sandstorm_to_b_leaves_all_three_windows_unspent() {
+    // D still has sand, but die 5 puts B in the storm too (§29.41).
+    let trace = demo::run_fixture(None, [&[5, 4], &[5, 5, 5], &[6, 2, 5]], [5, 4]);
+    let turns = windows(&trace);
+    assert_eq!(turns[1].local, Weather::Sandstorm);
+    for window in &turns {
+        assert_pass(window);
+        assert_eq!(window.before, turns[0].before);
+        assert_eq!(window.after.movement.revision, 0);
+    }
+    let tape = trace.inputs();
+    assert!(!tape.iter().any(|i| matches!(i, Input::Breakdown(_))));
+    assert_eq!(run(Some(&tape)), trace);
+}
+
+#[test]
+fn private_pair_changes_damage_only_after_the_order_and_normal_does_not_reopen_the_stop() {
+    let forecasts: [&[u8]; 3] = [&[5, 4], &[5, 5, 3], &[1, 1]];
+    let broken = demo::run_fixture(None, forecasts, [5, 4]);
+    let mobile = demo::run_fixture(None, forecasts, [4, 5]);
+    let a = windows(&broken);
+    let b = windows(&mobile);
+    assert_eq!(a[1].before, b[1].before);
+    assert_eq!(a[1].input, b[1].input);
+    assert_eq!(a[1].after.movement, b[1].after.movement);
+    assert_eq!(a[1].after.tank.broken, 1);
+    assert_eq!(b[1].after.tank.mobile, 1);
+    for turns in [a, b] {
+        assert_eq!(turns[2].local, Weather::Normal);
+        assert_eq!(turns[1].after, turns[2].before);
+        assert_pass(turns[2]);
+    }
+    assert_eq!(run(Some(&mobile.inputs())), mobile);
+}
+
+#[test]
+#[should_panic(expected = "unsupported local weather")]
+fn replay_cannot_force_normal_prices_in_a_storm() {
+    let mut tape = run(None).inputs();
+    let second = tape
+        .iter_mut()
+        .filter(|i| matches!(i, Input::Forecast(_)))
+        .nth(1)
+        .unwrap();
+    *second = Input::Forecast(&[5, 5, 5]);
+    run(Some(&tape));
 }

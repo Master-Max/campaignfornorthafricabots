@@ -1,12 +1,19 @@
 //! Trusted, single-turn practice harness for engine/fixtures/land-turn.md.
-//! Only the decision function runs as a player. The audit is host-private.
+//! Only policies run as players. The audit and replay tape are host-private.
+#[path = "route_patch.rs"]
+#[allow(dead_code)] // Reuse the patch adapter without its standalone demo.
+mod patch;
 use cna_bots::commander::{decide, Action, Conditions, Intent, Observation, Prompt};
+use cna_bots::Intent as Route;
 use cna_engine::{
     clock::{ClockError, Decision, LandClock, Required, Stage, Work},
     initiative::{self, Choice, GermanCombat, Initiative, MapFacts, Rommel, Scenario},
+    protocol::StopView,
+    referee::{StopRecord, StopReferee, TankProfile},
     weather::{self, Area, Month, Section, StageWeather, Weather, Week},
     Side,
 };
+use std::rc::Rc;
 
 #[derive(Debug, Eq, PartialEq)]
 pub struct Host {
@@ -15,19 +22,24 @@ pub struct Host {
     pub weather: Option<StageWeather>,
 }
 
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[derive(Clone, Debug, Eq, PartialEq)]
 pub enum Input {
     Pair(u8, u8),
     Forecast(&'static [u8]),
     Seat(Side, Intent),
+    Tank {
+        clock_revision: u64,
+        order: Rc<Route<'static>>,
+    },
+    Breakdown([u8; 2]),
 }
 
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[derive(Debug, Eq, PartialEq)]
 pub enum Event {
     Roll(Input, initiative::Decision),
     Announcement(Side, Input, StageWeather),
     Player(Observation, Input),
-    ScriptedAcknowledgment(Work),
+    ScriptedAcknowledgment(Work, Option<Box<TankWindow>>),
     ScheduleEnd,
 }
 
@@ -38,11 +50,93 @@ impl Trace {
     pub fn inputs(&self) -> Vec<Input> {
         self.0
             .iter()
-            .filter_map(|(_, event)| match *event {
-                Event::Roll(i, _) | Event::Announcement(_, i, _) | Event::Player(_, i) => Some(i),
-                _ => None,
+            .flat_map(|(_, event)| match event {
+                Event::Roll(i, _) | Event::Announcement(_, i, _) | Event::Player(_, i) => {
+                    vec![i.clone()]
+                }
+                Event::ScriptedAcknowledgment(_, Some(window)) => {
+                    let mut inputs = vec![window.input.clone()];
+                    if let Some(stop) = &window.stop {
+                        inputs.push(Input::Breakdown(stop.dice));
+                    }
+                    inputs
+                }
+                _ => vec![],
             })
             .collect()
+    }
+}
+
+#[derive(Debug, Eq, PartialEq)]
+pub struct TankWindow {
+    pub local: Weather,
+    pub before: StopView,
+    pub input: Input,
+    pub stop: Option<StopRecord>,
+    pub after: StopView,
+}
+
+// §§29.2, 29.33, 29.44–45, 29.55–58. This practice referee supports
+// Normal only. Passing is a policy limitation, not a ban on foul-weather moves.
+fn tank_policy(local: Weather, view: &StopView, map: &patch::PublicPatch) -> Route<'static> {
+    if local != Weather::Normal {
+        return Route::Abstain;
+    }
+    map.plan(&view.movement, "B1225")
+}
+
+impl Host {
+    // §5.2 G1. The fixture binds one eligible non-reserve tank to the
+    // Commonwealth. No Axis order or reaction window is offered here.
+    fn tank_window(
+        &self,
+        game: &mut StopReferee,
+        map: &patch::PublicPatch,
+        recorded: &mut impl FnMut() -> Option<Input>,
+    ) -> Option<Box<TankWindow>> {
+        if self.clock.required() != Required::Host(Work::Movement)
+            || self.clock.phasing() != Some(Side::Commonwealth)
+        {
+            return None;
+        }
+        let local = self
+            .weather
+            .unwrap()
+            .at(Area::Ordinary(Section::B))
+            .unwrap();
+        let before = game.view(patch::OWNER).unwrap();
+        let input = recorded().unwrap_or_else(|| Input::Tank {
+            clock_revision: self.clock.revision(),
+            order: Rc::new(tank_policy(local, &before, map)),
+        });
+        let Input::Tank {
+            clock_revision,
+            order,
+        } = &input
+        else {
+            panic!("expected tank decision")
+        };
+        assert_eq!(*clock_revision, self.clock.revision());
+        assert!(
+            local == Weather::Normal || **order == Route::Abstain,
+            "unsupported local weather"
+        );
+        // The one-stop referee settles breakdown at cessation. The following
+        // scheduled G2 slot is scripted and never rolls a second time.
+        let stop = patch::submit(game, patch::OWNER, order).unwrap().map(|_| {
+            let record = game.history()[0].clone();
+            if let Some(draw) = recorded() {
+                assert_eq!(draw, Input::Breakdown(record.dice));
+            }
+            record
+        });
+        Some(Box::new(TankWindow {
+            local,
+            before,
+            input,
+            stop,
+            after: game.view(patch::OWNER).unwrap(),
+        }))
     }
 }
 
@@ -149,11 +243,30 @@ impl Host {
 // Replay consumes the recorded rolls and authenticated decisions without
 // invoking the policy. A malformed fixture is a test failure.
 pub fn run(replay: Option<&[Input]>) -> Trace {
+    run_fixture(replay, [&[5, 4], &[5, 5, 3], &[6, 2, 5]], [5, 4])
+}
+
+pub fn run_fixture(
+    replay: Option<&[Input]>,
+    forecasts: [&'static [u8]; 3],
+    script: [u8; 2],
+) -> Trace {
     let mut host = Host::fixture();
+    // StopScenario preloads one pair. Only a committed stop consumes it.
+    let pair = replay
+        .and_then(|tape| {
+            tape.iter().find_map(|i| match i {
+                Input::Breakdown(pair) => Some(*pair),
+                _ => None,
+            })
+        })
+        .unwrap_or(script);
+    let (scenario, map) = patch::setup(TankProfile::A10Cruiser, "B1219", 30, 6, pair);
+    let mut game = StopReferee::new(scenario);
     let mut trace = Trace(Vec::new());
     let mut pairs = [(5, 3), (4, 1)].into_iter();
-    let mut forecasts = [&[5, 4][..], &[5, 5, 3], &[6, 2, 5]].into_iter();
-    let mut replay = replay.map(|inputs| inputs.iter().copied());
+    let mut forecasts = forecasts.into_iter();
+    let mut replay = replay.map(|inputs| inputs.iter().cloned());
     let mut recorded = || {
         replay
             .as_mut()
@@ -195,16 +308,18 @@ pub fn run(replay: Option<&[Input]>) -> Trace {
                 Event::Announcement(clock.initiative().unwrap(), input, result)
             }
             Required::Host(work) => {
+                let window = host.tank_window(&mut game, &map, &mut recorded);
                 host.clock.complete(clock.revision(), work).unwrap();
                 if work == Work::StageEnd {
                     host.weather = None;
                 }
-                Event::ScriptedAcknowledgment(work)
+                Event::ScriptedAcknowledgment(work, window)
             }
             Required::TurnEnd => Event::ScheduleEnd,
         };
+        let done = event == Event::ScheduleEnd;
         trace.0.push((clock, event));
-        if event == Event::ScheduleEnd {
+        if done {
             break;
         }
     }
@@ -218,17 +333,25 @@ pub fn run(replay: Option<&[Input]>) -> Trace {
 #[cfg(not(test))]
 fn main() {
     println!("Private host audit for turn 3, October I. Engine resolves initiative, order, weather and schedule transitions. Bots choose order and cycles.");
-    println!("Every ScriptedAcknowledgment only advances the schedule. Repeat eligibility is assumed. No units moved or fought. This is not a played turn.");
+    println!("One Commonwealth A10 may stop on B in Normal weather only. Breakdown settles at that stop. Acknowledgments, other units and combat are scripted. Repeat eligibility is assumed. This is not a played turn.");
     let trace = run(None);
     assert_eq!(trace, run(Some(&trace.inputs())));
     for (clock, event) in trace.0 {
-        println!(
-            "{} {:?} {:?} cycle {:?} {event:?}",
+        print!(
+            "{} {:?} {:?} cycle {:?} ",
             clock.revision(),
             clock.stage(),
             clock.phasing(),
             clock.cycle()
         );
+        if let Event::ScriptedAcknowledgment(work, Some(window)) = event {
+            println!(
+                "B {:?} {:?} -> {:?}, then ScriptedAcknowledgment({work:?})",
+                window.local, window.input, window.after
+            );
+        } else {
+            println!("{event:?}");
+        }
     }
     println!("Schedule ended. Replay matched.");
 }
