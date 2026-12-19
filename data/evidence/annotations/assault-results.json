@@ -1,0 +1,2639 @@
+{
+  "rule-15-7": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          220,
+          186,
+          396,
+          215
+        ],
+        "verbatim": "[15.7] HOW TO USE THE CLOSE ASSAULT COMBAT RESULTS TABLE",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces use of the Close Assault Combat Results Table.",
+        "scope": "Close Assault results",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The heading is printed in capitals and set in title case in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-71": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          220,
+          217,
+          396,
+          299
+        ],
+        "verbatim": "[15.71] The Close Assault Combat Results Table is a massive Combat Results Table that uses, for each Player, the roll of two dice added three different ways to determine a great number of results. It is important to remember that each Player throws the two dice only once per assault, with one minor exception (Case 15.73d). Players should consult the Assault Combat Results Table and become familiar with it before playing.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pair",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Throw two dice once per Player per assault and use that pair for three determinations.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Loss percentage, engagement or retreat, and capture eligibility."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.73d calls for one additional die when capture occurs."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "familiarity",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult the table and learn its layout before playing.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "Before play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-73",
+        "relation": "explicit",
+        "reason": "Part d supplies the extra die. Parts a–c distinguish sequential reading from addition."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "“added three different ways” describes three uses. §15.73a reads the dice sequentially and b–c reuse the same sum."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-72": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          220,
+          301,
+          396,
+          400
+        ],
+        "verbatim": "[15.72] The columns of the Assault Combat Results Table are the Assault Differentials (see Cases 15.26 and 15.27). The rows are percentage of losses possible. The numbers in the center of the Combat Results Table are the range of numbers needed to produce the losses (in the rows) under a particular differential (the column). There are additional results at the bottoms of each column: Engaged, Retreat (Defender only), and Captured Possibilities. These are determined from the same diceroll as determines the losses.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "axes",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Select the Assault Differential column. Its interior ranges identify loss percentages at the row edges.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "foot",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Reuse the loss dice for the additional results below that column.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Check Engaged on the attacker panel, Retreat on the defender panel and Captured on each applicable panel."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-26",
+        "relation": "explicit",
+        "reason": "Basic differential."
+      },
+      {
+        "target": "rule-15-27",
+        "relation": "explicit",
+        "reason": "Adjust the differential column."
+      },
+      {
+        "target": "rule-15-79",
+        "relation": "context",
+        "reason": "Table panels on p. 99."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-73": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 2,
+        "box_pt": [
+          220,
+          403,
+          396,
+          750
+        ],
+        "verbatim": "[15.73] The Close Assault Combat Results Table uses two dice thrown once for each Player to determine all results as follows: a. To determine his losses, each Player consults the Differential on his portion of the Combat Results Table (Attacker or Defender). He then throws two dice, reading the result sequentially, the larger die first. Thus a 2 on the large die and a 5 on the small die would be a 25. The Player would look under the Differential column to find where the 25 would fall, then look to his left to find his percentage of losses. Example: The Attacker is assaulting at +3. He throws a 34 to find his percentage of loss. Looking under the +3 Differential Column in the Attacker’s portion of the Combat Results Table, we see that 34 falls in the 5% loss row. The Attacker would suffer losses of 5% (see Case 15.8). b. The same diceroll used in (a) is now used to determine Engaged or Retreat results. However, here the dice are added together (3 + 4 = 7). Engaged results are always found on the Attacker’s portion of the Combat Results Table; Retreats on the Defender’s portion. Thus in the above example, the same 3 and 4 would now be added to produce a 7. As Engaged results (see Case 15.8) occur only on throws of 8, 9, 10 or 12 at that Differential, the units are not Engaged. However, if that 3 and 4 were the Defender’s dice roll, the Defender would have to Retreat one hex (or lose an additional 10%) as one-hex Retreats occur on 4, 5, 6, and 7 at that Differential. c. Using the same procedure as in (b) above, adding the dice together, each Player checks (with his individual diceroll) to see if any of his percentage losses have been Captured. Still using the +3 column, there are no Attacking unit Captured possible in the column, but there are in the +3",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          23,
+          580,
+          150
+        ],
+        "verbatim": "Defender Column. However, the 7 would not result in a Defender Captured, as a diceroll of 2 or 3 is needed to produce Captured units. d. If a Captured does result, this means that a percentage of the losses is captured. Thus if the Defending Player in the example we are using threw a 1 and a 2 (12), he would suffer 20% losses, some of which would be Captured (the “3” of 1 + 2 = 3). When a Captured results, the Player throws one more die and consults the Prisoners Captured Results Table (15.89). In this case, if the Defender threw a 4, 50% of all his losses rounded up (the 20% of his force) would have been Captured by the Attacker.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ordered",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Read 10 × large die + small die in the appropriate side’s Differential column and read the loss percentage to the left.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the indicated percentage for §15.8."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See §15.79 for uncovered and overlapping ordered pairs."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "sum",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Add the same two dice. Compare the attacker’s sum with Eng and the defender’s sum with Retreat.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "After the sequential loss lookup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capt",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Separately check each side’s own sum against Capt in its column.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "With the same roll",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "A match makes a percentage of that side’s losses Captured."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "extra",
+        "readings": [
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Throw one additional die on §15.89 for the capture percentage. Round the captured portion of losses up.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After the Capt check",
+        "preconditions": [
+          "Captured resulted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "digits",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A large die showing 2 and small die showing 5 read as 25. At +3, attacker 34 loses 5%. Sum 7 misses Eng (8–10 or 12).",
+        "scope": "Close Assault results",
+        "actor": [
+          "Attacker"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other-side",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "At +3 the attacker has no Capt result. Defender sum 7 triggers one hex (4–7) or 10% extra loss and misses Capt (2–3).",
+        "scope": "Close Assault results",
+        "actor": [
+          "Attacker",
+          "Defender"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "captured-example",
+        "readings": [
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "At +3 defender 12 loses 20%. Sum 3 triggers Capt and an extra 4 gives 50% of losses rounded up.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-8",
+        "relation": "explicit",
+        "reason": "Casualty procedure."
+      },
+      {
+        "target": "rule-15-89",
+        "relation": "explicit",
+        "reason": "Additional die lookup."
+      },
+      {
+        "target": "rule-15-27",
+        "relation": "context",
+        "reason": "September 1979 scan p. 1 right, §15.27 (sep1979-035), qualifies the sequential-only reminder. It adds 6 + 2 for retreats, “surrenders, etc.” The chart labels Capt rather than surrender."
+      },
+      {
+        "target": "rule-15-79",
+        "relation": "context",
+        "reason": "See data/chart-readings/p099/assessment.json for the printed bands and simultaneous capture and retreat sums."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-74": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          150,
+          583,
+          186
+        ],
+        "verbatim": "[15.74] If, for some reason, both a Retreat and an Engaged result occurs in the same Close Assault, the Retreat takes priority, and the Engaged result is ignored.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "priority",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Give Retreat priority and ignore Engaged.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "When comparing the two results",
+        "preconditions": [
+          "Retreat and Engaged occur in the same assault."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No Engaged result applies."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-79",
+        "relation": "context",
+        "reason": "The chart note conditions suppression on actual retreat."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "refusal",
+        "reading": "body",
+        "description": "§15.74 names the result. The ENG note names actual movement.",
+        "alternatives": [
+          "Suppress Engaged on any Retreat result.",
+          "Check Engaged if no retreat movement occurs."
+        ],
+        "proposed": null,
+        "impact": "Paying extra losses or invoking the city exception could leave different combat status.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-75": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          189,
+          583,
+          225
+        ],
+        "verbatim": "[15.75] The Attacker and the Defender each roll two dice to determine their results. Both Players use the same Differential column, but they each use their own section of the Combat Results Table.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "panels",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Each rolls a separate pair of dice. Both use the same Differential column in their own sections.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Attacker",
+          "Defender"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-76": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          228,
+          583,
+          246
+        ],
+        "verbatim": "[15.76] If the diceroll produces a zero loss result, Engaged or Retreat results may still occur.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "zero",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Continue checking Engaged and Retreat even with zero loss.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": [
+          "Loss lookup gives zero."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Either status result may still occur."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-77": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          249,
+          583,
+          347
+        ],
+        "verbatim": "[15.77] The +11 to +17 et seq columns of the Assault Combat Results Table comprise the Overrun section of the Combat Results Table. Overrun is not a voluntary action (as in most games). Overrun in CNA indicates that the Attacker has amassed such overwhelming strength that he has broken through the defensive line of the Defender, wreaking comparable losses and enabling him to reach and possibly destroy many of the defender’s guns (see Cases 15.84 and 15.86). In addition, when Overrun, all Defender losses are rounded up.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "overrun",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Columns +11 through +17 et seq constitute Overrun. The result is automatic, with no voluntary declaration.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Attacker"
+        ],
+        "timing": "On locating the final column",
+        "preconditions": [
+          "The column lies in the Overrun group."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Breakthrough exposes defending guns to possible destruction."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Round all defender losses upward.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "When assessing losses",
+        "preconditions": [
+          "Overrun applies."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-84",
+        "relation": "explicit",
+        "reason": "Exposure of defending guns."
+      },
+      {
+        "target": "rule-15-86",
+        "relation": "explicit",
+        "reason": "Captured equipment."
+      },
+      {
+        "target": "rule-15-83",
+        "relation": "context",
+        "reason": "Reverses ordinary defender rounding."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-78": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          350,
+          583,
+          413
+        ],
+        "verbatim": "[15.78] The Assault Combat Results Table is a large and seemingly unwieldy Table. However, it is not difficult to work with, and once the Players understand the mechanics of the different dicerolls and the method of determining losses, they will find that the Assault Combat Results Table produces an unusually wide variety of results.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "comment",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The designers describe the variety of results obtainable once players learn the dice and loss procedures.",
+        "scope": "Close Assault results",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-79": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          416,
+          583,
+          434
+        ],
+        "verbatim": "[15.79] Close Assault Combat Results Table (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "title",
+        "page": 99,
+        "column": 1,
+        "box_pt": [
+          557,
+          35,
+          576,
+          346
+        ],
+        "verbatim": "[15.79] THE CLOSE ASSAULT COMBAT RESULTS TABLE",
+        "confidence": "high"
+      },
+      {
+        "id": "notes",
+        "page": 99,
+        "column": 1,
+        "box_pt": [
+          48,
+          34,
+          114,
+          438
+        ],
+        "verbatim": "CAPT = If the Player’s dice sum lies within the range of numbers listed, proceed to the Prisoners Captured Results Table (15.7). RETREAT = If the defending Player’s dice sum lies within the range of numbers listed, his forces occupying the attacked hex(es) must retreat at least that number of hexes or suffer additional casualties. ENG = If the defending Player retreats after combat this result has no effect. If the defending Player does not retreat after combat and the dice sum lies within the ragne of numbers listed the result is an Engaged. If the dice sum does not lie within the range of numbers listed the result is In Contact. Note: The attacking forces are never required to perform an Involuntary Retreat.",
+        "confidence": "high"
+      },
+      {
+        "id": "gap",
+        "page": 99,
+        "column": 1,
+        "box_pt": [
+          207,
+          371,
+          236,
+          397
+        ],
+        "verbatim": "24-33 41-52",
+        "confidence": "high"
+      },
+      {
+        "id": "overlap",
+        "page": 99,
+        "column": 1,
+        "box_pt": [
+          219,
+          451,
+          250,
+          477
+        ],
+        "verbatim": "21-33 24-45",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Directs players to the Close Assault Combat Results Table in Charts and Tables.",
+        "scope": "Close Assault results",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "grid",
+        "readings": [
+          "title",
+          "gap",
+          "overlap"
+        ],
+        "modality": "definition",
+        "normalized": "PDF p. 99 supplies attacker and defender panels with 18 differential bands each. Use data/chart-readings/p099/assessment.json and its canonical reader a.json for cells and result rows.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capt-note",
+        "readings": [
+          "notes"
+        ],
+        "modality": "requirement",
+        "normalized": "Proceed to the Prisoners Captured Results Table on a listed Capt sum.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": [
+          "Own dice sum matches Capt."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retreat-note",
+        "readings": [
+          "notes"
+        ],
+        "modality": "requirement",
+        "normalized": "Retreat forces in the attacked hexes at least the specified distance or take additional casualties.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "After combat",
+        "preconditions": [
+          "Defender sum matches a retreat row."
+        ],
+        "legal_choices": [
+          "Retreat.",
+          "Accept additional losses for unmet distance."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attack-note",
+        "readings": [
+          "notes"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never require attacking forces to perform an Involuntary Retreat.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Attacking forces"
+        ],
+        "timing": "After combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "eng-note",
+        "readings": [
+          "notes"
+        ],
+        "modality": "consequence",
+        "normalized": "If the defender retreats, Eng has no effect. Without retreat, a listed sum gives Engaged. The note calls an unlisted sum In Contact.",
+        "scope": "Close Assault results",
+        "actor": [
+          "Both sides"
+        ],
+        "timing": "After combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Compare §15.81 adjacency and §15.93 Probes."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-7",
+        "relation": "explicit",
+        "reason": "Printed CAPT locator."
+      },
+      {
+        "target": "rule-15-89",
+        "relation": "context",
+        "reason": "Actual table heading on p. 98."
+      },
+      {
+        "target": "rule-15-73",
+        "relation": "incoming",
+        "reason": "Ordered digits and two separate sum checks."
+      },
+      {
+        "target": "rule-15-74",
+        "relation": "context",
+        "reason": "Retreat result priority versus actual retreat."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Contact requires continued adjacency."
+      },
+      {
+        "target": "rule-15-93",
+        "relation": "context",
+        "reason": "Probe exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Read p. 99 rotated counterclockwise. The loss excerpts follow decreasing percentage order within the defender +2 and +4 columns. The attacker −2 range prints 13-18, although 18 is not a possible sequential roll. ENG prints “ragne”.",
+      "September 1979 scan p. 1 right, §15.79 (sep1979-040) gives 34-45 for defender +4 at 10%. The original remains 24-45. No corresponding +2 correction appears."
+    ],
+    "issues": [
+      {
+        "id": "gap",
+        "reading": "gap",
+        "description": "Defender +2 has 24-33 at 10% and 41-52 at 5%. No row covers 34, 35 or 36.",
+        "alternatives": [
+          "Extend the 10% range to include the gap.",
+          "Extend the 5% range to include the gap."
+        ],
+        "proposed": null,
+        "impact": "Three valid loss rolls have no printed result. Neither extension is printed.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "overlap",
+        "reading": "overlap",
+        "description": "Defender +4 rolls 24, 25, 26, 31, 32 and 33 satisfy both 15% and 10%.",
+        "alternatives": [
+          "Preserve both matches in the original chart.",
+          "September §15.79 changes 10% to 34-45, leaving those six rolls at 15%."
+        ],
+        "proposed": null,
+        "impact": "The readings differ by five percentage points on the overlapping rolls.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "table-number",
+        "reading": "notes",
+        "description": "CAPT prints (15.7) while §15.73d points to (15.89).",
+        "alternatives": [
+          "Follow the reference to the general results procedure.",
+          "Follow §15.73d to the die table on p. 98."
+        ],
+        "proposed": null,
+        "impact": "The printed locators lead to different material.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-8": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          438,
+          583,
+          449
+        ],
+        "verbatim": "[15.8] DETERMINING CASUALTIES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces casualty determination and combat statuses.",
+        "scope": "Close Assault casualties",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The heading is printed in capitals and set in title case in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-81": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          488,
+          583,
+          578
+        ],
+        "verbatim": "[15.81] An Engaged result means that all units involved in that assault are locked in combat. There are extended Capability Point penalties for an Engaged unit leaving an Enemy ZOC (see Case 8.6). Players should place an Engaged marker on all units affected to indicate their status. Engaged markers are removed at the end of the Operations Stage. (Players should note that all units that had assault and are still adjacent are in Contact, if they are not Engaged.)",
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          541,
+          448,
+          581,
+          487
+        ],
+        "verbatim": "Eng",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lock",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Lock all involved units in combat. Leaving an Enemy ZOC carries the extended Break Off cost.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "All involved units"
+        ],
+        "timing": "On an effective Engaged result",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Engaged status."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Retreat priority and Probe exceptions apply."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "indicate",
+        "readings": [
+          "body",
+          "marker"
+        ],
+        "modality": "guidance",
+        "normalized": "Place an Engaged marker on every affected unit.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "On becoming Engaged",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The illustrated marker reads “Eng”.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "remove",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove Engaged markers.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "End of the Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "contact",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Treat units that had assault and remain adjacent as in Contact if they are not Engaged.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Assault participants"
+        ],
+        "timing": "After assault",
+        "preconditions": [
+          "Still adjacent and not Engaged."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Contact."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Neither side of a Probe is in Contact under §15.93."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-6",
+        "relation": "explicit",
+        "reason": "Breaking Off."
+      },
+      {
+        "target": "rule-8-66",
+        "relation": "context",
+        "reason": "Four CPs to Break Off while Engaged before moving."
+      },
+      {
+        "target": "rule-8-65",
+        "relation": "context",
+        "reason": "Contact costs two CPs to Break Off."
+      },
+      {
+        "target": "rule-15-74",
+        "relation": "context",
+        "reason": "Priority."
+      },
+      {
+        "target": "rule-15-93",
+        "relation": "context",
+        "reason": "Probe exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-82": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          580,
+          583,
+          717
+        ],
+        "verbatim": "[15.82] A Retreat of a specific number of hexes means that the affected units (including any units in that hex withheld from combat for any reason, such as Pinned or out of ammo) must move a minimum of that number of hexes away from the Enemy unit inflicting the Retreat. They must end the Retreat at least that number of hexes away and should follow the path of least resistance in the direction of their nearest Supply Dump or City. For each hex of mandated Retreat that units cannot or chooses not to Retreat those units suffer an additional 10% loss. Retreats cost Capability Points. Units in major cities (or retreated into a major city) may ignore retreat results (or the rest of any retreat result).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "distance",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Move at least the mandated number of hexes away from the inflicting Enemy and finish at least that many hexes away. Include units withheld for any reason, even Pinned or out of ammo.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected defenders"
+        ],
+        "timing": "On a Retreat result",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retreat movement costs Capability Points."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Apply additional loss for shortfall.",
+          "Major city exception."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "route",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Follow the path of least resistance toward the nearest Supply Dump or City.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Retreating units"
+        ],
+        "timing": "During retreat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shortfall",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Add 10 percentage points to loss for every mandated hex not retreated.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected units"
+        ],
+        "timing": "Before calculating Raw losses",
+        "preconditions": [
+          "The unit cannot or chooses not to retreat the full distance."
+        ],
+        "legal_choices": [
+          "Complete retreat if possible.",
+          "Accept losses for each hex declined."
+        ],
+        "costs": null,
+        "effects": [
+          "Additional loss percentage = 10% × unmet hexes."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A major city permits ignoring the result or its remainder."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "city",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Ignore the result in a major city or the remainder upon reaching one.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected units"
+        ],
+        "timing": "At start of or during retreat",
+        "preconditions": [
+          "Already in or retreated into a major city."
+        ],
+        "legal_choices": [
+          "Exercise the exception.",
+          "Continue retreat."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-83",
+        "relation": "incoming",
+        "reason": "Part c adds the shortfall percentage before conversion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-83": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 24,
+        "column": 3,
+        "box_pt": [
+          405,
+          719,
+          583,
+          750
+        ],
+        "verbatim": "[15.83] Percentage Losses are determined in the following manner: a. The Player affected determines the percentage",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 25,
+        "column": 1,
+        "box_pt": [
+          35,
+          29,
+          211,
+          345
+        ],
+        "verbatim": "loss from the Assault Combat Results Table then b. Totals all Raw Combat Assault strength Points involved in the assault. The Defending/non-Phasing Player would add to this total the Raw Assault Strength Points of any Pinned or previously retreated units in the hex. In an Overrun, all Defensive units withheld for any reason are added in. c. Multiply the percentage of loss times the Total Raw Strength Points. The Attacker rounds up to the nearest whole number, while the Defender rounds down (but see Case 15.77). Thus a 35.1 would be 36 points for the Attacker but 35 for the Defender. In an overrun, 1.1 Defender Points would equal 2. Defenders should remember to add in any loss percentage they must take for hexes not retreated (see Case 15.82). d. The affected Player must now remove enough TOE Strength Points to absorb the Raw Points lost. Thus one TOE Strength Point of 2 Defensive Close Assault Ratings infantry would absorb two Raw Points. Remember that some units have different Close Assault Ratings for Attack and Defense, and that the Attacking Player uses Offensive Close Assault Points, etc. (See Case 15.84). Only those units participating in the assault or, for the Defender, that were pinned or withheld may be used to absorb losses of Raw Points. e. All losses must be applied to units in different hexes (if units in more than one hex are attacked or involved in an attack) proportionally. Example: If 50% of the Raw Strength Points used by the Phasing Player in a Close Assault are in one hex and 50% are in a second hex, any losses would be divided evenly between both hexes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rate",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Read the percentage loss from the Assault Combat Results Table.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "Before totaling Raw strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "base",
+        "readings": [
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Total involved Raw Combat Assault Strength Points. For defense include Pinned or previously retreated units in the hex.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "Before applying the loss percentage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "In Overrun include all withheld defenders, regardless of reason."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "product",
+        "readings": [
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Multiply total Raw strength by the loss fraction including any retreat shortfall. Round attacker up and defender down.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After totaling Raw strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Whole Raw Points to absorb."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Round defender up in Overrun."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rounding",
+        "readings": [
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "35.1 becomes 36 attacking and 35 defending. Overrun converts defending 1.1 to 2.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "absorb",
+        "readings": [
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove enough TOE Strength Points that their applicable ratings absorb the Raw loss. Use Offensive ratings on attack and Defensive on defense. One defensive infantry TOE rated 2 absorbs 2 Raw.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After rounding",
+        "preconditions": null,
+        "legal_choices": [
+          "Use participating units.",
+          "The defender may also use pinned or withheld units."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shares",
+        "readings": [
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply losses proportionally across involved hexes by their shares of Raw strength. Equal Raw shares in two hexes split losses equally.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "When allocating losses",
+        "preconditions": [
+          "Multiple hexes attacked or involved in an attack."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-77",
+        "relation": "explicit",
+        "reason": "Defender ceiling in Overrun."
+      },
+      {
+        "target": "rule-15-82",
+        "relation": "explicit",
+        "reason": "Additional retreat loss."
+      },
+      {
+        "target": "rule-15-84",
+        "relation": "explicit",
+        "reason": "Special gun losses."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "remainder",
+        "reading": "continued",
+        "description": "The equal-share example gives no procedure for indivisible proportional allocations.",
+        "alternatives": [
+          "Allocate rounded total Raw loss by hex before TOE conversion.",
+          "Apply proportional shares during selection of whole TOE losses."
+        ],
+        "proposed": null,
+        "impact": "Remainders or unequal ratings can change which hex loses a point.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-84": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 1,
+        "box_pt": [
+          36,
+          346,
+          210,
+          546
+        ],
+        "verbatim": "[15.84] Guns (i.e., Artillery, Anti-Tank units, etc.) take losses in Close Assault under the following circumstances: a. If the Defending units are Overrun all defending guns, whether Forward or Back, add their Defensive Close Assault Points (if any) to the total for determination of percentage lost. Such units may be used to absorb losses as in Case 15.83. b. Guns that are Forward are subject to losses, based on their Vulnerability Rating. The affected Player must remove at least 50% as many Vulnerability Points of Forward Guns as he has lost Raw Strength Points in that Assault, with the provision that if at least one Raw Close Assault Point is lost then at least one Vulnerability Point must be removed (see Case 14.42; Vulnerability uses the same mechanics as Armor Protection). AA/Flak units are not affected by this rule. c. In addition to (a), if there is an Overrun situation, all defending guns are subject to Vulnerability losses, as in (b). Vulnerability losses are taken after percentage losses (a).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "guns",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Add all defending guns’ Defensive Close Assault Points, if any, to the percentage-loss base, whether Forward or Back.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "Before applying the percentage",
+        "preconditions": [
+          "Overrun."
+        ],
+        "legal_choices": [
+          "May use those guns to absorb §15.83 losses."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vulnerability",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove Forward Gun Vulnerability Points totaling at least half the Raw Strength Points lost in the assault, using Armor Protection mechanics.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "When assessing gun losses",
+        "preconditions": [
+          "Guns are Forward."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "If at least 1 Raw Close Assault Point is lost, remove at least 1 Vulnerability Point."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "AA/Flak units are exempt under b."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "back",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply b to all defending guns in addition to the percentage losses in a.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "After percentage losses",
+        "preconditions": [
+          "Overrun."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Back guns also face Vulnerability losses."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-83",
+        "relation": "explicit",
+        "reason": "Raw casualty absorption."
+      },
+      {
+        "target": "rule-14-42",
+        "relation": "explicit",
+        "reason": "Armor Protection loss mechanics."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Close Assault disclosure covers types forced in by Overrun but excludes numbers, weapon systems and loss allocation."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "flak",
+        "reading": "body",
+        "description": "Part c says all defending guns and also refers to b, which exempts AA/Flak.",
+        "alternatives": [
+          "Carry b’s exemption into c.",
+          "Read all defending guns in c as overriding the exemption."
+        ],
+        "proposed": null,
+        "impact": "Changes Vulnerability losses on Overrun.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-85": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 1,
+        "box_pt": [
+          36,
+          548,
+          210,
+          620
+        ],
+        "verbatim": "[15.85] If, as a result of an Assault, a Player has some of his TOE Strength Points Captured (see Case 15.73) he takes that percentage of his losses as determined in Cases 15.83 and 15.84 and converts them to prisoners or captured equipment, which are then turned over to the Enemy Player. Captured percentages are always rounded upwards.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "convert",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Take the Captured percentage of losses under §§15.83–15.84, rounding upward. Convert that portion into prisoners or captured equipment.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After determining assault losses",
+        "preconditions": [
+          "A capture result applies."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Turn the converted losses over to the Enemy Player."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.86 gives conflicting calculation bases."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-73",
+        "relation": "explicit",
+        "reason": "Capture trigger and die."
+      },
+      {
+        "target": "rule-15-83",
+        "relation": "explicit",
+        "reason": "Raw loss and TOE removal."
+      },
+      {
+        "target": "rule-15-84",
+        "relation": "explicit",
+        "reason": "Gun losses."
+      },
+      {
+        "target": "rule-15-86",
+        "relation": "context",
+        "reason": "Capture basis dispute."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Prisoners and equipment are handed over without interrogation."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-86": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 1,
+        "box_pt": [
+          36,
+          623,
+          210,
+          754
+        ],
+        "verbatim": "[15.86] Determine Captured TOE Strength Points as follows: a. First determine what TOE Strength Points (and concurrently what units) have been eliminated by combat; then b. Take the Captured percentage of those TOE Strength Points (a); c. Playerse may use any type of TOE Strength Points to satisfy the Captured percentage, remembering that the percentage is taken of Raw Assault Points (either Offensive or Defensive, depending on the situation), not TOE Strength Points (see Case 15.83 for the mechanics of taking losses).",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          221,
+          29,
+          396,
+          74
+        ],
+        "verbatim": "d. Captured infantry-type becomes Prisoner Points, one Prisoner Point for each TOE Strength Point. Captured Guns and/or Tanks may be taken and used by the Enemy as they see fit (see Section 28.0, on Prisoners).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "identify",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Identify eliminated TOE Strength Points and their units first.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After combat losses",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "toe",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Part b takes the Captured percentage of eliminated TOE Strength Points.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After identifying eliminations",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Part c expressly rejects this basis."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "raw",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Part c permits any TOE type to satisfy capture and applies the percentage to Offensive or Defensive Raw Assault Points, expressly excluding TOE as the basis.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "When allocating captures",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose any TOE type to absorb the applicable Raw amount."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "prisoners",
+        "readings": [
+          "continued"
+        ],
+        "modality": "consequence",
+        "normalized": "Convert each captured infantry-type TOE Strength Point into one Prisoner Point.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Capturing Player"
+        ],
+        "timing": "On transfer",
+        "preconditions": [
+          "Captured infantry-type strength."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "1 Prisoner Point per captured infantry-type TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "equipment",
+        "readings": [
+          "continued"
+        ],
+        "modality": "permission",
+        "normalized": "Take and use captured guns or tanks as desired.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Enemy Player"
+        ],
+        "timing": "On capture",
+        "preconditions": null,
+        "legal_choices": [
+          "Take and use captured equipment.",
+          "Decline its use."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-83",
+        "relation": "explicit",
+        "reason": "Absorb Raw losses through TOE ratings."
+      },
+      {
+        "target": "rule-28-0",
+        "relation": "explicit",
+        "reason": "Prisoners."
+      },
+      {
+        "target": "rule-15-85",
+        "relation": "context",
+        "reason": "Upward rounding and transfer."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits information obtained from prisoners."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The scan prints “Playerse” in c. The p. 26 left-column example takes 33% of 10 Raw lost, rounds to 4 Raw and selects 2 infantry TOE. See §15.89 for the separate die discrepancy."
+    ],
+    "issues": [
+      {
+        "id": "base",
+        "reading": "body",
+        "description": "Parts b and c prescribe conflicting units for the capture percentage.",
+        "alternatives": [
+          "Round up the percentage of eliminated TOE Strength Points under b.",
+          "Round up the percentage of Raw loss and absorb with TOE under c and the p. 26 example."
+        ],
+        "proposed": null,
+        "impact": "Different ratings can change the number and type captured.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-87": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          78,
+          396,
+          141
+        ],
+        "verbatim": "[15.87] If any Player’s losses amount to 30% or more of the TOE Strength Points committed to that assault (whether such losses came from committed units or not), all of that Player’s units involved gain three Disorganization Points. It is faintly possible that both Players could be so affected, and this is allowed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "threshold",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "For each Player compare total losses, including losses from uncommitted units, with 30% of TOE Strength Points committed to this assault.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Both Players independently"
+        ],
+        "timing": "After assault casualties",
+        "preconditions": [
+          "Losses ≥ 3/10 × committed TOE Strength Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each involved unit of that Player gains 3 Disorganization Points.",
+          "Both sides can qualify."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-21",
+        "relation": "context",
+        "reason": "Also describes a unit and Parent Formation threshold."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "aggregation",
+        "reading": "body",
+        "description": "§6.21 names a unit and its Parent Formation while §15.87 measures the Player’s losses against committed TOE.",
+        "alternatives": [
+          "Test the Player’s aggregate and affect all involved units.",
+          "Apply the loss test by unit or formation as suggested by §6.21."
+        ],
+        "proposed": null,
+        "impact": "Determines which units gain three DP when losses are concentrated.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-88": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          144,
+          396,
+          199
+        ],
+        "verbatim": "[15.88] A Player may always voluntarily Surrender his units, rather than have them slaughtered. Furthermore, units out of Ammunition or with a —17 or worse Cohesion Level that are assaulted automatically Surrender (see also Case 17.25).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "voluntary",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Player may voluntarily surrender units at any time.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Controlling Player"
+        ],
+        "timing": "At any time",
+        "preconditions": null,
+        "legal_choices": [
+          "Surrender voluntarily.",
+          "Keep units unless surrender is mandatory."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "automatic",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "An assaulted unit automatically surrenders if out of Ammunition or at Cohesion −17 or worse.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Assaulted unit"
+        ],
+        "timing": "When assaulted",
+        "preconditions": [
+          "Out of Ammunition OR Cohesion ≤ −17."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Automatic Surrender."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-25",
+        "relation": "explicit",
+        "reason": "Separate Morale Modifier surrender, including mutual surrender cancellation."
+      },
+      {
+        "target": "rule-6-26",
+        "relation": "context",
+        "reason": "September 1979 scan p. 1 right §15.88 (sep1979-041) contrasts assault at −17 with Enemy movement adjacent. Mere adjacency at −17 does not suffice. At −26 or worse §6.26 applies when an Enemy combat unit moves adjacent."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-89": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          205,
+          396,
+          223
+        ],
+        "verbatim": "[15.89] Prisoners Captured Results Tables (See Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 98,
+        "column": 1,
+        "box_pt": [
+          13,
+          506,
+          244,
+          601
+        ],
+        "verbatim": "[15.89] PRISONERS CAPTURED RESULTS TABLE DIE 1 2 3 4 5 6 % Prisoners 10 25 33 50 50 75 % Prisoners = Percentage of Casualties of Infantry, Armor, and Gun losses that are taken as Prisoners by the opposing Player.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Points to Charts and Tables for the Prisoners Captured Results Tables.",
+        "scope": "Close Assault casualties",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "lookup",
+        "readings": [
+          "table"
+        ],
+        "modality": "requirement",
+        "normalized": "Use one die to find the percentage of Infantry, Armor and Gun casualties taken prisoner by the opposing Player.",
+        "scope": "Close Assault casualties",
+        "actor": [
+          "Affected Player"
+        ],
+        "timing": "After a Capt result",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Faces 1 through 6 give 10%, 25%, 33%, 50%, 50% and 75% respectively."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-73",
+        "relation": "incoming",
+        "reason": "Part d gives 50% on 4."
+      },
+      {
+        "target": "rule-15-85",
+        "relation": "context",
+        "reason": "Round captured quantities upward."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 25 pointer is plural. The p. 98 title is singular. Compare data/chart-readings/p098/assessment.json."
+    ],
+    "issues": [
+      {
+        "id": "four",
+        "reading": "table",
+        "description": "The p. 26 left-column combat example explicitly gives 33% on an additional die roll of 4.",
+        "alternatives": [
+          "Use 50% as printed for 4 in §15.89 and illustrated in §15.73d.",
+          "Use 33% as in the extended example, printed under 3 in the table."
+        ],
+        "proposed": null,
+        "impact": "Changes the captured portion of casualties.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-9": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          227,
+          396,
+          237
+        ],
+        "verbatim": "[15.9] PROBES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces Probes as a class of Close Assault.",
+        "scope": "Probes",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The heading is printed in capitals and set in title case in the reading copy."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-91": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          240,
+          396,
+          285
+        ],
+        "verbatim": "[15.91] A Probe is any Close Assault conducted (by the Phasing Player) with less than 50% of his available TOE Strength Points participating in that — or another — attack (see Case 10.31 and 15.25).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "test",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Classify the Close Assault as a Probe if fewer than half the available TOE Strength Points participate, counting that or another attack.",
+        "scope": "Probes",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When determining commitment",
+        "preconditions": [
+          "Participating TOE < 1/2 × available TOE."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exactly half does not meet the Probe test."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-31",
+        "relation": "explicit",
+        "reason": "A Probe satisfies the mandatory attack only at Basic Differential −4 or better. September §10.3 excludes the non-Phasing Player."
+      },
+      {
+        "target": "rule-15-25",
+        "relation": "explicit",
+        "reason": "The split attack example counts commitments across attacks by the units making the assault. September 1979 scan p. 1 right corrects the example to four withheld Points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-92": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          288,
+          396,
+          315
+        ],
+        "verbatim": "[15.92] A Probe may be conducted with any number of units, within the restrictions of Case 15.91.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "count",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use any number of units within the Probe strength restriction.",
+        "scope": "Probes",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When assigning units",
+        "preconditions": [
+          "§15.91 commitment stays below half."
+        ],
+        "legal_choices": [
+          "Choose the number of participating units."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-91",
+        "relation": "explicit",
+        "reason": "Strength restriction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-93": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          318,
+          396,
+          354
+        ],
+        "verbatim": "[15.93] All combat results are the same for both sides, with the exception that all Engaged results are ignored, and the units in the Probe — both offense and defense — are not in Contact.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "status",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply ordinary results to both sides except that every Engaged result is ignored and neither side is in Contact.",
+        "scope": "Probes",
+        "actor": [
+          "Both sides"
+        ],
+        "timing": "When resolving a Probe",
+        "preconditions": [
+          "Assault qualifies as a Probe."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No Engaged or Contact status for either side."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.95 separately modifies losses for an all-Recce Probe."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Ordinary statuses."
+      },
+      {
+        "target": "rule-15-95",
+        "relation": "context",
+        "reason": "All-Recce loss adjustment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-94": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          357,
+          396,
+          393
+        ],
+        "verbatim": "[15.94] The “Probing” Player does not have to announce that his assault is a Probe until after the assault is over. Remember, all units are assigned to Close Assault prior to Anti-Armor Combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "announce",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The probing Player may defer announcing the Probe until after the assault is over.",
+        "scope": "Probes",
+        "actor": [
+          "Probing Player"
+        ],
+        "timing": "Through completion of the assault",
+        "preconditions": null,
+        "legal_choices": [
+          "Announce earlier.",
+          "Defer until after resolution."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Probe status need not be announced during the assault.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assignment",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign all units to be used in Close Assault before Anti-Armor Combat.",
+        "scope": "Probes",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Before Anti-Armor Combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Delayed announcement does not defer assignment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Allows splitting TOE points between phases or committing all to either."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limited intelligence lists participating types separately from numbers, weapon systems and loss details."
+      }
+    ],
+    "addenda": [
+      "addendum-14-27",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-95": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          397,
+          396,
+          424
+        ],
+        "verbatim": "[15.95] If all Probing units are Recce-type units, any losses from Close Assault to the Probing units are reduced by 10%.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "recce",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Reduce Close Assault losses to the probing force by 10% when every probing unit is Recce-type.",
+        "scope": "Probes",
+        "actor": [
+          "Probing units"
+        ],
+        "timing": "When determining Probe losses",
+        "preconditions": [
+          "All probing units are Recce-type."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Only the probing side receives the reduction."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "reduction",
+        "reading": "body",
+        "description": "The printed reduction does not name a calculation base or rounding step.",
+        "alternatives": [
+          "Multiply Close Assault losses by 9/10.",
+          "Subtract ten percentage points from the chart loss rate."
+        ],
+        "proposed": null,
+        "impact": "Different loss totals can affect captures and Disorganization.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-96": {
+    "author": "s10-assault-results-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 25,
+        "column": 2,
+        "box_pt": [
+          220,
+          426,
+          396,
+          463
+        ],
+        "verbatim": "[15.96] If, in a Probe, the Final Adjusted Differential is worse than —3, the units defending against the Probe do not use any Capability Points to defend against such Probe.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "free",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Charge no Capability Points for defending against this Probe when the Final Adjusted Differential is worse than −3.",
+        "scope": "Probes",
+        "actor": [
+          "Defending units"
+        ],
+        "timing": "When accounting for Probe defense",
+        "preconditions": [
+          "Probe and Final Adjusted Differential < −3."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "unit defending against the qualifying Probe"
+          }
+        ],
+        "effects": [
+          "No CP expenditure for defense at that differential."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "The separate compulsory attack test uses Basic Differential −4 or better."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
