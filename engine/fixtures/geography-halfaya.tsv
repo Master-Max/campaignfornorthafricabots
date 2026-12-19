@@ -23,7 +23,7 @@ C3921	C4020	blue_bars,border,track,unfinished_railroad	-	yes	unsupported
 C3921	C4021	escarpment	C3921	no	unsupported
 C3922	C4021	coastline,unfinished_road	-	yes	unsupported
 C3922	C4022	sea	-	yes	unsupported
-C4019	C4020	track,unfinished_railroad	-	yes	unsupported
+C4019	C4020	track,unfinished_railroad	-	yes	track
 C4019	C4119	track,unfinished_railroad	-	no	track
 C4020	C4021	blue_bars,border,road,slope	C4020	yes	unsupported
 C4020	C4120	road	-	no	road

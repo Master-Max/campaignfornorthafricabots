@@ -21,6 +21,6 @@ From `C4018` enter **`C4119` → `C4019` → `C4120` → `C4020`**. Stop at the 
 
 ## Reject the whole requested order
 
-With only 1 Land Fuel the battalion cannot start. With 2 onboard Logistics Fuel the first three entries fit exactly but the fourth exceeds the balance. Under a host limit of 5 movement CP the same three fit and the fourth does not (§8.16 allows overexertion outside this exercise). Append `C4019` after the full route to encounter the unresolved C4020/C4019 track and rail crossing. Its price is unknown, with no ruling on passability. Never substitute Clear or take a cheaper route.
+With only 1 Land Fuel the battalion cannot start. With 2 onboard Logistics Fuel the first three entries fit exactly but the fourth exceeds the balance. Under a host limit of 5 movement CP the same three fit and the fourth does not (§8.16 allows overexertion outside this exercise). Append `C3920` after the full route to encounter the unresolved C4020/C3920 branch. Its price is unknown, with no ruling on passability. Never substitute Clear or take a cheaper route.
 
 For each failed order preserve origin, CP, supply, stage BP, prior check, markers and draw position. This is an atomic order convention. A separately submitted shorter route settles normally. Retry of a settled order must not charge or draw twice. Replay the recorded path and private inputs to reproduce the stop and balances.

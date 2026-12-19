@@ -16,6 +16,7 @@
     "Preserve blue_bars and provisional border together. docs/landforms.md records the p188 key mismatch. Keep sea and coastline reported by B even where A left the side blank.",
     "Rechecked p190 north-up atlas pixels (3510,3610)\u2013(4120,4040) for the Fort Capuzzo vertex and routes.jsonl:1326,1328. Continuous double line C4020/C4120 supports road over the unfinished-road candidate. C4021/C4121 has no confirmed track. C3920 branch touches the C4019/C4020 vertex. Both potential exits remain possible_track.",
     "Rechecked p190 (3790,3980)\u2013(4230,4380) for track dashes at vertices and Halfaya lettering. Retain both near-tip crossings with rail but withhold prices. C3822/C3922 unfinished road is B only. C3821/C3922 track connection and C3922/C4021 changeover remain unresolved.",
+    "C4019/C4020: A and B record track and unfinished_railroad across the side. B shows track in both Clear cells and questions only the separate C3920 branch. Keep uncertain=true and price the agreed connection both ways under \u00a78.33. Neither C3920 exit gains a price.",
     "Only paired unmarked or certain connected road/track sides on Clear are priced in both directions. \u00a78.37 r01,r11,r13,r14 and note 8 with sep1979-021. Ignore unconstructed rail under \u00a78.47 at September opening. Unsupported is no ruling on legality."
   ],
   "cells": {
@@ -88,7 +89,7 @@
     "C4018/C4019": {"marks": [], "high_side": null, "uncertain": false, "route": "unmarked"},
     "C4018/C4118": {"marks": [], "high_side": null, "uncertain": false, "route": "unmarked"},
     "C4018/C4119": {"marks": [], "high_side": null, "uncertain": false, "route": "unmarked"},
-    "C4019/C4020": {"marks": ["track", "unfinished_railroad"], "high_side": null, "uncertain": true, "route": "unsupported"},
+    "C4019/C4020": {"marks": ["track", "unfinished_railroad"], "high_side": null, "uncertain": true, "route": "track"},
     "C4019/C4119": {"marks": ["track", "unfinished_railroad"], "high_side": null, "uncertain": false, "route": "track"},
     "C4019/C4120": {"marks": [], "high_side": null, "uncertain": false, "route": "unmarked"},
     "C4020/C4021": {"marks": ["blue_bars", "border", "road", "slope"], "high_side": "C4020", "uncertain": true, "route": "unsupported"},

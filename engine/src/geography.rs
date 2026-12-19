@@ -105,6 +105,7 @@ pub struct Assessment {
     pub marks: Vec<&'static str>,
     /// Fixed endpoint, independent of travel direction (§8.35).
     pub high_side: Option<&'static str>,
+    /// Includes uncertainty about separate branches at the same vertex.
     pub uncertain: bool,
     /// Earlier observations and candidates, including superseded interpretations.
     pub prior: Vec<Mark>,
@@ -304,7 +305,11 @@ impl Geography {
                 _ => panic!("unsupported route {a}/{b}"),
             };
             if cost.is_some() {
-                assert!(!uncertain && high_side.is_none());
+                assert!(high_side.is_none());
+                // Only the separate C3920 branch is uncertain at this vertex.
+                assert!(
+                    !uncertain || (a, b, marks) == ("C4019", "C4020", "track,unfinished_railroad")
+                );
                 assert_eq!(hexes[a].fill, Fill::CheckedClear);
                 assert_eq!(hexes[b].fill, Fill::CheckedClear);
             }
@@ -446,7 +451,13 @@ mod tests {
                     Features::Assessed(side) => {
                         bars += usize::from(side.marks.contains(&"blue_bars"));
                         elevations += usize::from(side.high_side.is_some());
-                        if side.uncertain || side.high_side.is_some() {
+                        let capuzzo = a == "C4019" && b == "C4020";
+                        if capuzzo {
+                            assert!(side.uncertain);
+                            assert_eq!(side.marks, ["track", "unfinished_railroad"]);
+                            assert_eq!(side.high_side, None);
+                        }
+                        if (side.uncertain && !capuzzo) || side.high_side.is_some() {
                             counts[3] += 1;
                             None
                         } else {
@@ -475,7 +486,7 @@ mod tests {
                 assert_eq!(map.motorized_cost(b, a), Ok(expected), "{b}/{a}");
             }
         }
-        assert_eq!(counts, [21, 1, 5, 29]);
+        assert_eq!(counts, [21, 1, 6, 28]);
         assert_eq!((bars, elevations), (11, 8));
         for b in ["C4019", "C4020"] {
             let Features::Assessed(side) = map.side("C3920", b).unwrap() else {

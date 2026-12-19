@@ -62,14 +62,16 @@ class GeographyTests(unittest.TestCase):
         self.assertEqual(Counter(x["fill"] for x in interiors.values()),
                          dict(clear=21, coast=3, sea=1))
         self.assertEqual(Counter(x["route"] for x in crossings.values()),
-                         dict(unmarked=21, track=5, road=1, unsupported=29))
+                         dict(unmarked=21, track=6, road=1, unsupported=28))
         self.assertEqual(interiors["C4020"]["printed"], ["?020", None])
         self.assertEqual(interiors["C3721"]["points"], ["village_bir"])
         self.assertEqual(crossings["C3821/C3922"]["high_side"], "C3821")
         self.assertEqual(crossings["C4020/C4021"]["marks"],
                          ["blue_bars", "border", "road", "slope"])
+        self.assertEqual(crossings["C4019/C4020"], dict(
+            marks=["track", "unfinished_railroad"], high_side=None, uncertain=True, route="track"))
         for key in ("C3920/C4019", "C3920/C4020", "C3822/C3922", "C3722/C3821",
-                    "C3821/C3921", "C4019/C4020", "C3922/C4021", "C4020/C4121"):
+                    "C3821/C3921", "C3922/C4021", "C4020/C4121"):
             self.assertTrue(crossings[key]["uncertain"])
             self.assertEqual(crossings[key]["route"], "unsupported")
 
@@ -94,6 +96,20 @@ class GeographyTests(unittest.TestCase):
         side["uncertainties"] = ["unclear"]
         key = "/".join(sorted(side[k] for k in ("a", "b")))
         self.assertEqual(compare_halfaya(self.cells, pair, self.digest)[1][key]["route"], "unsupported")
+
+    def test_capuzzo_requires_agreement_and_only_the_separate_branch_in_doubt(self):
+        for reader, change in (
+            ("a", {"uncertainties": ["track unclear"]}),
+            ("b", {"uncertainties": ["track unclear"]}),
+            ("a", {"features": ["unfinished_railroad"]}),
+            ("b", {"features": ["track", "unfinished_railroad", "blue_bars"]}),
+        ):
+            with self.subTest(reader=reader, change=change):
+                pair = [read(self.maps / f"halfaya-readings/{r}.json") for r in "ab"]
+                sides = pair["ab".index(reader)]["sides"]
+                next(s for s in sides if (s["a"], s["b"]) == ("C4019", "C4020")).update(change)
+                _, crossings = compare_halfaya(self.cells, pair, self.digest)
+                self.assertEqual(crossings["C4019/C4020"]["route"], "unsupported")
 
     def test_halfaya_requires_the_chart_and_track_amendment(self):
         chart = read(ROOT / "data/terrain-review/chart.json")

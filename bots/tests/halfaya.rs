@@ -34,7 +34,7 @@ fn first_reachable_objective_changes_with_budget_and_preference() {
             }),
         ),
         (
-            11,
+            10,
             Some(Estimate {
                 path: vec!["C4120", "C4020"],
                 half_cp: 1,
@@ -42,11 +42,11 @@ fn first_reachable_objective_changes_with_budget_and_preference() {
             }),
         ),
         (
-            12,
+            11,
             Some(Estimate {
-                path: vec!["C4120", "C4019", "C3919", "C3818", "C3718"],
-                half_cp: 12,
-                half_bp: 24,
+                path: vec!["C4120", "C4020", "C4019", "C3919", "C3818", "C3718"],
+                half_cp: 11,
+                half_bp: 21,
             }),
         ),
     ] {
@@ -58,7 +58,7 @@ fn first_reachable_objective_changes_with_budget_and_preference() {
         assert_eq!(record.origin, "C4120");
         assert_eq!(record.estimate, expected);
         assert_eq!(practice(Some(Axis), survey, &goals).unwrap(), record);
-        if budget_half_cp == 12 {
+        if budget_half_cp == 11 {
             let other = practice(Some(Axis), survey, &["C4020", "C3718"]).unwrap();
             assert_ne!(other, record);
         }
@@ -119,6 +119,19 @@ fn host_binds_owner_and_uses_only_separately_represented_deployments() {
 
 #[test]
 fn replay_reprices_crossings_and_rejects_changed_origins_and_new_exits() {
+    // The original direct Clear step remains a valid, more expensive choice.
+    let north = Survey {
+        budget_half_cp: 12,
+        ..NORTH
+    };
+    let mut prior = practice(Some(Axis), north, &["C3718"]).unwrap();
+    prior.estimate = Some(Estimate {
+        path: vec!["C4120", "C4019", "C3919", "C3818", "C3718"],
+        half_cp: 12,
+        half_bp: 24,
+    });
+    assert_eq!(replay(Some(Axis), north, &prior).unwrap(), prior);
+
     let survey = Survey {
         budget_half_cp: 30,
         ..SOUTH
@@ -219,7 +232,11 @@ mod live {
         assert_eq!(clear.audit().attempts[0].check, None);
         check_replay(setup.clone(), &clear);
 
-        setup.window.traffic.clear();
+        setup.window.traffic.retain(|id| id != "C4119");
+        for hex in ["C4120", "C4020"] {
+            setup.window.occupancy.push(hex.into());
+            setup.window.traffic.push(hex.into());
+        }
         setup.dice = Some([6, 5]);
         let mut game = Halfaya::new(setup.clone()).unwrap();
         assert_eq!(game.view(Commonwealth).unwrap(), before);
@@ -229,13 +246,13 @@ mod live {
         assert_eq!(attempts[0].path, ["C4119", "C4019"]);
         assert_eq!(attempts[0].result, Err(Error::NotCleared));
         assert_eq!(attempts[0].check, None);
-        assert_eq!(attempts[1].path, ["C4119", "C4018", "C4019"]);
+        assert_eq!(attempts[1].path, ["C4119", "C4120", "C4020", "C4019"]);
         assert_eq!(attempts[1].check.unwrap().dice, [6, 5]);
         assert_eq!(stop.after, game.view(Commonwealth).unwrap());
         assert_eq!(stop.after.hex, "C4019");
         assert_eq!(stop.after.revision, 1);
-        assert_eq!(stop.after.allowance.spent_half_cp(), 8);
-        assert_eq!(stop.after.tank.cumulative_half_bp, 16);
+        assert_eq!(stop.after.allowance.spent_half_cp(), 7);
+        assert_eq!(stop.after.tank.cumulative_half_bp, 13);
         assert_eq!((stop.after.tank.mobile, stop.after.tank.broken), (0, 1));
         assert_eq!((stop.spent_fp, stop.after.supply), (2, None));
         check_replay(setup.clone(), &game);
@@ -282,10 +299,31 @@ mod live {
     }
 
     #[test]
+    fn earlier_clear_detour_still_settles_and_replays_without_traffic_clearance() {
+        let setup = opening("C4119", false);
+        let mut game = Halfaya::new(setup.clone()).unwrap();
+        let stop = game
+            .submit(
+                Commonwealth,
+                cna_engine::protocol::Move {
+                    expected_revision: 0,
+                    path: &["C4119", "C4018", "C4019"],
+                },
+            )
+            .unwrap();
+        assert_eq!((stop.cost.half_cp, stop.cost.half_bp), (8, 16));
+        check_replay(setup, &game);
+    }
+
+    #[test]
     fn unknown_crossing_never_becomes_clear_and_over_budget_detour_stays_local() {
-        assert_eq!(quote(&["C4019", "C4020"]), Err(Error::Unpriced));
+        for exit in ["C4019", "C4020"] {
+            assert_eq!(quote(&["C3920", exit]), Err(Error::Unpriced));
+        }
         for cap in [4, 5] {
-            let mut setup = opening("C4019", true);
+            // Withhold traffic at origin. Only the unmarked first step of
+            // the old detour bypasses the denied track.
+            let mut setup = opening("C4019", false);
             setup.limit_half_cp = cap;
             for hex in ["C4120", "C4020"] {
                 setup.window.occupancy.push(hex.into());
@@ -293,24 +331,35 @@ mod live {
             }
             let mut game = Halfaya::new(setup.clone()).unwrap();
             let result = drive(&mut game, Commonwealth, "C4020").unwrap();
+            let attempts = &game.audit().attempts;
+            assert_eq!(attempts[0].path, ["C4019", "C4020"]);
+            assert_eq!(attempts[0].result, Err(Error::NotCleared));
             if cap == 4 {
                 assert!(result.is_none());
-                assert!(game.audit().attempts.is_empty());
+                assert_eq!(attempts.len(), 1);
             } else {
                 assert_eq!(result.unwrap().cost.half_cp, 5);
-                assert_eq!(game.audit().attempts[0].path, ["C4019", "C4120", "C4020"]);
+                assert_eq!(attempts[1].path, ["C4019", "C4120", "C4020"]);
             }
             check_replay(setup, &game);
         }
 
-        let mut setup = opening("C4119", false);
-        setup.limit_half_cp = 7;
-        let mut game = Halfaya::new(setup.clone()).unwrap();
-        let before = game.view(Commonwealth).unwrap();
-        assert_eq!(drive(&mut game, Commonwealth, "C4019"), Ok(None));
-        assert_eq!(game.audit().attempts.len(), 1);
-        assert_eq!(game.audit().attempts[0].result, Err(Error::NotCleared));
-        assert_eq!(game.view(Commonwealth).unwrap(), before);
-        check_replay(setup, &game);
+        // At 7 ticks the new detour fits, but its intermediate hexes are
+        // outside the original window. Stop after the single allowed retry.
+        for cap in [6, 7, 8] {
+            let mut setup = opening("C4119", false);
+            setup.limit_half_cp = cap;
+            let mut game = Halfaya::new(setup.clone()).unwrap();
+            let before = game.view(Commonwealth).unwrap();
+            assert_eq!(drive(&mut game, Commonwealth, "C4019"), Ok(None));
+            let attempts = &game.audit().attempts;
+            assert_eq!(attempts.len(), if cap == 6 { 1 } else { 2 });
+            for attempt in attempts {
+                assert_eq!(attempt.result, Err(Error::NotCleared));
+                assert_eq!(attempt.check, None);
+            }
+            assert_eq!(game.view(Commonwealth).unwrap(), before);
+            check_replay(setup, &game);
+        }
     }
 }

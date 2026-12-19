@@ -51,6 +51,8 @@ fn single_road_and_track_only_use_exact_half_units_and_no_draw() {
         (["C4020", "C4120"], 1, 1),
         (["C3721", "C3821"], 2, 4),
         (["C4119", "C4019"], 2, 4),
+        (["C4019", "C4020"], 2, 4),
+        (["C4020", "C4019"], 2, 4),
     ] {
         let mut s = setup(path[0]);
         s.dice = None;
@@ -142,6 +144,11 @@ fn no_partial_debit_through_unpriced_or_nonadjacent_crossings() {
     for (origin, exit) in [("C4020", "C4121"), ("C3821", "C3922"), ("C3721", "C3620")] {
         let mut other = Halfaya::new(setup(origin)).unwrap();
         reject(&mut other, &[origin, exit], Error::Unpriced);
+    }
+    // The connected track never licenses the separate C3920 branch.
+    for (a, b) in [("C4019", "C4020"), ("C4020", "C4019")] {
+        let mut other = Halfaya::new(setup(a)).unwrap();
+        reject(&mut other, &[a, b, "C3920"], Error::Unpriced);
     }
     reject(&mut host, &["C3918", "C3920"], Error::InvalidPath);
     reject(&mut host, &["C3918", "bogus"], Error::InvalidPath);

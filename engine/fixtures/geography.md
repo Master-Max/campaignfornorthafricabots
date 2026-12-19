@@ -77,7 +77,7 @@ underlying atlas colors and Sollum place flag remain available.
 | Paired evidence on Clear | Sides | Motorized CP | BP |
 |---|---:|---:|---:|
 | Unmarked | 21 | 2 | 4 |
-| Connecting track | 5 | 1 | 2 |
+| Connecting track | 6 | 1 | 2 |
 | Connecting road | 1 | ½ | ½ |
 
 Prices work in both directions and return half units. See [§§8.33–47](../../data/rules/land.txt),
@@ -89,6 +89,12 @@ At C4020/C4120 the solid double road on p. 190 overrides the automated
 unfinished-road candidate. The assessment records the two disputed scan
 regions inspected and the reasons for checking each.
 
+At C4019/C4020 both readers list a track and unfinished railway. B also
+records track in both Clear hexes. B’s sole doubt on this side concerns
+whether the separate C3920 branch clips the vertex. Keep `uncertain = true`
+for that branch. The agreed track satisfies §8.33 in either direction.
+Halving 2 CP and 4 BP gives 1 CP and 2 BP. Neither C3920 exit is priced.
+
 For example, from the [§60.31 deployment](../../data/rules/scenarios.txt)
 at C3918, C3919 then C3920 cost 3 CP and 6 BP together. The next step to
 C3921 has blue bars and returns `None`. From §60.41's C3721, the track to
@@ -97,7 +103,7 @@ Stacking, traffic under §8.34, force eligibility and actual movement orders
 remain separate.
 
 For the 35 marked sides, `Features::Assessed` exposes the combined marks,
-uncertainty, any high endpoint and prior observations. The 29 unpriced
+uncertainty, any high endpoint and prior observations. The 28 unpriced
 sides include the two possible track exits at the Fort Capuzzo vertex,
 coastal and water readings, and all 11 blue-bar sides. The
 [border identification](../../docs/landforms.md) remains provisional.

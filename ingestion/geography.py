@@ -108,7 +108,18 @@ def compare_halfaya(cells, packets, digest):
             # Both describe the same vertex ambiguity, neither asserts absence.
             marks.add("possible_track")
         route = "unsupported"
-        if not uncertain and all(interiors[k]["fill"] == "clear" for k in edge):
+        # Frozen B questions only the separate C3920 branch. Require its
+        # exact note and paired through-track evidence before pricing §8.33.
+        branch_only = (
+            edge == ("C4019", "C4020") and high is None
+            and common == marks == {"track", "unfinished_railroad"}
+            and a["uncertainties"] == []
+            and b["uncertainties"] == [
+                "The listed track runs from C4019 toward Fort Capuzzo. Whether the "
+                "separate C3920 branch also clips this side at the vertex is unknown."
+            ]
+        )
+        if (not uncertain or branch_only) and all(interiors[k]["fill"] == "clear" for k in edge):
             if not marks:
                 route = "unmarked"
             elif marks in ({"track"}, {"track", "unfinished_railroad"}, {"road"}):
