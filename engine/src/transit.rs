@@ -1,5 +1,6 @@
 //! Trusted host, one non-HQ tank TOE on Board::route_patch, one Operations Stage.
-//! Normal weather, basic CPA or less, onboard fuel only, no replenishment.
+//! Normal weather, basic CPA or less, no replenishment. The public entry
+//! point charges onboard fuel. LandCycle alone stages the §32 Supply Unit debit.
 //! The host supplies §8.11 timing and §8.23 eligibility (September 020),
 //! accounting for proximity or reserve, and excludes departures needing
 //! contact costs. No clock, combat, repair placement, or external ledgers.
@@ -11,12 +12,14 @@ use crate::protocol::{Move, Reject, StopReceipt, StopView, Tank, View, MAX_PATH_
 use crate::referee::{Record, Scenario, SetupError, TankProfile};
 use crate::route::Board;
 
-/// Both modes retain movement::quote's provisional §49.13 whole groups
-/// (fuel/rounding, versus p. 106). Only the second settles fuel/segments.
+/// Both detailed modes use the provisional §49.13 whole groups. The
+/// separate Land mode records no onboard expenditure under §32.11.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum FuelPolicy {
     RequireAgreement,
     ProvisionalPerSegment,
+    /// Requires the Land cycle to validate the owner, source and stage.
+    LandSupply,
 }
 
 #[derive(Clone)]
@@ -160,6 +163,26 @@ impl Transit {
     }
 
     pub fn submit(&mut self, seat: &str, order: Move<'_>) -> Result<StopReceipt, Error> {
+        if self.policy == FuelPolicy::LandSupply {
+            return Err(Error::Ineligible);
+        }
+        self.adjudicate(seat, order)
+    }
+
+    /// Internal only. The caller stages the first-move debit and commits
+    /// that Supply Unit with the returned stop. Replay through LandCycle.
+    pub(crate) fn submit_land(
+        &mut self,
+        seat: &str,
+        order: Move<'_>,
+    ) -> Result<StopReceipt, Error> {
+        if self.policy != FuelPolicy::LandSupply || self.current.onboard_fuel != 0 {
+            return Err(Error::Ineligible);
+        }
+        self.adjudicate(seat, order)
+    }
+
+    fn adjudicate(&mut self, seat: &str, order: Move<'_>) -> Result<StopReceipt, Error> {
         // Reuse first-stop authorization, path validation, Board::crossing,
         // movement::quote and debit checks. Its fixed revision is local to
         // a single order, so assign the series revision before committing.
@@ -170,10 +193,12 @@ impl Transit {
         if self.policy == FuelPolicy::RequireAgreement {
             before.onboard_fuel = self.scenario.initial.onboard_fuel;
         }
-        let (mut movement, half_bp) = self
-            .scenario
-            .prepare(&before, seat, order)
-            .map_err(Error::Movement)?;
+        let (mut movement, half_bp) = if self.policy == FuelPolicy::LandSupply {
+            self.scenario.prepare_priced(&before, seat, order, None)
+        } else {
+            self.scenario.prepare(&before, seat, order)
+        }
+        .map_err(Error::Movement)?;
 
         // §§49.15–16: without replenishment the alternative is one quote
         // since the start. Compare *total* debits, including earlier stops.

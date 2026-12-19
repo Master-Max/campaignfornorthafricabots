@@ -25,7 +25,7 @@ impl TankProfile {
     // §4.47, PDF p. 138, rows 2, 13 and 4, columns 2, 9 and 10.
     // September §§4.47, 21.12 and 49.1 leave these cells unchanged.
     // All three models and the synthetic fixture share this basic CPA.
-    const BASIC_CPA: u32 = 15;
+    pub(crate) const BASIC_CPA: u32 = 15;
 
     fn rate(self) -> u32 {
         match self {
@@ -148,6 +148,18 @@ impl Scenario {
         authenticated_seat: &str,
         order: Move<'_>,
     ) -> Result<(Record, u32), Reject> {
+        self.prepare_priced(before, authenticated_seat, order, Some(self.profile.rate()))
+    }
+
+    // None is reserved for a §32 Supply Unit payment staged by LandCycle.
+    // The path, CP, revision and breakdown checks are shared by both modes.
+    fn prepare_priced(
+        &self,
+        before: &View,
+        authenticated_seat: &str,
+        order: Move<'_>,
+        onboard_rate: Option<u32>,
+    ) -> Result<(Record, u32), Reject> {
         self.authorize(authenticated_seat)?;
         if order.expected_revision != before.revision {
             return Err(Reject::StaleRevision);
@@ -179,8 +191,16 @@ impl Scenario {
         }
 
         // §§49.13–16. Quote once for the entire path against starting fuel.
-        let cost = movement::quote(&costs, self.profile.rate(), STRENGTH)
-            .map_err(|_| Reject::InvalidCost)?;
+        let cost = match onboard_rate {
+            Some(rate) => {
+                movement::quote(&costs, rate, STRENGTH).map_err(|_| Reject::InvalidCost)?
+            }
+            None => movement::Quote {
+                // At most MAX_PATH_HEXES - 1 validated positive u16 entries.
+                half_cp: costs.iter().copied().map(u32::from).sum(),
+                fuel: 0,
+            },
+        };
         let remaining_half_cp = before
             .remaining_half_cp
             .checked_sub(cost.half_cp)

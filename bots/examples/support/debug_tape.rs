@@ -83,6 +83,7 @@ impl Recorder {
         let policy = match setup.fuel_policy {
             FuelPolicy::RequireAgreement => "strict",
             FuelPolicy::ProvisionalPerSegment => "segment",
+            FuelPolicy::LandSupply => return Err("Land supply needs a Land cycle recording".into()),
         };
         let dice = setup
             .dice
