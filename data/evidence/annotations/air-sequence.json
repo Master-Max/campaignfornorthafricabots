@@ -717,6 +717,279 @@
         ],
         "verbatim": "VIII. END OF GAME-TURN You have now completed one full Game-Turn, replete with airplanes and sandstorms and the lot! Congratulations. You may put in for a transfer, but before doing so, keep in mind that the Russian Front is the only other active Theatre.",
         "confidence": "high"
+      },
+      {
+        "id": "context-39-13",
+        "page": 55,
+        "column": 3,
+        "box_pt": [
+          407,
+          462,
+          586,
+          535
+        ],
+        "verbatim": "[39.13] There are two major areas of missions: strategic air missions and Tactical Land Support. The former refers to any Commonwealth Missions flown against Axis Naval Convoys as well as any Axis Missions flown against Malta. Both of these Missions are flown only in the Strategic Air Phase of the Sequence of Play; moreover, they are flown only once per Game-Turn.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-14",
+        "page": 55,
+        "column": 3,
+        "box_pt": [
+          407,
+          538,
+          586,
+          602
+        ],
+        "verbatim": "[39.14] Tactical land support missions are missions flown during an Operations Stage of the Game-Turn, affecting the movements and usage of land (or naval) units. Tactical land support missions are numerous in type and they are flown a possible three times a Game-Turn (or once an Operations Stage).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-15",
+        "page": 55,
+        "column": 3,
+        "box_pt": [
+          407,
+          603,
+          586,
+          668
+        ],
+        "verbatim": "[39.15] There is no limit to the number of planes that may be assigned to a given mission to a given hex. There is a restriction to the type and class of plane that can undertake a given mission, as no plane may perform a mission for which it does not have the Capability. Plane Capabilities are listed on the Aircraft Characteristics Chart (34.6).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-16",
+        "page": 55,
+        "column": 3,
+        "box_pt": [
+          407,
+          669,
+          586,
+          726
+        ],
+        "verbatim": "[39.16] Planes from different squadrons may be assigned to the same mission (or even target), and planes from the same squadron may be assigned to different missions. However planes from the same squadron may not be divided between strategic and land support missions.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-31",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          295,
+          211,
+          342
+        ],
+        "verbatim": "[39.31] An aborted mission is one that is cancelled before any action is taken to complete that mission. No mission may be voluntarily aborted once some action, be it bombing, strafing, or even air-to-air combat, has taken place.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-32",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          344,
+          211,
+          380
+        ],
+        "verbatim": "[39.32] To voluntarily abort a mission a Player simply states that he wishes to abort; he then sends his planes back to base — if they qualify (see Cases 39.36 and 39.37).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-33",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          383,
+          211,
+          410
+        ],
+        "verbatim": "[39.33] Aborted missions consume fuel, and bombers must expend their bombload, even though they do not use it.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-34",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          413,
+          211,
+          458
+        ],
+        "verbatim": "[39.34] A Player is not required to abort all his planes on a given mission. He may choose to continue with some and send some back. The choice, when available, is up to him, within the restrictions below.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-35",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          460,
+          211,
+          553
+        ],
+        "verbatim": "[39.35] Any fighter (any plane with a pilot, including fighter-bombers) may voluntarily abort if its Maneuver Rating is no lower than 10 Points the highest maneuver-rated Enemy Fighter on CAP in the Target hex. To determine this, subtract the “aborting” fighter’s Maneuver Rating from that of the Enemy CAP fighter. If the result is — 10 or better (—8, —2, +3, etc.) the plane may abort. Of course, if there is no Enemy CAP, the fighters may always abort (exception: see Case 40.26).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-36",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          554,
+          211,
+          627
+        ],
+        "verbatim": "[39.36] Non-fighters flying with a sufficient fighter Screen (Friendly fighters flying CAP for that hex; see Case 39.37) may abort if they wish. If there is not sufficient fighter Screen, they may not abort, unless the planes’ Maneuver Rating is higher than the best Enemy fighter (a highly unlikely occurrance).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-37",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          630,
+          211,
+          733
+        ],
+        "verbatim": "[39.37] A sufficient fighter screen is defined as a number of Friendly fighters (simply counting numbers of planes, not ratings) equivalent to at least 25% of the number of Enemy Fighters flying CAP in that hex. Thus a bomber raid with 12 fighters as escort encountering 40 Enemy fighters on CAP could be aborted; if there were 50 Enemy planes flying CAP, the bomber mission could not be aborted. Fighters acting as such a screen may not abort if they act as a screen. Fighters cannot screen fighters.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-39-38",
+        "page": 56,
+        "column": 1,
+        "box_pt": [
+          33,
+          735,
+          211,
+          763
+        ],
+        "verbatim": "[39.38] Aircraft may also abort involuntarily; e.g., as a result of AA/flak fire (see Case 46.3 and 45.14).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-40-32",
+        "page": 57,
+        "column": 1,
+        "box_pt": [
+          33,
+          670,
+          211,
+          764
+        ],
+        "verbatim": "[40.32] Scramble occurs at the end of the Mission Deployment Segment. After all planes have been placed in their assigned mission hexes, any fighters assigned to scramble may take off and engage Enemy planes within scramble interception range. The farther the range, the lesser the chance of successful interception. A Player is not required to scramble his planes even if they are assigned to a scramble mission, but only planes assigned a scramble mission may scramble.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-40-33",
+        "page": 57,
+        "column": 2,
+        "box_pt": [
+          218,
+          37,
+          395,
+          192
+        ],
+        "verbatim": "[40.33] If a Player decides to scramble his fighters so assigned he notes the hex which he wants them to fly to and consults the Scramble Table (40.4), determining the distance in hexes from the base of the scrambling planes to the target hex. The path of flight may not include a hex (other than the target hex) containing other enemy fighters. The Player then rolls one die and checks the table to see if the scramble has succeeded. If it has, the planes have made contact with the Enemy. They are considered to be on offensive CAP now and will attack those enemy planes. If the Scramble is unsuccessful, the planes have flown and they still must refuel and refit. The choice of whether to Scramble is up to the Player, but all decisions are made in secret and revealed at the same time (at the end of the Mission Deployment Segment).",
+        "confidence": "high"
+      },
+      {
+        "id": "context-41-65b",
+        "page": 59,
+        "column": 2,
+        "box_pt": [
+          218,
+          397,
+          396,
+          425
+        ],
+        "verbatim": "B. The Commonwealth Player performs his naval recon missions. Note that the planes may not be attracted by air-to-air combat or anti-aircraft fire.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-41-65c",
+        "page": 59,
+        "column": 2,
+        "box_pt": [
+          218,
+          426,
+          396,
+          501
+        ],
+        "verbatim": "C. The Axi Player assigns his cónvoy protection aircraft CAP missions in specific Convoy Lanes. The Commonwealth Player assigns his planes to a CAP, flak suppression, or bombing mission in any convoy lane in which a convoy has been located (remember range restrictions). If no convoys have been located, the planes never take off and therefore do not have to undergo readying.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-41-65g",
+        "page": 59,
+        "column": 2,
+        "box_pt": [
+          218,
+          557,
+          396,
+          603
+        ],
+        "verbatim": "G. Commonwealth bombing of the convoy is resolved. The Axis Naval Convoy Missions are now completed. All of the surviving planes will return in base during the Strategic Air Recovery Stage.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-45-14",
+        "page": 63,
+        "column": 1,
+        "box_pt": [
+          34,
+          447,
+          212,
+          583
+        ],
+        "verbatim": "[45.14] If there are fighters in a hex on offensive CAP, those fighters must attack all Enemy planes in that hex. Thus, fighters on offensive CAP automatically intiate air-to-air combat. If there are no fighters on offensive CAP, both Players must decide (secretly; to be revealed simultaneously) whether they want to initiate combat. If either Player decides to initiate combat, combat is joined. However, if neither Player desires air-to-air, both Players send their aircraft home, and all missions in that hex are cancelled. (This is sort of a free abort; planes may always try to abort even if the other Player desires combat, but this is not automatic. See 39.3.)",
+        "confidence": "high"
+      },
+      {
+        "id": "context-47-61",
+        "page": 65,
+        "column": 2,
+        "box_pt": [
+          219,
+          239,
+          395,
+          303
+        ],
+        "verbatim": "[47.61] In the abstract Logistics game system, Axis Naval Convoys consist of all Supply Units, Motorization Points and Replacement Points for that Game-Turn. These items may be divided and assigned to any Convoy Lane available, as per rules for such assignment. There are no tonnage limitations.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-47-62",
+        "page": 65,
+        "column": 2,
+        "box_pt": [
+          219,
+          306,
+          395,
+          388
+        ],
+        "verbatim": "[47.62] The Axis Player may never assign more than three regular and three depot supply units and twenty-five motorization points to any one Convoy Lane in any one Naval Convoy Stage. Note that the Axis Player is limited by the Replacement Pool as to the maximum number of replacement points of each type of item that may be assigned to Axis Naval Convoys (total) for arrival during a particular Game-Turn.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-47-63",
+        "page": 65,
+        "column": 2,
+        "box_pt": [
+          219,
+          390,
+          395,
+          463
+        ],
+        "verbatim": "[47.63] If the Commonwealth Player successfully performs a Axis Naval Convoy reconnaissance mission, he is informed as to the composition of the convoy in total number of: Regular supply units, depot supply units, motorization points, tank replacement points, infantry replacement points, gun replacement points and armored recce/armored car replacement points.",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -786,7 +1059,9 @@
       {
         "id": "ii-a",
         "readings": [
-          "ii-a"
+          "ii-a",
+          "context-39-13",
+          "context-39-16"
         ],
         "modality": "requirement",
         "normalized": "Designate aircraft by mission class.",
@@ -801,9 +1076,13 @@
           "Strategic"
         ],
         "costs": null,
-        "effects": null,
+        "effects": [
+          "§39.13 places Commonwealth missions against Axis convoys and Axis missions against Malta only in the Strategic Air Phase, once per Game-Turn. §33 separates II.C assignment from III.B convoy resolution."
+        ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Keep each squadron in one class. Its planes may fly different missions within that class, and different squadrons may share a mission or target."
+        ],
         "confidence": "high"
       },
       {
@@ -829,7 +1108,8 @@
       {
         "id": "axis-missions",
         "readings": [
-          "ii-c"
+          "ii-c",
+          "context-39-15"
         ],
         "modality": "requirement",
         "normalized": "Assign Axis strategic aircraft.",
@@ -839,11 +1119,13 @@
         ],
         "timing": "II.C — strategic assignment",
         "preconditions": [
-          "Designated Strategic"
+          "Designated Strategic",
+          "Aircraft type and class have the mission capability (§34.6)."
         ],
         "legal_choices": [
           "Malta raids",
-          "Naval convoy protection"
+          "Naval convoy protection",
+          "Assign any number of capable planes to a given mission in one hex (§39.15)."
         ],
         "costs": null,
         "effects": null,
@@ -854,7 +1136,8 @@
       {
         "id": "cw-missions",
         "readings": [
-          "ii-c"
+          "ii-c",
+          "context-39-15"
         ],
         "modality": "requirement",
         "normalized": "Assign Commonwealth strategic aircraft.",
@@ -864,11 +1147,13 @@
         ],
         "timing": "II.C — strategic assignment",
         "preconditions": [
-          "Designated Strategic"
+          "Designated Strategic",
+          "Aircraft type and class have the mission capability (§34.6)."
         ],
         "legal_choices": [
           "Naval Recon",
-          "Bombing Reserve"
+          "Bombing Reserve",
+          "Assign any number of capable planes to a given mission in one hex (§39.15)."
         ],
         "costs": null,
         "effects": null,
@@ -923,7 +1208,8 @@
       {
         "id": "iii-a",
         "readings": [
-          "iii-a"
+          "iii-a",
+          "context-47-61"
         ],
         "modality": "requirement",
         "normalized": "Consult the Axis Naval Convoy Level Chart, then the Axis Convoy Capacity Table and roll one die.",
@@ -939,13 +1225,17 @@
           "Determine total available tonnage for the next Game-Turn."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "§47.61 imposes no tonnage limit in abstract Logistics. §33 still prints the chart consultation and die roll for next turn. Whether to retain the roll is unsettled."
+        ],
         "confidence": "high"
       },
       {
         "id": "cargo",
         "readings": [
-          "iii-a"
+          "iii-a",
+          "context-47-61",
+          "context-47-62"
         ],
         "modality": "requirement",
         "normalized": "Plan specific convoy cargoes and routes.",
@@ -954,8 +1244,13 @@
           "Axis Player"
         ],
         "timing": "III.A — after determining tonnage",
-        "preconditions": null,
-        "legal_choices": null,
+        "preconditions": [
+          "Per lane per Naval Convoy Stage, at most three regular supply units, three depot supply units and 25 motorization points.",
+          "Across all convoys arriving in one Game-Turn, the Replacement Pool limits each replacement type separately."
+        ],
+        "legal_choices": [
+          "Divide all Supply Units, Motorization Points and Replacement Points for that Game-Turn among available lanes under the assignment rules."
+        ],
         "costs": null,
         "effects": null,
         "visibility": null,
@@ -965,7 +1260,9 @@
       {
         "id": "iii-b1",
         "readings": [
-          "iii-b1"
+          "iii-b1",
+          "context-47-63",
+          "context-41-65b"
         ],
         "modality": "requirement",
         "normalized": "Resolve Strategic Convoy Reconnaissance missions.",
@@ -978,14 +1275,17 @@
         "legal_choices": null,
         "costs": null,
         "effects": null,
-        "visibility": null,
-        "exceptions": null,
+        "visibility": "On successful reconnaissance the Commonwealth learns convoy totals separately for regular and depot supply units, motorization points and tank, infantry, gun and armored recce/armored car replacement points.",
+        "exceptions": [
+          "September 1979 print p. 2 column 2 (§41.65B) corrects “attracted” to “attacked”. Only recon planes receive this protection against air-to-air combat and anti-aircraft fire."
+        ],
         "confidence": "high"
       },
       {
         "id": "axis-cap",
         "readings": [
-          "iii-b2"
+          "iii-b2",
+          "context-41-65c"
         ],
         "modality": "requirement",
         "normalized": "Assign convoy protection aircraft to CAP in specific Convoy Lanes.",
@@ -993,7 +1293,7 @@
         "actor": [
           "Axis Player"
         ],
-        "timing": "III.B.2 — lane assignment",
+        "timing": "III.B.2 — after reconnaissance, before Commonwealth lane assignments in §41.65C",
         "preconditions": null,
         "legal_choices": null,
         "costs": null,
@@ -1005,7 +1305,8 @@
       {
         "id": "cw-lanes",
         "readings": [
-          "iii-b2"
+          "iii-b2",
+          "context-41-65c"
         ],
         "modality": "requirement",
         "normalized": "Assign Bombing Reserve aircraft to specific convoy lanes.",
@@ -1014,7 +1315,9 @@
           "Commonwealth Player"
         ],
         "timing": "III.B.2 — lane assignment",
-        "preconditions": null,
+        "preconditions": [
+          "A convoy has been located in the chosen lane and the aircraft can reach it."
+        ],
         "legal_choices": [
           "CAP",
           "Flak Suppression",
@@ -1023,13 +1326,16 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "If no convoys are located, these Commonwealth planes never take off and need no readying. This condition concerns the follow-up assignments, not reconnaissance already flown."
+        ],
         "confidence": "high"
       },
       {
         "id": "iii-b3",
         "readings": [
-          "iii-b3"
+          "iii-b3",
+          "context-41-65g"
         ],
         "modality": "requirement",
         "normalized": "Resolve all air-to-air combat, Flak Suppression, anti-aircraft fire and convoy bombing.",
@@ -1041,7 +1347,9 @@
         "preconditions": null,
         "legal_choices": null,
         "costs": null,
-        "effects": null,
+        "effects": [
+          "Commonwealth bombing completes Axis Naval Convoy Missions. September 1979 print p. 2 column 2 (§41.65G) counts all shipments as landed at completion. Aircraft return is a separate later step."
+        ],
         "visibility": null,
         "exceptions": null,
         "confidence": "high"
@@ -1449,7 +1757,10 @@
       {
         "id": "iv-f1",
         "readings": [
-          "iv-f1"
+          "iv-f1",
+          "context-39-15",
+          "context-39-14",
+          "context-39-16"
         ],
         "modality": "permission",
         "normalized": "Assign missions to fueled Land Support aircraft.",
@@ -1457,16 +1768,21 @@
         "actor": [
           "Both Players"
         ],
-        "timing": "IV.F.1 — assignment",
+        "timing": "IV.F.1, repeated in V and VI — tactical missions once per Operations Stage, up to three times per Game-Turn",
         "preconditions": [
           "Fueled",
-          "Designated Land Support"
+          "Designated Land Support",
+          "Aircraft type and class have the mission capability (§34.6)."
         ],
-        "legal_choices": null,
+        "legal_choices": [
+          "Assign any number of capable planes to a given mission in one hex (§39.15)."
+        ],
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "No splitting a squadron between Strategic and Land Support."
+        ],
         "confidence": "high"
       },
       {
@@ -1492,20 +1808,29 @@
       {
         "id": "abort",
         "readings": [
-          "iv-f3"
+          "iv-f3",
+          "context-39-31",
+          "context-39-32",
+          "context-39-34",
+          "context-45-14"
         ],
         "modality": "permission",
-        "normalized": "Missions may abort before air combat is resolved.",
+        "normalized": "Declare a voluntary abort and send qualifying planes back to base.",
         "scope": "Land/Air Game without Logistics • IV.F.3",
         "actor": [
           "Both Players"
         ],
         "timing": "IV.F.3 — before combat resolution",
-        "preconditions": null,
-        "legal_choices": null,
+        "preconditions": [
+          "Before any action to complete the mission, including air-to-air combat, bombing or strafing.",
+          "Apply fighter or non-fighter eligibility under §§39.35–37."
+        ],
+        "legal_choices": [
+          "Abort all qualifying planes or continue with some and send others back."
+        ],
         "costs": null,
         "effects": null,
-        "visibility": null,
+        "visibility": "The player states the abort. The simultaneous secret choice in §45.14 concerns initiating combat.",
         "exceptions": null,
         "confidence": "high"
       },
@@ -1574,21 +1899,28 @@
       {
         "id": "late-abort",
         "readings": [
-          "iv-f5"
+          "iv-f5",
+          "context-39-31",
+          "context-39-38",
+          "context-45-14"
         ],
         "modality": "permission",
-        "normalized": "Missions may also abort here.",
+        "normalized": "IV.F.5 mentions aborts again. It supplies no new voluntary abort right after mission action.",
         "scope": "Land/Air Game without Logistics • IV.F.5",
         "actor": [
           "Both Players"
         ],
         "timing": "IV.F.5 — mission completion",
-        "preconditions": null,
+        "preconditions": [
+          "Any voluntary abort still requires no prior mission action, including air-to-air combat, and satisfaction of §§39.32–37."
+        ],
         "legal_choices": null,
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Involuntary aborts include AA/flak results. §39.38 also cites §45.14, where mutual refusal cancels all missions in the hex."
+        ],
         "confidence": "high"
       },
       {
@@ -2225,7 +2557,9 @@
       {
         "id": "vii-b",
         "readings": [
-          "vii-b"
+          "vii-b",
+          "context-41-65c",
+          "context-41-65g"
         ],
         "modality": "permission",
         "normalized": "Attempt to ready planes that flew missions during the Strategic Air Stage.",
@@ -2241,7 +2575,9 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Unlaunched Commonwealth aircraft under §41.65C need no readying. Return under G does not establish whether a flight resolved in III qualifies for VII.B."
+        ],
         "confidence": "high"
       },
       {
@@ -2262,6 +2598,157 @@
         "effects": null,
         "visibility": null,
         "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "scramble",
+        "readings": [
+          "iv-f2",
+          "context-40-32",
+          "context-40-33"
+        ],
+        "modality": "permission",
+        "normalized": "Choose whether to launch assigned scramble fighters against enemies within interception range.",
+        "scope": "Land/Air Game without Logistics • IV.F.2",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "End of IV.F.2 after placement, before IV.F.3",
+        "preconditions": [
+          "Only fighters assigned to scramble. No other enemy fighters along the path except in the target hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Note the target hex and use base-to-target distance and one die on §40.4. Success means contact, offensive CAP and attack. Even a failed attempt counts as flight and requires refueling and refitting."
+        ],
+        "visibility": "Both players decide secretly and reveal all scramble decisions simultaneously at deployment end.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "initiate",
+        "readings": [
+          "iv-f3",
+          "context-45-14"
+        ],
+        "modality": "requirement",
+        "normalized": "Fighters on offensive CAP automatically initiate combat and must attack all enemy planes in the hex.",
+        "scope": "Land/Air Game without Logistics • IV.F.3",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "IV.F.3 — air-to-air resolution",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Either player choosing combat initiates it. A unilateral abort attempt is subject to §39.3.",
+          "If neither chooses combat, both send their aircraft home and all missions in that hex are cancelled."
+        ],
+        "visibility": "If no fighters are on offensive CAP, both players decide secretly whether to initiate and reveal simultaneously.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fighter-abort",
+        "readings": [
+          "iv-f3",
+          "context-39-35",
+          "context-39-37"
+        ],
+        "modality": "permission",
+        "normalized": "For a fighter (including fighter-bombers), compare Maneuver Ratings against the highest-rated enemy fighter on CAP in the target hex.",
+        "scope": "Land/Air Game without Logistics • IV.F.3",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "IV.F.3 — before combat resolution",
+        "preconditions": [
+          "§39.35 prints enemy CAP rating minus aborting fighter rating and “−10 or better” (−8, −2, +3). Preserve the wording without resolving the sign against the opening comparison."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Without enemy CAP, fighters may abort subject to §40.26.",
+          "Fighters acting as a screen cannot abort or screen other fighters."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "nonfighter-abort",
+        "readings": [
+          "iv-f3",
+          "context-39-36",
+          "context-39-37"
+        ],
+        "modality": "permission",
+        "normalized": "A non-fighter may abort with a sufficient friendly fighter screen.",
+        "scope": "Land/Air Game without Logistics • IV.F.3",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "IV.F.3 — before combat resolution",
+        "preconditions": [
+          "Count friendly CAP fighters in the hex, disregarding ratings. At least 25% of the number of enemy CAP fighters is sufficient."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "With insufficient screening the non-fighter must outrate the best enemy fighter in Maneuver."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "abort-cost",
+        "readings": [
+          "iv-f3",
+          "context-39-33",
+          "iv-f5"
+        ],
+        "modality": "consequence",
+        "normalized": "Aborted missions consume fuel and bombers expend their bombload even when unused.",
+        "scope": "Land/Air Game without Logistics • IV.F.3",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "On abort, including the IV.F.5 occurrence",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "convoy-return",
+        "readings": [
+          "vii-a",
+          "context-41-65g",
+          "iii-b3"
+        ],
+        "modality": "requirement",
+        "normalized": "§41.65G directs all surviving convoy mission planes to return during Strategic Air Recovery.",
+        "scope": "Land/Air Game without Logistics • VII.A",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "VII — after convoy completion in III.B.3",
+        "preconditions": [
+          "Survived a convoy mission."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "VII.A expressly names Stage II flights. §41.65G names the recovery stage without prescribing maintenance."
+        ],
         "confidence": "high"
       }
     ],
@@ -2390,6 +2877,101 @@
         "target": "addendum-21-63",
         "relation": "addendum",
         "reason": "Partial towing and markers qualify IV.L.1."
+      },
+      {
+        "target": "rule-39-13",
+        "relation": "context",
+        "reason": "Strategic mission scope and frequency."
+      },
+      {
+        "target": "rule-39-14",
+        "relation": "context",
+        "reason": "Operations Stage frequency."
+      },
+      {
+        "target": "rule-39-15",
+        "relation": "context",
+        "reason": "Aircraft capability and assignment numbers."
+      },
+      {
+        "target": "rule-39-16",
+        "relation": "context",
+        "reason": "Squadron designation and mission sharing."
+      },
+      {
+        "target": "rule-39-31",
+        "relation": "context",
+        "reason": "Voluntary abort cutoff."
+      },
+      {
+        "target": "rule-39-32",
+        "relation": "context",
+        "reason": "Declaration and qualified return."
+      },
+      {
+        "target": "rule-39-33",
+        "relation": "context",
+        "reason": "Fuel and bombload costs."
+      },
+      {
+        "target": "rule-39-34",
+        "relation": "context",
+        "reason": "Partial aborts."
+      },
+      {
+        "target": "rule-39-35",
+        "relation": "context",
+        "reason": "Fighter maneuver comparison and exception."
+      },
+      {
+        "target": "rule-39-36",
+        "relation": "context",
+        "reason": "Non-fighter eligibility."
+      },
+      {
+        "target": "rule-39-37",
+        "relation": "context",
+        "reason": "Screen strength and restrictions."
+      },
+      {
+        "target": "rule-39-38",
+        "relation": "context",
+        "reason": "Involuntary aborts."
+      },
+      {
+        "target": "rule-40-32",
+        "relation": "context",
+        "reason": "Assignment and timing of optional scramble."
+      },
+      {
+        "target": "rule-40-33",
+        "relation": "context",
+        "reason": "Secret scramble choice, simultaneous reveal and flight consequences."
+      },
+      {
+        "target": "rule-41-65",
+        "relation": "context",
+        "reason": "Convoy reconnaissance, assignment, completion and recovery (B, C, G)."
+      },
+      {
+        "target": "rule-45-14",
+        "relation": "context",
+        "reason": "Combat initiation, disclosure and mutual cancellation."
+      },
+      {
+        "target": "rule-47-61",
+        "relation": "context",
+        "reason": "Abstract cargo and absence of tonnage limits."
+      },
+      {
+        "target": "rule-47-62",
+        "relation": "context",
+        "reason": "Lane and Replacement Pool ceilings."
+      },
+      {
+        "target": "rule-47-63",
+        "relation": "context",
+        "reason": "Convoy totals disclosed on successful reconnaissance."
       }
     ],
     "addenda": [
@@ -2402,7 +2984,9 @@
       "PDF pp. 45–46 and the four-page September 1979 printed addenda contain no direct §33 replacement. Related corrections are recorded separately.",
       "The transcript parenthesizes Air Game. Print uses a colon. IV.C.4 ends with a colon followed by a truck counter numbered 34, represented by an editorial bracket in the transcript.",
       "IV.C.5 prints “Tactical Shipping Strength”. IV.H goes directly to J. IV.K cites 8.7 where §48 cites 8.9. VII.A prints “base or origin”, unlike IV.F.6.",
-      "IV.D continues from column 2 to 3. IV.H.3.e splits “simul-” and “taneously” between pp. 50 and 51."
+      "IV.D continues from column 2 to 3. IV.H.3.e splits “simul-” and “taneously” between pp. 50 and 51.",
+      "§39.35 prints “no lower than 10 Points the highest” but subtracts the aborting rating from the enemy rating. The printed examples are retained without reversing the subtraction.",
+      "§41.65C prints “Axi” and G prints “return in base”. September 1979 print p. 2 column 2 clarifies B and shipment completion in G separately from aircraft recovery."
     ],
     "issues": [
       {
@@ -2475,23 +3059,17 @@
       {
         "id": "strategic-return",
         "reading": "vii-a",
-        "description": "VII.A names Stage II but convoy missions resolve in III. VII.B says Strategic Air Stage.",
+        "description": "VII.A names Stage II flights. §41.65G explicitly sends surviving convoy planes to Strategic Air Recovery after III.B.3. VII.B uses “Strategic Air Stage” without defining its reach here.",
         "alternatives": [
-          "Restrict recovery to missions flown during II.",
-          "Include strategic aircraft assigned in II and used during III."
+          "Read VII.A narrowly and use §41.65G as a separate return instruction for convoy survivors. Restrict VII.B to Stage II flights.",
+          "Read strategic flights assigned in II and resolved in III as covered by VII.A and eligible for VII.B maintenance attempts."
         ],
-        "impact": "Determines which convoy aircraft return and receive maintenance.",
+        "impact": "Affects the scope of VII.A’s destination condition and VII.B maintenance eligibility. G directs return independently. C excuses readying for planes that never launched.",
         "addenda": [],
         "proposed": null,
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-air-sequence-independent-heading-check",
-      "at": "2026-12-19T15:56:45-05:00",
-      "outcome": "changes_requested",
-      "notes": "Checked all 55 readings and 71 clauses on pp. 50–51, at-press amendments and September print. Preserve the six open issues. Reconcile III.A tonnage with §47.61 and strategic recovery with §41.65 C/G. Qualify IV.F aborts and disclosure against §§39.31–38, 40.33 and 45.14. See docs/air-sequence-review.md for these dependencies and differences from §§5.2 and 48. No interpretation accepted.",
-      "digest": "9c377bb9d146e9fec8ad73e05b7851f84e0730389eec3d971caf2dcaf6f040d2"
-    }
+    "review": null
   }
 }
