@@ -3,6 +3,7 @@
 //! Use the extracted map (data/semantic/hexes.jsonl, sheet C, p. 190).
 use cna_engine::{
     board::{CampaignBoard, Direction, Grid},
+    geography::{Features, Fill, Geography, Status},
     roster::Roster,
     route::Board,
     Side::{Axis, Commonwealth},
@@ -59,6 +60,7 @@ fn opening_counters_link_to_specific_neighbors_without_implying_a_priced_route()
     let opening = Roster::opening().unwrap();
     let atlas = CampaignBoard::atlas();
     let patch = Board::route_patch();
+    let geography = Geography::atlas();
     // §60.31 also places Aresca at C3919 and 1 Libyan at C4020.
     // The p. 73 location summary distinguishes Fort Maddalena, Bir
     // Scheferzen, both Halfaya Pass centers and Sollum. Directions are
@@ -84,7 +86,38 @@ fn opening_counters_link_to_specific_neighbors_without_implying_a_priced_route()
         assert_eq!(linked, Some(neighbor), "{id} at {origin}");
         assert_eq!(atlas.adjacent(neighbor, origin), Ok(true));
         assert_eq!(patch.edge_cost(origin, neighbor), None);
+        assert_eq!(geography.motorized_cost(origin, neighbor), Ok(None));
     }
     // The 3 RHA position touches only one of the two Halfaya centers.
     assert_eq!(atlas.adjacent("C3721", "C3922"), Ok(false));
+}
+
+#[test]
+fn halfaya_deployment_is_precise_even_though_the_pass_is_one_named_place() {
+    let roster = Roster::opening().unwrap();
+    let commonwealth = roster.seat(Commonwealth);
+    let map = Geography::atlas();
+    let deployed = commonwealth
+        .select(&["s07-r04-c05", "s07-r04-c09"])
+        .unwrap();
+    let east = map.hex("C3922").unwrap();
+    let west = map.hex("C3821").unwrap();
+    assert_eq!(east.place, Some("Halfaya Pass"));
+    assert_eq!(west.place, east.place);
+    assert_ne!(east.cell.id, west.cell.id);
+    for unit in deployed {
+        assert_eq!(map.hex(unit.hex.unwrap()).unwrap().cell.id, east.cell.id);
+    }
+    // §60.41 places these units despite the inferred fill. The slope and
+    // track candidates (landforms.jsonl:484, routes.jsonl:1296) do not
+    // establish a price or an unmarked side.
+    assert_eq!(east.fill, Fill::Inferred("coast"));
+    let Features::Provisional(marks) = map.side(east.cell.id, west.cell.id).unwrap() else {
+        panic!("expected provisional Halfaya side evidence")
+    };
+    for kind in ["slope", "track"] {
+        assert!(marks
+            .iter()
+            .any(|mark| mark.kind == kind && mark.status == Status::Candidate));
+    }
 }
