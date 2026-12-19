@@ -1,0 +1,961 @@
+{
+  "rule-8-8": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          38,
+          253,
+          212,
+          264
+        ],
+        "verbatim": "[8.8] TRIPOLI AND TUNISIA",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Identifies the Tripoli and Tunisia movement cases.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The printed heading is in capitals. The reading copy uses title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-81": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          38,
+          265,
+          212,
+          374
+        ],
+        "verbatim": "[8.81] The area around Tripoli and Tunisia, both important entry ports for Axis troops and supplies, are represented by a series of four large boxes and a number of smaller boxes on the western edge of game-map section A. Each large box represents a specific region, centered around the geographical name in the box: Tripolitania, Tripoli, Gabes, and Tunis. References to these boxes as a group are indicated by the term “Tripoli/Tunisia boxes.” The smaller boxes are used to represent the location of units in transit between the Tripoli/Tunisia boxes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "regions",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The four large boxes on the western edge of game-map section A represent Tripolitania, Tripoli, Gabes and Tunis. Together they are the Tripoli/Tunisia boxes.",
+        "scope": "Regional representation and entry ports for Axis troops and supplies",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transit",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The smaller boxes locate units in transit between the four large boxes.",
+        "scope": "Western edge of game-map section A",
+        "actor": [
+          "Unit in transit"
+        ],
+        "timing": "Between regional boxes",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-82": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          38,
+          376,
+          212,
+          412
+        ],
+        "verbatim": "[8.82] Only Axis units and Commonwealth airplanes may enter the Tripoli/Tunisia region. No Commonwealth land or sea unit may ever enter any of the boxes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "entry",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Only Axis units and Commonwealth airplanes may enter the region.",
+        "scope": "Tripoli/Tunisia region",
+        "actor": [
+          "Axis unit",
+          "Commonwealth airplane"
+        ],
+        "timing": "Entry",
+        "preconditions": null,
+        "legal_choices": [
+          "Enter the region subject to the applicable movement rules."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exclusion",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Commonwealth land and sea units may never enter any of the boxes.",
+        "scope": "All large and small boxes in the region",
+        "actor": [
+          "Commonwealth land unit",
+          "Commonwealth sea unit"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-83": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          38,
+          414,
+          212,
+          550
+        ],
+        "verbatim": "[8.83] Air movement to/from the area is performed as per the standard Air Rules, with the distances listed in the Air Distance Chart. Land movement among the Tripoli/Tunisia boxes and the boxes and the North Africa proper of the game map has been abstracted. The distance traveled is measured by the number of Operation Stages in which a land unit must expend its Capability Point Allowance in movement. Motorized units are required to consume fuel but are not required to check for breakdown during movement in, to and from this off-map region. A unit must expend exactly its Capability Point Allowance in each Operations Stage of movement in, to, or from the off-map region.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "air",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the standard Air Rules and the distances in the Air Distance Chart.",
+        "scope": "Air movement to or from the region",
+        "actor": [
+          "Air unit"
+        ],
+        "timing": "Air movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "distance",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Measure land distance between regional boxes and between those boxes and the North Africa map in stages of movement consuming the unit’s Capability Point Allowance.",
+        "scope": "Land movement within, to or from the off-map region",
+        "actor": [
+          "Land unit"
+        ],
+        "timing": "Measuring a journey",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allowance",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Expend exactly the unit’s Capability Point Allowance in each stage of movement.",
+        "scope": "Land movement within, to or from the off-map region",
+        "actor": [
+          "Land unit"
+        ],
+        "timing": "Each Operations Stage in which the unit moves",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "1",
+            "unit": "full Capability Point Allowance",
+            "per": "unit per Operations Stage of movement"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Motorized units must consume fuel. This case gives no fuel rate.",
+        "scope": "Land movement within, to or from the off-map region",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "During movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Motorized units need not check for breakdown.",
+        "scope": "Land movement within, to or from the off-map region",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "During movement",
+        "preconditions": null,
+        "legal_choices": [
+          "Omit the breakdown check."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Exception to the general vehicle check in §8.11."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-37-4",
+        "relation": "explicit",
+        "reason": "The named Air Distance Chart gives air distances on PDF p. 71."
+      },
+      {
+        "target": "rule-21-15",
+        "relation": "context",
+        "reason": "Confirms the off-map Breakdown exemption for vehicles."
+      },
+      {
+        "target": "rule-8-11",
+        "relation": "context",
+        "reason": "General vehicle Breakdown requirement."
+      },
+      {
+        "target": "chart-8-89",
+        "relation": "context",
+        "reason": "The chart note limits off-map movement to Basic CPA."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The repeated “and the boxes” and the forms “Operation Stages” and “Operations Stage” follow the scan."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-84": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          38,
+          552,
+          212,
+          733
+        ],
+        "verbatim": "[8.84] The number of Operation Stages of movement required by a specific unit in order to traverse the distance between the various Tripoli/Tunisia boxes and the map depends upon it Capability Point Allowance. The movement “rates” for units in the off-map region is listed in the Off-Map Land Unit Movement Distance Chart (8.89). A unit being moved from one Tripoli/Tunisia box (or hex A 2802, see Case 8.85) to another that can traverse the distance in a single Operations Stage is simply placed in its new location and the required fuel is expended. If the unit cannot cover the distance in a single Operations Stage of movement, it is moved one In Transit box for each Operations State it is moved until the required number of Operations Stages of movement have been completed. Note that a unit In Transit is not required to be moved each Operation Stage and that such a unit may reverse its direction, returning to its original starting location.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rates",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the unit’s CPA and the §8.89 chart to determine the required number of movement stages.",
+        "scope": "Land movement within, to or from the off-map region",
+        "actor": [
+          "Land unit"
+        ],
+        "timing": "Determining travel time",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "direct",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Place the unit directly at its destination and expend the required fuel.",
+        "scope": "From a Tripoli/Tunisia box or A 2802 to another location",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": [
+          "The distance can be covered in one Operations Stage."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Unit is at its new location."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "progress",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Advance one In Transit box per stage moved until the required number of movement stages is complete.",
+        "scope": "Multi-stage off-map journeys",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "Each stage of movement",
+        "preconditions": [
+          "The distance cannot be covered in one Operations Stage."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count one stage of progress per stage moved."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "pause",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "An In Transit unit need not move every stage.",
+        "scope": "In Transit boxes",
+        "actor": [
+          "Unit In Transit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": [
+          "Remain in transit without moving this stage."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "reverse",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "An In Transit unit may reverse direction to return to its original starting location.",
+        "scope": "In Transit boxes",
+        "actor": [
+          "Unit In Transit"
+        ],
+        "timing": "While in transit",
+        "preconditions": null,
+        "legal_choices": [
+          "Reverse course toward the original departure location."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-89",
+        "relation": "explicit",
+        "reason": "Cites the movement distance chart by number."
+      },
+      {
+        "target": "rule-8-85",
+        "relation": "explicit",
+        "reason": "Cites the map connection at A 2802."
+      },
+      {
+        "target": "chart-8-89",
+        "relation": "explicit",
+        "reason": "The chart on PDF p. 71 gives stage counts for continuous movement by CPA band."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print reads “upon it Capability Point Allowance” and “Operations State”. The progress clause interprets “State” as Stage in light of the surrounding sentences. The scan prints “A 2802” here and “A2802” in §8.85."
+    ],
+    "issues": [
+      {
+        "id": "chart-endpoint",
+        "reading": "body",
+        "description": "The chart on PDF p. 71 names Nofilia, indexed at A2703 in data/locations.csv, while §§8.84–8.85 use A2802.",
+        "alternatives": [
+          "Use the Nofilia row as the distance to the A2802 gateway.",
+          "Treat Nofilia and A2802 as distinct endpoints requiring reconciliation."
+        ],
+        "proposed": null,
+        "impact": "The endpoint determines which journey the chart times cover and whether further on-map movement is needed.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "rate-gap",
+        "reading": "body",
+        "description": "The PDF p. 71 chart note lists CPA 25 or more, 15 to 20 and less than 15. No rate is printed for 21–24.",
+        "alternatives": [
+          "No relevant unit has an applicable CPA in this interval.",
+          "An applicable CPA can fall in this interval and requires a ruling."
+        ],
+        "proposed": "Check applicable CPA values before assigning any rate.",
+        "impact": "A journey in the gap has no stated stage count.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-85": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          38,
+          735,
+          212,
+          754
+        ],
+        "verbatim": "[8.85] For a unit to be moved off the game map towards Tripolitania it must start that Operations",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          29,
+          397,
+          103
+        ],
+        "verbatim": "Stage in hex A2802. A unit entering the game-map from the off-map region is simply placed in the Road hex closest to the Tripolitania box. If there are more than five Stacking Points that are to be brought onto the map, they may be strung out on the Road in consecutive hexes (road) from the Tripolitania box; e.g., 5 points in hex 2802, 5 points in 2803, and 3 points in 2804.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "departure",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "A unit moving off the map toward Tripolitania must start that Operations Stage in A2802.",
+        "scope": "Off-map departure",
+        "actor": [
+          "Departing unit"
+        ],
+        "timing": "Start of the departure Operations Stage",
+        "preconditions": [
+          "Unit is in hex A2802 at stage start."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "arrival",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Place an entering unit in the Road hex closest to the Tripolitania box.",
+        "scope": "Entry onto the game map",
+        "actor": [
+          "Entering unit"
+        ],
+        "timing": "On entry from the off-map region",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "More than five Stacking Points may be spread along the Road."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "spread",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "More than five arriving Stacking Points may be strung out in consecutive Road hexes from the Tripolitania box.",
+        "scope": "Entry onto the game map",
+        "actor": [
+          "Entering units"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "More than five Stacking Points are to enter."
+        ],
+        "legal_choices": [
+          "Place the points along the Road in consecutive hexes from the box."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "road-example",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "The example places 5 Stacking Points in hex 2802, 5 in 2803 and 3 in 2804.",
+        "scope": "Consecutive Road placement",
+        "actor": [
+          "Entering units"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "The example brings 13 Stacking Points onto the map."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-84",
+        "relation": "incoming",
+        "reason": "Cites this case for the gateway hex."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-86": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          104,
+          397,
+          132
+        ],
+        "verbatim": "[8.86] Reinforcements and replacements arriving in Tunis or Tripoli may not be moved from that box during the Operations Stage of their arrival.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "arrival-hold",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "The original rule forbids moving arriving reinforcements and replacements out of their arrival box in the same stage.",
+        "scope": "Tunis or Tripoli only",
+        "actor": [
+          "Reinforcement",
+          "Replacement"
+        ],
+        "timing": "Operations Stage of arrival",
+        "preconditions": [
+          "Arrival in Tunis or Tripoli."
+        ],
+        "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 printed addenda, spi-sep1979-scan (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, [217,498,391,536] pt, §8.86, important correction: “Such reinforcements, etc., may move in the Stage of their arrival.” The separate retyping index sep1979-024 points to p. 1, column 3. No indexed at-press amendment applies."
+    ],
+    "issues": [
+      {
+        "id": "arrival-correction",
+        "reading": "body",
+        "description": "September item sep1979-024 explicitly reverses the original prohibition but uses “reinforcements, etc.” for the affected arrivals.",
+        "alternatives": [
+          "Original p. 16 prohibits both groups from leaving during the arrival stage.",
+          "Apply the September reversal to both reinforcements and replacements.",
+          "Apply the permission only to the explicitly named reinforcements and retain the original restriction for replacements."
+        ],
+        "proposed": "Read “etc.” as including replacements because the correction describes the original sentence as directly opposite to its intended meaning. Keep both sources pending adjudication.",
+        "impact": "Determines which arrivals may leave Tunis or Tripoli immediately.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-87": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          134,
+          397,
+          198
+        ],
+        "verbatim": "[8.87] There are no stacking restrictions and unlimited Water in the Tripoli/Tunisia boxes and the In Transit boxes. In addition, the Tripoli/Tunisia boxes are considered to contain air facilities, non-transferrable supplies and maintenance crews sufficient for every plane the Axis Player has.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stacking",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "No stacking restrictions apply in either group of boxes.",
+        "scope": "Tripoli/Tunisia boxes and In Transit boxes",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "water",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Water is unlimited in both groups of boxes.",
+        "scope": "Tripoli/Tunisia boxes and In Transit boxes",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "air-support",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The regional boxes contain air facilities, non-transferrable supplies and maintenance crews sufficient for every Axis plane.",
+        "scope": "Tripoli/Tunisia boxes",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Air support covers every plane the Axis Player has."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transfer",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "The supplies described for air support cannot be transferred.",
+        "scope": "Tripoli/Tunisia boxes",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Handling air support supplies",
+        "preconditions": null,
+        "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-81",
+        "relation": "context",
+        "reason": "Defines the large regional boxes separately from the smaller transit boxes."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-88": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          200,
+          397,
+          246
+        ],
+        "verbatim": "[8.88] The Tripoli/Tunisia boxes are considered to be Supply Dumps of unlimited capacity. However, a truck or motorization point may not be moved in the Operations Stage in which it loads and/or unloads supplies.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "dumps",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Treat the Tripoli/Tunisia boxes as Supply Dumps with unlimited capacity.",
+        "scope": "Tripoli/Tunisia boxes",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "handling",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A truck or motorization point cannot move in the same stage in which it loads supplies, unloads them or does both.",
+        "scope": "Tripoli/Tunisia boxes",
+        "actor": [
+          "Truck",
+          "Motorization point"
+        ],
+        "timing": "Entire Operations Stage of supply handling",
+        "preconditions": [
+          "The truck or motorization point loads or unloads supplies or does both."
+        ],
+        "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-89": {
+    "author": "tripoli-tunisia-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          248,
+          397,
+          267
+        ],
+        "verbatim": "[8.89] Off-Map Land Units Movement Distance Chart (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "chart-pointer",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult Charts and Tables for the Off-Map Land Units Movement Distance Chart.",
+        "scope": "Off-map land movement distances",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-89",
+        "relation": "explicit",
+        "reason": "The referenced table appears on PDF p. 71."
+      },
+      {
+        "target": "rule-8-84",
+        "relation": "incoming",
+        "reason": "Cites this chart for off-map movement rates."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The pointer on p. 16 prints “Land Units”. The chart title on p. 71 and the reference in §8.84 use “Land Unit”."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
