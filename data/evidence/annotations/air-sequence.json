@@ -3289,6 +3289,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-air-sequence-independent-recheck-c6e0aea",
+      "at": "2026-12-19T16:22:36-05:00",
+      "outcome": "changes_requested",
+      "notes": "Verified the prior digest and reused its unchanged scope. Checked c6e0aea readings 77–83, 13 revised clauses, references 45–51 and issues 6–10 against the original and September p. 2. No remaining author error found in the revision. All ten issues require dispositions before acceptance, including the roll, occupied-lane disclosure, strategic timing, return destination and maintenance. See docs/air-sequence-review.md.",
+      "digest": "40621ee56da0b994651c336f81fbaed9f475c000b1761d2df04f5cde80664a2c"
+    }
   }
 }
