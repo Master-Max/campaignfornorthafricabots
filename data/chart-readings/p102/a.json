@@ -1,0 +1,266 @@
+{
+  "reader": "a",
+  "page": 102,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "d7e13506594d5cd62c76c5be5ff997d23a5ddecd38c5364b5397e1bff56bf8cc",
+  "charts": {
+    "20.3": {
+      "title": "REPLACEMENT POINT CONVERSION CHART",
+      "groups": [],
+      "columns": [
+        "One Replacement TOE Strength Point of",
+        "Replacement Points"
+      ],
+      "rows": [
+        [
+          "Any Headquarters Unit",
+          "2 Inf"
+        ],
+        [
+          "Commandoᵃ",
+          "3 Inf"
+        ],
+        [
+          "Paratroop Infantryᵇ",
+          "2 Inf"
+        ],
+        [
+          "Italian Bersaglieri Infantry",
+          "2 Inf"
+        ],
+        [
+          "Machinegunᶜ",
+          "2 Inf"
+        ],
+        [
+          "Heavy Weaponsᵈ",
+          "1 Inf & any 1 Gun"
+        ],
+        [
+          "Any other Infantry",
+          "1 Inf"
+        ],
+        [
+          "Engineer Battalionᵉ",
+          "2 Inf"
+        ],
+        [
+          "Engineer Company",
+          "1 Inf"
+        ],
+        [
+          "Road Construction or Railroad Constructionᶠ",
+          "none"
+        ],
+        [
+          "Motorcycle Reconnaissance, Camel Cavalry or Reconnaissance",
+          "2 Inf"
+        ],
+        [
+          "Armored Reconnaissance",
+          "1 ArmR or 1 Lt Tank"
+        ],
+        [
+          "Armored Car",
+          "2 ArmR or 1 Lt Tank"
+        ],
+        [
+          "Tank",
+          "1 Tank"
+        ],
+        [
+          "Artillery",
+          "1 Artillery"
+        ],
+        [
+          "Airdropable Artillery",
+          "1 Italian ParaArt or 1 German 7.5cm Lt Gun"
+        ],
+        [
+          "Anti-tank",
+          "1 Anti-tank"
+        ],
+        [
+          "Airdropable Anti-tankᵍ",
+          "1 Lt AT"
+        ],
+        [
+          "Anti-air",
+          "1 Anti-air"
+        ],
+        [
+          "Squadron Ground Support Unit",
+          "1 Inf & Supplies"
+        ]
+      ],
+      "notes": [
+        "Requires",
+        "Key:",
+        "a = Specifically the Layforce or Special Air Service Brigade.",
+        "b = Specifically units of the Italian 185th Folgore or German Ramcke Brigade.",
+        "c = Whether or not it bears a motorized symbol.",
+        "d = All units except those of the Ramcke Brigade.",
+        "e = Including the Australian Pioneer unit.",
+        "f = Specifically the Commonwealth Player’s one South African Road Construction Battalion and two New Zealand Railroad Construction Battalions. If eliminated, the unit is returned to play as a reinforcement during the sixth Operations Stage after the Operations Stage in which the unit was eliminated.",
+        "g = Only applies if assigning anti-tank TOE Strength Points to headquarters of the 185th Folgore Division and/or the headquarters of the Ramcke Brigade.",
+        "Inf = Infantry. Gun = Artillery, anti-tank or anti-air, whatever its ratings. ArmR = Armored Reconnaissance/Armored Car. Italian ArmR replacement points are always treated as Autoblinda 41’s (ID Code ‘vv’), even if not able to upgrade the unit under the listed Upgrading Armored Car Effectiveness rules (Case 20.5). Lt Tank = Light Tank of the type specified in Case 20.5. This only applies if upgrading the unit. Lt At = Only Italian 47/32 or German 2.8cm or 28/20 Pak anti-tank guns."
+      ],
+      "uncertainties": []
+    },
+    "21.38": {
+      "title": "BREAKDOWN TABLE",
+      "groups": [
+        {
+          "label": "Accumulated Breakdown Points",
+          "columns": [
+            "0...3",
+            "4...10",
+            "11...20",
+            "21...30",
+            "31...40",
+            "41...50",
+            "51...60",
+            "61...70",
+            "71+"
+          ]
+        }
+      ],
+      "columns": [
+        "% Breakdown",
+        "0...3",
+        "4...10",
+        "11...20",
+        "21...30",
+        "31...40",
+        "41...50",
+        "51...60",
+        "61...70",
+        "71+"
+      ],
+      "rows": [
+        [
+          "0",
+          "11...66",
+          "11...42",
+          "11...32",
+          "11...26",
+          "11...23",
+          "11...16",
+          "11...14",
+          "-",
+          "-"
+        ],
+        [
+          "10",
+          "-",
+          "43...64",
+          "33...62",
+          "31...55",
+          "24...53",
+          "21...46",
+          "15...42",
+          "11...33",
+          "11...25"
+        ],
+        [
+          "25",
+          "-",
+          "65",
+          "63...64",
+          "56...62",
+          "54...61",
+          "51...56",
+          "43...54",
+          "34...52",
+          "26...43"
+        ],
+        [
+          "33",
+          "-",
+          "66",
+          "65",
+          "63...65",
+          "62...64",
+          "61...63",
+          "55...63",
+          "53...62",
+          "44...55"
+        ],
+        [
+          "50",
+          "-",
+          "-",
+          "66",
+          "66",
+          "65...66",
+          "64...65",
+          "64...65",
+          "63...64",
+          "56...63"
+        ],
+        [
+          "75",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "66",
+          "66",
+          "65...66",
+          "64...66"
+        ]
+      ],
+      "notes": [
+        "% Breakdown = The percentage of that type of vehicle that breaks down. BAR (Breakdown Adjustment Rating) of a particular type of vehicle is found by indicating the number of columns shifted (right or left) before rolling to determine Breakdown. Hot Weather: shift one column to the right. Sandstorms: If at least 50% of the accumulated Breakdown Points were acquired in map sections containing Sandstorms, shift the Breakdown Points one column to the right. BAR for vehicles and Weather are cumulative. Note that certain vehicles (e.g., motorcycles, artillery with inherent transport) never Breakdown."
+      ],
+      "uncertainties": []
+    },
+    "22.15": {
+      "title": "VEHICLE REPAIR SUPPLY COSTS CHART",
+      "groups": [],
+      "columns": [
+        "Location",
+        "State",
+        "Type of Vehicle",
+        "Supplies Expended Before Attempt"
+      ],
+      "rows": [
+        [
+          "Field",
+          "Bd",
+          "Truck, AC, Recce",
+          "None"
+        ],
+        [
+          "Field",
+          "Bd",
+          "Tank, SPA, TD",
+          "1 Fuel"
+        ],
+        [
+          "Facility",
+          "Bd",
+          "All",
+          "1 Fuel and 1 Stores"
+        ],
+        [
+          "Field",
+          "De",
+          "Tank*",
+          "2 Stores and 2 Fuel"
+        ],
+        [
+          "Facility",
+          "De",
+          "Tank",
+          "2 Stores and 2 Fuel"
+        ]
+      ],
+      "notes": [
+        "Supplies = Amount of that number of points of that type of supply. Facility = Major or Minor Repair Facility. Bd = Broken down vehicle. De = Destroyed tank (no other destroyed vehicle points may be repaired). AC = Armored Car. SPA = Self-propelled artillery. TD = Tank Destroyer. *Only destroyed Commonwealth tanks by a Tank Delivery Squadron. Only German tanks by the Mobile Tank Repair Squad. Note: If not indicated on the chart, the repair may not be performed."
+      ],
+      "uncertainties": []
+    }
+  }
+}
