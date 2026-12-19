@@ -1,0 +1,33 @@
+{
+  "calendar/season-boundaries": {
+    "rules": ["29.1", "64.2"],
+    "pages": [41, 88, 101],
+    "september": ["sep1979-063", "sep1979-064"],
+    "chart": "data/chart-readings/p101/a.json",
+    "issue": {
+      "description": "§29.1 starts each season in week III. September item 063 confirms March III through June II inclusive for Spring. Item 064 rejects the §29.61 Game-Turn columns but gives March IV through June III for Spring. March III and June III directly conflict. Extending the later change to September III and December III is an inference from the continuation of the pattern. Item 064 does not name those dates.",
+      "scope": "Use the weather columns by season. The rejected Game-Turn columns start turn 1 in Spring and end at 110. They supply no date for turn 111.",
+      "impact": "At March III, 53 gives Hot or Rain. At June III, 24 gives Hot or Normal. At §64.2 turn 1 (September III 1940), 55 gives Sand with a location die under §29.1, or Hot without one under the inferred extension of 064. At December III, 53 gives Rain or Hot.",
+      "working_example": "A host can pin Clarification063 or Correction064. With neither pinned, the weather comparison accepts shared results such as turn 1 roll 56 (Sand) without settling the season. Different results stop before a location roll.",
+      "disposition": null
+    }
+  },
+  "calendar/november": {
+    "rules": ["34.84", "34.85", "64.2"],
+    "pages": [88, 143, 177],
+    "issue": {
+      "description": "The extracted Commonwealth schedule on p. 143 labels November I 1940 as GT 8 between October I (GT 3) and December I (GT 11). The Axis schedule on p. 177 gives October GT 3–6, November GT 7–10 and December GT 11–14. The p. 143 reading may be a transcription error.",
+      "impact": "Counting four weeks per month from §64.2 places November I at GT 7 and November II at GT 8. The calendar follows that progression. A reinforcement tied to the extracted week or turn could differ by one turn. No arrival timing is adjudicated here.",
+      "disposition": null
+    }
+  },
+  "calendar/final-week": {
+    "rules": ["34.84", "34.85", "64.2"],
+    "pages": [88, 143, 177],
+    "issue": {
+      "description": "§64.2 ends both campaigns after the third Operations Stage of turn 111. The extracted arrival schedules run through December 1942 (turns 107–110). They do not date turn 111.",
+      "impact": "Continuing the four-week pattern yields January I 1943, Winter under both readings. The calendar marks this extrapolation explicitly. It does not authorize an additional turn or establish any January arrivals.",
+      "disposition": null
+    }
+  }
+}

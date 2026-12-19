@@ -1,7 +1,7 @@
 //! Land Game §5.2 (PDF p. 12), Weather Determination Phase, one Operations
 //! Stage. The host schedules this after initiative declaration, supplies the
 //! initiative holder's dice in order and identifies the calendar week and
-//! geography. No turn-number conversion, RNG, or persistence across stages.
+//! geography. No RNG or persistence across stages.
 //!
 //! §29 (p. 41) and charts pp. 101, 103 determine weather only. Movement,
 //! construction, supply, air and breakdown effects are downstream, including
@@ -81,22 +81,73 @@ pub enum Error {
     UnexpectedDice,
 }
 
-/// §29.1 and September 1979 p. 2 (sep1979-063, sep1979-064). The
-/// correction rejects the printed game-turn column but gives March IV
-/// through June III, against March III through June II in the clarification.
-/// Conservatively exclude September and December III too because the
-/// correction continues "and so forth" without specifying those dates.
-pub fn season(month: Month, week: Week) -> Result<Season, Error> {
+/// Host policy for calendar/season-boundaries. Neither reading uses
+/// p. 101's rejected Game-Turn columns.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Reading {
+    /// §29.1 and sep1979-063, Spring begins March III.
+    Clarification063,
+    /// sep1979-064, Spring begins March IV. The corresponding shift
+    /// in September and December is inferred from "and so forth".
+    Correction064,
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum SeasonBasis {
+    Agreed(Season),
+    Boundary {
+        clarification: Season,
+        correction: Season,
+        correction_inferred: bool,
+        reading: Option<Reading>,
+    },
+}
+
+impl SeasonBasis {
+    /// Common weather on an unpinned boundary still has no single season.
+    pub fn resolved(self) -> Result<Season, Error> {
+        match self {
+            Self::Agreed(s) => Ok(s),
+            Self::Boundary {
+                clarification,
+                reading: Some(Reading::Clarification063),
+                ..
+            } => Ok(clarification),
+            Self::Boundary {
+                correction,
+                reading: Some(Reading::Correction064),
+                ..
+            } => Ok(correction),
+            Self::Boundary { reading: None, .. } => Err(Error::AmbiguousSeason),
+        }
+    }
+}
+
+/// Inspect this before drawing when a host requires a settled season.
+pub fn season_basis(month: Month, week: Week, reading: Option<Reading>) -> SeasonBasis {
     use Month::*;
     use Season::*;
     use Week::*;
+    let boundary = |correction, clarification| SeasonBasis::Boundary {
+        clarification,
+        correction,
+        correction_inferred: matches!(month, September | December),
+        reading,
+    };
     match (month, week) {
-        (March | June | September | December, III) => Err(Error::AmbiguousSeason),
-        (March, IV) | (April | May, _) | (June, I | II) => Ok(Spring),
-        (June, IV) | (July | August, _) | (September, I | II) => Ok(Summer),
-        (September, IV) | (October | November, _) | (December, I | II) => Ok(Fall),
-        (December, IV) | (January | February, _) | (March, I | II) => Ok(Winter),
+        (March, III) => boundary(Winter, Spring),
+        (June, III) => boundary(Spring, Summer),
+        (September, III) => boundary(Summer, Fall),
+        (December, III) => boundary(Fall, Winter),
+        (March, IV) | (April | May, _) | (June, I | II) => SeasonBasis::Agreed(Spring),
+        (June, IV) | (July | August, _) | (September, I | II) => SeasonBasis::Agreed(Summer),
+        (September, IV) | (October | November, _) | (December, I | II) => SeasonBasis::Agreed(Fall),
+        (December, IV) | (January | February, _) | (March, I | II) => SeasonBasis::Agreed(Winter),
     }
+}
+
+pub fn season(month: Month, week: Week) -> Result<Season, Error> {
+    season_basis(month, week, None).resolved()
 }
 
 /// §29.61, PDF p. 101. The pair has already been validated as sequential d6.
@@ -120,14 +171,14 @@ const LOCATIONS: [&[Section]; 6] = {
 };
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
-pub struct StageWeather {
-    season: Season,
+pub struct StageWeather<S = Season> {
+    season: S,
     weather: Weather,
     storm_sections: &'static [Section],
 }
 
-impl StageWeather {
-    pub fn season(self) -> Season {
+impl<S> StageWeather<S> {
+    pub fn season(self) -> S {
         self.season
     }
 
@@ -166,13 +217,50 @@ impl StageWeather {
 /// by appending one roll to the original pair.
 pub fn determine(month: Month, week: Week, dice: &[u8]) -> Result<StageWeather, Error> {
     let season = season(month, week)?;
+    let (pair, rest) = ordered_pair(dice)?;
+    locate(season, lookup(season, pair), rest)
+}
+
+/// With no host pin, accept only weather shared by both readings. Compare
+/// the pair before requesting a location, even if both results are storms.
+/// Retry an ambiguous result with the same pair and a named reading.
+pub fn determine_with_reading(
+    month: Month,
+    week: Week,
+    reading: Option<Reading>,
+    dice: &[u8],
+) -> Result<StageWeather<SeasonBasis>, Error> {
+    let basis = season_basis(month, week, reading);
+    let (pair, rest) = ordered_pair(dice)?;
+    let weather = match basis {
+        SeasonBasis::Boundary {
+            clarification,
+            correction,
+            reading: None,
+            ..
+        } => {
+            let common = lookup(clarification, pair);
+            if common != lookup(correction, pair) {
+                return Err(Error::AmbiguousSeason);
+            }
+            common
+        }
+        _ => lookup(basis.resolved()?, pair),
+    };
+    locate(basis, weather, rest)
+}
+
+fn ordered_pair(dice: &[u8]) -> Result<(u8, &[u8]), Error> {
     let &[first, second, ref rest @ ..] = dice else {
         return Err(Error::MissingWeatherDice);
     };
     if !(1..=6).contains(&first) || !(1..=6).contains(&second) {
         return Err(Error::InvalidWeatherDie);
     }
-    let weather = lookup(season, first * 10 + second);
+    Ok((first * 10 + second, rest))
+}
+
+fn locate<S>(season: S, weather: Weather, rest: &[u8]) -> Result<StageWeather<S>, Error> {
     let storm_sections = match (weather, rest) {
         (Weather::Normal | Weather::Hot, []) => &[][..],
         (Weather::Normal | Weather::Hot, _) => return Err(Error::UnexpectedDice),
@@ -226,6 +314,62 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn alternative_readings_and_provenance() {
+        for (month, correction, clarification, inferred, pair, old, new) in [
+            (March, Winter, Spring, false, [5, 3], Rainstorm, Hot),
+            (June, Spring, Summer, false, [2, 4], Normal, Hot),
+            (September, Summer, Fall, true, [5, 5], Hot, Sandstorm),
+            (December, Fall, Winter, true, [5, 3], Hot, Rainstorm),
+        ] {
+            let check = |reading, dice: &[u8]| determine_with_reading(month, III, reading, dice);
+            assert_eq!(check(None, &pair), Err(AmbiguousSeason));
+            for (pin, expected, result) in [
+                (Reading::Clarification063, clarification, new),
+                (Reading::Correction064, correction, old),
+            ] {
+                let rolls = [pair[0], pair[1], 1];
+                let n = if matches!(result, Sandstorm | Rainstorm) {
+                    3
+                } else {
+                    2
+                };
+                let stage = check(Some(pin), &rolls[..n]).unwrap();
+                assert_eq!(stage.rolled(), result);
+                assert_eq!(stage.season().resolved(), Ok(expected));
+                assert_eq!(
+                    stage.season(),
+                    SeasonBasis::Boundary {
+                        clarification,
+                        correction,
+                        correction_inferred: inferred,
+                        reading: Some(pin)
+                    }
+                );
+            }
+            let common = check(None, &[1, 1]).unwrap();
+            assert_eq!(common.rolled(), Normal);
+            assert_eq!(common.season().resolved(), Err(AmbiguousSeason));
+            assert_eq!(check(None, &[1, 1, 1]), Err(UnexpectedDice));
+        }
+    }
+
+    #[test]
+    fn compare_before_location() {
+        let roll = |dice: &[u8]| determine_with_reading(September, III, None, dice);
+        assert_eq!(roll(&[]), Err(MissingWeatherDice));
+        assert_eq!(roll(&[0, 1]), Err(InvalidWeatherDie));
+        assert_eq!(roll(&[6, 2]), Err(AmbiguousSeason)); // sand versus rain
+        assert_eq!(roll(&[5, 6]), Err(MissingLocationDie));
+        assert_eq!(roll(&[5, 6, 0]), Err(InvalidLocationDie));
+        assert_eq!(roll(&[5, 6, 3, 1]), Err(UnexpectedDice));
+        let common = roll(&[5, 6, 3]).unwrap();
+        assert_eq!(common.storm_sections(), &[D, E]);
+        assert_eq!(common.at(Ordinary(E)), Some(Sandstorm));
+        assert_eq!(common.at(NileDelta), Some(Normal));
+        assert_eq!(common.season(), season_basis(September, III, None));
     }
 
     #[test]
