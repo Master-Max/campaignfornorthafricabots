@@ -12,3 +12,7 @@ Six records (§8.9 and §§8.91–8.95, 16 clauses) passed. Four records coverin
 | 8.97 | Preserve “Operations State” and the missing verb. September item 025 allows trucks to accompany detached units but leaves the allocation limit open. Keep the complete-detachment ban at −5 or worse. Reconcile Organization Phase, Organization Segment (§8.18) and Reorganization Segment (§5.2) before fixing the window. |
 | 8.98 | The attached clause omits §8.18’s direct attachment to and membership in a combat unit or HQ for normal Movement Segments. Preserve the distinction between a phase and its segments. §5.2 H permits convoy movement, so the phase requirement should not compel movement. The capture condition, grouping tests, split example and §19.44 comparison agree. |
 | 8.99 | September item 026 calls most of the passage suggestion. It does not settle whether the unattached truck count limits markers for repaired vehicles or eligible replacements when no trucks are present. Preserve the Infantry Replacement transport exception, Tank-only exclusion and §3.62 secrecy. |
+
+## Returned for independent review · 2026-12-19
+
+Commit `ab035a8` preserves both rejected revisions and their digest-bound reviews. The revised §8.96 is **disputed** pending a ruling on control when attachment and assignment differ under at-press §3.1. The revised §8.98 is a **draft**. It separates phase timing from §8.18’s direct attachment and membership test for normal Movement Segments and makes convoy movement optional under §5.2 H. Both new reviews are null.

@@ -655,11 +655,11 @@
         "legal_choices": null,
         "costs": null,
         "effects": [
-          "Control follows the highest current parent."
+          "The printed rule gives control to the highest ranking Parent Formation by current attachment. The brigade example shows only one attachment chain."
         ],
         "visibility": null,
         "exceptions": null,
-        "confidence": "high"
+        "confidence": "medium"
       },
       {
         "id": "brigade",
@@ -706,6 +706,11 @@
     ],
     "cross_references": [
       {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "The p. 45 clarification distinguishes counters attached to a Parent Unit from counters assigned to a Parent Formation."
+      },
+      {
         "target": "addendum-3-62",
         "relation": "addendum",
         "reason": "At-press information limits cover trucks and what a patrol reveals about motorization."
@@ -717,19 +722,30 @@
       }
     ],
     "addenda": [
+      "addendum-3-1",
       "addendum-3-62"
     ],
     "discrepancies": [
       "The scan reads “A Truck Point ... become the property of that brigade.”"
     ],
-    "issues": [],
-    "review": {
-      "reviewer": "s09-motorized-independent-scan-reviewer",
-      "at": "2026-12-19T15:50:59-05:00",
-      "outcome": "changes_requested",
-      "notes": "The text and brigade example agree, including “become”. Add the at-press §3.1 distinction between attached counters (Parent Unit) and assigned counters (Parent Formation). The control clause combines “Parent Formation” with current attachment. Record how to identify the controller if assignment and attachment differ, or leave that question open. §3.62 supports secrecy.",
-      "digest": "971943f23de30dbf15d840bfaed2d098f372cac8fe5dfc200275b08726e71068"
-    }
+    "issues": [
+      {
+        "id": "control",
+        "reading": "body",
+        "description": "§8.96 names a Parent Formation but tests current attachment. At-press §3.1 distinguishes assignment to a Parent Formation from attachment to a Parent Unit. Which controls when the chains differ?",
+        "alternatives": [
+          "Follow current attachment to the highest ranking Parent Unit.",
+          "Follow assignment to the highest ranking Parent Formation."
+        ],
+        "proposed": null,
+        "impact": "The two chains may give control of the same Truck Points to different parents.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
   },
   "rule-8-97": {
     "author": "movement-8-9-first-reader",
@@ -921,14 +937,15 @@
           "body"
         ],
         "modality": "requirement",
-        "normalized": "Attached trucks move with their units.",
+        "normalized": "When attached trucks move in the Movement and Combat Phase, they move with their units. In normal Movement Segments, only trucks directly attached to and part of a combat unit or HQ may move (§8.18).",
         "scope": "Movement of attached trucks and convoys",
         "actor": [
           "Attached trucks"
         ],
         "timing": "Owning Player’s Player-Turn, Movement and Combat Phase",
         "preconditions": [
-          "Trucks are attached to units."
+          "Trucks are attached to units.",
+          "For movement in a normal Movement Segment only, the trucks are directly attached to and part of a combat unit or HQ."
         ],
         "legal_choices": null,
         "costs": null,
@@ -942,8 +959,8 @@
         "readings": [
           "body"
         ],
-        "modality": "requirement",
-        "normalized": "Move unattached trucks in the Truck Convoy Phase.",
+        "modality": "permission",
+        "normalized": "The owning player may move unattached trucks in the Truck Convoy Phase. They may not move voluntarily in normal Movement Segments (§8.18).",
         "scope": "Movement of attached trucks and convoys",
         "actor": [
           "Unattached trucks"
@@ -952,7 +969,9 @@
         "preconditions": [
           "Trucks are unattached."
         ],
-        "legal_choices": null,
+        "legal_choices": [
+          "Move in the Truck Convoy Phase or remain in place."
+        ],
         "costs": null,
         "effects": null,
         "visibility": null,
@@ -1129,18 +1148,17 @@
         "target": "rule-8-18",
         "relation": "context",
         "reason": "Describes movement of truck convoys and trucks directly attached to combat units or HQs."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "In the Land Game, G.1 excludes unattached trucks from the Movement Segment within the Movement and Combat Phase. H permits movement of unattached Second and Third Line Trucks in the Truck Convoy Movement Phase."
       }
     ],
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": {
-      "reviewer": "s09-motorized-independent-scan-reviewer",
-      "at": "2026-12-19T15:50:59-05:00",
-      "outcome": "changes_requested",
-      "notes": "The convoy CPA and capture conditions, conditional opposing turn, three grouping tests, 50/20/30 split and §19.44 comparison agree. Qualify attached movement against §8.18, which restricts normal Movement Segments to trucks directly attached to and part of a combat unit or HQ. Attachment alone is broader. Distinguish phase allocation from compulsory movement in convoy, since §5.2 H permits movement.",
-      "digest": "36577d085b316f650923208008d78b125b96aef08b711130bb02430246f4fc97"
-    }
+    "review": null
   },
   "rule-8-99": {
     "author": "movement-8-9-first-reader",
