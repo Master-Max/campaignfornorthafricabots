@@ -1,0 +1,3026 @@
+{
+  "rule-21-0": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          402,
+          608,
+          578,
+          747
+        ],
+        "verbatim": "[21.0] BREAKDOWN COMMENTARY: The great problem with the desert was not really the heat, which was bad enough. The major problem was the incredible wear and tear that vehicles incurred. The desert got into everything, and this deadly combination of heat, sand, and rocky ground wreaked havoc on all moving parts. Tanks used to going 1000 miles without an overhaul would collapse after one day’s hard travel. The rules for Breakdown and Repair attempt to simulate this facet of the Desert Campaign. Like many other rules in CNA, Breakdown requires working with a lot of numbers. The rule itself is",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          32,
+          37,
+          207,
+          64
+        ],
+        "verbatim": "simple; it is the record-keeping that will tax the imagination (and patience). Sheets for Breakdown and Repairs are provided.",
+        "confidence": "high"
+      },
+      {
+        "id": "general",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          32,
+          69,
+          207,
+          262
+        ],
+        "verbatim": "GENERAL RULE: Essentially, all vehicles, except motorcycles and those vehicles assigned (abstractly) to gun units (Artillery, Anti-Tank, AA/Flak, etc.) are subject to Breakdown. Whether a given unit will break down depends on the distance traveled and the type of terrain encountered in a given Operations Stage. Furthermore, certain types of vehicles break down faster than others, and this is taken into account. In general, each type of terrain has a Breakdown Factor, and for each hex entered during movement the moving vehicle accumulates Breakdown Points. When the unit ceases movement, the Player totals the Breakdown Points accumulated, consults the Breakdown Table, adjusts the Breakdown Point Column for vehicle type, and rolls two dice, adding them together. The result is the percentage of vehicles (of a given type) in that unit that have Broken down. Broken down vehicles may not move, defend or attack. They are represented by Broken down Unit Counters.",
+        "confidence": "high"
+      },
+      {
+        "id": "recovery",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          32,
+          262,
+          207,
+          330
+        ],
+        "verbatim": "Broken down units may be captured (by the Enemy) or retrieved (by the owning Player). Either way, Broken down vehicles may be Towed back to a Repair Facility for Maintenance, or they may be Repaired in the Field (see Section 22.0 for Repairs). CASES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "wear",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "commentary",
+        "normalized": "Desert wear motivates Breakdown and Repair. The 1000-mile overhaul interval and one hard day illustrate the problem. Record sheets are supplied.",
+        "scope": "Design commentary",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exposure",
+        "readings": [
+          "general"
+        ],
+        "modality": "definition",
+        "normalized": "Distance, terrain and vehicle type affect breakdown. Accumulate terrain points for each hex entered.",
+        "scope": "Vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During movement in an Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Motorcycles",
+          "Vehicles assigned abstractly to gun units, including Artillery, Anti-Tank and AA/Flak"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "check",
+        "readings": [
+          "general"
+        ],
+        "modality": "requirement",
+        "normalized": "Total points, consult the table, adjust the column for vehicle type and add the two dice as printed here.",
+        "scope": "Vehicles of a given type",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "On stopping",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Read the percentage broken down."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "disabled",
+        "readings": [
+          "general"
+        ],
+        "modality": "prohibition",
+        "normalized": "Broken down vehicles cannot move, defend or attack.",
+        "scope": "Broken down vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "While broken down",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Represent them with Broken down Unit Counters."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capture",
+        "readings": [
+          "recovery"
+        ],
+        "modality": "permission",
+        "normalized": "Enemy player may capture the broken down units.",
+        "scope": "Broken down units",
+        "actor": [
+          "Enemy player"
+        ],
+        "timing": "After breakdown",
+        "preconditions": null,
+        "legal_choices": [
+          "Capture"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retrieve",
+        "readings": [
+          "recovery"
+        ],
+        "modality": "permission",
+        "normalized": "Owning player may retrieve the broken down units.",
+        "scope": "Broken down units",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After breakdown",
+        "preconditions": null,
+        "legal_choices": [
+          "Retrieve"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "repair",
+        "readings": [
+          "recovery"
+        ],
+        "modality": "permission",
+        "normalized": "Either recovery route allows towing to a Repair Facility for Maintenance or field repair.",
+        "scope": "Recovered vehicles",
+        "actor": [
+          "Recovering player"
+        ],
+        "timing": "After capture or retrieval",
+        "preconditions": null,
+        "legal_choices": [
+          "Tow to a Repair Facility",
+          "Repair in the Field"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-0",
+        "relation": "explicit",
+        "reason": "Repairs."
+      },
+      {
+        "target": "rule-21-11",
+        "relation": "context",
+        "reason": "Enumerated eligible points."
+      },
+      {
+        "target": "rule-21-31",
+        "relation": "context",
+        "reason": "Sequential dice."
+      },
+      {
+        "target": "rule-21-34",
+        "relation": "context",
+        "reason": "Sequential examples."
+      },
+      {
+        "target": "addendum-21-11",
+        "relation": "addendum",
+        "reason": "At-press exemption for headquarters TOE Strength Points of any type."
+      }
+    ],
+    "addenda": [
+      "addendum-21-11"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "dice",
+        "reading": "general",
+        "description": "The overview adds the dice. §§21.31 and 21.34 and the table use sequential readings.",
+        "alternatives": [
+          "Sum the two faces as in §21.0.",
+          "Read the two faces in order as a two-digit table entry."
+        ],
+        "proposed": null,
+        "impact": "The sum cannot address most printed rows, including rolls 33 and 61.",
+        "addenda": [
+          "addendum-21-11"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-1": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          335,
+          207,
+          347
+        ],
+        "verbatim": "[21.1] WHICH UNITS BREAKDOWN",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces vehicle eligibility and adjustments.",
+        "scope": "§21.1 heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-11",
+        "relation": "context",
+        "reason": "First subordinate case."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan reads “WHICH UNITS BREAKDOWN”. The transcript heading reads “Which Units May Break Down”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-2": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          618,
+          207,
+          630
+        ],
+        "verbatim": "[21.2] WHEN BREAKDOWN OCCURS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces point accumulation and check timing.",
+        "scope": "§21.2 heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-21",
+        "relation": "context",
+        "reason": "First subordinate case."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-3": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          402,
+          198,
+          578,
+          217
+        ],
+        "verbatim": "[21.3] HOW BREAKDOWN IS DETERMINED",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the table procedure and allocation of breakdowns.",
+        "scope": "§21.3 heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-31",
+        "relation": "context",
+        "reason": "First subordinate case."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-11": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          349,
+          207,
+          396
+        ],
+        "verbatim": "[21.11] Only the following vehicles are subject to Breakdown: Truck Points, tank, armored reconnaissance/armored car and self-propelled gun TOE Strength Points whether they comprise part of a unit or are Replacement Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligible",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Only Truck Points and tank, armored reconnaissance/armored car and self-propelled gun TOE Strength Points are subject to breakdown.",
+        "scope": "Unit components and Replacement Points",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When identifying eligible vehicles",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The separate p. 45 addition excludes headquarters TOE Strength Points of every type."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-21-11",
+        "relation": "addendum",
+        "reason": "At-press exemption for headquarters TOE Strength Points of any type."
+      },
+      {
+        "target": "rule-21-0",
+        "relation": "context",
+        "reason": "General exclusions for motorcycles and abstract transport."
+      }
+    ],
+    "addenda": [
+      "addendum-21-11"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "addendum-21-11": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          405,
+          135,
+          581,
+          164
+        ],
+        "verbatim": "[21.11] (addition) TOE Strength Points comprising a headquarters unit are not subject to breakdown, regardless of type.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "headquarters",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exclude every TOE Strength Point comprising a headquarters unit irrespective of type.",
+        "scope": "At-press addition to §21.11",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When identifying eligible points",
+        "preconditions": [
+          "The point comprises a headquarters unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No breakdown for that point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-11",
+        "relation": "context",
+        "reason": "Eligibility list amended by this addition."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript inserts the editorial heading “Addendum” before the printed designation “(addition)”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-12": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          398,
+          207,
+          453
+        ],
+        "verbatim": "[21.12] Each specific type of TOE Strength Point has its own Breakdown Adjustment Rating (BAR). BAR’s are listed below and in the various Tank & Gun Characteristics Charts. For example, an Italian M 13/40 has a BAR of 2R while the Commonwealth Sherman has a BAR of zero.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rating",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Each specific TOE Strength Point type has a Breakdown Adjustment Rating (BAR). Consult the summary and the Tank & Gun Characteristics Charts.",
+        "scope": "TOE Strength Point types",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Before adjusting the column",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The original example assigns the Italian M 13/40 a two-column right shift.",
+        "scope": "Italian M 13/40",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At column adjustment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "2",
+            "unit": "column",
+            "per": "M 13/40 check in original text"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sherman",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The Commonwealth Sherman has zero BAR.",
+        "scope": "Commonwealth Sherman",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At column adjustment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "0",
+            "unit": "column",
+            "per": "Sherman check"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-14",
+        "relation": "context",
+        "reason": "Summary below the example."
+      },
+      {
+        "target": "rule-21-26",
+        "relation": "context",
+        "reason": "M/13 example uses +1."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print (spi-sep1979-scan, sep1979-052, p. 2 col. 1, box_pt [23,192,197,219]) reads “[21.12] (correction) In the next to last line note that Italian M 13/40’s have a BAR of 1R, as listed on the charts.” The italic numeral appears to be 1. The later retyping has “IR”. These are separate from the supplied p. 33 text and the p. 45 at-press addition."
+    ],
+    "issues": [
+      {
+        "id": "m13-rating",
+        "reading": "body",
+        "description": "§21.12 prints 2R for the Italian M 13/40. §21.26 uses +1 for M/13’s and the September correction appears to read 1R.",
+        "alternatives": [
+          "Shift two columns right under the original example.",
+          "Shift one column right under the September correction and repeat-check example."
+        ],
+        "proposed": null,
+        "impact": "The adjusted column and breakdown percentage may differ.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-13": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          455,
+          207,
+          482
+        ],
+        "verbatim": "[21.13] The Breakdown Adjustment Rating is used to adjust the Breakdown Points column to the left or right when rolling to determine Breakdown.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "direction",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply BAR by shifting the Breakdown Points column left or right.",
+        "scope": "Vehicle type",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When determining breakdown",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Change the lookup column without changing accumulated points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-33",
+        "relation": "context",
+        "reason": "Column limits and point distinction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-14": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          485,
+          207,
+          583
+        ],
+        "verbatim": "[21.14] Breakdown Adjustment Summary Type of Point Breakdown Adjustment Rating All Trucks 2 Left All Armored Car ArmRecce 1 Left SP Guns 1 Left, 2 Right* Tanks 1 Left, 2 Right* *Listed individually on the appropriate Tank & Gun Characteristics Chart.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "truck",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Shift 2 columns left.",
+        "scope": "All Trucks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When applying BAR",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "-2",
+            "unit": "column",
+            "per": "All Trucks check"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Shift 1 column left.",
+        "scope": "All Armored Car / ArmRecce",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When applying BAR",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "-1",
+            "unit": "column",
+            "per": "All Armored Car / ArmRecce check"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sp",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The summary prints “1 Left, 2 Right*”. Look up the individual rating on the appropriate Tank & Gun Characteristics Chart.",
+        "scope": "SP Guns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When selecting BAR",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the entry for the particular model."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The summary prints “1 Left, 2 Right*”. Look up the individual rating on the appropriate Tank & Gun Characteristics Chart.",
+        "scope": "Tanks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When selecting BAR",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the entry for the particular model."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-12",
+        "relation": "context",
+        "reason": "Model examples include a zero rating."
+      },
+      {
+        "target": "rule-21-36",
+        "relation": "context",
+        "reason": "German tanks are described as zero BAR."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript adds separators to the table. ArmRecce is on a continuation line under All Armored Car. September scan p. 1 col. 2, [219,226,397,284], §4.47 adds “Note: The BAR for all standard-type units is given in Case 21.14 in the rulesbook.”"
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-15": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          585,
+          207,
+          613
+        ],
+        "verbatim": "[21.15] Vehicles are never required to check for Breakdown when moving to, from or amongst the Axis off-map Tripoli/Tunisia boxes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "off-map",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "No breakdown check is required for travel to, from or among the Axis off-map Tripoli/Tunisia boxes.",
+        "scope": "Vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During qualifying off-map movement",
+        "preconditions": [
+          "Travel involves the specified boxes."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Waive the check. Point accumulation is not addressed."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-21": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          631,
+          207,
+          731
+        ],
+        "verbatim": "[21.21] Each hex (or rather the terrain in the hex) possesses a Breakdown Point Value, which is listed on the Terrain Effects Chart (8.37). In addition, certain types of hexsides (e.g., Wadis) also have a Breakdown Point Value. The Breakdown Point Value is the number of Breakdown Points a motorized unit or vehicle accumulates when moving into that type of terrain/hex and/or through that type of hexside. Breakdown Point Values for given terrain types may be modified by Weather (see Section 29.0).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "entry",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Accumulate the listed terrain value for each entered hex and the applicable hexside value for each crossing, including Wadis.",
+        "scope": "Motorized units and vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "On hex entry or hexside crossing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Add applicable values to Breakdown Points."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Weather may modify terrain values."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart values."
+      },
+      {
+        "target": "rule-29-0",
+        "relation": "explicit",
+        "reason": "Weather."
+      },
+      {
+        "target": "rule-21-37",
+        "relation": "context",
+        "reason": "Weather adjustments."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-22": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 1,
+        "box_pt": [
+          31,
+          733,
+          207,
+          761
+        ],
+        "verbatim": "[21.22] Combat does not cause Breakdown, although any movement (Retreat, Reaction, etc.) does accumulate Breakdown Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "combat",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Combat itself causes no breakdown.",
+        "scope": "Combat",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Movement still accumulates Breakdown Points."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "movement",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Count movement including Retreat and Reaction.",
+        "scope": "Moving vehicles",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During Retreat, Reaction or other movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Accumulate Breakdown Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-23": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          216,
+          37,
+          392,
+          93
+        ],
+        "verbatim": "[21.23] As a vehicle or motorized unit (see Case 21.11) moves, it accumulates Breakdown Points. All of the vehicles/motorized units in a stack or Parent formation accumulate the Breakdown Points for given terrain. Example: (see bottom of this page)",
+        "confidence": "high"
+      },
+      {
+        "id": "diagram",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          215,
+          589,
+          579,
+          722
+        ],
+        "verbatim": "1 II LII(M)",
+        "confidence": "high"
+      },
+      {
+        "id": "caption",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          218,
+          725,
+          392,
+          761
+        ],
+        "verbatim": "In the above example, the Italian LII (M) Tank Battalion — containing, for example’s sake, all M/13’s — has accumulated 15 Breakdown Points for the illustrated movement: ½ Breakdown Point",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          403,
+          725,
+          578,
+          761
+        ],
+        "verbatim": "for each of the two Road hexes (it was using Road Movement), 8 for entering the Rough terrain hex, 2 for crossing the Ridge hexside and 4 for entering the Clear Terrain hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stack",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Each eligible vehicle or motorized unit accumulates the terrain points, including every member of a stack or Parent formation.",
+        "scope": "Vehicles and motorized units",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "As they move",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the terrain value to every moving member."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "route",
+        "readings": [
+          "body",
+          "diagram",
+          "caption",
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "The diagram shows the Italian LII (M) Tank Battalion and its dashed movement arrow. Assume all M/13’s. Two Road hexes using Road Movement, Rough entry, Ridge crossing and Clear entry yield 2 × 1/2 + 8 + 2 + 4 = 15.",
+        "scope": "Illustrated LII (M) movement",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During Road Movement and subsequent terrain crossings",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown",
+            "quantity": "1/2",
+            "unit": "point",
+            "per": "Road hex using Road Movement"
+          },
+          {
+            "resource": "Breakdown",
+            "quantity": "8",
+            "unit": "point",
+            "per": "Rough hex entered"
+          },
+          {
+            "resource": "Breakdown",
+            "quantity": "2",
+            "unit": "point",
+            "per": "Ridge hexside crossed"
+          },
+          {
+            "resource": "Breakdown",
+            "quantity": "4",
+            "unit": "point",
+            "per": "Clear hex entered"
+          }
+        ],
+        "effects": [
+          "Accumulate 15 Breakdown Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-11",
+        "relation": "explicit",
+        "reason": "Eligible vehicles."
+      },
+      {
+        "target": "rule-21-26",
+        "relation": "incoming",
+        "reason": "Continuation of LII example."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The bottom figure spans columns 2 and 3. The transcript flattens the counter and inserts a dash before the separate caption. The diagram also includes a tank symbol, directional arrows and terrain artwork."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-24": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          216,
+          99,
+          392,
+          154
+        ],
+        "verbatim": "[21.24] Whenever a vehicular or motorized unit ceases movement — whether it has finished its Movement for that Operations Stage or will be moving again under the Continual Movement Rule — the owning Player must check for possible Breakdown.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Check for possible breakdown each time movement ceases, including stops before further Continual Movement.",
+        "scope": "Vehicular or motorized unit",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At a stop, including the last move of an Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§21.27 requires more than three points.",
+          "§21.26 limits repeat checks.",
+          "§21.15 exempts specified off-map travel."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-15",
+        "relation": "context",
+        "reason": "Qualification of the stop rule."
+      },
+      {
+        "target": "rule-21-26",
+        "relation": "context",
+        "reason": "Qualification of the stop rule."
+      },
+      {
+        "target": "rule-21-27",
+        "relation": "context",
+        "reason": "Qualification of the stop rule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-25": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          216,
+          157,
+          392,
+          256
+        ],
+        "verbatim": "[21.25] All Breakdown Points garnered by a unit during a given Operations Stage are accumulated until the end of that Stage. Simply because a Player checks for Breakdown for a unit does not mean those Breakdown Points accumulated up to that point are discharged; they continue to accumulate up until the end of the Stage (see Case 21.26). In other words, Breakdown Points are cumulative within an Operations Stage — and they are cumulative and applicable during both Players’ portions of the Operations Stage.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stage",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Keep accumulating points across both players’ portions of the same Operations Stage.",
+        "scope": "Unit total",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Until the end of the Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "A check does not discharge points already earned."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-26",
+        "relation": "explicit",
+        "reason": "Repeat checks during the stage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-26": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          216,
+          259,
+          392,
+          502
+        ],
+        "verbatim": "[21.26] If a unit has had a Breakdown check during an Operations Stage (regardless of whether or not it actually suffered any Breakdown), it is required to check for Breakdown again only if it has accumulated enough Breakdown Points to carry over into the next highest Breakdown Point Column on the Breakdown Table (21.38). Example: The LII (M) Battalion (in Case 21.23) had accumulated 15 Breakdown Points the first time it moved. During the same Operations Stage it moves again, but it moves only one hex, accumulating 2 more Breakdown Points for a total of 17. As it is still in the same column (21-30; because M/13’s adjust +1 columns higher because of their Breakdown Adjustment Rating), it need not check for Breakdown when it stops. However, in the same Operations Stage, but in the opposing Player’s movement, the LII retreats, accumulating 10 more Breakdown Points, for a total of 27. As it is now in a new (higher) column, the unit must check again for Breakdown. A unit does not check for each column; it checks only when it stops, if it is in a higher column. Note: the Breakdown Rate is virtually geometrically progressive — the further you move the worse it gets. The Player is penalized for moving, stopping, moving, stopping, etc.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "repeat",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "After a check, check again only at a stop in a higher column. A prior check counts even if nothing broke down.",
+        "scope": "Previously checked unit",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Later stop in the same Operations Stage",
+        "preconditions": [
+          "The total has advanced to a higher column."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Check once at the stop, irrespective of how many columns were crossed."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "same",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "LII (M) starts with 15 and moves one more hex for 2. Both 15 and 17 are in 11–20 before the example’s +1 shift to 21–30.",
+        "scope": "M/13’s",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Second stop in the same stage",
+        "preconditions": [
+          "Already checked at 15."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown",
+            "quantity": "2",
+            "unit": "point",
+            "per": "additional hex in example"
+          },
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "M/13 check in example"
+          }
+        ],
+        "effects": [
+          "No further check at 17."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retreat",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The retreat raises the total from 17 to 27, moving the example into a higher column.",
+        "scope": "LII (M)",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During the opposing player’s movement in the same stage",
+        "preconditions": [
+          "Retreat earns 10 additional points."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown",
+            "quantity": "10",
+            "unit": "point",
+            "per": "illustrated retreat"
+          }
+        ],
+        "effects": [
+          "Check again when the retreat stops."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "progression",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The text describes the rate as virtually geometrically progressive and warns of repeated stops.",
+        "scope": "Movement planning",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During an Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-38",
+        "relation": "explicit",
+        "reason": "Breakdown Table."
+      },
+      {
+        "target": "rule-21-23",
+        "relation": "explicit",
+        "reason": "Initial 15 points."
+      },
+      {
+        "target": "rule-21-12",
+        "relation": "context",
+        "reason": "Original M 13/40 BAR."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print (spi-sep1979-scan, sep1979-052, p. 2 col. 1, box_pt [23,192,197,219]) reads “[21.12] (correction) In the next to last line note that Italian M 13/40’s have a BAR of 1R, as listed on the charts.” The italic numeral appears to be 1. The later retyping has “IR”. These are separate from the supplied p. 33 text and the p. 45 at-press addition."
+    ],
+    "issues": [
+      {
+        "id": "m13-rating",
+        "reading": "body",
+        "description": "§21.12 prints 2R for the Italian M 13/40. §21.26 uses +1 for M/13’s and the September correction appears to read 1R.",
+        "alternatives": [
+          "Shift two columns right under the original example.",
+          "Shift one column right under the September correction and repeat-check example."
+        ],
+        "proposed": null,
+        "impact": "The adjusted column and breakdown percentage may differ.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-27": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          216,
+          504,
+          392,
+          541
+        ],
+        "verbatim": "[21.27] A unit does not check for Breakdown until it has accumulated more than threee Breakdown Points, regardless of that unit’s Breakdown Adjustment Rating.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "minimum",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not check at or below three accumulated Breakdown Points, regardless of BAR.",
+        "scope": "Unit",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Before applying BAR",
+        "preconditions": [
+          "Accumulated total ≤ 3 Breakdown Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No check."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-31",
+        "relation": "context",
+        "reason": "Fractional totals round up."
+      },
+      {
+        "target": "rule-21-33",
+        "relation": "context",
+        "reason": "Lower adjusted column limit."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-28": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 2,
+        "box_pt": [
+          216,
+          543,
+          392,
+          580
+        ],
+        "verbatim": "[21.28] Breakdown is determined separately for each type of unit: Trucks, Tanks (including S.P. Guns), or Armored Recce and A/C vehicles. Furthermore, if there are tanks and/or Guns",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          403,
+          38,
+          578,
+          84
+        ],
+        "verbatim": "within a stack/Parent formation with differing Breakdown Adjustment Ratings the Player checks separately for each group of tanks andGuns with a different Rating. A different Breakdown diceroll is used for each separate type.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Make separate determinations with different rolls for Trucks, Tanks including S.P. Guns, and Armored Recce and A/C vehicles.",
+        "scope": "Vehicle categories",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At a breakdown check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use a different roll for each separate type."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ratings",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Further separate tanks and guns by BAR.",
+        "scope": "Tanks and guns in a stack or Parent formation",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When grouping points",
+        "preconditions": [
+          "Different ratings are present."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Check each rating group separately."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-29",
+        "relation": "context",
+        "reason": "Additional separation by accumulated column."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-29": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          402,
+          86,
+          578,
+          195
+        ],
+        "verbatim": "[21.29] Important: In addition to Case 21.28, Players must check separately for each type of unit in a stack that is in a different Breakdown Point column. Example: A Recce unit moves and accumulates 15 Breakdown Points, entering a hex with a second Recce unit (which has not moved), Recce #1 continues to move along with Recce #2, both units picking up 23 more Breakdown Points. Recce #1 has accumulated 38 Breakdown Points, Recce #2, 23. Recce #1 and Recce #2 determine their Breakdown separately, because they are using different Breakdown Point columns.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "columns",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Within a stack also separate each type by Breakdown Point column.",
+        "scope": "Units of a given type",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At a check",
+        "preconditions": [
+          "Members use different columns."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine breakdown separately."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Recce #1 earns 15 before joining stationary Recce #2. Both then earn 23. Totals are 38 and 23 respectively.",
+        "scope": "Two Recce units",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After joint movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown",
+            "quantity": "15",
+            "unit": "point",
+            "per": "first Recce unit before joining"
+          },
+          {
+            "resource": "Breakdown",
+            "quantity": "23",
+            "unit": "point",
+            "per": "each Recce unit during joint movement"
+          }
+        ],
+        "effects": [
+          "Check separately because their columns differ."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-28",
+        "relation": "explicit",
+        "reason": "Type and rating groups."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-31": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          402,
+          219,
+          578,
+          292
+        ],
+        "verbatim": "[21.31] To determine Breakdown, the Breakdown Table (21.38) is used. Each column on the Breakdown Table corresponds to a Range of Breakdown Points accumulated. Thus 31-40 means anywhere from 31 to 40 Breakdown Points accumulated at the time of Breakdown check (all fractions are rounded up: 20.5 = 21). The Breakdown Table uses two dice, read sequentially.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "range",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Round fractional accumulated points upward and locate the corresponding table range.",
+        "scope": "Breakdown Points",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At the check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bounds",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "31–40 includes both endpoints. A total of 20.5 becomes 21.",
+        "scope": "Column selection",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At the check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dice",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Read two dice sequentially.",
+        "scope": "Breakdown Table",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When rolling",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the ordered pair for lookup."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-38",
+        "relation": "explicit",
+        "reason": "Breakdown Table."
+      },
+      {
+        "target": "rule-21-0",
+        "relation": "context",
+        "reason": "Overview adds the dice."
+      },
+      {
+        "target": "rule-21-34",
+        "relation": "context",
+        "reason": "Sequential procedure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "dice",
+        "reading": "body",
+        "description": "The overview adds the dice. §§21.31 and 21.34 and the table use sequential readings.",
+        "alternatives": [
+          "Sum the two faces as in §21.0.",
+          "Read the two faces in order as a two-digit table entry."
+        ],
+        "proposed": null,
+        "impact": "The sum cannot address most printed rows, including rolls 33 and 61.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-32": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          402,
+          295,
+          578,
+          376
+        ],
+        "verbatim": "[21.32] After the Player checking for Breakdown notes the Breakdown Points accumulated for a given unit, he takes into effect any Breakdown Adjustment Rating (21.13) as well as any adjustments to Breakdown Rates because of Weather (see Case 21.37). These two are cumulative: a 2 column left Breakdown Adjustment Rating plus a one-column-higher shift for Weather makes for a final adjustment of one column lower.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "combine",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Combine vehicle BAR and applicable weather adjustments cumulatively.",
+        "scope": "Unit under check",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After noting accumulated points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the combined column shift."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "net",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Two columns left plus one higher for weather gives one column lower.",
+        "scope": "Example check",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Before rolling",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "-2",
+            "unit": "column",
+            "per": "BAR in example"
+          },
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "weather in example"
+          }
+        ],
+        "effects": [
+          "Net shift −1 column."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-13",
+        "relation": "explicit",
+        "reason": "BAR."
+      },
+      {
+        "target": "rule-21-37",
+        "relation": "explicit",
+        "reason": "Weather adjustments."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-33": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          402,
+          378,
+          578,
+          451
+        ],
+        "verbatim": "[21.33] Units accumulating more than 71 Breakdown Points use the 71+ column. You cannot adjust higher than that column, and that column is considered as one column for purposes of adjustment. Units that have their column adjusted lower than the 4-10 column do not suffer Breakdown. Remember the adjustments are in columns, not in points accumulated.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "upper",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 71+ for more than 71 points. Treat it as one column for adjustment and never shift higher.",
+        "scope": "Highest column",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When applying adjustments",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Cap the lookup at 71+."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "lower",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "An adjustment below 4–10 produces no breakdown.",
+        "scope": "Lowest adjusted column",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After adjustment",
+        "preconditions": [
+          "Adjusted column below 4–10."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No breakdown."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "basis",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Shift columns and preserve accumulated points.",
+        "scope": "BAR and weather",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At adjustment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-38",
+        "relation": "context",
+        "reason": "The table labels the final range 71+ including exactly 71."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The prose says “more than 71” whereas the table header reads “71+”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-34": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 33,
+        "column": 3,
+        "box_pt": [
+          402,
+          453,
+          578,
+          581
+        ],
+        "verbatim": "[21.34] Having determined the Breakdown Column, the Player throws two dice, reading sequentially, and cross-referencing that diceroll with the Breakdown Column. The result is the percentage of TOE Strength Points Broken down within the units for which the Player is rolling (remember Cases 21.28 and 21.29). Each Truck Point is equivalent to a TOE Strength Point for this purpose. (Remember that it is the TOE Strength Points that break down, not the units.) Example: A stack with 30 Truck Points and 20 TOE Strength Points of Crusader I’s accumulates 35 Breakdown Points and stops. The Player checks for Breakdown. The Trucks have a Breakdown Adjustment",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          34,
+          26,
+          210,
+          126
+        ],
+        "verbatim": "Rating of 2L, and the Weather is Hot, so the 31-40 column is adjusted one lower (−2 and +1 = −1). The Player rolls a 33, consults the 21-30 column and sees that 10% of his Truck Points (or 3 Truck Points) have Broken down. He then checks for his Crusaders: they have a Breakdown Adjustment Rating of 1R, plus 1 more for the Hot Weather, adjusting the 31-40 column up to the 51-60 column. The Player rolls a 61, and 33% (or 1/3) of his Crusader I’s — or 7 TOE Strength Points — have Broken down.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lookup",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll two dice sequentially and cross-reference the result against the determined column for each group.",
+        "scope": "Groups under §§21.28–21.29",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After column selection",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Obtain the percentage of TOE Strength Points broken down."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "points",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Breakdown affects points within the units. Count each Truck Point as one TOE Strength Point.",
+        "scope": "Truck and TOE Strength Points",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When applying the percentage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "TOE strength",
+            "quantity": "1",
+            "unit": "point",
+            "per": "Truck Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "trucks",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "31–40 shifts by −2 + 1 = −1 to 21–30. Roll 33 gives 10%.",
+        "scope": "30 Truck Points",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "On stopping",
+        "preconditions": [
+          "Stack has 35 Breakdown Points.",
+          "Weather is Hot."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "-2",
+            "unit": "column",
+            "per": "vehicle BAR in example"
+          },
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "Hot Weather check"
+          }
+        ],
+        "effects": [
+          "3 Truck Points break down."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "crusaders",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "31–40 shifts by +1 + 1 to 51–60. Roll 61 gives 33% (printed also as 1/3).",
+        "scope": "20 Crusader I TOE Strength Points",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "On stopping",
+        "preconditions": [
+          "Stack has 35 Breakdown Points.",
+          "Weather is Hot."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "vehicle BAR in example"
+          },
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "Hot Weather check"
+          }
+        ],
+        "effects": [
+          "7 TOE Strength Points break down."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-28",
+        "relation": "explicit",
+        "reason": "Types and ratings."
+      },
+      {
+        "target": "rule-21-29",
+        "relation": "explicit",
+        "reason": "Separate columns."
+      },
+      {
+        "target": "rule-21-35",
+        "relation": "context",
+        "reason": "Rounding example."
+      },
+      {
+        "target": "rule-21-0",
+        "relation": "context",
+        "reason": "Dice conflict."
+      },
+      {
+        "target": "rule-21-38",
+        "relation": "context",
+        "reason": "Printed percentage rows."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "dice",
+        "reading": "body",
+        "description": "The overview adds the dice. §§21.31 and 21.34 and the table use sequential readings.",
+        "alternatives": [
+          "Sum the two faces as in §21.0.",
+          "Read the two faces in order as a two-digit table entry."
+        ],
+        "proposed": null,
+        "impact": "The sum cannot address most printed rows, including rolls 33 and 61.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "third",
+        "reading": "continued",
+        "description": "The example equates 33% with 1/3. §21.35 gives 6.7 for 20 points.",
+        "alternatives": [
+          "Use the printed table percentage 33/100.",
+          "Use the example fraction 1/3."
+        ],
+        "proposed": null,
+        "impact": "Both round up to 7 here but can give different losses for larger groups.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-35": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          31,
+          128,
+          210,
+          174
+        ],
+        "verbatim": "[21.35] All Breakdown fractions are rounded up, (as the 6.7 Tank TOE Strength Points in Case 21.34 became 7). Exception: If the Player is checking for a unit that has only one TOE Strength Point, all percentage results of 10% are ignored.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "round",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Round fractional breakdown losses upward.",
+        "scope": "Calculated point losses",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After applying the percentage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Ignore 10% results for a unit with only one TOE Strength Point."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The printed 6.7 Tank TOE Strength Points become 7.",
+        "scope": "§21.34 Crusader loss",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At rounding",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "single",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Ignore a 10% result on a unit with only one TOE Strength Point.",
+        "scope": "Single-point unit",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At percentage resolution",
+        "preconditions": [
+          "Exactly one TOE Strength Point.",
+          "Result is 10%."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No loss for that result."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-34",
+        "relation": "explicit",
+        "reason": "Example treats 33% as one third."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The 6.7 illustration matches rounding one third of 20 to tenths. Exactly 33% of 20 is 6.6."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-36": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          31,
+          176,
+          210,
+          258
+        ],
+        "verbatim": "[21.36] All breakdowns must be distributed as evenly as possible amongst types of vehicles as well as different units. Thus, if two German Panzer battalions, each with different types of tanks (all German tanks have a Breakdown Adjustment Rating of zero) suffers 25% Breakdown, the Breakdown must be distributed proportionally as to all types of tanks and between the different Panzer battalions.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "allocate",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Distribute breakdowns as evenly as possible across both vehicle types and different units.",
+        "scope": "Points broken down",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When allocating losses",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "panzer",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Two German Panzer battalions with different tank types suffer 25% breakdown. The example states all German tanks have zero BAR.",
+        "scope": "Two Panzer battalions",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "After a 25% result",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "0",
+            "unit": "column",
+            "per": "German tank BAR in example"
+          }
+        ],
+        "effects": [
+          "Distribute proportionally across types and battalions."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-28",
+        "relation": "context",
+        "reason": "Types and rating groups."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-21-37": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          31,
+          263,
+          210,
+          388
+        ],
+        "verbatim": "[21.37] Weather affects the Breakdown Rates/Columns as follows (consult also Section 29.0): a. Normal Weather: No Effect. b. Hot Weather: For each Breakdown check, adjust one column higher (1R). c. Rainstorms: All Road Breakdown Point Values are treated as Track Breakdown Point Values. d. Sandstorms: If at least 50% of a unit’s Movement (calculated in Capability Points expended) in a particular Movement Phases, Retreat, Reaction, etc., is on a game-map with Sandstorms adjust the Breakdown column one higher (1R).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "normal",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Normal Weather has no effect.",
+        "scope": "Breakdown rates",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "During Normal Weather",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "hot",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Shift one column higher for every check.",
+        "scope": "Hot Weather",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At each check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "Hot Weather check"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rain",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use Track Breakdown Point Values for all Road values.",
+        "scope": "Rainstorms",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When accruing movement points",
+        "preconditions": [
+          "Movement uses Road values."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Substitute Track values."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sand",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Measure the share of movement on a game-map with Sandstorms by Capability Points expended.",
+        "scope": "Particular Movement Phase, Retreat, Reaction or similar movement",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At the weather adjustment",
+        "preconditions": [
+          "At least 50% of the movement by Capability Points is on such a map."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "qualifying sandstorm check"
+          }
+        ],
+        "effects": [
+          "Shift one column higher."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-29-0",
+        "relation": "explicit",
+        "reason": "Weather."
+      },
+      {
+        "target": "rule-21-38",
+        "relation": "context",
+        "reason": "The chart uses accumulated Breakdown Points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "sandstorm-basis",
+        "reading": "body",
+        "description": "The sandstorm measures in §21.37(d) and the p. 102 table note differ.",
+        "alternatives": [
+          "Count Capability Points expended in the particular movement, Retreat or Reaction.",
+          "Count accumulated Breakdown Points acquired in affected map sections."
+        ],
+        "proposed": null,
+        "impact": "Different terrain costs and earlier movement can change whether the 50% threshold triggers a right shift.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-21-38": {
+    "author": "s11-breakdown-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 1,
+        "box_pt": [
+          31,
+          390,
+          210,
+          409
+        ],
+        "verbatim": "[21.38] Breakdown Table (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "header",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          63,
+          37,
+          107,
+          428
+        ],
+        "verbatim": "[21.38] BREAKDOWN TABLE Accumulated Breakdown Points 0...3 4...10 11...20 21...30 31...40 41...50 51...60 61...70 71+ % Breakdown",
+        "confidence": "high"
+      },
+      {
+        "id": "rate-0",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          105,
+          39,
+          119,
+          427
+        ],
+        "verbatim": "11...66 11...42 11...32 11...26 11...23 11...16 11...14 – – 0",
+        "confidence": "high"
+      },
+      {
+        "id": "rate-10",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          118,
+          39,
+          132,
+          427
+        ],
+        "verbatim": "– 43...64 33...62 31...55 24...53 21...46 15...42 11...33 11...25 10",
+        "confidence": "high"
+      },
+      {
+        "id": "rate-25",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          131,
+          39,
+          145,
+          427
+        ],
+        "verbatim": "– 65 63...64 56...62 54...61 51...56 43...54 34...52 26...43 25",
+        "confidence": "high"
+      },
+      {
+        "id": "rate-33",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          144,
+          39,
+          158,
+          427
+        ],
+        "verbatim": "– 66 65 63...65 62...64 61...63 55...63 53...62 44...55 33",
+        "confidence": "high"
+      },
+      {
+        "id": "rate-50",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          157,
+          39,
+          171,
+          427
+        ],
+        "verbatim": "– – 66 66 65...66 64...65 64...65 63...64 56...63 50",
+        "confidence": "high"
+      },
+      {
+        "id": "rate-75",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          170,
+          39,
+          184,
+          427
+        ],
+        "verbatim": "– – – – – 66 66 65...66 64...66 75",
+        "confidence": "high"
+      },
+      {
+        "id": "notes",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          184,
+          34,
+          240,
+          428
+        ],
+        "verbatim": "% Breakdown = The percentage of that type of vehicle that breaks down. BAR (Breakdown Adjustment Rating) of a particular type of vehicle is found by indicating the number of columns shifted (right or left) before rolling to determine Breakdown. Hot Weather: shift one column to the right. Sandstorms: If at least 50% of the accumulated Breakdown Points were acquired in map sections containing Sandstorms, shift the Breakdown Points one column to the right. BAR for vehicles and Weather are cumulative. Note that certain vehicles (e.g., motorcycles, artillery with inherent transport) never Breakdown.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "readings": [
+          "body",
+          "header"
+        ],
+        "modality": "definition",
+        "normalized": "The Charts and Tables panel maps accumulated Breakdown Point columns and ordered dice to percentage results.",
+        "scope": "Breakdown Table",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When checking a group",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rate-0",
+        "readings": [
+          "header",
+          "rate-0"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the 0% row to the checked type.",
+        "scope": "Printed accumulated Breakdown Point columns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At table lookup",
+        "preconditions": [
+          "Ordered dice fall in the cell for the selected column. 0–3 = 11...66, 4–10 = 11...42, 11–20 = 11...32, 21–30 = 11...26, 31–40 = 11...23, 41–50 = 11...16, 51–60 = 11...14, 61–70 = –, 71+ = –."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "0% breakdown."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A dash has no listed roll for this row."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rate-10",
+        "readings": [
+          "header",
+          "rate-10"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the 10% row to the checked type.",
+        "scope": "Printed accumulated Breakdown Point columns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At table lookup",
+        "preconditions": [
+          "Ordered dice fall in the cell for the selected column. 0–3 = –, 4–10 = 43...64, 11–20 = 33...62, 21–30 = 31...55, 31–40 = 24...53, 41–50 = 21...46, 51–60 = 15...42, 61–70 = 11...33, 71+ = 11...25."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "10% breakdown."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A dash has no listed roll for this row."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rate-25",
+        "readings": [
+          "header",
+          "rate-25"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the 25% row to the checked type.",
+        "scope": "Printed accumulated Breakdown Point columns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At table lookup",
+        "preconditions": [
+          "Ordered dice fall in the cell for the selected column. 0–3 = –, 4–10 = 65, 11–20 = 63...64, 21–30 = 56...62, 31–40 = 54...61, 41–50 = 51...56, 51–60 = 43...54, 61–70 = 34...52, 71+ = 26...43."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "25% breakdown."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A dash has no listed roll for this row."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rate-33",
+        "readings": [
+          "header",
+          "rate-33"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the 33% row to the checked type.",
+        "scope": "Printed accumulated Breakdown Point columns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At table lookup",
+        "preconditions": [
+          "Ordered dice fall in the cell for the selected column. 0–3 = –, 4–10 = 66, 11–20 = 65, 21–30 = 63...65, 31–40 = 62...64, 41–50 = 61...63, 51–60 = 55...63, 61–70 = 53...62, 71+ = 44...55."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "33% breakdown."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A dash has no listed roll for this row."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rate-50",
+        "readings": [
+          "header",
+          "rate-50"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the 50% row to the checked type.",
+        "scope": "Printed accumulated Breakdown Point columns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At table lookup",
+        "preconditions": [
+          "Ordered dice fall in the cell for the selected column. 0–3 = –, 4–10 = –, 11–20 = 66, 21–30 = 66, 31–40 = 65...66, 41–50 = 64...65, 51–60 = 64...65, 61–70 = 63...64, 71+ = 56...63."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "50% breakdown."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A dash has no listed roll for this row."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rate-75",
+        "readings": [
+          "header",
+          "rate-75"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the 75% row to the checked type.",
+        "scope": "Printed accumulated Breakdown Point columns",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "At table lookup",
+        "preconditions": [
+          "Ordered dice fall in the cell for the selected column. 0–3 = –, 4–10 = –, 11–20 = –, 21–30 = –, 31–40 = –, 41–50 = 66, 51–60 = 66, 61–70 = 65...66, 71+ = 64...66."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "75% breakdown."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A dash has no listed roll for this row."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "adjust",
+        "readings": [
+          "notes"
+        ],
+        "modality": "requirement",
+        "normalized": "Combine the vehicle BAR and weather shifts before rolling.",
+        "scope": "Vehicle type",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Before rolling",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Motorcycles",
+          "Artillery with inherent transport"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "hot",
+        "readings": [
+          "notes"
+        ],
+        "modality": "requirement",
+        "normalized": "Shift one column right in Hot Weather.",
+        "scope": "Hot Weather",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Before rolling",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "Hot Weather check"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sand",
+        "readings": [
+          "notes"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the proportion of accumulated Breakdown Points acquired in map sections containing Sandstorms.",
+        "scope": "Sandstorms",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Before rolling",
+        "preconditions": [
+          "At least 50% of accumulated Breakdown Points were acquired in those sections."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Breakdown adjustment",
+            "quantity": "1",
+            "unit": "column",
+            "per": "qualifying sandstorm check"
+          }
+        ],
+        "effects": [
+          "Shift one column right."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-31",
+        "relation": "context",
+        "reason": "Sequential dice."
+      },
+      {
+        "target": "rule-21-34",
+        "relation": "context",
+        "reason": "Percentage application."
+      },
+      {
+        "target": "rule-21-35",
+        "relation": "context",
+        "reason": "Rounding and single-point exception."
+      },
+      {
+        "target": "rule-21-37",
+        "relation": "context",
+        "reason": "Different sandstorm measure."
+      },
+      {
+        "target": "rule-21-27",
+        "relation": "context",
+        "reason": "Minimum before checking."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 34 transcript is a pointer. The p. 102 table is read after 90° clockwise rotation, with boxes measured in the original PDF frame. The 33 row is printed as a percentage, while §21.34 also calls it 1/3."
+    ],
+    "issues": [
+      {
+        "id": "sandstorm-basis",
+        "reading": "notes",
+        "description": "The sandstorm measures in §21.37(d) and the p. 102 table note differ.",
+        "alternatives": [
+          "Count Capability Points expended in the particular movement, Retreat or Reaction.",
+          "Count accumulated Breakdown Points acquired in affected map sections."
+        ],
+        "proposed": null,
+        "impact": "Different terrain costs and earlier movement can change whether the 50% threshold triggers a right shift.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
