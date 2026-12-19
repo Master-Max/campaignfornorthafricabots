@@ -1,0 +1,181 @@
+"""Exercise dependency changes without touching review history or requiring a PDF."""
+
+import contextlib
+import io
+import json
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from campaign import evidence
+from campaign import review_impact as impact
+
+
+class ReviewImpactTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        files = [impact.INDEX, impact.PILOT, impact.CHART, impact.REGISTRY, impact.SEPTEMBER]
+        for pattern in ("data/rules/*.txt", "data/evidence/annotations/*.json"):
+            files.extend(p.relative_to(impact.ROOT) for p in impact.ROOT.glob(pattern))
+        for path in files:
+            (self.root / path).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(impact.ROOT / path, self.root / path)
+        self.tree = impact.Snapshot(self.root)
+        self.base = impact.load(self.tree)
+
+    def write(self, path, value):
+        (self.root / path).write_text(json.dumps(value), encoding="utf-8")
+
+    def report(self):
+        return impact.compare(self.base, impact.load(self.tree))
+
+    def test_chart_note_changes_without_intrinsic_change(self):
+        chart = self.tree.read(impact.CHART)
+        note = chart["notes"]["8"]
+        original = self.tree.read(impact.INDEX)
+        for field in ("text", "attached_to"):
+            with self.subTest(field=field):
+                note[field] += "!" if field == "text" else ["r01.label"]
+                self.write(impact.CHART, chart)
+                report = self.report()
+                self.assertEqual(report["inputs"][impact.CHART]["changed"], ["note.8"])
+                self.assertIn("rule-8-35", report["requires_scrutiny"])
+                self.assertNotIn("rule-2-3", report["requires_scrutiny"])
+                self.assertNotIn("rule-8-31", report["requires_scrutiny"])
+                decision = report["affected_annotations"]["rule-8-35"]
+                self.assertEqual(decision["current"], "reviewed")
+                self.assertEqual(decision["paths"][impact.CHART][:2],
+                                 [impact.CHART, "chart-8-37"])
+                # Rewriting every inventory row cannot renew a dependent review.
+                self.write(impact.INDEX, original)
+                self.assertEqual(report, self.report())
+                note[field] = note[field][:-1]
+        self.write(impact.CHART, chart)
+        self.assertEqual(self.report()["requires_scrutiny"], [])
+
+    def test_missing_chart_and_reverse_cycles(self):
+        (self.root / impact.CHART).unlink()
+        result = self.report()
+        self.assertEqual(result["inputs"][impact.CHART]["input"], "deleted")
+        self.assertIn("current_unresolved", result["inputs"][impact.CHART])
+        self.assertIn("rule-8-35", result["requires_scrutiny"])
+        graph = impact.load(self.tree)
+        self.assertIn("rule-8-35", impact.compare(graph, graph)["requires_scrutiny"])
+        reverse = impact.dependents(graph, "rule-7-12")
+        self.assertIn("rule-5-1", reverse["direct"])
+        self.assertNotIn("rule-7-12", reverse["paths"])
+        for path in reverse["paths"].values():
+            self.assertEqual(len(path), len(set(path)))
+        with self.assertRaises(ValueError):
+            impact.dependents(graph, "rule-unknown")
+
+    def test_deleted_target_and_missing_note(self):
+        index = self.tree.read(impact.INDEX)
+        index["records"] = [r for r in index["records"] if r["id"] != "addendum-3-6"]
+        self.write(impact.INDEX, index)
+        chart = self.tree.read(impact.CHART)
+        del chart["notes"]["11"]
+        self.write(impact.CHART, chart)
+        result = self.report()
+        self.assertEqual(result["inputs"]["addendum-3-6"]["input"], "deleted")
+        self.assertIn("rule-2-3", result["requires_scrutiny"])
+        self.assertIn("incomplete note.11", result["inputs"][impact.CHART]["current_unresolved"])
+
+    def test_new_and_removed_refs_and_stale_annotation(self):
+        notes = self.tree.read(impact.PILOT)
+        refs = notes["rule-2-3"]["cross_references"]
+        refs.append({"target": "rule-missing", "relation": "context", "reason": "fixture"})
+        self.write(impact.PILOT, notes)
+        report = self.report()
+        self.assertEqual(report["requires_scrutiny"], ["rule-2-3"])
+        self.assertEqual(report["inputs"]["rule-2-3"]["added"], ["rule-missing"])
+        self.assertIn("current_unresolved", report["inputs"]["rule-missing"])
+        old = impact.load(self.tree)
+        self.assertEqual(impact.compare(old, self.base)["inputs"]["rule-2-3"]["removed"],
+                         ["rule-missing"])
+
+    def test_indexed_addendum_body_and_issue_only_reference(self):
+        path = "data/rules/land.txt"
+        text = self.tree.text(path)
+        self.assertIn("CNA relies heavily", text)
+        (self.root / path).write_text(text.replace("CNA relies heavily", "CNA relies"),
+                                      encoding="utf-8")
+        result = self.report()
+        self.assertEqual(result["requires_scrutiny"], ["rule-2-3"])
+        self.assertEqual(result["inputs"]["addendum-3-6"]["changed"], ["transcript"])
+        notes = self.tree.read(impact.PILOT)
+        notes["rule-52-6"]["issues"][0]["addenda"] = ["addendum-3-6"]
+        self.write(impact.PILOT, notes)
+        query = impact.dependents(impact.load(self.tree), "addendum-3-6")
+        self.assertIn("rule-52-6", query["direct"])
+        self.assertIn("unchecked addenda", result["inputs"]["rule-52-6"]["current_unresolved"])
+
+    def test_changed_interpretation_even_after_digest_replacement(self):
+        index = self.tree.read(impact.INDEX)
+        row = next(r for r in index["records"] if r["id"] == "rule-7-12")
+        note = row["annotation"]
+        note["clauses"][0]["normalized"] += " (changed)"
+        self.write(impact.INDEX, index)
+        self.assertIn("stale intrinsic digest", self.report()["inputs"][row["id"]]["current_unresolved"])
+        note["review"]["digest"] = evidence.review_digest(row)
+        path = f"{impact.BATCHES}/movement-foundations.json"
+        notes = self.tree.read(path)
+        notes[row["id"]] = note
+        self.write(path, notes)
+        self.write(impact.INDEX, index)
+        report = self.report()
+        self.assertNotIn("current_unresolved", report["inputs"][row["id"]])
+        self.assertIn("rule-5-1", report["requires_scrutiny"])
+        self.assertIn(row["id"], report["requires_scrutiny"])
+
+    def test_separate_later_sources_and_newly_linked_correction(self):
+        chart = self.tree.read(impact.CHART)
+        chart["later_lead"]["scan"]["proposals"][0]["description"] += "?"
+        self.write(impact.CHART, chart)
+        self.assertIn("rule-8-35", self.report()["requires_scrutiny"])
+        shutil.copyfile(impact.ROOT / impact.CHART, self.root / impact.CHART)
+        later = self.tree.read(impact.SEPTEMBER)
+        entry = next(e for e in later["entries"] if e["id"] == "sep1979-021")
+        entry["description"] += "?"
+        self.write(impact.SEPTEMBER, later)
+        self.assertIn("rule-8-35", self.report()["requires_scrutiny"])
+        entry["description"] = entry["description"][:-1]
+        other = next(e for e in later["entries"] if not e["local_anchors"])
+        other["description"] += "?"
+        self.write(impact.SEPTEMBER, later)
+        self.assertFalse(self.report()["requires_scrutiny"])
+        other["local_anchors"].append("rule-2-3")
+        self.write(impact.SEPTEMBER, later)
+        self.assertEqual(self.report()["requires_scrutiny"], ["rule-2-3"])
+        self.write(impact.CROSSWALK, {"print_source": {"id": "spi-sep1979-scan"}, "status": "pending",
+                    "entries": [{"id": e["id"]} for e in later["entries"]]})
+        self.base = impact.load(self.tree)
+        crosswalk = self.tree.read(impact.CROSSWALK)
+        matched = next(e for e in crosswalk["entries"] if e["id"] == entry["id"])
+        matched["print_summary"] = "changed"
+        self.write(impact.CROSSWALK, crosswalk)
+        self.assertIn("rule-8-35", self.report()["requires_scrutiny"])
+
+    def test_explicit_git_base_without_project_history(self):
+        def git(*args):
+            subprocess.run(["git", *args], cwd=self.root, check=True, capture_output=True)
+
+        git("init", "-q")
+        git("add", "data")
+        git("-c", "user.name=Fixture", "-c", "user.email=test@example.org",
+            "commit", "-qm", "public fixture")
+        frozen = impact.Snapshot(self.root, "HEAD")
+        self.assertEqual(impact.load(frozen), self.base)
+        (self.root / impact.CHART).unlink()
+        with patch.object(impact, "Snapshot", side_effect=[self.tree, frozen]):
+            with contextlib.redirect_stdout(io.StringIO()) as stdout:
+                self.assertEqual(impact.main(["--base", "HEAD", "--json"]), 1)
+            self.assertEqual(json.loads(stdout.getvalue())["base"], frozen.commit)
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as exc:
+            impact.main([])
+        self.assertEqual(exc.exception.code, 2)
