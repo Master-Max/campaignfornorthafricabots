@@ -1,0 +1,132 @@
+{
+  "packet": "p03",
+  "reader": "west",
+  "notes": "Both target cells are clear; the track lies outside their sides.",
+  "vocabulary": {
+    "fill": [
+      "clear",
+      "salt_marsh",
+      "desert",
+      "rock_gravel",
+      "rough",
+      "mountain",
+      "heavy_vegetation",
+      "delta",
+      "swamp",
+      "sea",
+      "coast"
+    ],
+    "point": [
+      "port",
+      "village_bir",
+      "oasis",
+      "major_city",
+      "airfield",
+      "flying_boat_basin",
+      "flying_boat_alighting_area",
+      "training_area"
+    ],
+    "route": [
+      "road",
+      "unfinished_road",
+      "track",
+      "railroad",
+      "unfinished_railroad"
+    ],
+    "water": [
+      "wadi",
+      "major_river",
+      "minor_river"
+    ],
+    "relief": [
+      "slope",
+      "ridge",
+      "escarpment"
+    ],
+    "border": [
+      "border"
+    ]
+  },
+  "cells": {
+    "C2715": {
+      "fill": [
+        "clear"
+      ],
+      "point": "absent"
+    },
+    "C2716": {
+      "fill": [
+        "clear"
+      ],
+      "point": "absent"
+    }
+  },
+  "sides": {
+    "C2614/C2715": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2615/C2715": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2615/C2716": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2616/C2716": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2714/C2715": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2715/C2716": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2715/C2814": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2715/C2815": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2716/C2717": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2716/C2815": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C2716/C2816": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "packet": "p01",
+  "reader": "west",
+  "notes": "The village dot lies just inside A1816 near its lower vertex. Coast is the representative fill in both target cells.",
+  "vocabulary": {
+    "fill": [
+      "clear",
+      "salt_marsh",
+      "desert",
+      "rock_gravel",
+      "rough",
+      "mountain",
+      "heavy_vegetation",
+      "delta",
+      "swamp",
+      "sea",
+      "coast"
+    ],
+    "point": [
+      "port",
+      "village_bir",
+      "oasis",
+      "major_city",
+      "airfield",
+      "flying_boat_basin",
+      "flying_boat_alighting_area",
+      "training_area"
+    ],
+    "route": [
+      "road",
+      "unfinished_road",
+      "track",
+      "railroad",
+      "unfinished_railroad"
+    ],
+    "water": [
+      "wadi",
+      "major_river",
+      "minor_river"
+    ],
+    "relief": [
+      "slope",
+      "ridge",
+      "escarpment"
+    ],
+    "border": [
+      "border"
+    ]
+  },
+  "cells": {
+    "A1815": {
+      "fill": [
+        "coast"
+      ],
+      "point": "absent"
+    },
+    "A1816": {
+      "fill": [
+        "coast"
+      ],
+      "point": [
+        "village_bir"
+      ]
+    }
+  },
+  "sides": {
+    "A1715/A1815": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1716/A1815": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1716/A1816": {
+      "route": [
+        "road"
+      ],
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1717/A1816": {
+      "route": [
+        "road"
+      ],
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1814/A1815": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1815/A1816": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1815/A1915": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1815/A1916": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1816/A1817": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1816/A1916": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "A1816/A1917": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    }
+  }
+}

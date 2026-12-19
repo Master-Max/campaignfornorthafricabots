@@ -1,0 +1,144 @@
+{
+  "packet": "p06",
+  "reader": "west",
+  "notes": "Both target cells have rough representative fill. The track at the northern three-cell vertex is difficult to attribute to a specific side. Golden and black relief symbols meet near the southern vertex.",
+  "vocabulary": {
+    "fill": [
+      "clear",
+      "salt_marsh",
+      "desert",
+      "rock_gravel",
+      "rough",
+      "mountain",
+      "heavy_vegetation",
+      "delta",
+      "swamp",
+      "sea",
+      "coast"
+    ],
+    "point": [
+      "port",
+      "village_bir",
+      "oasis",
+      "major_city",
+      "airfield",
+      "flying_boat_basin",
+      "flying_boat_alighting_area",
+      "training_area"
+    ],
+    "route": [
+      "road",
+      "unfinished_road",
+      "track",
+      "railroad",
+      "unfinished_railroad"
+    ],
+    "water": [
+      "wadi",
+      "major_river",
+      "minor_river"
+    ],
+    "relief": [
+      "slope",
+      "ridge",
+      "escarpment"
+    ],
+    "border": [
+      "border"
+    ]
+  },
+  "cells": {
+    "C3527": {
+      "fill": [
+        "rough"
+      ],
+      "point": "absent"
+    },
+    "C3528": {
+      "fill": [
+        "rough"
+      ],
+      "point": "absent"
+    }
+  },
+  "sides": {
+    "C3426/C3527": {
+      "route": "absent",
+      "water": "absent",
+      "relief": [
+        "escarpment"
+      ],
+      "border": "absent"
+    },
+    "C3427/C3527": {
+      "route": [
+        "track"
+      ],
+      "water": "absent",
+      "relief": [
+        "slope"
+      ],
+      "border": "absent"
+    },
+    "C3427/C3528": {
+      "route": "absent",
+      "water": "absent",
+      "relief": [
+        "escarpment"
+      ],
+      "border": "absent"
+    },
+    "C3428/C3528": {
+      "route": "absent",
+      "water": "absent",
+      "relief": [
+        "escarpment"
+      ],
+      "border": "absent"
+    },
+    "C3526/C3527": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C3527/C3528": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C3527/C3626": {
+      "route": "unknown",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C3527/C3627": {
+      "route": "unknown",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C3528/C3529": {
+      "route": "absent",
+      "water": "absent",
+      "relief": [
+        "escarpment"
+      ],
+      "border": "absent"
+    },
+    "C3528/C3627": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    },
+    "C3528/C3628": {
+      "route": "absent",
+      "water": "absent",
+      "relief": "absent",
+      "border": "absent"
+    }
+  }
+}
