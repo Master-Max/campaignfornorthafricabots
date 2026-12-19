@@ -1,0 +1,391 @@
+{
+  "reader": "a",
+  "page": 173,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "fc5a6a84270fd2b38cd7508d2982cab25dd8c9ef8f01d86970b858abdb494dda",
+  "charts": {
+    "4.49": {
+      "title": "GERMAN TANK AND GUN CHARACTERISTICS CHART",
+      "groups": [
+        {
+          "label": "Tank Weapon Systems",
+          "first_row": 1,
+          "last_row": 20
+        },
+        {
+          "label": "Anti-Tank (Gun) Weapon Systems",
+          "first_row": 21,
+          "last_row": 26
+        },
+        {
+          "label": "Anti-Air (Gun) Weapon Systems",
+          "first_row": 27,
+          "last_row": 28
+        }
+      ],
+      "columns": [
+        "Type",
+        "CPA",
+        "AA",
+        "Barrage",
+        "Anti-Armor",
+        "Vul",
+        "Armor Prtctn",
+        "Close Assault Off/Def",
+        "Fuel Rate",
+        "BAR*"
+      ],
+      "rows": [
+        [
+          "PZ I",
+          "24",
+          "1",
+          "–",
+          "0",
+          "–",
+          "1",
+          "2/2",
+          "2",
+          "0"
+        ],
+        [
+          "Pz II",
+          "35",
+          "0",
+          "–",
+          "1",
+          "–",
+          "2",
+          "2/3",
+          "2",
+          "0"
+        ],
+        [
+          "Pz III E",
+          "25",
+          "1",
+          "–",
+          "4",
+          "3",
+          "4/4",
+          "3",
+          "4/4",
+          "3"
+        ],
+        [
+          "Pz III H",
+          "25",
+          "1",
+          "–",
+          "4",
+          "–",
+          "4",
+          "4/4",
+          "3",
+          "0"
+        ],
+        [
+          "Pz III J(Special)",
+          "26",
+          "1",
+          "–",
+          "6",
+          "–",
+          "4",
+          "7/5",
+          "3",
+          "0"
+        ],
+        [
+          "Pz IV D",
+          "25",
+          "1",
+          "–",
+          "6",
+          "–",
+          "3",
+          "5/4",
+          "4",
+          "0"
+        ],
+        [
+          "Pz IV E",
+          "25",
+          "1",
+          "–",
+          "6",
+          "–",
+          "3",
+          "5/5",
+          "4",
+          "0"
+        ],
+        [
+          "Pz IV F₂ (Special)",
+          "25",
+          "1",
+          "–",
+          "8",
+          "–",
+          "4",
+          "6/5",
+          "4",
+          "0"
+        ],
+        [
+          "7.5 cm(IG18) Light Infantry Gun",
+          "15",
+          "–",
+          "6",
+          "3**",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "10.5cm(K18) Medium Gun",
+          "15",
+          "–",
+          "9",
+          "1",
+          "9",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "10.5cm(leFH18) Light Field Howitzer",
+          "15",
+          "–",
+          "9",
+          "2",
+          "5",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "10.5cm SP K18 Gun",
+          "15",
+          "–",
+          "9",
+          "2",
+          "4",
+          "2",
+          "2/2",
+          "2",
+          "0"
+        ],
+        [
+          "149mm Vichy French",
+          "15",
+          "–",
+          "10",
+          "1",
+          "5",
+          "–",
+          "0/1",
+          "1",
+          "–"
+        ],
+        [
+          "15cm (sIG33) Medium Infantry Gun",
+          "15",
+          "–",
+          "14",
+          "1",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "15cm(sFH18) Medium Field Howitzer",
+          "15",
+          "–",
+          "15",
+          "1",
+          "7",
+          "–",
+          "0/1",
+          "1",
+          "–"
+        ],
+        [
+          "15cm(K18) Gun",
+          "15",
+          "–",
+          "15",
+          "1",
+          "11",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "15cm SP Gun",
+          "25",
+          "–",
+          "14",
+          "1",
+          "2",
+          "2",
+          "2/2",
+          "2",
+          "0"
+        ],
+        [
+          "155mm (french 1915short)",
+          "15",
+          "–",
+          "13",
+          "0",
+          "5",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "17cm (K18) Gun",
+          "15",
+          "–",
+          "15",
+          "0",
+          "13",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "21cm (mrs18) Howitzer",
+          "15",
+          "–",
+          "18",
+          "0",
+          "8",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "2.8cm s.Pz.B.41 or 28/20 Pak",
+          "15",
+          "–",
+          "–",
+          "4",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "3.7cm Pak 35/36",
+          "15",
+          "–",
+          "–",
+          "2",
+          "1",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "5cm Pak 38",
+          "15",
+          "–",
+          "–",
+          "5",
+          "2",
+          "–",
+          "1½1",
+          "1",
+          "–"
+        ],
+        [
+          "7.62cm Pak(R)***",
+          "–",
+          "–",
+          "9",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–",
+          ""
+        ],
+        [
+          "Pzjg 1 (SP)****",
+          "30",
+          "–",
+          "–",
+          "4",
+          "2",
+          "1",
+          "2/2",
+          "1",
+          "0"
+        ],
+        [
+          "Marder III (SP)",
+          "–",
+          "–",
+          "9",
+          "2",
+          "2",
+          "3/2",
+          "2",
+          "0",
+          ""
+        ],
+        [
+          "Light (20mm & 37mm Flak)",
+          "15",
+          "1",
+          "–",
+          "(1)",
+          "(1)",
+          "–",
+          "(1)/(1)",
+          "1",
+          "–"
+        ],
+        [
+          "Heavy (88mm Flak)",
+          "15",
+          "3",
+          "–",
+          "13",
+          "2",
+          "–",
+          "2/1",
+          "1",
+          "–"
+        ]
+      ],
+      "notes": [
+        "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Anti-armor = Anti-armor Rating, in points. Vul = Vulnerability Rating, in points. Armor Prtctn = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings, in points. Fuel Rate = In points. BAR = Breakdown Adjustment Rating in number of column shifts to the Right (R) or none (0) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit from using this rating.",
+        "* All German tanks possess a BAR of 1R until the beginning of the 1/31 Game-Turn.",
+        "** The 7.5cm guns have an anti-armor rating of zero until the first Operations Stage in Jan of 1942 (Game-Turn 63).",
+        "*** These are captured Russian anti-tank guns.",
+        "**** The Pzjg is the German PzI tank chassis with the Czech 47mm gun mounting.",
+        "1) The German 7.5cm Light Infantry Gun and 2.8cm Anti-tank gun are air transportable and airdropable."
+      ],
+      "uncertainties": [
+        "Pz III E values appear misaligned in the printed chart; preserved by printed column position.",
+        "7.62cm Pak(R) and Marder III rows have only eight visible values, shifted left relative to headings; empty final cell records the missing position.",
+        "5cm Pak 38 close assault entry appears as 1½1; mark between digits unclear."
+      ]
+    }
+  }
+}
