@@ -34,6 +34,32 @@ class ReviewImpactTests(unittest.TestCase):
     def report(self):
         return impact.compare(self.base, impact.load(self.tree))
 
+    def isolate_rule_2_3_reviews(self):
+        # Keep real citations and transcript anchors while bounding the set of
+        # annotations so new review batches cannot expand the expected closure.
+        keep = {"rule-2-3", "rule-1-0", "rule-2-2", "rule-8-35", "rule-52-6"}
+        index = self.tree.read(impact.INDEX)
+        for row in index["records"]:
+            if row["id"] not in keep:
+                row["annotation"] = None
+                row["status"] = "indexed"
+        self.write(impact.INDEX, index)
+        for path in [self.root / impact.PILOT, *(self.root / impact.BATCHES).glob("*.json")]:
+            notes = self.tree.read(path)
+            self.write(path, {key: notes[key] for key in keep if key in notes})
+        self.base = impact.load(self.tree)
+        self.assertEqual(impact.dependents(self.base, "rule-2-3")["direct"], ["rule-1-0"])
+        self.assertEqual(self.base.decisions["rule-8-35"], "reviewed")
+
+    def assert_rule_2_3_impact(self, report, cause):
+        self.assertEqual(report["requires_scrutiny"], ["rule-1-0", "rule-2-2", "rule-2-3"])
+        affected = report["affected_annotations"]
+        self.assertNotIn("rule-8-35", affected)
+        path = [] if cause == "rule-2-3" else [cause]
+        for key in ("rule-2-3", "rule-1-0", "rule-2-2"):
+            path.append(key)
+            self.assertEqual(affected[key]["paths"][cause], path)
+
     def test_chart_note_changes_without_intrinsic_change(self):
         chart = self.tree.read(impact.CHART)
         note = chart["notes"]["8"]
@@ -87,26 +113,29 @@ class ReviewImpactTests(unittest.TestCase):
         self.assertIn("incomplete note.11", result["inputs"][impact.CHART]["current_unresolved"])
 
     def test_new_and_removed_refs_and_stale_annotation(self):
+        self.isolate_rule_2_3_reviews()
         notes = self.tree.read(impact.PILOT)
         refs = notes["rule-2-3"]["cross_references"]
         refs.append({"target": "rule-missing", "relation": "context", "reason": "fixture"})
         self.write(impact.PILOT, notes)
         report = self.report()
-        self.assertEqual(report["requires_scrutiny"], ["rule-2-3"])
+        self.assert_rule_2_3_impact(report, "rule-2-3")
         self.assertEqual(report["inputs"]["rule-2-3"]["added"], ["rule-missing"])
         self.assertIn("current_unresolved", report["inputs"]["rule-missing"])
         old = impact.load(self.tree)
-        self.assertEqual(impact.compare(old, self.base)["inputs"]["rule-2-3"]["removed"],
-                         ["rule-missing"])
+        removed = impact.compare(old, self.base)
+        self.assert_rule_2_3_impact(removed, "rule-2-3")
+        self.assertEqual(removed["inputs"]["rule-2-3"]["removed"], ["rule-missing"])
 
     def test_indexed_addendum_body_and_issue_only_reference(self):
+        self.isolate_rule_2_3_reviews()
         path = "data/rules/land.txt"
         text = self.tree.text(path)
         self.assertIn("CNA relies heavily", text)
         (self.root / path).write_text(text.replace("CNA relies heavily", "CNA relies"),
                                       encoding="utf-8")
         result = self.report()
-        self.assertEqual(result["requires_scrutiny"], ["rule-2-3"])
+        self.assert_rule_2_3_impact(result, "addendum-3-6")
         self.assertEqual(result["inputs"]["addendum-3-6"]["changed"], ["transcript"])
         notes = self.tree.read(impact.PILOT)
         notes["rule-52-6"]["issues"][0]["addenda"] = ["addendum-3-6"]
@@ -134,6 +163,7 @@ class ReviewImpactTests(unittest.TestCase):
         self.assertIn(row["id"], report["requires_scrutiny"])
 
     def test_separate_later_sources_and_newly_linked_correction(self):
+        self.isolate_rule_2_3_reviews()
         chart = self.tree.read(impact.CHART)
         chart["later_lead"]["scan"]["proposals"][0]["description"] += "?"
         self.write(impact.CHART, chart)
@@ -151,7 +181,7 @@ class ReviewImpactTests(unittest.TestCase):
         self.assertFalse(self.report()["requires_scrutiny"])
         other["local_anchors"].append("rule-2-3")
         self.write(impact.SEPTEMBER, later)
-        self.assertEqual(self.report()["requires_scrutiny"], ["rule-2-3"])
+        self.assert_rule_2_3_impact(self.report(), other["id"])
         self.write(impact.CROSSWALK, {"print_source": {"id": "spi-sep1979-scan"}, "status": "pending",
                     "entries": [{"id": e["id"]} for e in later["entries"]]})
         self.base = impact.load(self.tree)
