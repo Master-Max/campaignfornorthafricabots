@@ -53,6 +53,25 @@ def counters(doc):
         <figcaption><b>{label}</b> · {row['faction']}<br><small>{key} · p. {page}</small></figcaption></figure>'''
 
 
+def joins(doc):
+    index = json.loads(Path('data/map/stitch.json').read_text())
+    west = original(doc, 188)
+    for n, join in enumerate(index['joins']):
+        pair, preview = join['id'], join['preview']
+        east = original(doc, 189+n)
+        focus = preview['focus']
+        alias = next(key for key, value in index['aliases'].items() if value == focus)
+        with Image.open(f'assets/mosaic/{pair}.webp') as merged:
+            images = [west.crop(preview['west']), east.crop(preview['east']), merged]
+            labels = [f'{pair[0]} · p. {188+n}', f'{pair[1]} · p. {189+n}', f'{pair[0]} + {pair[1]} · joined']
+            parts = []
+            for art, label in zip(images, labels):
+                art = art.resize((round(art.width*.5), round(art.height*.5)), Image.Resampling.LANCZOS)
+                parts.append(f'<div><small>{label}</small>{image_tag(art, label)}</div>')
+            yield f'<figure><h3>{alias} / {focus}</h3><div class="join">{"".join(parts)}</div></figure>'
+        west = east
+
+
 STYLE = '''*{box-sizing:border-box}html,body{background:transparent;margin:0;padding:0}
 body{font:14px/1.45 var(--font-sans,system-ui,sans-serif);color:var(--foreground,#232521)}
 h2,h3,figure,p{margin:0}h2{font-size:16px;font-weight:630}h3{font-size:14px;font-weight:600;margin-bottom:6px}
@@ -66,7 +85,9 @@ img{display:block;width:100%;max-width:100%;border-radius:3px;outline:1px solid 
 .pieces img{aspect-ratio:1;object-fit:fill}
 figcaption{font-size:13px;margin-top:6px}b{color:var(--foreground,#232521);font-weight:600}
 small{font:11px ui-monospace,monospace}section{margin-top:22px;padding-top:14px;border-top:1px solid var(--border,#85857a38)}
-section figure{margin-top:14px}section .pair{gap:10px}section img{aspect-ratio:94/55}
+section figure{margin-top:14px}.join{display:grid;grid-template-columns:65fr 60fr 110fr;gap:8px}
+.join small{display:block;margin-bottom:5px}section h3{margin-bottom:3px}
+@media(max-width:450px){.join{gap:4px}.join small{font-size:10px}}
 @media(max-width:535px){.pieces{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.key{font-size:12px}figcaption{font-size:12px}small{font-size:10px}}
 @media(prefers-color-scheme:dark){body{color:var(--foreground,#eaeae8)}b{color:inherit}p,figcaption,small{color:var(--muted-foreground,#bcbeba)}}'''
 
@@ -74,6 +95,7 @@ section figure{margin-top:14px}section .pair{gap:10px}section img{aspect-ratio:9
 def build():
     with pymupdf.open('source/CampaignNorthAfrica.pdf') as doc:
         pieces = ''.join(counters(doc))
+        areas = ''.join(joins(doc))
 
     Path('review.html').write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Campaign for North Africa · Asset comparison</title>
@@ -81,7 +103,9 @@ def build():
 <header><h2>Counter faces</h2><div class="key"><span><strong>A</strong> PDF crop · left</span><span><strong>B</strong> Atlas export · right</span></div></header>
 <p>Each 192 × 192 export preserves the scanned type and symbols. Compare the fine strokes and edges after resampling.</p>
 <div class="pieces">{pieces}</div>
-</body></html>''', encoding='utf-8')
+<section><h2>Four map joins</h2>
+<p>The first two crops show the original sheet edges. The third aligns them at the shared hex, keeping one copy of its printed address. All three previews use the same scale.</p>
+{areas}</section></body></html>''', encoding='utf-8')
 
 
 if __name__ == '__main__':
