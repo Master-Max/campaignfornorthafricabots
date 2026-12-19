@@ -3,6 +3,20 @@
   "scope": "The Campaign for North Africa, SPI 1979. Discovery and comparison only. No source accepted.",
   "sources": [
     {
+      "id": "spi-sep1979-scan",
+      "role": "printed-addenda-scan",
+      "url": "https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf",
+      "provenance": "https://grognard.com/m-article-page-list.aspx?GameID=c045",
+      "version": "Addenda as of September 1979, Epson Scan 2 metadata dated 2021-06-25",
+      "sha256": "293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e",
+      "bytes": 2507875,
+      "pages": 4,
+      "access": "Retrieved and viewed all four pages. Each contains one 2550 by 3300 RGB JPEG at 300 dpi, with no text layer.",
+      "layers": ["rules", "map", "charts", "scenarios", "units", "organization and arrival"],
+      "limits": "Web Grognards credits Decision Games. Physical exemplar and print run unverified. Prose on pages 1, 2 and 4. Italian tables on pages 3 and 4. Pagination differs from spi-sep1979. No automatic adoption.",
+      "license": "No reuse grant established"
+    },
+    {
       "id": "spi-sep1979",
       "role": "publisher-errata-transcription",
       "url": "https://www.spigames.net/db_pages/ERR_CampaignforNorthAfrica.pdf",
@@ -97,9 +111,9 @@
         "crusader_allies": "https://docs.google.com/spreadsheets/d/1eJ1qO-AgJ4b3PvOgVxNA2v803Ou_j-Ex85w1YaGLEhY/edit?usp=sharing",
         "crusader_axis": "https://docs.google.com/spreadsheets/d/1MGQy_O_WikzOm1c7BSsgKQ2xq5Ue3Nm_NF8RgyTOrM4/edit?usp=sharing"
       },
-      "access": "Landing page and five sheet titles verified. Corrected PDF directory inaccessible during check.",
-      "layers": ["log forms", "scenario starts", "house rules"],
-      "limits": "Cells and formulas not validated. Harman also updated VASSAL 2.1.",
+      "access": "Landing page and five public XLSX exports retrieved. Inspected tab names, selected stored values and formula locations. Corrected PDF directory inaccessible during check.",
+      "layers": ["log forms", "scenario starts", "aircraft", "weapons", "unit characteristics", "house rules"],
+      "limits": "Live sheets differ despite matching tab version labels. Formulas not evaluated or validated. Harman also updated VASSAL 2.1.",
       "license": "Site states CC BY-SA 4.0 except where noted. External file rights unverified."
     }
   ]

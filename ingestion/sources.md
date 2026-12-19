@@ -24,17 +24,18 @@ Expected PDF SHA-256 is `836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b94
 
 ## Outside comparisons
 
-These seven families have different dependencies. Only the local September index and the pinned Living Rules map projection supply structured comparison records here. Keep both separate from the scan-derived game records.
+Keep the [September print scan and comparison leads](source-followup.md), the [retyping index](september-1979.md) and the pinned Living Rules map projection separate from the supplied scan and its records.
 
 | Registry ID | What was checked | How to use it |
 |---|---|---|
+| `spi-sep1979-scan` | [Four scanned pages](https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf) credited to Decision Games by Web Grognards. | [Find the printed columns](source-followup.md#locate-the-119-indexed-items) and the separate Italian organization tables on pp. 3–4. The scan does not identify the physical print run. |
 | `spi-sep1979` | Four-page September 1979 errata transcription, PDF metadata dated 2015. [119 indexed leads](september-1979.md), [checked against the retyping](../docs/september-review.md). | Use the later PDF's own page and column. Verify against original printed errata before adopting a change. Silence leaves conflicts open. |
 | `ia-cna` | Archive original matches local size and SHA-1. DjVu XML and searchable PDF share its images. | Alternate OCR, word coordinates and search. Check page scale and indexing. |
 | `spigames-v10` | Land and Air booklets matched pp. 1–47 and 48–95 in low-resolution grayscale renders. | Locate pages. This comparison does not prove byte identity. |
 | `tonicebrian` | AsciiDoc sections at `75a037f`, based on SPI Games PDFv2 OCR. | Compare subcase anchors. OCR errors can survive editing. |
 | `vassal-cna` | Version 2.1.0 archive inspected statically, including integrated July 2021 booklets. | Redraw and corrected edition. Preserve differences from original print. |
 | `cna-living-rules` | Archived project at `c876922`, drawing on Archive, AsciiDoc, September and VASSAL. | [Map comparison](../docs/living-map.md) uses a projection of six pinned JSON files. Tables, scenario data, rulings and variants remain leads. |
-| `friend-or-foe` | Master and four start sheets identified by title. Corrected directory inaccessible during the check. | Form and setup leads only. Formulas, cell values and equivalence to the bundled booklets remain unchecked. |
+| `friend-or-foe` | Master and four start sheets opened as XLSX. Corrected directory inaccessible during the check. | [Compare the reference tabs](source-followup.md#five-public-workbooks) and setup entries. Matching version labels hide differences. Formulas and equivalence to the bundled booklets remain unchecked. |
 
 The [map manifest](../data/comparison/living-map/manifest.json) pins all six inputs, provenance tags and the [facts file](../data/comparison/living-map/facts.jsonl) SHA-256. Run `.venv/bin/python -m campaign.living_map lookup D2228/D2328` offline. The later correction adds an escarpment but gives no higher side. The community dataset assigns one. Preserve that distinction. Only the optional [comparison rebuild](../docs/living-map.md#source-and-reproducibility) needs the upstream files. Convert zero-based external image indices to verified one-based PDF pages.
 
