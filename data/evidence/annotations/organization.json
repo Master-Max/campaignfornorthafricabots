@@ -1,0 +1,3155 @@
+{
+  "rule-19-0": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 28,
+        "column": 3,
+        "box_pt": [
+          406,
+          366,
+          582,
+          749
+        ],
+        "verbatim": "[19.0] ORGANIZATION AND REORGANIZATION COMMENTARY:\nAs has been discussed previously in a variety of sections, the Organization of the various units — i.e., which battalions are part of which Brigade, which Brigades and support units form which Division, etc. — is important to the play of the game, particularly as pertains to Stacking. The basic Organizational heirarchy is pyramidical: 2-3 battalions form a brigade, and 2-3 brigades form a Division. This Section discusses which units are Assigned to a Parent Unit and which units may be Attached, how to Attach and Detach units, and when and how units may be built up to maximum strength.\nImportant: Players should be aware that this Section is one that could cause considerable problems unless certain basic tenets are understood. First of all, this Section is an attempt to formulize Organizational Doctrine; the Players are being forced to mold and use their armies in much the same way as the commanders did 30 plus years ago. And if it frustrates the Player not to be able to do things that are clearly beneficial, imagine how it was to those actually fighting this campaign. Furthermore, these Organizational rules are not, and should not be, considered as strict, rigid proscriptions. Rather, Players will find them easier to use if they attempt to understand the principles underneath them, and then use the accompanying charts and tables as guides. The charts and tables reflect the maximum Attachments and Assignments; anything within those limits can certainly be accomplished. Most of all, this Section should be played with attention to the flavor and meaning of the campaign which is being fought.\nGENERAL RULE:\nEach unit represented by a counter in the game is",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          29,
+          211,
+          202
+        ],
+        "verbatim": "either independent or assigned and/or attached to a Parent Formation. Companies, battalions, and brigades may be assigned and/or attached; division HQ units are always independent. Divisions, brigades, and battalions may have subsidiary units attached or assigned to them (i.e., be Parent Formations). Historical assignments are listed on the Organization at Arrival Chart (O/A Chart, see Case 4.4); within limits, Players may alter these assignments. Players may more freely alter attachments. Limitations on such alterations are generally related to the capacity of the Parent Formation(s) to absorb subsidiary units. The historical TOE of battle (not the units themselves, but how many of each type there were) of every potential Parent Formation is listed on the Formation Organization Chart (19.3). Restrictions on additional attachments are listed for each Formation on the Maximum Unit Attachment Chart (19.5).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "doctrine",
+        "modality": "guidance",
+        "normalized": "Use historical organization and chart maxima as guides, especially for stacking. The illustrative hierarchy has 2–3 battalions per brigade and 2–3 brigades per division.",
+        "scope": "Commentary on doctrine and rebuilding",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "relationships",
+        "modality": "definition",
+        "normalized": "Counter units are independent or assigned and/or attached. Companies, battalions and brigades may be subsidiaries. Battalions, brigades and divisions may be parents.",
+        "scope": "Counter relationships",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Division HQ units are always independent."
+        ],
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "change",
+        "modality": "permission",
+        "normalized": "Start from historical O/A assignments. Assignment changes are limited and attachments more flexible. Parent capacity generally governs both.",
+        "scope": "Organization changes",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Alter assignment within limits.",
+          "Alter attachment subject to its own limits."
+        ],
+        "effects": [
+          "§19.3 gives type counts, not named units. §19.5 lists additional attachments."
+        ],
+        "exceptions": null,
+        "readings": [
+          "continuation"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-4-4",
+        "relation": "explicit",
+        "reason": "Organization at Arrival"
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "explicit",
+        "reason": "Additional attachment limits"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-1": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          215,
+          210,
+          244
+        ],
+        "verbatim": "[19.1] DIFFERENCE BETWEEN “ASSIGNED” AND “ATTACHED” UNITS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "modality": "definition",
+        "normalized": "The following cases distinguish assignment from attachment.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-11",
+        "relation": "context",
+        "reason": "Definition or combination of relationships."
+      },
+      {
+        "target": "rule-19-12",
+        "relation": "context",
+        "reason": "Definition or combination of relationships."
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "Definition or combination of relationships."
+      },
+      {
+        "target": "rule-19-14",
+        "relation": "context",
+        "reason": "Definition or combination of relationships."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "land.txt:2827 uses title case for the capitalized heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-11": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          247,
+          210,
+          301
+        ],
+        "verbatim": "[19.11] A unit is assigned to a specific Parent Formation if that unit is considered a part of that Parent Formations organization (e.g., the 8th Panzer Regiment — a Brigade equivalent, see Case 9.2 — begins the game assigned to the 15th Panzer Division).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "membership",
+        "modality": "definition",
+        "normalized": "Assignment means membership in a specific parent’s organization.",
+        "scope": "Assignment",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "panzer",
+        "modality": "example",
+        "normalized": "The brigade-equivalent 8th Panzer Regiment starts assigned to 15th Panzer Division.",
+        "scope": "Initial assignment",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Game start",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-9-2",
+        "relation": "explicit",
+        "reason": "Brigade equivalence"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-12": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          304,
+          210,
+          358
+        ],
+        "verbatim": "[19.12] A unit is attached to a specific Parent Formation if the counter representing the Parent Formation on the map represents the attached unit as well. (i.e., not only are both the attached unit and the Parent Formation in the same hex, but they are functionally combined into one unit).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "representation",
+        "modality": "definition",
+        "normalized": "The parent counter represents the attached unit as well. They share a hex and function as one unit.",
+        "scope": "Attachment",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Combined map representation."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": "The parent counter represents both units on the map.",
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-13": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          361,
+          210,
+          479
+        ],
+        "verbatim": "[19.13] It is possible for the same unit to have two different Parent Formtaions simultaneously, one to which it is assigned, and one to which it is attached. A unit may never be attached to more than one Parent Formation at once; nor may a unit ever be assigned to more than one Parent Formation at once. Note: A unit must be in the same hex as a Parent Formation to which it is attached (indeed, it is represented on the game-map by the Parent Formation’s counter); it need not be in the same hex as a Parent Formation to which it is assigned. Of course, a particular unit may be both assigned and attached to the same Parent Formation.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "parents",
+        "modality": "permission",
+        "normalized": "A unit may have the same parent for both relationships or two different parents simultaneously.",
+        "scope": "Concurrent relationships",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At any one time",
+        "preconditions": null,
+        "legal_choices": [
+          "Use one common parent.",
+          "Use separate assigned and attached parents."
+        ],
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "modality": "prohibition",
+        "normalized": "A unit cannot have more than one assignment or more than one attachment at once.",
+        "scope": "Parent counts",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Simultaneously",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "hex",
+        "modality": "requirement",
+        "normalized": "An attached unit must share its parent’s hex and is represented by its counter. Assignment alone requires no shared hex.",
+        "scope": "Location",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "While attached",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "The assigned parent may be elsewhere."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-8-96",
+        "relation": "context",
+        "reason": "Trucks pass to the highest (largest) ranking currently attached Parent Formation in the wording of §8.96."
+      },
+      {
+        "target": "rule-19-46",
+        "relation": "context",
+        "reason": "Indirect attachment to a larger parent."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "The scan prints “Formtaions”. September print pp. 3–4 gives examples of Libyan Tank Command membership with initial attachment to Marmarica or Cirene."
+    ],
+    "issues": [
+      {
+        "id": "truck-control",
+        "reading": "text",
+        "description": "Which parent controls attached trucks when §8.96 combines current attachment with the term Parent Formation? September §19.14 confirms split parentage without specifying priority.",
+        "alternatives": [
+          "Follow the highest current attachment, as in the battalion-to-brigade example.",
+          "Read Parent Formation in the at-press assignment sense when identifying the controlling hierarchy."
+        ],
+        "impact": "Control and allocation of Truck Points.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-14": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          481,
+          210,
+          606
+        ],
+        "verbatim": "[19.14] It is possible for the same unit to be a Parent Formation and to simultaneously be, in turn, assigned and/or attached to another (higher level) Parent Formation. Note that the units attached to a particular Parent Formation may affect whether or not it can be attached in turn to another unit. Example: If the 1st Kings Royal Rifle Corps was detached from the 7th Armored Division (its assigned Parent Formation) and sent to support the 2nd New Zealand Division; the 1st KRRC, when absorbed by the 2nd NZ would become attached to one units and assigned to another.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "hierarchy",
+        "modality": "permission",
+        "normalized": "A parent may itself be assigned and/or attached to a higher parent. Existing attachments can constrain the higher attachment.",
+        "scope": "Nested relationships",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Simultaneously",
+        "preconditions": null,
+        "legal_choices": [
+          "Assign, attach or combine both relationships at the higher level."
+        ],
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "krrc",
+        "modality": "example",
+        "normalized": "The 1st KRRC detaches from its assigned 7th Armored Division and is absorbed by 2nd New Zealand Division in support.",
+        "scope": "Split parentage",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On absorption",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Attachment changes while assignment persists."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-46",
+        "relation": "context",
+        "reason": "Higher attachment capacity."
+      },
+      {
+        "target": "rule-8-96",
+        "relation": "context",
+        "reason": "This example gives no truck-control priority."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "Original “attached to one units and assigned to another.” September print p. 1 right, §19.14 Example (sep1979-045), replaces the ending with “…attached to one unit (NZ) and assigned to another (7th Armrd).”"
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-2": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          612,
+          210,
+          756
+        ],
+        "verbatim": "[19.2] UNIT ASSIGNMENTS Each Parent Formation (or potential Parent Formation) has an inherent set of limitations on the number and/or type of subsidiary units which may be assigned to it. These limitations are listed on the Formation Organization Chart (19.3). Example: An Italian armor Brigade may have assigned to it three armored battalions. Units enter the game already assigned to a specific Parent Formation. Assignments are generally permanent, with excepetions for eliminated units for historical assignment shifts and assignment pattern shifts, and for British battalions, as detailed in the following Cases. Any new assignments or reassignments are accomplished during the Player’s",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          29,
+          397,
+          48
+        ],
+        "verbatim": "Reorganization Segment and recorded on the appropriate Parent Formation’s TOE Log Sheet.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capacity",
+        "modality": "definition",
+        "normalized": "Each potential parent has assignment limits by number and/or type under §19.3.",
+        "scope": "Assignment capacity",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "modality": "example",
+        "normalized": "An Italian armor brigade may have three armored battalions assigned.",
+        "scope": "Assignment example",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "modality": "definition",
+        "normalized": "Units enter assigned to a specific parent and generally retain that assignment.",
+        "scope": "Default assignment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "On entry and thereafter",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Eliminations.",
+          "Historical assignment and pattern shifts.",
+          "British battalions as detailed below."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "modality": "requirement",
+        "normalized": "Make new assignments and reassignments during Reorganization and record each on the appropriate parent’s TOE Log Sheet.",
+        "scope": "Assignment changes",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Update the parent TOE Log Sheet."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "rule-19-26",
+        "relation": "context",
+        "reason": "Scope of battalion shuffling."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "land.txt:2849 uses title case for the capitalized heading.",
+      "Print retains “excepetions” and “eliminated units for historical assignment shifts”. §19.26 uses Commonwealth where this introduction says British."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-21": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          51,
+          396,
+          141
+        ],
+        "verbatim": "[19.21] Any Parent Formation which has fewer units assigned to it than its maximum (see Case 19.3) may be assigned additional independent (non-assigned) units up to that limit (e.g., If only two armored battalions were attached to an Italian armor brigade, the Axis Player could, in his Reorganization Segment, assign any independent Italian armored battalion to that brigade). In order to be assigned to a Parent Formation, an independent unit must be currently attached to it.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "vacancy",
+        "modality": "permission",
+        "normalized": "Assign additional independent units only up to the parent’s assignment limit.",
+        "scope": "Filling assignments",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": [
+          "Below applicable maximum.",
+          "Candidate is unassigned and currently attached to this parent."
+        ],
+        "legal_choices": [
+          "Assign eligible units up to capacity."
+        ],
+        "effects": [
+          "Record assignment on parent TOE."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "modality": "example",
+        "normalized": "With two armored battalions attached, the Axis example allows assignment of an independent Italian armored battalion.",
+        "scope": "Italian armor brigade",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": [
+          "General vacancy and current attachment conditions apply."
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "rule-19-2",
+        "relation": "context",
+        "reason": "Timing and TOE entry."
+      },
+      {
+        "target": "rule-19-28",
+        "relation": "context",
+        "reason": "Detached assignments occupy space."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "Example counts battalions “attached” while the operative limit counts units assigned. §19.28 retains assigned space even when detached."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-22": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          146,
+          396,
+          191
+        ],
+        "verbatim": "[19.22] Should a unit’s assigned Parent Formation be eliminated, (see Case 19.11), if that — presumably detached — unit survives, it is considered independent and eligible for re-assignment in accordance with Case 19.21 and 19.3.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "survivor",
+        "modality": "consequence",
+        "normalized": "A surviving unit becomes independent when its assigned parent is eliminated. Detachment is presumed.",
+        "scope": "Surviving subsidiary",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "On elimination of assigned parent",
+        "preconditions": [
+          "Subsidiary survives."
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Eligible for reassignment under §§19.21 and 19.3."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-11",
+        "relation": "explicit",
+        "reason": "Assigned parent"
+      },
+      {
+        "target": "rule-19-21",
+        "relation": "explicit",
+        "reason": "Assignment eligibility"
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-23": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          194,
+          396,
+          249
+        ],
+        "verbatim": "[19.23] Should an assigned unit be eliminated, the assignment is considered terminated and another independent unit may be assigned to the Parent Formation in the eliminated unit’s place. (i.e., eliminated units do not count towards the limitations listed in Case 19.3).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "loss",
+        "modality": "consequence",
+        "normalized": "Elimination ends the unit’s assignment and removes it from the §19.3 count.",
+        "scope": "Assigned subsidiary",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "On elimination",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "The assignment slot opens."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "modality": "permission",
+        "normalized": "An independent unit may take the eliminated unit’s place.",
+        "scope": "Vacated assignment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": [
+          "Assigned unit eliminated."
+        ],
+        "legal_choices": [
+          "Assign an eligible independent replacement."
+        ],
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "addendum-19-62",
+        "relation": "addendum",
+        "reason": "At press p. 45, a recreated unit whose slot was taken is independent. The preceding fragment mentions maximum TOE one or two."
+      },
+      {
+        "target": "rule-19-21",
+        "relation": "context",
+        "reason": "Eligibility for filling vacancies."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1",
+      "addendum-19-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-24": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          251,
+          396,
+          438
+        ],
+        "verbatim": "[19.24] The OA Chart (Case 4.45) contains notes concerning historical shifts in assignment relationships for several units. Players are free to either institute or ignore such assignment shifts at their option, within the restrictions of Case 19.21 (see also Case 19.25). Such re-assignments must be accomplished sometime during the month listed on the OA Chart note, or not at all. Example: When the German 15th Panzer Division arrives it contains the 115th Panzergrenadier (motorized infantry) Regiment, albeit in a somewhat reduced state. At a later date, listed in the notes of the 15th Panzer and 5th/21st Panzer divisions, that the 115th Regiment, originally assigned to the 15th Panzer, becomes part of the 21st (nee’ 5th Light) Panzer Division, taking on some additional units to flesh out its structure. If the Player wishes to switch the 115th to the 21st Panzer Division, the 115th would then be assigned to the 21st Panzer as per this case.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "window",
+        "modality": "permission",
+        "normalized": "Players may institute or ignore a historical assignment shift in the OA notes, subject to §19.21.",
+        "scope": "Historical reassignment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment within the listed month only",
+        "preconditions": [
+          "OA note specifies the shift."
+        ],
+        "legal_choices": [
+          "Implement within the month.",
+          "Forgo the shift."
+        ],
+        "effects": [
+          "No later opportunity under this note."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "regiment",
+        "modality": "example",
+        "normalized": "The reduced 115th Panzergrenadier Regiment arrives with 15th Panzer. At the noted date it can transfer to 21st Panzer (formerly 5th Light), adding units to fill its structure.",
+        "scope": "German historical shift",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Month in the two divisions’ notes",
+        "preconditions": null,
+        "legal_choices": [
+          "Switch the regiment to 21st Panzer."
+        ],
+        "effects": [
+          "Assignment changes from 15th to 21st Panzer."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-4-45",
+        "relation": "explicit",
+        "reason": "OA historical notes"
+      },
+      {
+        "target": "rule-19-21",
+        "relation": "explicit",
+        "reason": "Assignment eligibility"
+      },
+      {
+        "target": "rule-19-25",
+        "relation": "explicit",
+        "reason": "Changing Commonwealth limits"
+      },
+      {
+        "target": "rule-19-28",
+        "relation": "context",
+        "reason": "Restriction on already assigned units."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "historical-transfer",
+        "reading": "text",
+        "description": "How does an already assigned historical transfer satisfy §§19.21 and 19.28?",
+        "alternatives": [
+          "The OA shift itself permits release and reassignment subject to capacity and attachment.",
+          "Require separate eligibility as an independent unit before reassignment."
+        ],
+        "impact": "Whether and when the 115th can transfer.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-25": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          443,
+          396,
+          533
+        ],
+        "verbatim": "[19.25] As indicated on the Formation Organization Chart (19.3), the historical assignment limitations on Commonwealth armored divisions and brigades changed three times. The Commonwealth Player may, at his option, assign available independent units to such Parent Formations when these changes allow additional units to be assigned. The Commonwealth Player must “unassign” excess units whenever new limitations require him to do so.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "increase",
+        "modality": "permission",
+        "normalized": "The text reports three historical changes to Commonwealth armored division and brigade limits. When capacity increases, available independent units may fill it.",
+        "scope": "Commonwealth armor",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": [
+          "New limits allow more assignments."
+        ],
+        "legal_choices": [
+          "Assign available independent units."
+        ],
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "decrease",
+        "modality": "requirement",
+        "normalized": "Unassign excess units whenever new limits require it.",
+        "scope": "Commonwealth armored divisions and brigades",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When lower limits require removal",
+        "preconditions": [
+          "Assignments exceed new limits."
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Reduce assigned complement to fit."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "rule-19-26",
+        "relation": "context",
+        "reason": "Voluntary battalion shuffling bars simple unassignment."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-26": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          536,
+          396,
+          734
+        ],
+        "verbatim": "[19.26] A special rule applies to Commonwealth Brigades (both Infantry and Armor). Throughout the war, the Commonwealth made it a practice to shuffle individual battalions from one “assignment” to another. This was especially prevalent in the Indian units, where battalions like the 2/5 Mahratta Light Infantry appears virtually everywhere. Therefore, the Commonwealth Player is permitted to pull assigned battalions from a Brigade and replace them with others from another Brigade (or from the unassigned group). Such battalions are then considered assigned to their new Brigade. Battalions may only be reassigned or shuffled; they may not simply be “unassigned” and made independent. Example: The 2nd Armored Brigade (1st Armored Division) may pull the 10th Royal Hussars and 9th Lancers out, send them to Alexandria for refitting (with, perhaps, new tanks, etc.) and replace them with the 4th and 7th Royal Tank Regiment. The latter two units are now assigned to the 2nd Armored Brigade.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "shuffle",
+        "modality": "permission",
+        "normalized": "Replace assigned battalions of Commonwealth infantry or armor brigades with others. The commentary cites frequent Indian transfers, including 2/5 Mahratta Light Infantry.",
+        "scope": "Commonwealth brigade shuffle",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Take replacements from another brigade.",
+          "Take replacements from the unassigned group."
+        ],
+        "effects": [
+          "Incoming battalions become assigned to their new brigade."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "independence",
+        "modality": "prohibition",
+        "normalized": "Do not simply unassign battalions and make them independent. They may only be reassigned or shuffled.",
+        "scope": "Battalions removed in a shuffle",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "refit",
+        "modality": "example",
+        "normalized": "2nd Armored Brigade of 1st Armored Division sends 10th Royal Hussars and 9th Lancers to Alexandria for refitting, possibly with new tanks.",
+        "scope": "Refit example",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "4th and 7th Royal Tank Regiment replace them and become assigned to 2nd Armored Brigade."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-25",
+        "relation": "context",
+        "reason": "Compulsory removal of excess assignments."
+      },
+      {
+        "target": "rule-19-2",
+        "relation": "context",
+        "reason": "Reassignment timing and record."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "refit-status",
+        "reading": "text",
+        "description": "Where do outgoing battalions remain assigned during refit?",
+        "alternatives": [
+          "They require another brigade assignment as part of the shuffle.",
+          "Their prior assignment persists pending another reassignment."
+        ],
+        "impact": "TOE occupancy during the example refit.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-27": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 2,
+        "box_pt": [
+          221,
+          737,
+          396,
+          756
+        ],
+        "verbatim": "[19.27] Some units (designated with an asterisk on their counters) are assigned to Parent Formations",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          29,
+          582,
+          57
+        ],
+        "verbatim": "that never made it to Africa. Except in accordance with Case 19.26, such units may not be reassigned.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "asterisk",
+        "modality": "prohibition",
+        "normalized": "Do not reassign asterisked units whose assigned parents never reached Africa.",
+        "scope": "Asterisked counters",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Reassignment under §19.26."
+        ],
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-26",
+        "relation": "explicit",
+        "reason": "Commonwealth shuffle"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-28": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          60,
+          582,
+          135
+        ],
+        "verbatim": "[19.28] Only independent units may be assigned to a Parent Formation. No unit assigned to one Parent Formation may be assigned to another, except as noted in Case 19.26. Remember: Assigned units take up “space” in a Parent Unit’s TOE, regadless of where they are. Even if not attached, an assigned unit occupies its allotted space in the Parent Unit’s TOE.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligible",
+        "modality": "requirement",
+        "normalized": "Only independent units can be assigned. An existing assignment bars a second assignment elsewhere.",
+        "scope": "Assignment eligibility",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "§19.26 allows brigade shuffling."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "space",
+        "modality": "consequence",
+        "normalized": "An assigned unit occupies its TOE place wherever located, even when detached.",
+        "scope": "Parent TOE capacity",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Throughout assignment",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Detachment does not free assignment capacity."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-26",
+        "relation": "explicit",
+        "reason": "Commonwealth shuffle"
+      },
+      {
+        "target": "rule-19-24",
+        "relation": "context",
+        "reason": "Historical shift eligibility remains open."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "Print reads “regadless” and calls the holder of assigned TOE space the Parent Unit despite at-press §3.1."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-3": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          146,
+          582,
+          258
+        ],
+        "verbatim": "[19.3] FORMATION ORGANIZATION CHART (see Charts and Tables) The Formation Organization Chart lists the assignment limitations of “normal” units of divisional and brigade level. The maximum number of assigned units of each type that make up the units normal organizational structure are listed. A number of units have singular organizational structures, as noted on the OA Chart; such units are limited by those strictures, and not by any listed on the Formation Organization Chart.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "normal",
+        "modality": "definition",
+        "normalized": "For normal divisions and brigades the Formation Organization Chart gives the maximum assigned complement by type.",
+        "scope": "Assignment limits",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Singular organizations follow their OA strictures instead."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-31",
+        "relation": "context",
+        "reason": "Allied assignment chart pointer."
+      },
+      {
+        "target": "rule-19-32",
+        "relation": "context",
+        "reason": "Italian assignment chart pointer."
+      },
+      {
+        "target": "rule-19-33",
+        "relation": "context",
+        "reason": "German assignment chart pointer."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "land.txt:2897 uses title case for the capitalized heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-31": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          261,
+          582,
+          279
+        ],
+        "verbatim": "[19.31] Allied Formation Organization Chart (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "modality": "definition",
+        "normalized": "Consult the Allied Formation Organization Chart in Charts and Tables.",
+        "scope": "Assignment chart pointer",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-3",
+        "relation": "context",
+        "reason": "Assignment maxima. See supplied PDF p. 135."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 29 pointer says Allied. The p. 135 chart heading says COMMONWEALTH FORMATION ORGANIZATION CHART."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-32": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          282,
+          582,
+          300
+        ],
+        "verbatim": "[19.32] Italian Formation Organization Chart (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "modality": "definition",
+        "normalized": "Consult the Italian Formation Organization Chart in Charts and Tables.",
+        "scope": "Assignment chart pointer",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-3",
+        "relation": "context",
+        "reason": "Assignment maxima. See supplied PDF p. 174."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-33": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          303,
+          582,
+          321
+        ],
+        "verbatim": "[19.33] German Formation Organization Chart (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "modality": "definition",
+        "normalized": "Consult the German Formation Organization Chart in Charts and Tables.",
+        "scope": "Assignment chart pointer",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-3",
+        "relation": "context",
+        "reason": "Assignment maxima. See supplied PDF p. 175."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-4": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          325,
+          582,
+          446
+        ],
+        "verbatim": "[19.4] RESTRICTIONS ON ATTACHMENT AND DETACHMENT Any units assigned to a particular Parent Formation may freely be attached to or detached from that Parent Formation. Most Parent Formations may have some number of additional non-assigned units of certain types, over and above their assignment limits, attached to them. These attachment limits are listed on the Maximum Attachments Chart (19.5). Non-assigned units may also be substituted for “missing” assigned units (Case 19.45).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "own",
+        "modality": "permission",
+        "normalized": "Assigned subsidiaries may attach to or detach from their own parent.",
+        "scope": "Assigned units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Attach.",
+          "Detach."
+        ],
+        "effects": null,
+        "exceptions": [
+          "Specific costs and conditions in §§19.41 and 19.43 qualify “freely”."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "extra",
+        "modality": "permission",
+        "normalized": "Most parents may attach certain non-assigned units beyond assignment limits within §19.5 or substitute for missing assignments under §19.45.",
+        "scope": "Non-assigned units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Use additional attachment capacity.",
+          "Substitute for a missing assigned unit."
+        ],
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "explicit",
+        "reason": "Additional attachment limits"
+      },
+      {
+        "target": "rule-19-45",
+        "relation": "explicit",
+        "reason": "Missing-unit substitution"
+      },
+      {
+        "target": "rule-19-41",
+        "relation": "context",
+        "reason": "Assigned attachment cost."
+      },
+      {
+        "target": "rule-19-43",
+        "relation": "context",
+        "reason": "Assigned detachment cost."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "land.txt:2913 uses title case for the capitalized heading.",
+      "September print p. 1 right, §19.5 (sep1979-046), confirms additional attachments above normal assignment levels and directs separate tracking on TOE Log Sheets."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-41": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          449,
+          582,
+          557
+        ],
+        "verbatim": "[19.41] A unit assigned but not attached to a Parent Formation may become attached to that Parent Formation at any time so long as both units are in the same hex, at a cost of one Capability Point each to both the subsidiary unit and the Parent Formation. The counter representing the attached unit is removed from the map. Note that moving such a unit into the hex with the Parent Formation (or vice versa) and immediately attaching it would have no effect upon the Stacking Point value of the Parent Formation (unless if it was a Shell; see Case 9.26).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attach",
+        "modality": "permission",
+        "normalized": "An assigned but unattached unit may attach to its parent for one Capability Point each.",
+        "scope": "Assigned attachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Any time",
+        "preconditions": [
+          "Assigned to this parent but not attached to it.",
+          "Both share a hex."
+        ],
+        "legal_choices": [
+          "Attach to the assigned parent."
+        ],
+        "effects": [
+          "Remove the subsidiary counter from the map."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "each of subsidiary and parent"
+          }
+        ],
+        "visibility": "Parent counter now represents the subsidiary.",
+        "confidence": "high"
+      },
+      {
+        "id": "stack",
+        "modality": "consequence",
+        "normalized": "Moving either unit into the other’s hex and attaching immediately leaves the parent’s Stacking Point value unchanged.",
+        "scope": "Immediate attachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Immediately after entry",
+        "preconditions": [
+          "Either moves into the shared hex and they attach immediately."
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Parent stacking value unchanged."
+        ],
+        "exceptions": [
+          "Shell under §9.26."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-9-26",
+        "relation": "explicit",
+        "reason": "Shell stacking"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-42": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          560,
+          582,
+          649
+        ],
+        "verbatim": "[19.42] A unit not assigned to a Parent Formation in the same hex may be attached to that Parent Formation subject to the restrictions of Cases 19.4 and 19.5 (if applicable) at a cost of two Capability Points for both units during the owning Player’s Reorganization Segment, only. Note that the unit would have to be moved into the hex containing the Parent Formation (or vice versa) during an earlier Movement Segment, subject to all stacking restrictions.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attach",
+        "modality": "permission",
+        "normalized": "Attach a unit not assigned to this parent only during Reorganization under §19.4 and §19.5 if applicable. The cost reads “two Capability Points for both units”.",
+        "scope": "Non-assigned attachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment only",
+        "preconditions": [
+          "Both share a hex.",
+          "Applicable attachment restrictions satisfied."
+        ],
+        "legal_choices": [
+          "Attach the subsidiary."
+        ],
+        "effects": [
+          "The parent represents the attached unit."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "both participating units, allocation unspecified"
+          }
+        ],
+        "visibility": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "entry",
+        "modality": "requirement",
+        "normalized": "Move either unit into the other’s hex during an earlier Movement Segment under all stacking restrictions.",
+        "scope": "Prior co-location",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Earlier Movement Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Move subsidiary to parent.",
+          "Move parent to subsidiary."
+        ],
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-4",
+        "relation": "explicit",
+        "reason": "Attachment restrictions"
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "explicit",
+        "reason": "Additional attachment limits"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "cost-basis",
+        "reading": "text",
+        "description": "Does “two Capability Points for both units” specify an individual or shared expenditure?",
+        "alternatives": [
+          "Each spends two, parallel to §19.41.",
+          "Two points cover the pair, with no split stated."
+        ],
+        "impact": "Remaining Capability Points for both units.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-43": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          652,
+          582,
+          689
+        ],
+        "verbatim": "[19.43] A unit assigned and attached to a particular Parent Formation may be detached from that Parent Formation at any time at a cost of one Capability Point to both units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "detach",
+        "modality": "permission",
+        "normalized": "A subsidiary both assigned and attached to the same parent may detach at a cost of one Capability Point to both units.",
+        "scope": "Assigned detachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Any time",
+        "preconditions": [
+          "Both relationships with this parent."
+        ],
+        "legal_choices": [
+          "Detach."
+        ],
+        "effects": [
+          "Attachment ends. Assignment remains."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "each of subsidiary and parent"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-28",
+        "relation": "context",
+        "reason": "Continuing assignment space."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-44": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 29,
+        "column": 3,
+        "box_pt": [
+          406,
+          692,
+          582,
+          756
+        ],
+        "verbatim": "[19.44] A unit attached but not assigned to a Parent Formation may be detached from that Parent Formation only during the owning Player’s Reorganization Segment or Movement Segment at a cost of one Capability Point each to both units. However, note that units are moved individually or as a stack, and once stopped, can be",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          35,
+          20,
+          211,
+          67
+        ],
+        "verbatim": "moved no further. Thus, if a unit is detached from a Parent Formation during a Movement Segment, movement of either the detached unit or Parent Formation must cease (unless they are moved on as a stack).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "detach",
+        "modality": "permission",
+        "normalized": "Detach a unit attached but not assigned to this parent for one Capability Point each.",
+        "scope": "Non-assigned detachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment or Movement Segment only",
+        "preconditions": [
+          "Attached but not assigned to this parent."
+        ],
+        "legal_choices": [
+          "Detach."
+        ],
+        "effects": [
+          "End attachment."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "each of subsidiary and parent"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stop",
+        "modality": "requirement",
+        "normalized": "Units move individually or as a stack and cannot resume once stopped. On detachment movement of either the subsidiary or parent must cease.",
+        "scope": "Movement after detachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Movement Segment",
+        "preconditions": [
+          "Detachment during movement."
+        ],
+        "legal_choices": [
+          "Stop movement of either unit.",
+          "Continue together as a stack."
+        ],
+        "effects": null,
+        "exceptions": [
+          "They may move on as a stack."
+        ],
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-43",
+        "relation": "context",
+        "reason": "Any-time detachment."
+      },
+      {
+        "target": "rule-8-97",
+        "relation": "context",
+        "reason": "Truck detachment has its own timing. September print p. 1 middle §8.97 allows trucks to accompany detached units."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "stop-scope",
+        "reading": "continuation",
+        "description": "Does the concluding reference to “a unit” also cover §19.43?",
+        "alternatives": [
+          "Apply the stopping rule to all movement detachments.",
+          "Apply only to non-assigned detachments in this case."
+        ],
+        "impact": "Movement available after assigned detachment.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-45": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          35,
+          72,
+          210,
+          234
+        ],
+        "verbatim": "[19.45] A unit(s) may be attached to a Parent Formation that has fewer units assigned to it than the maximum restrictions listed on the Formation Organization Chart (19.3) as a substitute for the “missing” (that is, not in the games, or reassigned as per Case 19.66) unit(s). Such a unit must not exceed, in its own organizational structure, the maximum limits that would apply to the missing assigned unit it is being substituted for. Example: If one infantry brigade assigned to a Commonwealth infantry division were eliminated, the Commonwealth Player could attach an independent infantry brigade to that division as a substitute. He could not, however, attach an infantry brigade to which more than three infantry battalions were assigned as a substitute, since that unit would exceed the applicable Formation Organization limits.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "substitute",
+        "modality": "permission",
+        "normalized": "Attach substitutes for missing assigned units when assignments fall below §19.3 limits. Missing includes the printed “not in the games” or reassigned under §19.66.",
+        "scope": "Vacant assigned positions",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Owning Player’s Reorganization Segment",
+        "preconditions": [
+          "Below assignment maximum.",
+          "Substitute’s own structure stays within limits applicable to the missing unit."
+        ],
+        "legal_choices": [
+          "Attach a qualifying substitute."
+        ],
+        "effects": [
+          "Substitution is an attachment."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "modality": "example",
+        "normalized": "After elimination of an assigned Commonwealth infantry brigade, the division may attach an independent infantry brigade as substitute.",
+        "scope": "Commonwealth infantry division",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": [
+          "The substitute has no more than three assigned infantry battalions."
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "A brigade with more than three cannot substitute."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "rule-19-66",
+        "relation": "explicit",
+        "reason": "Vacated battalion assignment"
+      },
+      {
+        "target": "rule-19-42",
+        "relation": "context",
+        "reason": "Timing and cost for non-assigned units."
+      },
+      {
+        "target": "rule-19-46",
+        "relation": "context",
+        "reason": "Nested substitute exception."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "The scan says “games” and cites §19.66, which describes filling battalion assignment space. This case describes attachment."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-19-46": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          35,
+          237,
+          210,
+          354
+        ],
+        "verbatim": "[19.46] A unit attached to a Parent Formation which is itself in turn attached to a larger Parent Formation is considered attached to the larger Parent Formation also. Note: This requirement may render it impossible (unless detachments are made) to attach a certain unit to a Parent Formation because other units attached to the first unit cannot be fitted into the Parent Formation’s organizational structure. Exception: Units attached to a Parent Formation in turn attached to a larger Parent Formation in accordance with Case 19.45 do not count as being attached to the larger Parent Formation.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "nested",
+        "modality": "consequence",
+        "normalized": "When a parent attaches upward, its attached units also count as attached to the larger parent.",
+        "scope": "Indirect attachment",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When attaching a parent to a larger parent",
+        "preconditions": [
+          "Subsidiary attached to intermediate parent."
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Failure to fit the larger structure can prevent attachment unless detachments are made."
+        ],
+        "exceptions": [
+          "If the intermediate parent attaches under §19.45, its attached units do not count as attached to the larger parent."
+        ],
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-45",
+        "relation": "explicit",
+        "reason": "Missing-unit substitution"
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "Single attachment limit."
+      },
+      {
+        "target": "rule-8-96",
+        "relation": "context",
+        "reason": "The truck example follows a battalion into a brigade without addressing substitute parents."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "indirect",
+        "reading": "text",
+        "description": "How does deemed attachment interact with §19.13 and truck control under §8.96?",
+        "alternatives": [
+          "Count indirect attachment for organizational capacity only.",
+          "Treat it as effective higher attachment for control as well, subject to the substitute exception."
+        ],
+        "impact": "Whether the larger parent can control trucks through intermediate or substitute units.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-47": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          35,
+          357,
+          210,
+          440
+        ],
+        "verbatim": "[19.47] Any units currently attached to a Parent Formation may be detached in such a way that they end up attached to one another at a cost of only the Capability Points required for detachment. For example, the 132nd Regimente Corazzate and the Nizza Cavelleria Regiment are detached from the Ariete Division. The N.C. Rgt. may be attached to the 132nd R.C. at this point without any additional expenditures.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "regroup",
+        "modality": "permission",
+        "normalized": "Units attached to the same parent may detach into attachment to one another, paying only the applicable detachment costs.",
+        "scope": "Regrouping",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At detachment",
+        "preconditions": [
+          "Currently attached to a common parent."
+        ],
+        "legal_choices": [
+          "Detach into a new attachment."
+        ],
+        "effects": [
+          "No additional attachment expenditure."
+        ],
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "additional attachment when regrouping"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ariete",
+        "modality": "example",
+        "normalized": "On detaching the 132nd Regimente Corazzate and Nizza Cavelleria Regiment from Ariete Division, N.C. Rgt. may attach to 132nd R.C. without extra expenditure.",
+        "scope": "Ariete regrouping",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At detachment",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-43",
+        "relation": "context",
+        "reason": "Applicable detachment timing and expenditure."
+      },
+      {
+        "target": "rule-19-44",
+        "relation": "context",
+        "reason": "Applicable detachment timing and expenditure."
+      },
+      {
+        "target": "rule-19-42",
+        "relation": "context",
+        "reason": "Ordinary timing of non-assigned attachment."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "regroup-time",
+        "reading": "text",
+        "description": "Does the expenditure exception also relax §19.42 timing?",
+        "alternatives": [
+          "Allow immediate attachment whenever both can detach.",
+          "Require a segment legal for attachment as well."
+        ],
+        "impact": "Whether regrouping is available during movement.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-19-5": {
+    "author": "s11-organization-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          35,
+          443,
+          210,
+          521
+        ],
+        "verbatim": "[19.5] MAXIMUM ATTACHMENT CHART (see Charts and Tables) The limits listed on this chart apply to all units of the indicated size and type, regardless of whether or not the unit’s organization is “standard” (i.e., whether it appears on the Formation Organiztion Chart, 19.3) or not.",
+        "confidence": "high"
+      },
+      {
+        "id": "allied",
+        "page": 101,
+        "column": 1,
+        "box_pt": [
+          22,
+          23,
+          328,
+          266
+        ],
+        "verbatim": "6 [19.5] MAXIMUM ATTACHMENT CHART\nAllied Unit Type    Maximum Attachment(s)\nArmor Division (GT-1-67)    2 units.\n1 Infantry; no Tank.\nArmor Division (GT 68+)    3 units.\n1 Infantry and/or 1 Tank.\nInfantry Division    2 units.\n1 Infantry; no Tank.\nTank Brigade (GT 1-67)    2 units.\n1 Infantry; no Tank.\nTank Brigade (GT 68+)    1 unit.\nNo Tank.\nother Brigade    1 unit.\nany Battalion    1 Company.\nMatruh Garrison (GT 1-12)    6 units\nno tank, 1 gun class\nSelby Force (GT 13+)    5 units\nno tank, no recce, 3 infantry",
+        "confidence": "high"
+      },
+      {
+        "id": "german",
+        "page": 101,
+        "column": 1,
+        "box_pt": [
+          22,
+          269,
+          328,
+          389
+        ],
+        "verbatim": "German Unit Type    Maximum Attachment(s)\nArmor Division    1 Brigade and 1 unit or 4 units.\nNo Tank.\nInfantry Division    1 Brigade or 3 units.\nNo Tank.\nInfantry or Armor Regiment    1 unit.\nBattle Group    4 units.\nArtillery Brigade HQ    1 Artillery unit.\nany Battalion    1 Company.",
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "page": 101,
+        "column": 1,
+        "box_pt": [
+          22,
+          392,
+          328,
+          487
+        ],
+        "verbatim": "Italian Unit Type    Maximum Attachment(s)\nArmor Division/Tank Group    2 units.\nInfantry Division    2 units.\n1 Infantry or 1 Tank.\nBrigade/Regiment    1 unit.\nBattle Group    3 units.\nany Battalion    No units.",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 101,
+        "column": 1,
+        "box_pt": [
+          22,
+          507,
+          328,
+          548
+        ],
+        "verbatim": "Unit = Refers to a counter which is at full strength, a Battalion—or Company-Equivalent. Tank = Specifically Bn-Eq units composed of tank TOE Strength Points. Infantry = All Infantry-type units with the exception of Machinegun and Heavy Weapons units (whether or not they are motorized).",
+        "confidence": "high"
+      },
+      {
+        "id": "modifications",
+        "page": 101,
+        "column": 1,
+        "box_pt": [
+          22,
+          549,
+          328,
+          604
+        ],
+        "verbatim": "Modifications:\nAny nation’s Division- and Brigade-equivalent units may attach two non-Shell company-Equivalent units at no cost to the maximum attachments. Note that three company-eq are equal to one Bn-eq unit and that the company-equivalents must comply with any restrictions as to the type of units which may be attached to that Division or Brigade.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "scope",
+        "modality": "requirement",
+        "normalized": "Apply the chart by size and type even to nonstandard organizations absent from §19.3.",
+        "scope": "Maximum additional attachments",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "text"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "terms",
+        "modality": "definition",
+        "normalized": "Unit refers to a counter that at full strength is a battalion or company equivalent. Tank means a battalion equivalent composed of tank TOE Strength Points. Infantry covers infantry types except Machinegun and Heavy Weapons, motorized or otherwise.",
+        "scope": "Chart terminology",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-1",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 2 units, at most 1 Infantry and no Tank.",
+        "scope": "Allied Armor Division",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "GT 1–67",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-2",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 3 units, 1 Infantry and/or 1 Tank.",
+        "scope": "Allied Armor Division",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "GT 68+",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-3",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 2 units, at most 1 Infantry and no Tank.",
+        "scope": "Allied Infantry Division",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-4",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 2 units, at most 1 Infantry and no Tank.",
+        "scope": "Allied Tank Brigade",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "GT 1–67",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-5",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 unit, no Tank.",
+        "scope": "Allied Tank Brigade",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "GT 68+",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-6",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 unit.",
+        "scope": "Allied Other Brigade",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-7",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 Company.",
+        "scope": "Allied Any Battalion",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-8",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 6 units, no tank and 1 gun class.",
+        "scope": "Allied Matruh Garrison",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "GT 1–12",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allied-9",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 5 units, no tank or recce and 3 infantry.",
+        "scope": "Allied Selby Force",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "GT 13+",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "allied",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-1",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 Brigade and 1 unit or 4 units, no Tank.",
+        "scope": "German Armor Division",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "german",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-2",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 Brigade or 3 units, no Tank.",
+        "scope": "German Infantry Division",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "german",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-3",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 unit.",
+        "scope": "German Infantry or Armor Regiment",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "german",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-4",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 4 units.",
+        "scope": "German Battle Group",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "german",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-5",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 Artillery unit.",
+        "scope": "German Artillery Brigade HQ",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "german",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-6",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 Company.",
+        "scope": "German Any Battalion",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "german",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-1",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 2 units.",
+        "scope": "Italian Armor Division/Tank Group",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "italian",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-2",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 2 units, 1 Infantry or 1 Tank.",
+        "scope": "Italian Infantry Division",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "italian",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-3",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 1 unit.",
+        "scope": "Italian Brigade/Regiment",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "italian",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-4",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is 3 units.",
+        "scope": "Italian Battle Group",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "italian",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-5",
+        "modality": "requirement",
+        "normalized": "The additional attachment maximum is no units.",
+        "scope": "Italian Any Battalion",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "readings": [
+          "italian",
+          "key"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "companies",
+        "modality": "permission",
+        "normalized": "Any nation’s division or brigade equivalent may attach two non-Shell company equivalents outside its maximum. Three company equivalents equal one battalion equivalent.",
+        "scope": "Company modification",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Company equivalents comply with all parent type restrictions.",
+          "Non-Shell companies for the allowance."
+        ],
+        "legal_choices": [
+          "Attach up to two qualifying company equivalents."
+        ],
+        "effects": [
+          "Do not debit the maximum for these two."
+        ],
+        "exceptions": null,
+        "readings": [
+          "modifications"
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "At press, Parent Unit has counters attached and Parent Formation has counters assigned. The body uses the terms interchangeably."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Assignment limits"
+      },
+      {
+        "target": "rule-19-4",
+        "relation": "incoming",
+        "reason": "Additional attachment rules."
+      },
+      {
+        "target": "rule-19-28",
+        "relation": "context",
+        "reason": "Absent assigned units still occupy TOE space."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "land.txt:2953 uses title case for the capitalized heading.",
+      "Print reads “Organiztion”. September print p. 1 right, §19.5 (sep1979-046), clarifies that smaller units may be attached above §19.3 levels, not assigned. Chart numbers and types are additional even if assigned units are elsewhere. Track these attachments on TOE Log Sheets."
+    ],
+    "issues": [
+      {
+        "id": "company-count",
+        "reading": "modifications",
+        "description": "How do the two exempt companies interact with the three-to-one equivalence?",
+        "alternatives": [
+          "Set aside two before grouping remaining companies.",
+          "Group companies in threes and exempt up to two remaining companies."
+        ],
+        "impact": "Capacity used by three or more companies.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-3-1"
+        ]
+      }
+    ],
+    "review": null
+  }
+}
