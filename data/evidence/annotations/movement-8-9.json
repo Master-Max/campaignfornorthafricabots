@@ -1,0 +1,1242 @@
+{
+  "rule-8-9": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          284,
+          398,
+          295
+        ],
+        "verbatim": "[8.9] MOTORIZED UNITS/TRUCKS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Section 8.9 covers motorized units and trucks.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-17",
+        "relation": "incoming",
+        "reason": "Cites this section for infantry adopting truck CPA."
+      },
+      {
+        "target": "rule-8-18",
+        "relation": "incoming",
+        "reason": "Cites this section for Second and Third Line Trucks."
+      },
+      {
+        "target": "rule-8-31",
+        "relation": "incoming",
+        "reason": "The printed terrain cost reference points here, although §8.37 names the Terrain Effects Chart. See the unresolved reference in §8.31."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan sets the heading in capitals. The reading copy uses title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-91": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          297,
+          398,
+          388
+        ],
+        "verbatim": "[8.91] A motorized unit in CNA is one that always contains enough vehicles to transport the entire unit as a single entity. Motorized units include those comprised of mechanized (i.e., tracked) vehicles, trucks, and motorcycles. Motorized units are divided into those that are inherently motorized (whose transportation vehicles may not normally be removed) and those that are being transported by truck points assigned to that purpose.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capacity",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A motorized unit always has enough vehicles to transport the entire unit as one entity.",
+        "scope": "Motorized unit classification",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vehicles",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The category includes units comprising mechanized (tracked) vehicles, trucks and motorcycles.",
+        "scope": "Motorized unit classification",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "classes",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Distinguish inherently motorized units from units transported by Truck Points assigned for that purpose.",
+        "scope": "Motorized unit classification",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "removal",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Transportation vehicles normally cannot be removed from inherently motorized units.",
+        "scope": "Motorized unit classification",
+        "actor": [
+          "Inherently motorized unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The case qualifies the restriction with “normally” without listing exceptions."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-92": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          223,
+          390,
+          398,
+          464
+        ],
+        "verbatim": "[8.92] Non-motorized units (i.e., “leg” infantry and a few gun units, with the exception of the Meharisti Cavalry (camels), may be transformed into motorized units (and visa versa) by the addition/(subtraction) of sufficient Truck Points. When being transported by trucks, a non-motorized unit’s CPA becomes that of the appropriate rating of the truck that is transporting it.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "conversion",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Adding sufficient Truck Points motorizes eligible non-motorized units. Subtraction permits the reverse change.",
+        "scope": "Conversion by Truck Points",
+        "actor": [
+          "Leg infantry",
+          "Eligible gun unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Sufficient Truck Points for the change."
+        ],
+        "legal_choices": [
+          "Add Truck Points.",
+          "Subtract Truck Points."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Meharisti Cavalry (camels) are excluded."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rating",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Use the appropriate CPA rating of the transporting truck.",
+        "scope": "Conversion by Truck Points",
+        "actor": [
+          "Non-motorized unit"
+        ],
+        "timing": "While carried by trucks",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The truck rating replaces the unit’s CPA."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-17",
+        "relation": "context",
+        "reason": "Gives the infantry example and additional gun qualifications."
+      },
+      {
+        "target": "rule-8-91",
+        "relation": "context",
+        "reason": "Capacity must cover the entire unit as one entity."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print retains “visa versa”, “addition/(subtraction)” and an unmatched opening parenthesis before “i.e.”"
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-93": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          224,
+          466,
+          398,
+          538
+        ],
+        "verbatim": "[8.93] Certain non-motorized infantry units are designated as being historically normally supplied with enough vehicles to motorize the entire unit. These infantry units are so indicated by a “+” symbol after their CPA on the Unit Characteristics Chart. These units’ characteristics differ only slightly with respect to their historically non-motorized brothers (see Cases 19.9 and 32.54).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "designation",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Certain non-motorized infantry historically normally had enough vehicles to motorize the entire unit. A plus sign after CPA on the Unit Characteristics Chart identifies them.",
+        "scope": "Historical infantry motorization",
+        "actor": [
+          "Historically motorized infantry"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "characteristics",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Their characteristics differ only slightly from historically non-motorized infantry.",
+        "scope": "Historical infantry motorization",
+        "actor": [
+          "Historically motorized infantry"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-9",
+        "relation": "explicit",
+        "reason": "Printed reference to Commonwealth anti-tank augmentation. §19.92 mentions the 10+ rating."
+      },
+      {
+        "target": "rule-32-54",
+        "relation": "explicit",
+        "reason": "Gives the assignment priority for historically motorized infantry under simplified supply."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-94": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          224,
+          541,
+          398,
+          604
+        ],
+        "verbatim": "[8.94] A motorized unit maintains its CPA even if it is performing an action which is impossible while actually in a vehicle. Examples: A towed (inherently) motorized artillery unit Barraging, an infantry unit receiving defensive benefits from fortifications, a motorized infantry unit assaulting into a salt marsh hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "retention",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A motorized unit keeps its CPA even for an action impossible inside a vehicle.",
+        "scope": "CPA during actions outside vehicles",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "During the action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "CPA is unchanged."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "illustrations",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The examples are inherently motorized towed artillery Barraging, infantry receiving fortification defensive benefits and motorized infantry assaulting into a salt marsh hex.",
+        "scope": "CPA during actions outside vehicles",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-95": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          224,
+          607,
+          398,
+          754
+        ],
+        "verbatim": "[8.95] Truck Points may be used to transport TOE Strength Points or supplies. Truck Points represented by a counter (for example: all of the Truck Points attached to an infantry division which is represented on the game map by its HQ counter) are assigned transportation duties individually. Example: An infantry Battalion of six TOE Strength Points with 10 light, 10 Medium and 10 Heavy Truck Points attached might assign 4 light, two medium and one heavy Truck Points to the infantry in order to completely motorize the unit (this is inefficient, but variations on this theme will inevitably occur). Note that Truck Points are never required to transport anything, they may move around empty.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "loads",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Truck Points may carry TOE Strength Points or supplies.",
+        "scope": "Truck Point duties",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Transport TOE Strength Points.",
+          "Transport supplies."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assignment",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign duties individually to Truck Points represented by a counter.",
+        "scope": "Truck Point duties",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When assigning transportation duties",
+        "preconditions": [
+          "The counter represents the Truck Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "headquarters",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "An infantry division’s HQ counter may represent all Truck Points attached to the division.",
+        "scope": "Truck Point duties",
+        "actor": [
+          "Infantry division"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mixed",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "An infantry battalion with 6 TOE Strength Points and 10 each of light, Medium and Heavy Truck Points could fully motorize with 4 light, 2 medium and 1 heavy Truck Points. The text calls this inefficient.",
+        "scope": "Truck Point duties",
+        "actor": [
+          "Infantry battalion"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The example motorizes the entire battalion."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "empty",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Truck Points need never carry a load and may move empty.",
+        "scope": "Truck Point duties",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Move without cargo."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-96": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          407,
+          29,
+          583,
+          129
+        ],
+        "verbatim": "[8.96] Truck Points may be attached to any unit in CNA bearing a historical designation. When attached they are represented by the unit’s counter. However, trucks are automatically under the control of the highest (largest) ranking Parent Formation to which they are currently attached. Example: A Truck Point attached to a battalion which is subsequently attached to a brigade become the property of that brigade. It is not necessary to subdivide the trucks among the brigade’s component units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attachment",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Truck Points may attach to any unit bearing a historical designation.",
+        "scope": "Attachment, representation and control",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": null,
+        "preconditions": [
+          "The receiving unit bears a historical designation."
+        ],
+        "legal_choices": [
+          "Attach to the unit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "representation",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The unit counter represents attached Truck Points.",
+        "scope": "Attachment, representation and control",
+        "actor": [
+          "Receiving unit"
+        ],
+        "timing": "While attached",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The counter includes the attached Truck Points."
+        ],
+        "visibility": "The counter represents the trucks. See addendum §3.62 for secrecy of numbers and types.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The highest (largest) ranking Parent Formation to which trucks are currently attached controls them automatically.",
+        "scope": "Attachment, representation and control",
+        "actor": [
+          "Parent Formation"
+        ],
+        "timing": "While attached",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Control follows the highest current parent."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A Truck Point on a battalion becomes brigade property when the battalion subsequently attaches to the brigade.",
+        "scope": "Attachment, representation and control",
+        "actor": [
+          "Brigade"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "subdivision",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The brigade need not subdivide its trucks among component units.",
+        "scope": "Attachment, representation and control",
+        "actor": [
+          "Brigade"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Leave trucks undivided."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "At-press information limits cover trucks and what a patrol reveals about motorization."
+      },
+      {
+        "target": "rule-8-97",
+        "relation": "context",
+        "reason": "Specifies attachment and detachment windows."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The scan reads “A Truck Point ... become the property of that brigade.”"
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-97": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          408,
+          131,
+          583,
+          258
+        ],
+        "verbatim": "[8.97] Trucks may be attached to a unit bearing a historical designation only during the Organization Phase of an Operations Stage (unless during the Operations State that unit is attached to a Parent Unit). Trucks may be detached from such a unit only during the Organization Phase of an Operations Stage unless that unit is a Parent Unit and detaches any of its attached subsidiary units during a Movement and Combat Phase. In such a case any portion of the total number of attached trucks to that newly detached unit. No unit with a Cohesion Level of minus five or worse may detach trucks completely from a unit bearing a historical designation.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attach",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Confine truck attachment to the Organization Phase of an Operations Stage, subject to the parent exception.",
+        "scope": "Trucks on historically designated units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase of an Operations Stage",
+        "preconditions": [
+          "The receiving unit bears a historical designation."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The unit is attached to a Parent Unit during the printed “Operations State”."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "detach",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Confine truck detachment to the Organization Phase of an Operations Stage, subject to the subsidiary exception.",
+        "scope": "Trucks on historically designated units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Organization Phase of an Operations Stage",
+        "preconditions": [
+          "The unit bears a historical designation."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "A Parent Unit detaches any attached subsidiary units during a Movement and Combat Phase."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "fragment",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The fragment associates “any portion” of attached trucks with the newly detached unit. The operative verb is missing.",
+        "scope": "Trucks on historically designated units",
+        "actor": [
+          "Parent Unit"
+        ],
+        "timing": "Movement and Combat Phase",
+        "preconditions": [
+          "The parent detaches an attached subsidiary."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "low"
+      },
+      {
+        "id": "cohesion",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit at Cohesion Level −5 or worse may not detach trucks completely from a unit bearing a historical designation.",
+        "scope": "Trucks on historically designated units",
+        "actor": [
+          "Unit detaching trucks"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Cohesion Level is −5 or worse.",
+          "The unit from which trucks would detach bears a historical designation."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-18",
+        "relation": "context",
+        "reason": "Uses Organization Segment for truck attachments and detachments."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Places reorganization in a segment of the Organization Phase."
+      },
+      {
+        "target": "rule-19-44",
+        "relation": "context",
+        "reason": "Distinguishes detaching an attached subsidiary from moving it after detachment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The first sentence prints “Operations State”. The third sentence is incomplete in print and in the reading copy.",
+      "September 1979 print p. 1, column 2, y 538 (sep1979-025 in the separate retyping index) identifies a probable dropped line and clarifies the second sentence. Trucks may accompany detached units. The clarification supplies no replacement wording for the missing line."
+    ],
+    "issues": [
+      {
+        "id": "transfer",
+        "reading": "body",
+        "description": "The third sentence lacks a verb. September §8.97 clarifies accompaniment in the second sentence without stating an exact allocation limit.",
+        "alternatives": [
+          "Read “any portion” as allowing a chosen portion to accompany the detached unit, subject to the complete-detachment restriction.",
+          "Apply the September permission for a number of trucks to accompany detached units and leave the allowable portion unresolved."
+        ],
+        "proposed": "Preserve the fragment and track the September permission separately pending adjudication.",
+        "impact": "Determines how many trucks can leave the parent with a subsidiary.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "window",
+        "reading": "body",
+        "description": "The printed “Operations State” and Phase wording differ from the terminology in §§5.2 and 8.18. September item 025 addresses the second sentence only.",
+        "alternatives": [
+          "Read “State” as Stage and apply the Organization Phase window with the printed exceptions.",
+          "Limit ordinary changes to the Reorganization Segment within that phase and leave the attachment exception’s timing unresolved."
+        ],
+        "proposed": null,
+        "impact": "Changes when players can attach or detach trucks.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-98": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          409,
+          261,
+          584,
+          478
+        ],
+        "verbatim": "[8.98] During the owning Player’s Player-Turn, trucks that are attached to units move with those units in the Movement and Combat Phase, and trucks that are not attached to units are moved in the Truck Convoy Phase. In either case, trucks may be permitted to move during the opposing Player’s Player-Turn (Reaction, etc.) Trucks that are moved in the Truck Convoy Phase may not exceed their CPA. If forced to through involuntary movement, they are captured instead. Truck Points being moved in the Truck Convoy Phase may be moved in any order, group sub-division, stops and starts. The only restriction being that Truck Points beginning and ending in the same hex and following the same path of travel must be moved as a group. Example: Fifty Truck Points begin in C2510. They are moved as a group (not required) to C2515 at which point 20 are moved to C2520 where they end their movement for that Truck Convoy Phase. The 30 Truck Points left in C2515 may now be moved (and sub-divided further if you wish). Note that this differentiates them from units detached from Parent Units (see Case 19.44)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attached",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Attached trucks move with their units.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Attached trucks"
+        ],
+        "timing": "Owning Player’s Player-Turn, Movement and Combat Phase",
+        "preconditions": [
+          "Trucks are attached to units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "convoy",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Move unattached trucks in the Truck Convoy Phase.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Unattached trucks"
+        ],
+        "timing": "Owning Player’s Player-Turn, Truck Convoy Phase",
+        "preconditions": [
+          "Trucks are unattached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "opposing",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Either category may be permitted to move in the opposing Player’s Player-Turn, for example in Reaction.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Attached trucks",
+          "Unattached trucks"
+        ],
+        "timing": "Opposing Player’s Player-Turn",
+        "preconditions": [
+          "An applicable permission such as Reaction allows movement."
+        ],
+        "legal_choices": [
+          "Move under the applicable permission."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Trucks moved in the Truck Convoy Phase may not exceed their CPA.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Trucks"
+        ],
+        "timing": "Truck Convoy Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Capture trucks instead of forcing them beyond CPA through involuntary movement.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Trucks"
+        ],
+        "timing": "Truck Convoy Phase",
+        "preconditions": [
+          "Involuntary movement would exceed CPA."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The trucks are captured instead."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "order",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Truck Points may move in any order with subdivisions, stops and starts.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": "Truck Convoy Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose movement order.",
+          "Subdivide groups.",
+          "Stop and restart."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Points sharing starting hex, ending hex and path must move together."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "group",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Move Truck Points as a group when they share origin, destination and path.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": "Truck Convoy Phase",
+        "preconditions": [
+          "Same starting hex.",
+          "Same ending hex.",
+          "Same path of travel."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "split",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "50 Truck Points start in C2510 and optionally travel together to C2515. 20 continue to C2520 and end there for this phase. The remaining 30 in C2515 may then move and subdivide further.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": "Truck Convoy Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "contrast",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The example distinguishes convoy subdivision and further movement from the treatment of units detached from Parent Units.",
+        "scope": "Movement of attached trucks and convoys",
+        "actor": [
+          "Truck Points"
+        ],
+        "timing": "Truck Convoy Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-19-44",
+        "relation": "explicit",
+        "reason": "Limits further movement when a unit detaches from a Parent Formation."
+      },
+      {
+        "target": "rule-8-18",
+        "relation": "context",
+        "reason": "Describes movement of truck convoys and trucks directly attached to combat units or HQs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-99": {
+    "author": "movement-8-9-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          409,
+          480,
+          584,
+          571
+        ],
+        "verbatim": "[8.99] A Truck marker may represent any of the unattached Truck Points in that hex at that point in time, unless all of those Truck Points are being used to transport Infantry Replacement Points. The marker may be used to represent any Replacement Points or repaired vehicles in that hex (i.e., may not place the marker if just Tank Replacement Points in the hex). As many markers may be placed as there are unattached Truck Points in that hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "trucks",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Truck marker may represent any unattached Truck Points then in the hex.",
+        "scope": "Truck marker representation in a hex",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At the time of representation",
+        "preconditions": [
+          "The hex contains unattached Truck Points."
+        ],
+        "legal_choices": [
+          "Represent unattached Truck Points in the hex."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "See addendum §3.62 for secrecy of truck and replacement numbers and types.",
+        "exceptions": [
+          "All those Truck Points transport Infantry Replacement Points."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The marker may represent any Replacement Points or repaired vehicles in that hex.",
+        "scope": "Truck marker representation in a hex",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Represent Replacement Points.",
+          "Represent repaired vehicles."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The parenthetical bars placement if only Tank Replacement Points are present."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not place the marker when only Tank Replacement Points occupy the hex.",
+        "scope": "Truck marker representation in a hex",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Marker placement",
+        "preconditions": [
+          "Only Tank Replacement Points are present."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "count",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The stated marker allowance in the hex is as many markers as there are unattached Truck Points there.",
+        "scope": "Truck marker representation in a hex",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Marker placement",
+        "preconditions": null,
+        "legal_choices": [
+          "Place up to one marker per unattached Truck Point in the hex."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "At-press secrecy covers numbers and types of trucks and Replacement Points."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "September 1979 print p. 1, column 2, y 585 (separate retyping index sep1979-026) calls the information mostly suggestion without specifying which parts remain binding."
+    ],
+    "issues": [
+      {
+        "id": "placement",
+        "reading": "body",
+        "description": "Permission to represent any Replacement Points or repaired vehicles sits alongside the Tank-only exclusion and a count based on unattached Truck Points. September §8.99 does not identify the binding portions.",
+        "alternatives": [
+          "Enforce the Tank-only exclusion and the unattached Truck Point ceiling for all markers.",
+          "Treat the count as guidance for truck representation and allow other eligible loads their own markers subject to the Tank-only exclusion."
+        ],
+        "proposed": null,
+        "impact": "Determines whether a marker can represent repaired vehicles or eligible replacements when no unattached Truck Points are present.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
