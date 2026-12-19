@@ -43,6 +43,12 @@ impl From<Allowance> for Ledger {
 }
 
 impl Ledger {
+    /// §§6.21–22, 15.87. Record the side's loss penalty once per
+    /// participating unit, preserving any CP charges and excess DP.
+    pub(crate) fn record_assault_dp(&mut self, dp: u8) {
+        self.loss_dp += i64::from(dp);
+    }
+
     pub fn spent_half_cp(self) -> u32 {
         self.cp.spent_half_cp()
     }
@@ -347,7 +353,7 @@ impl Force {
         } else {
             0
         };
-        self.ledger.loss_dp += i64::from(dp);
+        self.ledger.record_assault_dp(dp);
         self.toe -= toe;
         Ok(Casualties {
             percent,

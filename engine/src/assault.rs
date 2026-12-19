@@ -24,6 +24,8 @@ use crate::{
     Side,
 };
 
+pub mod losses;
+
 pub use crate::foot_assault::Rolls;
 
 #[derive(Clone, Debug, Eq, PartialEq)]
