@@ -99,13 +99,15 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 |---|---|---|---|---|---|
 | patrol | build | contact | secrets transit | §16 reconnaissance, eligibility and permitted reports. | Act on a patrol, observe only the allowed report. |
 | fire | review* | ammo | secrets | §11 and §12 [simultaneous land barrage](../engine/src/fire.rs) `81099e1`, wired at `16035cb`. One exchange with dedicated ammunition and frozen firing strengths. Recheck the [§8.37 note 12 correction](backlog.md#opening-map-and-combat-checks) `e0c25d8` for armor in fortifications. | Act on hidden fire commitments, reveal results at resolution. |
+| land-barrage | build* | secrets | fire local | §32 Land-only barrage using abstract supply and separate commitments. Keep the detailed ammunition exchange under fire. | Act on opposing shots and observe their effects without a detailed ammunition debit. |
 | retreat | bot* | contact stack | response occupancy | §13 [post-barrage retreat](../engine/src/retreat.rs) `0905871`, wired at `16035cb`. [Foot practice scope](backlog.md#opening-map-and-combat-checks) on a frozen Clear patch. Exclude unresolved screens and out-of-ammunition projectors. | Act on a legal escape or stay when barred. |
 | armor | build* | profiles ammo | fire forces | §14 opposed anti-armor settlement with actual equipment after barrage. Commit both shots before resolving targets and casualties. | Act with both sides before applying losses. |
 | morale | bot* | - | - | §17.2 and §17.4 [one assault or probe](backlog.md#land-costs-and-repeated-stops) `1851506`. Preserve [missing roll 56](ambiguities.md#chart-questions) at −4. [Policy](../bots/tests/morale.rs) `2a4b681` and malformed draw fix `6e89f48` await recheck. | Observe the morale outcome or a missing result. |
-| assault | build | armor morale retreat | engineers | §15 assault differential, losses and advance, §17 cohesion effects, ammunition surrender case A3 and p. 99 exceptions. | Act on an assault and choose a legal advance. |
+| assault-chart | build* | - | - | §15.79 [p. 99 lookup](chart-readings.md#page-99) for ordered dice and sums. Keep printed and September results separate, including gaps and overlaps. | Observe loss alternatives, capture and retreat or engagement indicators. |
+| assault | build | armor morale retreat assault-chart | engineers | §15 assault differential, losses and advance, §17 cohesion effects, ammunition surrender case A3 and p. 99 exceptions. | Act on an assault and choose a legal advance. |
 | prisoners | build | assault | stores | §28 capture, guards, transfers and escape. | Act on a prisoner escort and conserve counts. |
 | raids | build | patrol | events dumps | §27 desert raiders and commandos, targets and return. | Act on a permitted raid without hidden target data. |
-| ground | build | local assault | prisoners raids formation | Opposed movement and combat with §8 forced movement, §10 post-assault contact without a ZOC, reserves, losses, pursuit and both players’ portions. | Act for opposing forces through a complete Operations Stage. |
+| ground | build | local assault | prisoners raids formation land-barrage | Opposed movement and combat with §8 forced movement, §10 post-assault contact without a ZOC, reserves, losses, pursuit and both players’ portions. | Act for opposing forces through a complete Operations Stage. |
 
 ## Air, naval and module substitutions
 
