@@ -1,0 +1,3785 @@
+{
+  "rule-22-0": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          110,
+          578,
+          348
+        ],
+        "verbatim": "[22.0] REPAIR GENERAL RULE: Broken down vehicles and destroyed tanks may be Repaired and returned to action. Repairs may be undertaken in the field or at Temporary or Major Repair Facilities. Vehicle repair expends supplies. PROCEDURE: Vehicles may undergo Repair in the Repair Phase of the Operations Stage. The Phasing Player rolls one die for each type of vehicle he wishes to Repair and checks the variety of Repair Schedules, dependent upon the type of unit, the type of Repair (Breakdown or Destroyed Tanks) and the type of Facility. The dieroll results in the number of TOE Strength Points repaired (Field Repairs) or a percentage of the units which are successfully repaired (Facility Repairs). As Repairs are attempted, supplies are expended, whether the repairs are successful or not. Repaired vehicles are returned to play in the form of Truck Points or Replacement Points — for Tanks and Recce units — (see Case 20.2). CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "route",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Select a repair schedule by unit type, damage and facility.",
+        "scope": "§22.0 repair procedure",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Broken down vehicle or destroyed tank"
+        ],
+        "legal_choices": [
+          "Attempt eligible repairs in the field",
+          "Use a Temporary or Major Repair Facility"
+        ],
+        "effects": [
+          "Successful repairs return vehicles to action."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die per selected vehicle type. The overview describes field results as TOE Strength Point counts and facility results as percentages.",
+        "scope": "§22.0 repair procedure",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "§22.25 uses field percentages for tanks.",
+          "§22.43 rolls per destroyed tank TOE Strength Point."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attempt",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Pay applicable supplies on the attempt even if it fails.",
+        "scope": "§22.0 repair procedure",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When attempting repair",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "No field supplies for trucks, armored cars or Recce under §§22.23–24."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "return",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Return repaired vehicles as Truck Points or, for tanks and Recce, Replacement Points.",
+        "scope": "§22.0 repair procedure",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After successful repair",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Apply §20.2 to replacements."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-2",
+        "relation": "explicit",
+        "reason": "Replacement Points"
+      },
+      {
+        "target": "rule-22-25",
+        "relation": "context",
+        "reason": "Field Repairs"
+      },
+      {
+        "target": "rule-22-43",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      },
+      {
+        "target": "rule-22-5",
+        "relation": "context",
+        "reason": "Repaired Vehicles"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "return-type",
+        "reading": "body",
+        "description": "§22.5 describes repaired vehicles collectively as Replacement Points.",
+        "alternatives": [
+          "Keep trucks as Truck Points.",
+          "Apply replacement treatment to all repaired vehicles."
+        ],
+        "impact": "Determines how repaired trucks re-enter service.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-1": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          348,
+          578,
+          370
+        ],
+        "verbatim": "[22.1] WHICH VEHICLES MAY BE REPAIRED",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces vehicle eligibility, control, timing, exclusions and nationality grouping.",
+        "scope": "§22.1 vehicle eligibility",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-11": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          370,
+          578,
+          418
+        ],
+        "verbatim": "[22.11] A Player may attempt to repair all Broken down vehicles as well as any tanks destroyed in combat, whether they are his nationality or not. The only requirement is that he control the vehicles in question.",
+        "confidence": "high"
+      },
+      {
+        "id": "sheet",
+        "page": 181,
+        "column": 1,
+        "box_pt": [
+          661,
+          875,
+          1234,
+          995
+        ],
+        "verbatim": "VEHICLE REPAIR CONTROL SHEET\nVehicle Location   Vehicle Type   Nr. of Vehicles   State",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Control determines eligibility regardless of nationality.",
+        "scope": "§22.11 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Player controls the vehicles"
+        ],
+        "legal_choices": [
+          "Attempt any broken down vehicle",
+          "Attempt any tank destroyed in combat"
+        ],
+        "effects": null,
+        "exceptions": [
+          "Separate captured vehicles under §22.14. Special teams have nationality limits."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "records",
+        "readings": [
+          "sheet",
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Panel 111 has 21 groups. vehicles.NN.location identifies place, .type identifies vehicle class, .count records number of vehicles and .state distinguishes conditions such as breakdown and destruction. §4.5 also tracks abandoned vehicles.",
+        "scope": "§22.11 vehicle eligibility",
+        "actor": [
+          "Controlling Player"
+        ],
+        "timing": "When identifying a group for repair",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "No separate ownership, towing history, repair payment or die field is printed. A group count alone does not establish TOE strength or Truck Points."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": "The p. 45 §3.62 addition keeps marker contents secret. It does not specify access to the whole sheet.",
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-5",
+        "relation": "context",
+        "reason": "Capturing Enemy Destroyed Tanks"
+      },
+      {
+        "target": "rule-21-42",
+        "relation": "context",
+        "reason": "Broken Down Vehicles"
+      },
+      {
+        "target": "rule-4-5",
+        "relation": "context",
+        "reason": "Log Sheets"
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limited Intelligence (addendum)"
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Towing"
+      }
+    ],
+    "addenda": [
+      "addendum-3-62",
+      "addendum-21-63"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "count",
+        "reading": "sheet",
+        "description": "The form counts vehicles while procedures use Truck Points and TOE Strength Points.",
+        "alternatives": [
+          "Record physical vehicle totals.",
+          "Record the relevant game points by vehicle type."
+        ],
+        "impact": "Group size affects payment and rounding. No conversion is printed here.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-62",
+          "addendum-21-63"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-12": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          418,
+          578,
+          448
+        ],
+        "verbatim": "[22.12] All repairs are undertaken in the Repair Phase of each Operations Stage. Only the Phasing Player undertakes repairs.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "exclusive",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Only the Phasing Player conducts repairs during the Repair Phase.",
+        "scope": "§22.12 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "No authority for the other player to repair during this phase."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land Game Game-Turn Sequence Outline"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-13": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          448,
+          578,
+          592
+        ],
+        "verbatim": "[22.13] Repairs may not take place under the following circumstances: a. If the vehicles to be Repaired are in an Enemy-controlled hex, regardless of the presence of Friendly units in the hex. The only exception to this is if the vehicles are in a Major Repair Facility, in which case the presence of an Enemy Zone of Control has no effect; or b. If there are no supplies available for Repairs (see Cases 22.2 and 22.3); or c. The vehicles have been towed during the Repair Phase; or d. The Weather is Rainstorm or Sandstorm for that hex. This does not apply to Major Repair Facilities.",
+        "confidence": "high"
+      },
+      {
+        "id": "cost-chart",
+        "page": 102,
+        "column": 2,
+        "box_pt": [
+          350,
+          68,
+          542,
+          391
+        ],
+        "verbatim": "[22.15] VEHICLE REPAIR SUPPLY COSTS CHART\nLocation   State   Type of Vehicle   Supplies Expended Before Attempt\nField   Bd   Truck, AC, Recce   None\nField   Bd   Tank, SPA, TD   1 Fuel\nFacility   Bd   All   1 Fuel and 1 Stores\nField   De   Tank*   2 Stores and 2 Fuel\nFacility   De   Tank   2 Stores and 2 Fuel\nSupplies = Amount of that number of points of that type of supply. Facility = Major or Minor Repair Facility. Bd = Broken down vehicle. De = Destroyed tank (no other destroyed vehicle points may be repaired). AC = Armored Car. SPA = Self-propelled artillery. TD = Tank Destroyer. *Only destroyed Commonwealth tanks by a Tank Delivery Squadron. Only German tanks by the Mobile Tank Repair Squad. Note: If not indicated on the chart, the repair may not be performed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not repair in an Enemy-controlled hex even with Friendly units present.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Enemy control"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Enemy ZOC has no effect at a Major Repair Facility."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "supply",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "No repairs without available repair supplies.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Supplies unavailable"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "§§22.23–24 specify supply-free field attempts."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "towed",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not repair a vehicle towed in this Repair Phase.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Vehicle already towed this phase"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "weather",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Rainstorm or Sandstorm in the hex prevents repairs.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Local Rainstorm or Sandstorm"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Major Repair Facilities are exempt."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "free",
+        "readings": [
+          "cost-chart"
+        ],
+        "modality": "permission",
+        "normalized": "Apply the §22.15 supply row for field breakdown of truck, ac or recce.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before attempting repair",
+        "preconditions": [
+          "Field breakdown of Truck, AC or Recce"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": [],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "readings": [
+          "cost-chart"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the §22.15 supply row for field breakdown of tank, spa or td.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before attempting repair",
+        "preconditions": [
+          "Field breakdown of Tank, SPA or TD"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "broken down Tank, SPA or TD point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "facility",
+        "readings": [
+          "cost-chart"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the §22.15 supply row for facility breakdown of any vehicle type.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before attempting repair",
+        "preconditions": [
+          "Facility breakdown of any vehicle type"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "broken down vehicle point attempted"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "broken down vehicle point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "special",
+        "readings": [
+          "cost-chart"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the §22.15 supply row for field repair of destroyed tank.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before attempting repair",
+        "preconditions": [
+          "Field repair of destroyed tank"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Only Commonwealth tanks by Tank Delivery Squadron and German tanks by Mobile Tank Repair Squad."
+        ],
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "destroyed tank TOE Strength Point attempted"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "destroyed tank TOE Strength Point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "destroyed",
+        "readings": [
+          "cost-chart"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the §22.15 supply row for facility repair of destroyed tank.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before attempting repair",
+        "preconditions": [
+          "Facility repair of destroyed tank"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "destroyed tank TOE Strength Point attempted"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "destroyed tank TOE Strength Point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "closed",
+        "readings": [
+          "cost-chart"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not perform repairs absent from the chart. Only tanks qualify among destroyed vehicles.",
+        "scope": "§22.13 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-2",
+        "relation": "explicit",
+        "reason": "Field Repairs"
+      },
+      {
+        "target": "rule-22-3",
+        "relation": "explicit",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-22-37",
+        "relation": "context",
+        "reason": "Facility Repairs"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "city",
+        "reading": "body",
+        "description": "§22.13a names only Major Repair Facilities. §22.37 also excepts Temporary Facilities in Major Cities.",
+        "alternatives": [
+          "Apply the general exclusion to Temporary Facilities.",
+          "Use the specific city exception for Enemy ZOC."
+        ],
+        "impact": "Changes availability in a Major City under Enemy ZOC.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "free-attempt",
+        "reading": "cost-chart",
+        "description": "§22.13b bars attempts without supplies but §22.15 prints None for three field classes.",
+        "alternatives": [
+          "No stock is necessary for a free attempt.",
+          "Some supplies must be available even though none are spent."
+        ],
+        "impact": "Determines eligibility in an empty hex.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-14": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          592,
+          578,
+          667
+        ],
+        "verbatim": "[22.14] The Commonwealth Player may repair all his vehicles together (within the further restrictions below). However, the Axis Player must repair German vehicles separately from Italian vehicles. Captured vehicles are also repaired separately.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pool",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Commonwealth vehicles may be repaired together.",
+        "scope": "§22.14 vehicle eligibility",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": [
+          "Group own vehicles subject to subsequent restrictions"
+        ],
+        "effects": null,
+        "exceptions": [
+          "Captured vehicles remain separate."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Separate German from Italian vehicles.",
+        "scope": "§22.14 vehicle eligibility",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Use distinct repair groups."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "captured",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Repair captured vehicles separately.",
+        "scope": "§22.14 vehicle eligibility",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Captured vehicle"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-2": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          667,
+          578,
+          681
+        ],
+        "verbatim": "[22.2] FIELD REPAIRS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces repairs in the field.",
+        "scope": "§22.2 field repairs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-21": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          681,
+          578,
+          720
+        ],
+        "verbatim": "[22.21] Players may attempt to repair Broken down vehicles in the field. Destroyed tanks may not be repaired in the field; they must be towed to a Facility (exceptions: see Cases 22.6 and 22.7).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "breakdown",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Attempt field repair of broken down vehicles.",
+        "scope": "§22.21 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Vehicle broken down"
+        ],
+        "legal_choices": [
+          "Attempt field repair"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "destroyed",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Destroyed tanks require towing to a facility for repair.",
+        "scope": "§22.21 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Special Commonwealth and German teams under §§22.6–7."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-6",
+        "relation": "explicit",
+        "reason": "The Desert Tank Delivery Organization"
+      },
+      {
+        "target": "rule-22-7",
+        "relation": "explicit",
+        "reason": "German Mobile Tank Repair Squad"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-22": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 34,
+        "column": 3,
+        "box_pt": [
+          400,
+          720,
+          578,
+          757
+        ],
+        "verbatim": "[22.22] Field Repairs may take place in any hex in which there is a Broken down vehicle stacked with a Friendly unit of any type, even a Squadron Ground Support Unit (see Case 22.13a). Field",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          30,
+          34,
+          204,
+          61
+        ],
+        "verbatim": "Repairs may not be made if the vehicle in question has been towed in that Repair Phase (see also Case 22.6).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stack",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Any Friendly unit in the same hex supports field repairs, including Squadron Ground Support.",
+        "scope": "§22.22 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Broken down vehicle stacked with Friendly unit"
+        ],
+        "legal_choices": [
+          "Attempt repairs in that hex"
+        ],
+        "effects": null,
+        "exceptions": [
+          "Enemy control still bars repair under §22.13a."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tow",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not field repair a vehicle already towed this Repair Phase.",
+        "scope": "§22.22 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Towed in this phase"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-13",
+        "relation": "explicit",
+        "reason": "Which Vehicles May Be Repaired"
+      },
+      {
+        "target": "rule-22-6",
+        "relation": "explicit",
+        "reason": "The Desert Tank Delivery Organization"
+      },
+      {
+        "target": "rule-21-66",
+        "relation": "context",
+        "reason": "Towing"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-23": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          63,
+          205,
+          139
+        ],
+        "verbatim": "[22.23] To repair trucks in the field, the Player rolls one die for Broken down trucks in the hex in question. If he rolls a 2 he may repair one Light or one Medium Truck Point. If he rolls a 1 he may repair two Light or two Medium Trucks (or any combination of Light and Medium equal to two) or one Heavy Truck. Field repair of Trucks requires no expenditure of supplies.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "truck",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die for the broken down trucks in the hex.",
+        "scope": "§22.23 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Eligible truck group"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": [],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "two",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A roll of 2 permits one Truck Point.",
+        "scope": "§22.23 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Roll 2"
+        ],
+        "legal_choices": [
+          "One Light Truck Point",
+          "One Medium Truck Point"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": [],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "one",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A roll of 1 permits a two-point light/medium combination or one Heavy Truck.",
+        "scope": "§22.23 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Roll 1"
+        ],
+        "legal_choices": [
+          "Two Light",
+          "Two Medium",
+          "One Light and one Medium",
+          "One Heavy"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": [],
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-8",
+        "relation": "context",
+        "reason": "Broken Down Vehicle Repair Table"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-24": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          139,
+          205,
+          195
+        ],
+        "verbatim": "[22.24] To field repair armored cars and/or Recce TOE Strength Points, the Player rolls one die for all the A/C’s and Recce points in the hex. If he rolls a 1 he may repair one such TOE Strength Point. No supply expenditure is required for field repair of Armored Recce or Armored car points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pool",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die collectively for armored car and Recce points in the hex.",
+        "scope": "§22.24 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Broken down armored cars or Recce"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": [],
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "one",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "On 1 repair one eligible TOE Strength Point.",
+        "scope": "§22.24 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Roll 1"
+        ],
+        "legal_choices": [
+          "One armored car point",
+          "One Recce point"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": [],
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-8",
+        "relation": "context",
+        "reason": "Broken Down Vehicle Repair Table"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-25": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          195,
+          205,
+          307
+        ],
+        "verbatim": "[22.25] To field repair tanks or self-propelled artillery the Player consults the Broken Down Vehicle Repair Table (22.8) under the column for “Field Repair.” He throws one die for each type of tank undergoing repairs. Thus, it the German Player has PzII’s and PzIV Specials in the same hex, he rolls once for the PzII’s and once for the PzIV Specials. The result is the percentage of tanks of that type in that hex that have been repaired. All fractions are rounded up, unless there is only one TOE point undergoing repair. In such case the Player ignores the 10% result.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Consult the field column for tanks or self-propelled artillery. Roll one die per tank type in the hex.",
+        "scope": "§22.25 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Apply the percentage to that type in that hex."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "PzII’s and PzIV Specials share a hex.",
+        "scope": "§22.25 field repairs",
+        "actor": [
+          "German Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Roll once for PzII’s and once for PzIV Specials."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "round",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Round fractions up.",
+        "scope": "§22.25 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "§22.8 specifies zero for that starred result."
+        ],
+        "exceptions": [
+          "Ignore a 10% result when attempting just one TOE point."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-8",
+        "relation": "explicit",
+        "reason": "Broken Down Vehicle Repair Table"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan reads “Thus, it the German Player” as in the copy. The example supplies the conditional sense."
+    ],
+    "issues": [
+      {
+        "id": "types",
+        "reading": "body",
+        "description": "The rule introduces self-propelled artillery but specifies rolls by tank type. §22.8 also lists TD.",
+        "alternatives": [
+          "Extend type-specific rolls to SPA and TD.",
+          "Require separate authority for grouping non-tanks."
+        ],
+        "impact": "Determines which points share a roll.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-26": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          307,
+          205,
+          364
+        ],
+        "verbatim": "[22.26] For each tank TOE Strength Point to undergo field repairs, the Player must have present in the hex and expend before rolling for repairs one Fuel Point. He may attempt to repair only those Tank TOE Strength Points he has expended Fuel for.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "fuel",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Spend one Fuel Point in the hex for every tank TOE Strength Point selected.",
+        "scope": "§22.26 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before rolling for field repairs",
+        "preconditions": [
+          "Fuel present in hex"
+        ],
+        "legal_choices": [
+          "Choose funded points only"
+        ],
+        "effects": [
+          "Exclude unpaid points."
+        ],
+        "exceptions": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "tank TOE Strength Point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-8",
+        "relation": "context",
+        "reason": "Broken Down Vehicle Repair Table"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-27": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          364,
+          205,
+          385
+        ],
+        "verbatim": "[22.27] Weather affects Field Repairs; see Case 22.13d.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "weather",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Follow §22.13d for field weather restrictions.",
+        "scope": "§22.27 field repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Rainstorm or Sandstorm in hex"
+        ],
+        "legal_choices": null,
+        "effects": [
+          "No field repairs."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-13",
+        "relation": "explicit",
+        "reason": "Which Vehicles May Be Repaired"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-28": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          385,
+          205,
+          408
+        ],
+        "verbatim": "[22.28] Players will note that field repairs are a risky proposition.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "risk",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The warning describes risk without specifying an additional modifier.",
+        "scope": "§22.28 field repairs",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-3": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          408,
+          205,
+          421
+        ],
+        "verbatim": "[22.3] FACILITY REPAIRS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces Temporary and Major Repair Facility procedures.",
+        "scope": "§22.3 facility repairs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-31": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          421,
+          205,
+          522
+        ],
+        "verbatim": "[22.31] There are two types of Repair Facilities: Temporary Facilities and Major Facilities. Temporary Facilities may be constructed by the Players (see Case 24.8), and those in existence at the start of a scenario are designated in that scenario. Major Repair Facilities are found in Tripoli (the Tripoli Box), Tobruk (for whoever controls it), Alexandria and Cairo (all hexes). The effectiveness of Repair facilities may be reduced or neutralized by bombing (see Cases 22.35 and 39.37) and Artillery Barrage.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "temporary",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Players can construct Temporary Facilities under §24.8. Scenarios identify those already present.",
+        "scope": "§22.31 facility repairs",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Scenario setup or construction",
+        "preconditions": null,
+        "legal_choices": [
+          "Construct a Temporary Facility"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "major",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Major Facilities are in Tripoli Box, Tobruk for its controller, Alexandria and Cairo (all hexes).",
+        "scope": "§22.31 facility repairs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "damage",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Bombing and Artillery Barrage can reduce effectiveness or neutralize a facility.",
+        "scope": "§22.31 facility repairs",
+        "actor": [
+          "Enemy Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Check damage before using the facility."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-8",
+        "relation": "explicit",
+        "reason": "Constructing Repair Facilities"
+      },
+      {
+        "target": "rule-22-35",
+        "relation": "explicit",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-39-37",
+        "relation": "explicit",
+        "reason": "Voluntarily Aborted Missions"
+      },
+      {
+        "target": "rule-22-34",
+        "relation": "context",
+        "reason": "Facility Repairs"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "damage-link",
+        "reading": "body",
+        "description": "§22.35 gives costs. The September §22.34 correction does not expressly address §22.31.",
+        "alternatives": [
+          "Retain §22.35 as a supply reference.",
+          "Read §22.34 as the intended damage reference."
+        ],
+        "impact": "Determines where to find the bombing procedure.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-32": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          522,
+          205,
+          578
+        ],
+        "verbatim": "[22.32] If a Broken down Vehicle or Destroyed Tank beings a Maintenance Segment in a hex with a Repair Facility and that vehicle has not been Towed during that Operations Stage such vehicle(s) may undergo Repairs.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "start",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Read “beings” provisionally as begins. Check facility presence at the start of Maintenance.",
+        "scope": "§22.32 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Start of Maintenance Segment",
+        "preconditions": [
+          "Broken down vehicle or destroyed tank in facility hex",
+          "No towing during this Operations Stage"
+        ],
+        "legal_choices": [
+          "Attempt facility repairs"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-13",
+        "relation": "context",
+        "reason": "Which Vehicles May Be Repaired"
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land Game Game-Turn Sequence Outline"
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Towing"
+      }
+    ],
+    "addenda": [
+      "addendum-21-63"
+    ],
+    "discrepancies": [
+      "Both scan and reading copy print “beings” where timing suggests “begins”."
+    ],
+    "issues": [
+      {
+        "id": "window",
+        "reading": "body",
+        "description": "§22.13c and §5.2 use this phase. The facility condition uses the Operations Stage. The p. 45 §21.63 addition allows partial towing with separate records.",
+        "alternatives": [
+          "Test the entire stage for each vehicle.",
+          "Test only this Repair Phase."
+        ],
+        "impact": "Vehicles towed earlier in the stage may differ in eligibility.",
+        "proposed": null,
+        "addenda": [
+          "addendum-21-63"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-33": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          578,
+          205,
+          618
+        ],
+        "verbatim": "[22.33] Players Repair by type of vehicle: Truck Points, Recce/AC Points, Brokendown Tanks and Guns by Type, and/or Destroyed Tanks by Type.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "batches",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Separate Truck Points, Recce/AC Points, broken down tanks and guns by type, and destroyed tanks by type.",
+        "scope": "§22.33 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Keep breakdown and destruction distinct. Grouping does not replace individual destroyed-tank rolls."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-14",
+        "relation": "context",
+        "reason": "Which Vehicles May Be Repaired"
+      },
+      {
+        "target": "rule-22-34",
+        "relation": "context",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-22-43",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-34": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 1,
+        "box_pt": [
+          29,
+          618,
+          205,
+          758
+        ],
+        "verbatim": "[22.34] For each type of Brokendown vehicle the Player rolls one die and consults the Broken Down Vehicle Repair Table (22.8) under the correct column (Temporary or Major Facility). The dieroll may be modified by the effects of bombing on the Fortification Level of the city (see Case 22.35). The result of the dieroll is the percentage of that type of vehicle that may be Repaired (see Case 22.25 for details). See Case 22.4 for Destroyed Tanks. a. If the Repair Facility is in a Major City and the Enemy Player succeeds in reducing the Fortification Level of that City by one (see Air Bombardment Table) add one to the dieroll. If the level is reduced by two or three add two to the dieroll",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          216,
+          34,
+          391,
+          110
+        ],
+        "verbatim": "(whether reduced by Air Bombardment and/or Barrage). b. If the Repair Facility is not in a Major City and the Enemy Player delivers enough Air Bombs or Artillery Barrage that, when/if using Air Bombardment Table, to reduce a Fortification one Level, that Repair Facility is neutralized for that OpStage. It may not repair any vehicles.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll once per broken down vehicle type using the matching Temporary or Major column.",
+        "scope": "§22.34 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Apply that percentage to the type with §22.25 rounding."
+        ],
+        "exceptions": [
+          "Use §22.4 for destroyed tanks."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "city",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Measure Enemy reduction in Major City Fortification Level by Air Bombardment and/or Barrage.",
+        "scope": "§22.34 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Facility in Major City",
+          "Enemy lowered level"
+        ],
+        "legal_choices": null,
+        "effects": [
+          "One level lost adds 1 to the roll.",
+          "Two or three levels lost add 2."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "continued"
+        ],
+        "modality": "prohibition",
+        "normalized": "A non-Major-City facility cannot repair any vehicles after qualifying bombardment.",
+        "scope": "§22.34 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Outside Major City",
+          "Enemy Air Bombs or Artillery Barrage sufficient to reduce a Fortification one level on the Air Bombardment Table"
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Neutralize for that Operations Stage."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-8",
+        "relation": "explicit",
+        "reason": "Broken Down Vehicle Repair Table"
+      },
+      {
+        "target": "rule-22-35",
+        "relation": "explicit",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-22-25",
+        "relation": "explicit",
+        "reason": "Field Repairs"
+      },
+      {
+        "target": "rule-22-4",
+        "relation": "explicit",
+        "reason": "Repairing Destroyed Tanks"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 2 left column, sep1979-053, “[22.34] (correction) Ignore the reference to 22.35.” The supplied rule retains that reference. The retyping indexes it in column 2."
+    ],
+    "issues": [
+      {
+        "id": "modifier",
+        "reading": "body",
+        "description": "The §22.8 table note uses present levels. September p. 2 left column directs readers to §22.34.",
+        "alternatives": [
+          "Measure levels lost.",
+          "Use current level regardless of loss."
+        ],
+        "impact": "Changes repair percentages when initial level differs from three.",
+        "proposed": "Follow September item 054 for amended play and preserve the original chart.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-35": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          120,
+          392,
+          177
+        ],
+        "verbatim": "[22.35] For each Truck Point, Gun or Tank TOE Strength Point undergoing repair the Player must have present in that hex and expend (before rolling for Repairs) one Store Point and one Fuel Point. He may attempt to repair only those points he has expended supplies for.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "fund",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Have and spend supplies in the facility hex for each selected point.",
+        "scope": "§22.35 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before rolling for facility repairs",
+        "preconditions": [
+          "Local supplies present"
+        ],
+        "legal_choices": [
+          "Attempt only paid points"
+        ],
+        "effects": [
+          "Supplies spent before outcome is known."
+        ],
+        "exceptions": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "Truck Point, Gun or Tank TOE Strength Point attempted"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "Truck Point, Gun or Tank TOE Strength Point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-42",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "classes",
+        "reading": "body",
+        "description": "§22.35 enumerates truck, gun and tank points. The p. 102 breakdown facility row says All.",
+        "alternatives": [
+          "Charge all broken down types including AC and Recce.",
+          "Limit this payment to the enumerated types."
+        ],
+        "impact": "Changes supplies needed for facility attempts.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "destroyed",
+        "reading": "body",
+        "description": "§22.35 does not expressly exclude destroyed tanks. §22.42 and p. 102 give a separate destroyed rate.",
+        "alternatives": [
+          "Apply only the destroyed rate.",
+          "Add the general facility rate to the destroyed rate."
+        ],
+        "impact": "Changes cost per destroyed tank.",
+        "proposed": "The separate Bd and De rows support distinct rates.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-36": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          177,
+          392,
+          208
+        ],
+        "verbatim": "[22.36] Temporary Repair Facilities may be affected by Weather (see Case 22.13d). Major Facilities are never affected by Weather.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "storms",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Rainstorm or Sandstorm blocks Temporary Facility repairs under §22.13d.",
+        "scope": "§22.36 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Weather never affects Major Facilities."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-13",
+        "relation": "explicit",
+        "reason": "Which Vehicles May Be Repaired"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-37": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          208,
+          392,
+          246
+        ],
+        "verbatim": "[22.37] If a Temporary Repair Facility is in the ZOC of an Enemy unit it may not be used for Repairs unless it is in a Major City. Major Repair Facilities may be used when in Enemy ZOC’s.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "temporary",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Enemy ZOC prevents use of a Temporary Facility.",
+        "scope": "§22.37 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Temporary Facility in Enemy ZOC"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Temporary Facility in a Major City."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "major",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Major Facility remains usable in Enemy ZOC.",
+        "scope": "§22.37 facility repairs",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Major Repair Facility in Enemy ZOC"
+        ],
+        "legal_choices": [
+          "Attempt otherwise eligible repairs"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-13",
+        "relation": "context",
+        "reason": "Which Vehicles May Be Repaired"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-38": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          246,
+          392,
+          269
+        ],
+        "verbatim": "[22.38] See Case 24.8 for how to construct a Temporary Facility.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "build",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Use §24.8 for construction of a Temporary Facility.",
+        "scope": "§22.38 facility repairs",
+        "actor": [
+          "Players"
+        ],
+        "timing": "When constructing a Temporary Facility",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-8",
+        "relation": "explicit",
+        "reason": "Constructing Repair Facilities"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-4": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          269,
+          392,
+          330
+        ],
+        "verbatim": "[22.4] REPAIRING DESTROYED TANKS Destroyed tanks — represented by Destroyed Tank markers — may be repaired and put back into service. Players may repair any destroyed tanks — theirs or the other player’s — that they can get to a Repair Facility. See Case 14.5.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "marker",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Destroyed Tank markers represent destroyed tanks.",
+        "scope": "§22.4 destroyed tanks",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recover",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Tanks of either side may be returned to service.",
+        "scope": "§22.4 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Player can get the destroyed tanks to a Repair Facility"
+        ],
+        "legal_choices": [
+          "Attempt repair of own or opposing tanks"
+        ],
+        "effects": [
+          "A successful repair restores the tank."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-5",
+        "relation": "explicit",
+        "reason": "Capturing Enemy Destroyed Tanks"
+      },
+      {
+        "target": "rule-22-11",
+        "relation": "context",
+        "reason": "Which Vehicles May Be Repaired"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-41": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          330,
+          392,
+          369
+        ],
+        "verbatim": "[22.41] Destroyed tanks may be repaired only in Repair Facilities. Destroyed tanks may not be repaired in the field. However, see Cases 22.6 and 22.7.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "facilities",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Repair destroyed tanks only at facilities.",
+        "scope": "§22.41 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "§§22.6–7 allow special field repairs by nationality."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-6",
+        "relation": "explicit",
+        "reason": "The Desert Tank Delivery Organization"
+      },
+      {
+        "target": "rule-22-7",
+        "relation": "explicit",
+        "reason": "German Mobile Tank Repair Squad"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-42": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          369,
+          392,
+          480
+        ],
+        "verbatim": "[22.42] For each and every destroyed tank TOE Strength Point a Player wishes to attempt to repair, he must expend two Stores and two Fuel Points (Logistics Game only). These supplies must be present in the hex and all such supplies must be expended before any repair attempts are resolved. I.e., before rolling the die for any repair attempts, the Player must decide how many attempts he will make and “pre-pay” for them. Supplies must be expended for all attempts regardless of whether they are successful or not. (Note that this is not the case with repairing aircraft.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "prepay",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "In the Logistics Game, decide the full number of attempts and spend all required supplies locally before any roll.",
+        "scope": "§22.42 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before resolving any repair attempt",
+        "preconditions": [
+          "Destroyed tank TOE Strength Points",
+          "Supplies in hex"
+        ],
+        "legal_choices": [
+          "Choose how many attempts to fund"
+        ],
+        "effects": [
+          "Failed attempts also consume payment."
+        ],
+        "exceptions": [
+          "The text distinguishes aircraft repairs."
+        ],
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "destroyed tank TOE Strength Point attempted"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "destroyed tank TOE Strength Point attempted"
+          }
+        ],
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-35",
+        "relation": "context",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-22-44",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "module",
+        "reading": "body",
+        "description": "The prose includes “Logistics Game only” after the paired cost. The p. 102 chart has no module qualifier.",
+        "alternatives": [
+          "Qualify the entire payment.",
+          "Qualify only Fuel, the nearest term."
+        ],
+        "impact": "Determines whether Stores are spent outside Logistics.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-43": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          480,
+          392,
+          573
+        ],
+        "verbatim": "[22.43] In order to attempt to repair a Tank TOE Strength Point, the owning Player rolls one die and consults the Destroyed Tank Repair Table (see Case 22.44). The die must be rolled separately for each such tank TOE Strength Point. If the attempt is successful, the TOE Strength Point is considered repaired; if unsuccessful, it is either considered permanently eliminated (“junked”) or nothing happens, in which case another repair attempt may be made.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "individual",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die separately for every destroyed tank TOE Strength Point attempted and consult §22.44.",
+        "scope": "§22.43 destroyed tanks",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Success repairs the point.",
+          "Junk permanently eliminates it.",
+          "No effect leaves it available for another attempt."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retry",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "After no effect, §22.44 permits another attempt on another Operations Stage.",
+        "scope": "§22.43 destroyed tanks",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Another Operations Stage",
+        "preconditions": [
+          "Previous result was no effect"
+        ],
+        "legal_choices": [
+          "Try again on a later Operations Stage"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-44",
+        "relation": "explicit",
+        "reason": "Repairing Destroyed Tanks"
+      },
+      {
+        "target": "rule-22-11",
+        "relation": "context",
+        "reason": "Which Vehicles May Be Repaired"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "owner",
+        "reading": "body",
+        "description": "§22.43 says owning Player but §§22.11 and 22.4 include controlled opposing tanks.",
+        "alternatives": [
+          "Controller rolls for recovered tanks.",
+          "Original owner rolls."
+        ],
+        "impact": "Changes who resolves captured tanks.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-44": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          573,
+          392,
+          600
+        ],
+        "verbatim": "[22.44] Destroyed Tank Repair Table (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 103,
+        "column": 1,
+        "box_pt": [
+          18,
+          17,
+          395,
+          300
+        ],
+        "verbatim": "[22.44] DESTROYED TANKS REPAIR TABLE\nAxis Repair Facility   CW Repair Facility\nDIE   Field   German   Italian   Commonwealth   All Nationalities\n1   R   R   R   R   R\n2   –   R   R   R   R\n3   –   R   –   –   –\n4   –   –   –   –   –\n5   –   –   J   –   –\n6, 7   –   J   J   J   J\nAdd one to the die roll if attempting repair through use of a Minor Repair Facility. Field: Repair in the Field. May only be attempted by a Tank Delivery Squadron on Commonwealth tanks and the Mobile Tank Recovery Squadron on German tanks. R = The tank TOE Strength Point is repaired. J = The tank TOE Strength Point is Junked (lost). – = No effect (may attempt repair again on another Op. Stage.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lookup",
+        "readings": [
+          "body",
+          "table"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the destroyed-tank chart by site and tank nationality. Add 1 for a Minor Repair Facility.",
+        "scope": "§22.44 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "R repairs one tank TOE Strength Point. J loses it. A dash permits another attempt on another Operations Stage."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "field",
+        "readings": [
+          "table"
+        ],
+        "modality": "permission",
+        "normalized": "Only Tank Delivery Squadron on Commonwealth tanks or Mobile Tank Recovery Squadron on German tanks may use Field.",
+        "scope": "§22.44 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "1 repairs. 2–7 have no effect. No junk result."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Use the Axis facility column matching nationality.",
+        "scope": "§22.44 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "German repairs on 1–3 and junks on 6–7.",
+          "Italian repairs on 1–2 and junks on 5–7.",
+          "Commonwealth repairs on 1–2 and junks on 6–7.",
+          "Other listed rolls have no effect."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cw",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Commonwealth facilities use one column for all nationalities.",
+        "scope": "§22.44 destroyed tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "1–2 repair, 3–5 have no effect and 6–7 junk."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-43",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      },
+      {
+        "target": "rule-22-7",
+        "relation": "context",
+        "reason": "German Mobile Tank Repair Squad"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The heading uses singular Tank. The p. 103 chart prints TANKS and calls the German unit the Mobile Tank Recovery Squadron."
+    ],
+    "issues": [
+      {
+        "id": "minor",
+        "reading": "table",
+        "description": "§22.31 names Temporary and Major, while the chart adds one for Minor.",
+        "alternatives": [
+          "Treat Minor as Temporary.",
+          "Leave Minor unmapped pending clarification."
+        ],
+        "impact": "Changes destroyed tank rolls at Temporary Facilities.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-5": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          600,
+          392,
+          662
+        ],
+        "verbatim": "[22.5] REPAIRED VEHICLES Repaired vehicles are treated as Replacement Points for that type of unit. See Case 20.2. They must have fuel to move again, and they follow all the rules laid down for Replacement Points, except that they do not have to undergo Training.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "replacement",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply Replacement Point rules for the repaired vehicle’s type.",
+        "scope": "§22.5 return to service",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Upon repair",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "No Training required."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "move",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Repaired vehicles require fuel to move again.",
+        "scope": "§22.5 return to service",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before renewed movement",
+        "preconditions": [
+          "Vehicle repaired"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-2",
+        "relation": "explicit",
+        "reason": "Replacement Points"
+      },
+      {
+        "target": "rule-22-0",
+        "relation": "context",
+        "reason": "REPAIR"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-6": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          662,
+          392,
+          722
+        ],
+        "verbatim": "[22.6] THE DESERT TANK DELIVERY ORGANIZATION The Commonwealth had special Tank Delivery Squadrons which were used to speed up the recovery, repair and training of Tank Units. In addition, they held any Reserves available.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "history",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Commonwealth squadrons expedited tank recovery, repair and training and held reserves.",
+        "scope": "§22.6 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Commonwealth Tank Delivery Squadrons"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-64",
+        "relation": "context",
+        "reason": "The Desert Tank Delivery Organization"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-61": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 2,
+        "box_pt": [
+          214,
+          722,
+          392,
+          760
+        ],
+        "verbatim": "[22.61] The Commonwealth Player receives, over the course of the game, three Tank Delivery Squadrons, which comprise the Desert Tank Delivery Organization (a name, not a HQ unit).",
+        "confidence": "high"
+      },
+      {
+        "id": "counter",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          535,
+          35,
+          575,
+          75
+        ],
+        "verbatim": "TNKDEL B",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "organization",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Three Tank Delivery Squadrons comprise the organization. Its name does not create an HQ unit.",
+        "scope": "§22.61 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Over the course of the game",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "Receive three squadrons."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "counter"
+        ],
+        "modality": "example",
+        "normalized": "The adjacent counter illustrates squadron B with TNKDEL above a tank silhouette.",
+        "scope": "§22.61 Commonwealth Tank Delivery Squadrons",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 4 right column [62.31 and 63.31] specifies deployment of the three CW Tank Delivery Squadrons in Cairo for those scenarios."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-62": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          76,
+          578,
+          151
+        ],
+        "verbatim": "[22.62] Each Tank Delivery Squadron counter is a sort of “advanced” Field Repair Facility. If a Brokendown Tank is in the same hex as a Tank Delivery Squadron the Commonwealth Player may subtract one from his dieroll for Field Repair (22.2). For Destroyed Commonwealth Tanks, TDS’s repair on a die roll of “1”. They do not “junk” and they may not repair Enemy tanks.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "bonus",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A squadron acts as an advanced field facility.",
+        "scope": "§22.62 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "Broken down tank shares its hex"
+        ],
+        "legal_choices": [
+          "Subtract 1 from the field repair roll"
+        ],
+        "effects": null,
+        "exceptions": [
+          "No Enemy tank repairs."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "destroyed",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "For destroyed Commonwealth tanks only, a 1 repairs and no result junks a tank.",
+        "scope": "§22.62 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Tank Delivery Squadron"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": [
+          "TDS field attempt on destroyed Commonwealth tank"
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Repair on 1. Otherwise no effect."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-2",
+        "relation": "explicit",
+        "reason": "Field Repairs"
+      },
+      {
+        "target": "rule-22-44",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      },
+      {
+        "target": "rule-22-8",
+        "relation": "context",
+        "reason": "Broken Down Vehicle Repair Table"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "bonus",
+        "reading": "body",
+        "description": "§22.62 permits the reduction for Field Repair. The §22.8 chart instruction is imperative and does not explicitly restrict the site.",
+        "alternatives": [
+          "Use optional subtraction for field attempts only.",
+          "Require subtraction for every qualifying co-located attempt including facilities."
+        ],
+        "impact": "Changes both choice and eligible rolls.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-63": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          151,
+          578,
+          235
+        ],
+        "verbatim": "[22.63] Each Tank Delivery Squadron has no combat ratings of any type (see Case 22.64) and has no Stacking Points. They have a CPA of 25 as vehicles but may never voluntarily exceed that CPA or move into an Enemy Zone of Control. If alone in a hex and an Enemy combat unit places the TDS in its ZOC the TDS is eliminated. An eliminated TDS may be returned to play eight Game-Turns after its elimination.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ratings",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "No combat ratings or Stacking Points. Vehicle CPA is 25.",
+        "scope": "§22.63 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Tank Delivery Squadron"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "movement",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never voluntarily exceed 25 CPA or move into Enemy ZOC.",
+        "scope": "§22.63 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Tank Delivery Squadron"
+        ],
+        "timing": "During movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "loss",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "An Enemy combat unit placing an isolated TDS in its ZOC eliminates it.",
+        "scope": "§22.63 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Enemy combat unit"
+        ],
+        "timing": "When placed in Enemy ZOC",
+        "preconditions": [
+          "TDS alone in hex",
+          "Enemy combat unit projects ZOC there"
+        ],
+        "legal_choices": null,
+        "effects": [
+          "Eliminate the TDS."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "return",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "An eliminated squadron can return eight Game-Turns after elimination.",
+        "scope": "§22.63 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Eight Game-Turns after elimination",
+        "preconditions": null,
+        "legal_choices": [
+          "Return eliminated TDS to play"
+        ],
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-64",
+        "relation": "explicit",
+        "reason": "The Desert Tank Delivery Organization"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-64": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          235,
+          578,
+          283
+        ],
+        "verbatim": "[22.64] Each TDS may hold up to three TOE Strength Points of Tanks as Reserves and still maintain a Stacking Point value of “0”. These Reserve TOE Tank Points are treated the same as any Tank Replacement Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "reserve",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Carry up to three tank TOE Strength Points as Reserves.",
+        "scope": "§22.64 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Each Tank Delivery Squadron"
+        ],
+        "timing": "While holding reserves",
+        "preconditions": null,
+        "legal_choices": [
+          "Hold up to three reserve points"
+        ],
+        "effects": [
+          "Stacking remains 0.",
+          "Treat reserves as Tank Replacement Points."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-2",
+        "relation": "context",
+        "reason": "Replacement Points"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-65": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          283,
+          578,
+          358
+        ],
+        "verbatim": "[22.65] In addition to the above capabilities, DTS’s may Tow Brokendown or Destroyed Tanks back to a Facility at a movement rate of 20 CP’s (as opposed to the normal 10 for towing). DTS’s may tow up to three TOE’s of tanks (in addition to any Reserves); it still has a Stacking Point Value of “0”. DTS’s may not attempt Field Repair in a turn in which they tow.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "tow",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Tow broken down or destroyed tanks back to a Facility at 20 CPs versus the usual 10.",
+        "scope": "§22.65 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Tank Delivery Squadron"
+        ],
+        "timing": "When towing",
+        "preconditions": null,
+        "legal_choices": [
+          "Tow up to three tank TOEs in addition to reserves"
+        ],
+        "effects": [
+          "Stacking remains 0."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exclusive",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "No Field Repair attempt in a turn in which the squadron tows.",
+        "scope": "§22.65 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Tank Delivery Squadron"
+        ],
+        "timing": "Same turn as towing",
+        "preconditions": [
+          "Squadron tows"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-63",
+        "relation": "context",
+        "reason": "Towing"
+      },
+      {
+        "target": "rule-22-66",
+        "relation": "context",
+        "reason": "The Desert Tank Delivery Organization"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan prints DTS’s throughout this case and TDS’s in the adjacent cases. The rate appears as CP’s with a stray mark above the line."
+    ],
+    "issues": [
+      {
+        "id": "turn",
+        "reading": "body",
+        "description": "The restriction says “turn” while §22.66 uses OpStage.",
+        "alternatives": [
+          "Bar field repairs for the whole Game-Turn.",
+          "Bar only during the towing Operations Stage."
+        ],
+        "impact": "Changes later repair eligibility.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-66": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          358,
+          578,
+          390
+        ],
+        "verbatim": "[22.66] TDS’s that have, for any reason, exceeded their CPA in a given OpStage may not attempt repairs in the ensuing OpStage. They may still tow.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "overrun",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exceeding CPA for any reason precludes repair attempts in the next Operations Stage.",
+        "scope": "§22.66 Commonwealth Tank Delivery Squadrons",
+        "actor": [
+          "Tank Delivery Squadron"
+        ],
+        "timing": "Ensuing Operations Stage",
+        "preconditions": [
+          "CPA exceeded in previous Operations Stage"
+        ],
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Towing remains permitted."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-22-7": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          390,
+          578,
+          470
+        ],
+        "verbatim": "[22.7] GERMAN MOBILE TANK REPAIR SQUAD The German Mobile Tank Repair Squad is treated exactly the same as the Commonwealth Desert Tank Delivery Squadrons, with the exception that they may repair only German Tanks (not Italian or captured Commonwealth). There is one German Mobile Tank Repair Squad counter.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "equivalence",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "One German Mobile Tank Repair Squad counter follows Commonwealth squadron rules.",
+        "scope": "§22.7 German Mobile Tank Repair Squad",
+        "actor": [
+          "German Mobile Tank Repair Squad"
+        ],
+        "timing": "As for the corresponding Commonwealth squadron activity",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Repair only German tanks. Italian and captured Commonwealth tanks are excluded."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-6",
+        "relation": "context",
+        "reason": "The Desert Tank Delivery Organization"
+      },
+      {
+        "target": "rule-22-44",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The printed heading is uppercase. The scan reads “Squadrons” where the copy has “Squadrpons”. September scan p. 4 right column uses Mobile Tank Recovery Squadron in Tripolitania [61.41] and Benghazi [62.41 and 63.41]."
+    ],
+    "issues": [
+      {
+        "id": "name",
+        "reading": "body",
+        "description": "The text and §22.8 use Repair Squad. §22.44 and September deployment additions use Recovery Squadron.",
+        "alternatives": [
+          "Identify the same specialized counter.",
+          "Leave the chart and scenario name unmatched."
+        ],
+        "impact": "Affects German field authority and deployment linkage.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-22-8": {
+    "author": "s11-repair-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          400,
+          470,
+          578,
+          499
+        ],
+        "verbatim": "[22.8] BROKEN DOWN VEHICLE REPAIR TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 103,
+        "column": 1,
+        "box_pt": [
+          20,
+          305,
+          395,
+          641
+        ],
+        "verbatim": "[22.8] BROKEN DOWN VEHICLE REPAIR TABLE\nField   Repair Facility\nDIE   Truck   AC/R   Tank/SPA/TD   Temporary   Major\n0, 1   2   1   25%   50%   75%\n2   1   0   10%*   33%   50%\n3   0   0   10%*   25%   50%\n4   0   0   10%*   25%   50%\n5   0   0   0%   10%*   33%\n6   0   0   0%   10%*   33%\n7   na   na   na   10%*   25%\n8   na   na   na   10%*   10%\nField, Repair Facility = The place in which the repair attempt is being made; AC/R = Armored Car/Recce; SPA = Self-propelled Artillery; TD = Tank Destroyer. 1 = One Light or Medium Truck Point is repaired; 2 = One Heavy Truck Point (or any combination of Medium and Light Truck Points equal to two) is repaired.\nAC/R: 1 TOE Strength Point of either armored cars or recce is repaired. %: That percentage of that type of vehicle is repaired, rounding fractions up. 10%* = If only attempting to repair a single TOE Strength Point, treat as a 0% (zero) result.\nDie Roll Modifications: Subtract one from the die roll if attempting to repair a broken down tank in the same hex as Tank Delivery Squadron or Mobile Tank Repair Squad. Add one to the die roll if the Facility is in a Major City hex whose Fortification Level is at present two. Add two to the die roll if attempting repairs at a repair facility in a Major City hex whose Fortification Level is at present one or zero.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "columns",
+        "readings": [
+          "body",
+          "table"
+        ],
+        "modality": "requirement",
+        "normalized": "Consult the field class or facility column by adjusted die result. Round fractions up by vehicle type.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "Starred 10% is zero for a single TOE Strength Point attempted.",
+          "Field entries at 7 and 8 are na."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "truck",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Field trucks use point counts.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "0–1 gives one Heavy or two Light/Medium Truck Points in any mix.",
+          "2 gives one Light or Medium Truck Point.",
+          "3–6 give zero."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Field AC/R combines armored cars and Recce.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "0–1 repairs one TOE Strength Point of either. 2–6 repair none."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "armor",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Field tanks, self-propelled artillery and tank destroyers use percentages.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "0–1 gives 25%, 2–4 give starred 10%, 5–6 give 0%."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "temporary",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Use the Temporary Facility column.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "0–1 gives 50%, 2 gives 33%, 3–4 give 25%, 5–8 give starred 10%."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "major",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Use the Major Facility column.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": [
+          "0–1 gives 75%, 2–4 give 50%, 5–6 give 33%, 7 gives 25%, 8 gives unstarred 10%."
+        ],
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "squad",
+        "readings": [
+          "table"
+        ],
+        "modality": "requirement",
+        "normalized": "Subtract 1 for a broken down tank sharing a hex with a Tank Delivery Squadron or Mobile Tank Repair Squad.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": null,
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      },
+      {
+        "id": "original",
+        "readings": [
+          "table"
+        ],
+        "modality": "requirement",
+        "normalized": "Original chart only. At a Major City facility add 1 for present level 2 or 2 for present level 1 or 0.",
+        "scope": "§22.8 broken down vehicle table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Repair Phase of each Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "effects": null,
+        "exceptions": [
+          "September correction 054 rejects these two additions and directs readers to §22.34. It leaves the squad subtraction intact."
+        ],
+        "costs": null,
+        "visibility": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-34",
+        "relation": "context",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-22-62",
+        "relation": "context",
+        "reason": "The Desert Tank Delivery Organization"
+      },
+      {
+        "target": "rule-22-26",
+        "relation": "context",
+        "reason": "Field Repairs"
+      },
+      {
+        "target": "rule-22-35",
+        "relation": "context",
+        "reason": "Facility Repairs"
+      },
+      {
+        "target": "rule-22-42",
+        "relation": "context",
+        "reason": "Repairing Destroyed Tanks"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy changes the heading to title case. September 1979 scan p. 2 left column, sep1979-054, “[22.8] (correction) The last two sentences, concerning additions to the dierolls, on the Table explanation are wrong. See Case 22.34 for the correct dieroll modifications.” The retyping indexes this in column 2."
+    ],
+    "issues": [
+      {
+        "id": "city",
+        "reading": "table",
+        "description": "September 1979 item 054 replaces the printed current-level additions.",
+        "alternatives": [
+          "Use current level as printed.",
+          "Use the levels lost under §22.34 as corrected."
+        ],
+        "impact": "May change the applicable percentage.",
+        "proposed": "Keep the base chart and apply §22.34 for the September reading.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "star",
+        "reading": "table",
+        "description": "Major result 8 has an unstarred 10%. §22.34 refers to §22.25 for rounding.",
+        "alternatives": [
+          "Apply normal rounding to unstarred 10%.",
+          "Ignore all 10% results for one point."
+        ],
+        "impact": "One point may be repaired or remain broken down.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
