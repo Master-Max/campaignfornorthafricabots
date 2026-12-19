@@ -1,0 +1,26 @@
+# S07 independent source review: supply forms
+
+2026-12-19. Scope: [original PDF p. 180](../../../source/CampaignNorthAfrica.pdf#page=180), panel 011, and [p. 181](../../../source/CampaignNorthAfrica.pdf#page=181), panel 113. I rendered and inspected the original pages before comparing the [catalog](../forms.json) and the corresponding SVG IDs. This is a bounded source review, not acceptance of S07 or G1. Rules below are provisional transcriptions, not an independent scan review of those rules.
+
+## Printed areas and catalog
+
+| Form and print | Catalog IDs | Count | Finding |
+|---|---|---:|---|
+| Supply Dump Control Sheet: 12 rows, columns Hex Nr., Supply Dump Nr., Ammo Pts., Fuel Pts., Stores Pts., Water Pts. | `dumps.01`–`dumps.12`, each `.hex`, `.number`, `.ammo`, `.fuel`, `.stores`, `.water` | 72 | All rows and columns represented. Pts. qualifies the four quantities on the print. |
+| Supply Requisition Form: 7 rows, Unit, “Empty” Trucks, Ammo, Fuel, Stores, Water, Replacement Points | `requests.01`–`requests.07`, each `.unit`, `.empty_trucks`, `.ammo`, `.fuel`, `.stores`, `.water`, `.replacement_points` | 49 | All rows and columns represented. Quotation marks around “Empty” are printed. |
+| Forces Supply Summary: Needed per Opstage, Stores (once a week), Total Trucks (Convoy Pts.), Fuel: Air Force, Fuel: Combat Units, Max., Min., Ammo: Combat Units, Air Force | `needed.stores_weekly`, `needed.truck_convoy_points`, `needed.air_fuel`, `needed.combat_fuel`, `needed.maximum_fuel`, `needed.minimum_fuel`, `needed.combat_ammo`, `needed.air_ammo` | 8 | All eight entry areas represented. Stores is explicitly once a week, despite the overall per-Opstage heading. |
+| Summary: Dump/Trucks (page __), Ammunition, Fuel, Stores, Water; 7 availability rows | `page`; `available.01`–`available.07`, each `.dump_or_trucks`, `.ammo`, `.fuel`, `.stores`, `.water` | 36 | All rows and page blank represented. `page` is in the column heading, not a separate table row. |
+
+Total: 165 catalog text fields; each ID occurs in its corresponding [dump](../../../assets/logs/supply-dump.svg), [requisition](../../../assets/logs/supply-requisition.svg), or [summary](../../../assets/logs/supply-summary.svg) SVG. No separately captioned notes area is visible on these three forms. Row counts describe one printed sheet, not game capacity; §4.5 permits copies. SVG field-ID coverage is not a pixel or complete typography certification. The cover note on p. 180 instructs cutting along dotted lines, permits limited personal photocopies, and encourages players to modify or redesign the playtest formats. Retain the source artwork and its note.
+
+## Use, knowledge and timing
+
+§§4.5–4.51 (p. 10) describe sheets as recording aids, allow alternative methods and copies, and say group ownership is presentation rather than exclusive use. §4.55 (p. 11) places these forms in the Logistics Commander's group: the dump sheet tracks locations and supplies; separate sheets for active and less-used dumps are suggested, and counter ID number has no effect. The Logistics Commander distributes requisition forms to Field Commanders and Air Marshals. §4.54 also says the Air Marshal usually uses a dump sheet for aircraft supply expenditures. The rule calls a similar summary the “General Supply Net Sheet”; the printed title is “Forces Supply Summary.” Their intended correspondence is plausible but the difference is preserved, not silently resolved.
+
+The summary distinguishes needs from currently available quantities; requisitions are requests, not evidence of delivery. Dump quantities are records of supplies, not proof that any particular record overrides another. §49.0 (p. 67) calls for tracking available fuel on dump and TOE sheets; §50.0 (p. 67) requires tracking ammunition by TOE strength point. §54.11–54.13 (p. 69) describes four supply types, natural city dumps, dummy dumps and a separate capacity chart; sheet row count is not storage capacity. §54.12 limits revelation of dummy dumps to enemy entry or bombing/strafing, and §4.5 notes secrecy of vital information. These do not establish a complete per-seat field access matrix. Exact access, reconciliation of inconsistent records, and authority of duplicated quantities remain unknown.
+
+The summary explicitly labels requirements per Operations Stage and stores once a week. The reviewed form itself specifies no other update or handoff schedule. Consumption and transfer timing must be checked under applicable logistics cases; no universal timing is inferred from a blank sheet. Historical changes beyond corrections in a particular record are not specified by these forms. The [source register](../../../ingestion/sources.md) keeps at-press addenda and later September material separate; no later amendment is adopted here. Review of all relevant amendments, capacity chart cells and precise transfer timing remains open.
+
+## Round-trip check
+
+Using `campaign.logs` in separate temporary paths, created each form, saved and reloaded a first-row identifier as string `001`, appended a correction to `002` and a second timestamped note, saved and reloaded. All three retained `002` and both entry notes in two history entries. This checks serialization and correction history, not visual fit, permissions, calculations or gameplay authority.
