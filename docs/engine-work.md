@@ -119,7 +119,7 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 | prisoners | build | assault-settlement | stores | §28 capture, guards, transfers and escape. | Act on a prisoner escort and conserve counts. |
 | raids | build | patrol | events dumps | §27 desert raiders and commandos, targets and return. | Act on a permitted raid without hidden target data. |
 | ground | build | local assault-settlement engagement-turn | prisoners raids formation land-barrage | Opposed movement and combat with §8 forced movement, §10 post-assault contact without a ZOC, reserves, losses, pursuit and both players’ portions. | Act for opposing forces through a complete Operations Stage. |
-| engagement-turn | build* | engagement land-clock | - | Carry the §32 Clear encounter through stages IV and V with the same clock, positions, stocks and survivors. Independent cases and implementation in parallel. No new formations, replacement or detailed supply. | Choose subsequent movement from surviving forces and stores, then replay to TurnEnd. |
+| engagement-turn | review* | engagement land-clock | - | Carry the §32 Clear encounter through stages IV and V with the same clock, positions, stocks and survivors. Check `0a40290` against [independent stage cases](../engine/fixtures/engagement-turn.md) `8a78ce7`, including end-of-turn recovery and both stage orders. No new formations, replacement or detailed supply. | Choose subsequent movement from surviving forces and stores, then replay to TurnEnd. |
 
 ## Air, naval and module substitutions
 
