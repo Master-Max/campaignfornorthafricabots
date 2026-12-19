@@ -59,7 +59,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "terminology-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the section heading and CASES region. September [3.0] addresses Pinned under §3.1.",
+      "at": "2026-12-19T16:00:39-05:00",
+      "digest": "ea0e84e8262519548fe7b0a88e7a63340cb0c2e44e2ef9c2ef7bab0a2620ac22"
+    }
   },
   "rule-3-1": {
     "author": "terminology-source-reader",
@@ -1828,7 +1834,13 @@
       "The printed air-pin duration and Reserve 1 wording are retained only as superseded text. §41.9 and September item 002 direct readers away from those effects."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "terminology-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Checked all 43 definitions, regions and 54 clauses against p. 5, the at-press clarification and September print. Original air-pin wording remains superseded. See docs/terminology-review.md for the scope and unresolved interactions.",
+      "at": "2026-12-19T16:00:39-05:00",
+      "digest": "6a6ee17e38baa54518741481839c327b5b9bd62a28e0143eb56215f2d299136f"
+    }
   },
   "addendum-3-1": {
     "author": "terminology-source-reader",
@@ -1931,6 +1943,12 @@
       "The reading copy labels the heading “[3.1] Addendum”. Print runs “[3.1] (clarification) Parent Unit.” directly into the text."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "terminology-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Confirmed the p. 45 distinction between attached and assigned counters against p. 5, §19.13 and September §§19.14 and 19.5. No truck-control priority follows here.",
+      "at": "2026-12-19T16:00:39-05:00",
+      "digest": "744610bcfcfb84b6b10c5e4e4698d9cf966ee58ee01118e44b8dee105245be35"
+    }
   }
 }
