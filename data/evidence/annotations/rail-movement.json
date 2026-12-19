@@ -43,7 +43,13 @@
       "The reading copy uses title case for the all-capitals heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Heading only on p. 15. No intervening general rule precedes §8.71.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "96db178bac324a237cde987d69539366176e11911da10f9557437e3fbd521eb9"
+    }
   },
   "rule-8-71": {
     "author": "rail-movement-first-reader",
@@ -203,7 +209,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Both lines and the historical aside match. Resolve absolute Commonwealth use against September §8.71 and conditional §54.4 access. The historical line remains excluded.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "3cee39285f3d273e777790ff5bb5e9f03820ba45d5f51a328c6a4bdb728d79c5"
+    }
   },
   "rule-8-72": {
     "author": "rail-movement-first-reader",
@@ -347,7 +359,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Frequency, distances and paired example match. Resolve mixed loads against §§54.31–33. Qualify the §5.2 reference since Player B repeats F through L with roles reversed, including phase J.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "a3ad9e0a6f728b653f4ab7baf170988138cbf558b4ad2b2307e0f5ad849e49af"
+    }
   },
   "rule-8-73": {
     "author": "rail-movement-first-reader",
@@ -514,7 +532,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Origin, prior expenditure, stop and route prohibitions match. Resolve September’s stage-wide exclusion of rail travelers from RP earnings against §6.24.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "f7c44b35f6243d846e9883023ef0aa6a59c7bb132d62b5dde33458a3fd007f83"
+    }
   },
   "rule-8-74": {
     "author": "rail-movement-first-reader",
@@ -592,7 +616,13 @@
       "Raw OCR opens the case label with a brace instead of a square bracket."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "One use each way. The eastbound unit and westbound alternative are illustrative, as confirmed by the converse §8.72 example.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "0a97f2c8b403edd654d5c683aa3578fb52f96dd7336cffaa4d9e80c486789062"
+    }
   },
   "rule-8-75": {
     "author": "rail-movement-first-reader",
@@ -724,7 +754,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Two Stacking Points and brigade breakdown match. Print says §49.3, which addresses evaporation and spillage. Reconcile §32.34 supply units with §54.32 tonnage by module.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "1c8fac4ef937a7c4926e47fd86e44f67990875a49fa58a1b4eea5f0c9a8f6552"
+    }
   },
   "rule-8-76": {
     "author": "rail-movement-first-reader",
@@ -805,7 +841,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Repair and construction are distinct prerequisites. §§8.47 and 24.6 match. At-press §27.52 protects railroads from raids and does not change the entry test.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "c847e08887e6ceca072e420f4035380913c9a9a200ab1e91df2637720d3ebebd"
+    }
   },
   "rule-8-77": {
     "author": "rail-movement-first-reader",
@@ -899,7 +941,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Anywhere pickup and drop-off remain conditional throughout. Resolve the unqualified CP restriction against §§8.73 and 8.11 without assuming a zero cost.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "e9114d6ee949bbe168ea4d382c946cfe75a6d145804dd761f9bb9ccc2ed1de8d"
+    }
   },
   "rule-8-78": {
     "author": "rail-movement-first-reader",
@@ -960,6 +1008,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "The cutoff is west of any occupied rail hex and requires an Axis combat unit. Control under §54.41 is a separate test.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "b7f6e4ef546fd1811b896d0e59de6c15f6e926e29312d27c9e7b404f736f6cff"
+    }
   }
 }

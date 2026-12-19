@@ -43,7 +43,13 @@
       "The printed heading is in capitals. The reading copy uses title case."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Heading only on p. 16. The first paragraph is numbered §8.81.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "b049265ef92f1afdada6c37cfdca6a51989990af7affa7a8a9fcbd017bc2221d"
+    }
   },
   "rule-8-81": {
     "author": "tripoli-tunisia-first-reader",
@@ -107,7 +113,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Four regional names, section A and the separate function of the smaller transit boxes match.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "1e3020ff776fe523533bc878b29c16a402f89c78d7c93dada6f12d17a485b35b"
+    }
   },
   "rule-8-82": {
     "author": "tripoli-tunisia-first-reader",
@@ -177,7 +189,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "The exclusive entry class and absolute Commonwealth land and sea exclusion both match. The final line is legible at the lower crop edge.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "abfccd50d72475db6d548d2a6cb0fbc7cede48466669122636ac4b2d58fbe43d"
+    }
   },
   "rule-8-83": {
     "author": "tripoli-tunisia-first-reader",
@@ -337,7 +355,13 @@
       "The repeated “and the boxes” and the forms “Operation Stages” and “Operations Stage” follow the scan."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Air chart, repeated wording, exact CPA per moving stage, motorized fuel obligation and breakdown exemption match. §21.15 confirms the exemption. Chart p. 71 caps movement at Basic CPA.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "b7f3bb1058e5d971c6bfebec7573b371577dd90e93c4fb099803d44dfc9c770f"
+    }
   },
   "rule-8-84": {
     "author": "tripoli-tunisia-first-reader",
@@ -520,7 +544,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Print supports the one-stage placement, fuel, transit progress, pauses and reversal, including the apparent typo “Operations State”. Resolve Nofilia versus A2802 and the missing CPA 21–24 band before assigning rates.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "fe0f13bcb96f965351307436e2a24c0beeed37ae5ba53502f22e052b83db50b9"
+    }
   },
   "rule-8-85": {
     "author": "tripoli-tunisia-first-reader",
@@ -656,7 +686,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Both columns form one departure condition. Arrival uses the nearest Road hex. Spreading is optional above five points and the 5/5/3 example is illustrative.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "ebf188f355b1a3b2fc800c6bbb697b0fe6e4a33d0bbb8fd094dd08fd4dd3ac64"
+    }
   },
   "rule-8-86": {
     "author": "tripoli-tunisia-first-reader",
@@ -722,7 +758,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Both classes are held in the original. September reverses the rule for “reinforcements, etc.” Resolve whether replacements share the permission.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "a3cb85483e43bc80b7b542f7743cf60010cca89651dd31a6a9f7cbb8792a68cf"
+    }
   },
   "rule-8-87": {
     "author": "tripoli-tunisia-first-reader",
@@ -832,7 +874,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Stacking and Water cover both box groups. The air facilities, non-transferrable supplies and crews apply to the regional boxes only.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "01aff825dbc18774ef70488f7413fd29de8fa12aecb0554b8225b5d6c0f10abf"
+    }
   },
   "rule-8-88": {
     "author": "tripoli-tunisia-first-reader",
@@ -899,7 +947,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "Unlimited dump capacity and the entire-stage movement ban for either loading or unloading match both vehicle categories.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "6702f9a555a587639508e9e94af61bb7f299f53fe04ffc22ac519fc30d690b73"
+    }
   },
   "rule-8-89": {
     "author": "tripoli-tunisia-first-reader",
@@ -956,6 +1010,12 @@
       "The pointer on p. 16 prints “Land Units”. The chart title on p. 71 and the reference in §8.84 use “Land Unit”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-rail-offmap-independent-reader",
+      "outcome": "accepted",
+      "notes": "The plural pointer leads to the singular chart title on p. 71. Acceptance covers the pointer only, leaving the §8.84 issues open.",
+      "at": "2026-12-19T15:51:26-05:00",
+      "digest": "372e33d5047aca8771c32f3f3011f65d3cb9a66b13f6c11e6c7a718884851ce6"
+    }
   }
 }
