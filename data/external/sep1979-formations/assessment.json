@@ -1,0 +1,654 @@
+{
+  "source": {
+    "url": "https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf",
+    "sha256": "293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e",
+    "reader_sha256": {
+      "a": "74e25628dd8a8f8188b170def5a4cc9c2f23edfbe9dc26408b12a502b72690c3",
+      "b": "eaac0d226432e69369f5e7c762bc077e111c4637c1ee506ab1ad122f7bc80799"
+    },
+    "columns": [
+      "Notes",
+      "Unit",
+      "Counter Abbreviation",
+      "ID Code",
+      "TOE & Weapon System(s)",
+      "Arrives"
+    ],
+    "comparison": "Headers and all rows agree. Both notes agree in meaning."
+  },
+  "local": {
+    "pdf": "source/CampaignNorthAfrica.pdf",
+    "sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "counters": "data/semantic/counters.jsonl",
+    "guide_page": 91,
+    "front_page": 182,
+    "basis": "Italian ground front label matches only. All links are candidates."
+  },
+  "formations": {
+    "61": {
+      "page": 3,
+      "number": "61st",
+      "name": "Sirte",
+      "type": "Semi-motorized",
+      "morale": "-1",
+      "region": "upper",
+      "rows": {
+        "sep1979-61-01": {
+          "note": "",
+          "unit": "61st Sirte Div HQ",
+          "abbreviation": "61 Srt",
+          "id_code": "b",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r08-c10"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-02": {
+          "note": "",
+          "unit": "69th Infantry Regt HQ",
+          "abbreviation": "69",
+          "id_code": "h",
+          "toe": "1 x 65/17 Gun",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c01"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-03": {
+          "note": "",
+          "unit": "I/69 Infantry Bn",
+          "abbreviation": "I/69",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c03"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-04": {
+          "note": "",
+          "unit": "II/69 Infantry Bn",
+          "abbreviation": "II/69",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c04"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-05": {
+          "note": "",
+          "unit": "III/69 Infantry Bn",
+          "abbreviation": "III/69",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c05"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-06": {
+          "note": "",
+          "unit": "70th Infantry Regt HQ",
+          "abbreviation": "70",
+          "id_code": "h",
+          "toe": "1 x 65/17 Gun",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c02"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-07": {
+          "note": "",
+          "unit": "I/70 Infantry Bn",
+          "abbreviation": "I/70",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c06"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-08": {
+          "note": "",
+          "unit": "II/70 Infantry Bn",
+          "abbreviation": "II/70",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c07"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-09": {
+          "note": "",
+          "unit": "III/70 Infantry Bn",
+          "abbreviation": "III/70",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r09-c08"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-10": {
+          "note": "",
+          "unit": "61st Machinegun Bn",
+          "abbreviation": "61",
+          "id_code": "bb",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r06-c15",
+            "s01-r09-c09",
+            "s01-r09-c10",
+            "s01-r10-c02"
+          ],
+          "ambiguous_label": true,
+          "other_parent_ids": [
+            "s01-r06-c15"
+          ],
+          "at_press": "p45 section 1 A: 61 and 62 HQ belong to 102"
+        },
+        "sep1979-61-11": {
+          "note": "",
+          "unit": "61st Anti-tank Coy",
+          "abbreviation": "61",
+          "id_code": "rr",
+          "toe": "2 x 47/32 Gun",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r06-c15",
+            "s01-r09-c09",
+            "s01-r09-c10",
+            "s01-r10-c02"
+          ],
+          "ambiguous_label": true,
+          "other_parent_ids": [
+            "s01-r06-c15"
+          ],
+          "at_press": "p45 section 1 A: 61 and 62 HQ belong to 102"
+        },
+        "sep1979-61-12": {
+          "note": "",
+          "unit": "43rd Artillery Regt",
+          "abbreviation": "43",
+          "id_code": "kk",
+          "toe": "6 x 75/27 Gun, 3 x 100/17 Howitzer, 6 x Light AA",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r10-c01"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-61-13": {
+          "note": "",
+          "unit": "61st Engineer Bn",
+          "abbreviation": "61",
+          "id_code": "bbb",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r06-c15",
+            "s01-r09-c09",
+            "s01-r09-c10",
+            "s01-r10-c02"
+          ],
+          "ambiguous_label": true,
+          "other_parent_ids": [
+            "s01-r06-c15"
+          ],
+          "at_press": "p45 section 1 A: 61 and 62 HQ belong to 102"
+        },
+        "sep1979-61-14": {
+          "note": "",
+          "unit": "61st Bersaglieri Mitrg Coy",
+          "abbreviation": "61 Brs",
+          "id_code": "aaa",
+          "toe": "N",
+          "arrives": "3/10",
+          "candidate_ids": [
+            "s01-r10-c03"
+          ],
+          "ambiguous_label": false
+        }
+      }
+    },
+    "62": {
+      "page": 3,
+      "number": "62nd",
+      "name": "Marmarica",
+      "type": "Semi-motorized",
+      "morale": "-1",
+      "region": "lower",
+      "rows": {
+        "sep1979-62-01": {
+          "note": "",
+          "unit": "62nd Marmarica Div HQ",
+          "abbreviation": "62 Mrm",
+          "id_code": "b",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c04"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-02": {
+          "note": "",
+          "unit": "115th Infantry Regt HQ",
+          "abbreviation": "115",
+          "id_code": "h",
+          "toe": "1 x 65/17 Gun",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c05"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-03": {
+          "note": "",
+          "unit": "I/115 Infantry Bn",
+          "abbreviation": "I/115",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c07"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-04": {
+          "note": "",
+          "unit": "II/115 Infantry Bn",
+          "abbreviation": "II/115",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c08"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-05": {
+          "note": "",
+          "unit": "III/115 Infantry Bn",
+          "abbreviation": "III/115",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c09"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-06": {
+          "note": "",
+          "unit": "116th Infantry Regt HQ",
+          "abbreviation": "116",
+          "id_code": "h",
+          "toe": "1 x 65/17 Gun",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c06"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-07": {
+          "note": "",
+          "unit": "I/116 Infantry Bn",
+          "abbreviation": "I/116",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r10-c10"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-08": {
+          "note": "",
+          "unit": "II/116 Infantry Bn",
+          "abbreviation": "II/116",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c11"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-09": {
+          "note": "",
+          "unit": "III/116 Infantry Bn",
+          "abbreviation": "III/116",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c12"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-10": {
+          "note": "",
+          "unit": "62nd Machinegun Bn",
+          "abbreviation": "62",
+          "id_code": "bb",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c13",
+            "s01-r01-c14",
+            "s01-r01-c16",
+            "s01-r06-c16"
+          ],
+          "ambiguous_label": true,
+          "other_parent_ids": [
+            "s01-r06-c16"
+          ],
+          "at_press": "p45 section 1 A: 61 and 62 HQ belong to 102"
+        },
+        "sep1979-62-11": {
+          "note": "",
+          "unit": "62nd Anti-tank Coy",
+          "abbreviation": "62",
+          "id_code": "rr",
+          "toe": "2 x 47/32 Gun",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c13",
+            "s01-r01-c14",
+            "s01-r01-c16",
+            "s01-r06-c16"
+          ],
+          "ambiguous_label": true,
+          "other_parent_ids": [
+            "s01-r06-c16"
+          ],
+          "at_press": "p45 section 1 A: 61 and 62 HQ belong to 102"
+        },
+        "sep1979-62-12": {
+          "note": "",
+          "unit": "44th Artillery Regt",
+          "abbreviation": "44",
+          "id_code": "kk",
+          "toe": "6 x 75/27 Gun, 3 x 105/28 Gun, 3 x Light AA",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c15"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-62-13": {
+          "note": "",
+          "unit": "62nd Engineer Bn",
+          "abbreviation": "62",
+          "id_code": "bbb",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c13",
+            "s01-r01-c14",
+            "s01-r01-c16",
+            "s01-r06-c16"
+          ],
+          "ambiguous_label": true,
+          "other_parent_ids": [
+            "s01-r06-c16"
+          ],
+          "at_press": "p45 section 1 A: 61 and 62 HQ belong to 102"
+        },
+        "sep1979-62-14": {
+          "note": "a",
+          "unit": "LXII(L) Tank Bn",
+          "abbreviation": "LXII(L)",
+          "id_code": "",
+          "toe": "",
+          "arrives": "D",
+          "candidate_ids": [
+            "s02-r06-c03"
+          ],
+          "ambiguous_label": false,
+          "parent": "Libyan Tank Command",
+          "initial_attachment": "62",
+          "local_oa": {
+            "page": 149,
+            "note": "b",
+            "regiment": "Aresca",
+            "id_code": "k",
+            "toe": "9 x CV33"
+          },
+          "local_deployment": {
+            "page": 78,
+            "case": "60.31",
+            "hex": "C3918"
+          }
+        }
+      }
+    },
+    "63": {
+      "page": 4,
+      "number": "63rd",
+      "name": "Cirene",
+      "type": "Semi-motorized",
+      "morale": "-1",
+      "region": "lower",
+      "rows": {
+        "sep1979-63-01": {
+          "note": "",
+          "unit": "63rd Cirene Div HQ",
+          "abbreviation": "63 Cir",
+          "id_code": "b",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c17"
+          ],
+          "ambiguous_label": false,
+          "at_press": "p45 section 1 A: missing HQ stripe"
+        },
+        "sep1979-63-02": {
+          "note": "",
+          "unit": "157th Infantry Regt HQ",
+          "abbreviation": "157",
+          "id_code": "h",
+          "toe": "1 x 65/17 Gun",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c18"
+          ],
+          "ambiguous_label": false,
+          "at_press": "p45 section 1 A: missing HQ stripe"
+        },
+        "sep1979-63-03": {
+          "note": "",
+          "unit": "I/157 Infantry Bn",
+          "abbreviation": "I/157",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c20"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-04": {
+          "note": "",
+          "unit": "II/157 Infantry Bn",
+          "abbreviation": "II/157",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c11"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-05": {
+          "note": "",
+          "unit": "III/157 Infantry Bn",
+          "abbreviation": "III/157",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c12"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-06": {
+          "note": "",
+          "unit": "158th Infantry Regt HQ",
+          "abbreviation": "158",
+          "id_code": "h",
+          "toe": "1 x 65/17 Gun",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r01-c19"
+          ],
+          "ambiguous_label": false,
+          "at_press": "p45 section 1 A: missing HQ stripe"
+        },
+        "sep1979-63-07": {
+          "note": "",
+          "unit": "I/158 Infantry Bn",
+          "abbreviation": "I/158",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c13"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-08": {
+          "note": "",
+          "unit": "II/158 Infantry Bn",
+          "abbreviation": "II/158",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c14"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-09": {
+          "note": "",
+          "unit": "III/158 Infantry Bn",
+          "abbreviation": "III/158",
+          "id_code": "u",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c15"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-10": {
+          "note": "",
+          "unit": "63rd Machinegun Bn",
+          "abbreviation": "63",
+          "id_code": "bb",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c16",
+            "s01-r02-c17",
+            "s01-r02-c19"
+          ],
+          "ambiguous_label": true
+        },
+        "sep1979-63-11": {
+          "note": "",
+          "unit": "63rd Anti-tank Coy",
+          "abbreviation": "63",
+          "id_code": "rr",
+          "toe": "2 x 47/32 Gun",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c16",
+            "s01-r02-c17",
+            "s01-r02-c19"
+          ],
+          "ambiguous_label": true
+        },
+        "sep1979-63-12": {
+          "note": "",
+          "unit": "45th Artillery Regt",
+          "abbreviation": "45",
+          "id_code": "kk",
+          "toe": "6 x 75/18 Gun-Howitzer, 3 x 100/17 Howitzer, 3 x Light AA",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c18"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-13": {
+          "note": "",
+          "unit": "63rd Engineer Bn",
+          "abbreviation": "63",
+          "id_code": "bbb",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c16",
+            "s01-r02-c17",
+            "s01-r02-c19"
+          ],
+          "ambiguous_label": true
+        },
+        "sep1979-63-14": {
+          "note": "",
+          "unit": "63rd Bersaglieri Mitrg Coy",
+          "abbreviation": "63 Brs",
+          "id_code": "aaa",
+          "toe": "N",
+          "arrives": "D",
+          "candidate_ids": [
+            "s01-r02-c20"
+          ],
+          "ambiguous_label": false
+        },
+        "sep1979-63-15": {
+          "note": "a",
+          "unit": "LXIII(L) Tank Bn",
+          "abbreviation": "LXIII(L)",
+          "id_code": "",
+          "toe": "",
+          "arrives": "D",
+          "candidate_ids": [
+            "s02-r06-c04"
+          ],
+          "ambiguous_label": false,
+          "parent": "Libyan Tank Command",
+          "initial_attachment": "63",
+          "local_oa": {
+            "page": 149,
+            "note": "b",
+            "regiment": "Aresca",
+            "id_code": "k",
+            "toe": "9 x CV33"
+          },
+          "local_deployment": {
+            "page": 78,
+            "case": "60.31",
+            "hex": "C4120"
+          }
+        }
+      }
+    }
+  }
+}
