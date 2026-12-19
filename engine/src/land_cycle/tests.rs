@@ -140,6 +140,10 @@ fn stacking_the_anchor_changes_the_next_seats_route_and_contact() {
         path(&["B1225", "B1224", "B1223", "B1222"]),
     );
     assert_eq!(stop.controlled, Some(true));
+    assert_eq!(
+        stop.entry_control.last().unwrap().by_counter,
+        [Some(true); 2]
+    );
     assert_eq!(stop.tank.movement.remaining_half_cp, 18);
     assert_eq!(stop.tank.tank.cumulative_half_bp, 24);
     assert_eq!(stop.supply.unwrap().fuel, 58);
@@ -466,6 +470,7 @@ fn private_defender_order_charges_once_then_real_own_movement_uses_same_ledger()
     assert!(!view.paid);
     let reply = reply(&mut g, Commonwealth, path(&["B1225", "B1125", "B1124"]));
     assert_eq!(reply.controlled, None);
+    assert!(reply.entry_control.is_empty());
     assert!(!reply.pending_response);
     assert_eq!(reply.tank.movement.hex, "B1124");
     assert_eq!(reply.tank.movement.remaining_half_cp, 22);
@@ -728,4 +733,82 @@ fn identical_final_locations_hide_opposing_route_draw_and_stock() {
         direct.settled_view(Axis).unwrap(),
         detour.settled_view(Axis).unwrap()
     );
+}
+
+#[test]
+fn intermediate_entry_answers_survive_a_clear_destination_only_on_accepted_orders() {
+    let setup = Setup::practice();
+    let mut g = first(setup.clone());
+    let passed = act(&mut g, Axis, Pass);
+    assert!(passed.entry_control.is_empty());
+    act(&mut g, Axis, Finish);
+    let prompt = g.view(Commonwealth).unwrap();
+    assert_eq!(prompt.enemy_hexes, ["B1219", "B1221"]);
+    let route = path(&["B1225", "B1224", "B1223", "B1222", "B1123"]);
+    assert_eq!(
+        g.submit(Axis, prompt.revision, route.clone()),
+        Err(Reject::WrongSeat)
+    );
+    assert_eq!(
+        g.submit(Commonwealth, prompt.revision - 1, route.clone()),
+        Err(Reject::Stale)
+    );
+    // The same qualifying entry followed by an illegal jump has no receipt.
+    reject(
+        &mut g,
+        Commonwealth,
+        path(&["B1225", "B1224", "B1223", "B1222", "B1125"]),
+        Reject::Path,
+    );
+    assert_eq!(g.view(Commonwealth), Some(prompt));
+    let moved = act(&mut g, Commonwealth, route);
+    assert_eq!(moved.controlled, None);
+    assert_eq!(
+        moved.entry_control,
+        ["B1224", "B1223", "B1222", "B1123"].map(|hex| ControlAt {
+            hex: hex.into(),
+            by_counter: [None, (hex == "B1222").then_some(false)],
+        })
+    );
+    assert!(g.view(Axis).is_none());
+    assert!(g.view(Commonwealth).unwrap().start_control.is_none());
+    let mut tape = g.audit().clone();
+    let count = tape.attempts.len();
+    LandCycle::replay_complete(setup.clone(), &tape, count).unwrap();
+    tape.attempts
+        .last_mut()
+        .unwrap()
+        .result
+        .as_mut()
+        .unwrap()
+        .entry_control
+        .remove(2);
+    assert_eq!(LandCycle::replay(setup, &tape).err(), Some(count));
+}
+
+#[test]
+fn repeated_visits_and_both_phasing_segment_start_locations() {
+    let mut g = first(Setup::practice());
+    act(&mut g, Axis, Pass);
+    act(&mut g, Axis, Finish);
+    let moved = act(
+        &mut g,
+        Commonwealth,
+        path(&["B1225", "B1224", "B1223", "B1222", "B1123", "B1222"]),
+    );
+    assert_eq!(moved.controlled, Some(false));
+    assert_eq!(moved.entry_control[2], moved.entry_control[4]);
+    assert_eq!(moved.entry_control[4].by_counter, [None, Some(false)]);
+    act(&mut g, Commonwealth, Repeat);
+    let start = g.view(Commonwealth).unwrap().start_control.unwrap();
+    assert_eq!(start[0], moved.entry_control[4]);
+    assert_eq!(start[1].by_counter, [None, None]);
+    act(&mut g, Commonwealth, Pass);
+    act(&mut g, Commonwealth, Finish);
+    assert!(g.view(Axis).unwrap().start_control.is_none());
+    act(&mut g, Axis, Order(Choice::First));
+    let start = g.view(Axis).unwrap().start_control.unwrap();
+    assert_eq!(start[0].by_counter, [None, None]);
+    assert_eq!(start[1].hex, "B1221");
+    assert_eq!(start[1].by_counter, [Some(false), None]);
 }

@@ -14,7 +14,11 @@
 //! The host binds each call to the authenticated side and game. Only View,
 //! ReactionView, Action, Feedback and the owner's settled view belong on
 //! the seat interface. Counter locations are visible (§§3.61–62 addenda),
-//! enemy contents are private.
+//! enemy contents are private. §10.16 start answers accompany the Movement
+//! prompt. A complete accepted route returns its entry answers in order,
+//! before any Reaction reply. The enemy is stationary throughout that route.
+//! Whether an answer should allow revision of a remaining path mid-order,
+//! or require a new report after Reaction changes control, remains open.
 //! No generic phase acknowledgments. Halt before crossing unresolved work.
 //! Compare engine/fixtures/{land-turn,transit,land-costs,opposed-land}.md.
 
@@ -123,6 +127,8 @@ pub struct View {
     pub paid: bool,
     pub friendly_foot: String,
     pub enemy_hexes: [String; 2],
+    /// Only at a phasing Movement prompt. Own tank, then stationary foot.
+    pub start_control: Option<[ControlAt; 2]>,
     pub weather: Option<Weather>,
 }
 
@@ -139,11 +145,23 @@ pub enum Reject {
     Referee,
 }
 
+/// §10.16 for one visited hex. Slots match the public, sorted enemy_hexes
+/// on the original Movement prompt. None means outside potential reach.
+/// No class, private roster order or strength calculation is disclosed.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct ControlAt {
+    pub hex: String,
+    pub by_counter: [Option<bool>; 2],
+}
+
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Feedback {
     pub tank: StopView,
     pub supply: Option<SupplyUnit>,
-    /// Only at an actual entry into a potentially controlled hex (§10.16).
+    /// One row per accepted phasing entry, excluding the origin. Repeated
+    /// visits retain their own rows. Empty for other actions and Reaction.
+    pub entry_control: Vec<ControlAt>,
+    /// As before, only the destination answer, if any counter could reach.
     pub controlled: Option<bool>,
     /// The adjacent entry has committed. CP, BP and supply are current,
     /// but mobility is still the pre-check value until Reaction is settled.
@@ -300,6 +318,11 @@ impl LandCycle {
             paid: own.paid(),
             friendly_foot: own.foot.clone(),
             enemy_hexes: self.enemy_hexes(actor),
+            start_control: (prompt == Prompt::Movement).then(|| {
+                own.positions().map(|hex| {
+                    self.control_at(actor, &hex, crate::contact::Trigger::PhasingSegmentStart)
+                })
+            }),
             weather: self.weather,
         })
     }
@@ -310,6 +333,19 @@ impl LandCycle {
         let mut hexes = self.columns[index(actor.other())].positions();
         hexes.sort();
         hexes
+    }
+
+    fn control_at(&self, actor: Side, hex: &str, trigger: crate::contact::Trigger) -> ControlAt {
+        use crate::contact::{disclosure, Control};
+        // §10.11. In this rehearsal the two organized battalions project
+        // together when stacked. A lone counter cannot project by itself.
+        let projects = self.columns[index(actor.other())].control(hex) == Control::Controlled;
+        ControlAt {
+            hex: hex.into(),
+            by_counter: self
+                .enemy_hexes(actor)
+                .map(|source| disclosure(trigger, column::adjacent(&source, hex), projects)),
+        }
     }
 
     /// Host only.
@@ -447,12 +483,21 @@ impl LandCycle {
                 tank.tank.mobile = before.mobile;
                 tank.tank.broken = before.broken;
             }
+            let entry_control = match &action {
+                Action::Move(path) if !reaction_reply => path[1..]
+                    .iter()
+                    .map(|hex| self.control_at(actor, hex, crate::contact::Trigger::PhasingEntry))
+                    .collect::<Vec<_>>(),
+                _ => Vec::new(),
+            };
+            let controlled = entry_control
+                .last()
+                .and_then(|at| at.by_counter.into_iter().flatten().reduce(|a, b| a || b));
             Feedback {
                 tank,
                 supply: own.supply.clone(),
-                controlled: stop
-                    .filter(|_| !reaction_reply)
-                    .and_then(|_| own.on_entry(&self.columns[index(actor.other())])),
+                entry_control,
+                controlled,
                 pending_response,
             }
         });

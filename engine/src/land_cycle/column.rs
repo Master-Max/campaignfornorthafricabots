@@ -211,15 +211,6 @@ impl Column {
         }
     }
 
-    pub(super) fn on_entry(&self, enemy: &Column) -> Option<bool> {
-        let dest = self.tank().movement.hex;
-        contact::disclosure(
-            contact::Trigger::PhasingEntry,
-            enemy.positions().iter().any(|hex| adjacent(hex, &dest)),
-            enemy.control(&dest) == Control::Controlled,
-        )
-    }
-
     pub(super) fn site(&self, control: Control, dest: &str) -> Site {
         Site {
             enemy: control,
