@@ -1,0 +1,1287 @@
+{
+  "source_id": "spi-sep1979",
+  "sha256": "5db539e1fac4aea3ef152370fb732f1938307fe4b2d47ad93eb605db0a09f0fb",
+  "status": "unverified transcription leads; original printed errata not checked",
+  "coverage": "Four pages, all three columns each; one entry per heading except 4.44b numbered items are separate",
+  "entries": [
+    {
+      "id": "sep1979-001",
+      "page": 1,
+      "column": 1,
+      "kind": "map",
+      "target": "Map \"D\": Hexside 2228/2328",
+      "description": "Add an escarpment on the indicated hexside.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-002",
+      "page": 1,
+      "column": 1,
+      "kind": "rule",
+      "target": "3.0",
+      "description": "Pinned definition for air bombardment refers to 41.9.",
+      "local_anchors": [
+        "rule-3-0"
+      ]
+    },
+    {
+      "id": "sep1979-003",
+      "page": 1,
+      "column": 1,
+      "kind": "rule",
+      "target": "3.36",
+      "description": "HQ without combat values differs from HQ with parenthesized values; see 15.17.",
+      "local_anchors": [
+        "rule-3-36"
+      ]
+    },
+    {
+      "id": "sep1979-004",
+      "page": 1,
+      "column": 1,
+      "kind": "rule",
+      "target": "3.4",
+      "description": "Parenthesized strengths apply when attacked alone or with only similarly parenthesized units.",
+      "local_anchors": [
+        "rule-3-4"
+      ]
+    },
+    {
+      "id": "sep1979-005",
+      "page": 1,
+      "column": 1,
+      "kind": "note",
+      "target": "4.3",
+      "description": "No loose chart sheets are supplied.",
+      "local_anchors": [
+        "rule-4-3"
+      ]
+    },
+    {
+      "id": "sep1979-006",
+      "page": 1,
+      "column": 1,
+      "kind": "chart",
+      "target": "4.4b",
+      "description": "Z506 range is 110.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-007",
+      "page": 1,
+      "column": 1,
+      "kind": "table",
+      "target": "4.43a)",
+      "description": "Add 42d RTR at GT 28 OpS 2, T: 4M; withdraw 32nd Army Tank Bde at GT 64 OpS 2, Tpt 20/15; replace 76/2 reference to 2/68.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-008",
+      "page": 1,
+      "column": 2,
+      "kind": "chart",
+      "target": "4.44a",
+      "description": "Gladiator fuel consumption is 1.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-009",
+      "page": 1,
+      "column": 2,
+      "kind": "table",
+      "target": "4.44b",
+      "description": "OA sheets omitted for Italian Sirte, Cirene and Marmarica divisions; absent before February 1941.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-010",
+      "page": 1,
+      "column": 2,
+      "kind": "counter",
+      "target": "4.44b",
+      "description": "1st Buffs and 1st Hampshires start assigned to Matruh Garrison in campaign and Italian scenarios.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-011",
+      "page": 1,
+      "column": 2,
+      "kind": "table",
+      "target": "4.44b",
+      "description": "French Motor Marine Company arrival date is D.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-012",
+      "page": 1,
+      "column": 2,
+      "kind": "chart",
+      "target": "4.44b",
+      "description": "CW Air Characteristics legend uses R for reconnaissance, not F.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-013",
+      "page": 1,
+      "column": 2,
+      "kind": "chart",
+      "target": "4.44b",
+      "description": "Italian Re.2000 characteristics likely left in despite no scenario or reinforcement appearance.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-014",
+      "page": 1,
+      "column": 2,
+      "kind": "counter",
+      "target": "4.44b",
+      "description": "German 362 Artillery Battery ID code is x, not w.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-015",
+      "page": 1,
+      "column": 2,
+      "kind": "chart",
+      "target": "4.44c",
+      "description": "Bf.109E lacks D capability; Bf.110 fighter maneuver is 32 on night missions, 30 otherwise.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-016",
+      "page": 1,
+      "column": 2,
+      "kind": "note",
+      "target": "4.46",
+      "description": "Comment on length of case.",
+      "local_anchors": [
+        "rule-4-46"
+      ]
+    },
+    {
+      "id": "sep1979-017",
+      "page": 1,
+      "column": 2,
+      "kind": "chart",
+      "target": "4.47",
+      "description": "Axis chart omits A9 Cruiser armor protection 1; points to 21.14 for standard units.",
+      "local_anchors": [
+        "rule-4-47"
+      ]
+    },
+    {
+      "id": "sep1979-018",
+      "page": 1,
+      "column": 2,
+      "kind": "chart",
+      "target": "4.49",
+      "description": "CPA: 7.62cm Pak(R) 15, Marder 25; PzIIIE row 25 1 - 4 - 3 4/4 3 0.",
+      "local_anchors": [
+        "rule-4-49"
+      ]
+    },
+    {
+      "id": "sep1979-019",
+      "page": 1,
+      "column": 2,
+      "kind": "rule",
+      "target": "8.17",
+      "description": "Third-line percentage is 150%, not 50%.",
+      "local_anchors": [
+        "rule-8-17"
+      ]
+    },
+    {
+      "id": "sep1979-020",
+      "page": 1,
+      "column": 2,
+      "kind": "rule",
+      "target": "8.23",
+      "description": "Reference is 8.23, not 8.22.",
+      "local_anchors": [
+        "rule-8-23"
+      ]
+    },
+    {
+      "id": "sep1979-021",
+      "page": 1,
+      "column": 3,
+      "kind": "chart",
+      "target": "8.37",
+      "description": "Terrain chart footnote 4 belongs to Major City, not Swamp; footnote 8 replaces 1; tracks halve terrain cost rather than cost 1 CP.",
+      "local_anchors": [
+        "rule-8-37",
+        "chart-8-37",
+        "rule-8-46"
+      ]
+    },
+    {
+      "id": "sep1979-022",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "8.71",
+      "description": "Axis may use rail lines under 54.4.",
+      "local_anchors": [
+        "rule-8-71"
+      ]
+    },
+    {
+      "id": "sep1979-023",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "8.73",
+      "description": "Rail travelers earn no reorganization points in the same stage.",
+      "local_anchors": [
+        "rule-8-73"
+      ]
+    },
+    {
+      "id": "sep1979-024",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "8.86",
+      "description": "Arriving reinforcements may move in their arrival stage.",
+      "local_anchors": [
+        "rule-8-86"
+      ]
+    },
+    {
+      "id": "sep1979-025",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "8.97",
+      "description": "Trucks may accompany detached units.",
+      "local_anchors": [
+        "rule-8-97"
+      ]
+    },
+    {
+      "id": "sep1979-026",
+      "page": 1,
+      "column": 3,
+      "kind": "note",
+      "target": "8.99",
+      "description": "Comment on marker guidance.",
+      "local_anchors": [
+        "rule-8-99"
+      ]
+    },
+    {
+      "id": "sep1979-027",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "9.16",
+      "description": "Third paragraph should be c, not a.",
+      "local_anchors": [
+        "rule-9-16"
+      ]
+    },
+    {
+      "id": "sep1979-028",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "10.3",
+      "description": "Case does not apply to non-phasing player.",
+      "local_anchors": [
+        "rule-10-3"
+      ]
+    },
+    {
+      "id": "sep1979-029",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "11.32",
+      "description": "Third-line plus sign should be multiplication.",
+      "local_anchors": [
+        "rule-11-32"
+      ]
+    },
+    {
+      "id": "sep1979-030",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "12.44",
+      "description": "Entire target unit means the targeted battalion equivalent, not its entire division or hex.",
+      "local_anchors": [
+        "rule-12-44"
+      ]
+    },
+    {
+      "id": "sep1979-031",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "14.47",
+      "description": "SP guns use armor protection normally; when barraging back they neither absorb nor suffer anti-armor fire.",
+      "local_anchors": [
+        "rule-14-47"
+      ]
+    },
+    {
+      "id": "sep1979-032",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "14.48",
+      "description": "At most two TOE points of halftrack-motorized units can be lost per anti-armor segment.",
+      "local_anchors": [
+        "rule-14-48"
+      ]
+    },
+    {
+      "id": "sep1979-033",
+      "page": 1,
+      "column": 3,
+      "kind": "example",
+      "target": "15.25, Example",
+      "description": "The other four points are withheld.",
+      "local_anchors": [
+        "rule-15-25"
+      ]
+    },
+    {
+      "id": "sep1979-034",
+      "page": 1,
+      "column": 3,
+      "kind": "rule",
+      "target": "15.26",
+      "description": "Fourth-line references are 11.32 and 11.35.",
+      "local_anchors": [
+        "rule-15-26"
+      ]
+    },
+    {
+      "id": "sep1979-035",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "15.27",
+      "description": "Same die roll is also added for retreats and surrenders; example 6+2=8.",
+      "local_anchors": [
+        "rule-15-27"
+      ]
+    },
+    {
+      "id": "sep1979-036",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "15.4",
+      "description": "Close assault strength reduced to one.",
+      "local_anchors": [
+        "rule-15-4"
+      ]
+    },
+    {
+      "id": "sep1979-037",
+      "page": 2,
+      "column": 1,
+      "kind": "chart",
+      "target": "15.53",
+      "description": "Brigade belongs under Smaller Side, not Adjustment.",
+      "local_anchors": [
+        "rule-15-53"
+      ]
+    },
+    {
+      "id": "sep1979-038",
+      "page": 2,
+      "column": 1,
+      "kind": "note",
+      "target": "15.55",
+      "description": "Author expresses uncertainty about meaning.",
+      "local_anchors": [
+        "rule-15-55"
+      ]
+    },
+    {
+      "id": "sep1979-039",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "15.56",
+      "description": "All pinned defenders have strength 0 and assault shifts two columns right.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-040",
+      "page": 2,
+      "column": 1,
+      "kind": "chart",
+      "target": "15.79",
+      "description": "Defender losses, +4 differential and 10% line: die roll 34-45.",
+      "local_anchors": [
+        "rule-15-79"
+      ]
+    },
+    {
+      "id": "sep1979-041",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "15.88",
+      "description": "Assault of cohesion -17 causes surrender; adjacency alone requires -26.",
+      "local_anchors": [
+        "rule-15-88"
+      ]
+    },
+    {
+      "id": "sep1979-042",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "16.11",
+      "description": "Add Italian L/6, Commonwealth Stuarts and mechanized infantry to patrol units.",
+      "local_anchors": [
+        "rule-16-11"
+      ]
+    },
+    {
+      "id": "sep1979-043",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "17.28",
+      "description": "Final morale may be +4.",
+      "local_anchors": [
+        "rule-17-28"
+      ]
+    },
+    {
+      "id": "sep1979-044",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "17.3",
+      "description": "Axis training centers train replacement points, not units; see 20.43.",
+      "local_anchors": [
+        "rule-17-3"
+      ]
+    },
+    {
+      "id": "sep1979-045",
+      "page": 2,
+      "column": 1,
+      "kind": "example",
+      "target": "19.14, Example",
+      "description": "Last line distinguishes attachment to NZ from assignment to 7th Armrd.",
+      "local_anchors": [
+        "rule-19-14"
+      ]
+    },
+    {
+      "id": "sep1979-046",
+      "page": 2,
+      "column": 1,
+      "kind": "rule",
+      "target": "19.5",
+      "description": "Parent units may exceed assigned levels through chart-limited attachments, recorded separately.",
+      "local_anchors": [
+        "rule-19-5"
+      ]
+    },
+    {
+      "id": "sep1979-047",
+      "page": 2,
+      "column": 2,
+      "kind": "chart",
+      "target": "20.3",
+      "description": "Ignore SGSU on chart; refer to 34.82 and no replacement points.",
+      "local_anchors": [
+        "rule-20-3"
+      ]
+    },
+    {
+      "id": "sep1979-048",
+      "page": 2,
+      "column": 2,
+      "kind": "example",
+      "target": "20.62",
+      "description": "Example needs 300 tons, not 350.",
+      "local_anchors": [
+        "rule-20-62"
+      ]
+    },
+    {
+      "id": "sep1979-049",
+      "page": 2,
+      "column": 2,
+      "kind": "chart",
+      "target": "20.66, Italian Production Chart",
+      "description": "Explanation refers to Italian M 11/39, not 13/39.",
+      "local_anchors": [
+        "rule-20-66"
+      ]
+    },
+    {
+      "id": "sep1979-050",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "20.72",
+      "description": "CW plans one month ahead, not two; production table is for the arrival month.",
+      "local_anchors": [
+        "rule-20-72"
+      ]
+    },
+    {
+      "id": "sep1979-051",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "20.83",
+      "description": "Ignore reference to 20.75.",
+      "local_anchors": [
+        "rule-20-83"
+      ]
+    },
+    {
+      "id": "sep1979-052",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "21.12",
+      "description": "Italian M 13/40 BAR is IR.",
+      "local_anchors": [
+        "rule-21-12"
+      ]
+    },
+    {
+      "id": "sep1979-053",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "22.34",
+      "description": "Ignore reference to 22.35.",
+      "local_anchors": [
+        "rule-22-34"
+      ]
+    },
+    {
+      "id": "sep1979-054",
+      "page": 2,
+      "column": 2,
+      "kind": "chart",
+      "target": "22.8",
+      "description": "Last two sentences on die modifications are wrong; see 22.34.",
+      "local_anchors": [
+        "rule-22-8"
+      ]
+    },
+    {
+      "id": "sep1979-055",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "23.11",
+      "description": "Engineer parenthesized strengths and entry into friendly-occupied enemy-controlled hexes clarified.",
+      "local_anchors": [
+        "rule-23-11"
+      ]
+    },
+    {
+      "id": "sep1979-056",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "24.15",
+      "description": "24.12 is exception to last sentence.",
+      "local_anchors": [
+        "rule-24-15"
+      ]
+    },
+    {
+      "id": "sep1979-057",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "24.72",
+      "description": "CW SGSUs and engineer-capable HQ may construct airfields and basins.",
+      "local_anchors": [
+        "rule-24-72"
+      ]
+    },
+    {
+      "id": "sep1979-058",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "25.15",
+      "description": "Reference should be 22.34.",
+      "local_anchors": [
+        "rule-25-15"
+      ]
+    },
+    {
+      "id": "sep1979-059",
+      "page": 2,
+      "column": 2,
+      "kind": "example",
+      "target": "27.16",
+      "description": "Returning LRDGs use 27.13; replace July II with 55th and August II with 59th.",
+      "local_anchors": [
+        "rule-27-16"
+      ]
+    },
+    {
+      "id": "sep1979-060",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "27.36",
+      "description": "Desert Raiders may use reaction after any spotting attempt.",
+      "local_anchors": [
+        "rule-27-36"
+      ]
+    },
+    {
+      "id": "sep1979-061",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "27.88",
+      "description": "Reference should be 27.32.",
+      "local_anchors": [
+        "rule-27-88"
+      ]
+    },
+    {
+      "id": "sep1979-062",
+      "page": 2,
+      "column": 2,
+      "kind": "rule",
+      "target": "28.17",
+      "description": "Fourth-line number is 5, not 1.",
+      "local_anchors": [
+        "rule-28-17"
+      ]
+    },
+    {
+      "id": "sep1979-063",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "29.1",
+      "description": "Roman numerals indicate weeks; spring runs third week March through second week June.",
+      "local_anchors": [
+        "rule-29-1"
+      ]
+    },
+    {
+      "id": "sep1979-064",
+      "page": 2,
+      "column": 3,
+      "kind": "chart",
+      "target": "29.61",
+      "description": "Season chart is backwards; text also gives spring fourth week March through third week June, conflicting with 29.1 entry.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-065",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "30.5",
+      "description": "First paragraph reference is 56.0.",
+      "local_anchors": [
+        "rule-30-5"
+      ]
+    },
+    {
+      "id": "sep1979-066",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "30.55",
+      "description": "Units that underwent barrage or bombardment may still transfer despite CP restriction.",
+      "local_anchors": [
+        "rule-30-55"
+      ]
+    },
+    {
+      "id": "sep1979-067",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "30.57",
+      "description": "Each inbound stacking point reduces maximum tonnage 10%; additional capacity tradeoff described for ports.",
+      "local_anchors": [
+        "rule-30-57"
+      ]
+    },
+    {
+      "id": "sep1979-068",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "30.58",
+      "description": "Second-line reference is 55.2.",
+      "local_anchors": [
+        "rule-30-58"
+      ]
+    },
+    {
+      "id": "sep1979-069",
+      "page": 2,
+      "column": 3,
+      "kind": "chart",
+      "target": "30.59",
+      "description": "No 30.59 chart; chart is now 55.3.",
+      "local_anchors": [
+        "rule-30-59"
+      ]
+    },
+    {
+      "id": "sep1979-070",
+      "page": 2,
+      "column": 3,
+      "kind": "note",
+      "target": "32.0",
+      "description": "Author says abstract rules were untested.",
+      "local_anchors": [
+        "rule-32-0"
+      ]
+    },
+    {
+      "id": "sep1979-071",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "34.72",
+      "description": "SGSU represents location of grounded planes, not the planes themselves.",
+      "local_anchors": [
+        "rule-34-72"
+      ]
+    },
+    {
+      "id": "sep1979-072",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "35.23",
+      "description": "British initial squadron capacity is 12/4, not 15/5; chart book preferred.",
+      "local_anchors": [
+        "rule-35-23"
+      ]
+    },
+    {
+      "id": "sep1979-073",
+      "page": 2,
+      "column": 3,
+      "kind": "rule",
+      "target": "37.31",
+      "description": "Aircraft in major-city facilities may fly despite adjacent enemy; facilities immune to adjacent enemy combat units.",
+      "local_anchors": [
+        "rule-37-31"
+      ]
+    },
+    {
+      "id": "sep1979-074",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "39.11",
+      "description": "See 37.31 addenda.",
+      "local_anchors": [
+        "rule-39-11"
+      ]
+    },
+    {
+      "id": "sep1979-075",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "40.15",
+      "description": "Last number 12; Bf109F TacAir 6.",
+      "local_anchors": [
+        "rule-40-15"
+      ]
+    },
+    {
+      "id": "sep1979-076",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "40.27",
+      "description": "A mission can be intercepted repeatedly in different hexes.",
+      "local_anchors": [
+        "rule-40-27"
+      ]
+    },
+    {
+      "id": "sep1979-077",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "40.93",
+      "description": "20C should be ZOC.",
+      "local_anchors": [
+        "rule-40-93"
+      ]
+    },
+    {
+      "id": "sep1979-078",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "40.94",
+      "description": "No effect on other day missions.",
+      "local_anchors": [
+        "rule-40-94"
+      ]
+    },
+    {
+      "id": "sep1979-079",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.31",
+      "description": "End sentence excludes fortification counters; level 2 fortifications other than major cities can be bombed with 1L adjustment.",
+      "local_anchors": [
+        "rule-41-31"
+      ]
+    },
+    {
+      "id": "sep1979-080",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.35",
+      "description": "Round all numbers upward.",
+      "local_anchors": [
+        "rule-41-35"
+      ]
+    },
+    {
+      "id": "sep1979-081",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.46",
+      "description": "Both references to 41.96 should be 41.47.",
+      "local_anchors": [
+        "rule-41-46"
+      ]
+    },
+    {
+      "id": "sep1979-082",
+      "page": 3,
+      "column": 1,
+      "kind": "chart",
+      "target": "41.5",
+      "description": "Separate barrage point column labels 7–10; last column 21+; Flak Suppression becomes Flak Destruction.",
+      "local_anchors": [
+        "rule-41-5"
+      ]
+    },
+    {
+      "id": "sep1979-083",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.65B",
+      "description": "Only reconnaissance planes may not be attacked; corrects attracted.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-084",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.65G",
+      "description": "Completed Axis convoys mean all shipments landed.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-085",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.67",
+      "description": "Percentage loss applies to each cargo type.",
+      "local_anchors": [
+        "rule-41-67"
+      ]
+    },
+    {
+      "id": "sep1979-086",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "41.92",
+      "description": "Voluntary combat explained in 41.91/4.",
+      "local_anchors": [
+        "rule-41-92"
+      ]
+    },
+    {
+      "id": "sep1979-087",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "42.46",
+      "description": "Fuel may not be airdropped.",
+      "local_anchors": [
+        "rule-42-46"
+      ]
+    },
+    {
+      "id": "sep1979-088",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "42.47",
+      "description": "Airdropped units count as having used 5 CP.",
+      "local_anchors": [
+        "rule-42-47"
+      ]
+    },
+    {
+      "id": "sep1979-089",
+      "page": 3,
+      "column": 1,
+      "kind": "chart",
+      "target": "42.53",
+      "description": "Chart is in CW booklet.",
+      "local_anchors": [
+        "rule-42-53"
+      ]
+    },
+    {
+      "id": "sep1979-090",
+      "page": 3,
+      "column": 1,
+      "kind": "rule",
+      "target": "43.12",
+      "description": "German bombers identified as He111, Ju8SD and FW 220 as transcribed.",
+      "local_anchors": [
+        "rule-43-12"
+      ]
+    },
+    {
+      "id": "sep1979-091",
+      "page": 3,
+      "column": 1,
+      "kind": "note",
+      "target": "44.2",
+      "description": "Malta system uses additional aircraft based on percentage placed in Italy/Sicily boxes.",
+      "local_anchors": [
+        "rule-44-2"
+      ]
+    },
+    {
+      "id": "sep1979-092",
+      "page": 3,
+      "column": 2,
+      "kind": "example",
+      "target": "44.28, Example",
+      "description": "Second two Ju88A squadrons from Malta table are unavailable in regular game; losses ignored.",
+      "local_anchors": [
+        "rule-44-28"
+      ]
+    },
+    {
+      "id": "sep1979-093",
+      "page": 3,
+      "column": 2,
+      "kind": "chart",
+      "target": "44.5",
+      "description": "CW chart is in Axis booklet.",
+      "local_anchors": [
+        "rule-44-5"
+      ]
+    },
+    {
+      "id": "sep1979-094",
+      "page": 3,
+      "column": 2,
+      "kind": "example",
+      "target": "45.0",
+      "description": "Figure B omits unnecessary planes; ignore random pilot selection references below charts.",
+      "local_anchors": [
+        "rule-45-0"
+      ]
+    },
+    {
+      "id": "sep1979-095",
+      "page": 3,
+      "column": 2,
+      "kind": "chart",
+      "target": "46.4",
+      "description": "Chart wrong; notes under 46.3 correct.",
+      "local_anchors": [
+        "rule-46-4"
+      ]
+    },
+    {
+      "id": "sep1979-096",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "49.1",
+      "description": "Truck and Recce/AC fuel consumption rate is 1.",
+      "local_anchors": [
+        "rule-49-1"
+      ]
+    },
+    {
+      "id": "sep1979-097",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "49.13",
+      "description": "Note applies only to land units.",
+      "local_anchors": [
+        "rule-49-13"
+      ]
+    },
+    {
+      "id": "sep1979-098",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "49.14",
+      "description": "Fuel capacity does not strictly limit movement or taking fuel from same-hex source.",
+      "local_anchors": [
+        "rule-49-14"
+      ]
+    },
+    {
+      "id": "sep1979-099",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "49.4",
+      "description": "Fuel shortages constrain assault; motorized infantry can dismount; defending tank types without fuel give attacker two-column adjustment.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-100",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "50.12",
+      "description": "Ammunition-less units surrender only when assaulted, not merely in enemy ZOC or barraged.",
+      "local_anchors": [
+        "rule-50-12"
+      ]
+    },
+    {
+      "id": "sep1979-101",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "50.2",
+      "description": "Infantry consume one ammunition point per TOE point used.",
+      "local_anchors": [
+        "rule-50-2"
+      ]
+    },
+    {
+      "id": "sep1979-102",
+      "page": 3,
+      "column": 2,
+      "kind": "rule",
+      "target": "52.13",
+      "description": "Well depletion roll is 1; major city or oasis water draw limited by carrying capacity.",
+      "local_anchors": [
+        "rule-52-13"
+      ]
+    },
+    {
+      "id": "sep1979-103",
+      "page": 3,
+      "column": 2,
+      "kind": "chart",
+      "target": "54.17",
+      "description": "Percentages under -1 and +7 are 0% and 100% respectively.",
+      "local_anchors": [
+        "rule-54-17"
+      ]
+    },
+    {
+      "id": "sep1979-104",
+      "page": 3,
+      "column": 3,
+      "kind": "rule",
+      "target": "55.11",
+      "description": "Use shipping chart 55.3 rather than case.",
+      "local_anchors": [
+        "rule-55-11"
+      ]
+    },
+    {
+      "id": "sep1979-105",
+      "page": 3,
+      "column": 3,
+      "kind": "chart",
+      "target": "55.3",
+      "description": "Excess Axis shipping when capacity G exceeds ports may arrive at Tripoli.",
+      "local_anchors": [
+        "rule-55-3"
+      ]
+    },
+    {
+      "id": "sep1979-106",
+      "page": 3,
+      "column": 3,
+      "kind": "rule",
+      "target": "56.25",
+      "description": "Axis may allocate arriving tonnage to any stage in turn unless already designated.",
+      "local_anchors": [
+        "rule-56-25"
+      ]
+    },
+    {
+      "id": "sep1979-107",
+      "page": 3,
+      "column": 3,
+      "kind": "rule",
+      "target": "56.29",
+      "description": "Optional rearrangement of monthly convoy letters retains counts; letters above B cannot occur twice consecutively.",
+      "local_anchors": []
+    },
+    {
+      "id": "sep1979-108",
+      "page": 3,
+      "column": 3,
+      "kind": "rule",
+      "target": "56.31",
+      "description": "Axis coastal shipping moves four Tripoli-Tunis boxes per stage.",
+      "local_anchors": [
+        "rule-56-31"
+      ]
+    },
+    {
+      "id": "sep1979-109",
+      "page": 3,
+      "column": 3,
+      "kind": "rule",
+      "target": "59.2",
+      "description": "Cp means Corps; TOE means Table of Organization and Equipment.",
+      "local_anchors": [
+        "rule-59-2"
+      ]
+    },
+    {
+      "id": "sep1979-110",
+      "page": 3,
+      "column": 3,
+      "kind": "rule",
+      "target": "59.45",
+      "description": "Trucks may carry player-selected loads and scenario-start supplies beyond listed availability.",
+      "local_anchors": [
+        "rule-59-45"
+      ]
+    },
+    {
+      "id": "sep1979-111",
+      "page": 3,
+      "column": 3,
+      "kind": "scenario",
+      "target": "60.31",
+      "description": "XXI Corps Artillery appears twice under Anywhere in Libya.",
+      "local_anchors": [
+        "rule-60-31"
+      ]
+    },
+    {
+      "id": "sep1979-112",
+      "page": 3,
+      "column": 3,
+      "kind": "scenario",
+      "target": "60.32",
+      "description": "Italian aircraft 2501 should be Z501.",
+      "local_anchors": [
+        "rule-60-32"
+      ]
+    },
+    {
+      "id": "sep1979-113",
+      "page": 3,
+      "column": 3,
+      "kind": "scenario",
+      "target": "60.45",
+      "description": "Only first paragraph applies; ignore subsequent unit availability text.",
+      "local_anchors": [
+        "rule-60-45"
+      ]
+    },
+    {
+      "id": "sep1979-114",
+      "page": 3,
+      "column": 3,
+      "kind": "scenario",
+      "target": "61.38",
+      "description": "ARTR should be 4RTR.",
+      "local_anchors": [
+        "rule-61-38"
+      ]
+    },
+    {
+      "id": "sep1979-115",
+      "page": 3,
+      "column": 3,
+      "kind": "scenario",
+      "target": "61.41",
+      "description": "German Mobile Tank Recovery Squadron starts in Tripolitania.",
+      "local_anchors": [
+        "rule-61-41"
+      ]
+    },
+    {
+      "id": "sep1979-116",
+      "page": 3,
+      "column": 3,
+      "kind": "scenario",
+      "target": "62.31 and 63.31",
+      "description": "Deploy three CW Tank Delivery Squadrons in Cairo.",
+      "local_anchors": [
+        "rule-62-31",
+        "rule-63-31"
+      ]
+    },
+    {
+      "id": "sep1979-117",
+      "page": 4,
+      "column": 1,
+      "kind": "scenario",
+      "target": "62.33",
+      "description": "142 Blenheim IV F aircraft should be Blenheim IV, not F.",
+      "local_anchors": [
+        "rule-62-33"
+      ]
+    },
+    {
+      "id": "sep1979-118",
+      "page": 4,
+      "column": 2,
+      "kind": "scenario",
+      "target": "62.41 and 63.41",
+      "description": "Deploy German Mobile Tank Recovery Squadron in Beghazi as printed.",
+      "local_anchors": [
+        "rule-62-41",
+        "rule-63-41"
+      ]
+    },
+    {
+      "id": "sep1979-119",
+      "page": 4,
+      "column": 3,
+      "kind": "scenario",
+      "target": "63.3",
+      "description": "Allies receive two airfields; Degheila receives one SGSU.",
+      "local_anchors": [
+        "rule-63-3"
+      ]
+    }
+  ]
+}
