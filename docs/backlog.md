@@ -1,6 +1,6 @@
 # Campaign work queue
 
-**Current gate — G0 accepted for the archive snapshot. G1 remains open. Headless Rust development and mechanic tests proceed now.** The [superseding decision](#superseding-workflow-decision) allows implementation and independent source review to run in parallel. No new gate has passed. Keep gameplay visualization at G3 and the viewer snapshot in `7d075d0` dormant. Competitive bots require whole-game conformance, privacy and reliability.
+**Current gate — G0 accepted for the archive snapshot. G1 remains open. Headless Rust development and mechanic tests proceed now.** The [superseding decision](#superseding-workflow-decision) allows implementation and independent source review to run in parallel. No new gate has passed. The requested Land review animations are separate from the G3 gameplay viewer. Keep the viewer snapshot in `7d075d0` dormant. Competitive bots require whole-game conformance, privacy and reliability.
 
 See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules.md), [map](../game/map.md) and [counter inventory](../visualization/counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
 
@@ -101,7 +101,7 @@ Develop the [headless contracts](engine-work.md#authority-map-and-campaign-input
 
 ## G3 · First visual slice
 
-Gameplay visualization starts after G1 and G2 acceptance. Source comparisons remain available throughout. The headless movement contract is developed independently of this client.
+The gameplay client starts after G1 and G2 acceptance. The user requested review animations from [recorded Land practice traces](../review/land-traces.json) at `52aa6dd`. These offline reviews leave the G3 criteria unchanged. Source comparisons remain available throughout. The headless movement contract is developed independently of this client.
 
 - [ ] V01 Select a vector renderer by testing local assets, licensing, accessibility, frame pacing and headless support. Reassess the dormant draft. Depends on G2.
 - [ ] V02 Present one independently verified movement example using the headless command and projection contracts. No bot strategy. Depends on G2.
@@ -343,3 +343,11 @@ The separate [§32 Land barrage](../engine/src/land_barrage.rs) `7ef26dc` matche
 The [morale policy](../bots/tests/morale.rs) `6e89f48` passed six tests and a reversed malformed-pair probe. Reject invalid dice even when the other side encounters a chart gap. A valid 56 at −4 remains unresolved.
 
 The [base Land cycle](../engine/src/land_cycle.rs) `21aa1f9` needs changes to address default dice and truncated recordings. Preserve the separate passes for the [settled view](#retreat-reaction-and-halfaya-recheck) `c8ff6dc` and [two-seat practice](#land-cycle-and-assault-decision-practice) `d2cbcd1`. For future audits, reuse unchanged engine results only when all inputs match exactly. Always rerun affected tests and consumer replays.
+
+### Opening corrections and route review
+
+2026-12-19 · Recheck the [September opening](../engine/fixtures/setup.md) after `30a3b74` and `7d4c054`. September 010 adds 1st Buffs and 1st Hampshire as assignments to Matruh Garrison at D3714 despite the p. 121 restriction. Keep the three §60.41 attachments separate. The selected opening now has 152 records, including 26 deferred and 129 sole provisional matches across both groups. The ten Commonwealth city records have 36 permitted and 44 rejected alternatives across eight hexes. Owner proposals do not settle stacking, organization or deployment.
+
+The [geography correction](../engine/fixtures/geography.md) `658d627` records the September 001 escarpment at D2228–D2328 with unknown high side and no price. The [Halfaya stop](../engine/src/halfaya.rs) `0cfe2b5`, wired at `5dc60ba`, awaits independent review. It uses a synthetic tank battalion, host-certified occupancy and route benefits, and §32 supply. Only the 27 supported crossings have prices. C4019–C4020 remains unresolved.
+
+The [§14 exchange](../engine/src/armor.rs) `285143e`, wired at `4a07c7f`, passed arithmetic review only within the single homogeneous tank unit per side fixture. Correct the allocation of casualties between split commitments after damage and resolve disclosure before accepting a join.
