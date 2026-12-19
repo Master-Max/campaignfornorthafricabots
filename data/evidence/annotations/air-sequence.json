@@ -3070,6 +3070,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-air-sequence-context-independent-recheck",
+      "at": "2026-12-19T16:03:30-05:00",
+      "outcome": "changes_requested",
+      "notes": "Compared e22bb27 readings 56–76, changed and added clauses and related references against the scan and September p. 2. Reused 78121e2 for unchanged material. Preserve all six issues. Reconcile §42.53 lane presence and approximate tonnage with §47.63 totals, and §§42.55–56 flight timing with §39.13 and VII.B. Apply §40.26 to offensive CAP even when enemy CAP is present. See docs/air-sequence-review.md.",
+      "digest": "07c01d708036a4662e48dc529e24f63642ad91c65ae5e0e6f1ac5d1e7819138e"
+    }
   }
 }
