@@ -311,4 +311,12 @@ The published checkpoint `5d8066f` also includes the [Land movement rehearsal](.
 
 The [retreat exercise](../bots/examples/retreat.rs) at `4805e85` carries the non-phasing battalion’s three-CP Holding Off charge into withdrawal. The [p. 96 chart](../data/chart-readings/p096/a.json) includes undergoing barrage generally. [§11.21(c)](../data/rules/land.md#rule-11-21) names Holding Off specifically. This example satisfies both readings and leaves other incoming fire open. With roll 41 and basic CPA 8, the policy stays instead of spending eight more CP to reach B1224 from Contact or B1123 from Engaged. It can still withdraw one Clear hex at seven CP total from Contact, or nine from Engaged with CPA 10. The basic CPA limit is a policy choice.
 
-Recheck this correction alongside the [settled position visibility fix](../engine/src/land_cycle/reaction.rs) `c8ff6dc` after a suspended Reaction and the [Halfaya planning exercise](../bots/examples/halfaya.rs) `1fc05be`. The latter uses printed origins and hypothetical motorized budgets. No unit moves. The [Land barrage](../engine/src/land_barrage.rs) at `7ef26dc`, wired at `d6424e1`, is a separate §32 exercise.
+The [Land barrage](../engine/src/land_barrage.rs) at `7ef26dc`, wired at `d6424e1`, is a separate §32 exercise.
+
+### Retreat, Reaction and Halfaya recheck
+
+2026-12-19 · The published checkpoint `ae0e09a` passed 299 engine and 142 bot tests. A separate independent recheck passed 80 focused tests across three bounded changes.
+
+- The [foot retreat policy](../bots/tests/retreat.rs) `4805e85` passed for both phasing sides, including the prior Holding Off debit, legal short withdrawals and recorded replay. Ordinary incoming fire and a surviving friendly screen remain outside this exercise.
+- The [settled view](../engine/src/land_cycle/reaction.rs) `c8ff6dc` after a suspended Reaction shows both enemy counter positions to each seat, preserving duplicate positions without identifying the enemy slots. It grants no action. This recheck covers the visibility fix to `5d8066f`. Review of the base Land cycle `21aa1f9` remains separate.
+- The [Halfaya planner](../bots/tests/halfaya.rs) `1fc05be` passed for owner-selected printed origins, changing objectives and hypothetical motorized budgets, abstention and replay on priced crossings. No unit moves. Motorization, occupancy, fuel, breakdown rolls and movement permission remain outside this estimate.
