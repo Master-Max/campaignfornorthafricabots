@@ -69,6 +69,11 @@ pub struct Host {
 
 impl Host {
     pub fn new(dumps: [u32; 2], axis_pair: [u8; 2]) -> Self {
+        Self::with_pairs(dumps, [axis_pair, [6, 6]])
+    }
+
+    /// Host-only variation. Freeze both assault pairs before assignment.
+    pub fn with_pairs(dumps: [u32; 2], pairs: [[u8; 2]; 2]) -> Self {
         // Reuse the dated tank profiles and identities from §14 practice.
         let mut patch = practice::start(dumps);
         let [axis, cw] = ACTORS.map(|actor| patch.seat(actor).unwrap().view());
@@ -95,7 +100,7 @@ impl Host {
         Self {
             setup,
             fire: practice::ROLLS,
-            rolls: [axis_pair, [6, 6]].map(|assault| Rolls {
+            rolls: pairs.map(|assault| Rolls {
                 morale: [3, 3],
                 assault,
             }),
