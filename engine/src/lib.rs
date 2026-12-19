@@ -1,4 +1,4 @@
-//! One movement segment for a single tank TOE strength point.
+//! Headless campaign mechanics, order validation and replay.
 //! The trusted host owns the referee and authenticates the seat separately.
 #![forbid(unsafe_code)]
 
@@ -7,3 +7,32 @@ pub mod movement;
 pub mod protocol;
 pub mod referee;
 pub mod route;
+
+/// A campaign side, independent of seat or initiative order.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Side {
+    Axis,
+    Commonwealth,
+}
+
+impl Side {
+    #[must_use]
+    pub const fn other(self) -> Self {
+        match self {
+            Self::Axis => Self::Commonwealth,
+            Self::Commonwealth => Self::Axis,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::Side;
+
+    #[test]
+    fn other_side_swaps_axis_and_commonwealth() {
+        const OPPONENT: Side = Side::Axis.other();
+        assert_eq!(OPPONENT, Side::Commonwealth);
+        assert_eq!(OPPONENT.other(), Side::Axis);
+    }
+}
