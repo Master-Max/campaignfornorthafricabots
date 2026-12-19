@@ -1,0 +1,32 @@
+place,hexes,major_city,port,assigned_garrison,victory_condition
+Aboukir,E3815,0,1,0,0
+Agadabia,A2629,0,0,0,1
+Alexandria,E3613 E3714,1,1,0,1
+Bardia,C4321,1,1,1,1
+Benghazi,A4827,1,1,0,1
+Benina,A4829,0,0,1,0
+Bir Scheferzen,C3419,0,0,1,0
+Bizerta,,0,1,0,0
+Cairo,E1730 E1829 E1830 E1930 E1931,1,0,0,1
+Derna,B5925,0,1,1,1
+el Agheila,A1816,0,0,0,1
+el Grein,C1715,0,0,1,0
+Fort Maddalena,C3019,0,0,1,1
+Giarabub,C1014,0,0,1,1
+Halfaya Pass,C3922 C3821,0,0,0,1
+Helwan,E1430,1,0,0,0
+Jalo,B0513,0,0,0,1
+Marble Arch,A2109,0,0,0,1
+Mechili,B4921,0,0,1,0
+Mersa Brega,A2021,0,0,0,1
+Mersa Matruh,D3714,0,1,1,1
+Nofilia,A2703,0,1,0,0
+Ras el Ali,A2010,0,1,0,0
+Rosetta,E4019,0,1,0,0
+Sidi Barrani,C4131,0,0,0,1
+Sidi Omar,C3618,0,0,0,1
+Siwa,C0127,0,0,0,1
+Sollum,C4021,0,1,0,1
+Soluch,A4130,0,0,1,0
+Tobruk,C4807,1,1,1,1
+Zuetina,A2928,0,1,0,0

@@ -9,7 +9,7 @@ import pymupdf
 DIGEST = '836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5'
 STARTS = {
     1: 'land-contents', 4: 'land', 47: 'credits', 48: 'air-logistics-contents',
-    50: 'air', 65: 'logistics', 70: 'reference', 74: 'logistics-continued',
+    50: 'air', 66: 'logistics', 70: 'reference', 74: 'logistics-continued',
     76: 'scenarios', 89: 'campaign-notes', 91: 'counter-guides',
     96: 'common-charts', 112: 'commonwealth-charts', 144: 'axis-charts',
     180: 'logs', 182: 'counters', **{188+i: 'map-'+c for i,c in enumerate('abcde')}

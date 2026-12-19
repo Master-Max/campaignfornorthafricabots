@@ -1,0 +1,35 @@
+{
+  "tile": 1024,
+  "panels": [
+    {
+      "panel": "A",
+      "page": 188,
+      "width": 6669,
+      "height": 10594
+    },
+    {
+      "panel": "B",
+      "page": 189,
+      "width": 6681,
+      "height": 10595
+    },
+    {
+      "panel": "C",
+      "page": 190,
+      "width": 6687,
+      "height": 10586
+    },
+    {
+      "panel": "D",
+      "page": 191,
+      "width": 6689,
+      "height": 10585
+    },
+    {
+      "panel": "E",
+      "page": 192,
+      "width": 6693,
+      "height": 10586
+    }
+  ]
+}

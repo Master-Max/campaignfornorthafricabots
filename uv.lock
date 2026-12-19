@@ -11,6 +11,9 @@ name = "campaign-archive"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "opencv-python" },
     { name = "pillow" },
     { name = "pymupdf" },
 ]
@@ -22,6 +25,8 @@ ocr = [
 
 [package.metadata]
 requires-dist = [
+    { name = "numpy", specifier = ">=2" },
+    { name = "opencv-python", specifier = "==5.1.0.95" },
     { name = "pillow", specifier = "==13.0.0" },
     { name = "pymupdf", specifier = "==2.3" },
     { name = "rapidocr-onnxruntime", marker = "extra == 'ocr'", specifier = "==1.4.4" },
