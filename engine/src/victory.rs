@@ -155,7 +155,7 @@ pub enum Origin {
 /// p. 31), counts credited weeks through return or game end, and measures
 /// completed calendar months from the last voluntary return to this departure.
 /// No conversion of partial weeks or months to a fixed number of stages.
-#[derive(Clone, Copy, Debug)]
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct Withdrawal<'a> {
     pub unit: &'a str,
     pub mandatory: bool,
@@ -254,6 +254,128 @@ fn compare(axis: i128, commonwealth: i128) -> Verdict {
     Verdict::Victory(side, level)
 }
 
+/// Host-only record of accepted §64.75 voluntary absences. The host assigns
+/// one Commonwealth seat for this fixture. The rule names the player, not
+/// a specific staff role. Never send the ledger or its indices to policy.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct WithdrawalLedger<'a> {
+    seat: &'a str,
+    records: Vec<Withdrawal<'a>>,
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum WithdrawalError {
+    Unauthorized,
+    InvalidDeparture,
+    InvalidHistory,
+}
+
+impl<'a> WithdrawalLedger<'a> {
+    pub fn new(commonwealth_seat: &'a str) -> Self {
+        Self {
+            seat: commonwealth_seat,
+            records: Vec::new(),
+        }
+    }
+
+    /// Host supplies authenticated identity and authoritative unit facts,
+    /// including ownership and elapsed calendar months. A seat proposes
+    /// only a unit ID. Success returns the host's stable absence index.
+    ///
+    /// §64.75A explicitly requires a stage-start city. We also decline to
+    /// open a points record for non-awarding classes or strength. This
+    /// does not decide whether another rule permits their removal.
+    /// Mandatory track events belong outside this voluntary ledger.
+    pub fn submit(
+        &mut self,
+        side: Side,
+        actor: &str,
+        owner: Side,
+        departure: Withdrawal<'a>,
+    ) -> Result<usize, WithdrawalError> {
+        self.authorize(side, actor)?;
+        if owner != Side::Commonwealth
+            || departure.mandatory
+            || departure.returned
+            || departure.weeks_gone != 0
+        {
+            return Err(WithdrawalError::InvalidDeparture);
+        }
+        let previous = self.records.iter().rev().find(|w| w.unit == departure.unit);
+        validate_departure(&departure, previous.map(|w| w.returned)).map_err(
+            |error| match error {
+                Error::InvalidReturnHistory => WithdrawalError::InvalidHistory,
+                _ => WithdrawalError::InvalidDeparture,
+            },
+        )?;
+        let index = self.records.len();
+        self.records.push(departure);
+        Ok(index)
+    }
+
+    fn authorize(&self, side: Side, actor: &str) -> Result<(), WithdrawalError> {
+        if side != Side::Commonwealth || actor.is_empty() || actor != self.seat {
+            return Err(WithdrawalError::Unauthorized);
+        }
+        Ok(())
+    }
+
+    /// Host updates completed weeks since departure through return or game end.
+    pub fn record_weeks(&mut self, index: usize, weeks: u32) -> Result<(), WithdrawalError> {
+        let w = self
+            .records
+            .get_mut(index)
+            .ok_or(WithdrawalError::InvalidHistory)?;
+        if w.returned || weeks < w.weeks_gone {
+            return Err(WithdrawalError::InvalidHistory);
+        }
+        w.weeks_gone = weeks;
+        Ok(())
+    }
+
+    /// Host resolves the requested unit to the original absence and checks
+    /// placement before committing. A stale return cannot close a later absence.
+    pub fn return_unit(
+        &mut self,
+        side: Side,
+        actor: &str,
+        index: usize,
+        weeks: u32,
+    ) -> Result<(), WithdrawalError> {
+        self.authorize(side, actor)?;
+        self.record_weeks(index, weeks)?;
+        self.records[index].returned = true;
+        Ok(())
+    }
+
+    pub fn records(&self) -> &[Withdrawal<'a>] {
+        &self.records
+    }
+}
+
+fn validate_departure(w: &Withdrawal<'_>, previous_returned: Option<bool>) -> Result<(), Error> {
+    if w.unit.is_empty()
+        || !matches!(
+            w.formation,
+            Formation::CombatBattalion | Formation::BattalionEquivalent
+        )
+        || !matches!(
+            w.arm,
+            Arm::Infantry | Arm::Armour | Arm::Artillery | Arm::AntiTank
+        )
+        || w.stage_start == Origin::Elsewhere
+        || w.maximum_toe == 0
+        || w.toe > w.maximum_toe
+        || 4 * u64::from(w.toe) < 3 * u64::from(w.maximum_toe)
+    {
+        return Err(Error::InvalidWithdrawal);
+    }
+    match (previous_returned, w.months_since_return) {
+        (None, None) | (Some(true), Some(6..)) => Ok(()),
+        _ => Err(Error::InvalidReturnHistory),
+    }
+}
+
 fn withdrawal_half_vp(records: &[Withdrawal<'_>]) -> Result<i128, Error> {
     let mut history = BTreeMap::new();
     let mut result = 0;
@@ -261,27 +383,9 @@ fn withdrawal_half_vp(records: &[Withdrawal<'_>]) -> Result<i128, Error> {
         if w.mandatory {
             continue;
         }
-        if w.unit.is_empty()
-            || !matches!(
-                w.formation,
-                Formation::CombatBattalion | Formation::BattalionEquivalent
-            )
-            || !matches!(
-                w.arm,
-                Arm::Infantry | Arm::Armour | Arm::Artillery | Arm::AntiTank
-            )
-            || w.stage_start == Origin::Elsewhere
-            || w.maximum_toe == 0
-            || w.toe > w.maximum_toe
-            || 4 * u64::from(w.toe) < 3 * u64::from(w.maximum_toe)
-        {
-            return Err(Error::InvalidWithdrawal);
-        }
-        let credited = match (history.get(w.unit), w.months_since_return) {
-            (None, None) => 0,
-            (Some((true, prior)), Some(6..)) => *prior,
-            _ => return Err(Error::InvalidReturnHistory),
-        };
+        let previous = history.get(w.unit).copied();
+        validate_departure(w, previous.map(|(returned, _)| returned))?;
+        let credited = previous.map_or(0, |(_, prior)| prior);
         // Three points per unit across absences. Returns never reset the
         // gross cap and each costs two points, even for a short absence.
         let earned = w.weeks_gone.min(6 - credited);
