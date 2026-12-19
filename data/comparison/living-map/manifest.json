@@ -1,0 +1,44 @@
+{
+  "project": "CNA Living Rules",
+  "repository": "https://github.com/basmith7/cna",
+  "revision": "c8769224721feb252cef530a2099cb44efbd6f28",
+  "license": "CC0-1.0 (data/ only, to the extent upstream holds rights)",
+  "sha256": {
+    "data/map/hexes.json": "ea99a78ccbee220bf318c9fd6ccab631fa96c118df7d9d0b9e94904e0978a568",
+    "data/map/hexsides.json": "124e6f943930f4fa718eb04fa1dc86b6089582aebfaff8fcb83f98ab30d98e6c",
+    "data/map/places.json": "87b000f6c57d276698ce31ea8346c674333a330df50d9c7496ab8b73eff0ce95",
+    "data/map/regions.json": "721363b36e44d7e6df4dc76a6784b404b0e68aaf4dad52a64fed612d63409e3d",
+    "data/map/seams.json": "ec848b363a41cb2e6485731a16c443d86dc2347409636be70f78ac2552f4e51c",
+    "data/map/sheets.json": "cdfe6a130c29e8d0705bd5f80222422088bab8fbbc60bc4afc1f5fa368b9bdfc",
+    "LICENSE": "900050e4240245928c9fde2485fcede079ea200caf21e7009e5d2e14368ceca3",
+    "LICENSE-DATA": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "data/README.md": "9c39555eea74fc4a9464c4b982ebbb3d41473bd78ab7fc99ee09a15cbf41888a"
+  },
+  "sources": {
+    "hexes": [
+      "vassal:CNAv2.1.0"
+    ],
+    "hexsides": [
+      "vassal:CNAv2.1.0"
+    ],
+    "places": [
+      "scan:p187",
+      "vassal:CNAv2.1.0",
+      "scan:p189",
+      "scan:p188",
+      "scan:p190",
+      "scan:p191"
+    ],
+    "regions": [
+      "scan:p189"
+    ],
+    "seams": [
+      "CNA1979:8.37",
+      "vassal:CNAv2.1.0"
+    ],
+    "sheets": [
+      "vassal:CNAv2.1.0"
+    ]
+  },
+  "facts_sha256": "c61f6e8cba364fe5fa7c3a892c8e298662d38bf64ba1e56882976c0c65b5dbe9"
+}
