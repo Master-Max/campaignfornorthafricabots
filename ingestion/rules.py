@@ -262,7 +262,64 @@ def blocks(page, raw):
         yield number, title, kind, list(prose(page, number, lines))
 
 
-def build(cache=Path('data/ocr')):
+def _unique_fields(pairs):
+    row = dict(pairs)
+    if len(row) != len(pairs):
+        raise ValueError('Duplicate field in rule correction')
+    return row
+
+
+def load_corrections(directory):
+    """Group scan readings by PDF page and absolute line in its category TXT."""
+    edits = {}
+    for path in sorted(directory.glob('*.json')):
+        match = re.fullmatch(r'([0-9]{3})-([0-9]{3})', path.stem)
+        if not match or not 1 <= int(match[1]) <= int(match[2]) <= 90:
+            raise ValueError(f'{path}: expected a PDF page range NNN-NNN.json in 001–090')
+        rows = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=_unique_fields)
+        if not isinstance(rows, list):
+            raise ValueError(f'{path}: expected an array of rule corrections')
+        for i, row in enumerate(rows, 1):
+            source = f'{path} entry {i}'
+            if not isinstance(row, dict) or row.keys() != {'page', 'line', 'old', 'new'}:
+                raise ValueError(f'{source}: expected page, line, old and new')
+            page, line = row['page'], row['line']
+            if (type(page) is not int or not int(match[1]) <= page <= int(match[2])
+                    or type(line) is not int or line < 1):
+                raise ValueError(f'{source}: invalid page or line')
+            old, new = row['old'], row['new']
+            if (not isinstance(old, str) or not isinstance(new, str) or not old
+                    or old == new or re.search(r'[\n\r\v\f\x1c-\x1e\x85\u2028\u2029]', old + new)):
+                raise ValueError(f'{source}: expected distinct single-line strings and nonempty old')
+            edits.setdefault((page, line), []).append((f'{source} (p. {page}, line {line})', old, new))
+    return edits
+
+
+def correct_line(text, edits):
+    """Locate every edit in the unmodified line, then splice disjoint spans."""
+    spans = []
+    for source, old, new in edits:
+        start = text.find(old)
+        if start < 0 or text.find(old, start + 1) != -1:
+            raise ValueError(f'{source}: expected exactly one occurrence of {old!r}')
+        spans.append((start, start + len(old), source, new))
+    pieces = []
+    cursor = 0
+    previous = None
+    for start, end, source, new in sorted(spans):
+        if start < cursor:
+            raise ValueError(f'{source}: duplicate or overlapping edit with {previous}')
+        pieces.extend((text[cursor:start], new))
+        cursor, previous = end, source
+    result = ''.join(pieces) + text[cursor:]
+    heading = re.match(r'^\[\d+\.\d+[a-z]?\]', result)
+    if (result.startswith('PDF page ') or '<a id=' in result
+            or heading and not text.startswith(heading[0])):
+        raise ValueError(f'{previous}: correction would introduce a heading or anchor')
+    return result
+
+
+def build(cache=Path('data/ocr'), corrections=Path('data/rule-corrections')):
     from campaign.ocr import cached, read_cache
     pages = read_cache(cache)
     for n in range(1, 91):
@@ -270,6 +327,8 @@ def build(cache=Path('data/ocr')):
             raise ValueError(f'OCR page {n} is missing or differs from its manifest')
     refs = reference()
     index = []
+    pending = load_corrections(corrections)
+    outputs = {}
     for part in json.loads(Path('data/chunks.json').read_text())['chunks']:
         name, start, end = part['category'], part['first'], part['last']
         if start > 90:
@@ -277,6 +336,7 @@ def build(cache=Path('data/ocr')):
         title = name.replace('-', ' ').title()
         md = [f'# {title}', '', '[Rulebook index](../../docs/rules.md)', '']
         txt = [title, '']
+        targets = {}
         for page in range(start, end + 1):
             raw = refs[page-70] if 70 <= page <= 73 else (cache / f'{page:03}.txt').read_text()
             label = f'PDF page {page}'
@@ -305,14 +365,37 @@ def build(cache=Path('data/ocr')):
                     if p.startswith('    ') and len(txt) > 1 and txt[-2].startswith('    '):
                         md.pop()
                         txt.pop()
-                    txt.extend([*p.splitlines(), ''])
-                    md.extend([p, ''])
-        for ext, lines in [('md', md), ('txt', txt)]:
-            (ROOT / f'{name}.{ext}').write_text('\n'.join(lines).rstrip()+'\n')
+                    # Map only shared body lines, never generated headings, anchors
+                    # or page labels. Table spacing is determined before edits.
+                    for line in p.splitlines():
+                        key = (page, len(txt) + 1)
+                        if key in pending:
+                            targets[key] = len(md)
+                        txt.append(line)
+                        md.append(line)
+                    txt.append('')
+                    md.append('')
+        # Strip the original trailing separators before applying edits. Even a
+        # correction that clears the final line must preserve its line number.
+        txt = '\n'.join(txt).rstrip().split('\n')
+        md = '\n'.join(md).rstrip().split('\n')
+        for key, md_index in targets.items():
+            page, line = key
+            patch = pending.pop(key)
+            if line > len(txt) or not txt[line - 1].strip():
+                raise ValueError(f'{patch[0][0]}: expected a nonblank body line')
+            txt[line - 1] = md[md_index] = correct_line(txt[line - 1], patch)
+        outputs[f'{name}.txt'] = '\n'.join(txt) + '\n'
+        outputs[f'{name}.md'] = '\n'.join(md) + '\n'
+    if pending:
+        (page, line), patch = next(iter(pending.items()))
+        raise ValueError(f'{patch[0][0]}: page {page}, line {line} is not a body line on that page')
     missing = OUTLINE.keys() - {r['number'] for r in index if r['kind'] != 'chart'}
     if missing:
         raise ValueError(f'Missing headings in OCR: {sorted(missing)}')
-    (ROOT / 'index.json').write_text(json.dumps(index, indent=2, ensure_ascii=False)+'\n')
+    outputs['index.json'] = json.dumps(index, indent=2, ensure_ascii=False) + '\n'
+    for name, content in outputs.items():
+        (ROOT / name).write_text(content, encoding='utf-8')
 
 
 if __name__ == '__main__':
