@@ -1,0 +1,226 @@
+{
+  "reader": "a",
+  "page": 97,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "2e087dfd5e300368de1c4893234c2f4c26c0375ffefa2e10d2d336e1f24c4fd1",
+  "charts": {
+    "11.4": {
+      "title": "LAND COMBAT CALCULATIONS SUMMARY",
+      "groups": [],
+      "columns": [
+        "Type",
+        "Text"
+      ],
+      "rows": [
+        [
+          "Barrage:",
+          "Raw Barrage Points = Sum of the various Ratings × the respective assigned TOE Strength Points Actual Barrage Points = Raw Points ÷ 10 Ability to combine to attack a single target is affected by whether the barraging unit is Forward or Back and/or Italian. Terrain may benefit the target."
+        ],
+        [
+          "Anti-armor:",
+          "Raw Anti-armor Points = Sum of the various Ratings × the respective assigned TOE Strength Points Actual Anti-armor Point = Raw Points ÷ 10 Terrain may benefit either Player. Minefields benefit the non-Phasing Player. Non-phasing Player is benefitted by the Phasing Player’s forces having to enter the Non-Phasing Player’s hex."
+        ],
+        [
+          "Close Assault",
+          "Raw Close Assault Points = Sum of the Various respective Offensive or Defensive Ratings × the respective assigned TOE Strength Points Phasing Player may be restricted because he is performing a Probe Either Player’s Ratings may be reduced because their tank TOE Strength Points are not involved in a Combined Arms attack. Actual Close Assault Points = Raw Points ÷ 10 Terrain may benefit either Player. Morale may benefit either Player. Organizational size of the units involved may benefit either Player. 2:1 superiority in Raw Close Assault Points may benefit either Player. Minefields may benefit the non-Phasing Player. Engineer Units may benefit the Phasing Player."
+        ]
+      ],
+      "notes": [],
+      "uncertainties": []
+    },
+    "12.6": {
+      "title": "BARRAGE AGAINST LAND UNITS COMBAT RESULTS TABLE",
+      "groups": [
+        "Barrage Points"
+      ],
+      "columns": [
+        "1,2",
+        "3,4",
+        "5,6",
+        "7,8",
+        "9,10",
+        "11,12",
+        "13,14",
+        "15,16",
+        "17+",
+        "Target Class",
+        "Result"
+      ],
+      "rows": [
+        [
+          "11..53",
+          "11..44",
+          "11..41",
+          "11..34",
+          "11..24",
+          "11..16",
+          "-",
+          "-",
+          "-",
+          "",
+          "No effect"
+        ],
+        [
+          "54..66",
+          "45..66",
+          "42..65",
+          "35..64",
+          "25..61",
+          "21..44",
+          "11..35",
+          "11..32",
+          "11..31",
+          "Infantry",
+          "Pinned"
+        ],
+        [
+          "-",
+          "-",
+          "66",
+          "65..66",
+          "62..66",
+          "45..66",
+          "36..64",
+          "33..56",
+          "32..55",
+          "",
+          "1"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "65..66",
+          "61..66",
+          "56..66",
+          "",
+          "2"
+        ],
+        [
+          "11..62",
+          "11..54",
+          "11..45",
+          "11..36",
+          "11..31",
+          "11..22",
+          "11..14",
+          "-",
+          "-",
+          "",
+          "No effect"
+        ],
+        [
+          "63..66",
+          "55..66",
+          "46..66",
+          "41..66",
+          "32..66",
+          "23..66",
+          "15..63",
+          "11..62",
+          "11..54",
+          "Armor",
+          "Pinned"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "64..66",
+          "63..66",
+          "55..66",
+          "",
+          "1"
+        ],
+        [
+          "11..61",
+          "11..54",
+          "11..46",
+          "11..36",
+          "11..26",
+          "11..22",
+          "11..12",
+          "-",
+          "-",
+          "",
+          "No effect"
+        ],
+        [
+          "62..66",
+          "55..66",
+          "51..66",
+          "41..66",
+          "31..66",
+          "23..64",
+          "13..56",
+          "11..54",
+          "11..36",
+          "Gun",
+          "1"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "65..66",
+          "61..66",
+          "55..66",
+          "41..66",
+          "",
+          "2"
+        ],
+        [
+          "11..66",
+          "11..64",
+          "11..62",
+          "11..56",
+          "11..55",
+          "11..53",
+          "11..46",
+          "11..42",
+          "11..32",
+          "",
+          "No effect"
+        ],
+        [
+          "-",
+          "65..66",
+          "63..66",
+          "61..66",
+          "56..63",
+          "54..63",
+          "51..61",
+          "43..61",
+          "33..61",
+          "Truck",
+          "1"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "-",
+          "64..66",
+          "64..66",
+          "62..66",
+          "62..66",
+          "62..66",
+          "",
+          "2"
+        ]
+      ],
+      "notes": [
+        "Pinned = The unit may not Retreat Before Assault, may not participate in Assault. 1 = Infantry* or Armor: Lose one TOE Strength Point and Pinned. Guns or Trucks: Lose one TOE Strength Point. 2 = As above, except lose two points. *If the Infantry is in Trucks, eliminate one Truck Point."
+      ],
+      "uncertainties": []
+    }
+  }
+}
