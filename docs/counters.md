@@ -1,0 +1,34 @@
+# Counter archive
+
+The color scans on PDF pages 182–187 supply 1,800 distinct pieces from nine sections. Pages 91–95 show the monochrome replacement guides. Ten atlases contain the nine fronts and the sole supplied reverse sheet. There are 2,000 images including 18 blank reverse faces. Blank backs are retained to preserve the pairing. Sections 1–8 have no reverse artwork in this source.
+
+## Find and draw a piece
+
+Look up the permanent ID in [the index](../data/counters/index.json). The first Italian piece is `s01-r01-c01`. Rows run 1–10 down a section. Columns run 1–20 across its two panels. Preserve the ID when moving or annotating a piece. Identical labels often represent distinct pieces.
+
+Each face gives a repository-relative WebP atlas path and pixel offsets `x` and `y`. Decode that atlas once and copy a 192 × 192 tile per draw. The section 9 reverse atlas is already aligned to front coordinates. For vector rendering, replace the filename extension with `.svg` and use the group whose ID matches the piece. Its local origin is zero. For example, in a page served at the repository root use
+
+```html
+<svg width="96" height="96" viewBox="0 0 192 192">
+  <use href="assets/counters/s01.svg#s01-r01-c01"/>
+</svg>
+```
+
+Export an individual piece, or rebuild the entire archive from the repository root.
+
+```sh
+.venv/bin/python -m campaign.counters_export s01-r01-c01 build/italian.png
+.venv/bin/python -m campaign.counters_export s09-r01-c11 build/contact.svg --back
+.venv/bin/python -m campaign.counters_archive source/CampaignNorthAfrica.pdf
+.venv/bin/python -m unittest tests.test_counters
+```
+
+The separate `campaign.counters` module retains the general rectangular-grid extractor and the editable `Unit`, `counter_svg` and `sheet_svg` constructors for custom counters.
+
+## Evidence and accuracy
+
+- Each `bounds_px` is a left, top, exclusive right, exclusive bottom box on the native 400 dpi PDF image. The source hash is in the index. The extractor fits each two-row strip separately, searches nearby brightness gradients for die cuts, trims five pixels per edge, then resamples. Background shadows, registration marks and some lettering close to the cut remain visible. The original page is the authority for borderline readings.
+- The reverse scan runs from right to left relative to the front. For a front at row *r*, column *c*, the original reverse is at row *r*, column *21 − c*. The numbered prison guards, camps and POWs provide matching anchors. Individual images are never reflected.
+- The WebP crops preserve the print and scan detail. The SVGs are automatic approximations using ink-specific thresholds, colored bands and simplified contours. Thin strokes, small type, halftones and low-contrast print may differ. Use the scan to confirm fine detail.
+- Side follows printed sheet legends. Faction tracks color and section group, so a generic group such as Commonwealth can include several nationalities. Kind is inferred from symbols and legends. Labels are manually read primary designations or short descriptions for unlabeled icons. They are searchable aids, with no claim of independently verified spelling or exact combat values. The index records methods and qualitative confidence for these fields. No OCR-derived strengths or rule effects are asserted.
+- Edit ground designations in [designations.txt](../data/counters/designations.txt), other labels and ranges in [counters_tags.py](../campaign/counters_tags.py), then rebuild. Keep corrections keyed to physical positions.
