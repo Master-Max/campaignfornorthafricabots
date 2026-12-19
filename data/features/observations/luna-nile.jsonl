@@ -1,0 +1,37 @@
+{"hex":"E1829","to":"E1729","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel occupies this shared side at central Cairo."}
+{"hex":"E1829","to":"E1929","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel occupies this shared side north of Cairo."}
+{"hex":"E1929","to":"E2028","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this shared side by Cairo."}
+{"hex":"E2028","to":"E2128","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this shared side near the bend west of Heliopolis."}
+{"hex":"E2128","to":"E2228","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this shared side in the Cairo bend."}
+{"hex":"E2228","to":"E2227","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this shared side north of the bend."}
+{"hex":"E2227","to":"E2226","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel runs along this shared side westward."}
+{"hex":"E2226","to":"E2225","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel runs along this shared side westward."}
+{"hex":"E2225","to":"E2224","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel wraps along this shared side."}
+{"hex":"E2224","to":"E2324","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows the side at the northwestern bend."}
+{"hex":"E2326","to":"E2426","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel occupies this side near the crop's north edge."}
+{"hex":"E2327","to":"E2328","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this side west of the central reach."}
+{"hex":"E2328","to":"E2228","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel bends across this side."}
+{"hex":"E1629","to":"E1729","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel occupies the shared side at the southern Cairo reach."}
+{"hex":"E1530","to":"E1630","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this side near Helwan."}
+{"hex":"E1430","to":"E1530","kind":"major_river","status":"observed","page":192,"note":"Broad blue Nile channel follows this side south of Helwan."}
+{"hex":"E3714","to":"E3715","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this hexside on the Alexandria crop."}
+{"hex":"E3414","to":"E3415","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this hexside through the delta."}
+{"hex":"E3415","to":"E3515","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this hexside beside Alexandria."}
+{"hex":"E3516","to":"E3616","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this shared side east of Alexandria."}
+{"hex":"E3316","to":"E3317","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this shared side in the eastern delta."}
+{"hex":"E3317","to":"E3318","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this shared side in the eastern delta."}
+{"hex":"E3318","to":"E3319","kind":"minor_river","status":"observed","page":192,"note":"Thin blue line with regular short cross marks follows this shared side in the eastern delta."}
+{"hex":"E3118","to":"E3018","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel borders the eastern delta along this side."}
+{"hex":"E3018","to":"E3019","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel follows this side near the lower right of the Alexandria crop."}
+{"hex":"E3119","to":"E3019","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel follows this side in the eastern delta."}
+{"hex":"E4019","to":"E4119","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel at Rosetta runs along this shared side."}
+{"hex":"E4019","to":"E3920","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel loops along this shared side at Rosetta."}
+{"hex":"E4119","to":"E4120","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel follows this side beside the Rosetta branch."}
+{"hex":"E3918","to":"E3919","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel follows this side north of Rosetta."}
+{"hex":"E3818","to":"E3918","kind":"major_river","status":"observed","page":192,"note":"Broad blue channel meets this shared side near Rosetta."}
+{"hex":"E3613","to":null,"kind":"port","status":"observed","page":192,"note":"Anchor symbol printed in the coastal hex at Aboukir."}
+{"hex":"E3513","to":null,"kind":"port","status":"observed","page":192,"note":"Anchor symbol printed in the coastal hex at Alexandria."}
+{"hex":"E3714","to":null,"kind":"major_city","status":"observed","page":192,"note":"City figures and Commonwealth label are visible at Alexandria."}
+{"hex":"E3815","to":null,"kind":"village_bir","status":"observed","page":192,"note":"Black town dot by Idku is visible."}
+{"hex":"E2031","to":null,"kind":"village_bir","status":"observed","page":192,"note":"Black town dot at Heliopolis is visible."}
+{"hex":"E1928","to":null,"kind":"village_bir","status":"observed","page":192,"note":"Black town dot at Mena is visible."}
