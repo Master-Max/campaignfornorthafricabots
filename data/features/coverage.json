@@ -1,0 +1,577 @@
+{
+  "scope": "Provisional extraction only. Counts are projected marks. Zero means unrepresented, never checked absent.",
+  "geometry": 7079,
+  "names": 152,
+  "terrain": {
+    "rock_gravel": 443,
+    "salt_marsh": 258,
+    "clear": 3959,
+    "desert": 703,
+    "rough": 660,
+    "mountain": 119,
+    "coast": 229,
+    "sea": 257,
+    "heavy_vegetation": 8,
+    "delta": 417,
+    "swamp": 26
+  },
+  "terrain_method": {
+    "inferred": 6999,
+    "visual": 80
+  },
+  "terrain_disagreements": {
+    "B5501": {
+      "A5534": "coast",
+      "B5501": "heavy_vegetation"
+    },
+    "C4501": {
+      "B4534": "clear",
+      "C4501": "rock_gravel"
+    }
+  },
+  "input_records": {
+    "data/features/points.jsonl": 183,
+    "data/features/routes.jsonl": 2234,
+    "data/features/relief.jsonl": 3,
+    "data/features/observations/luna-nile.jsonl": 37
+  },
+  "missing_inputs": [],
+  "included_records": 2420,
+  "unique_marks": 2420,
+  "duplicate_groups": [],
+  "projected_status": {
+    "observed": 215,
+    "disputed": 1,
+    "candidate": 2204
+  },
+  "projected_kinds": {
+    "village_bir": 130,
+    "port": 14,
+    "major_city": 11,
+    "training_area": 14,
+    "oasis": 8,
+    "airfield": 4,
+    "flying_boat_basin": 1,
+    "flying_boat_alighting_area": 1,
+    "track": 1733,
+    "transport_unknown": 151,
+    "road": 211,
+    "unfinished_road": 35,
+    "railroad": 51,
+    "unfinished_railroad": 53,
+    "wadi": 3
+  },
+  "disputed": [
+    {
+      "hex": "E3714",
+      "to": null,
+      "kind": "port",
+      "status": "disputed",
+      "page": 192,
+      "scan_id": "E3714",
+      "note": "Faint ring above training figures. Confirm the anchor against the original.",
+      "name": "Alexandria",
+      "ref": "data/features/points.jsonl:168"
+    }
+  ],
+  "legend_p188": {
+    "clear": 3959,
+    "salt_marsh": 258,
+    "desert": 703,
+    "rock_gravel": 443,
+    "rough": 660,
+    "mountain": 119,
+    "heavy_vegetation": 8,
+    "delta": 417,
+    "swamp": 26,
+    "sea": 257,
+    "coast": 229,
+    "port": 14,
+    "village_bir": 130,
+    "oasis": 8,
+    "major_city": 11,
+    "airfield": 4,
+    "flying_boat_basin": 1,
+    "flying_boat_alighting_area": 1,
+    "training_area": 14,
+    "road": 211,
+    "unfinished_road": 35,
+    "track": 1733,
+    "railroad": 51,
+    "unfinished_railroad": 53,
+    "wadi": 3,
+    "major_river": 0,
+    "minor_river": 0,
+    "slope": 0,
+    "ridge": 0,
+    "escarpment": 0,
+    "border": 0,
+    "off_map_airbases": 0
+  },
+  "represented": 25,
+  "missing_categories": [
+    "major_river",
+    "minor_river",
+    "slope",
+    "ridge",
+    "escarpment",
+    "border",
+    "off_map_airbases"
+  ],
+  "gaps": {
+    "cells_without_point": 6920,
+    "total_sides": 20740,
+    "sides_without_marks": 18546
+  },
+  "exclusions": [
+    "relief-leads.jsonl is an ink search index",
+    "Off-map boxes have no axial address",
+    "Place summary flags do not locate printed symbols"
+  ],
+  "excluded_records": [
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:1",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1829",
+        "to": "E1729",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel occupies this shared side at central Cairo."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:2",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1829",
+        "to": "E1929",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel occupies this shared side north of Cairo."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:3",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1929",
+        "to": "E2028",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this shared side by Cairo."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:4",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2028",
+        "to": "E2128",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this shared side near the bend west of Heliopolis."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:5",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2128",
+        "to": "E2228",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this shared side in the Cairo bend."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:6",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2228",
+        "to": "E2227",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this shared side north of the bend."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:7",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2227",
+        "to": "E2226",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel runs along this shared side westward."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:8",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2226",
+        "to": "E2225",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel runs along this shared side westward."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:9",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2225",
+        "to": "E2224",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel wraps along this shared side."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:10",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2224",
+        "to": "E2324",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows the side at the northwestern bend."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:11",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2326",
+        "to": "E2426",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel occupies this side near the crop's north edge."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:12",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2327",
+        "to": "E2328",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this side west of the central reach."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:13",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2328",
+        "to": "E2228",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel bends across this side."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:14",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1629",
+        "to": "E1729",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel occupies the shared side at the southern Cairo reach."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:15",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1530",
+        "to": "E1630",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this side near Helwan."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:16",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1430",
+        "to": "E1530",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue Nile channel follows this side south of Helwan."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:17",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3714",
+        "to": "E3715",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this hexside on the Alexandria crop."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:18",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3414",
+        "to": "E3415",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this hexside through the delta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:19",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3415",
+        "to": "E3515",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this hexside beside Alexandria."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:20",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3516",
+        "to": "E3616",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this shared side east of Alexandria."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:21",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3316",
+        "to": "E3317",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this shared side in the eastern delta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:22",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3317",
+        "to": "E3318",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this shared side in the eastern delta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:23",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3318",
+        "to": "E3319",
+        "kind": "minor_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Thin blue line with regular short cross marks follows this shared side in the eastern delta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:24",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3118",
+        "to": "E3018",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel borders the eastern delta along this side."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:25",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3018",
+        "to": "E3019",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel follows this side near the lower right of the Alexandria crop."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:26",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3119",
+        "to": "E3019",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel follows this side in the eastern delta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:27",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E4019",
+        "to": "E4119",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel at Rosetta runs along this shared side."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:28",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E4019",
+        "to": "E3920",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel loops along this shared side at Rosetta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:29",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E4119",
+        "to": "E4120",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel follows this side beside the Rosetta branch."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:30",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3918",
+        "to": "E3919",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel follows this side north of Rosetta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:31",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3818",
+        "to": "E3918",
+        "kind": "major_river",
+        "status": "observed",
+        "page": 192,
+        "note": "Broad blue channel meets this shared side near Rosetta."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:32",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3613",
+        "to": null,
+        "kind": "port",
+        "status": "observed",
+        "page": 192,
+        "note": "Anchor symbol printed in the coastal hex at Aboukir."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:33",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3513",
+        "to": null,
+        "kind": "port",
+        "status": "observed",
+        "page": 192,
+        "note": "Anchor symbol printed in the coastal hex at Alexandria."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:34",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3714",
+        "to": null,
+        "kind": "major_city",
+        "status": "observed",
+        "page": 192,
+        "note": "City figures and Commonwealth label are visible at Alexandria."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:35",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E3815",
+        "to": null,
+        "kind": "village_bir",
+        "status": "observed",
+        "page": 192,
+        "note": "Black town dot by Idku is visible."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:36",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E2031",
+        "to": null,
+        "kind": "village_bir",
+        "status": "observed",
+        "page": 192,
+        "note": "Black town dot at Heliopolis is visible."
+      }
+    },
+    {
+      "ref": "data/features/observations/luna-nile.jsonl:37",
+      "reason": "Misplaced river and settlement readings near Cairo and Alexandria. Recheck entire batch.",
+      "record": {
+        "hex": "E1928",
+        "to": null,
+        "kind": "village_bir",
+        "status": "observed",
+        "page": 192,
+        "note": "Black town dot at Mena is visible."
+      }
+    }
+  ]
+}
