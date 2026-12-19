@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Land operations · Host audit</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --ink:var(--color-text-primary, light-dark(#252b29,#f1f0e9));
+  --muted:var(--color-text-secondary, light-dark(#626864,#bdbfba));
+  --line:var(--color-border-tertiary, light-dark(#d8dbd6,#494d4b));
+  --wash:color-mix(in srgb,var(--ink) 6%,transparent);
+  --axis:light-dark(#a13627,#ff9784); --cw:light-dark(#006464,#72d4cf);
+  font:14px/1.35 var(--font-sans,system-ui,sans-serif);
+  color:var(--ink); font-variant-numeric:tabular-nums;
+}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:1040px;margin:auto;container-type:inline-size}
+button,select {color:inherit;background:none;cursor:pointer;font:inherit;border:0;padding:0;border-radius:6px}
+button {display:flex;align-items:center;justify-content:center;gap:7px}
+button:hover,select:hover {background:var(--wash)}
+button:disabled {opacity:.4;cursor:default;background:none}
+button:focus-visible,input:focus-visible,select:focus-visible {outline:2px solid #568fc2;outline-offset:-2px}
+#scenarios,.stages {display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#scenarios {margin-bottom:10px}
+#scenarios button {border:1px solid var(--line);min-height:38px;font-weight:550;font-size:13px;line-height:1.2;padding:4px}
+#scenarios button[aria-pressed=true],#play {color:light-dark(white,#1d2726);background:var(--ink);border-color:var(--ink)}
+#board {background:#e4c694;position:relative;border-radius:7px;overflow:hidden;isolation:isolate}
+canvas {position:absolute;width:100%;height:100%;z-index:-1}
+#map {display:block;width:100%}
+#labels {font-size:15px;pointer-events:none}
+.key,.key span,.controls,.status,.side,.meters {display:flex;align-items:center}
+.key {gap:16px;padding:8px 14px;color:#47351f;background:#faebcf80;border-top:1px solid #6643193b;font-size:12px;font-weight:550}
+.key span {gap:6px}
+.key span:last-child {margin-left:auto}
+.key svg {width:21px;height:15px}
+.forces {display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:13px 0}
+.side {flex-wrap:wrap;gap:5px 10px;justify-content:space-between;padding-right:15px}
+#cw {border-left:1px solid var(--line);padding:0 0 0 15px}
+#axis {--side:var(--axis)}
+#cw {--side:var(--cw)}
+.side strong {display:flex;align-items:center;color:var(--side);gap:7px;font-size:14px;font-weight:650}
+.side strong:before {content:"";width:10px;height:10px;border-radius:2px;background:var(--side)}
+.side.active strong:before {outline:1px solid var(--side);outline-offset:2px}
+.side strong {margin-left:3px}
+.meters {gap:12px;justify-content:space-between;font-size:12px;color:var(--muted)}
+.meters b {font-weight:600;color:var(--ink);font-size:14px}
+.meters span {white-space:nowrap}
+.meters span.changed b {color:var(--side)}
+.status {justify-content:space-between;gap:5px;color:var(--muted);font-size:12px;font-weight:550;margin:12px 0 3px}
+#phase {color:var(--ink);font-weight:650}
+#decision {font:clamp(17px,2.85cqw,23px)/1.22 Georgia,serif;min-height:max(2.44em,62px);text-wrap:pretty}
+#decision strong {font-weight:normal;color:var(--actor)}
+#decision small {font:13px/1.35 system-ui,sans-serif;display:block;color:var(--muted);margin-top:3px}
+.stages {gap:10px}
+.stages button {font-size:12px;font-weight:550;color:var(--muted);position:relative;flex-direction:column;gap:4px;padding:5px 0}
+.stages button[aria-current=true] {color:var(--ink);font-weight:700}
+.rail {display:block;width:100%;height:6px;position:relative;border-radius:3px;background:var(--line)}
+.rail:before {content:"";display:block;width:var(--pct,0%);background:var(--ink);border-radius:3px;height:100%}
+.rail i {position:absolute;height:6px;width:2px;background:light-dark(white,#252525);top:0}
+[aria-current=true] .rail:after {content:"";position:absolute;top:-3px;left:clamp(0px,calc(var(--pct) - 6px),100% - 12px);width:12px;height:12px;border-radius:100%;background:var(--ink)}
+.controls {margin-top:8px;gap:5px}
+.controls button,select {height:36px;min-width:36px}
+#play {width:92px;font-size:13px;font-weight:600}
+.controls svg {width:17px;height:17px;fill:currentColor}
+select {padding:0 6px;border:1px solid var(--line);font-size:13px;margin-left:auto}
+option {background:Canvas;color:CanvasText}
+#count {font-size:12px;color:var(--muted);margin-left:8px}
+@container (max-width:810px) {
+ .meters {width:100%}
+}
+@container (max-width:540px) {
+ #scenarios button {min-height:40px;font-size:12px}
+ #scenarios {gap:4px;margin-bottom:7px}
+ .key {font-size:10.5px;gap:10px;padding:7px}
+ .key span {gap:4px}
+ .key svg {width:16px}
+ .side {padding-right:8px}
+ #cw {padding-left:8px}
+ .side strong {font-size:13px}
+ .forces {padding:10px 0}
+ .meters {gap:3px;font-size:11px}
+ .meters b {display:block;font-size:14px}
+ .status {font-size:11px}
+ #decision {min-height:4.85em}
+ #labels {font-size:19px}
+ .controls {gap:1px}
+ #play {width:78px}
+ #count {margin-left:4px;font-size:11px}
+}
+@container (max-width:390px) {
+ .key {gap:6px}
+}
+</style>
+<main>
+<nav id="scenarios" aria-label="Scenario"></nav>
+<div id="board">
+<canvas width="1600" height="740" aria-hidden="true"></canvas>
+<svg id="map" viewBox="0 0 800 318" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+  <feDropShadow dx="1" dy="3" stdDeviation="2.3" flood-color="#36200c" flood-opacity=".56"/>
+ </filter>
+ <linearGradient id="shine" x2=".35" y2="1">
+  <stop stop-color="white" stop-opacity=".18"/><stop offset=".45" stop-opacity="0"/><stop offset="1" stop-opacity=".16"/>
+ </linearGradient>
+ <path id="hex" d="M0-57.735 50-28.868 50 28.868 0 57.735-50 28.868-50-28.868Z"/>
+</defs>
+<g id="grid"></g>
+<g transform="translate(761 60)" fill="#5e4628" stroke="#5e4628">
+ <text y="-24" text-anchor="middle" font-family="Georgia,serif" font-size="14" stroke="none" font-weight="bold">N</text>
+ <circle r="12" fill="none"/><path d="M-18 0H18M0-19V20" stroke-width="1"/>
+ <path d="M0-20 6 10 0 5-6 10Z"/><path d="M0-17V4L5 9Z" stroke="none" fill="#f8e7bd"/>
+</g>
+<g id="tracks"></g><g id="labels"></g><g id="units"></g>
+</svg>
+<div class="key">
+<span><svg viewBox="0 0 22 15" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="20" height="13"/><ellipse cx="11" cy="7.5" rx="7.5" ry="4"/></svg>Tank</span>
+<span><svg viewBox="0 0 22 15" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="20" height="13"/><path d="M1 1L21 14M1 14L21 1"/></svg>Fixed infantry &amp; supply</span>
+<span id="weather"></span>
+</div>
+</div>
+<div class="forces">
+ <div class="side" id="axis"><strong>Axis</strong><div class="meters"></div></div>
+ <div class="side" id="cw"><strong>Commonwealth</strong><div class="meters"></div></div>
+</div>
+<div class="status"><span id="phase"></span><span>Host audit · <span id="revision"></span></span></div>
+<div id="decision"></div>
+<div class="stages" aria-label="Operations stages"></div>
+<div class="controls">
+<button id="restart" title="Restart" aria-label="Restart"><svg viewBox="0 0 20 20"><path d="M4 8a7 7 0 1 1 .6 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 3v7h7z"/></svg></button>
+<button id="back" title="Previous order" aria-label="Previous order"><svg viewBox="0 0 20 20"><path d="M3 3h2v14H3zM17 3 6 10l11 7z"/></svg></button>
+<button id="play"></button>
+<button id="next" title="Next order" aria-label="Next order"><svg viewBox="0 0 20 20"><path d="M17 3h-2v14h2zM3 3l11 7-11 7z"/></svg></button>
+<span id="count"></span>
+<select aria-label="Playback speed" id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div>
+</main>
+<script>
+"use strict";
+const {runs}={"runs":[{"id":"quiet","title":"Quiet advance","initial":{"axis":{"tank":"B1219","foot":"B1221","cp":15,"fuel":60,"bp":0,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true}},"initiative":"axis","initiativeDice":[[5,3],[4,1]],"events":[{"stage":1,"phase":"Initiative declaration","actor":"axis","kind":"order","path":[],"revision":3,"label":"Axis chooses to go first.","axis":{"tank":"B1219","foot":"B1221","cp":15,"fuel":60,"bp":0,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":10,"weatherDice":[1,1]},{"stage":1,"phase":"Movement","actor":"axis","kind":"move","path":["B1219","B1220"],"revision":10,"label":"Axis moves from B1219 to B1220.","axis":{"tank":"B1220","foot":"B1221","cp":13,"fuel":58,"bp":4,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":19,"breakdownDice":[1,1]},{"stage":1,"phase":"Movement and combat","actor":"axis","kind":"finish","path":[],"revision":19,"label":"Axis ends its movement and combat phase.","axis":{"tank":"B1220","foot":"B1221","cp":13,"fuel":58,"bp":4,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":25},{"stage":1,"phase":"Movement","actor":"cw","kind":"move","path":["B1225","B1224"],"revision":25,"label":"Commonwealth moves from B1225 to B1224.","axis":{"tank":"B1220","foot":"B1221","cp":13,"fuel":58,"bp":4,"mobile":true},"cw":{"tank":"B1224","foot":"B1325","cp":13,"fuel":58,"bp":4,"mobile":true},"weather":"Normal","clockRevision":34,"breakdownDice":[1,1]},{"stage":1,"phase":"Movement and combat","actor":"cw","kind":"finish","path":[],"revision":34,"label":"Commonwealth ends its movement and combat phase.","axis":{"tank":"B1220","foot":"B1221","cp":15,"fuel":58,"bp":0,"mobile":true},"cw":{"tank":"B1224","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":41,"resetTo":2},{"stage":2,"phase":"Initiative declaration","actor":"axis","kind":"order","path":[],"revision":41,"label":"Axis chooses to go first.","axis":{"tank":"B1220","foot":"B1221","cp":15,"fuel":58,"bp":0,"mobile":true},"cw":{"tank":"B1224","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":48,"weatherDice":[2,1]},{"stage":2,"phase":"Movement","actor":"axis","kind":"move","path":["B1220","B1221"],"revision":48,"label":"Axis moves from B1220 to B1221.","axis":{"tank":"B1221","foot":"B1221","cp":13,"fuel":56,"bp":4,"mobile":true},"cw":{"tank":"B1224","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":57,"breakdownDice":[1,1]},{"stage":2,"phase":"Movement and combat","actor":"axis","kind":"finish","path":[],"revision":57,"label":"Axis ends its movement and combat phase.","axis":{"tank":"B1221","foot":"B1221","cp":13,"fuel":56,"bp":4,"mobile":true},"cw":{"tank":"B1224","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":63},{"stage":2,"phase":"Movement","actor":"cw","kind":"move","path":["B1224","B1223"],"revision":63,"label":"Commonwealth moves from B1224 to B1223.","axis":{"tank":"B1221","foot":"B1221","cp":13,"fuel":56,"bp":4,"mobile":true},"cw":{"tank":"B1223","foot":"B1325","cp":13,"fuel":56,"bp":4,"mobile":true},"weather":"Normal","clockRevision":72,"breakdownDice":[1,1]},{"stage":2,"phase":"Movement and combat","actor":"cw","kind":"finish","path":[],"revision":72,"label":"Commonwealth ends its movement and combat phase.","axis":{"tank":"B1221","foot":"B1221","cp":15,"fuel":56,"bp":0,"mobile":true},"cw":{"tank":"B1223","foot":"B1325","cp":15,"fuel":56,"bp":0,"mobile":true},"weather":"Normal","clockRevision":79,"resetTo":3},{"stage":3,"phase":"Initiative declaration","actor":"axis","kind":"order","path":[],"revision":79,"label":"Axis chooses to go first.","axis":{"tank":"B1221","foot":"B1221","cp":15,"fuel":56,"bp":0,"mobile":true},"cw":{"tank":"B1223","foot":"B1325","cp":15,"fuel":56,"bp":0,"mobile":true},"weather":"Normal","clockRevision":86,"weatherDice":[3,5]},{"stage":3,"phase":"Movement","actor":"axis","kind":"move","path":["B1221","B1122"],"revision":86,"label":"Axis moves from B1221 to B1122.","axis":{"tank":"B1122","foot":"B1221","cp":13,"fuel":54,"bp":4,"mobile":true},"cw":{"tank":"B1223","foot":"B1325","cp":15,"fuel":56,"bp":0,"mobile":true},"weather":"Normal","clockRevision":95,"breakdownDice":[1,1]},{"stage":3,"phase":"Movement and combat","actor":"axis","kind":"finish","path":[],"revision":95,"label":"Axis ends its movement and combat phase.","axis":{"tank":"B1122","foot":"B1221","cp":13,"fuel":54,"bp":4,"mobile":true},"cw":{"tank":"B1223","foot":"B1325","cp":15,"fuel":56,"bp":0,"mobile":true},"weather":"Normal","clockRevision":101},{"stage":3,"phase":"Movement","actor":"cw","kind":"move","path":["B1223","B1323"],"revision":101,"label":"Commonwealth moves from B1223 to B1323.","axis":{"tank":"B1122","foot":"B1221","cp":13,"fuel":54,"bp":4,"mobile":true},"cw":{"tank":"B1323","foot":"B1325","cp":13,"fuel":54,"bp":4,"mobile":true},"weather":"Normal","clockRevision":110,"breakdownDice":[1,1]},{"stage":3,"phase":"Movement and combat","actor":"cw","kind":"finish","path":[],"revision":110,"label":"Commonwealth ends its movement and combat phase.","axis":{"tank":"B1122","foot":"B1221","cp":13,"fuel":54,"bp":4,"mobile":true},"cw":{"tank":"B1323","foot":"B1325","cp":13,"fuel":54,"bp":4,"mobile":true},"weather":"Normal","clockRevision":117}],"ending":"All three operations stages completed.","complete":true},{"id":"hold","title":"Hold position","initial":{"axis":{"tank":"B1219","foot":"B1221","cp":15,"fuel":60,"bp":0,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true}},"initiative":"axis","initiativeDice":[[5,3],[4,1]],"events":[{"stage":1,"phase":"Initiative declaration","actor":"axis","kind":"order","path":[],"revision":3,"label":"Axis chooses to go first.","axis":{"tank":"B1219","foot":"B1221","cp":15,"fuel":60,"bp":0,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":10,"weatherDice":[1,1]},{"stage":1,"phase":"Movement","actor":"axis","kind":"move","path":["B1219","B1220","B1221"],"revision":10,"label":"Axis moves from B1219 to B1221.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":19,"breakdownDice":[1,1]},{"stage":1,"phase":"Movement and combat","actor":"axis","kind":"finish","path":[],"revision":19,"label":"Axis ends its movement and combat phase.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":25},{"stage":1,"phase":"Movement","actor":"cw","kind":"move","path":["B1225","B1224","B1223","B1222"],"revision":25,"label":"Commonwealth moves from B1225 to B1222.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":9,"fuel":58,"bp":12,"mobile":true},"weather":"Normal","clockRevision":25,"reactionPending":true},{"stage":1,"phase":"Reaction","actor":"axis","kind":"hold","path":[],"revision":1,"label":"Axis declines Reaction.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":9,"fuel":58,"bp":12,"mobile":true},"weather":"Normal","clockRevision":25}],"ending":"Enemy control remains. Play stops before required combat.","complete":false},{"id":"withdraw","title":"Withdraw and return","initial":{"axis":{"tank":"B1219","foot":"B1221","cp":15,"fuel":60,"bp":0,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true}},"initiative":"axis","initiativeDice":[[5,3],[4,1]],"events":[{"stage":1,"phase":"Initiative declaration","actor":"axis","kind":"order","path":[],"revision":3,"label":"Axis chooses to go first.","axis":{"tank":"B1219","foot":"B1221","cp":15,"fuel":60,"bp":0,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":10,"weatherDice":[1,1]},{"stage":1,"phase":"Movement","actor":"axis","kind":"move","path":["B1219","B1220","B1221"],"revision":10,"label":"Axis moves from B1219 to B1221.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":19,"breakdownDice":[1,1]},{"stage":1,"phase":"Movement and combat","actor":"axis","kind":"finish","path":[],"revision":19,"label":"Axis ends its movement and combat phase.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1225","foot":"B1325","cp":15,"fuel":60,"bp":0,"mobile":true},"weather":"Normal","clockRevision":25},{"stage":1,"phase":"Movement","actor":"cw","kind":"move","path":["B1225","B1224","B1223","B1222"],"revision":25,"label":"Commonwealth moves from B1225 to B1222.","axis":{"tank":"B1221","foot":"B1221","cp":11,"fuel":58,"bp":8,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":9,"fuel":58,"bp":12,"mobile":true},"weather":"Normal","clockRevision":25,"reactionPending":true},{"stage":1,"phase":"Reaction","actor":"axis","kind":"react","path":["B1221","B1220"],"revision":1,"label":"Axis reacts from B1221 to B1220.","axis":{"tank":"B1220","foot":"B1221","cp":9,"fuel":58,"bp":12,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":9,"fuel":58,"bp":12,"mobile":true},"weather":"Normal","clockRevision":34,"breakdownDice":[1,1]},{"stage":1,"phase":"Movement and combat","actor":"cw","kind":"finish","path":[],"revision":34,"label":"Commonwealth ends its movement and combat phase.","axis":{"tank":"B1220","foot":"B1221","cp":15,"fuel":58,"bp":0,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":41,"resetTo":2},{"stage":2,"phase":"Initiative declaration","actor":"axis","kind":"order","path":[],"revision":41,"label":"Axis chooses to go first.","axis":{"tank":"B1220","foot":"B1221","cp":15,"fuel":58,"bp":0,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":48,"weatherDice":[2,1]},{"stage":2,"phase":"Movement","actor":"axis","kind":"move","path":["B1220","B1221"],"revision":48,"label":"Axis moves from B1220 to B1221.","axis":{"tank":"B1221","foot":"B1221","cp":13,"fuel":56,"bp":4,"mobile":true},"cw":{"tank":"B1222","foot":"B1325","cp":15,"fuel":58,"bp":0,"mobile":true},"weather":"Normal","clockRevision":48,"reactionPending":true}],"ending":"New control leaves Reaction eligibility unresolved under \u00a78.53(c). No reply was requested.","complete":false}]};
+const $=selector=>document.querySelector(selector);
+const colors={axis:"#ae3b28",cw:"#086466"};
+const clamp=n=>Math.min(1,Math.max(0,n));
+const ease=n=>n*n*(3-2*n);
+const lerp=(a,b,t)=>a+(b-a)*t;
+const hexes={};
+function prepareBoard(){
+  // Seeded paper grain with smoother, wind-streaked layers underneath.
+  const canvas=$("canvas"),ctx=canvas.getContext("2d");
+  const {width:w,height:h}=canvas, pixels=ctx.createImageData(w,h);
+  let seed=21942;
+  function random(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+  const noise=Float32Array.from({length:65536},()=>random()-.5);
+  function value(x,y){
+    const i=Math.floor(x),j=Math.floor(y),dx=ease(x-i),dy=ease(y-j);
+    const a=(j*256+i)&65535;
+    return lerp(lerp(noise[a],noise[(a+1)&65535],dx),
+                lerp(noise[(a+256)&65535],noise[(a+257)&65535],dx),dy);
+  }
+  for(let y=0,p=0;y<h;y++) for(let x=0;x<w;x++){
+    const v=y+x*.24+value(x/160,y/160)*40;
+    const grain=22*value(x/260,v/125)+12*value(x/120,v/32)+8*value(x/19,v/7)
+      +(random()-.5)*31-12*((x/w-.5)**2+(y/h-.5)**2);
+    pixels.data[p++]=232+grain*.8;
+    pixels.data[p++]=202+grain;
+    pixels.data[p++]=150+grain;
+    pixels.data[p++]=255;
+  }
+  ctx.putImageData(pixels,0,0);
+  for(let i=0;i<460;i++){
+    const x=random()*w,y=random()*h;
+    ctx.fillStyle=random()>.4?"#70461535":"#fff8de6a";
+    for(let j=0;j<16;j++){
+      const dx=(random()-.5)*42;
+      ctx.fillRect(x+dx,y-dx*.26+random()*12,random()*4,random()*2);
+    }
+  }
+  let grid="",labels="";
+  // Sheet B, north up. Even rows are half a hex east.
+  for(let row=13;row>=11;row--)for(let col=19;col<=25;col++){
+    const id="B"+row+col,x=75+(col-19)*100+(row===12?50:0),y=159+(12-row)*50*Math.sqrt(3);
+    hexes[id]={x,y};
+    grid+='<use href="#hex" x="'+x+'" y="'+y+'" fill="#fff3cb" fill-opacity="'+(.09+.17*random())+'" stroke="#72512a" stroke-opacity=".52" stroke-width="1.2"/>';
+    labels+='<text id="'+id+'" x="'+x+'" y="'+(y+35)+'">'+id+'</text>';
+  }
+  $("#grid").innerHTML=grid;
+  $("#labels").innerHTML='<g fill="#573e22" font-family="monospace" font-weight="550" text-anchor="middle" stroke="#efd6a8" stroke-width="3" paint-order="stroke">'+labels+'</g>';
+}
+function counter(side,foot,x,y,scale,active,mobile){
+  const color=colors[side];
+  const mark=foot?'<path d="M-19-11 19 11M19-11-19 11"/>':'<ellipse rx="14.8" ry="7.5"/>';
+  return `<g transform="translate(${x} ${y}) scale(${scale})">
+    ${active?`<rect x="-34" y="-26" width="68" height="52" rx="7" fill="#fff6d9" stroke="${color}" stroke-width="2.2"/>`:""}
+    <g filter="url(#shadow)">
+      <rect x="-29" y="-21" width="58" height="44" rx="4" fill="#482e21"/>
+      <rect x="-29" y="-22" width="58" height="42" rx="4" fill="${color}"/>
+      <rect x="-28" y="-21" width="56" height="40" rx="3" fill="url(#shine)" stroke="#fff4d3" stroke-opacity=".55"/>
+      <g stroke="#fff9e4" stroke-width="2.55" fill="none" transform="translate(0 -1)">
+        <rect x="-19" y="-11" width="38" height="22"/>${mark}
+        ${mobile?"":'<path d="M-22 15 22-15" stroke-width="5"/>'}
+      </g>
+    </g></g>`;
+}
+function arrow(side,a,b,t,stacked){
+  const start=hexes[a],end=hexes[b],dx=end.x-start.x,dy=end.y-start.y;
+  const angle=Math.atan2(dy,dx)*180/Math.PI;
+  const length=(stacked?46:dy?62:56)*clamp(t*1.4);
+  return `<g transform="translate(${start.x} ${start.y-5}) rotate(${angle})" fill="${colors[side]}" stroke="#fae7bf" stroke-width="2.5">
+    <circle r="5"/>
+    <path d="M0 0H${length}" stroke-width="8"/>
+    <path d="M0 0H${length}" stroke="${colors[side]}" stroke-width="4.5"/>
+    ${length>18?`<path d="M${length+7} 0l-18-9 3 9-3 9Z" paint-order="stroke"/>`:""}
+    </g>`;
+}
+function drawMap(event,state,fraction,index,done){
+  let pieces="",tracks="",alt=[];
+  for(const label of $("#labels g").children)label.removeAttribute("transform");
+  for(const side of ["axis","cw"]){
+    const unit=state[side],active=event.actor===side&&!done;
+    // Retain one trail per side until its next move.
+    let route=null;
+    for(let j=index;j>=0;j--){
+      const e=run.events[j];
+      if(e.actor===side&&e.path.length>1){route=e;break}
+    }
+    const moving=route===event;
+    const routeTime=moving?clamp((fraction-.08)/.74)*(route.path.length-1):0;
+    const hop=Math.floor(routeTime),progress=ease(routeTime-hop);
+    if(route){
+      for(let i=0;i<route.path.length-1;i++){
+        if(moving&&i>hop)break;
+        const from=route.path[i],to=route.path[i+1];
+        // A diagonal crosses the northern cell's address. Move it above the counter.
+        if(hexes[from].y!==hexes[to].y){
+          const north=hexes[from].y<hexes[to].y?from:to;
+          $("#"+north).setAttribute("transform","translate(0 -70)");
+        }
+        tracks+=arrow(side,from,to,moving&&i===hop?progress:1,to===unit.foot);
+      }
+    }
+    const a=moving?route.path[hop]:unit.tank,b=moving?route.path[hop+1]||a:a;
+    const origin=hexes[a],dest=hexes[b],base=hexes[unit.foot];
+    // On the southeast exit, first clear the stationary infantry vertically.
+    const leavingSouth=a===unit.foot&&dest.y>origin.y;
+    const across=leavingSouth?ease(clamp((progress-.32)/.68)):progress;
+    const stack=lerp(+(a===unit.foot),+(b===unit.foot),across);
+    const x=lerp(origin.x,dest.x,across)-stack*22;
+    const y=lerp(origin.y,dest.y,leavingSouth?progress*(1.55-.55*progress):progress)-5;
+    const size=1-.36*stack;
+    if(active){
+      tracks+=`<use href="#hex" x="${progress>.5?dest.x:origin.x}" y="${progress>.5?dest.y:origin.y}" fill="${colors[side]}" fill-opacity=".10" stroke="${colors[side]}" stroke-width="2.8"/>`;
+    }
+    pieces+=counter(side,true,base.x+stack*22,base.y-5,.86-stack*.22,false,true);
+    pieces+=counter(side,false,x,y,size,active,unit.mobile);
+    alt.push((side==="axis"?"Axis":"Commonwealth")+" tank "+unit.tank+", fixed infantry and supply "+unit.foot);
+  }
+  $("#map").setAttribute("aria-label",alt.join(". "));
+  $("#tracks").innerHTML=tracks;
+  $("#units").innerHTML=pieces;
+}
+let run,position=0,playing=false,tickTime=0,groups,cache="";
+function loadRun(selected){
+  run=selected;
+  cache="";
+  for(const b of $("#scenarios").children)b.setAttribute("aria-pressed",b.dataset.run===run.id);
+  $(".stages").replaceChildren();
+  groups=[1,2,3].map(stage=>{
+    const start=run.events.findIndex(e=>e.stage===stage);
+    const length=run.events.filter(e=>e.stage===stage).length;
+    const button=document.createElement("button");
+    button.disabled=!length;
+    button.innerHTML=`Stage ${stage}<span class="rail"></span>`;
+    const rail=button.querySelector(".rail");
+    for(let i=1;i<length;i++)rail.innerHTML+=`<i style="left:${100*i/length}%"></i>`;
+    button.title=length?"Seek within stage "+stage:"Stage not reached";
+    function scrub(e){
+      const rect=rail.getBoundingClientRect();
+      const portion=clamp((e.clientX-rect.x)/rect.width);
+      seekLand(run.id,start+Math.max(1,Math.ceil(length*portion)));
+    }
+    button.style.touchAction="none";
+    button.onpointerdown=e=>{
+      if(!length)return;
+      button.setPointerCapture(e.pointerId);
+      scrub(e);
+    };
+    button.onpointermove=e=>{if(button.hasPointerCapture(e.pointerId))scrub(e)};
+    button.onclick=e=>{if(!e.detail)seekLand(run.id,start+1)};
+    $(".stages").append(button);
+    return {start,length,button};
+  });
+}
+function render(){
+  const n=run.events.length,done=position===n;
+  const index=Math.max(0,Math.ceil(position)-1),fraction=position-index;
+  const event=run.events[index],before=run.events[index-1]||run.initial;
+  const state=fraction>=.82?event:before;
+  for(const {start,length,button} of groups){
+    if(!length)continue;
+    button.style.setProperty("--pct",100*clamp((position-start)/length)+"%");
+    button.setAttribute("aria-current",run.events[start].stage===event.stage);
+  }
+  const key=[index,position===0,done,state===event,playing].join();
+  if(key!==cache){
+    const mode=playing?"Pause":done?"Replay":"Play";
+    $("#play").innerHTML=`<svg viewBox="0 0 20 20"><path d="${playing?"M4 3h4v14H4zM12 3h4v14h-4z":"M5 2l13 8-13 8z"}"/></svg>${mode}`;
+    $("#next").disabled=done;
+    $("#back").disabled=position===0;
+    $("#count").textContent="Order "+Math.ceil(position)+" / "+n;
+    $("#phase").textContent=position?"Stage "+event.stage+" · "+event.phase:"Initial deployment";
+    $("#revision").textContent=position?"Rev "+event.revision:"Setup";
+    $("#weather").textContent=position?event.weather+" weather":"Sheet B";
+    const decision=$("#decision");
+    decision.style.setProperty("--actor",colors[event.actor]?"var(--"+event.actor+")":"var(--ink)");
+    decision.textContent="";
+    if(position){
+      const actor=document.createElement("strong");
+      actor.textContent=event.label.split(" ")[0];
+      decision.append(actor,event.label.slice(actor.textContent.length));
+    }else decision.textContent=run.title;
+    const note=document.createElement("small");
+    const side=event.actor,old=before[side],next=event[side];
+    if(done)note.textContent=run.ending;
+    else if(!position)note.textContent="Two tank battalions and fixed infantry on Sheet B.";
+    else if(event.path.length>1){
+      const cost=old.cp-next.cp, fuel=old.fuel-next.fuel, bp=next.bp-old.bp;
+      note.textContent=cost+" CP spent · "+fuel+" fuel drawn · "+bp+" BP added";
+    }else if(event.kind==="order")note.textContent="The "+(run.initiative==="cw"?"Commonwealth":"Axis")+" has the initiative.";
+    else if(event.kind==="finish"&&run.events[index+1]?.stage>event.stage)
+      note.textContent="Both sides reset CP and BP for the next stage.";
+    else if(event.kind==="finish"&&run.events[index+1]?.kind==="move")note.textContent="The "+(side==="cw"?"Axis":"Commonwealth")+" moves next.";
+    else if(event.kind==="hold")note.textContent="The defending tank stays at "+next.tank+".";
+    decision.append(note);
+    for(const side of ["axis","cw"]){
+      const unit=state[side];
+      $("#"+side).classList.toggle("active",event.actor===side&&!done);
+      const meters=[["cp","CP","CP remaining"],["fuel","Fuel","Supply fuel"],["bp","BP","Breakdown points"],["mobile","Losses","Tank breakdown losses"]];
+      $("#"+side+" .meters").innerHTML=meters.map(([field,label,title])=>
+        `<span title="${title}" class="${unit[field]!==before[side][field]?"changed":""}">${label} <b>${field==="mobile"?+!unit.mobile:unit[field]}</b></span>`
+      ).join("");
+    }
+  }
+  if(key!==cache||event.path.length>1)drawMap(event,state,fraction,index,done);
+  cache=key;
+}
+// Integer positions show completed orders. Fractional positions animate the next one.
+window.seekLand=function(id,p){
+  const selected=runs.find(r=>r.id===id);
+  if(!selected||!Number.isFinite(p))throw Error("Invalid scenario or event position");
+  if(run!==selected)loadRun(selected);
+  playing=false;
+  position=Math.max(0,Math.min(p,run.events.length));
+  render();
+};
+function start(id){
+  seekLand(id,0);
+  playing=true;tickTime=performance.now();
+  render();
+}
+function frame(time){
+  if(playing&&!document.hidden){
+    const e=run.events[Math.floor(position)];
+    const duration=e.path.length>1?1100+1200*(e.path.length-1):1900;
+    position+=Math.max(0,Math.min(time-tickTime,100))*Number($("#speed").value)/duration;
+    if(position>=run.events.length){position=run.events.length;playing=false}
+    render();
+  }
+  tickTime=time;
+  requestAnimationFrame(frame);
+}
+prepareBoard();
+for(const r of runs){
+  const button=document.createElement("button");
+  button.textContent=r.title;
+  button.dataset.run=r.id;
+  button.onclick=()=>start(r.id);
+  $("#scenarios").append(button);
+}
+$("#restart").onclick=()=>start(run.id);
+$("#back").onclick=()=>seekLand(run.id,Math.ceil(position)-1);
+$("#next").onclick=()=>seekLand(run.id,Math.ceil(position)+1);
+$("#play").onclick=()=>{
+  if(position===run.events.length)return start(run.id);
+  playing=!playing;
+  tickTime=performance.now();
+  render();
+};
+start("quiet");
+requestAnimationFrame(frame);
+</script>
+</html>
