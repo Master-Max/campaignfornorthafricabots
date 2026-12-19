@@ -1,0 +1,1726 @@
+{
+  "rule-4-3": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "locations",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          215,
+          460,
+          392,
+          520
+        ],
+        "verbatim": "[4.3] CHARTS AND TABLES\nThere are an inordinate number of Charts and Tables in CNA. Most of them can be found in the Charts and Tables Booklet. However, some are located on separate loose sheets of paper or printed on the game-map or in the Rules booklets.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "locations",
+        "readings": [
+          "locations"
+        ],
+        "modality": "definition",
+        "normalized": "Most charts and tables appear in the Charts and Tables Booklet. The original text also names separate loose sheets, the game-map and Rules booklets.",
+        "scope": "Locations in the original rules",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-6",
+        "relation": "context",
+        "reason": "Inventory of supplied game parts."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "land.txt:413 uses title case for the all-capital heading.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-005): [4.3] (note) There are no loose sheets of paper for charts. This corrects the loose-sheet location in the original text."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-4": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "sources",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          215,
+          546,
+          392,
+          651
+        ],
+        "verbatim": "[4.4] ORGANIZATION AND ARRIVAL SYSTEM\nIn any given scenario, the Players receive units via the Initial Deployment (given in each scenario) and via the Reinforcement Schedules. In addition to these, Players may plan for Replacement Points to augment depleted units; the discussion of these can be found in Case 20.2. The Cases below give the Players a base for using and understanding the terminology and location of the terms and tables for acquiring and using units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "entry",
+        "readings": [
+          "sources"
+        ],
+        "modality": "definition",
+        "normalized": "Each scenario supplies its Initial Deployment. Reinforcement Schedules provide additional units.",
+        "scope": "Sources of units",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Scenario setup and scheduled arrivals",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacements",
+        "readings": [
+          "sources"
+        ],
+        "modality": "permission",
+        "normalized": "Players may plan for Replacement Points under §20.2.",
+        "scope": "Replenishing depleted units",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Units are depleted."
+        ],
+        "legal_choices": [
+          "Plan for Replacement Points to augment those units."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-2",
+        "relation": "explicit",
+        "reason": "Replacement Point procedure."
+      },
+      {
+        "target": "rule-4-42",
+        "relation": "context",
+        "reason": "Procedure for locating scheduled arrivals."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "land.txt:417 uses title case for the all-capital heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-41": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "aids",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          215,
+          653,
+          392,
+          762
+        ],
+        "verbatim": "[4.41] There are three types of charts which the Player will refer to in order to gain information on his units. These are the Characteristics Charts, which show what capabilities and characteristics each unit or unit-type has (in terms of ratings and numbers), the “OA” Sheets, which list the organization of units and arrival dates for each parent unit (usually division), and the Reinforcement Schedules, which list the names and dates of all newly arriving land units. Air units have separate reinforcement charts and tables which determine their arrival.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "characteristics",
+        "readings": [
+          "aids"
+        ],
+        "modality": "definition",
+        "normalized": "Characteristics Charts give the ratings and numbers describing unit or unit-type capabilities and characteristics.",
+        "scope": "Three kinds of unit information aids",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "organization",
+        "readings": [
+          "aids"
+        ],
+        "modality": "definition",
+        "normalized": "OA Sheets give organization and arrival dates by parent unit, usually a division.",
+        "scope": "Three kinds of unit information aids",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "schedule",
+        "readings": [
+          "aids"
+        ],
+        "modality": "definition",
+        "normalized": "Reinforcement Schedules name and date all newly arriving land units.",
+        "scope": "Three kinds of unit information aids",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "air",
+        "readings": [
+          "aids"
+        ],
+        "modality": "definition",
+        "normalized": "Separate air reinforcement charts and tables determine air unit arrivals.",
+        "scope": "Air arrivals",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "Characteristics Charts give the ratings and numbers describing unit or unit-type capabilities and characteristics."
+      },
+      {
+        "target": "rule-4-45",
+        "relation": "context",
+        "reason": "OA Sheets give organization and arrival dates by parent unit, usually a division."
+      },
+      {
+        "target": "rule-4-43",
+        "relation": "context",
+        "reason": "Reinforcement Schedules name and date all newly arriving land units."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-42": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "procedure",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          37,
+          579,
+          219
+        ],
+        "verbatim": "[4.42] The following procedure is used to determine which units arrive during a Game-Turn and the abilities of those arriving units. The Player consults the appropriate Reinforcement Schedule and determines the current Operations Stage of the Game-Turn in progress; noting the units arriving, he finds the OA (Organization at Arrival) Chart for each of those units. Parent Formations are easy to find (e.g., divisions and brigades); smaller detachments arriving piecemeal are usually given their parent formation for easy reference to the correct OA Sheet. Having located the correct OA Sheet for each unit, the Player notes the Characteristics Code for each individual unit (that has arrived) in that Parent, and refers to the Characteristics Charts to determine the capabilities of those units. Each Parent unit arrives with all lesser units listed on the OA Chart, unless the unit has a later arrival date and/or is listed as excluded on the Reinforcement Track.",
+        "confidence": "high"
+      },
+      {
+        "id": "practice",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          219,
+          579,
+          282
+        ],
+        "verbatim": "Players should then draw up a TOE Sheet for each such Parent Formation (and its lesser units). To more clearly understand the above procedure, Players should at this time run through a sample turn of Reinforcements, using any turn on the Track. Such a brief examination will quickly show how this process operates.",
+        "confidence": "high"
+      },
+      {
+        "id": "note",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          284,
+          579,
+          376
+        ],
+        "verbatim": "Note: The Player is provided with an inter-locking series of charts and tables, each dependent on the other for information. Although there are a lot of tables and the profusion may seem confusing, just a brief scanning of these tables and tracks will be enough to show how they work. Remember, each different table or track provides a piece of information, and the tables and tracks often contain information found on the other such tracks or tables for purposes of cross-checking.",
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          367,
+          579,
+          492
+        ],
+        "verbatim": "Example: The Reinforcement Schedule shows the arrival of the 18th Australian Brigade. The Commonwealth Player, noting that, looks for the OA Sheet for the 18th Australian Brigade. The OA Sheet also gives the Arrival Date, which is a cross-check with the Reinforcement Schedule. The Player now notes the units within the brigade, their Characteristic Code Letters, and consults the Unit Characteristics Charts for those units to determine what their capabilities are. This information is then placed on the TOE Sheet for the 18th Brigade, along with any other information needed or desired.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stage",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Consult the appropriate Reinforcement Schedule for the current Operations Stage and identify each arriving unit’s OA Chart. Smaller piecemeal detachments usually list their parent formation to locate the sheet.",
+        "scope": "Identifying reinforcements",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Current Operations Stage of the Game-Turn",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capabilities",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "For each individual unit that has arrived in the Parent, take its Characteristics Code from the OA Sheet and consult the Characteristics Charts.",
+        "scope": "Individual capabilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "After finding the sheet",
+        "preconditions": [
+          "The individual unit has arrived."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine the arriving unit’s capabilities."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "included",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "consequence",
+        "normalized": "Each Parent brings all its listed lesser units subject to either exclusion.",
+        "scope": "Lesser units on the OA Chart",
+        "actor": [
+          "Parent unit"
+        ],
+        "timing": "Parent arrival",
+        "preconditions": [
+          "Lesser unit listed on the Parent’s OA Chart."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Lesser unit arrives with the Parent."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Lesser unit has a later arrival date.",
+          "Reinforcement Track lists it as excluded."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "readings": [
+          "practice"
+        ],
+        "modality": "guidance",
+        "normalized": "Draw up a TOE Sheet for each such Parent Formation including its lesser units.",
+        "scope": "TOE records",
+        "actor": [
+          "Players"
+        ],
+        "timing": "After identifying arrivals and capabilities",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sample",
+        "readings": [
+          "practice"
+        ],
+        "modality": "guidance",
+        "normalized": "Try a sample turn of Reinforcements.",
+        "scope": "Learning the procedure",
+        "actor": [
+          "Players"
+        ],
+        "timing": "When learning the procedure",
+        "preconditions": null,
+        "legal_choices": [
+          "Use any turn on the Track."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "check",
+        "readings": [
+          "note"
+        ],
+        "modality": "guidance",
+        "normalized": "Use the interdependent tables and tracks together and cross-check repeated information.",
+        "scope": "Cross-checking",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "australian",
+        "readings": [
+          "example"
+        ],
+        "modality": "example",
+        "normalized": "Find the scheduled brigade’s OA Sheet, compare arrival dates, look up its component units by Characteristic Code Letters on the Unit Characteristics Charts and enter their capabilities and other needed or desired details on the brigade TOE Sheet.",
+        "scope": "18th Australian Brigade",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When the schedule shows the brigade arriving",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-43",
+        "relation": "context",
+        "reason": "Schedule pointer."
+      },
+      {
+        "target": "rule-4-45",
+        "relation": "context",
+        "reason": "OA fields and arrival cross-check."
+      },
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "Code lookup."
+      },
+      {
+        "target": "rule-4-52",
+        "relation": "context",
+        "reason": "TOE Log Sheets."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "The at-press clarification distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite interchangeable usage in the rules."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "A small dot before “Characteristic Code Letters” in the p. 9 example appears detached from the word. As in land.txt:433 it is treated as a scan mark.",
+      "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-024): [8.86] permits movement in the Stage of arrival. This concerns movement after arrival and does not change the schedule lookup or lesser-unit exclusions."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-43": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "schedule",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          494,
+          579,
+          515
+        ],
+        "verbatim": "[4.43] Reinforcement Schedules\n(see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "schedule",
+        "readings": [
+          "schedule"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult Charts and Tables for the Reinforcement Schedules.",
+        "scope": "Reinforcement Schedules",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-42",
+        "relation": "context",
+        "reason": "Explains the schedule lookup by Game-Turn and Operations Stage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-007): [4.43a)] (important omission) Add GT 28, OpS 2, “42d RTR (1 Army); T: 4M” and GT 64, OpS 2, “WD: 32nd Army Tank Bde (2); Tpt: 20/15”. In 76/2 ignore the reference to 2/68 and refer to the newly added 64/2 WD. The unmatched parenthesis and the transport colon before 20/15 follow print."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-44": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "aircraft",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          518,
+          579,
+          630
+        ],
+        "verbatim": "[4.44] Aircraft Characteristics Charts\nThere are two identically organized Aircraft Characteristics Charts — one for each Player. Within each nationality the planes are grouped into those needing pilots and those not requiring pilots. Each plane is listed individually. Certain bear two or more rows of information. With these planes the owning Player may freely choose which line of characteristics and capabilities he will assign that plane every time he readies it. The explanation of the various ratings is discussed in Case 34.1 of the Air Game.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "layout",
+        "readings": [
+          "aircraft"
+        ],
+        "modality": "definition",
+        "normalized": "The two identically organized charts provide one per Player. Within each nationality planes are grouped by pilot requirement and listed individually. Some have two or more rows.",
+        "scope": "Aircraft Characteristics Charts",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "selection",
+        "readings": [
+          "aircraft"
+        ],
+        "modality": "permission",
+        "normalized": "The owner may freely select a line of characteristics and capabilities anew each time the plane is readied.",
+        "scope": "Planes with multiple rows",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Each readying of the plane",
+        "preconditions": [
+          "The plane has at least two rows of information."
+        ],
+        "legal_choices": [
+          "Choose any one of that plane’s listed lines."
+        ],
+        "costs": null,
+        "effects": [
+          "Assign that line’s characteristics and capabilities to the plane."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-34-1",
+        "relation": "explicit",
+        "reason": "Air Game explanation of aircraft ratings."
+      },
+      {
+        "target": "rule-4-45",
+        "relation": "context",
+        "reason": "The September [4.44b] heading also covers OA and reinforcement information. Its items 1–3 and 6 concern OA data."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-006): [4.4b] (addition) The Range for the Z506 is 110. The printed label is 4.4b.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-008): [4.44a] Gladiator Fuel Consumption rating “1”.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-012): [4.44b] item 4 replaces “F” = Reconnaissance with “R” = Reconnaissance in the CW Air Characteristics Chart legend.",
+      "September 1979 print, p. 1, column 1–2 (spi-sep1979-scan, sep1979-013): [4.44b] item 5 says the Italian Air Characteristics chart lists a Re.2000, tentatively absent from all scenarios and reinforcement tracks. The author suspects accidental inclusion given little if any African service. This is tentative, without an explicit deletion instruction.",
+      "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-015): [4.44c] Remove “D” capability from the Bf.109E. The Bf.110 as a fighter has Maneuver 32 only on Night missions, otherwise 30."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-45": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "design",
+        "page": 9,
+        "column": 3,
+        "box_pt": [
+          400,
+          632,
+          579,
+          762
+        ],
+        "verbatim": "[4.45] Organization At Arrival Charts (OA)\nA great deal of time (perhaps too much time) was spent in arriving at the most accurate Order of Battle possible. As with any major campaign, sources differed, and the designers were forced, for a variety of reasons, to make several decisions which abstracted some units (especially anti-aircraft units). We feel that CNA has, by far, the most accurate Order of Battle ever done for the Campaign for North Africa. However, if you have information to the contrary about a specific unit, feel free to adjust the game to fit that information. If you feel like it, we would also like to hear about that information.",
+        "confidence": "high"
+      },
+      {
+        "id": "layout",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          25,
+          215,
+          107
+        ],
+        "verbatim": "There are three identically organized OA Charts, one for Allied units, one for German units, and one for Italian units. Each chart is subdivided into sections hereafter termed sheets. Each sheet contains game and historical information on a major unit or grouping of units (e.g., all unassigned artillery units; 50th Infantry Division) of that Player’s forces. The sheet is laid out as follows: the name of the major unit or regrouping is at the top.",
+        "confidence": "high"
+      },
+      {
+        "id": "hierarchy",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          107,
+          215,
+          233
+        ],
+        "verbatim": "Below that is the Basic Morale Rating for all of the counters comprising that unit (untrained Commonwealth unit’s morale at instant of arrival is indicated in parentheses where needed). This is followed by a list of the counters comprising the unit and any notes at the bottom of the sheet. The counters comprising the unit are arranged with the headquarters unit (if any) for that group at the top. Any units assigned directly to that HQ are indented, and any unit assigned to a subsidiary unit is further indented and listed in the rows directly below their brigade level parent unit. The explanation of the information contained under the column headings is as follows:",
+        "confidence": "high"
+      },
+      {
+        "id": "identity",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          235,
+          215,
+          323
+        ],
+        "verbatim": "Unit Name: The historical name of that unit. Certain abbreviations have been made for each nationality and they are listed at the end of the Chart.\nCounter Abbreviation: The type as it appears on the counter.\nID Code: One, two, or three letters which summarize the unit’s characteristics. The unit’s ratings for a particular ID Code are listed on the Unit Characteristics Chart for that nationality.",
+        "confidence": "high"
+      },
+      {
+        "id": "strength",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          325,
+          215,
+          433
+        ],
+        "verbatim": "TOE and Weapons Systems: A unit comprised of a single type of weapons system (i.e., TOE Strength Points with identical characteristics) bears an N(ormal), U(nderstrength), or O(verstrength) indicator. If the unit is normal, it arrives (or begins deployed) at its maximum possible TOE Strength. If the unit arrives understrength or overstrength its TOE Strength at arrival will follow the U or O. If, on arrival, a unit comprises tank, artillery, or anti-tank TOE Strength Points, the number and then the type of the different TOE Strength Points will be listed.",
+        "confidence": "high"
+      },
+      {
+        "id": "arrival",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          435,
+          215,
+          481
+        ],
+        "verbatim": "Arrives: The Operation Stage/Game-Turn on which the unit arrives. If the unit beings the first scenario already deployed on the map, it is noted as a D. This column is a check on the Reinforcement Schedule.",
+        "confidence": "high"
+      },
+      {
+        "id": "assignments",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          483,
+          215,
+          574
+        ],
+        "verbatim": "The OA Sheets are needed for a purpose other than pure numerical information. The OA Sheets list the units originally assigned to a Parent unit. This is important, as units assigned to a Parent unit may stack and unstack, attach and detach themselves quite freely compared to other units being attached to that same Parent unit. The OA Sheets also, on occasion, list units that were historically attached to a Parent Formation at certain times during the Campaign.",
+        "confidence": "high"
+      },
+      {
+        "id": "independent",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          576,
+          215,
+          649
+        ],
+        "verbatim": "There are numerous units that are not assigned to a division. These may be brigades (the Commonwealth Player has many of these) or simply solitary battalions, artillery regiments, etc. These units are grouped on OA Sheets according to their most important assignment characteristics (i.e., all of the British unassigned anti-air units are on a single OA Sheet).",
+        "confidence": "high"
+      },
+      {
+        "id": "names",
+        "page": 10,
+        "column": 1,
+        "box_pt": [
+          37,
+          651,
+          215,
+          751
+        ],
+        "verbatim": "The designers of CNA have chosen the division/brigade/battalion terminology system because it was (1) the basic system of a majority of the units in the campaign, and (2) the system with which they were most familiar. In many places it does not reflect the actual organizational levels of a unit. This is further exacerbated by the maddening British desire to call everything a regiment or a brigade when, in fact, it is a battalion. Thus, the 7th Rifle Brigade is, in game terms, a battalion (actually the 7th Battalion, the Rifle Brigade) and",
+        "confidence": "high"
+      },
+      {
+        "id": "names-end",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          24,
+          400,
+          71
+        ],
+        "verbatim": "most of the “Tank Regiments” are battalion-size units. Most Players familiar with the campaign should have little trouble with items such as these (few people will think that the 1st King’s Royal Rifle Corps is, in fact, an actual Corps).",
+        "confidence": "high"
+      },
+      {
+        "id": "ariete",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          405,
+          654,
+          583,
+          707
+        ],
+        "verbatim": "C. The 2/8Brs (Ariete) Anti-tank Battalion is assigned directly to the Ariete’s divisional headquarters and should bear a counter abbreviation and parent formation indicator of “2 (Ariete).” It is correctly listed on the Ariete’s OA Sheet.",
+        "confidence": "high"
+      },
+      {
+        "id": "tobruk",
+        "page": 46,
+        "column": 1,
+        "box_pt": [
+          34,
+          148,
+          211,
+          213
+        ],
+        "verbatim": "D. The 5th, 6th, and 7th Artillery Regiments of the Tobruk Garrison should show counter abbreviations and Parent Unit indicators of, respectively, V/31 (Tobruk), VI/31 (Tobruk), and VII/31 (Tobruk). The counter abbreviations on the Tobruk Garrison’s OA Sheet are also incorrect.",
+        "confidence": "high"
+      },
+      {
+        "id": "armored-car",
+        "page": 46,
+        "column": 3,
+        "box_pt": [
+          404,
+          121,
+          582,
+          159
+        ],
+        "verbatim": "A. The 13th DCL Armored Car Regiment is attached and not assigned to the 18th Indian Brigade and should show a dash (–) instead of “18 In X” as its Parent Formation indicator.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "design",
+        "readings": [
+          "design"
+        ],
+        "modality": "commentary",
+        "normalized": "Conflicting sources led to abstractions, especially for anti-aircraft units. The designers invite contrary information about specific units.",
+        "scope": "Order of Battle",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "adjust",
+        "readings": [
+          "design"
+        ],
+        "modality": "permission",
+        "normalized": "Players may adjust the game to fit contrary information about a specific unit.",
+        "scope": "Historical adjustment",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Contrary information concerns a specific unit."
+        ],
+        "legal_choices": [
+          "Adjust the game to fit that information."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "layout",
+        "readings": [
+          "layout"
+        ],
+        "modality": "definition",
+        "normalized": "The Allied, German and Italian OA Charts share one layout. Each sheet gives historical and game information for a major unit or grouping, named at the top, such as the 50th Infantry Division or all unassigned artillery.",
+        "scope": "OA Chart structure",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "readings": [
+          "hierarchy"
+        ],
+        "modality": "definition",
+        "normalized": "The rating below the name covers all counters of the unit. Where needed, parentheses give untrained Commonwealth morale at the instant of arrival.",
+        "scope": "Basic Morale Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "indentation",
+        "readings": [
+          "hierarchy"
+        ],
+        "modality": "definition",
+        "normalized": "The counter list follows morale, with notes at the bottom. HQ, if present, comes first. Direct assignments are indented. Assignments to subsidiaries are indented further immediately beneath their brigade-level parent.",
+        "scope": "Reading assignment levels",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "name",
+        "readings": [
+          "identity"
+        ],
+        "modality": "definition",
+        "normalized": "Unit Name gives the historical name, with nationality abbreviations listed at chart end. Counter Abbreviation gives the type printed on the counter.",
+        "scope": "Unit Name and Counter Abbreviation",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "code",
+        "readings": [
+          "identity"
+        ],
+        "modality": "definition",
+        "normalized": "One, two or three letters summarize characteristics. Use the nationality’s Unit Characteristics Chart for ratings under that code.",
+        "scope": "ID Code",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "single",
+        "readings": [
+          "strength"
+        ],
+        "modality": "definition",
+        "normalized": "A single weapons system with identical TOE Strength Point characteristics carries N (normal), U (understrength) or O (overstrength).",
+        "scope": "TOE and Weapons Systems",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "normal",
+        "readings": [
+          "strength"
+        ],
+        "modality": "consequence",
+        "normalized": "N gives maximum possible TOE Strength.",
+        "scope": "Normal strength",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Arrival or initial deployment",
+        "preconditions": [
+          "The indicator is N."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Start at maximum possible TOE Strength."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "strength"
+        ],
+        "modality": "definition",
+        "normalized": "Read the strength following U or O as the TOE Strength at arrival.",
+        "scope": "Understrength or overstrength",
+        "actor": null,
+        "timing": "Arrival",
+        "preconditions": [
+          "The indicator is U or O."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "weapons",
+        "readings": [
+          "strength"
+        ],
+        "modality": "definition",
+        "normalized": "Read the number then type for each different TOE Strength Point listing.",
+        "scope": "Weapons by type",
+        "actor": null,
+        "timing": "Arrival",
+        "preconditions": [
+          "The unit includes tank, artillery or anti-tank TOE Strength Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "arrives",
+        "readings": [
+          "arrival"
+        ],
+        "modality": "definition",
+        "normalized": "The Operation Stage/Game-Turn cross-checks the Reinforcement Schedule. D marks a unit already deployed on the map when the first scenario begins.",
+        "scope": "Arrives column",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "original",
+        "readings": [
+          "assignments"
+        ],
+        "modality": "definition",
+        "normalized": "OA Sheets list original assignments and sometimes historical attachments at particular times. Originally assigned units have greater freedom to stack, unstack, attach and detach than other units attached to the same parent.",
+        "scope": "Original assignment and historical attachment",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "grouping",
+        "readings": [
+          "independent"
+        ],
+        "modality": "definition",
+        "normalized": "Group brigades, solitary battalions, artillery regiments and other units without divisional assignment by chief assignment characteristic. All unassigned British anti-air units share one sheet.",
+        "scope": "Units without a division",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "levels",
+        "readings": [
+          "names",
+          "names-end"
+        ],
+        "modality": "commentary",
+        "normalized": "The designers chose familiar division, brigade and battalion levels common to the campaign. Historical designations can differ from game size.",
+        "scope": "Organizational terms",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "examples",
+        "readings": [
+          "names",
+          "names-end"
+        ],
+        "modality": "example",
+        "normalized": "The 7th Rifle Brigade represents the 7th Battalion, the Rifle Brigade. Most Tank Regiments count as battalion-sized. The 1st King’s Royal Rifle Corps is not an actual corps.",
+        "scope": "British unit names",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ariete",
+        "readings": [
+          "ariete"
+        ],
+        "modality": "definition",
+        "normalized": "The OA Sheet correctly assigns the 2/8Brs Anti-tank Battalion directly to Ariete divisional HQ. The corrected counter reads “2 (Ariete).”",
+        "scope": "Counter Addenda 1C",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tobruk",
+        "readings": [
+          "tobruk"
+        ],
+        "modality": "requirement",
+        "normalized": "Correct the 5th, 6th and 7th Tobruk Garrison Artillery Regiments to V/31 (Tobruk), VI/31 (Tobruk) and VII/31 (Tobruk), respectively. The OA abbreviations are also wrong.",
+        "scope": "Counter Addenda 2D",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the corrected abbreviations and Parent Unit indicators."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "armored-car",
+        "readings": [
+          "armored-car"
+        ],
+        "modality": "definition",
+        "normalized": "The 13th DCL Armored Car Regiment is attached to the 18th Indian Brigade without assignment. Its Parent Formation indicator should be a dash in place of “18 In X”.",
+        "scope": "Counter Addenda 8A",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "The at-press clarification distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite interchangeable usage in the rules."
+      },
+      {
+        "target": "rule-2-2",
+        "relation": "incoming",
+        "reason": "Setup draws log information from the Organization/Arrival Chart."
+      },
+      {
+        "target": "rule-19-24",
+        "relation": "incoming",
+        "reason": "Historical assignment shifts on OA notes have separate timing and choice rules."
+      },
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "ID Code ratings and maximum TOE Strength."
+      },
+      {
+        "target": "rule-4-42",
+        "relation": "context",
+        "reason": "Arrival and lesser-unit exceptions."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "land.txt:463 runs Arrives into the preceding field. Print starts a new field and reads “beings” for the first scenario. The reading retains that spelling.",
+      "The original uses “Parent unit” for assignments. See p. 45 §3.1 for the intended distinction. Counter Addenda 1C, 2D and 8A lack separate numbered evidence anchors.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-009): [4.44b] item 1 supplies the omitted Italian OA sheets on pp. 3–4 (61st Sirte and 62nd Marmarica on p. 3, 63rd Cirene on p. 4). They may be ignored if playing no scenario before February 1941. The printed correction heading differs from the §4.45 rule heading.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-010): [4.44b] item 2 assigns CW 1st Buffs and 1st Hampshires to The Matruh Garrison at the start of the campaign and Italian scenarios.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-011): [4.44b] item 3 changes French Motor Marine Company arrival to “D”.",
+      "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-014): [4.44b] item 6 changes the German Non-Divisional Artillery 362 Artillery Battery ID Code to “x” from “w” (anti-tank equipment)."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-46": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "systems",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          77,
+          400,
+          325
+        ],
+        "verbatim": "[4.46] Unit Characteristics Charts\nThere are three identically organized Unit Characteristics charts, one for Allied units, one for German units and one for Italian units. The Unit Characteristics Chart lists each ID Code’s maximum TOE Strength Points and its values for the various Ratings. Unless otherwise indicated on the chart, all tank, artillery, anti-tank, and certain HQ units may comprise any combination of the variety of the weapons systems listed. These units take on the characteristics of the assigned TOE Strength Points (weapons systems). A unit comprising multiple weapons systems is a single unit for all purposes. However, all actions are undertaken using the ratings of the individual TOE Strength Points (e.g., an artillery unit comprising two TOE Strength Points of eighteen pounder guns and four TOE Strength Points of twenty-five pounder guns engaging in Barrage will fire at two times the eighteen pounder gun Barrage Rating plus four times the twenty-five pounder gun Barrage Rating). Note that a unit comprising different TOE Strength Points normally possess a CPA of that of the slowest TOE Strength Point. The characteristics of the individiual weapons systems are listed on the appropriate nationality’s Tank and Gun Characteristics Chart.",
+        "confidence": "high"
+      },
+      {
+        "id": "parentheses",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          315,
+          400,
+          378
+        ],
+        "verbatim": "Certain unit posses parenthesized combat ratings. These units are discussed in Case 3.4. Certain headquarters units’ maximum limit in assigned TOE Strength Points are enclosed in parentheses. Any weapons system TOE Strength Points assigned to such a unit operate with parenthesized combat values.",
+        "confidence": "high"
+      },
+      {
+        "id": "regiments",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          378,
+          400,
+          476
+        ],
+        "verbatim": "Players should note that the maximum number of assigned TOE Strength Points for British Tank Regiments (battalion-equivalents) changes slightly in early 1942, with the influx of the first American tanks. Tank regiments with only American tanks (Grants and/or Shermans and/or Stuarts) now have a maximum of 9 TOE Strength Points, not ten. The reason for this decision is not clear; the allotment of tanks to a regiment, however, was dropped from 52 to 44 when the tanks were American. This was readjusted later on.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "charts",
+        "readings": [
+          "systems"
+        ],
+        "modality": "definition",
+        "normalized": "Three identically organized charts, Allied, German and Italian, list maximum TOE Strength Points and ratings by ID Code.",
+        "scope": "Unit Characteristics Charts",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mix",
+        "readings": [
+          "systems"
+        ],
+        "modality": "permission",
+        "normalized": "Tank, artillery, anti-tank and certain HQ units may combine the weapons systems listed for them.",
+        "scope": "Weapons combinations",
+        "actor": [
+          "Tank, artillery, anti-tank and eligible HQ units"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Any combination of the listed systems."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The chart indicates otherwise."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ratings",
+        "readings": [
+          "systems"
+        ],
+        "modality": "definition",
+        "normalized": "Use the characteristics of assigned TOE Strength Points. Look up each weapons system on the appropriate nationality’s Tank and Gun Characteristics Chart.",
+        "scope": "Assigned weapons",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "unit",
+        "readings": [
+          "systems"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat a multiple-system unit as one unit for all purposes and use individual TOE Strength Point ratings for all actions.",
+        "scope": "Mixed weapons",
+        "actor": [
+          "Player"
+        ],
+        "timing": "All actions",
+        "preconditions": [
+          "Unit comprises multiple weapons systems."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "barrage",
+        "readings": [
+          "systems"
+        ],
+        "modality": "example",
+        "normalized": "Two TOE Strength Points of eighteen pounders and four of twenty-five pounders fire at 2 times the eighteen pounder Barrage Rating plus 4 times the twenty-five pounder Barrage Rating.",
+        "scope": "Mixed artillery Barrage",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Barrage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "speed",
+        "readings": [
+          "systems"
+        ],
+        "modality": "consequence",
+        "normalized": "The slowest TOE Strength Point normally determines CPA.",
+        "scope": "Mixed TOE Strength Points",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "The unit comprises different TOE Strength Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Normally use the CPA of the slowest TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "readings": [
+          "parentheses"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult §3.4 for units with parenthesized combat ratings.",
+        "scope": "Parenthesized combat ratings",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "hq",
+        "readings": [
+          "parentheses"
+        ],
+        "modality": "consequence",
+        "normalized": "All weapons system TOE Strength Points assigned to an HQ whose assigned TOE maximum is in parentheses operate with parenthesized combat values.",
+        "scope": "HQ with parenthesized maximum",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "HQ maximum assigned TOE Strength Points appear in parentheses.",
+          "Weapons system TOE Strength Points are assigned to that HQ."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use parenthesized combat values for those points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "american",
+        "readings": [
+          "regiments"
+        ],
+        "modality": "requirement",
+        "normalized": "The maximum assigned strength becomes 9 TOE Strength Points in place of 10 for British Tank Regiments equipped exclusively with American tanks.",
+        "scope": "British Tank Regiments (battalion-equivalents)",
+        "actor": [
+          "British Tank Regiments"
+        ],
+        "timing": "Early 1942 with the influx of the first American tanks",
+        "preconditions": [
+          "All tanks are Grants, Shermans or Stuarts in any combination."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Limit assigned TOE Strength Points to 9 per qualifying regiment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allotment",
+        "readings": [
+          "regiments"
+        ],
+        "modality": "commentary",
+        "normalized": "The text describes a drop from 52 to 44 tanks per regiment when American tanks were used and a later readjustment without a date or new value.",
+        "scope": "Historical allotment",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-4",
+        "relation": "explicit",
+        "reason": "Parenthesized combat ratings."
+      },
+      {
+        "target": "rule-3-5",
+        "relation": "incoming",
+        "reason": "Maximum TOE Strength definition cites this case."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "At-press restriction permits parenthesized anti-armor only absent units comprising TOE Strength Points with non-parenthesized anti-armor ratings. Replacement points do not affect this ability."
+      },
+      {
+        "target": "rule-4-47",
+        "relation": "context",
+        "reason": "Commonwealth Tank and Gun Characteristics Chart pointer."
+      },
+      {
+        "target": "rule-4-48",
+        "relation": "context",
+        "reason": "Italian Tank and Gun Characteristics Chart pointer."
+      },
+      {
+        "target": "rule-4-49",
+        "relation": "context",
+        "reason": "German Tank and Gun Characteristics Chart pointer."
+      }
+    ],
+    "addenda": [
+      "addendum-14-15"
+    ],
+    "discrepancies": [
+      "Print retains “individiual” and “Certain unit posses” as in land.txt:475.",
+      "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-016): [4.46] (note) calls this a long case and says it becomes clear later. It supplies no revised strength or date.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-003): [3.36] distinguishes HQ without combat values from HQ with parenthesized combat values that may defend under §15.17.",
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-004): [3.4] limits parenthesized strengths to a unit attacked alone in a hex or with other units having only parenthesized strengths. Compare the separate p. 45 §14.15 anti-armor restriction."
+    ],
+    "issues": [
+      {
+        "id": "regiment-timing",
+        "reading": "regiments",
+        "description": "The text gives only early 1942 and the influx of American tanks, then mentions a later readjustment without specifying its effect on the game limit.",
+        "alternatives": [
+          "Treat the later readjustment as historical commentary on the tank allotment only.",
+          "A later readjustment also changes the game maximum at a time and value requiring further evidence."
+        ],
+        "proposed": "Preserve the 9-point maximum and the printed timing condition. Seek dated chart or scenario evidence before assigning a turn or subsequent maximum.",
+        "impact": "The applicable maximum for British all-American tank regiments at a particular date can affect assigned strength.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-47": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "chart",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          476,
+          400,
+          531
+        ],
+        "verbatim": "[4.47] Commonwealth Tank and Gun Characteristics Chart\n(see charts and tables)\nThis chart lists the values for TOE Strength Points of a specific type of tank or gun. The definitions of these characteristics are listed in Case 3.5.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "readings": [
+          "chart"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult Charts and Tables for the Commonwealth Tank and Gun Characteristics Chart.",
+        "scope": "Commonwealth equipment",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "values",
+        "readings": [
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "Values apply to TOE Strength Points of a specific tank or gun type.",
+        "scope": "Commonwealth chart values",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "Use the appropriate nationality’s chart for individual weapons systems."
+      },
+      {
+        "target": "rule-3-5",
+        "relation": "explicit",
+        "reason": "Definitions of characteristics."
+      },
+      {
+        "target": "rule-21-14",
+        "relation": "context",
+        "reason": "September item 017 points here for standard-type BAR, distinct from A9 Armor Protection."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-017): [4.47] (Axis Booklet) The Axis version omits A9 Cruiser Armor Protection. The Commonwealth version correctly gives “1”. The note points separately to Case 21.14 for BAR for all standard-type units."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-48": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "chart",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          533,
+          400,
+          562
+        ],
+        "verbatim": "[4.48] Italian Tank and Gun Characteristics Chart\n(see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "readings": [
+          "chart"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult Charts and Tables for the Italian Tank and Gun Characteristics Chart.",
+        "scope": "Italian equipment",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "Use the appropriate nationality’s chart for individual weapons systems."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-49": {
+    "author": "organization-aids-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "chart",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          564,
+          400,
+          592
+        ],
+        "verbatim": "[4.49] German Tank and Gun Characteristics Chart\n(see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "readings": [
+          "chart"
+        ],
+        "modality": "guidance",
+        "normalized": "Consult Charts and Tables for the German Tank and Gun Characteristics Chart.",
+        "scope": "German equipment",
+        "actor": [
+          "Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "Use the appropriate nationality’s chart for individual weapons systems."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-018): [4.49] (important ommission) CPA is “15” for the 7.62cm Pak(R) and “25” for the Marder. The important correction gives the German PzIIIE row as “25 1 - 4 - 3 4/4 3 0” reading across. Retain both dashes and the separate final zero."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
