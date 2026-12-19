@@ -49,6 +49,27 @@ class RulebookTests(unittest.TestCase):
             sample = f'{page}\n[{number}] {phrase}'
             self.assertEqual(list(blocks(page, sample))[-1][-1], [phrase])
 
+    def test_wadi_rates_across_page_break(self):
+        road = 'Road Breakdown Rate (% BP)'
+        continuation = 'there is no additional Breakdown cost (i.e., it is still 4% BP).'
+        self.assertIn(road, Path('data/ocr/014.txt').read_text())
+        self.assertIn(continuation, ' '.join(Path('data/ocr/015.txt').read_text().split()))
+        for suffix in ('txt', 'md'):
+            copy = (ROOT / f'land.{suffix}').read_text()
+            wadi = copy.split('[8.41]', 1)[1].split('[8.42]', 1)[0]
+            before, after = wadi.split('PDF page 15')
+            self.assertIn('Road Breakdown Rate (½ BP)', before)
+            self.assertIn('rain-swollen wadi by Road is +2 CP’s', before)
+            self.assertIn(continuation.replace('4%', '½'), after)
+            self.assertIn('Abandoned (see 5.33)', copy)
+            self.assertIn('no motorized unit or AFV', copy)
+        for page, prefix, phrase in (
+                (14, '[8.42] ', road), (15, '[8.41] ', road),
+                (15, '[8.42] ', continuation), (14, '', continuation)):
+            with self.subTest(page=page, prefix=prefix, phrase=phrase):
+                sample = f'{page}\n{prefix}{phrase}'
+                self.assertEqual(list(blocks(page, sample))[-1][-1], [phrase])
+
     def test_source_exceptions(self):
         land = (ROOT / 'land.txt').read_text()
         self.assertIn('01xx hexrow of a Map Section overlays the 39xx hexrow', land)

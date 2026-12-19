@@ -1140,13 +1140,13 @@ Units expend a varying number of CP’s to enter hexes or cross certain hexsides
 
 **[8.32]**
 
-Certain types of hexes and/or hexsides are prohibited to certain types of units. E.g., certain vehicles may never enter a Salt Marsh hex, unless it is onaroad or track.
+Certain types of hexes and/or hexsides are prohibited to certain types of units. E.g., certain vehicles may never enter a Salt Marsh hex, unless it is on a road or track.
 
 <a id="rule-8-33"></a>
 
 **[8.33]**
 
-Roads and Tracks may be used to facilitate movement through terrain obstacles and speed movement over the entire game-map. For a unit to gain any benefit from movement on a Road or Track if must move from one Road/Track hex directly into an adjacent, connecting Road/Track hex through a Road/Track hexside. Units which are moving along Roads or Tracks ignore, for movement purposes, any other terrain in the hex or hexside, with the exception of vehicles crossing Escarpments (see 8.42).
+Roads and Tracks may be used to facilitate movement through terrain obstacles and speed movement over the entire game-map. For a unit to gain any benefit from movement on a Road or Track it must move from one Road/Track hex directly into an adjacent, connecting Road/Track hex through a Road/Track hexside. Units which are moving along Roads or Tracks ignore, for movement purposes, any other terrain in the hex or hexside, with the exception of vehicles crossing Escarpments (see 8.42).
 
 <a id="rule-8-34"></a>
 
@@ -1188,23 +1188,23 @@ For those gamers used to Panzerarmee Afrika and Afrika Korps, the game-map of CN
 
 **[8.41]**
 
-Wadis. Wadis are, in essence, dried-out river beds. There are several major areas of wadis in North Africa. While the series of wadis that “guards’? the Libyan Sand Desert, south of Cyrenaica, is the largest group, perhaps the most important series of wadis are those extending like _ fingers from the Jebel Akhdar (game-map B).
+Wadis. Wadis are, in essence, dried-out river beds. There are several major areas of wadis in North Africa. While the series of wadis that “guards” the Libyan Sand Desert, south of Cyrenaica, is the largest group, perhaps the most important series of wadis are those extending like fingers from the Jebel Akhdar (game-map B).
 
 Along with the other difficult terrain in the area, the wadis of the Jebel Akhdar greatly hinder rapid movement.
 
-Allunits expend CP’s to cross a Wadi hexside. (All wadis in CNA have been placed along hexsides, with the exception of the Wadi Natrun, just west of the Nile Delta, which is treated, for game-purposes, as if it were Salt Marsh.) In addition, there is a Breakdown Factor of eight for vehicles crossing a wadi hexside. Roads negate wadis for movement purposes, while Tracks halve the cost to cross. Vehicles crossing a Wadi on a Road use the Road Breakdown Rate (% BP), while vehicles crossing on Tracks garner four BP’s, not eight.
+All units expend CP’s to cross a Wadi hexside. (All wadis in CNA have been placed along hexsides, with the exception of the Wadi Natrun, just west of the Nile Delta, which is treated, for game-purposes, as if it were Salt Marsh.) In addition, there is a Breakdown Factor of eight for vehicles crossing a wadi hexside. Roads negate wadis for movement purposes, while Tracks halve the cost to cross. Vehicles crossing a Wadi on a Road use the Road Breakdown Rate (½ BP), while vehicles crossing on Tracks garner four BP’s, not eight.
 
-Players should note that in an Operations Stage in which the Weather is Rainstorm wadis in affected map sections are impassable at ail points, except where they are traversed by roads. The cost to cross a rain-swollen wadi by Road is +2 CP’s;
+Players should note that in an Operations Stage in which the Weather is Rainstorm wadis in affected map sections are impassable at all points, except where they are traversed by roads. The cost to cross a rain-swollen wadi by Road is +2 CP’s;
 
 ## [PDF page 15](../../source/CampaignNorthAfrica.pdf#page=15)
 
-there is no additional Breakdown cost (i.e., it is still 4% BP).
+there is no additional Breakdown cost (i.e., it is still ½ BP).
 
 <a id="rule-8-42"></a>
 
 **[8.42]**
 
-Escarpments. The escarpments, which were such an integral part of the Desert Campaign, are at the edge of the Libyan Plateau, which rises from the edge of the strip of land that borders the Mediterranean. In some places the rise is gradual; in others it is sharp and severe, virtually uncrossable by vehicles. Movement costs for crossing escarpment hexsides are listed in the Terrain Effects Chart (8.37). However, other factors must be noted. No vehicle may ever move ‘“‘up”’ an escarpment (i.€., cross an escarpment hexside by moving from the down side to the up side). If a Track crosses an escarpment hexside, vehicles may use the Track to move down the escarpment, but never up. The cost for moving down via Track would be +8 CP’s and six Breakdown Points.
+Escarpments. The escarpments, which were such an integral part of the Desert Campaign, are at the edge of the Libyan Plateau, which rises from the edge of the strip of land that borders the Mediterranean. In some places the rise is gradual; in others it is sharp and severe, virtually uncrossable by vehicles. Movement costs for crossing escarpment hexsides are listed in the Terrain Effects Chart (8.37). However, other factors must be noted. No vehicle may ever move “up” an escarpment (i.e., cross an escarpment hexside by moving from the down side to the up side). If a Track crosses an escarpment hexside, vehicles may use the Track to move down the escarpment, but never up. The cost for moving down via Track would be +8 CP’s and six Breakdown Points.
 
 <a id="rule-8-43"></a>
 
@@ -1216,9 +1216,9 @@ Slopes and Ridges. These were discussed in 8.35. All units may cross these hexsi
 
 **[8.44]**
 
-Salt Marsh. Salt marshes are depressions consisting of very fine and treacherous salty sand —a veritable quicksand grave for vehicles, and no fun for infantry either. Vehicles, except for Light Trucks, Recce-type units, and motorcycle infantry may enter or leave a Salt Marsh hex only ona Road or Track. A prohibited vehicle that enters a Salt Marsh hex without using the Track, whatever the reason, is Abandoned (see 5.33). Because most vehicles are prohibited from entering Salt Marshes in a normal manner, zo motorized unit or AFV (tank, armored car, etc.) may ever engage in Assault with units defending in a Salt Marsh hex.
+Salt Marsh. Salt marshes are depressions consisting of very fine and treacherous salty sand —a veritable quicksand grave for vehicles, and no fun for infantry either. Vehicles, except for Light Trucks, Recce-type units, and motorcycle infantry may enter or leave a Salt Marsh hex only on a Road or Track. A prohibited vehicle that enters a Salt Marsh hex without using the Track, whatever the reason, is Abandoned (see 5.33). Because most vehicles are prohibited from entering Salt Marshes in a normal manner, no motorized unit or AFV (tank, armored car, etc.) may ever engage in Assault with units defending in a Salt Marsh hex.
 
-The one camel unit in the game (the Italian Meharisti Camel Cavalry) travels as infantry in non-track Salt Marsh hexes, as these hexes could not support /oaded camels.
+The one camel unit in the game (the Italian Meharisti Camel Cavalry) travels as infantry in non-track Salt Marsh hexes, as these hexes could not support loaded camels.
 
 <a id="rule-8-45"></a>
 
@@ -1230,13 +1230,13 @@ Desert. Desert hexes, which comprise the area known as the Libyan Sand Desert, c
 
 **[8.46]**
 
-Tracks. The major communication network of the North African Plateau is the series of tracks that criss-cross the entire area. The tracks are useful not in that they are easier to walk or ride in (in some places they are no easier than the terrain in the hex); what they do provide is direction — i.e., which way to go. Sense of direction in the “‘desert” is almost non-existent; the tracks provide that. Movement along tracks is at 1 CP per hex and halves most hexside crossing CP costs. In addition, units using a track pay only one-half the normal Breakdown cost for that hex.
+Tracks. The major communication network of the North African Plateau is the series of tracks that criss-cross the entire area. The tracks are useful not in that they are easier to walk or ride in (in some places they are no easier than the terrain in the hex); what they do provide is direction — i.e., which way to go. Sense of direction in the “desert” is almost non-existent; the tracks provide that. Movement along tracks is at 1 CP per hex and halves most hexside crossing CP costs. In addition, units using a track pay only one-half the normal Breakdown cost for that hex.
 
 <a id="rule-8-47"></a>
 
 **[8.47]**
 
-Railroads and Roads. The use of these two are discussed quite succinctly in the body of the rules. However, Players should note that, on the game-map, there are large sections of railroad and some’ roads that are not constructed as of September 1940 and must be constructed to exist.
+Railroads and Roads. The use of these two are discussed quite succinctly in the body of the rules. However, Players should note that, on the game-map, there are large sections of railroad and some roads that are not constructed as of September 1940 and must be constructed to exist.
 
 Specific later scenarios will list the hexes that have been constructed by that time. Unconstructed railroad hexes are ignored for all purposes. Unconstructed roads are treated as tracks.
 

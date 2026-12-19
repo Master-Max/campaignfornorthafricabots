@@ -148,6 +148,45 @@ def reflow(lines):
         yield paragraph
 
 
+# Scan-checked prose corrections after reflow. None identifies the continuation
+# before the page's first case. Keep the OCR and printed cross-references intact.
+PROSE_FIXES = {
+    (14, '8.31'): {
+        'range from % CP for roads (for motorized units)':
+            'range from ½ CP for roads (for motorized units)',
+    },
+    (14, '8.32'): {'is onaroad or track': 'is on a road or track'},
+    (14, '8.33'): {'Track if must move': 'Track it must move'},
+    (14, '8.41'): {
+        '“guards’?': '“guards”',
+        'like _ fingers': 'like fingers',
+        'Allunits expend': 'All units expend',
+        'Road Breakdown Rate (% BP)': 'Road Breakdown Rate (½ BP)',
+        'impassable at ail points': 'impassable at all points',
+    },
+    (15, None): {'it is still 4% BP).': 'it is still ½ BP).'},
+    (15, '8.42'): {
+        'move ‘“‘up”’ an escarpment': 'move “up” an escarpment',
+        '(i.€., cross an escarpment': '(i.e., cross an escarpment',
+    },
+    (15, '8.44'): {
+        'only ona Road': 'only on a Road',
+        'zo motorized unit': 'no motorized unit',
+        'support /oaded camels': 'support loaded camels',
+    },
+    (15, '8.46'): {'“‘desert”': '“desert”'},
+    (15, '8.47'): {'some’ roads': 'some roads'},
+}
+
+
+def prose(page, number, lines):
+    fixes = PROSE_FIXES.get((page, number), {})
+    for paragraph in reflow(lines):
+        for raw, reading in fixes.items():
+            paragraph = paragraph.replace(raw, reading)
+        yield paragraph
+
+
 def blocks(page, raw):
     """Yield (number, title, kind, paragraphs) without losing page boundaries."""
     if 70 <= page <= 73:
@@ -185,7 +224,7 @@ def blocks(page, raw):
             groups[-1][1].append(line)
     for number, lines in groups:
         if not number:
-            yield None, '', '', list(reflow(lines))
+            yield None, '', '', list(prose(page, number, lines))
             continue
         kind = 'addendum' if page == 45 and not number.startswith('32.') else 'rule'
         if number in OUTLINE and (kind == 'rule' or number == '3.6'):
@@ -196,13 +235,7 @@ def blocks(page, raw):
             lines = lines[size:]
         else:
             title = OUTLINE.get(number, OUTLINE.get(number[:-1], ''))
-        paragraphs = list(reflow(lines))
-        if (page, number) == (14, '8.31'):
-            # The middle column prints a half, misread as % in OCR line 130.
-            paragraphs = [p.replace('range from % CP for roads (for motorized units)',
-                                    'range from ½ CP for roads (for motorized units)')
-                          for p in paragraphs]
-        yield number, title, kind, paragraphs
+        yield number, title, kind, list(prose(page, number, lines))
 
 
 def build(cache=Path('data/ocr')):
