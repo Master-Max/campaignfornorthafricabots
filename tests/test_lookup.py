@@ -5,7 +5,7 @@ import sys
 import unittest
 
 from campaign.counter_records import records, OUT
-from campaign.lookup import lookup
+from campaign.lookup import QUARANTINED, feature_files, feature_rows, lookup
 
 
 class LookupTests(unittest.TestCase):
@@ -46,6 +46,44 @@ class LookupTests(unittest.TestCase):
         out = subprocess.check_output([sys.executable, '-S', '-m', 'campaign.lookup',
                                        'counter', 's01-r01-c01', '--json'])
         self.assertEqual(json.loads(out)['total'], 1)
+
+    def test_incident_features(self):
+        a = lookup('feature', 'a1934/A2033')['results']
+        self.assertEqual(a, lookup('feature', 'A2033/B1901')['results'])
+        self.assertTrue(any(r['status'] == 'candidate' and r['title'] == 'track' for r in a))
+        self.assertEqual(lookup('hex', 'A1934')['results'][0]['feature_records'],
+                         lookup('hex', 'B1901')['results'][0]['feature_records'])
+        edge = lookup('feature', 'C3921/C3821')['results']
+        self.assertTrue({'track', 'unfinished_railroad'} <= {r['title'] for r in edge})
+        self.assertTrue(any(r['title'] == 'wadi' for r in lookup('feature', 'A0107')['results']))
+        for row in edge:
+            path, line = row['path'].split(':')
+            source = json.loads(Path(path).read_text().splitlines()[int(line)-1])
+            self.assertEqual((source['kind'], source['status']), (row['title'], row['status']))
+
+    def test_feature_inventory_matches_map_review(self):
+        coverage = json.loads(Path('data/features/coverage.json').read_text())
+        expected = {f'{path}:{n}' for path, count in coverage['input_records'].items()
+                    for n in range(1, count + 1)}
+        excluded = {r['ref'] for r in coverage['excluded_records']}
+        self.assertEqual({r['path'] for r in feature_rows({}, QUARANTINED)}, excluded)
+        self.assertEqual({r['path'] for r in feature_rows({}, feature_files())}, expected - excluded)
+
+    def test_feature_review_and_bounds(self):
+        out = subprocess.check_output([sys.executable, '-S', '-m', 'campaign.lookup',
+                                       'hex', 'E3714', '--json'])
+        cell = json.loads(out)['results'][0]
+        summary = cell['feature_records']
+        self.assertLessEqual(len(summary['sample']), 5)
+        self.assertEqual(summary['sample'][0]['status'], 'disputed')
+        self.assertGreaterEqual(summary['by_status']['disputed'], 1)
+        self.assertTrue(any('luna-nile' in path for path in cell['quarantined']['paths']))
+        rows = lookup('feature', 'E3714', limit=20)
+        self.assertEqual(rows['total'], summary['total'])
+        self.assertNotIn('luna-nile', json.dumps(rows))
+        self.assertEqual(rows['results'][1:3], lookup('feature', 'E3714', offset=1, limit=2)['results'])
+        self.assertEqual(lookup('feature', 'port')['results'][0]['title'], 'port')
+        self.assertEqual(lookup('feature', 'disputed')['results'][0]['status'], 'disputed')
 
     def test_limits(self):
         a = lookup('section', '12', limit=2)

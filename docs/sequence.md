@@ -1,22 +1,24 @@
 # Game-turn sequence index
 
-Compact source-derived index for the three printed configurations. This records the order shown in the rulebooks; it does not resolve disputed rules or approve S08. Pages below are one-based PDF pages, with printed page numbers in parentheses. I rendered and inspected the source pages directly with PyMuPDF, including page crops, then compared the outline to §§5, 33 and 48 in `data/rules/{land,air,logistics}.txt`. The scan is the evidence; OCR is a finding aid.
+This index follows the printed order for three schedules. Use the linked PDF pages to check the outlines and the [comparison notes](#source-comparison-notes) for unresolved differences. Page numbers in parentheses are the printed booklet numbers. S08 remains open.
 
-## Configuration at a glance
+## Four module combinations, three printed schedules
+
+[§2.1, PDF p. 4](../source/CampaignNorthAfrica.pdf#page=4) permits Land alone, Land with Air, Land with Logistics, and all three modules together. The last two share §48. For Land alone see [§32, p. 43](../source/CampaignNorthAfrica.pdf#page=43) for abstract supply and air. Land with Air uses §32 as modified by [§47, p. 64](../source/CampaignNorthAfrica.pdf#page=64). Land with Logistics omits the parts marked “Air Game Only” and uses [§58, p. 76](../source/CampaignNorthAfrica.pdf#page=76) for abstract air.
 
 | Configuration | Printed sequence | Source | What it includes |
 |---|---|---|---|
-| Land Game | §5.2, stages I–VI | PDF pp. 11–12 (printed pp. 11–12) | Land rules; no Air or Logistics rules. |
-| Land/Air Game | §33.0, stages I–VIII | PDF pp. 50–51 (printed pp. 3–4 of Air booklet) | Land and Air; no Logistics rules. |
-| Logistics Game | §48.0, stages I–IX | PDF pp. 66–67 (printed pp. 19–20 of Air & Logistics booklet) | Land and Logistics; Air-marked portions apply only when playing the Air Game. |
+| Land Game | §5.2, stages I–VI | PDF pp. [11](../source/CampaignNorthAfrica.pdf#page=11)–[12](../source/CampaignNorthAfrica.pdf#page=12) (printed pp. 11–12) | Land rules; no Air or Logistics rules. |
+| Land/Air Game | §33.0, stages I–VIII | PDF pp. [50](../source/CampaignNorthAfrica.pdf#page=50)–[51](../source/CampaignNorthAfrica.pdf#page=51) (printed pp. 3–4 of Air booklet) | Land and Air; no Logistics rules. |
+| Logistics Game | §48.0, stages I–IX | PDF pp. [66](../source/CampaignNorthAfrica.pdf#page=66)–[67](../source/CampaignNorthAfrica.pdf#page=67) (printed pp. 19–20 of Air & Logistics booklet) | Land and Logistics; Air-marked portions apply only when playing the Air Game. |
 
-Within operations stages the player who has the initiative chooses whether to be Player A or B for that stage. Player A is the phasing/first player for the listed actions; the other player is B. The outlines explicitly give B a later set of actions, with the extent of that set differing by configuration.
+Within operations stages the player who has the initiative chooses whether to be Player A or B for that stage. Player A is the phasing/first player for the listed actions; the other player is B. §§5.2 and 33 explicitly give B a later set of actions. The §48 outline omits that instruction.
 
 ## Land Game — §5.2
 
 ### I. Initiative Determination Stage
 
-Determine initiative for the coming Game-Turn; this identifies who will be A and B within an Operations Stage.
+Determine initiative for the coming Game-Turn. The initiative holder chooses A or B at the start of each Operations Stage.
 
 ### II. Naval Convoy Stage
 
@@ -44,7 +46,7 @@ Determine initiative for the coming Game-Turn; this identifies who will be A and
 - **K. Repair Phase:** towing, then maintenance/repair of eligible vehicles not towed in this phase.
 - **L. Patrol Phase:** if the phasing player has not assaulted, it may use patrols for reconnaissance.
 
-After A's set, B undertakes phases **F through L**, substituting B for A. (The printed lettering skips I.)
+After A's set, B undertakes phases **F through L**, exchanging A and B in both directions. (The printed lettering skips I.)
 
 ### IV. Second Operations Stage; V. Third Operations Stage
 
@@ -60,7 +62,7 @@ The sequence labels this the **Land/Air Game-Turn**. It says Logistics rules may
 
 ### I. Initiative Determination Stage
 
-Determine initiative and A/B for Operations Stages.
+Determine initiative for the Game-Turn. The choice of A or B comes in the Initiative Declaration Phase of each Operations Stage.
 
 ### II. Strategic Air Planning Stage
 
@@ -71,7 +73,7 @@ Determine initiative and A/B for Operations Stages.
 
 ### III. Naval Convoy Stage
 
-- **A. Naval Convoy Schedule Phase:** Axis determines available tonnage and plans cargoes/routes.
+- **A. Naval Convoy Schedule Phase:** Axis determines tonnage for the next Game-Turn and plans cargoes and routes.
 - **B. Convoy Resolution Phase:**
   1. Allied strategic convoy reconnaissance.
   2. Assign convoy-lane missions: Axis protection aircraft to CAP; Commonwealth Bombing Reserve to CAP, flak suppression or convoy bombing.
@@ -85,8 +87,8 @@ Determine initiative and A/B for Operations Stages.
   2. Construction: completion, then initiation/continuation.
   3. Training: completion, then initiation/continuation.
   4. Supply distribution (including truck loading/unloading).
-  5. Tactical shipping between African ports.
-- **D. Naval Convoy Arrival Phase:** land/air reinforcements, replacements and supplies arrive; future replacement planning is assigned as printed to the phasing player/monthly Commonwealth procedure.
+  5. Both players transport cargo between African ports (printed “Tactical Shipping Strength,” p. 50).
+- **D. Naval Convoy Arrival Phase:** land and air reinforcements, replacements and supplies that actually arrive appear at their designated ports or entrance hexes. Axis plans future replacement arrivals if phasing. In its first such phase each month, Commonwealth consults the Production Table and plans for **one month hence** (p. 50, middle to right column).
 - **E. Commonwealth Fleet Phase:** fleet assignment, then fleet repair.
 - **F. Land Support Air Phase:** only Land Support aircraft; in order: mission assignment; mission deployment; air-to-air combat (including scramble/interception and possible aborts); flak; mission completion (abort may also occur); return to base; tactical maintenance for the next Operations Stage.
 - **G. Reserve Designation Phase:** A designates reserves.
@@ -121,7 +123,7 @@ This outline can be used with Land and Logistics while omitting Air. Every part 
 
 ### I. Initiative Determination Phase
 
-Determine initiative and A/B for Operations Stages.
+Determine initiative for the Game-Turn. The choice of A or B comes in the Initiative Declaration Phase of each Operations Stage.
 
 ### II. Strategic Air Planning Stage (Air Game Only)
 
@@ -129,7 +131,7 @@ Determine initiative and A/B for Operations Stages.
 
 ### III. Naval Convoy Stage
 
-- **A. Naval Convoy Schedule Phase:** Axis determines available tonnage, then plans cargoes/routes.
+- **A. Naval Convoy Schedule Phase:** Axis determines tonnage for the next Game-Turn and plans cargoes and routes.
 - **B. Convoy Resolution Phase:** segments 1 and 2 are marked Air Game Only; the printed outline also lists **3. Convoy Bombing Segment** for combat, flak suppression, anti-aircraft and convoy bombing.
 
 ### IV. Stores Expenditure Stage
@@ -147,7 +149,7 @@ Both players distribute and expend stores to eligible units; note units missing 
   5. Training: completion, then initiation/continuation.
   6. Supply distribution, including truck loading/unloading.
   7. Tactical shipping.
-- **D. Naval Convoy Arrival Phase:** reinforcements, replacements and supplies arrive; future replacement planning as described in §48.
+- **D. Naval Convoy Arrival Phase:** reinforcements, replacements and supplies that actually arrive appear at their designated ports or entrance hexes. Axis plans future replacements. In its first such phase each month, Commonwealth consults the Production System and plans for **two months hence** (p. 66, middle column).
 - **E. Commonwealth Fleet Phase:** fleet assignment, then fleet repair.
 - **F. Land Support Air Phase (Air Game Only):** mission assignment; deployment; air-to-air combat; flak; mission completion; return to base; tactical maintenance.
 - **G. Reserve Designation Phase:** A designates reserves.
@@ -161,7 +163,7 @@ Both players distribute and expend stores to eligible units; note units missing 
 - **L. Repair:** towing, then maintenance of eligible vehicles not towed.
 - **M. Patrol:** if there has been no combat in the current Operations Stage, the phasing player may patrol for reconnaissance.
 
-Then repeat **G, H, J, K, L and M** for B, replacing A with B. The Land Support Air Phase (F) is not repeated for B in this instruction. The printed lettering skips I.
+**Unresolved omission.** On [p. 67](../source/CampaignNorthAfrica.pdf#page=67), left column, M leads directly to VI. The printed outline gives no instruction here to repeat G–M for B. Compare §5.2 on p. 12 and §33 on p. 51 before interpreting this gap.
 
 ### VI. Second Operations Stage; VII. Third Operations Stage
 
@@ -178,14 +180,15 @@ End the turn.
 
 ## Source comparison notes
 
-- The printed scans were read independently of the OCR, at PDF pp. 11–12, 50–51 and 66–67. They are not searchable text layers (`get_text()` returned empty); page images were rendered and cropped for direct reading.
+- Page breaks occur within Stage II after A in §5.2 (pp. 11–12), within the Anti-Armor Step in §33 (pp. 50–51), and within the Maintenance Segment in §48 (pp. 66–67).
 - **PDF p. 66, §48:** the scan has a distinct `III. NAVAL CONVOY STAGE` heading after the Malta Raid paragraph. In the extracted text the heading appears inline after that paragraph (`... Missions.) Ill. NAVAL CONVOY STAGE`), which can make stage III look attached to the Malta phase. The scan's numbering and layout show it is a separate stage.
-- **PDF p. 66, §48, phase K:** the scan prints “Commonwealth Movement Phase,” while §§5.2 and 33.0 print “Commonwealth Rail Movement Phase.” §48's own description specifies rail movement and cites Case 8.9. Retain the printed title difference; do not normalize it away.
+- **PDF p. 66, §48, phase K:** the scan prints “Commonwealth Movement Phase,” while §§5.2 and 33.0 print “Commonwealth Rail Movement Phase.” §48 specifies rail movement and cites Case 8.9. The other two outlines cite 8.7 (pp. 12 and 51). Retain the printed title difference; do not normalize it away.
 - **PDF p. 66, §48, reaction wording:** the scan prints non-phasing Player “A” may react in Movement, unlike “B” in the land and air outlines. This conflict requires review; this index preserves the printed reading without deciding whether it is intentional.
 - **Printed lettering:** the operations phase labels jump from H to J (and in the Land Game G to H then J), with no I. This index preserves the source labels rather than inserting a phase.
 - **Scope limits:** the printed §48 outline says convoy-resolution segments 1 and 2 are Air Game Only but lists segment 3 without that qualifier; §33 labels all three as convoy-resolution segments. The conditional scope of segment 3 in Land+Logistics play is not silently inferred here.
-- Replacement timing descriptions differ between configurations and are not reconciled here: §5 says Commonwealth plans two turns hence during the convoy schedule; §33 says one month hence in the first arrival phase of each month; §48 says two months hence in that monthly arrival phase. These are sequence-text readings, not an adjudication.
+- **Commonwealth planning.** §5.2 II.A (p. 11) uses the Schedule Phase and two turns. §33 IV.D (p. 50) and §48 V.D (p. 66) use the first Arrival Phase of each month but differ on one versus two months. [§20.72, p. 32](../source/CampaignNorthAfrica.pdf#page=32) says two months unless a scenario specifies otherwise. Its example uses the first July Schedule Phase for August 1942 and the text prints “one months in the future.” Keep these competing readings open.
+- **Axis planning.** [§20.63, p. 32](../source/CampaignNorthAfrica.pdf#page=32) specifies at least two turns and gives an Arrival Phase example. The [§20.63 addendum, p. 45](../source/CampaignNorthAfrica.pdf#page=45) specifies at least two weeks for naval convoys to North Africa. Its example schedules in the first August Schedule Phase for arrival in the third week, with tonnage determined in the second week. Check both readings against the three outlines.
 
 ## Review status
 
-Source comparison complete for the listed sequence pages and extracted sections. This is a focused reference, not an independent gate acceptance, interpretation ruling, or approval of S08. Keep the source scans and any competing readings available for the independent reviewer.
+This comparison covers the printed outlines and selected replacement passages. The separate cases, scenario exceptions and implications of missing instructions still require independent review. No ruling or gate approval follows from this index.

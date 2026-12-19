@@ -18,6 +18,12 @@ Browse the [original 192-page scan](source/CampaignNorthAfrica.pdf), the [rulebo
 
 All page numbers refer to the PDF, starting at 1. [The manifest](data/chunks.json) records 21 contiguous working ranges. [Raw OCR](data/ocr/) preserves the first recognition pass for pages 1–181. The reading copies correct many headings and recombine prose. They can still misread digits, omit punctuation and join neighboring columns. Check chart cells, footnotes and addenda against the source before relying on a value. The map omits some printed features and resolves overlapping sheets with a documented convention. Counter SVGs use scan-backed faces. Their semantic labels still need visual review. For graphics inspection see the [stitched overview](assets/mosaic/overview.webp), [join registration](docs/stitch.md), [log typography](docs/fonts.md) and [local asset timings](docs/asset-costs.md).
 
+## Continue source review
+
+Use the [assignment guide](docs/review-assignments.md) to separate transcription, independent checks and acceptance. The [sequence index](docs/sequence.md) compares three printed schedules for four module combinations and flags conflicting replacement timing.
+
+For S04–S05, start with [map review instructions](docs/map-review.md), the [offline scan comparisons](map-review.html) and the [reconstructed grid](assets/map/reconstructed.svg). Check [routes](docs/routes.md), [point symbols](docs/points.md), [relief](docs/relief.md), [landforms](docs/landforms.md) and [waterways](docs/waterways.md) separately. Use `.venv/bin/python -m campaign.lookup feature A1934/A2033` to inspect a crossing without graphics. Missing marks remain unknown.
+
 ## Verify a checkout
 
 The source PDF is a **134,328,922-byte Git blob**. Keep it with the repository when copying the archive. A hosting service with a smaller per-file limit may reject a push. The expected SHA-256 is `836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5`.
@@ -47,6 +53,12 @@ pdf=source/CampaignNorthAfrica.pdf
 .venv/bin/python -m campaign.atlas "$pdf"
 .venv/bin/python -m campaign.hex_records
 .venv/bin/python -m campaign.stitch
+.venv/bin/python -m campaign.routes
+.venv/bin/python -m campaign.points
+.venv/bin/python -m campaign.relief
+.venv/bin/python -m campaign.landforms
+.venv/bin/python -m campaign.waterways
+.venv/bin/python -m campaign.map_review
 .venv/bin/python -m campaign.counters_archive "$pdf"
 .venv/bin/python -m campaign.counter_records
 .venv/bin/python -m campaign.log_build "$pdf"
@@ -54,6 +66,8 @@ pdf=source/CampaignNorthAfrica.pdf
 .venv/bin/python -m campaign.compare
 .venv/bin/python -m campaign.verify
 ```
+
+Keep manual observations, point readings and off-map boxes with the archive. Rebuild the map comparisons after changes to any feature layer. Inspect [coverage and exclusions](data/features/coverage.json) before interpreting differences. The original Nile batch stays quarantined.
 
 Native log SVGs embed the licensed fonts supplied in `assets/fonts/`. To repeat recognition, install Tesseract 5 with English data. Use a separate destination to compare with the preserved OCR before replacing it. The cache ties each page checksum to the original scan digest. A different scan requires recalibrating the page ranges, image coordinates and transcriptions.
 

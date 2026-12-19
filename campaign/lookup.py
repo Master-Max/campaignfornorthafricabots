@@ -1,6 +1,7 @@
 """Read a bounded slice of the local archive. Run from any working directory."""
 import argparse
 import csv
+from collections import Counter, defaultdict
 from functools import cache
 import json
 from pathlib import Path
@@ -9,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 PDF = 'source/CampaignNorthAfrica.pdf'
-DOMAINS = ('rule', 'section', 'chart', 'page', 'counter', 'hex', 'log')
+DOMAINS = ('rule', 'section', 'chart', 'page', 'counter', 'hex', 'feature', 'log')
 
 
 @cache
@@ -160,6 +161,78 @@ def counter_hits(query):
                       guide_page=row['guide_page'], corrections='PDF pp. 45–46')
 
 
+QUARANTINED = ('observations/luna-nile',)
+
+
+def feature_files():
+    yield from ('points', 'routes', 'relief')
+    for path in sorted((ROOT / 'data/features/observations').glob('*.jsonl')):
+        layer = 'observations/' + path.stem
+        if layer not in QUARANTINED:
+            yield layer
+
+
+def hex_aliases():
+    return {a: h['id'] for h in records('hexes.jsonl') for a in h['aliases']}
+
+
+def feature_rows(aliases, sources):
+    for layer in sources:
+        path = Path('data/features') / (layer + '.jsonl')
+        if not (ROOT / path).exists():
+            continue
+        with (ROOT / path).open(encoding='utf-8') as stream:
+            for line, raw in enumerate(stream, 1):
+                row = json.loads(raw)
+                for field in ('hex', 'to'):
+                    row[field] = aliases.get(row[field], row[field])
+                yield dict(row, path=f'{path}:{line}')
+
+
+def feature_hits(query):
+    aliases = hex_aliases()
+    ids = [aliases.get(k, k) for k in query.upper().split('/')]
+    if len(ids) > 2 or not all(ids):
+        raise ValueError('Use one feature kind, status, address or address/address pair')
+    for row in feature_rows(aliases, feature_files()):
+        ends = [row['hex'], row['to']]
+        if len(ids) == 2:
+            if set(ids) != set(ends):
+                continue
+        elif ids[0] not in ends and query.lower() not in (row['kind'], row['status']):
+            continue
+        key = '/'.join(filter(None, ends))
+        fields = {k: v for k, v in row.items() if k not in ('page', 'kind', 'path')}
+        yield hit('feature', key, row['kind'], row['page'], row['path'],
+                  row['status'] + ', pending review', **fields)
+
+
+def add_feature_summaries(results):
+    cells = {r['id']: r for r in results if r['kind'] == 'hex'}
+    if not cells:
+        return
+    aliases = hex_aliases()
+    incident = defaultdict(list)
+    excluded = defaultdict(list)
+    for sources, groups in ((feature_files(), incident), (QUARANTINED, excluded)):
+        for row in feature_rows(aliases, sources):
+            for key in (row['hex'], row['to']):
+                if key in cells:
+                    groups[key].append(row)
+    for key, cell in cells.items():
+        rows = incident[key]
+        rows.sort(key=lambda r: ('disputed', 'observed', 'candidate').index(r['status']))
+        cell['feature_records'] = dict(
+            total=len(rows), by_status=dict(Counter(r['status'] for r in rows)),
+            by_kind=dict(Counter(r['kind'] for r in rows)),
+            sample=[{k: r[k] for k in ('kind', 'status', 'hex', 'to', 'path')} for r in rows[:5]],
+            lookup=f'feature {key}', scope='Provisional incident records. Missing marks are unknown.')
+        if excluded[key]:
+            cell['quarantined'] = dict(total=len(excluded[key]),
+                                       reason='Misplaced Nile batch, excluded from feature counts',
+                                       paths=[r['path'] for r in excluded[key][:3]])
+
+
 def hex_hits(query):
     key = query.upper()
     for line, row in enumerate(records('hexes.jsonl'), 1):
@@ -204,10 +277,12 @@ def lookup(domain, query, *, limit=5, offset=0):
     if not query or len(query) > 120 or not 1 <= limit <= 20 or offset < 0:
         raise ValueError('Use a query of 1–120 characters, limit 1–20 and a nonnegative offset')
     handlers = dict(rule=rule_hits, section=lambda v: rule_hits(v, True), page=page_hits,
-                    chart=chart_hits, counter=counter_hits, hex=hex_hits, log=log_hits)
+                    chart=chart_hits, counter=counter_hits, hex=hex_hits, feature=feature_hits, log=log_hits)
     matches = list(handlers[domain](query))
-    return dict(domain=domain, query=query, total=len(matches), offset=offset,
-                results=matches[offset:offset+limit])
+    results = matches[offset:offset+limit]
+    if domain == 'hex':
+        add_feature_summaries(results)
+    return dict(domain=domain, query=query, total=len(matches), offset=offset, results=results)
 
 
 def main():
@@ -229,7 +304,13 @@ def main():
             print(f"{r['kind']} {r['id']} · {r['title']} · PDF p. {r['page']} · {r['certainty']}")
             print(f"  {r['path']} · {r['source']}")
             for k, v in r.items():
-                if k not in ('kind', 'id', 'title', 'source', 'page', 'path', 'certainty') and v not in (None, '', []):
+                if k == 'feature_records':
+                    print(f"  {v['total']} records · {v['by_status']} · {v['by_kind']} · {v['lookup']}")
+                    print(f"  {v['scope']}")
+                    for item in v['sample']:
+                        pair = '/'.join(filter(None, (item['hex'], item['to'])))
+                        print(f"    {pair} · {item['kind']} · {item['status']} · {item['path']}")
+                elif k not in ('kind', 'id', 'title', 'source', 'page', 'path', 'certainty') and v not in (None, '', []):
                     print(f'  {k} = {v}')
         n = len(report['results'])
         print(f"{n} shown of {report['total']} matches (offset {args.offset})")
