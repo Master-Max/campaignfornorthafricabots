@@ -386,6 +386,7 @@ fn safe_and_breaking_private_checks_have_identical_views_until_commit() {
         for side in [Axis, Commonwealth] {
             assert!(g.view(side).is_none());
             assert!(g.settled_stop(side).is_none());
+            assert!(g.settled_view(side).is_none());
         }
         assert_eq!(g.submit(Axis, 0, Finish), Err(Reject::WrongSeat));
     }
@@ -614,6 +615,8 @@ fn an_approaching_stack_newly_projecting_control_stays_unresolved() {
     assert_eq!(g.actor(), None);
     assert_eq!(g.respond(Commonwealth, 1, Pass), Err(Reject::WrongSeat));
     assert_eq!(g.settled_stop(Axis), None);
+    assert_eq!(g.settled_view(Axis), None);
+    assert_eq!(g.settled_view(Commonwealth), None);
     assert!(matches!(
         g.boundary(),
         Some(Boundary::AfterStop {
@@ -621,4 +624,60 @@ fn an_approaching_stack_newly_projecting_control_stays_unresolved() {
             ..
         })
     ));
+}
+
+#[test]
+fn suspension_shows_resulting_map_to_both_seats_even_if_the_mover_broke() {
+    // §3.62. The counter remains at the cessation hex before marker work.
+    let mut setup = Setup::practice();
+    setup.axis.dice[0] = [6, 6];
+    let (pending, _) = approach(setup.clone());
+    for (action, expected) in [
+        (Pass, ["B1225", "B1325"]),
+        (path(&["B1225", "B1125"]), ["B1125", "B1325"]),
+        (path(&["B1225", "B1325"]), ["B1325", "B1325"]),
+    ] {
+        let mut g = LandCycle::replay(setup.clone(), pending.audit()).unwrap();
+        assert!(g.settled_view(Axis).is_none());
+        assert!(g.settled_view(Commonwealth).is_none());
+        let reply = reply(&mut g, Commonwealth, action);
+        assert!(g.actor().is_none() && g.reaction_actor().is_none());
+        let axis = g.settled_view(Axis).unwrap();
+        assert_eq!(axis.enemy_hexes, expected);
+        assert_eq!(axis.friendly_foot, "B1221");
+        assert_eq!(axis.tank.movement.hex, "B1224");
+        assert_eq!(axis.tank.tank.broken, 1);
+        let cw = g.settled_view(Commonwealth).unwrap();
+        assert_eq!(cw.enemy_hexes, ["B1221", "B1224"]);
+        assert_eq!(cw.friendly_foot, "B1325");
+        assert_eq!(cw.tank, reply.tank);
+        let replay = LandCycle::replay(setup.clone(), g.audit()).unwrap();
+        assert_eq!(replay.settled_view(Axis), Some(axis));
+        assert_eq!(replay.settled_view(Commonwealth), Some(cw));
+    }
+}
+
+#[test]
+fn identical_final_locations_hide_opposing_route_draw_and_stock() {
+    let mut setup = Setup::practice();
+    setup.axis.dice[0] = [6, 6];
+    let (mut direct, _) = approach(setup.clone());
+    setup.commonwealth.dice[0] = [1, 2];
+    setup.commonwealth.supply.as_mut().unwrap().fuel = 10;
+    let (mut detour, _) = approach(setup);
+    let a = reply(&mut direct, Commonwealth, path(&["B1225", "B1125"]));
+    let b = reply(
+        &mut detour,
+        Commonwealth,
+        path(&["B1225", "B1325", "B1225", "B1125"]),
+    );
+    assert_ne!(
+        a.tank.tank.cumulative_half_bp,
+        b.tank.tank.cumulative_half_bp
+    );
+    assert_ne!(a.supply, b.supply);
+    assert_eq!(
+        direct.settled_view(Axis).unwrap(),
+        detour.settled_view(Axis).unwrap()
+    );
 }

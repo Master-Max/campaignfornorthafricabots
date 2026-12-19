@@ -12,7 +12,7 @@
 //! the abstract rules were untested.
 //!
 //! The host binds each call to the authenticated side and game. Only View,
-//! ReactionView, Action, Feedback and the owner's settled stop belong on
+//! ReactionView, Action, Feedback and the owner's settled view belong on
 //! the seat interface. Counter locations are visible (§§3.61–62 addenda),
 //! enemy contents are private.
 //! No generic phase acknowledgments. Halt before crossing unresolved work.
@@ -32,7 +32,7 @@ use crate::{
     Side::{self, Axis, Commonwealth},
 };
 use column::Column;
-pub use reaction::ReactionView;
+pub use reaction::{ReactionView, SettledView};
 
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct SupplyUnit {
@@ -289,8 +289,6 @@ impl LandCycle {
             _ => return None,
         };
         let own = &self.columns[index(actor)];
-        let mut enemy_hexes = self.columns[index(actor.other())].positions();
-        enemy_hexes.sort();
         Some(View {
             revision: self.clock.revision(),
             stage: self.clock.stage()?,
@@ -299,9 +297,17 @@ impl LandCycle {
             supply: own.supply.clone(),
             paid: own.paid(),
             friendly_foot: own.foot.clone(),
-            enemy_hexes,
+            enemy_hexes: self.enemy_hexes(actor),
             weather: self.weather,
         })
+    }
+
+    // §3.62 addendum. Count both counters when stacked. Sorting hides
+    // the internal mobile/foot slot order in every seat observation.
+    fn enemy_hexes(&self, actor: Side) -> [String; 2] {
+        let mut hexes = self.columns[index(actor.other())].positions();
+        hexes.sort();
+        hexes
     }
 
     /// Host only.

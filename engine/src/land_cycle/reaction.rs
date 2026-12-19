@@ -24,6 +24,14 @@ pub struct ReactionView {
     pub enemy_hexes: [String; 2],
 }
 
+/// Final map observation during suspension. No authorization to act.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct SettledView {
+    pub tank: StopView,
+    pub friendly_foot: String,
+    pub enemy_hexes: [String; 2],
+}
+
 pub(super) struct Pending {
     guard: Reaction,
     entry: Entry,
@@ -89,8 +97,6 @@ impl LandCycle {
         let p = self.pending.as_ref()?;
         p.guard.view(&self.clock, &p.entry, actor)?;
         let own = &self.columns[index(actor)];
-        let mut enemy_hexes = self.columns[index(actor.other())].positions();
-        enemy_hexes.sort();
         Some(ReactionView {
             revision: self.offer_ids[index(actor)],
             stage: self.clock.stage()?,
@@ -98,7 +104,7 @@ impl LandCycle {
             supply: own.supply.clone(),
             paid: own.paid(),
             friendly_foot: own.foot.clone(),
-            enemy_hexes,
+            enemy_hexes: self.enemy_hexes(actor),
         })
     }
 
@@ -191,6 +197,16 @@ impl LandCycle {
             self.advance();
         }
         Ok(stop)
+    }
+
+    /// Bind actor to the authenticated seat. Even if the mover broke,
+    /// both owners see the resulting counter positions after the reply.
+    pub fn settled_view(&self, actor: Side) -> Option<SettledView> {
+        Some(SettledView {
+            tank: self.settled_stop(actor)?,
+            friendly_foot: self.columns[index(actor)].foot.clone(),
+            enemy_hexes: self.enemy_hexes(actor),
+        })
     }
 
     /// Owner's final stop if play suspended for combat or recovery.
