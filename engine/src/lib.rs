@@ -2,17 +2,27 @@
 //! The trusted host owns the referee and authenticates the seat separately.
 #![forbid(unsafe_code)]
 
+pub mod airfields;
+pub mod allowance;
+pub mod ammo;
 pub mod breakdown;
 pub mod clock;
+pub mod contact;
+pub mod fuel;
 pub mod initiative;
+pub mod morale;
 pub mod movement;
+pub mod orders;
+pub mod ports;
 pub mod protocol;
 pub mod referee;
 pub mod route;
 pub mod stacking;
 pub mod trucks;
+pub mod victory;
 pub mod water;
 pub mod weather;
+pub mod works;
 
 /// A campaign side, independent of seat or initiative order.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
