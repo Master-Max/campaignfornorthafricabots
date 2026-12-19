@@ -1,0 +1,65 @@
+{
+  "page": 99,
+  "clip": [0, 0, 612, 792],
+  "crop_sha256": "572711da079e03a9240b9af78ab49f5c0ae5f86eff75cc09a382f712cf520871",
+  "readers": {
+    "a": "6c90526e4e570f9c7e908df26a96f9eaafd41498b4e1672a484405d5f21cb4c1",
+    "b": "6589021f197722c6b2303a8e4c72c86ebb49dd81972e2cda13b1bcc7a997a61b"
+  },
+  "disposition": "Inspected the original PDF upright at full scan resolution and enlarged details before adjudication. Confirmed the title, both groups, 20 headings, all 500 body positions and four printed notes. Resolved four grid differences and one reader annotation. No transcription disputes remain. The printed loss ranges leave three valid rolls uncovered and six doubly covered. No play ruling.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "15.79", "field": "notes/5",
+      "a": "The differential headings are repeated for the defender table; the edge headings change from Attkr. Losses to Dfndr. Losses.",
+      "b": "The differential headings are repeated for the defender table; its edge headings read Dfndr. Losses instead of Attkr. Losses. Overrun is also repeated.",
+      "scan": null,
+      "reason": "Both describe the layout. Neither sentence is printed. Retain the observations here and end the scan notes with the attacking forces exception."
+    },
+    {
+      "chart": "15.79", "field": "rows/23/1",
+      "a": "Retreat: 1Hex", "b": "Retreat: 1 Hex", "scan": "Retreat: 1Hex",
+      "reason": "The left distance reads 1Hex with the numeral tight against H. The opposite label reads RETREAT: 1 Hex with a visible space."
+    },
+    {
+      "chart": "15.79", "field": "rows/23/2",
+      "a": "", "b": "-", "scan": "",
+      "reason": "The 1Hex label occupies the -11 ET Seq position. There is no separate result glyph. The first dash is under -8 -9 -10."
+    },
+    {
+      "chart": "15.79", "field": "rows/24/2",
+      "a": "", "b": "-", "scan": "",
+      "reason": "The 2 Hexes label occupies the first band. The first visible dash aligns with column 3."
+    },
+    {
+      "chart": "15.79", "field": "rows/25/2",
+      "a": "", "b": "-", "scan": "",
+      "reason": "The 3 Hexes label occupies the first band. No dash precedes the one in column 3."
+    }
+  ],
+  "charts": {
+    "15.79": {
+      "shape": [25, 20],
+      "group_spans": [[2, 16], [17, 19]],
+      "markers": {},
+      "note_markers": {"CAPT": ["notes/1"], "RETREAT =": ["notes/2"], "ENG": ["notes/3"], "Note:": ["notes/4"]},
+      "unit": "Percentage losses by sequential dice, with capture, engagement and retreat in hexes by dice sum",
+      "cases": ["15.72", "15.73", "15.74", "15.75", "15.76", "15.77", "15.79", "15.89"],
+      "finding": "Both panels repeat the 18 differential bands and the Overrun heading beyond the vertical rule. Row 12 changes both edge headings to Dfndr. Losses. Both sides show 50%, 40%, 30%, 25%, 20%, 15%, 10%, 5%, 0 on both edges. The grid contains 152 dashes and 18 empty result positions, including 12 attacker Capt, three Overrun Eng and three positions occupied by retreat labels. CAPT prints (15.7) where §15.73d cites 15.89. Preserve ENG’s printed ragne, retreat priority, the In Contact alternative and the exception for attacking forces.",
+      "loss_coverage": {
+        "method": "Checked each of 36 ordered pairs with both digits 1 through 6 against all nine loss rows in each of 18 bands per side. Of 1296 side, band and roll combinations, 1287 have exactly one match. All bands except the two defender bands below cover each valid pair once.",
+        "exceptions": [
+          {"field": "rows/5/7", "band": "-2", "side": "attacker", "printed": "13-18", "finding": "18 is outside the sequential dice alphabet. The printed range covers 13 through 16 among valid pairs. The next range starts at 21. Keep 18."},
+          {"fields": ["rows/19/11", "rows/20/11"], "band": "+2", "side": "defender", "printed": ["24-33", "41-52"], "gap": ["34", "35", "36"], "finding": "No loss row covers these rolls between 10% and 5%."},
+          {"fields": ["rows/18/13", "rows/19/13"], "band": "+4", "side": "defender", "printed": ["21-33", "24-45"], "overlap": ["24", "25", "26", "31", "32", "33"], "finding": "Both 15% and 10% cover these rolls."}
+        ]
+      },
+      "sum_coverage": {
+        "method": "Checked sums 2 through 12 in every band. No two retreat distances share a sum. Attacker Capt and Eng never overlap. Defender Capt and one-hex retreat share the sums below. The checks are separate under §15.73. Unlisted sums are outside the listed triggers.",
+        "defender_capture_and_one_hex": {
+          "+4": "3", "+9 +10": "4-5", "+11 +12 +13": "3-4,6", "+14 +15 +16": "2,5-7", "+17 ET Seq": "2-8"
+        }
+      }
+    }
+  }
+}
