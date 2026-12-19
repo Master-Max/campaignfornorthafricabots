@@ -59,7 +59,13 @@
       "The transcript uses title case for the uppercase heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "The heading on p. 5 right introduces the three cases. No operative test or amendment belongs to the heading.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "25c7d8c112e10b96486985cfc314207fa625ef2e5495e79b78f54b5e67739fc0"
+    }
   },
   "rule-3-21": {
     "author": "unit-classes-source-reader",
@@ -144,7 +150,13 @@
       "A small stray mark between the comma after Tank-Type and Recce-Type on p. 5 is omitted as apparent scan noise."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The twelve types and counterless Dummy Tank exception match p. 5. Preserve the printed 4.22 but flag the destination. It is Unit Type Symbols, with Trucks, SGSU and recovery counters shown separately in 4.23 on p. 8. Do not certify 4.22 as a complete manifest.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "cb48f494c38f835c700bea07c5b29b0ed173e009d3b89f40d39ecfe5483806e8"
+    }
   },
   "rule-3-22": {
     "author": "unit-classes-source-reader",
@@ -372,7 +384,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "All four classes and the mixed protection split match pp. 5–6. Resolve or retain the HQ and infantry overlap explicitly against §§12.22–24 and 12.46. Distinguish class from eligibility and concurrent Truck effects. September §12.44 does not choose a class.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "c941955e4d8f2d3e8cc2a00b689275783647fe5b747e3eae11c56cffe12be5a4"
+    }
   },
   "rule-3-23": {
     "author": "unit-classes-source-reader",
@@ -449,7 +467,13 @@
       "Print and transcript both lack a comma between Tank-Type and Recce-Type. The separate categories follow §3.21."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "The six ordinary types and conditional examples match p. 6. Separate Tank and Recce follow §3.21 despite missing punctuation. No general conversion of non-combat units is inferred.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "8330a39e67d62e66584e933f4c41a736b167a7c500789f5810a0709e0b145fd7"
+    }
   },
   "rule-3-3": {
     "author": "unit-classes-source-reader",
@@ -521,7 +545,13 @@
       "The transcript uses title case for the uppercase heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "Both HQ functions match p. 6. On-map representation follows attachment, consistent with the p. 45 §3.1 distinction.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "a6651f6ba758be2e0bd8e05943afdc00a13554e9d4ce830b2a14e80266fb5750"
+    }
   },
   "rule-3-31": {
     "author": "unit-classes-source-reader",
@@ -594,7 +624,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "The attached contents, including Trucks and their Supplies, and the combat attachment trigger for combined strength match p. 6. This is the positive rule only. See the separate gun-loss conflict in §3.34.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "9d802d1534a7c24595787a09ddb603b7105b9008496853f582fdc6362bd63e9d"
+    }
   },
   "rule-3-32": {
     "author": "unit-classes-source-reader",
@@ -653,7 +689,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The slowest attached unit matches p. 6 and the Parent Unit distinction on p. 45. Record the competing CPA in §19.85 for an augmented HQ with slower attachments. September §19.5 does not resolve it.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "99fb1e81eb978d0bcc215a601a3b25b868562e8ce146d690c737b6579172a1ae"
+    }
   },
   "rule-3-33": {
     "author": "unit-classes-source-reader",
@@ -857,7 +899,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Full strength, five and zero Stacking Points, loss of combat status and voluntary attack ban match p. 6. Retain the unresolved hex tests under September §§3.4 and 3.36, §15.17 and at-press §14.15. Check augmented HQ stacking under §19.87.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "6b9f40e76140025f7453be820749805e78ffc6344885efaf9554c2fe2de51457"
+    }
   },
   "rule-3-34": {
     "author": "unit-classes-source-reader",
@@ -985,7 +1033,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The assigned guns, regular losses and survival on loss of the last gun match p. 6. Reconcile reversion with §§3.31 and 3.33 when combat attachments remain or assigned guns are present without attachments.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "1d54644114f6c8e4aa8083dcfca48717d49bd4b9458a207eedebe50a8cf9b91f"
+    }
   },
   "rule-3-35": {
     "author": "unit-classes-source-reader",
@@ -1137,7 +1191,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "Page 6 distinguishes assigned tanks from the attached wording for Breakdown. Combat restriction, absolute bar on transfer to combat units and first available replacement guidance are preserved. Page 45 §21.11 covers HQ constituent TOE points of every type.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "d69e67354ab3074c02bb4236b3439a640ad67b2b8c91ac6c4a35dc647a31e63e"
+    }
   },
   "rule-3-36": {
     "author": "unit-classes-source-reader",
@@ -1266,6 +1326,12 @@
       "The transcript joins “ex-” at the foot of column 1 with “penditure” at the top of column 2."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "The column join, complete lack of values, absence of combat units in the hex, Enemy combat ZOC trigger, instant capture, zero CP and one Prisoner Point match p. 6. September §3.36 confirms the exclusion even for parenthesized values.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "e7bff60437f63506571edd1b2f64030609843238772decd6b11f548664f8c75b"
+    }
   }
 }

@@ -969,7 +969,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "The p. 6 type descriptions and Recce continuation are supported. Retain the printed 40.4, garrison location and parenthesized-strength disputes. Qualify mixed guns for §3.22 and SP exposure for September §14.47. Keep September §3.4 separate from the p. 45 coast clarification.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "20fbdb681de661f173c4af5c310fde260e1b2dd796104c145a937867573d657a"
+    }
   },
   "rule-3-5": {
     "author": "unit-types-source-reader",
@@ -1515,7 +1521,13 @@
       "The reading copy runs CPA and Barrage together. The scan starts a separate italic label for Barrage Rating. The scan continues Armor Protection and Maximum TOE Strength across the reading copy’s paragraph breaks. No separate September §3.5 entry follows the §3.4 clarification before §4.3."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "accepted",
+      "notes": "Page 7 supports the empty-counter limit, all twelve characteristics, numeric scales, training qualification and references to §§12.1 and 4.46. Accepted as local definitions. The §3.1 approximations and September §17.28 final Morale do not replace these values.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "77f15060d5d7d6da1c1f8bf658f93d32cad5943078bdf7ea0fce219ddafa3165"
+    }
   },
   "addendum-3-4": {
     "author": "unit-types-source-reader",
@@ -1733,6 +1745,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-unit-definitions-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Page 45 supports all three categories, the absolute CPA 0 prohibition and both Benghazi reasons. Keep nominal CPA 15 transport and Breakdown unresolved against §3.4. September §3.4 addresses another subject.",
+      "at": "2026-12-19T21:01:17+00:00",
+      "digest": "96ebf26fed362f1d3d6319e6e735c243027d6114c3e9115079d07611ffd89796"
+    }
   }
 }
