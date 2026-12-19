@@ -31,6 +31,13 @@ class SeptemberIndexTest(unittest.TestCase):
         self.assertEqual(Counter(e['target'] for e in self.entries)['4.44b'], 6)
         self.assertTrue({'map', 'chart', 'table', 'counter', 'rule', 'scenario', 'example', 'note'} <= {e['kind'] for e in self.entries})
 
+    def test_reviewed_timing_and_port_conditions(self):
+        entries = {e['id']: e for e in self.entries}
+        self.assertIn('gone by February 1941', entries['sep1979-009']['description'])
+        port = entries['sep1979-067']['description']
+        for condition in ('outbound points have no effect', '50%', 'one third', 'one SP maximum', 'turn, not a stage'):
+            self.assertIn(condition, port)
+
     def test_anchors_and_comparison_leads(self):
         valid = {r['anchor'] for r in self.rules}
         for entry in self.entries:

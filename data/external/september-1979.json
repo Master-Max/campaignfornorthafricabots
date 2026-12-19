@@ -72,7 +72,7 @@
       "column": 1,
       "kind": "table",
       "target": "4.43a)",
-      "description": "Add 42d RTR at GT 28 OpS 2, T: 4M; withdraw 32nd Army Tank Bde at GT 64 OpS 2, Tpt 20/15; replace 76/2 reference to 2/68.",
+      "description": "Add 42d RTR (1 Army) at GT 28 OpS 2, T: 4M; withdraw 32nd Army Tank Bde (2) at GT 64 OpS 2, Tpt 20/15; ignore 76/2 reference to 2/68 and refer to the new 64/2 withdrawal.",
       "local_anchors": []
     },
     {
@@ -90,7 +90,7 @@
       "column": 2,
       "kind": "table",
       "target": "4.44b",
-      "description": "OA sheets omitted for Italian Sirte, Cirene and Marmarica divisions; absent before February 1941.",
+      "description": "OA sheets omitted for Italian Sirte, Cirene and Marmarica divisions; the source says they were gone by February 1941.",
       "local_anchors": []
     },
     {
@@ -582,7 +582,7 @@
       "column": 2,
       "kind": "rule",
       "target": "23.11",
-      "description": "Engineer parenthesized strengths and entry into friendly-occupied enemy-controlled hexes clarified.",
+      "description": "Engineers may use parenthesized strengths only when not stacked with a friendly combat unit; they may always enter friendly-occupied, enemy-controlled hexes.",
       "local_anchors": [
         "rule-23-11"
       ]
@@ -712,7 +712,7 @@
       "column": 3,
       "kind": "rule",
       "target": "30.57",
-      "description": "Each inbound stacking point reduces maximum tonnage 10%; additional capacity tradeoff described for ports.",
+      "description": "Ignore reference to 30.59. Each inbound stacking point reduces maximum tonnage for the stage by 10%; outbound points have no effect. At ports with air incoming capacity over one SP, bringing in at least 50% of supply tonnage maximum reduces SP level by at least one third; shipping supplies has no effect at ports with one SP maximum. The Tobruk example uses a turn, not a stage.",
       "local_anchors": [
         "rule-30-57"
       ]
@@ -877,7 +877,7 @@
       "column": 1,
       "kind": "chart",
       "target": "41.5",
-      "description": "Separate barrage point column labels 7–10; last column 21+; Flak Suppression becomes Flak Destruction.",
+      "description": "On the barrage points row move 9 and 10 into the next column, shift remaining numbers one column right, and make the last column 21+ rather than 1+; Flak Suppression becomes Flak Destruction.",
       "local_anchors": [
         "rule-41-5"
       ]
@@ -1049,7 +1049,7 @@
       "column": 2,
       "kind": "rule",
       "target": "49.14",
-      "description": "Fuel capacity does not strictly limit movement or taking fuel from same-hex source.",
+      "description": "Fuel capacity does not strictly limit units: they may take fuel from a source in the same hex and move beyond capacity if they have expended fuel points needed for that movement segment.",
       "local_anchors": [
         "rule-49-14"
       ]
@@ -1060,7 +1060,7 @@
       "column": 2,
       "kind": "rule",
       "target": "49.4",
-      "description": "Fuel shortages constrain assault; motorized infantry can dismount; defending tank types without fuel give attacker two-column adjustment.",
+      "description": "Motorized infantry without fuel cannot close assault unless they dismount; they defend normally with non-motorized CPA. Mechanized and tank/AC/recce units without fuel cannot close or armor assault and defend normally; defending tank-type units without fuel give the attacker a two-column adjustment.",
       "local_anchors": []
     },
     {
