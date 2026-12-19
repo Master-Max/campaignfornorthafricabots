@@ -65,17 +65,35 @@ outside its scope. There is no transport, durable store, UI or bot.
 See [engine boundaries](engine.md) and the [architecture plan](architecture.md)
 for the wider design. G1 remains open.
 
+## Breakdown at a stop
+
+The lead [accepted the isolated calculation](../docs/backlog.md#breakdown-calculation-review)
+at `ec9d370` for one eligible unit of trucks or one tank type, with a known
+Breakdown Adjustment Rating and fixed normal or hot weather. The host supplies
+BP increments in half points and ordered dice when required (61 means 6 then 1).
+The [calculator](src/breakdown.rs) follows [§21.38](../source/CampaignNorthAfrica.pdf#page=102)
+and §§21.31 and 21.34 despite the overview’s conflicting sum. See the
+[hand cases](fixtures/breakdown-cases.md), [Rust tests](tests/breakdown.rs)
+and [ambiguity register](../docs/ambiguities.md#breakdown-at-a-stop).
+
+- **Provisional choices.** An adjusted column below 4–10 consumes no dice
+  (`breakdown/below-table-roll`). The [§21.35 exception](../source/CampaignNorthAfrica.pdf#page=34)
+  ignores a 10% result for a single point, provisionally including a lone
+  Truck Point (`breakdown/single-truck`).
+- **Unresolved results.** `AmbiguousThird` stops resolution if 33% and one third
+  yield different losses after rounding up (`rule-21-34/third`).
+  `AmbiguousRepeatAtCap` flags a rise in the raw BP band when both adjusted
+  columns are 71+ (`breakdown/repeat-at-cap`). The previous adjusted column
+  alone cannot distinguish a repeat in the same band from a rise hidden by
+  the cap. Retain the raw band at the last check.
+
+Mixed units, storms, allocation, placement and recovery are outside this scope.
+
 ## Next transition
 
-First test the [§21.38 breakdown roll](../source/CampaignNorthAfrica.pdf#page=102)
-in isolation for one homogeneous group of trucks or tanks, a known Breakdown
-Adjustment Rating and normal or hot weather. Use ordered dice and check the
-[printed §21.34 example and §21.35 exception](../source/CampaignNorthAfrica.pdf#page=34).
-Keep mixed groups and the disputed sandstorm adjustment outside this step.
-
-Then connect the calculation to the referee when movement stops. Use [points accumulated and checks already made](../source/CampaignNorthAfrica.pdf#page=33)
-within the current Operations Stage. Reset that total at stage end. For a non-HQ tank in normal weather, the same six Clear
-entries add 24 Breakdown Points at 4 each. Check the [HQ exemption](../source/CampaignNorthAfrica.pdf#page=45).
-Test the resulting strength and balances, rejection without a draw, and replay
-with recorded dice. Follow the [review sequence](../docs/review-assignments.md#review-a-rust-mechanic)
-before accepting this extension.
+[Referee integration](src/referee.rs) is in progress and awaits separate review.
+Compare the [independent movement and stop cases](fixtures/movement-stop.md).
+Six Clear entries add 24 BP for the eligible non-HQ tank. Preserve accumulated
+points and checks [within the current Operations Stage](../source/CampaignNorthAfrica.pdf#page=33)
+and reset them at stage end. Verify strength and balances, rejection without a
+draw and replay with recorded dice under the [review procedure](../docs/review-assignments.md#review-a-rust-mechanic).

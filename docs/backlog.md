@@ -6,7 +6,7 @@ See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules
 
 ### Active work
 
-1. **Grow one scenario, one transition at a time.** The [Rust prototype](../engine/README.md) connects a preselected tank and route to a single order, CP and fuel balances, and replay. The [single-order fixture](#single-order-movement-review) passed independent recheck at `1fe09ad`. General movement remains unverified. Next, test the [§21 breakdown calculation](../engine/README.md#next-transition) for a single vehicle type, then connect it to the referee at a movement stop.
+1. **Grow one scenario, one transition at a time.** The [Rust prototype](../engine/README.md) connects a preselected tank and route to a single order, CP and fuel balances, and replay. The [single-order fixture](#single-order-movement-review) passed independent recheck at `1fe09ad`. General movement remains unverified. The [§21 calculation](#breakdown-calculation-review) passed separately. [Referee integration at a stop](../engine/README.md#next-transition) is in progress and needs its own review.
 2. **Test the dependencies.** Identify incoming state, downstream consumers and excluded interactions. As mechanics share state, compare split and whole actions, conservation, rejection without side effects, replay and any privacy boundaries.
 3. **Review independently.** A blind agent derives neutral case outcomes from scans and errata in parallel with implementation. After the implementer runs tests and declares scope and limits, fresh agents [critique completeness and validity](review-assignments.md#review-a-rust-mechanic). Use a second specialist for risky cases. Fix, rerun and independently recheck before accepting the scope.
 4. **Prioritize charts and tables.** Capture cells, headers, units and notes. Use the [ambiguity register](ambiguities.md#cases-that-change-movement) for open choices such as `fuel/rounding`, `fuel/segments` and `fuel/partial-supply`. Keep existing rule evidence without a prose JSON quota.
@@ -164,3 +164,7 @@ Develop individual mechanics now. These dependencies govern integration and rele
 ### Single-order movement review
 
 2026-12-19 · The lead accepted the bounded Rust fixture at `1fe09ad` after independent recheck. The 21 Rust tests include the [movement matrix](../engine/tests/movement_matrix.rs) with 6,448 cases. The reviewer also checked 1,860 contiguous walks. Acceptance covers the [§49.13 printed example](../source/CampaignNorthAfrica.pdf#page=67) using whole five-CP groups or fractions for one order, structural checks and replay on the stated route. General movement, fuel rounding, carry between segments and combined sources remain open. No gate changed.
+
+### Breakdown calculation review
+
+2026-12-19 · The lead accepted the [isolated §21 calculation](../engine/README.md#breakdown-at-a-stop) at `ec9d370` for one eligible homogeneous truck or tank unit with a known rating, normal or hot weather and ordered dice. An independent harness checked all 32 outcomes from the [hand cases](../engine/fixtures/breakdown-cases.md) at `8b16ba9`. The lead reran all 30 Rust tests, including the [breakdown tests](../engine/tests/breakdown.rs). The [provisional choices and unresolved branches](ambiguities.md#breakdown-at-a-stop) remain open. This decision excludes referee integration, mixed units, storms and recovery. No gate changed.
