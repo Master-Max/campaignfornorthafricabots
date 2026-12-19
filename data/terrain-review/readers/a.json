@@ -1,0 +1,404 @@
+{
+  "reader": "a",
+  "page": 70,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "headers": [
+    "Terrain Type",
+    "non-Mot",
+    "Mot",
+    "Breakdown Value",
+    "Barrage",
+    "Anti Armor",
+    "Close Assault",
+    "Stacking[1] Limit"
+  ],
+  "rows": [
+    {
+      "label": "Clear",
+      "cells": [
+        "Clear",
+        "2",
+        "2",
+        "4",
+        "-",
+        "-",
+        "-",
+        "6"
+      ]
+    },
+    {
+      "label": "Gravel",
+      "cells": [
+        "Gravel",
+        "2",
+        "2",
+        "6",
+        "-",
+        "-",
+        "-",
+        "6"
+      ]
+    },
+    {
+      "label": "Salt Marsh[2]",
+      "cells": [
+        "Salt Marsh[2]",
+        "3",
+        "2",
+        "6",
+        "-",
+        "-",
+        "R1",
+        "6"
+      ]
+    },
+    {
+      "label": "Heavy Vegetation",
+      "cells": [
+        "Heavy Vegetation",
+        "3",
+        "3",
+        "3",
+        "-",
+        "L1",
+        "L1",
+        "6"
+      ]
+    },
+    {
+      "label": "Rough",
+      "cells": [
+        "Rough",
+        "3",
+        "4",
+        "8",
+        "L1",
+        "L1",
+        "L2",
+        "6"
+      ]
+    },
+    {
+      "label": "Mountain",
+      "cells": [
+        "Mountain",
+        "4",
+        "6",
+        "12",
+        "L2",
+        "L2",
+        "L3",
+        "3"
+      ]
+    },
+    {
+      "label": "Delta",
+      "cells": [
+        "Delta",
+        "2",
+        "4",
+        "2",
+        "-",
+        "-",
+        "-",
+        "6"
+      ]
+    },
+    {
+      "label": "Desert",
+      "cells": [
+        "Desert",
+        "3",
+        "4[3]",
+        "24",
+        "-",
+        "-",
+        "-",
+        "6"
+      ]
+    },
+    {
+      "label": "Major City",
+      "cells": [
+        "Major City",
+        "1",
+        "1/2",
+        "1/2",
+        "See Fortifications",
+        "<",
+        "<",
+        "8"
+      ]
+    },
+    {
+      "label": "Swamp[4]",
+      "cells": [
+        "Swamp[4]",
+        "May enter only on road or railroad",
+        "<",
+        "<",
+        "-",
+        "-",
+        "-",
+        "6"
+      ]
+    },
+    {
+      "label": "Village/Bir/Oasis",
+      "cells": [
+        "Village/Bir/Oasis",
+        "Same as terrain in hex for all purposes",
+        "<",
+        "<",
+        "<",
+        "<",
+        "<",
+        "<"
+      ]
+    },
+    {
+      "label": "Railroad[5]",
+      "cells": [
+        "Railroad[5]",
+        "Same as terrain in hex for all purposes",
+        "<",
+        "<",
+        "<",
+        "<",
+        "<",
+        "<"
+      ]
+    },
+    {
+      "label": "Road",
+      "cells": [
+        "Road",
+        "1[6]",
+        "1/2[6]",
+        "1/2[6]",
+        "-",
+        "-",
+        "-",
+        "5[7]"
+      ]
+    },
+    {
+      "label": "Track",
+      "cells": [
+        "Track",
+        "1[8]",
+        "1[8]",
+        "-[8]",
+        "-",
+        "-",
+        "-",
+        "5[7]"
+      ]
+    },
+    {
+      "label": "Ridge",
+      "cells": [
+        "Ridge",
+        "+2",
+        "+4",
+        "2",
+        "-",
+        "L2",
+        "L2",
+        "-"
+      ]
+    },
+    {
+      "label": "Up Slope",
+      "cells": [
+        "Up Slope",
+        "+2",
+        "+4",
+        "2",
+        "-",
+        "L1",
+        "L2",
+        "-"
+      ]
+    },
+    {
+      "label": "Down Slope",
+      "cells": [
+        "Down Slope",
+        "+1",
+        "+2",
+        "2",
+        "-",
+        "L1",
+        "R1",
+        "-"
+      ]
+    },
+    {
+      "label": "Up Escarpment",
+      "cells": [
+        "Up Escarpment",
+        "+6",
+        "P",
+        "-",
+        "-",
+        "P",
+        "L3",
+        "-"
+      ]
+    },
+    {
+      "label": "Down Escarpment",
+      "cells": [
+        "Down Escarpment",
+        "+4",
+        "+8[9]",
+        "+6",
+        "-",
+        "L2",
+        "R1",
+        "-"
+      ]
+    },
+    {
+      "label": "Wadi",
+      "cells": [
+        "Wadi",
+        "+1[10]",
+        "+4[10]",
+        "+8",
+        "-",
+        "-",
+        "L1",
+        "-"
+      ]
+    },
+    {
+      "label": "Major River",
+      "cells": [
+        "Major River",
+        "+8",
+        "P[11]",
+        "-",
+        "-",
+        "-",
+        "L6",
+        "-"
+      ]
+    },
+    {
+      "label": "Minor River",
+      "cells": [
+        "Minor River",
+        "+3",
+        "+6",
+        "+1",
+        "-",
+        "-",
+        "L2",
+        "-"
+      ]
+    },
+    {
+      "label": "Fortifications",
+      "cells": [
+        "Fortifications",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "label": "Level One",
+      "cells": [
+        "Level One",
+        "Same as terrain in hex",
+        "<",
+        "",
+        "L1[12]",
+        "L1",
+        "L2",
+        "-"
+      ]
+    },
+    {
+      "label": "Level Two",
+      "cells": [
+        "Level Two",
+        "Same as terrain in hex",
+        "<",
+        "",
+        "L2[12]",
+        "L2",
+        "L3",
+        "-"
+      ]
+    },
+    {
+      "label": "Level Three",
+      "cells": [
+        "Level Three",
+        "Same as terrain in hex",
+        "<",
+        "",
+        "L2[12]",
+        "L2",
+        "L4",
+        "-"
+      ]
+    },
+    {
+      "label": "Friendly Minefield[13]",
+      "cells": [
+        "Friendly Minefield[13]",
+        "+1",
+        "+4",
+        "0",
+        "-",
+        "L1",
+        "L1",
+        "-"
+      ]
+    },
+    {
+      "label": "Enemy Minefield[13]",
+      "cells": [
+        "Enemy Minefield[13]",
+        "+4",
+        "+CPA",
+        "+2",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    }
+  ],
+  "notes": {
+    "1": "A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.",
+    "2": "Vehicles other than Light Trucks, Recce-type units, and motorcycle infantry may only enter/leave the hex on a track. Motorized units may not engage in combat into/out of a Salt Marsh (Case 8.44).",
+    "3": "Light Trucks, motorcycle reconnaissance units, and motorcycle infantry units may not enter, even via a track.",
+    "4": "Alexandria and Cairo hexes are Level Three Fortifications, all others are Level Two.",
+    "5": "Commonwealth units may be able to use Rail Movement (Case 8.7).",
+    "6": "Negates all hexside terrain feature entry costs and Breakdown Point Values.",
+    "7": "Applies only to the units/truck points in that hex at that time.",
+    "8": "Halves all terrain feature entry costs and all hex/hexside Breakdown Point values except the Capability Points expended and the Breakdown acquired by moving a vehicle down an escarpment.",
+    "9": "Motorized units and trucks may only cross on a track.",
+    "10": "May only be crossed during a Rainstorm if the hexside is crossed by a road or railroad (which is treated as a road for this purpose) at a cost of two additional Capability Points.",
+    "11": "May only be crossed if the hexside is crossed by a road or railroad. A motorized unit may so cross at no additional cost in Capability or Breakdown Points.",
+    "12": "Armor targets receive the defensive benefit only if the hex is a Major City hex.",
+    "13": "Engineer units reduce cost to enter (Case 26.2). If assaulting forces are in an Enemy minefield, the non-Phasing forces receive L1 shifts for Anti-Armor and Close Assault if not already receiving them for occupying a Friendly minefield."
+  },
+  "legend": [
+    "CP = Capability Point",
+    "Mot = Motorized",
+    "non-Mot = non-Motorized",
+    "P = Prohibited",
+    "L or R = Column Shift(s) to left or right, respectively."
+  ],
+  "uncertainties": []
+}
