@@ -1,12 +1,41 @@
 import copy
 import json
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from fractions import Fraction
 from pathlib import Path
 
 from campaign import chart_readings as cr
+
+
+class ExtractedLookups(unittest.TestCase):
+    def test_without_source_or_pdf_library(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("campaign/__init__.py", "ingestion/chart_readings.py"):
+                (root / name).parent.mkdir()
+                shutil.copyfile(cr.ROOT / name, root / name)
+            folder = Path("data/chart-readings/p110")
+            shutil.copytree(cr.ROOT / folder, root / folder)
+            cmd = [sys.executable, "-S", "-m", "campaign.chart_readings", "54.5", "12", "2"]
+            result = json.loads(subprocess.check_output(cmd, cwd=root))
+            self.assertEqual((result["value"], result["source_verified"]), ("1/10", False))
+            strict = subprocess.run([*cmd, "--verify-source"], cwd=root, capture_output=True, text=True)
+            self.assertNotEqual(strict.returncode, 0)
+            self.assertIn("CampaignNorthAfrica.pdf", strict.stderr)
+            with self.assertRaises(FileNotFoundError):
+                cr.load(110, root=root)
+            for file in ("a.json", "b.json", "assessment.json"):
+                path = root / folder / file
+                saved = path.read_bytes()
+                path.write_bytes(saved + b" ")
+                failed = subprocess.run(cmd, cwd=root, capture_output=True, text=True)
+                self.assertNotEqual(failed.returncode, 0)
+                self.assertIn("digest", failed.stderr)
+                path.write_bytes(saved)
 
 
 class Readings(unittest.TestCase):
@@ -16,6 +45,7 @@ class Readings(unittest.TestCase):
 
     def test_summary(self):
         result = cr.report(self.meta, self.charts)
+        self.assertTrue(result["source_verified"])
         self.assertEqual([result[k] for k in ("charts", "rows", "cells", "notes", "disagreements")],
                          [2, 13, 39, 3, 0])
 

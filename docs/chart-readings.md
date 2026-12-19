@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query 47 lookup IDs under 46 chart titles on [PDF pp. 96–106](../source/CampaignNorthAfrica.pdf#page=96), [pp. 109–110](../source/CampaignNorthAfrica.pdf#page=109) and [p. 138](../source/CampaignNorthAfrica.pdf#page=138). The two refit panels on p. 105 have separate IDs. Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
+Query 47 lookup IDs under 46 chart titles on [PDF pp. 96–106](../source/CampaignNorthAfrica.pdf#page=96), [pp. 109–110](../source/CampaignNorthAfrica.pdf#page=109) and [p. 138](../source/CampaignNorthAfrica.pdf#page=138). The two refit panels on p. 105 have separate IDs. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -202,6 +202,8 @@ The [assessment](../data/chart-readings/p138/assessment.json) compares [reader A
 The query keeps the [Scorpion addendum](../data/rules/land.md#addendum-23-15) and September items in `amendments`. The A9 Cruiser has armor protection 1 in the Commonwealth printing. [September item 017](../data/external/sep1979-crosswalk.json) addresses the omission in the separate Axis printing.
 
 ## Recheck a packet
+
+For a source audit, run `.venv/bin/python -m campaign.chart_readings --verify-source --page 110` with the supplied PDF and pinned PyMuPDF environment. This also verifies the original PDF and reproduces the crop hash. A successful audit reports `source_verified: true`. Python callers retain this strict default with `load(110)`. Use `load(110, verify_source=False)` to match an ordinary CLI query. The full test suite includes strict source checks.
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
 

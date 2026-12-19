@@ -7,11 +7,9 @@ from copy import deepcopy
 from pathlib import Path
 from unicodedata import normalize
 
-import pymupdf
-
-from .split import DIGEST, check_source
-
 ROOT = Path(__file__).resolve().parents[1]
+# Pinned identity for extracted lookups. The strict path also verifies the archive via split.
+DIGEST = "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5"
 FIELDS = {"title", "groups", "columns", "rows", "notes", "uncertainties"}
 # Bind the assessment as well as the two reader hashes it carries. A simultaneous
 # change to the captures and assessment must reopen this limited scan check.
@@ -453,8 +451,25 @@ def reconcile(meta, charts, differences):
     return result
 
 
-def load(page=None, root=ROOT, *, case=None, panel=None):
-    """Keep the upper p. 97 default. A case selects its own packet unless constrained."""
+def verify_crop(pdf, page, meta):
+    """Check the physical source only for an explicit CLI audit or strict API call."""
+    if not pdf.is_file():
+        raise FileNotFoundError(pdf)
+    import pymupdf
+    from .split import check_source
+
+    check_source(pdf)
+    with pymupdf.open(pdf) as doc:
+        source = doc[page - 1]
+        clip = pymupdf.Rect(meta["clip"])
+        require(not clip.is_empty and source.rect.contains(clip), "invalid crop")
+        pixels = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip).samples
+    require(hashlib.sha256(pixels).hexdigest() == meta["crop_sha256"], "crop digest mismatch")
+
+
+def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
+    """Verify a packet and, by default, its original PDF. The CLI opts out for routine lookup."""
+    require(type(verify_source) is bool, "invalid verification mode")
     require(page is None or type(page) is int, "invalid page")
     if case is None:
         if page is None:
@@ -476,15 +491,9 @@ def load(page=None, root=ROOT, *, case=None, panel=None):
     require(meta.get("source_sha256", DIGEST) == DIGEST, "wrong assessment source")
     require(meta["readers"].keys() == {"a", "b"}, "expected readers a and b")
     require(meta["charts"] and meta["disposition"].strip(), "empty assessment")
-    pdf = root / "source/CampaignNorthAfrica.pdf"
-    check_source(pdf)
-    with pymupdf.open(pdf) as doc:
-        source = doc[page - 1]
-        clip = pymupdf.Rect(meta["clip"])
-        require(not clip.is_empty and source.rect.contains(clip), "invalid crop")
-        pixels = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip).samples
-    crop = hashlib.sha256(pixels).hexdigest()
-    require(crop == meta["crop_sha256"], "crop digest mismatch")
+    if verify_source:
+        verify_crop(root / "source/CampaignNorthAfrica.pdf", page, meta)
+    crop = meta["crop_sha256"]
     require(hashlib.sha256(assessment).hexdigest() == digest, "changed assessment digest")
     require(tuple(meta["charts"]) == ids, "wrong charts for packet")
     charts = {}
@@ -505,13 +514,14 @@ def load(page=None, root=ROOT, *, case=None, panel=None):
     for chart_id, spec in meta["charts"].items():
         require(strings(spec["cases"]) and chart_id in spec["cases"]
                 and spec["unit"].strip() and spec["finding"].strip(), "missing chart context")
-    meta.update(panel=panel, assessment=path.relative_to(root).as_posix(),
+    meta.update(panel=panel, source_verified=verify_source, assessment=path.relative_to(root).as_posix(),
                 assessment_sha256=digest, reader_differences=differences)
     return meta, reconcile(meta, charts, differences)
 
 
 def report(meta, charts, case=None, row=None, column=None):
     result = {"page": meta["page"], "panel": meta["panel"], "disposition": meta["disposition"],
+              "source_verified": meta["source_verified"],
               "assessment": meta["assessment"], "assessment_sha256": meta["assessment_sha256"]}
     if case is None:
         require(row is None and column is None, "specify a chart")
@@ -564,15 +574,17 @@ def report(meta, charts, case=None, row=None, column=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--page", type=int)
+    parser.add_argument("--verify-source", action="store_true",
+                        help="also verify the original PDF and re-render the pinned crop with PyMuPDF")
     parser.add_argument("--panel", choices=("full", "upper", "lower"))
     parser.add_argument("case", nargs="?")
     parser.add_argument("row", nargs="?", type=int)
     parser.add_argument("column", nargs="?", type=int)
     args = parser.parse_args()
     try:
-        packet = load(args.page, case=args.case, panel=args.panel)
+        packet = load(args.page, case=args.case, panel=args.panel, verify_source=args.verify_source)
         out = report(*packet, args.case, args.row, args.column)
-    except (ValueError, KeyError, TypeError, AttributeError, IndexError, OSError) as exc:
+    except (ValueError, KeyError, TypeError, AttributeError, IndexError, ImportError, OSError) as exc:
         parser.error(str(exc))
     print(json.dumps(out, ensure_ascii=False, indent=2))
 
