@@ -6,10 +6,10 @@ See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules
 
 ### Active work
 
-1. **Build one headless Movement Segment.** Start [K01–K06](#g2--rust-authority-and-replay-contracts) with the [movement contract](../engine/engine.md#first-movement-segment). Use applicable [§8.37 cells and notes](terrain-review.md) and [§49.13 on-board fuel](../source/CampaignNorthAfrica.pdf#page=67). Test atomic acceptance and rejection, exact expenditure and replay. Keep unrelated mechanics out of the fixture.
-2. **Prioritize structured charts and tables.** Capture the actual rows, units, signs, heading spans, notes and exceptions needed by mechanics. Check them independently against the scan. Retain existing prose evidence and its review history. No per-rule JSON or target number of annotations is required.
-3. **Challenge the tests after the completion claim.** The implementer runs source-derived tests and states what works, what remains unsupported and which assumptions limit the claim. Then [fresh independent agents](review-assignments.md#review-a-rust-mechanic) critique completeness and validity against the rule, amendments and actual chart cells. Check for omitted cases and wrong expected results. Fix findings, rerun tests and obtain an independent recheck before accepting the claimed scope.
-4. **Keep examples and assumptions separate.** The §49.13 tank calculation is a regression example. Starting with an eligible tank and only on-board fuel is a fixture assumption. It cannot settle eligibility or other fuel sources. Compare the [p. 106 fuel chart](../source/CampaignNorthAfrica.pdf#page=106) with §49.13 before adjudicating partial groups. Record consequential uncertainty in the ambiguity register (`docs/ambiguities.md`). Isolate unresolved branches and continue with supported cases.
+1. **Grow one scenario, one transition at a time.** The [Rust prototype](../engine/README.md) connects a preselected tank and route to a single order, CP and fuel balances, and replay. The [single-order fixture](#single-order-movement-review) passed independent recheck at `1fe09ad`. General movement remains unverified. Next, test the [§21 breakdown calculation](../engine/README.md#next-transition) for a single vehicle type, then connect it to the referee at a movement stop.
+2. **Test the dependencies.** Identify incoming state, downstream consumers and excluded interactions. As mechanics share state, compare split and whole actions, conservation, rejection without side effects, replay and any privacy boundaries.
+3. **Review independently.** A blind agent derives neutral case outcomes from scans and errata in parallel with implementation. After the implementer runs tests and declares scope and limits, fresh agents [critique completeness and validity](review-assignments.md#review-a-rust-mechanic). Use a second specialist for risky cases. Fix, rerun and independently recheck before accepting the scope.
+4. **Prioritize charts and tables.** Capture cells, headers, units and notes. Use the [ambiguity register](ambiguities.md#cases-that-change-movement) for open choices such as `fuel/rounding`, `fuel/segments` and `fuel/partial-supply`. Keep existing rule evidence without a prose JSON quota.
 
 ### Where review stands
 
@@ -85,7 +85,7 @@ Track four decisions within each G1 task using the [assignment guide](review-ass
 
 ## G2 · Rust authority and replay contracts
 
-Begin now with [one headless segment](../engine/engine.md#first-movement-segment). Develop the pieces of each contract needed by that example together, then expand in small tested steps. The K dependencies describe completion of the general contracts. G1 review proceeds alongside this work. Follow [the engine plan](../engine/architecture.md) and keep implementation separate from independent conformance review.
+Extend [one headless segment](../engine/engine.md#first-movement-segment) in small tested steps. The K dependencies describe completion of the general contracts. G1 review proceeds alongside this work. Follow [the engine plan](../engine/architecture.md) and keep implementation separate from independent conformance review.
 
 - [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings. Build and test the Rust engine with no presentation dependencies or artwork present.
 - [ ] K02 Load versioned data for the supported scope and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
@@ -160,3 +160,7 @@ Develop individual mechanics now. These dependencies govern integration and rele
 ### Superseding workflow decision
 
 2026-12-19 · The user authorized incremental headless Rust mechanics and tests while G1 remains open. This supersedes the earlier implementation hold and the requirement for detailed semantic extraction of all prose. Preserve prior readings and approvals. Direct new structured extraction to charts and tables. Check each mechanic against the scan, amendments and relevant cells, with independent review and focused ambiguity tracking. Begin with one Movement Segment, on-board fuel, atomic orders and replay. After each completion claim, fresh agents critique the tests for completeness and validity. Fix and recheck findings before accepting that scope. G3 visualization remains separate. Whole-game conformance, privacy and reliability precede competitive bots. No gate status changed.
+
+### Single-order movement review
+
+2026-12-19 · The lead accepted the bounded Rust fixture at `1fe09ad` after independent recheck. The 21 Rust tests include the [movement matrix](../engine/tests/movement_matrix.rs) with 6,448 cases. The reviewer also checked 1,860 contiguous walks. Acceptance covers the [§49.13 printed example](../source/CampaignNorthAfrica.pdf#page=67) using whole five-CP groups or fractions for one order, structural checks and replay on the stated route. General movement, fuel rounding, carry between segments and combined sources remain open. No gate changed.

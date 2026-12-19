@@ -7,26 +7,39 @@ cargo run --manifest-path engine/Cargo.toml --locked --offline
 cargo test --manifest-path engine/Cargo.toml --locked --offline
 ```
 
-The example sends one tank TOE strength point from B1219 through B1225.
-It spends **12 CP and 12 Fuel**, leaving 3 CP and no onboard fuel. The
-referee rejects a duplicate order as stale and replays the move to revision 1.
-The path and basic CPA of 15 are fixture choices. The printed §49.13 example
-supplies the strength, rate, CP expenditure and expected fuel bill.
+**Single-order fixture accepted at `1fe09ad`.** The example starts with one eligible tank TOE strength point,
+a 15 CP basic allowance and 12 Fuel Points on board. One order moves from
+B1219 through B1225, leaving 3 CP and no fuel. A duplicate order is stale.
+Replay matches revision 1. This is a narrow fixture with no general movement
+acceptance. See the [bounded review decision](../docs/backlog.md#single-order-movement-review).
 
 ## What the tests exercise
 
-| Evidence | Implementation and limits |
-|---|---|
-| [§§8.0–8.13, pp. 13–14](../source/CampaignNorthAfrica.pdf#page=13) and [§8.37, p. 70](../source/CampaignNorthAfrica.pdf#page=70) | Check every consecutive crossing on the [sheet B route](fixtures/route.md). Clear terrain costs a motorized unit 2 CP per entry. The six edges work in either direction. All other edges fail. |
-| [§§6.21 and 8.16, pp. 13–14](../source/CampaignNorthAfrica.pdf#page=13) | The host sets an available movement budget in half CP, at most 30 for this fixture. Spending beyond basic CPA can affect cohesion in the full game. This slice excludes that choice. |
-| [§§49.13–16, p. 67](../source/CampaignNorthAfrica.pdf#page=67) | Sum movement in half CP, round up once per complete path to groups of 10 half CP, then multiply by rate 4 for one tank point. Onboard capacity is 15 ÷ 5 × 4 = 12 Fuel. Check the full bill at the origin. No external sources or refuelling. |
+- **Printed regression.** [§49.13, p. 67](../source/CampaignNorthAfrica.pdf#page=67)
+  gives one tank strength point at rate 4 spending 12 movement CP and consuming
+  12 Fuel Points. The chosen route, eligibility and starting balances belong to
+  the fixture.
+- **Chart cell and derived cost.** [§8.37, p. 70](../source/CampaignNorthAfrica.pdf#page=70)
+  charges 2 CP for Clear in the Mot column. Six entries on the [sheet B route](fixtures/route.md)
+  therefore cost 12 CP. Only the six listed edges in either direction are supported.
+- **Provisional ruling.** The [movement matrix](tests/movement_matrix.rs)
+  checks hand-derived bills across starting balances for one to seven entries
+  and rejection at eight entries, which exceeds both limits.
+  It rounds once for one path under §49.13. For a 2 CP entry at rate 4, this
+  charges 4 Fuel Points. The [§49.19 chart, p. 106](../source/CampaignNorthAfrica.pdf#page=106)
+  lists 1.6 per vehicle. [`fuel/rounding`](../docs/ambiguities.md#cases-that-change-movement)
+  remains open. The rejection with 2 Fuel Points protects the provisional choice.
+- **Structural checks.** The [segment tests](tests/segment.rs) and matrix
+  check seat access, rejection without mutation, balances, history and replay.
+  These checks do not establish domain rulings.
 
-**Open fuel discrepancy.** The [p. 106 Fuel Consumption Chart](../source/CampaignNorthAfrica.pdf#page=106)
-lists 3.2 Fuel for 4 CP at rate 4. The [arithmetic](src/movement.rs) follows
-§49.13 and charges 4 Fuel for that move. The [integration tests](tests/segment.rs)
-pin this provisional interpretation. No partial group carries into another
-segment here. See the [September errata index](../ingestion/september-1979.md)
-for the status of later corrections.
+The fixture uses the [§49.14 capacity formula](../source/CampaignNorthAfrica.pdf#page=67)
+for this tank only (15 ÷ 5 × 4 = 12). It checks the full charge against onboard
+fuel at the origin. One order cannot decide carry between segments or how to
+combine supply sources under §§49.15–16. See [`fuel/segments` and
+`fuel/partial-supply`](../docs/ambiguities.md#cases-that-change-movement)
+and the [September §49.14 clarification](../ingestion/source-followup.md#september-1979-printed-addenda) on same-hex supply. The fixture excludes
+refueling and movement beyond basic CPA.
 
 ## Trust and replay
 
@@ -51,3 +64,18 @@ weather, stacking, combat, further segments and complete scenarios remain
 outside its scope. There is no transport, durable store, UI or bot.
 See [engine boundaries](engine.md) and the [architecture plan](architecture.md)
 for the wider design. G1 remains open.
+
+## Next transition
+
+First test the [§21.38 breakdown roll](../source/CampaignNorthAfrica.pdf#page=102)
+in isolation for one homogeneous group of trucks or tanks, a known Breakdown
+Adjustment Rating and normal or hot weather. Use ordered dice and check the
+[printed §21.34 example and §21.35 exception](../source/CampaignNorthAfrica.pdf#page=34).
+Keep mixed groups and the disputed sandstorm adjustment outside this step.
+
+Then connect the calculation to the referee when movement stops. Use [points accumulated and checks already made](../source/CampaignNorthAfrica.pdf#page=33)
+within the current Operations Stage. Reset that total at stage end. For a non-HQ tank in normal weather, the same six Clear
+entries add 24 Breakdown Points at 4 each. Check the [HQ exemption](../source/CampaignNorthAfrica.pdf#page=45).
+Test the resulting strength and balances, rejection without a draw, and replay
+with recorded dice. Follow the [review sequence](../docs/review-assignments.md#review-a-rust-mechanic)
+before accepting this extension.

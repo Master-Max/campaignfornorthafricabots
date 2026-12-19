@@ -6,11 +6,12 @@ Use **Luna** for small, bounded checks. Reserve **Astra** at high reasoning effo
 
 ## Review a Rust mechanic
 
-1. Implement one bounded behavior and run source-derived tests. The implementer claims completion for a stated scope and identifies limitations and assumptions. Keep a printed regression example separate from the assumptions used to construct the test.
-2. After that claim, assign fresh independent agents to critique the tests. For **completeness**, look for uncovered boundaries, exceptions, rejected orders, state changes and replay paths. For **validity**, derive expected results from the original pages, applicable amendments and actual chart cells before comparing with the assertions. Challenge tests that copy implementation logic or treat a fixture choice as a general rule.
-3. Fix defects in the tests or implementation, rerun the affected tests and obtain an independent recheck of findings before accepting the stated scope. Record the result with the work. A source citation and the tests can carry the evidence without a separate prose JSON record.
+1. **Scope one gameplay transition.** Name the incoming state and decisions, the order, what changes, which later steps consume the result and which interactions are excluded. Grow one scenario by connecting transitions.
+2. **Work in parallel.** While the implementer codes, give a blind agent neutral starting conditions and proposed actions with the scans, charts and errata. The agent derives outcomes and uncertainties before seeing code, tests or suggested answers. Keep that first reading for comparison.
+3. **Make a bounded claim.** Run source-derived tests. State what passed, assumptions, limitations and remaining disputes. In ordinary test names, comments or brief notes distinguish a printed example, a specific chart cell, a derived result, a provisional ruling with its [ambiguity ID](ambiguities.md), and a structural check such as atomic rejection. No separate form is needed.
+4. **Critique after the claim.** Assign fresh independent agents to challenge **completeness** (missing boundaries, interactions and counterexamples) and **validity** (sources, units, expectations and assumptions). Compare with the blind outcomes. Add a second specialist for risky cases such as conflicting tables or hidden information. Fix findings, rerun tests and obtain an independent recheck before accepting only the demonstrated scope.
 
-For example, the [§49.13 tank calculation](../source/CampaignNorthAfrica.pdf#page=67) gives a regression case. Choosing a route with no special crossings limits the fixture. It provides no evidence about how a bridge or track affects expenditure. Keep consequential unresolved choices in the ambiguity register (`docs/ambiguities.md`) and continue unrelated work.
+When mechanics share state, require interaction tests. Compare split and whole actions where legal, including differences caused by rounding or timing. Check conservation, no partial changes on rejection, replay equivalence and privacy wherever information is restricted.
 
 ## Blind source capture
 
