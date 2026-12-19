@@ -1,29 +1,5927 @@
 {
   "task": "S04",
-  "status": "incomplete; independent review and acceptance pending",
-  "source_revision": "c81865cb62854b1aa1c64d3451c49102ffb405af",
-  "source": "source/CampaignNorthAfrica.pdf",
+  "status": "All 91 proposed address pairs compared. Source interpretation and topology acceptance remain open.",
+  "input_revisions": {
+    "initial_partial_report": "3b4c4ba",
+    "four_frozen_readings": "79e916ffb4dca8b2286116ffeee2e42b9c98dacc",
+    "additional_ab_west": "2c98c2de26746a23ace289dd0be1ccdc14af5b88"
+  },
+  "interpretation": {
+    "unit": "One atlas alias pair, identified by join and north-to-south ordinal. West is the western panel’s right edge. East is the eastern panel’s left edge.",
+    "geometry": "atlas_id, sheet, center and pairing are supplied by the atlas and stitch controls. The eastern canonical ID is a project convention.",
+    "primary": "Use a and b for each side except AB west, where a and c have matching packet hashes. AB west b remains in readings with its 63-character digest excluded from decisions.",
+    "literal": "Only positions reported identically by both primary readers. A question mark withholds a digit. Null means no common digit. The panel prefix is metadata.",
+    "status": "Visible means both primary readers record all four digits. Partial means identical incomplete masks. Disputed means masks differ. Unreadable means both provided null.",
+    "positions": "Disputed positions and conflicts with atlas digits are one-based from the left. No digits have been merged from complementary readings or derived from another side.",
+    "support": "Counts complete primary readings of the two labels. When either side is incomplete, the complete pairing still relies on geometry. Even two visible labels do not certify topology."
+  },
   "direct_print_checks": {
-    "page_7": "Section 4.1 says 01xx overlays 39xx of the preceding sheet; its diagram orders sheets A to E west to east.",
-    "page_72": "The note below chart 37.42 says corresponding numbers on adjacent sections are 33 hexes apart, giving D4102 versus C4102 and E4102 as examples.",
-    "printed_seam_ids_checked": [],
-    "printed_seam_ids_checked_count": 0,
-    "edge_crops": "Not completed; no edge address is claimed as read."
+    "p7": "§4.1 orders A through E west to east and says the 01xx hexrow of the later sheet overlays the 39xx hexrow of its predecessor.",
+    "p72": "Chart 37.42 gives 33 hexes between matching numbers on adjacent sheets, exemplified by D4102 to C4102 and E4102. It allows hypothetical all-sea hexes for distance.",
+    "distance_examples": "An assisted check finds 4102 on C and D. The same strip on E shows unnumbered water and a printed box. Do not infer a printed E4102.",
+    "even_row_sample": "In each of four joins the row 14 sample shows 1433 on the western panel and 1401 on the eastern panel staggered between the odd rows. This is an assisted sample outside the blind denominator.",
+    "conclusion": "Complete pairs show xx34 beside xx01 with matching odd first pairs. The 33-column offset agrees with p. 72. Preserve the differing literal p. 7 instruction for adjudication."
   },
-  "existing_alias_inventory_not_source_verification": {
-    "source": "data/map/stitch.json",
-    "AB": 28,
-    "BC": 25,
-    "CD": 21,
-    "DE": 17,
-    "total": 91,
-    "pattern": "Odd first-pair rows: western xx34 to eastern xx01; canonical ID is eastern.",
-    "status": "Derived inventory only; extent, printable double coverage, clipping, and ownership require direct print checks."
+  "assisted_rechecks": {
+    "A5534": "Two parallel dark strokes and vegetation interfere with the leading digits. The suffix is clear.",
+    "B5501": "Vegetation and parallel linework cover the start. Only the suffix is common.",
+    "A4934": "Dark vertical and diagonal lines, stipple and blue lettering overlap the address. Neither primary reader supplied any digit.",
+    "B4901": "A leading 4 is plausible at enlargement, but only b recorded it. The remaining marks intersect blue and black linework. No common digit.",
+    "A4134": "A diagonal dash covers the final position.",
+    "B4101": "The last stroke merges with a diagonal dash.",
+    "A3934": "Intersecting dark dashes cut across both middle positions. An upper curve remains at position 3, insufficient to promote c’s digit.",
+    "B3901": "The final position coincides with a vertical dark stroke.",
+    "B3101": "A diagonal dash crosses the final two positions.",
+    "A2134": "A terrain boundary cuts the thin stroke after 2. Only a supplies the second digit. The right side is heavily overprinted.",
+    "B2101": "Terrain texture carries across the suffix and a dark stroke crosses its end.",
+    "A1534": "The stippled boundary runs through the second character. Only c supplies that digit among the primary readers. The unbound b also questions the third.",
+    "B1501": "Texture cuts the first character and the final stem. The two readers share only the second digit.",
+    "B4934": "Closely spaced dark lines obscure the first character.",
+    "C4901": "Two sloping lines cross the middle positions. Only a supplies the second digit.",
+    "B4534": "A broad black dash covers portions of both inner digits. The two readings leave different gaps, so both inner positions remain open.",
+    "C4701": "A rounded outline is visible through yellow texture. Only b supplies a complete reading. The third digit remains open.",
+    "C4501": "A dark stripe and yellow pattern cut the third position.",
+    "B4334": "The second digit crosses a diagonal black dash.",
+    "C4301": "The dash covers the final position.",
+    "B3134": "A heavy diagonal stroke cuts the final position.",
+    "C3101": "A diagonal dash crosses the last two digits.",
+    "B1134": "A vertical dark dash clips the third character.",
+    "C1101": "The last stroke adjoins a vertical dash.",
+    "C3534": "A dash interrupts the third character. Partial curves remain.",
+    "D3501": "The dark vertical stroke overlaps the third character.",
+    "C0534": "The last character overlaps a black dash.",
+    "D0501": "A thick vertical stroke lies over the final position.",
+    "C0134": "A dash merges with the final character.",
+    "D0101": "The third digit straddles the dark stroke.",
+    "D3134": "Two narrow lines obscure the start. Only b assigns the second stroke to a digit.",
+    "E3101": "Two dark lines cross the middle positions. Only b reads the third outline as a digit.",
+    "E2701": "The stippled fill boundary passes through the last character.",
+    "E2101": "Dark fill overlaps the leading character.",
+    "D0734": "A black dash rises into the last two digits amid yellow texture. Only a records both. Retain the common prefix.",
+    "E0701": "The last position intersects a dark stroke and yellow texture."
   },
-  "unresolved": [
-    "Directly read and enumerate both original edges of all four seams, including clipped and illegible marks.",
-    "Verify parity, actual spacing and double coverage against the original edge crops.",
-    "Resolve the conflict between the p7 01xx/39xx instruction and the p72 33-hex note using the original panels; do not assume either instruction has been adjudicated.",
-    "Distinguish printed overlay direction from the atlas canonical ownership convention."
-  ]
+  "comparison": {
+    "source": "source/CampaignNorthAfrica.pdf",
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "inputs": {
+      "atlas.json": "79efe18aff9c596b6f4fbf4a8a632e875afb4452329831d368add404499b69e5",
+      "stitch.json": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+      "seam-readings/west-a.json": "01ccadb965d4c204aadc623c3b488e3dbac6ec50479264fe0d2dd082d3343392",
+      "seam-readings/west-b.json": "981746dd8de734dc2911f61f54080def3f587154d1fdfc8cd66a1e6ad675c43f",
+      "seam-readings/west-c.json": "f60134d042ab9732b6830f3c159cc148fa2c2b2fa1f713c5746f1cc697bd93db",
+      "seam-readings/east-a.json": "9dd4271ead4d66bd968f0fc1797dc223040bb0b01b329a310c83e09d5f45f399",
+      "seam-readings/east-b.json": "c6cc7bfc55b285bebc4653da167b442f01b06c46975b22f5c722cd22481767bb"
+    },
+    "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+    "key_sha256": "d6bc830403e3acad498b070c1fdf46fc2f6f8c064415cde9d5e9f09f8e2ada2f",
+    "coordinates": "One-based PDF pages, clockwise rotation applied. Zero-based half-open xyxy boxes. RGB hashes over actual crop bytes, row-major, excluding white margins.",
+    "sheets": {
+      "AB-west.png": {
+        "page": 188,
+        "xref": 773,
+        "rotation": 270,
+        "embedded_sha256": "f1a2f162fa197e9e9fbf689e330153c25cccee1760a36c3b8d51c8b22da479c2",
+        "size": [
+          6669,
+          10594
+        ],
+        "png_sha256": "8b987404932eadd436e4184cd15f5eebf5d2653c21e96aa79e65e9f31d516f3e"
+      },
+      "AB-east.png": {
+        "page": 189,
+        "xref": 777,
+        "rotation": 90,
+        "embedded_sha256": "fbdfa1de1a24bdb496ca6a74ba5ce317c0e041899444209efe06ae98e69afc6b",
+        "size": [
+          6681,
+          10595
+        ],
+        "png_sha256": "764f9d0f0945b74b03e17228e21e9dc66f2c4876760239dc65916d43e47c744d"
+      },
+      "BC-west.png": {
+        "page": 189,
+        "xref": 777,
+        "rotation": 90,
+        "embedded_sha256": "fbdfa1de1a24bdb496ca6a74ba5ce317c0e041899444209efe06ae98e69afc6b",
+        "size": [
+          6681,
+          10595
+        ],
+        "png_sha256": "39a5fa20dba15082809466a22ba016371085e12c824b3768adb147de374efd23"
+      },
+      "BC-east.png": {
+        "page": 190,
+        "xref": 781,
+        "rotation": 270,
+        "embedded_sha256": "c9d85de953b98c05fe000dcf126df96548225afd7b13d1248d56d0f233482311",
+        "size": [
+          6687,
+          10586
+        ],
+        "png_sha256": "ae541e59c6474914be969a24c09f64e4ad33a209c836781e130db83ed444d64d"
+      },
+      "CD-west.png": {
+        "page": 190,
+        "xref": 781,
+        "rotation": 270,
+        "embedded_sha256": "c9d85de953b98c05fe000dcf126df96548225afd7b13d1248d56d0f233482311",
+        "size": [
+          6687,
+          10586
+        ],
+        "png_sha256": "895554c1288ebf4f2a21825801e7a72775722786a7399a05c1023c04e112cbbc"
+      },
+      "CD-east.png": {
+        "page": 191,
+        "xref": 785,
+        "rotation": 270,
+        "embedded_sha256": "576bfc4131887a62f7970fef5afd27e689c312e5442529ef0b2f3a990cbca932",
+        "size": [
+          6689,
+          10585
+        ],
+        "png_sha256": "4524dc0a6bfa6f1f0b5d263a66705e8f5d436572256795f80f98b8da2e3ca553"
+      },
+      "DE-west.png": {
+        "page": 191,
+        "xref": 785,
+        "rotation": 270,
+        "embedded_sha256": "576bfc4131887a62f7970fef5afd27e689c312e5442529ef0b2f3a990cbca932",
+        "size": [
+          6689,
+          10585
+        ],
+        "png_sha256": "be0b8d90ffc0b2140e9cd2f2d9ae7ac34c0e47efea2e27b05bf5757dfdfb0c1a"
+      },
+      "DE-east.png": {
+        "page": 192,
+        "xref": 789,
+        "rotation": 90,
+        "embedded_sha256": "39795e0807402a195ba1e65ac96fb6fa842643b067934383af48fa27e643bb1e",
+        "size": [
+          6693,
+          10586
+        ],
+        "png_sha256": "c911ea4405581dc7c74257173283a6fa4e26302e9e51cac181afd016dfbe2355"
+      }
+    },
+    "samples": {
+      "p7": {
+        "page": 7,
+        "box_pt": [
+          214,
+          29,
+          575,
+          235
+        ],
+        "scale": 2,
+        "rgb_sha256": "4bdc6c0567a324b99520c82b9c0f83cc6832120a6140f887bc4dc3020b15af50"
+      },
+      "p72": {
+        "page": 72,
+        "box_pt": [
+          25,
+          434,
+          594,
+          465
+        ],
+        "scale": 2,
+        "rgb_sha256": "73859f782e0d05a1ee2da52863430b7819db32c024eb89d466a5e521e831ae8e"
+      },
+      "A1433": {
+        "page": 188,
+        "crop": [
+          6120,
+          7731,
+          6542,
+          8381
+        ],
+        "rgb_sha256": "782bf7a464676c2095524cb359bdd0e6c3d7ac962d4b8b21fd3cf3605d4093f0"
+      },
+      "B1401": {
+        "page": 189,
+        "crop": [
+          30,
+          7723,
+          452,
+          8373
+        ],
+        "rgb_sha256": "ad845ecc3829de3c337a72cc661239eb730449eaf3cc87994fdd822c6c8e83c9"
+      },
+      "B1433": {
+        "page": 189,
+        "crop": [
+          6066,
+          7728,
+          6488,
+          8378
+        ],
+        "rgb_sha256": "4c4e1536ae6807a64cfa4b9140352d7cff8df76e4282c5fe1cb1fd80f13be297"
+      },
+      "C1401": {
+        "page": 190,
+        "crop": [
+          0,
+          7704,
+          411,
+          8354
+        ],
+        "rgb_sha256": "b32396549c5db9da358915d74f3c7a3d3047a8a6ced7730a454011e6ed08255e"
+      },
+      "C1433": {
+        "page": 190,
+        "crop": [
+          6021,
+          7713,
+          6443,
+          8363
+        ],
+        "rgb_sha256": "faf84a3868097d74dbd27761c34654522c88fbb6a69395564abdf83049a8e0c2"
+      },
+      "C-distance-example": {
+        "page": 190,
+        "crop": [
+          0,
+          3400,
+          560,
+          3940
+        ],
+        "rgb_sha256": "178e8fd800aaf7bb197ffe033da484e043a24be96e67d980003992084ac2806e"
+      },
+      "D1401": {
+        "page": 191,
+        "crop": [
+          0,
+          7719,
+          413,
+          8369
+        ],
+        "rgb_sha256": "9c1d377e1516f331ee02cb0387534247751f68912d78d10961cf4fa97a96de42"
+      },
+      "D1433": {
+        "page": 191,
+        "crop": [
+          6021,
+          7725,
+          6443,
+          8375
+        ],
+        "rgb_sha256": "c0c356b3786993ba3ac5e7cc9b860f6edc9e6a4610265710db689c9e7009be07"
+      },
+      "D-distance-example": {
+        "page": 191,
+        "crop": [
+          0,
+          3400,
+          560,
+          3940
+        ],
+        "rgb_sha256": "1de819a739569559932da2c6c7e30be0008b8dca88414b168a7858a2e151a987"
+      },
+      "E1401": {
+        "page": 192,
+        "crop": [
+          34,
+          7713,
+          456,
+          8363
+        ],
+        "rgb_sha256": "7605911145ee165a361773307043b959dbc0a711ec6b1b9901383458f4218b90"
+      },
+      "E-distance-example": {
+        "page": 192,
+        "crop": [
+          0,
+          3400,
+          560,
+          3940
+        ],
+        "rgb_sha256": "dd56805db594db18594b38e6c4f4dbf816eb16bb37f347c15ba2adb87714f9a0"
+      }
+    },
+    "packet_hash_mismatches": {
+      "AB-west-b": {
+        "path": "seam-readings/west-b.json",
+        "recorded": "8b987404932eadd436e4184d15f5eebf5d2653c21e96aa79e65e9f31d516f3e",
+        "actual": "8b987404932eadd436e4184cd15f5eebf5d2653c21e96aa79e65e9f31d516f3e"
+      }
+    },
+    "side_counts": {
+      "partial": 24,
+      "visible": 146,
+      "unreadable": 1,
+      "disputed": 11
+    },
+    "pair_counts": {
+      "neither_complete": 16,
+      "both_complete": 71,
+      "one_complete": 4
+    },
+    "pairs": [
+      {
+        "join": "AB",
+        "ordinal": 1,
+        "support": "neither_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A5534",
+          "center": [
+            6425,
+            1418
+          ],
+          "crop": [
+            6279,
+            1280,
+            6571,
+            1556
+          ],
+          "rgb_sha256": "51cc8394804057de802ca8d2d2f305c078e7902cb1ed97bb22769785cc362bbc",
+          "readings": {
+            "a": "??34",
+            "b": "??34",
+            "c": "??34"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "??34",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B5501",
+          "center": [
+            148,
+            1417
+          ],
+          "crop": [
+            2,
+            1279,
+            294,
+            1555
+          ],
+          "rgb_sha256": "1a16c01132dcd37f029bece169e74d816ff50cc4528dea602883916df637c94a",
+          "readings": {
+            "a": "??01",
+            "b": "??01"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "??01",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 2,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A5334",
+          "center": [
+            6424,
+            1744
+          ],
+          "crop": [
+            6278,
+            1606,
+            6570,
+            1882
+          ],
+          "rgb_sha256": "3ce21f33e4acbddbba5641aa33af1c3471035d2dbc41e8489c3c329dd257727f",
+          "readings": {
+            "a": "5334",
+            "b": "5334",
+            "c": "5334"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "5334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B5301",
+          "center": [
+            146,
+            1742
+          ],
+          "crop": [
+            0,
+            1604,
+            292,
+            1880
+          ],
+          "rgb_sha256": "93c9ad34212bd2960f5e640d13471c64dfc165c26282a2e6cbe546b9ae4cf77d",
+          "readings": {
+            "a": "5301",
+            "b": "5301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "5301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 3,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A5134",
+          "center": [
+            6425,
+            2068
+          ],
+          "crop": [
+            6279,
+            1930,
+            6571,
+            2206
+          ],
+          "rgb_sha256": "c6e40848e9e1ceec63b5c3d27d383454b1e34456ada30dc8e5500f67e75484e8",
+          "readings": {
+            "a": "5134",
+            "b": "5134",
+            "c": "5134"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "5134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B5101",
+          "center": [
+            146,
+            2066
+          ],
+          "crop": [
+            0,
+            1928,
+            292,
+            2204
+          ],
+          "rgb_sha256": "e6cdab57f931549f8664d25401e95c8177b9b185e75dce2779fcb966d5602dd1",
+          "readings": {
+            "a": "5101",
+            "b": "5101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "5101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 4,
+        "support": "neither_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A4934",
+          "center": [
+            6427,
+            2393
+          ],
+          "crop": [
+            6281,
+            2255,
+            6573,
+            2531
+          ],
+          "rgb_sha256": "4abb1ae80389f5dece2b6ef601aff69da15547afa01d80b8ab7f83a545bd5dd7",
+          "readings": {
+            "a": null,
+            "b": null,
+            "c": null
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "unreadable",
+          "atlas_conflicts": {},
+          "literal": null,
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B4901",
+          "center": [
+            147,
+            2389
+          ],
+          "crop": [
+            1,
+            2251,
+            293,
+            2527
+          ],
+          "rgb_sha256": "8e7b3c87eef9b61512923ef16c6de7c15a49b78f5d9b18dd0458a970649a462b",
+          "readings": {
+            "a": null,
+            "b": "4???"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": null,
+          "disputed_positions": [
+            1
+          ]
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 5,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A4734",
+          "center": [
+            6427,
+            2716
+          ],
+          "crop": [
+            6281,
+            2578,
+            6573,
+            2854
+          ],
+          "rgb_sha256": "27e2bfaea2317250db0b83754daf24437747ba3499ab40fa8ef6c128c7155ad5",
+          "readings": {
+            "a": "4734",
+            "b": "4734",
+            "c": "4734"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B4701",
+          "center": [
+            148,
+            2713
+          ],
+          "crop": [
+            2,
+            2575,
+            294,
+            2851
+          ],
+          "rgb_sha256": "683b80d134af8573fe0d01658d93e2a660e2a080a4cedfc6e24021bb173f9083",
+          "readings": {
+            "a": "4701",
+            "b": "4701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 6,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A4534",
+          "center": [
+            6425,
+            3038
+          ],
+          "crop": [
+            6279,
+            2900,
+            6571,
+            3176
+          ],
+          "rgb_sha256": "f9c5aadb850b8afb53100e8aea12f530eec305cf5b0faf262b80bf3edd9aeb1f",
+          "readings": {
+            "a": "4534",
+            "b": "4534",
+            "c": "4534"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B4501",
+          "center": [
+            150,
+            3037
+          ],
+          "crop": [
+            4,
+            2899,
+            296,
+            3175
+          ],
+          "rgb_sha256": "1e228a48b76a06e33424d019ae63e83e58d4e8e7a2491314f993ad1762aef9eb",
+          "readings": {
+            "a": "4501",
+            "b": "4501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 7,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A4334",
+          "center": [
+            6424,
+            3362
+          ],
+          "crop": [
+            6278,
+            3224,
+            6570,
+            3500
+          ],
+          "rgb_sha256": "c49728814e0b89d03c822c9c7306a41557c2d7c18cd6643ab1dc9da17becd2ed",
+          "readings": {
+            "a": "4334",
+            "b": "4334",
+            "c": "4334"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B4301",
+          "center": [
+            148,
+            3360
+          ],
+          "crop": [
+            2,
+            3222,
+            294,
+            3498
+          ],
+          "rgb_sha256": "9103f3ac7d7fdbb7fabc797528c00c94ca069efc1a28dd42bb685bdcf71f5ee7",
+          "readings": {
+            "a": "4301",
+            "b": "4301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 8,
+        "support": "neither_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A4134",
+          "center": [
+            6424,
+            3688
+          ],
+          "crop": [
+            6278,
+            3550,
+            6570,
+            3826
+          ],
+          "rgb_sha256": "04f53d72dbae88915d143f28993e5e8f159a68089e1534594d68ab2cc5a28e33",
+          "readings": {
+            "a": "413?",
+            "b": "413?",
+            "c": "413?"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "413?",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B4101",
+          "center": [
+            148,
+            3683
+          ],
+          "crop": [
+            2,
+            3545,
+            294,
+            3821
+          ],
+          "rgb_sha256": "c7adebc51e3418b6acb3b6d7cbb7b275fcc27792d2cdf465db1b04097489d955",
+          "readings": {
+            "a": "410?",
+            "b": "410?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "410?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 9,
+        "support": "neither_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A3934",
+          "center": [
+            6424,
+            4012
+          ],
+          "crop": [
+            6278,
+            3874,
+            6570,
+            4150
+          ],
+          "rgb_sha256": "31d34b621d61f33ca92c562bc0c2cf0bb380e95e495b9b98777eb5395a78c9b9",
+          "readings": {
+            "a": "3??4",
+            "b": "3??4",
+            "c": "3?34"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "3??4",
+          "disputed_positions": [
+            3
+          ]
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B3901",
+          "center": [
+            147,
+            4006
+          ],
+          "crop": [
+            1,
+            3868,
+            293,
+            4144
+          ],
+          "rgb_sha256": "a4d2f82f4fa8264e86b1c98335342e52857f0cf7b501826c150b41a52ac5fc28",
+          "readings": {
+            "a": "390?",
+            "b": "390?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "390?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 10,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A3734",
+          "center": [
+            6424,
+            4334
+          ],
+          "crop": [
+            6278,
+            4196,
+            6570,
+            4472
+          ],
+          "rgb_sha256": "399f10e30b2393df97e8beeac450d14e5e3a05f408bfcd465232bb298f2b4dce",
+          "readings": {
+            "a": "3734",
+            "b": "3734",
+            "c": "3734"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B3701",
+          "center": [
+            146,
+            4330
+          ],
+          "crop": [
+            0,
+            4192,
+            292,
+            4468
+          ],
+          "rgb_sha256": "e5ee1defd5a88f8ba509079e1cbe545d290f83dc19816979793ea1deeeb4b241",
+          "readings": {
+            "a": "3701",
+            "b": "3701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 11,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A3534",
+          "center": [
+            6424,
+            4657
+          ],
+          "crop": [
+            6278,
+            4519,
+            6570,
+            4795
+          ],
+          "rgb_sha256": "1c382db8d7e6a40df2c913f35c3aa19fbe80932536eef8e305d8389ca2988f92",
+          "readings": {
+            "a": "3534",
+            "b": "3534",
+            "c": "3534"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B3501",
+          "center": [
+            146,
+            4654
+          ],
+          "crop": [
+            0,
+            4516,
+            292,
+            4792
+          ],
+          "rgb_sha256": "3eb4f69d61ca47c6c496e1ddec96b3c3a4e642c3605e82534de0e998183ff1c8",
+          "readings": {
+            "a": "3501",
+            "b": "3501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 12,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A3334",
+          "center": [
+            6427,
+            4981
+          ],
+          "crop": [
+            6281,
+            4843,
+            6573,
+            5119
+          ],
+          "rgb_sha256": "8c553029395b09e57932d7e26bda97e8172b9ee6e49cc6eadf84448cd2d93ff0",
+          "readings": {
+            "a": "3334",
+            "b": "3334",
+            "c": "3334"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B3301",
+          "center": [
+            148,
+            4978
+          ],
+          "crop": [
+            2,
+            4840,
+            294,
+            5116
+          ],
+          "rgb_sha256": "007db5da41e91a27328b8b65a0003defb46c62fd523168d5d426f5bc4c290dab",
+          "readings": {
+            "a": "3301",
+            "b": "3301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 13,
+        "support": "one_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A3134",
+          "center": [
+            6427,
+            5305
+          ],
+          "crop": [
+            6281,
+            5167,
+            6573,
+            5443
+          ],
+          "rgb_sha256": "d4bd059e8d90c3c373fdb59300a7b8da344685221fb2e837697cdbdf10fff77e",
+          "readings": {
+            "a": "3134",
+            "b": "3134",
+            "c": "3134"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B3101",
+          "center": [
+            148,
+            5299
+          ],
+          "crop": [
+            2,
+            5161,
+            294,
+            5437
+          ],
+          "rgb_sha256": "8aecb0e6474e4901e241fde3d2548eb8bb9485d84dc4178f61f0864cca33f50c",
+          "readings": {
+            "a": "31??",
+            "b": "31??"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "31??",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 14,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A2934",
+          "center": [
+            6427,
+            5626
+          ],
+          "crop": [
+            6281,
+            5488,
+            6573,
+            5764
+          ],
+          "rgb_sha256": "b106bae96ead41a7e4279b6abceef0a7f2dfe418c27ef1a49098a955433b93fc",
+          "readings": {
+            "a": "2934",
+            "b": "2934",
+            "c": "2934"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B2901",
+          "center": [
+            148,
+            5623
+          ],
+          "crop": [
+            2,
+            5485,
+            294,
+            5761
+          ],
+          "rgb_sha256": "4e84bcf3eaa066f67074299cdbc40175b54e62d9868a44665da3a36a55a0270f",
+          "readings": {
+            "a": "2901",
+            "b": "2901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 15,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A2734",
+          "center": [
+            6427,
+            5950
+          ],
+          "crop": [
+            6281,
+            5812,
+            6573,
+            6088
+          ],
+          "rgb_sha256": "89de4740b0af79181cb8e8ce1e1f0a1c62cfebbdff9cded51e31ff5ea790713f",
+          "readings": {
+            "a": "2734",
+            "b": "2734",
+            "c": "2734"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B2701",
+          "center": [
+            148,
+            5947
+          ],
+          "crop": [
+            2,
+            5809,
+            294,
+            6085
+          ],
+          "rgb_sha256": "f26954658fc7d5adabad4af18c144164c1dd948ffda9b19d2222f7b18afc6e07",
+          "readings": {
+            "a": "2701",
+            "b": "2701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 16,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A2534",
+          "center": [
+            6424,
+            6276
+          ],
+          "crop": [
+            6278,
+            6138,
+            6570,
+            6414
+          ],
+          "rgb_sha256": "78169c639c88714979c7401ea8bb2ac5694931599d55016af6a0d07ad17ba610",
+          "readings": {
+            "a": "2534",
+            "b": "2534",
+            "c": "2534"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B2501",
+          "center": [
+            148,
+            6271
+          ],
+          "crop": [
+            2,
+            6133,
+            294,
+            6409
+          ],
+          "rgb_sha256": "854fce84d5d2a41c65e046478ff0b6cc02fe94cf9bd776ef21c6a3d7b665e62c",
+          "readings": {
+            "a": "2501",
+            "b": "2501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 17,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A2334",
+          "center": [
+            6424,
+            6601
+          ],
+          "crop": [
+            6278,
+            6463,
+            6570,
+            6739
+          ],
+          "rgb_sha256": "ac756d0ca15668d4aa97589c80bdcdcfd55088925eb69df85c1be0a9642e3f55",
+          "readings": {
+            "a": "2334",
+            "b": "2334",
+            "c": "2334"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B2301",
+          "center": [
+            148,
+            6595
+          ],
+          "crop": [
+            2,
+            6457,
+            294,
+            6733
+          ],
+          "rgb_sha256": "0faf1e6466cc6fba8b65ebe1af3256e73feeb509623f926535bed1a8b14d9770",
+          "readings": {
+            "a": "2301",
+            "b": "2301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 18,
+        "support": "neither_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A2134",
+          "center": [
+            6426,
+            6925
+          ],
+          "crop": [
+            6280,
+            6787,
+            6572,
+            7063
+          ],
+          "rgb_sha256": "f3e9e51880cb24685c545c673de27716bd669f85154c56c779038fe102bf05ce",
+          "readings": {
+            "a": "21??",
+            "b": "2???",
+            "c": "2???"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "2???",
+          "disputed_positions": [
+            2
+          ]
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B2101",
+          "center": [
+            150,
+            6919
+          ],
+          "crop": [
+            4,
+            6781,
+            296,
+            7057
+          ],
+          "rgb_sha256": "8dbcdb88ecb074a5f497ed88748974de746119b035ed466934af66c0653c1b14",
+          "readings": {
+            "a": "21??",
+            "b": "21??"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "21??",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 19,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A1934",
+          "center": [
+            6424,
+            7249
+          ],
+          "crop": [
+            6278,
+            7111,
+            6570,
+            7387
+          ],
+          "rgb_sha256": "cf55763c08d4fcd678542275ef07face175d2b997c1c24af895d8d03bd1141b5",
+          "readings": {
+            "a": "1934",
+            "b": "1934",
+            "c": "1934"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B1901",
+          "center": [
+            148,
+            7243
+          ],
+          "crop": [
+            2,
+            7105,
+            294,
+            7381
+          ],
+          "rgb_sha256": "5e8a000b98b4ca23d2eefb61d4ade74f31a5dcdda41a81d6a533aa8cb47c8c56",
+          "readings": {
+            "a": "1901",
+            "b": "1901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 20,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A1734",
+          "center": [
+            6424,
+            7573
+          ],
+          "crop": [
+            6278,
+            7435,
+            6570,
+            7711
+          ],
+          "rgb_sha256": "0e3da4e49a92aaea59d639da22e31be14f1d0af63423d8328e8912ea48c584e1",
+          "readings": {
+            "a": "1734",
+            "b": "1734",
+            "c": "1734"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B1701",
+          "center": [
+            148,
+            7567
+          ],
+          "crop": [
+            2,
+            7429,
+            294,
+            7705
+          ],
+          "rgb_sha256": "9d71669a538b0368c7b80c3592e957d6f06b7dcc596452e20c9b8b0fe0a2fc38",
+          "readings": {
+            "a": "1701",
+            "b": "1701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 21,
+        "support": "neither_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A1534",
+          "center": [
+            6424,
+            7897
+          ],
+          "crop": [
+            6278,
+            7759,
+            6570,
+            8035
+          ],
+          "rgb_sha256": "a7a7beb87e521eb89fb4da29ff531a48a8a82cd4f815464e38c7a69e6f83f28c",
+          "readings": {
+            "a": "1?34",
+            "b": "15?4",
+            "c": "1534"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "1?34",
+          "disputed_positions": [
+            2
+          ]
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B1501",
+          "center": [
+            150,
+            7888
+          ],
+          "crop": [
+            4,
+            7750,
+            296,
+            8026
+          ],
+          "rgb_sha256": "c1a9164719e700ab3b425a8b86c6b3c635cbebf6d6358aae020c7b07e854a423",
+          "readings": {
+            "a": "15??",
+            "b": "?5?1"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "?5??",
+          "disputed_positions": [
+            1,
+            4
+          ]
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 22,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A1334",
+          "center": [
+            6424,
+            8220
+          ],
+          "crop": [
+            6278,
+            8082,
+            6570,
+            8358
+          ],
+          "rgb_sha256": "bd4e7e5c698dc1527c808e3f6085aff3b2aeccca32a7d7b524b4368d56253dd9",
+          "readings": {
+            "a": "1334",
+            "b": "1334",
+            "c": "1334"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B1301",
+          "center": [
+            150,
+            8209
+          ],
+          "crop": [
+            4,
+            8071,
+            296,
+            8347
+          ],
+          "rgb_sha256": "6c76609d11e97c6783937cddd3e313333b610803b60ef5a17b840c70306125b7",
+          "readings": {
+            "a": "1301",
+            "b": "1301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 23,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A1134",
+          "center": [
+            6424,
+            8542
+          ],
+          "crop": [
+            6278,
+            8404,
+            6570,
+            8680
+          ],
+          "rgb_sha256": "b04b1151e03bc153e1ef81fb58f61e5f88f31894ec7bd2ade2c253ce36662d0e",
+          "readings": {
+            "a": "1134",
+            "b": "1134",
+            "c": "1134"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B1101",
+          "center": [
+            150,
+            8533
+          ],
+          "crop": [
+            4,
+            8395,
+            296,
+            8671
+          ],
+          "rgb_sha256": "f2b5ed932e82dadb040ea2adffacdb10a89bbe2951b30a73718e828560cf82e2",
+          "readings": {
+            "a": "1101",
+            "b": "1101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 24,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A0934",
+          "center": [
+            6424,
+            8866
+          ],
+          "crop": [
+            6278,
+            8728,
+            6570,
+            9004
+          ],
+          "rgb_sha256": "fd9ca146f1ad5837fef0d0b958b195282eea52750a9a4fe2fc3c97d10481b1a3",
+          "readings": {
+            "a": "0934",
+            "b": "0934",
+            "c": "0934"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B0901",
+          "center": [
+            150,
+            8857
+          ],
+          "crop": [
+            4,
+            8719,
+            296,
+            8995
+          ],
+          "rgb_sha256": "2a5b7094f6cc6cce59fd8d6f9c3094c24639f93531e146a56a3177c0f087e145",
+          "readings": {
+            "a": "0901",
+            "b": "0901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 25,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A0734",
+          "center": [
+            6424,
+            9190
+          ],
+          "crop": [
+            6278,
+            9052,
+            6570,
+            9328
+          ],
+          "rgb_sha256": "ec8d37b77cca5c1221a42e66e8deb1a56dda420ec7b168326e3fd9a7c18c5cc8",
+          "readings": {
+            "a": "0734",
+            "b": "0734",
+            "c": "0734"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B0701",
+          "center": [
+            150,
+            9181
+          ],
+          "crop": [
+            4,
+            9043,
+            296,
+            9319
+          ],
+          "rgb_sha256": "72980e70ae6802091e00f64797edda217ba1f921a99677108a92886d955078c9",
+          "readings": {
+            "a": "0701",
+            "b": "0701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 26,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A0534",
+          "center": [
+            6424,
+            9514
+          ],
+          "crop": [
+            6278,
+            9376,
+            6570,
+            9652
+          ],
+          "rgb_sha256": "11012edaef9481ac971a437ef0873737607996fb01f7c94591798e5c950f5bdb",
+          "readings": {
+            "a": "0534",
+            "b": "0534",
+            "c": "0534"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B0501",
+          "center": [
+            150,
+            9505
+          ],
+          "crop": [
+            4,
+            9367,
+            296,
+            9643
+          ],
+          "rgb_sha256": "47272b993e4832848236f5e0d732756486386dd77bf7109ae0a35487dd4594d8",
+          "readings": {
+            "a": "0501",
+            "b": "0501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 27,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A0334",
+          "center": [
+            6424,
+            9838
+          ],
+          "crop": [
+            6278,
+            9700,
+            6570,
+            9976
+          ],
+          "rgb_sha256": "7f40fe6ae43558b60cf4701bad83d920a161ffa0ec50619e742774a71d743305",
+          "readings": {
+            "a": "0334",
+            "b": "0334",
+            "c": "0334"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B0301",
+          "center": [
+            150,
+            9829
+          ],
+          "crop": [
+            4,
+            9691,
+            296,
+            9967
+          ],
+          "rgb_sha256": "c063b5eac2d66f2a42f029009bb0bfd0328c06e5d96e348fe126fe17e91c9669",
+          "readings": {
+            "a": "0301",
+            "b": "0301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "AB",
+        "ordinal": 28,
+        "support": "both_complete",
+        "west": {
+          "page": 188,
+          "sheet": "AB-west.png",
+          "atlas_id": "A0134",
+          "center": [
+            6424,
+            10162
+          ],
+          "crop": [
+            6278,
+            10024,
+            6570,
+            10300
+          ],
+          "rgb_sha256": "434ff5ff5611575d3f6f2cfd4dab951c043616251343c11fc70bbab3a2cbff69",
+          "readings": {
+            "a": "0134",
+            "b": "0134",
+            "c": "0134"
+          },
+          "primary": [
+            "a",
+            "c"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 189,
+          "sheet": "AB-east.png",
+          "atlas_id": "B0101",
+          "center": [
+            150,
+            10153
+          ],
+          "crop": [
+            4,
+            10015,
+            296,
+            10291
+          ],
+          "rgb_sha256": "6e598d09125abc6509e556c9f9f3c219f34e921706106d85e314cbdf021d482d",
+          "readings": {
+            "a": "0101",
+            "b": "0101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 1,
+        "support": "neither_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B4934",
+          "center": [
+            6376,
+            2389
+          ],
+          "crop": [
+            6230,
+            2251,
+            6522,
+            2527
+          ],
+          "rgb_sha256": "4e9e5c6d3d6d2ef907c2c38e6d29c586108bfba5d7fb77cfc946517829bc493a",
+          "readings": {
+            "a": "?934",
+            "b": "?934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "?934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C4901",
+          "center": [
+            119,
+            2371
+          ],
+          "crop": [
+            0,
+            2233,
+            265,
+            2509
+          ],
+          "rgb_sha256": "22edb34cdcf20e8ae388338dac0958e88936b1f993effeb5176030413782e914",
+          "readings": {
+            "a": "49?1",
+            "b": "4??1"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "4??1",
+          "disputed_positions": [
+            2
+          ]
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 2,
+        "support": "one_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B4734",
+          "center": [
+            6379,
+            2713
+          ],
+          "crop": [
+            6233,
+            2575,
+            6525,
+            2851
+          ],
+          "rgb_sha256": "e768ceb2645edcde8ce43c5a9af8580cc1aac3a74e13800647f3b847cf2ff3a9",
+          "readings": {
+            "a": "4734",
+            "b": "4734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C4701",
+          "center": [
+            114,
+            2696
+          ],
+          "crop": [
+            0,
+            2558,
+            260,
+            2834
+          ],
+          "rgb_sha256": "e5c4ca3953fd21a5b83610d18d0b05a6850a37b9d409cbc219403f7fc250605e",
+          "readings": {
+            "a": "47?1",
+            "b": "4701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "47?1",
+          "disputed_positions": [
+            3
+          ]
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 3,
+        "support": "neither_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B4534",
+          "center": [
+            6379,
+            3035
+          ],
+          "crop": [
+            6233,
+            2897,
+            6525,
+            3173
+          ],
+          "rgb_sha256": "cef94c0ec2c3409407fe90588cbb44a2f328ce8b04d278f171bf798a2091a15a",
+          "readings": {
+            "a": "4?34",
+            "b": "45?4"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "4??4",
+          "disputed_positions": [
+            2,
+            3
+          ]
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C4501",
+          "center": [
+            112,
+            3019
+          ],
+          "crop": [
+            0,
+            2881,
+            258,
+            3157
+          ],
+          "rgb_sha256": "f143ea07af22aebddd53ada1672b55e6dad9c1e981366c62f379d0f8bca6041f",
+          "readings": {
+            "a": "45?1",
+            "b": "45?1"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "45?1",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 4,
+        "support": "neither_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B4334",
+          "center": [
+            6379,
+            3361
+          ],
+          "crop": [
+            6233,
+            3223,
+            6525,
+            3499
+          ],
+          "rgb_sha256": "4fda8f72ce0bb817b7e1f8febbcc2850923e0cdba50e63c8dc3db6472bb16c78",
+          "readings": {
+            "a": "4?34",
+            "b": "4?34"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "4?34",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C4301",
+          "center": [
+            112,
+            3343
+          ],
+          "crop": [
+            0,
+            3205,
+            258,
+            3481
+          ],
+          "rgb_sha256": "1dbc494e6b12108327657187afbe16b2614ed1b4c770caa59d00408ecb439113",
+          "readings": {
+            "a": "430?",
+            "b": "430?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "430?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 5,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B4134",
+          "center": [
+            6379,
+            3685
+          ],
+          "crop": [
+            6233,
+            3547,
+            6525,
+            3823
+          ],
+          "rgb_sha256": "3747d0fb15c0aa15c92fef49194a3954a24463682d89cd74e80d00f2e47d8126",
+          "readings": {
+            "a": "4134",
+            "b": "4134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C4101",
+          "center": [
+            111,
+            3667
+          ],
+          "crop": [
+            0,
+            3529,
+            257,
+            3805
+          ],
+          "rgb_sha256": "cc92cd2be530e14ff250aa72a1237893bb38dcf7ef571004f69eb7b9b5cb6d08",
+          "readings": {
+            "a": "4101",
+            "b": "4101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 6,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B3934",
+          "center": [
+            6379,
+            4009
+          ],
+          "crop": [
+            6233,
+            3871,
+            6525,
+            4147
+          ],
+          "rgb_sha256": "1dc23ea097eb9b186c2927f99f84cf148b17a40d5e47d741b3e590cae948ffbd",
+          "readings": {
+            "a": "3934",
+            "b": "3934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C3901",
+          "center": [
+            110,
+            3990
+          ],
+          "crop": [
+            0,
+            3852,
+            256,
+            4128
+          ],
+          "rgb_sha256": "1a59b3d0e744e515dbbeb2f135b7665b4c7190682442ea0db85b44e2f70846de",
+          "readings": {
+            "a": "3901",
+            "b": "3901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 7,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B3734",
+          "center": [
+            6379,
+            4330
+          ],
+          "crop": [
+            6233,
+            4192,
+            6525,
+            4468
+          ],
+          "rgb_sha256": "14efa899045eb56bb9b8e5e5426ae040c085ece2bf46cce7a8c0978add462c4d",
+          "readings": {
+            "a": "3734",
+            "b": "3734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C3701",
+          "center": [
+            109,
+            4313
+          ],
+          "crop": [
+            0,
+            4175,
+            255,
+            4451
+          ],
+          "rgb_sha256": "ec770904bc03185f2d11de3b92947e542e64e6134f5148d88eac839621c8492a",
+          "readings": {
+            "a": "3701",
+            "b": "3701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 8,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B3534",
+          "center": [
+            6379,
+            4654
+          ],
+          "crop": [
+            6233,
+            4516,
+            6525,
+            4792
+          ],
+          "rgb_sha256": "8979feb5ec135fc0c97e04ba3e6027e340aae9769cbcec0c10eb7f66902a28a3",
+          "readings": {
+            "a": "3534",
+            "b": "3534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C3501",
+          "center": [
+            109,
+            4636
+          ],
+          "crop": [
+            0,
+            4498,
+            255,
+            4774
+          ],
+          "rgb_sha256": "404f89221aa56cd9d59644d56e5c93f129701e2c3a83296a08c08bfa3b848009",
+          "readings": {
+            "a": "3501",
+            "b": "3501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 9,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B3334",
+          "center": [
+            6379,
+            4978
+          ],
+          "crop": [
+            6233,
+            4840,
+            6525,
+            5116
+          ],
+          "rgb_sha256": "187b8c8d0d84ff0481be2ab4cb7612f5d1f0b093504ae5e803f25720ef1218f3",
+          "readings": {
+            "a": "3334",
+            "b": "3334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C3301",
+          "center": [
+            108,
+            4959
+          ],
+          "crop": [
+            0,
+            4821,
+            254,
+            5097
+          ],
+          "rgb_sha256": "cdba2b45709d2b288012ec655b4a1ff396da5e960792ee4ee4979ff7df14ebc0",
+          "readings": {
+            "a": "3301",
+            "b": "3301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 10,
+        "support": "neither_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B3134",
+          "center": [
+            6379,
+            5302
+          ],
+          "crop": [
+            6233,
+            5164,
+            6525,
+            5440
+          ],
+          "rgb_sha256": "63e19e51008d94a92c65f67112b3639237fe10143cf246c810b7e722c3aec640",
+          "readings": {
+            "a": "313?",
+            "b": "313?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "313?",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C3101",
+          "center": [
+            107,
+            5282
+          ],
+          "crop": [
+            0,
+            5144,
+            253,
+            5420
+          ],
+          "rgb_sha256": "158078492ac33b593b3e484c3419e98bedd34eff76e5ebb21c15ef6fdf6d68ba",
+          "readings": {
+            "a": "31??",
+            "b": "31??"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "31??",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 11,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B2934",
+          "center": [
+            6378,
+            5626
+          ],
+          "crop": [
+            6232,
+            5488,
+            6524,
+            5764
+          ],
+          "rgb_sha256": "dfdd61d49c8c467f6b71745fc67117a229f320656001d0246e24fba5beb5334e",
+          "readings": {
+            "a": "2934",
+            "b": "2934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C2901",
+          "center": [
+            107,
+            5604
+          ],
+          "crop": [
+            0,
+            5466,
+            253,
+            5742
+          ],
+          "rgb_sha256": "7bc6acebcefdfc90897c77c97ded08fca6292286239c17995c7f9590fece1557",
+          "readings": {
+            "a": "2901",
+            "b": "2901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 12,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B2734",
+          "center": [
+            6376,
+            5947
+          ],
+          "crop": [
+            6230,
+            5809,
+            6522,
+            6085
+          ],
+          "rgb_sha256": "d7db2a42b687259c33c43c29d215497ee9fa6966d4519776128e5cfbf1093fea",
+          "readings": {
+            "a": "2734",
+            "b": "2734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C2701",
+          "center": [
+            107,
+            5928
+          ],
+          "crop": [
+            0,
+            5790,
+            253,
+            6066
+          ],
+          "rgb_sha256": "176df770a2ac4cc2ea6bcb68bd59d2812e5a4576cb4f348f4549dd9063a9e4bf",
+          "readings": {
+            "a": "2701",
+            "b": "2701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 13,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B2534",
+          "center": [
+            6376,
+            6274
+          ],
+          "crop": [
+            6230,
+            6136,
+            6522,
+            6412
+          ],
+          "rgb_sha256": "1f677dc146efd178eb7a13f7b761005610ccd5a234b75b1b6f55126a4b869140",
+          "readings": {
+            "a": "2534",
+            "b": "2534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C2501",
+          "center": [
+            107,
+            6251
+          ],
+          "crop": [
+            0,
+            6113,
+            253,
+            6389
+          ],
+          "rgb_sha256": "7a4e4b3ec4f7651ac8b4e46f61245c7be2c4837c554d201d9fc265583743650c",
+          "readings": {
+            "a": "2501",
+            "b": "2501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 14,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B2334",
+          "center": [
+            6376,
+            6598
+          ],
+          "crop": [
+            6230,
+            6460,
+            6522,
+            6736
+          ],
+          "rgb_sha256": "8de65f1033034a1e7131a60d63703f53a2f74f8ac4c92fe987842f3754b727ee",
+          "readings": {
+            "a": "2334",
+            "b": "2334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C2301",
+          "center": [
+            107,
+            6576
+          ],
+          "crop": [
+            0,
+            6438,
+            253,
+            6714
+          ],
+          "rgb_sha256": "f0652e56bf6b35da0da3abf1f7e11cf2cf39fb473f6010a659258d7803a28cda",
+          "readings": {
+            "a": "2301",
+            "b": "2301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 15,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B2134",
+          "center": [
+            6375,
+            6922
+          ],
+          "crop": [
+            6229,
+            6784,
+            6521,
+            7060
+          ],
+          "rgb_sha256": "96d6cf140ede9941c4b825f17b8535e1f449f08093e07138b864276ab2fc9fb3",
+          "readings": {
+            "a": "2134",
+            "b": "2134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C2101",
+          "center": [
+            107,
+            6900
+          ],
+          "crop": [
+            0,
+            6762,
+            253,
+            7038
+          ],
+          "rgb_sha256": "a7b9459aa31af5fbe9f313aae48d8242bfa3e0fffd5d270aa85910fbf167d762",
+          "readings": {
+            "a": "2101",
+            "b": "2101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 16,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B1934",
+          "center": [
+            6373,
+            7246
+          ],
+          "crop": [
+            6227,
+            7108,
+            6519,
+            7384
+          ],
+          "rgb_sha256": "53f7ce25f657562b516e06efdf921aab136e834e7081497b1f21883610445970",
+          "readings": {
+            "a": "1934",
+            "b": "1934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C1901",
+          "center": [
+            106,
+            7223
+          ],
+          "crop": [
+            0,
+            7085,
+            252,
+            7361
+          ],
+          "rgb_sha256": "5160defabd3d50c97446add4f2ca54862d2a4ea6c45ca4a52d54f1bd059cc729",
+          "readings": {
+            "a": "1901",
+            "b": "1901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 17,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B1734",
+          "center": [
+            6373,
+            7570
+          ],
+          "crop": [
+            6227,
+            7432,
+            6519,
+            7708
+          ],
+          "rgb_sha256": "22f795c6fe34b6bd411b66055e1730f9235152465a04db2d573ad90c8d35068c",
+          "readings": {
+            "a": "1734",
+            "b": "1734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C1701",
+          "center": [
+            106,
+            7546
+          ],
+          "crop": [
+            0,
+            7408,
+            252,
+            7684
+          ],
+          "rgb_sha256": "eff953fa698d72b69cd5baad210f80e53893d3559e73be0cb635672168d6675b",
+          "readings": {
+            "a": "1701",
+            "b": "1701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 18,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B1534",
+          "center": [
+            6373,
+            7893
+          ],
+          "crop": [
+            6227,
+            7755,
+            6519,
+            8031
+          ],
+          "rgb_sha256": "05daf6de469d2d5f204af3051c2ca8149c41fdedbe5041ad562d28dc2ed6bc09",
+          "readings": {
+            "a": "1534",
+            "b": "1534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C1501",
+          "center": [
+            106,
+            7869
+          ],
+          "crop": [
+            0,
+            7731,
+            252,
+            8007
+          ],
+          "rgb_sha256": "e90cfdc26ab0af144b8bf5fdee56ffb2f119fee2e6e61b76636e4ed6f5ac7b90",
+          "readings": {
+            "a": "1501",
+            "b": "1501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 19,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B1334",
+          "center": [
+            6370,
+            8215
+          ],
+          "crop": [
+            6224,
+            8077,
+            6516,
+            8353
+          ],
+          "rgb_sha256": "219aed2b7b9f7b426a5c91e04a09f2b1775a4e447f591ec63cb68fff52a0462a",
+          "readings": {
+            "a": "1334",
+            "b": "1334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C1301",
+          "center": [
+            107,
+            8191
+          ],
+          "crop": [
+            0,
+            8053,
+            253,
+            8329
+          ],
+          "rgb_sha256": "889e0e16d88702dd1e9da49d2ce1aa47cb2ffc88919f4d62e213b06891e9c0af",
+          "readings": {
+            "a": "1301",
+            "b": "1301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 20,
+        "support": "neither_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B1134",
+          "center": [
+            6370,
+            8539
+          ],
+          "crop": [
+            6224,
+            8401,
+            6516,
+            8677
+          ],
+          "rgb_sha256": "f544419a1392c36e947e1bbb930dd465e91ef28664ef78d0c90d5e76b8eafcf2",
+          "readings": {
+            "a": "11?4",
+            "b": "11?4"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "11?4",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C1101",
+          "center": [
+            108,
+            8515
+          ],
+          "crop": [
+            0,
+            8377,
+            254,
+            8653
+          ],
+          "rgb_sha256": "8874fedb2e57ef0569994f78fdc791af0ffe79ac211cfa2b93024e2f54f3c8f5",
+          "readings": {
+            "a": "110?",
+            "b": "110?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "110?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 21,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B0934",
+          "center": [
+            6370,
+            8860
+          ],
+          "crop": [
+            6224,
+            8722,
+            6516,
+            8998
+          ],
+          "rgb_sha256": "4fd3d5fdc3063ae8bc04636e1fda6e09f1c207604aba17d0841e49fa35a31024",
+          "readings": {
+            "a": "0934",
+            "b": "0934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C0901",
+          "center": [
+            108,
+            8839
+          ],
+          "crop": [
+            0,
+            8701,
+            254,
+            8977
+          ],
+          "rgb_sha256": "b6296506514abfa72e5cbe8ee074ade86d370cbc23d654330ecb760c7a30ff17",
+          "readings": {
+            "a": "0901",
+            "b": "0901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 22,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B0734",
+          "center": [
+            6370,
+            9184
+          ],
+          "crop": [
+            6224,
+            9046,
+            6516,
+            9322
+          ],
+          "rgb_sha256": "1fd1398b5dfe03aeda9b7d302633b69d139175ae7233340db4be9df2dcc19b06",
+          "readings": {
+            "a": "0734",
+            "b": "0734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C0701",
+          "center": [
+            108,
+            9163
+          ],
+          "crop": [
+            0,
+            9025,
+            254,
+            9301
+          ],
+          "rgb_sha256": "b40d4e80eac76ddeb62775122f996cf81b619be5c55a7679388d79bbbbcb4abe",
+          "readings": {
+            "a": "0701",
+            "b": "0701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 23,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B0534",
+          "center": [
+            6367,
+            9511
+          ],
+          "crop": [
+            6221,
+            9373,
+            6513,
+            9649
+          ],
+          "rgb_sha256": "f85f0e384b90fcd6a3b4b968cfbedbf8fe39d57f4af3de9a1f98857c3077c5ad",
+          "readings": {
+            "a": "0534",
+            "b": "0534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C0501",
+          "center": [
+            108,
+            9486
+          ],
+          "crop": [
+            0,
+            9348,
+            254,
+            9624
+          ],
+          "rgb_sha256": "33023fd46a48662dbf8d5ceaa6fc2ed8c328c85d696867525e8510bb2327464a",
+          "readings": {
+            "a": "0501",
+            "b": "0501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 24,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B0334",
+          "center": [
+            6367,
+            9835
+          ],
+          "crop": [
+            6221,
+            9697,
+            6513,
+            9973
+          ],
+          "rgb_sha256": "8aabdd7e63d1182771e3cacdada137b814579a86fcc0795855382439fb0624ea",
+          "readings": {
+            "a": "0334",
+            "b": "0334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C0301",
+          "center": [
+            108,
+            9809
+          ],
+          "crop": [
+            0,
+            9671,
+            254,
+            9947
+          ],
+          "rgb_sha256": "a301e70863b6e568c369cb495907717370598dfd79219cf9154ba3f2b2d5c8b6",
+          "readings": {
+            "a": "0301",
+            "b": "0301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "BC",
+        "ordinal": 25,
+        "support": "both_complete",
+        "west": {
+          "page": 189,
+          "sheet": "BC-west.png",
+          "atlas_id": "B0134",
+          "center": [
+            6365,
+            10159
+          ],
+          "crop": [
+            6219,
+            10021,
+            6511,
+            10297
+          ],
+          "rgb_sha256": "73003b45e9a63bda3252daacf5ab0860fa5b60bc0ec23b41d786c59a7917f0f0",
+          "readings": {
+            "a": "0134",
+            "b": "0134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 190,
+          "sheet": "BC-east.png",
+          "atlas_id": "C0101",
+          "center": [
+            109,
+            10132
+          ],
+          "crop": [
+            0,
+            9994,
+            255,
+            10270
+          ],
+          "rgb_sha256": "fa6a8070aa6d4567df5c082361c7246176fed95a7db59621b84be361b047375f",
+          "readings": {
+            "a": "0101",
+            "b": "0101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 1,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C4134",
+          "center": [
+            6334,
+            3670
+          ],
+          "crop": [
+            6188,
+            3532,
+            6480,
+            3808
+          ],
+          "rgb_sha256": "b6987c714e544b035d6e3cc7111b82574c40b5e3b28bb3b68c3366987c95c5e6",
+          "readings": {
+            "a": "4134",
+            "b": "4134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D4101",
+          "center": [
+            108,
+            3679
+          ],
+          "crop": [
+            0,
+            3541,
+            254,
+            3817
+          ],
+          "rgb_sha256": "68a9916134b3f7f7d9b363404b1d3531f1837a547ca6e49b8a8d8890ff7c07b6",
+          "readings": {
+            "a": "4101",
+            "b": "4101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "4101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 2,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C3934",
+          "center": [
+            6333,
+            3994
+          ],
+          "crop": [
+            6187,
+            3856,
+            6479,
+            4132
+          ],
+          "rgb_sha256": "20e46cfabcd549e0d24146dfbf39c3f194c7cf6578881a88dc297baf93e9885d",
+          "readings": {
+            "a": "3934",
+            "b": "3934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D3901",
+          "center": [
+            108,
+            4002
+          ],
+          "crop": [
+            0,
+            3864,
+            254,
+            4140
+          ],
+          "rgb_sha256": "6d61f498a98c90e13248719002c7baa8c4cbe69f4bdf5f9b60383b203201641a",
+          "readings": {
+            "a": "3901",
+            "b": "3901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 3,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C3734",
+          "center": [
+            6331,
+            4318
+          ],
+          "crop": [
+            6185,
+            4180,
+            6477,
+            4456
+          ],
+          "rgb_sha256": "9cc9122c46979ff90414b0b5796e76f695f74dfbbba3741d30811af89343b4cd",
+          "readings": {
+            "a": "3734",
+            "b": "3734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D3701",
+          "center": [
+            108,
+            4325
+          ],
+          "crop": [
+            0,
+            4187,
+            254,
+            4463
+          ],
+          "rgb_sha256": "313a55fe12a286fb9a746422adbd9116d7dfbf3d406e6e784f13c8e11b99f915",
+          "readings": {
+            "a": "3701",
+            "b": "3701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 4,
+        "support": "neither_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C3534",
+          "center": [
+            6331,
+            4640
+          ],
+          "crop": [
+            6185,
+            4502,
+            6477,
+            4778
+          ],
+          "rgb_sha256": "568fb02da0369edc28cd616965c62b7ee6703f46ceda514627050da3fad96dc2",
+          "readings": {
+            "a": "35?4",
+            "b": "35?4"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "35?4",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D3501",
+          "center": [
+            107,
+            4648
+          ],
+          "crop": [
+            0,
+            4510,
+            253,
+            4786
+          ],
+          "rgb_sha256": "647334995f6a7f64da6dd6d3a19c029d691ca85f0023ed1bc15d7b41d37eecb4",
+          "readings": {
+            "a": "35?1",
+            "b": "35?1"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "35?1",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 5,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C3334",
+          "center": [
+            6331,
+            4966
+          ],
+          "crop": [
+            6185,
+            4828,
+            6477,
+            5104
+          ],
+          "rgb_sha256": "9d34f43a55a0b125e5a88093f55668d7b23dbd30ad19d1e85f76b88059005213",
+          "readings": {
+            "a": "3334",
+            "b": "3334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D3301",
+          "center": [
+            107,
+            4972
+          ],
+          "crop": [
+            0,
+            4834,
+            253,
+            5110
+          ],
+          "rgb_sha256": "7c8afabb4f08d2ae0199f6601265d0252242b2040c73efb9284a9c3e37842a51",
+          "readings": {
+            "a": "3301",
+            "b": "3301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 6,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C3134",
+          "center": [
+            6331,
+            5287
+          ],
+          "crop": [
+            6185,
+            5149,
+            6477,
+            5425
+          ],
+          "rgb_sha256": "aac1d262994bb5df0c6ae908aaffd812e1471fc515994ba8515ac7210a12d5a5",
+          "readings": {
+            "a": "3134",
+            "b": "3134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D3101",
+          "center": [
+            107,
+            5295
+          ],
+          "crop": [
+            0,
+            5157,
+            253,
+            5433
+          ],
+          "rgb_sha256": "e37fbba4ed7c287daad379977a8b9d5b3812ecc7c3edc8c1c013e688707014a0",
+          "readings": {
+            "a": "3101",
+            "b": "3101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 7,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C2934",
+          "center": [
+            6331,
+            5608
+          ],
+          "crop": [
+            6185,
+            5470,
+            6477,
+            5746
+          ],
+          "rgb_sha256": "ebee3803e573ce17632f4562e755f30cb969ff93b67bfd554db6101a97be3398",
+          "readings": {
+            "a": "2934",
+            "b": "2934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D2901",
+          "center": [
+            107,
+            5618
+          ],
+          "crop": [
+            0,
+            5480,
+            253,
+            5756
+          ],
+          "rgb_sha256": "9a19cdd070e4df219117ad3685935d678ca79ed3e8a9431f2b5657e7d0ac722b",
+          "readings": {
+            "a": "2901",
+            "b": "2901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 8,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C2734",
+          "center": [
+            6331,
+            5932
+          ],
+          "crop": [
+            6185,
+            5794,
+            6477,
+            6070
+          ],
+          "rgb_sha256": "bd60377fcf47a7d08be00772a685f866bb19213a7f7c89f78d880ded3ba4ae98",
+          "readings": {
+            "a": "2734",
+            "b": "2734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D2701",
+          "center": [
+            108,
+            5941
+          ],
+          "crop": [
+            0,
+            5803,
+            254,
+            6079
+          ],
+          "rgb_sha256": "3c0018dc7e3f1a237baab28da6268bdd73f8b35726b51e8dd6ca99a5c809c9d8",
+          "readings": {
+            "a": "2701",
+            "b": "2701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 9,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C2534",
+          "center": [
+            6331,
+            6258
+          ],
+          "crop": [
+            6185,
+            6120,
+            6477,
+            6396
+          ],
+          "rgb_sha256": "e424bbe58ed3c40b6aa454c59aa3834c18e3447a001aa44414b5d94d963138cf",
+          "readings": {
+            "a": "2534",
+            "b": "2534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D2501",
+          "center": [
+            108,
+            6266
+          ],
+          "crop": [
+            0,
+            6128,
+            254,
+            6404
+          ],
+          "rgb_sha256": "d0a3f2612a4e41450f189aaa84b713ce9c0aaecf2cb23175448aac08947809c3",
+          "readings": {
+            "a": "2501",
+            "b": "2501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 10,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C2334",
+          "center": [
+            6328,
+            6583
+          ],
+          "crop": [
+            6182,
+            6445,
+            6474,
+            6721
+          ],
+          "rgb_sha256": "a3ae594e5e045a66e0e008dee860c15b7de9c0d531bd447325a16c0502887d2c",
+          "readings": {
+            "a": "2334",
+            "b": "2334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D2301",
+          "center": [
+            108,
+            6590
+          ],
+          "crop": [
+            0,
+            6452,
+            254,
+            6728
+          ],
+          "rgb_sha256": "4faef715c7193cf06545af7af483073b5d3479d1e5c0cd37ae57ad53024382f9",
+          "readings": {
+            "a": "2301",
+            "b": "2301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 11,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C2134",
+          "center": [
+            6328,
+            6907
+          ],
+          "crop": [
+            6182,
+            6769,
+            6474,
+            7045
+          ],
+          "rgb_sha256": "899841441180227484b026a70f468df183677050c1fd33ec375cc323f6945f8e",
+          "readings": {
+            "a": "2134",
+            "b": "2134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D2101",
+          "center": [
+            108,
+            6915
+          ],
+          "crop": [
+            0,
+            6777,
+            254,
+            7053
+          ],
+          "rgb_sha256": "44fe6dc10b1774a92a59a0227d7a0bde0c00e16d884470d005b78fbf89aab17f",
+          "readings": {
+            "a": "2101",
+            "b": "2101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 12,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C1934",
+          "center": [
+            6328,
+            7231
+          ],
+          "crop": [
+            6182,
+            7093,
+            6474,
+            7369
+          ],
+          "rgb_sha256": "5b6e46498be717800a4219fbac568ddb804a3b4d557a8565bd6406afa241465f",
+          "readings": {
+            "a": "1934",
+            "b": "1934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D1901",
+          "center": [
+            108,
+            7239
+          ],
+          "crop": [
+            0,
+            7101,
+            254,
+            7377
+          ],
+          "rgb_sha256": "4f3d1c7a8eda1655ebba75a44877d4f530f62b085e4804c4c7d95e710b2434a7",
+          "readings": {
+            "a": "1901",
+            "b": "1901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 13,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C1734",
+          "center": [
+            6328,
+            7555
+          ],
+          "crop": [
+            6182,
+            7417,
+            6474,
+            7693
+          ],
+          "rgb_sha256": "981493d33283f6b4cde642f826cace01786faadef9a59beb1b5fb94430c97504",
+          "readings": {
+            "a": "1734",
+            "b": "1734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D1701",
+          "center": [
+            108,
+            7562
+          ],
+          "crop": [
+            0,
+            7424,
+            254,
+            7700
+          ],
+          "rgb_sha256": "e914142f877270219e905e28f84ff5bb9c07ffeb6f130a49a1259a606c64c0c9",
+          "readings": {
+            "a": "1701",
+            "b": "1701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 14,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C1534",
+          "center": [
+            6328,
+            7879
+          ],
+          "crop": [
+            6182,
+            7741,
+            6474,
+            8017
+          ],
+          "rgb_sha256": "b79c303030f752edcf3424d6e72b2c59f5c91c811b4277fa06bfeaad1ef869b5",
+          "readings": {
+            "a": "1534",
+            "b": "1534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D1501",
+          "center": [
+            108,
+            7884
+          ],
+          "crop": [
+            0,
+            7746,
+            254,
+            8022
+          ],
+          "rgb_sha256": "fbc150624ec955562f314e699faf53db864c57719aa7924b705d1889e7630dab",
+          "readings": {
+            "a": "1501",
+            "b": "1501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 15,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C1334",
+          "center": [
+            6325,
+            8200
+          ],
+          "crop": [
+            6179,
+            8062,
+            6471,
+            8338
+          ],
+          "rgb_sha256": "eba649c5613b213b7ab83f2da558b16684abf462658911ae0081f7377a6ee7b0",
+          "readings": {
+            "a": "1334",
+            "b": "1334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D1301",
+          "center": [
+            109,
+            8207
+          ],
+          "crop": [
+            0,
+            8069,
+            255,
+            8345
+          ],
+          "rgb_sha256": "22d6cae1ec8af3a17768e5750324534bc596ce26858ad20f62e4619ee1af40d2",
+          "readings": {
+            "a": "1301",
+            "b": "1301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 16,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C1134",
+          "center": [
+            6325,
+            8524
+          ],
+          "crop": [
+            6179,
+            8386,
+            6471,
+            8662
+          ],
+          "rgb_sha256": "64335fd797e39617bfbbd76f3edec804626d8526e04dc38254101a96f43992c7",
+          "readings": {
+            "a": "1134",
+            "b": "1134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D1101",
+          "center": [
+            110,
+            8530
+          ],
+          "crop": [
+            0,
+            8392,
+            256,
+            8668
+          ],
+          "rgb_sha256": "521657200d834739df15692e10b8ed073453ca104e3f90c40d303c8a517d902d",
+          "readings": {
+            "a": "1101",
+            "b": "1101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 17,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C0934",
+          "center": [
+            6325,
+            8848
+          ],
+          "crop": [
+            6179,
+            8710,
+            6471,
+            8986
+          ],
+          "rgb_sha256": "53e843f38e967b69657e5903926021000890f44edf9a7e70e4206b85956a9ee1",
+          "readings": {
+            "a": "0934",
+            "b": "0934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D0901",
+          "center": [
+            111,
+            8854
+          ],
+          "crop": [
+            0,
+            8716,
+            257,
+            8992
+          ],
+          "rgb_sha256": "2b66cda6e47c46f953c28fb46aff6f7930317412754ea5579d3f10a32e527bec",
+          "readings": {
+            "a": "0901",
+            "b": "0901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 18,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C0734",
+          "center": [
+            6325,
+            9172
+          ],
+          "crop": [
+            6179,
+            9034,
+            6471,
+            9310
+          ],
+          "rgb_sha256": "9f1b948a7754caadac4358f2b0c9c6f782166562ef88ff4735c5653694cc8dec",
+          "readings": {
+            "a": "0734",
+            "b": "0734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D0701",
+          "center": [
+            111,
+            9179
+          ],
+          "crop": [
+            0,
+            9041,
+            257,
+            9317
+          ],
+          "rgb_sha256": "72c4db1fd4965306f23a208d7b7c30ef1beefef5abff55881b389812378544ea",
+          "readings": {
+            "a": "0701",
+            "b": "0701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 19,
+        "support": "neither_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C0534",
+          "center": [
+            6325,
+            9498
+          ],
+          "crop": [
+            6179,
+            9360,
+            6471,
+            9636
+          ],
+          "rgb_sha256": "2cff583b878870f61597cee9ae5d2057d5a63516a7a590d55a0f392553466b9d",
+          "readings": {
+            "a": "053?",
+            "b": "053?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "053?",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D0501",
+          "center": [
+            111,
+            9503
+          ],
+          "crop": [
+            0,
+            9365,
+            257,
+            9641
+          ],
+          "rgb_sha256": "1ef95fc319b41215b8d49c96e54b3ab32eec0a275bdd36fcdb8cff6830162012",
+          "readings": {
+            "a": "050?",
+            "b": "050?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "050?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 20,
+        "support": "both_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C0334",
+          "center": [
+            6325,
+            9820
+          ],
+          "crop": [
+            6179,
+            9682,
+            6471,
+            9958
+          ],
+          "rgb_sha256": "fcf7fd592ad00456d2ccce3d274cc6141ec9b300023c98de5edc407948f0462e",
+          "readings": {
+            "a": "0334",
+            "b": "0334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D0301",
+          "center": [
+            111,
+            9826
+          ],
+          "crop": [
+            0,
+            9688,
+            257,
+            9964
+          ],
+          "rgb_sha256": "b22a3121f5111050ee026b7ac9066de747862f65527eb5bbf410f87803bb61c5",
+          "readings": {
+            "a": "0301",
+            "b": "0301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "CD",
+        "ordinal": 21,
+        "support": "neither_complete",
+        "west": {
+          "page": 190,
+          "sheet": "CD-west.png",
+          "atlas_id": "C0134",
+          "center": [
+            6325,
+            10144
+          ],
+          "crop": [
+            6179,
+            10006,
+            6471,
+            10282
+          ],
+          "rgb_sha256": "acca0a2be4c09248d9b6c743f61664f5ca0009e201d4cbc4ba1af5ce570d002c",
+          "readings": {
+            "a": "013?",
+            "b": "013?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "013?",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 191,
+          "sheet": "CD-east.png",
+          "atlas_id": "D0101",
+          "center": [
+            111,
+            10150
+          ],
+          "crop": [
+            0,
+            10012,
+            257,
+            10288
+          ],
+          "rgb_sha256": "47afd79208888eb8bbd4ecb93a25b8bef116b5d62b82b099ff9283544621f275",
+          "readings": {
+            "a": "01?1",
+            "b": "01?1"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "01?1",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 1,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D3334",
+          "center": [
+            6331,
+            4972
+          ],
+          "crop": [
+            6185,
+            4834,
+            6477,
+            5110
+          ],
+          "rgb_sha256": "ed6de0920fcd372058b507d9a0231c60b1d6e9575d8179e47c9a514d454b68b2",
+          "readings": {
+            "a": "3334",
+            "b": "3334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E3301",
+          "center": [
+            151,
+            4963
+          ],
+          "crop": [
+            5,
+            4825,
+            297,
+            5101
+          ],
+          "rgb_sha256": "58d8e34a473ec06e494d5077c20b4f9b0a367a4163adc91b58c22887caaa98a9",
+          "readings": {
+            "a": "3301",
+            "b": "3301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "3301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 2,
+        "support": "neither_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D3134",
+          "center": [
+            6331,
+            5296
+          ],
+          "crop": [
+            6185,
+            5158,
+            6477,
+            5434
+          ],
+          "rgb_sha256": "ba148b8c9a0a95badeaf449cf2a329603cf0ca1817577534d697339232fda3b2",
+          "readings": {
+            "a": "??34",
+            "b": "?134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "??34",
+          "disputed_positions": [
+            2
+          ]
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E3101",
+          "center": [
+            151,
+            5286
+          ],
+          "crop": [
+            5,
+            5148,
+            297,
+            5424
+          ],
+          "rgb_sha256": "fb055f7b02df879589f4fccd66b5f3bd5b9d6976d0b40b98c80af7059c625f5e",
+          "readings": {
+            "a": "3??1",
+            "b": "3?01"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "3??1",
+          "disputed_positions": [
+            3
+          ]
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 3,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D2934",
+          "center": [
+            6331,
+            5620
+          ],
+          "crop": [
+            6185,
+            5482,
+            6477,
+            5758
+          ],
+          "rgb_sha256": "60cebabb8ada2eaf276450f2ca970a6085e1bb30a02ea28b81be4468570c0edf",
+          "readings": {
+            "a": "2934",
+            "b": "2934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E2901",
+          "center": [
+            151,
+            5608
+          ],
+          "crop": [
+            5,
+            5470,
+            297,
+            5746
+          ],
+          "rgb_sha256": "08f396a72a5a4c4322e4c542b54e8af2d6accebc82cf406c8fdf46ae77e75174",
+          "readings": {
+            "a": "2901",
+            "b": "2901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 4,
+        "support": "one_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D2734",
+          "center": [
+            6331,
+            5944
+          ],
+          "crop": [
+            6185,
+            5806,
+            6477,
+            6082
+          ],
+          "rgb_sha256": "8e8c8fdefa6e98fd2494a4208ab01e3c4dc90656a957b62829e0b2e7f1bd3db2",
+          "readings": {
+            "a": "2734",
+            "b": "2734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E2701",
+          "center": [
+            151,
+            5932
+          ],
+          "crop": [
+            5,
+            5794,
+            297,
+            6070
+          ],
+          "rgb_sha256": "c4a8e9328bfc4eb8e852cf01ae20404cf05c8f333d59e04b556e63037a42822a",
+          "readings": {
+            "a": "270?",
+            "b": "270?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "270?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 5,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D2534",
+          "center": [
+            6331,
+            6268
+          ],
+          "crop": [
+            6185,
+            6130,
+            6477,
+            6406
+          ],
+          "rgb_sha256": "b09f46cce7060cd4871f0991baab6f26f0f739338d5d19b40eed4f95992e14cc",
+          "readings": {
+            "a": "2534",
+            "b": "2534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E2501",
+          "center": [
+            151,
+            6258
+          ],
+          "crop": [
+            5,
+            6120,
+            297,
+            6396
+          ],
+          "rgb_sha256": "c63b025caec3d1bfeb1a423afd0b21b1abd824456fdd4d9ec96a721dc018cbe7",
+          "readings": {
+            "a": "2501",
+            "b": "2501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 6,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D2334",
+          "center": [
+            6326,
+            6594
+          ],
+          "crop": [
+            6180,
+            6456,
+            6472,
+            6732
+          ],
+          "rgb_sha256": "7edd5f0f565e0bae1e71bf55f5cb681803f2cae0ec65ffb158415ffcf3c28118",
+          "readings": {
+            "a": "2334",
+            "b": "2334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E2301",
+          "center": [
+            153,
+            6583
+          ],
+          "crop": [
+            7,
+            6445,
+            299,
+            6721
+          ],
+          "rgb_sha256": "c518ae1fc67522e5116a72c350f9c59e5c2ddc82d1baf9bc0d94997da7ac0f93",
+          "readings": {
+            "a": "2301",
+            "b": "2301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 7,
+        "support": "one_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D2134",
+          "center": [
+            6328,
+            6916
+          ],
+          "crop": [
+            6182,
+            6778,
+            6474,
+            7054
+          ],
+          "rgb_sha256": "c3413f95b7b835695af6bba1c8a78330b7d78050450d63a4a2bb33762fdb18af",
+          "readings": {
+            "a": "2134",
+            "b": "2134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "2134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E2101",
+          "center": [
+            151,
+            6904
+          ],
+          "crop": [
+            5,
+            6766,
+            297,
+            7042
+          ],
+          "rgb_sha256": "c85efe338477a22e0d0d9443ee2b38e74ba7d1b57b20c899f7c6fcdb364c923e",
+          "readings": {
+            "a": "?101",
+            "b": "?101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "?101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 8,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D1934",
+          "center": [
+            6328,
+            7240
+          ],
+          "crop": [
+            6182,
+            7102,
+            6474,
+            7378
+          ],
+          "rgb_sha256": "3e0ed631d5e11e01f36c8b35a30cd897cde69e0d07202d91d342e80937a33d11",
+          "readings": {
+            "a": "1934",
+            "b": "1934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E1901",
+          "center": [
+            151,
+            7231
+          ],
+          "crop": [
+            5,
+            7093,
+            297,
+            7369
+          ],
+          "rgb_sha256": "f21a6cf2370116a21491e44df615a6890403ebffa968819fe88c0913cbf97706",
+          "readings": {
+            "a": "1901",
+            "b": "1901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 9,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D1734",
+          "center": [
+            6328,
+            7566
+          ],
+          "crop": [
+            6182,
+            7428,
+            6474,
+            7704
+          ],
+          "rgb_sha256": "bf43f786fe8ff1c5eace7b5ad713d319bdcae36e2f60d7c1a93755244870e6eb",
+          "readings": {
+            "a": "1734",
+            "b": "1734"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1734",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E1701",
+          "center": [
+            153,
+            7555
+          ],
+          "crop": [
+            7,
+            7417,
+            299,
+            7693
+          ],
+          "rgb_sha256": "ee90f81de1d225f6a2c479d2ba5776f36cb5a7d8f726ca00b7c1ed3960d48982",
+          "readings": {
+            "a": "1701",
+            "b": "1701"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1701",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 10,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D1534",
+          "center": [
+            6326,
+            7888
+          ],
+          "crop": [
+            6180,
+            7750,
+            6472,
+            8026
+          ],
+          "rgb_sha256": "49663bd4c5af575dd7822daf6fdb617f08c6cf1fb0e7bcdafa010ecb4700d708",
+          "readings": {
+            "a": "1534",
+            "b": "1534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E1501",
+          "center": [
+            153,
+            7879
+          ],
+          "crop": [
+            7,
+            7741,
+            299,
+            8017
+          ],
+          "rgb_sha256": "3460f38dd3a82a82fc86bfe83a369a20401288b2697204ba7673abbbdcee9956",
+          "readings": {
+            "a": "1501",
+            "b": "1501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 11,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D1334",
+          "center": [
+            6326,
+            8212
+          ],
+          "crop": [
+            6180,
+            8074,
+            6472,
+            8350
+          ],
+          "rgb_sha256": "cb87027d52b3def715d49ce662ca1cf1e1d58ad2d4da069302c06869061ce691",
+          "readings": {
+            "a": "1334",
+            "b": "1334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E1301",
+          "center": [
+            151,
+            8200
+          ],
+          "crop": [
+            5,
+            8062,
+            297,
+            8338
+          ],
+          "rgb_sha256": "8f6e687532bd6ac5db7a0982bbfa6007a18c8b8be6b41ab3c2190bb5bbd13d6c",
+          "readings": {
+            "a": "1301",
+            "b": "1301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 12,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D1134",
+          "center": [
+            6328,
+            8533
+          ],
+          "crop": [
+            6182,
+            8395,
+            6474,
+            8671
+          ],
+          "rgb_sha256": "fcb2d33c0804ffe82c2f512258ce78fdd8b7ad18a8ae5cc12e8874a729957877",
+          "readings": {
+            "a": "1134",
+            "b": "1134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E1101",
+          "center": [
+            154,
+            8524
+          ],
+          "crop": [
+            8,
+            8386,
+            300,
+            8662
+          ],
+          "rgb_sha256": "4005d85329296a097282a973d0916f368654130ba25fcb2c798f7ebd1e95a907",
+          "readings": {
+            "a": "1101",
+            "b": "1101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "1101",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 13,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D0934",
+          "center": [
+            6328,
+            8857
+          ],
+          "crop": [
+            6182,
+            8719,
+            6474,
+            8995
+          ],
+          "rgb_sha256": "ff49ec44937b2b137611a3ca4b7c9d689dc2efd14f8a8483a2c622e79a86d595",
+          "readings": {
+            "a": "0934",
+            "b": "0934"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0934",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E0901",
+          "center": [
+            154,
+            8850
+          ],
+          "crop": [
+            8,
+            8712,
+            300,
+            8988
+          ],
+          "rgb_sha256": "65bcf1e0d9823404edfb273276bf038d42ba0916fcd2be1c6f92f321d8c5de43",
+          "readings": {
+            "a": "0901",
+            "b": "0901"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0901",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 14,
+        "support": "neither_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D0734",
+          "center": [
+            6328,
+            9181
+          ],
+          "crop": [
+            6182,
+            9043,
+            6474,
+            9319
+          ],
+          "rgb_sha256": "043210b80a56b18a1b2d37379a4e71bbfcf1475bb0fc25637c58133b99703c63",
+          "readings": {
+            "a": "0734",
+            "b": "07??"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "disputed",
+          "atlas_conflicts": {},
+          "literal": "07??",
+          "disputed_positions": [
+            3,
+            4
+          ]
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E0701",
+          "center": [
+            154,
+            9174
+          ],
+          "crop": [
+            8,
+            9036,
+            300,
+            9312
+          ],
+          "rgb_sha256": "ead44c237b75471ca94c95d3ab86c5c34a79c4960eed94b18f42e589c778a943",
+          "readings": {
+            "a": "070?",
+            "b": "070?"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "partial",
+          "atlas_conflicts": {},
+          "literal": "070?",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 15,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D0534",
+          "center": [
+            6328,
+            9508
+          ],
+          "crop": [
+            6182,
+            9370,
+            6474,
+            9646
+          ],
+          "rgb_sha256": "d219a9b6373a3cb5d9c1d58c85b94c5e1424e26e9664495d04127d2c063ac202",
+          "readings": {
+            "a": "0534",
+            "b": "0534"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0534",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E0501",
+          "center": [
+            154,
+            9496
+          ],
+          "crop": [
+            8,
+            9358,
+            300,
+            9634
+          ],
+          "rgb_sha256": "79b20c5289e12a0665000678a25dbcd3b7fe84439c2599bc8464eea3503753de",
+          "readings": {
+            "a": "0501",
+            "b": "0501"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0501",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 16,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D0334",
+          "center": [
+            6328,
+            9829
+          ],
+          "crop": [
+            6182,
+            9691,
+            6474,
+            9967
+          ],
+          "rgb_sha256": "58bc1e8446e1e1a7603824fb41a3058761bb467d51b5adcea69a5360970c8629",
+          "readings": {
+            "a": "0334",
+            "b": "0334"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0334",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E0301",
+          "center": [
+            157,
+            9820
+          ],
+          "crop": [
+            11,
+            9682,
+            303,
+            9958
+          ],
+          "rgb_sha256": "3bf659dde2da115e6a7626f777cb77b477db10ca6b8fa6061572171ef1c577cb",
+          "readings": {
+            "a": "0301",
+            "b": "0301"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0301",
+          "disputed_positions": []
+        }
+      },
+      {
+        "join": "DE",
+        "ordinal": 17,
+        "support": "both_complete",
+        "west": {
+          "page": 191,
+          "sheet": "DE-west.png",
+          "atlas_id": "D0134",
+          "center": [
+            6328,
+            10153
+          ],
+          "crop": [
+            6182,
+            10015,
+            6474,
+            10291
+          ],
+          "rgb_sha256": "6715d5e40a83895f65c71a64fa2c3137e392e006da5e236abf7c0c0b60085e81",
+          "readings": {
+            "a": "0134",
+            "b": "0134"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0134",
+          "disputed_positions": []
+        },
+        "east": {
+          "page": 192,
+          "sheet": "DE-east.png",
+          "atlas_id": "E0101",
+          "center": [
+            157,
+            10144
+          ],
+          "crop": [
+            11,
+            10006,
+            303,
+            10282
+          ],
+          "rgb_sha256": "9ad3d00fe32737f47ec55e1c7efac8fae7845d01dcfed147b105c77ac731a89a",
+          "readings": {
+            "a": "0101",
+            "b": "0101"
+          },
+          "primary": [
+            "a",
+            "b"
+          ],
+          "status": "visible",
+          "atlas_conflicts": {},
+          "literal": "0101",
+          "disputed_positions": []
+        }
+      }
+    ]
+  }
 }
