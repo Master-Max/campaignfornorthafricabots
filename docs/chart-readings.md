@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query thirteen charts on [PDF pp. 96–99](../source/CampaignNorthAfrica.pdf#page=96). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
+Query twenty charts on [PDF pp. 96–101](../source/CampaignNorthAfrica.pdf#page=96). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -8,6 +8,13 @@ Query thirteen charts on [PDF pp. 96–99](../source/CampaignNorthAfrica.pdf#pag
 .venv/bin/python -m campaign.chart_readings --page 97 --panel lower
 .venv/bin/python -m campaign.chart_readings --page 98
 .venv/bin/python -m campaign.chart_readings --page 99
+.venv/bin/python -m campaign.chart_readings --page 100
+.venv/bin/python -m campaign.chart_readings --page 101
+.venv/bin/python -m campaign.chart_readings 17.4 13 8
+.venv/bin/python -m campaign.chart_readings 40.8 4 11
+.venv/bin/python -m campaign.chart_readings 19.5 12 1
+.venv/bin/python -m campaign.chart_readings 39.5 19
+.venv/bin/python -m campaign.chart_readings 29.61 2 4
 .venv/bin/python -m campaign.chart_readings 15.79 23 2
 .venv/bin/python -m campaign.chart_readings 16.8 2 2
 .venv/bin/python -m campaign.chart_readings 6.3 23 2
@@ -29,7 +36,9 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [97 lower](../data/chart-readings/p097/lower-assessment.json) | 11.4, 12.6 | 16 | 149 | 1 | 0 |
 | [98](../data/chart-readings/p098/assessment.json) | 14.6, 15.89, 27.93, 16.7, 16.8 | 29 | 368 | 7 | 3 |
 | [99](../data/chart-readings/p099/assessment.json) | 15.79 | 25 | 500 | 4 | 5 |
-| **Total** | **13** | **135** | **1168** | **18** | **15** |
+| [100](../data/chart-readings/p100/assessment.json) | 17.4, 17.6, 52.8, 40.8 | 39 | 352 | 4 | 0 |
+| [101](../data/chart-readings/p101/assessment.json) | 19.5, 39.5, 29.61 | 67 | 118 | 7 | 34 |
+| **Total** | **20** | **241** | **1638** | **29** | **49** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -81,10 +90,27 @@ Tests compare all 36 sequential labels against nine loss rows per side and band.
 
 The separate `sum_coverage` records where defender Capt and one-hex retreat share sums. These checks preserve the printed ranges without filling gaps or choosing between matches.
 
+## Page 100
+
+[Reader A](../data/chart-readings/p100/a.json) and [reader B](../data/chart-readings/p100/b.json) agree at every address. The [scan](../source/CampaignNorthAfrica.pdf#page=100) still requires two layout changes, recorded in the [assessment](../data/chart-readings/p100/assessment.json).
+
+- **17.4** prints Disorganization Level where [§17.22](../data/rules/land.md#rule-17-22) uses Cohesion Level. Of 936 combinations of 26 levels and 36 sequential rolls, 935 match exactly once. **Roll 56 at level −4 has no printed result.** Row 13 reads `42...55` under −2 and `61...66` under −3. The query keeps the gap in `coverage`. See the [SURR exception](../data/rules/land.md#rule-17-26) separately.
+- **17.6** gives 3, 6, 1, 12 and 6 Operations Stages. The key distinguishes assigned-unit training of Commando points, uncrating guns and the morale increase for an untrained Commonwealth unit.
+- **52.8** prints two attempts with two die lines each. The query repeats the applicable attempt and puts the three editorial headings in `lookup_columns`. The print has no header row.
+- **40.8** prints ten TacAir bands followed by Result. Both captures put Result first. Queries restore the printed order for headers and values. Each band covers all 36 sequential rolls once. The two notes preserve shifts, target-specific result units and the treatment of ports.
+
+## Page 101
+
+The [assessment](../data/chart-readings/p101/assessment.json) compares [reader A](../data/chart-readings/p101/a.json) and [reader B](../data/chart-readings/p101/b.json) with the [upright scan](../source/CampaignNorthAfrica.pdf#page=101). The 34 differences comprise five repeated group descriptions, one turn label, three uncertainty entries, two note positions and 23 range separators. Original uncertainty text remains in the comparisons and resolutions.
+
+- **19.5** uses the Allied, German and Italian headings at rows 1, 11 and 18 for their respective sections. The first Armor Division label prints `GT-1-67`. The Tank Brigade label prints `GT 1-67`. The Infantry definition reads `Machinegune`. Compare the [September clarification](september-scan.md) at item 046 separately.
+- **39.5** is a list with headings at rows 1 and 13. The printed spellings `Commonweath` and `Flak Suppresiion` differ from both captures. Rows 18–25 are indented beneath Strafing. The night, port and tank markers have distinct notes. The last unmarked sentence cites Aircraft Characteristics Charts 4.6. Compare [§4.44](../data/rules/land.md#rule-4-44) and [§4.6](../data/rules/land.md#rule-4-6).
+- **29.61** uses three dots for each printed range. Game-Turn spans columns 2–4 with no individual labels. Those cells return a null `heading`, a numbered `lookup_heading` and a shared `group_heading`. The turn intervals cover 1–110 once and each season covers all 36 sequential rolls once. Both storm headings point to Table 29.62. [§29.1](../data/rules/land.md#rule-29-1) instead cites 29.7. September items 063 and 064 disagree on the spring boundaries. Neither changes this transcription.
+
 ## Recheck a packet
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
 
-The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, ordered nonoverlapping header spans and marker locations using one-based coordinates. Body, header and note references are distinct.
+The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, ordered nonoverlapping header spans and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100 and 101 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
 Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.

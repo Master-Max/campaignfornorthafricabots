@@ -1,0 +1,66 @@
+{
+  "page": 100,
+  "clip": [0, 0, 612, 792],
+  "crop_sha256": "930552696c57b5abed39b79b109b54031222f4eb01ac82f2e81f99cb4b941cf6",
+  "readers": {"a": "6c64640809d6363b67ffa206d40e37b1223e42cadbaa61d34f95a4391c370d3a", "b": "6b4b3311dcb87398780d726144d84b13294f23f8b874969599beafee3658a773"},
+  "disposition": "Read the supplied scan before comparing the captures. Checked four titles, headers, 352 positions in 39 rows and four note blocks. The captures agree throughout. Restore the printed Strafing column order and distinguish the well table’s inline labels from lookup headings. One Morale roll has no printed result. No play ruling.",
+  "canonical_reader": "a",
+  "reading_sha256": "c3962d0b7ee77d9af885d81595f7d6862dcbc45549dfd3ea758c25b1d987beea",
+  "resolutions": [
+    {
+      "chart": "52.8",
+      "field": "columns",
+      "a": ["Attempt", "Die", "Result"],
+      "b": ["Attempt", "Die", "Result"],
+      "scan": [],
+      "reason": "Attempt and Die introduce lines within each block. There is no printed row of headings or Result label. Retain these three access labels only for lookup."
+    },
+    {
+      "chart": "40.8",
+      "field": "column_order",
+      "a": "Result",
+      "b": "Result",
+      "scan": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 1],
+      "reason": "Both captures put Result first. The scan prints it to the right of 46+. Apply this one-based order to the headings and every row, leaving the ten TacAir bands together."
+    }
+  ],
+  "charts": {
+    "17.4": {
+      "shape": [26, 11],
+      "group_spans": [[2, 11]],
+      "markers": {},
+      "unit": "Basic Morale adjustment for this combat, NO or SURR",
+      "cases": ["17.22", "17.23", "17.24", "17.25", "17.26", "17.28", "17.4"],
+      "finding": "Upper left. The printed stub says Disorganization Level. §17.22 refers to Cohesion Level. Keep +8+ and -17- and the SURR exception in §17.26. NO leaves Basic Morale unchanged. The note calls for maximum and minimum limits. Compare September item 043 separately.",
+      "note_markers": {"NO =": ["notes/1"], "SURR =": ["notes/1"], "Number =": ["notes/1"]},
+      "coverage": {"method": "Checked all 36 sequential pairs across the ten modifier columns at each of 26 levels. The 260 result positions include 164 printed dashes. Of 936 level and pair combinations, 935 have one match. None overlap.", "exceptions": [{"level": "-4", "fields": ["rows/13/8", "rows/13/9"], "printed": ["42...55", "61...66"], "gap": ["56"]}]}
+    },
+    "17.6": {
+      "shape": [5, 2],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Operations Stages for training or a one-point Basic Morale increase",
+      "cases": ["17.3", "17.6", "20.43"],
+      "finding": "Upper right. The five entries read 3, 6, 1, 12 and 6. Keep Infantry (except Commando) distinct from the Commando row. The assigned unit trains its Commando point. The note distinguishes uncrating guns and raising an untrained Commonwealth unit’s Basic Morale. Compare September item 044 separately.",
+      "note_markers": {"#": ["notes/1"]}
+    },
+    "52.8": {
+      "shape": [4, 3],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Printed well outcome for one die",
+      "cases": ["52.16", "52.17", "52.8"],
+      "finding": "Middle right. Each printed Attempt applies to two Die lines. The lookup repeats the attempt at both positions. Poison Well has 1 and 2...6. Sweeten (Unpoison) Well has 1...3 and 4...6. The second No effect line retains the well still poisoned qualification."
+    },
+    "40.8": {
+      "shape": [4, 11],
+      "group_spans": [[1, 10]],
+      "markers": {},
+      "unit": "Result code by TacAir Points and sequential dice, interpreted by target in the printed key",
+      "cases": ["40.5", "40.6", "40.61", "40.62", "40.63", "40.64", "40.65", "40.66", "40.67", "40.8"],
+      "finding": "Bottom. Result runs from 0 to 3 at the right. All 36 sequential pairs are covered once in each of ten bands. Twelve dashes remain distinct from the zero result. The first note distinguishes truck and dump shifts from infantry and armor fortification shifts. The second gives six target results and the special port instruction. Keep dice counts for grounded airplanes and armor distinct from the final losses.",
+      "capture_group_spans": [[2, 11]],
+      "note_markers": {"Shift one column": ["notes/1"], "RESULTS:": ["notes/2"], "Notes:": ["notes/2"]}
+    }
+  }
+}

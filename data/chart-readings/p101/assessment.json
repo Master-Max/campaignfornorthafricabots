@@ -1,0 +1,141 @@
+{
+  "page": 101,
+  "clip": [0, 0, 612, 792],
+  "crop_sha256": "fac0c26f7fb59384dcabf526dce6f1c05d582bce32c3e3bf943da487f2f01b88",
+  "readers": {"a": "57e98d54aa2b243b1f687f37ab30b8e975cf655de1a995ad9f70545ebef28866", "b": "6de81cd2fd7c32b9254c17766d6cd7dc6649dd02cd382f61f91674a306e56790"},
+  "disposition": "Read the upright supplied scan before comparing the captures. Checked three titles, headings, 118 positions in 67 rows and seven note segments. Preserved original uncertainty reports below. Reader differences concern the Allied turn label, section grouping, note boundaries, range punctuation and reader comments. Two spellings normalized by both readers are restored from print. No play ruling.",
+  "canonical_reader": "a",
+  "reading_sha256": "1fab59e0509408aaf016032b1a2fc8298944bc5d07da14534a9bfd84767b6a84",
+  "resolutions": [
+    {
+      "chart": "19.5",
+      "field": "groups",
+      "a": [],
+      "b": ["Allied", "German", "Italian"],
+      "scan": [1, 11, 18],
+      "reason": "These are successive printed section headers, each spanning the same two columns. Keep all three header rows in place without treating the nationalities as extra column groups."
+    },
+    {
+      "chart": "19.5",
+      "field": "columns",
+      "a": ["Unit Type", "Maximum Attachment(s)"],
+      "b": ["Unit Type", "Maximum Attachment(s)"],
+      "scan": [],
+      "reason": "The left headings are Allied Unit Type, German Unit Type and Italian Unit Type in their own rows. There is no additional generic header row. Use the latest printed section header for each position."
+    },
+    {
+      "chart": "19.5",
+      "field": "rows/2/1",
+      "a": "Armor Division (GT 1-67)",
+      "b": "Armor Division (GT-1-67)",
+      "scan": "Armor Division (GT-1-67)",
+      "reason": "The first Armor Division line reads GT-1-67 with a hyphen immediately after GT. The later Tank Brigade line reads GT 1-67."
+    },
+    {
+      "chart": "19.5",
+      "field": "uncertainties",
+      "a": ["First Allied Armor Division game-turn range appears as GT-1-67; interpreted as GT 1-67."],
+      "b": ["First Allied Armor Division game-turn label appears as GT-1-67.", "Infantry definition appears to print Machinegune."],
+      "scan": [],
+      "reason": "The first line prints GT-1-67 and the Infantry definition prints Machinegune, including the final e. Both copies of the definition already preserve that spelling. Keep these reader observations separate from the printed notes."
+    },
+    {
+      "chart": "39.5",
+      "field": "groups",
+      "a": [],
+      "b": ["STRATEGIC MISSIONS", "LAND SUPPORT MISSIONS"],
+      "scan": [1, 13],
+      "reason": "The two section titles, each ending in a colon, are printed in the body above their lists. The extra grouping in B describes those same rows."
+    },
+    {
+      "chart": "39.5",
+      "field": "columns",
+      "a": ["Mission"],
+      "b": ["Mission"],
+      "scan": [],
+      "reason": "The summary is a single list with no printed Mission column heading."
+    },
+    {
+      "chart": "39.5",
+      "field": "rows/2/1",
+      "a": "Commonwealth",
+      "b": "Commonwealth",
+      "scan": "Commonweath",
+      "reason": "The italic heading omits the l. Compare the complete spelling in Commonwealth Ships and the double dagger note."
+    },
+    {
+      "chart": "39.5",
+      "field": "rows/19/1",
+      "a": "Flak Suppression",
+      "b": "Flak Suppression",
+      "scan": "Flak Suppresiion",
+      "reason": "The indented strafing target has two consecutive dotted i letters after the first s in Suppresiion. The earlier strategic entries use Suppression and suppression."
+    },
+    {
+      "chart": "39.5",
+      "field": "notes",
+      "a": ["notes/3"],
+      "b": ["notes/3", "notes/4"],
+      "scan": "b:notes/3-4",
+      "reason": "The double dagger ends after Hurricane IID’s. The following general Note on two missions has no marker. Keep its printed reference to Charts 4.6. Joining the two segments with one space reproduces A exactly."
+    },
+    {
+      "chart": "29.61",
+      "field": "columns",
+      "a": ["Season", "Game-Turn 1", "Game-Turn 2", "Game-Turn 3", "Normal", "Hot", "Sand storm*", "Rain storm*"],
+      "b": ["Season", "Game-Turn 1", "Game-Turn 2", "Game-Turn 3", "Normal", "Hot", "Sand storm*", "Rain storm*"],
+      "scan": ["Season", null, null, null, "Normal", "Hot", "Sand storm*", "Rain storm*"],
+      "reason": "Game-Turn covers three positions without individual subheadings. Keep numbered strings only for lookup. Weather spans the following four named columns."
+    },
+    {
+      "chart": "29.61",
+      "field": "range_separator",
+      "a": "…",
+      "b": "...",
+      "scan": "...",
+      "reason": "The scan shows three dots in every range. The endpoints agree. Use three ASCII periods as elsewhere in the chart readings. Preserve all five dashes.",
+      "count": 23
+    },
+    {
+      "chart": "29.61",
+      "field": "uncertainties",
+      "a": ["The three Game-Turn subcolumns have no printed individual labels; numbered labels added to distinguish them."],
+      "b": ["Game-Turn subcolumns are unlabeled in print; numbered here to distinguish columns."],
+      "scan": [],
+      "reason": "Both readers added numbers to the three Game-Turn positions. The printed group heading has no numbered subheadings. Preserve both reader observations and present the labels only for lookup."
+    }
+  ],
+  "charts": {
+    "19.5": {
+      "shape": [23, 2],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Maximum attachments and type restrictions by nationality and unit type",
+      "cases": ["19.3", "19.5"],
+      "finding": "Left. Nine Allied, six German and five Italian entries follow three header rows. Preserve semicolons and line breaks in the restrictions, Machinegune in the definition and the two non-Shell companies and three-to-one equivalence in Modifications. September item 046 distinguishes assignments from additional attachments.",
+      "section_rows": [1, 11, 18],
+      "header_rows": [1, 11, 18],
+      "note_markers": {"Unit =": ["notes/1"], "Modifications:": ["notes/2"]}
+    },
+    "39.5": {
+      "shape": [40, 1],
+      "group_spans": [],
+      "markers": {"*": [[15, 1], [16, 1], [28, 1], [32, 1], [33, 1]], "†": [[22, 1]], "‡": [[23, 1]]},
+      "unit": "Mission, subheading or target as listed in print",
+      "cases": ["39.2", "39.5", "40.5", "40.6", "41.0", "4.44", "4.6"],
+      "finding": "Right. The list retains its printed headings, targets and references. Rows 18–25 are indented beneath Strafing. Stars mark night missions, the dagger assigns strafing Ports to the Air Bombardment CRT, and the double dagger limits Tanks to the stated Commonwealth-owned Hurricane IID’s. The separate final note cites Aircraft Characteristics Charts 4.6. The rulebook uses §4.44 for those charts and §4.6 for inventory.",
+      "section_rows": [1, 13],
+      "subheading_rows": [2, 8, 14, 26, 36],
+      "indented_rows": [[18, 25]]
+    },
+    "29.61": {
+      "shape": [4, 8],
+      "group_spans": [[2, 4], [5, 8]],
+      "markers": {},
+      "unit": "Season and Game-Turn ranges, then sequential weather roll ranges",
+      "cases": ["29.1", "29.6", "29.61", "29.62"],
+      "finding": "Bottom. Three Game-Turn bands precede Normal, Hot, Sand storm* and Rain storm*. Printed turn intervals cover 1–110 once. Each season covers all 36 sequential pairs exactly once. The shared star points to Table 29.62. The body of §29.1 instead cites 29.7. September items 063 and 064 give different spring boundaries. The printed seasons and intervals remain unchanged.",
+      "header_markers": {"*": [7, 8]}
+    }
+  }
+}

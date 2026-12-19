@@ -110,12 +110,16 @@ class AdditionalReadings(unittest.TestCase):
         cls.full = cr.load(96)
         cls.p98 = cr.load(98)
         cls.p99 = cr.load(99)
+        cls.p100 = cr.load(100)
+        cls.p101 = cr.load(101)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
         for packet, expected in ((self.full, (3, 52, 112, 3, 7, 2, 0)),
                                  (self.p98, (5, 29, 368, 7, 3, 3, 0)),
                                  (self.p99, (1, 25, 500, 4, 5, 5, 0)),
+                                 (self.p100, (4, 39, 352, 4, 0, 2, 0)),
+                                 (self.p101, (3, 67, 118, 7, 34, 12, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -127,16 +131,20 @@ class AdditionalReadings(unittest.TestCase):
                                   ("12.6", 97, "lower"), ("14.6", 98, "full"),
                                   ("15.89", 98, "full"), ("27.93", 98, "full"),
                                   ("16.7", 98, "full"), ("16.8", 98, "full"),
-                                  ("15.79", 99, "full")):
+                                  ("15.79", 99, "full"), ("17.4", 100, "full"),
+                                  ("17.6", 100, "full"), ("52.8", 100, "full"),
+                                  ("40.8", 100, "full"), ("19.5", 101, "full"),
+                                  ("39.5", 101, "full"), ("29.61", 101, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
                 self.assertEqual(result["source"]["sha256"], cr.DIGEST)
                 self.assertEqual(set(result["readers"]), {"a", "b"})
                 self.assertTrue((cr.ROOT / result["assessment"]).is_file())
-        for args in (dict(page=97, case="6.3"), dict(panel="upper", case="12.6"),
-                     dict(page=96, panel="lower"), dict(case="6.30"), dict(page=99, panel="lower"), dict(page=100),
-                     dict(page=98, panel="upper"), dict(page=97, case="16.8")):
+        for args in ({"page": 97, "case": "6.3"}, {"panel": "upper", "case": "12.6"},
+                     {"page": 96, "panel": "lower"}, {"case": "6.30"}, {"page": 99, "panel": "lower"},
+                     {"page": 100, "case": "19.5"}, {"page": 101, "panel": "upper"},
+                     {"page": 98, "panel": "upper"}, {"page": 97, "case": "16.8"}):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(**args)
 
@@ -314,7 +322,7 @@ class AdditionalReadings(unittest.TestCase):
             for j in (1, 20):
                 self.assertEqual(cr.report(*self.p99, "15.79", i, j)["heading"], heading)
                 self.assertEqual([r[j-1] for r in rows[i-1:i+8]],
-                                 "50% 40% 30% 25% 20% 15% 10% 5% 0".split())
+                                 ["50%", "40%", "30%", "25%", "20%", "15%", "10%", "5%", "0"])
         self.assertEqual(sum(r.count("-") for r in rows), 152)
         self.assertEqual(sum(r.count("") for r in rows), 18)
         self.assertEqual([r[:3] for r in rows[22:]],
@@ -409,3 +417,138 @@ class AdditionalReadings(unittest.TestCase):
                 intersections[band] = defender & one
         recorded = chart["sum_coverage"]["defender_capture_and_one_hex"]
         self.assertEqual(intersections, {band: sums(cell) for band, cell in recorded.items()})
+
+    def test_morale_strafing_and_weather_intervals(self):
+        pairs = [a + b for a in "123456" for b in "123456"]
+
+        def covered(cells):
+            values = []
+            for cell in cells:
+                if cell != "-":
+                    ends = cell.split("...")
+                    self.assertIn(len(ends), (1, 2))
+                    values.extend(pairs[pairs.index(ends[0]):pairs.index(ends[-1]) + 1])
+            return values
+
+        morale = cr.report(*self.p100, "17.4")
+        self.assertEqual(morale["group_spans"], [[2, 11]])
+        self.assertEqual(morale["columns"][1:], ["+4", "+3", "+2", "+1", "NO", "-1", "-2", "-3", "-4", "SURR"])
+        self.assertEqual([row[0] for row in morale["rows"]],
+                         ["+8+", *[f"+{i}" for i in range(7, 0, -1)],
+                          *map(str, range(0, -17, -1)), "-17-"])
+        self.assertEqual(sum(row.count("-") for row in morale["rows"]), 164)
+        for row in morale["rows"]:
+            expected = [p for p in pairs if not (row[0] == "-4" and p == "56")]
+            self.assertEqual(covered(row[1:]), expected, row[0])
+        gap, = morale["coverage"]["exceptions"]
+        self.assertEqual(gap["gap"], ["56"])
+        self.assertEqual(morale["rows"][12][7:9], gap["printed"])
+        self.assertIn("17.26", morale["notes"][0])
+
+        strafing = cr.report(*self.p100, "40.8")
+        self.assertEqual(strafing["group_spans"], [[1, 10]])
+        self.assertEqual(strafing["columns"][-2:], ["46+", "Result"])
+        self.assertEqual([r[-1] for r in strafing["rows"]], list("0123"))
+        self.assertEqual(sum(row.count("-") for row in strafing["rows"]), 12)
+        for column in list(zip(*strafing["rows"]))[:10]:
+            self.assertEqual(covered(column), pairs)
+        self.assertEqual(cr.report(*self.p100, "40.8", 2, 1)["value"], "64...66")
+        self.assertEqual(cr.report(*self.p100, "40.8", 4, 11)["heading"], "Result")
+        self.assertIn("two columns left", strafing["notes"][0])
+        self.assertIn("minimum number of Armor Protection Points", strafing["notes"][1])
+
+        weather = cr.report(*self.p101, "29.61", 2, 4)
+        self.assertEqual((weather["heading"], weather["lookup_heading"], weather["group_heading"]),
+                         (None, "Game-Turn 3", "Game-Turn"))
+        self.assertEqual(weather["value"], "109...110")
+        self.assertEqual(weather["header_markers"], {"*": [7, 8]})
+        self.assertIn("Table 29.62", weather["notes"][0])
+        rows = self.p101[1]["29.61"]["rows"]
+        turns = []
+        for row in rows:
+            self.assertEqual(covered(row[4:]), pairs)
+            for span in row[1:4]:
+                if span != "-":
+                    first, last = map(int, span.split("..."))
+                    turns.extend(range(first, last + 1))
+        self.assertEqual(sorted(turns), list(range(1, 111)))
+        self.assertEqual(sum(row.count("-") for row in rows), 5)
+
+    def test_training_and_inline_labels(self):
+        training = cr.report(*self.p100, "17.6")
+        self.assertEqual(training["columns"], ["Type of Replacement Point", "Number of OpStages"])
+        self.assertEqual([r[1] for r in training["rows"]], ["3", "6", "1", "12", "6"])
+        self.assertIn("uncrating", training["notes"][0])
+        wells = cr.report(*self.p100, "52.8", 4, 3)
+        self.assertIsNone(wells["heading"])
+        self.assertEqual(wells["lookup_heading"], "Result")
+        self.assertEqual(wells["values"], ["Sweeten (Unpoison) Well", "4...6",
+                                           "No effect (well still poisoned)."])
+        self.assertEqual([r[1] for r in self.p100[1]["52.8"]["rows"]],
+                         ["1", "2...6", "1...3", "4...6"])
+
+    def test_section_headers_and_printed_spellings(self):
+        for row, nation in ((1, "Allied"), (10, "Allied"), (11, "German"), (17, "German"),
+                            (18, "Italian"), (23, "Italian")):
+            result = cr.report(*self.p101, "19.5", row, 1)
+            self.assertEqual(result["heading"], nation + " Unit Type")
+            self.assertEqual(result["lookup_heading"], "Unit Type")
+        attach = cr.report(*self.p101, "19.5")
+        self.assertEqual(attach["rows"][1][0], "Armor Division (GT-1-67)")
+        self.assertEqual(attach["rows"][4][0], "Tank Brigade (GT 1-67)")
+        self.assertIn("Machinegune", attach["notes"][0])
+        self.assertEqual(attach["uncertainties"], [])
+        raw = [d for d in attach["reader_differences"] if d["field"].startswith("uncertainties/")]
+        self.assertEqual(len(raw), 2)
+        self.assertIn("Machinegune", raw[1]["b"])
+        missions = cr.report(*self.p101, "39.5")
+        self.assertEqual(missions["section_rows"], [1, 13])
+        self.assertEqual(missions["rows"][1], ["Commonweath"])
+        self.assertEqual(missions["rows"][18], ["Flak Suppresiion"])
+        self.assertEqual(missions["rows"][21:23], [["Ports†"], ["Tanks‡"]])
+        self.assertEqual(missions["markers"]["*"], [[15, 1], [16, 1], [28, 1], [32, 1], [33, 1]])
+        self.assertTrue(missions["notes"][2].endswith("Hurricane IID’s."))
+        self.assertTrue(missions["notes"][3].endswith("Charts 4.6)"))
+        self.assertIsNone(cr.report(*self.p101, "39.5", 19, 1)["heading"])
+
+    def test_scan_decisions_and_frozen_captures(self):
+        for meta, result in (self.p100, self.p101):
+            folder = cr.ROOT / meta["assessment"]
+            raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
+                   for r in "ab"}
+            original = copy.deepcopy(raw)
+            self.assertEqual(cr.reconcile(meta, raw, meta["reader_differences"]), result)
+            self.assertEqual(raw, original)
+            for i, item in enumerate(meta["resolutions"]):
+                bad = copy.deepcopy(meta)
+                bad["resolutions"].pop(i)
+                with self.subTest(item=item["field"]), self.assertRaises(ValueError):
+                    cr.reconcile(bad, raw, meta["reader_differences"])
+        meta, _ = self.p101
+        original = {r: json.loads((cr.ROOT / "data/chart-readings/p101" / f"{r}.json").read_bytes())["charts"]
+                    for r in "ab"}
+        for case, key, change in (
+            ("19.5", "groups", lambda g: g[1].update(label="Allied")),
+            ("19.5", "uncertainties", lambda u: u.append("extra")),
+            ("39.5", "notes", lambda n: n.__setitem__(3, n[3] + ".")),
+            ("39.5", "rows", lambda r: r[22].__setitem__(0, "Tanks")),
+            ("29.61", "rows", lambda r: r[1].__setitem__(3, "109...111")),
+        ):
+            raw = copy.deepcopy(original)
+            change(raw["b"][case][key])
+            with self.subTest(case=case, key=key), self.assertRaises(ValueError):
+                cr.reconcile(meta, raw, cr.compare(meta["charts"], **raw))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "source").symlink_to(cr.ROOT / "source", target_is_directory=True)
+            for page in (100, 101):
+                directory = Path(f"data/chart-readings/p{page}")
+                target = root / directory
+                shutil.copytree(cr.ROOT / directory, target)
+                for file in ("a.json", "b.json", "assessment.json"):
+                    path = target / file
+                    captured = path.read_bytes()
+                    path.write_bytes(captured + b" ")
+                    with self.assertRaisesRegex(ValueError, "digest"):
+                        cr.load(page, root=root)
+                    path.write_bytes(captured)

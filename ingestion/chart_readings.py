@@ -1,10 +1,10 @@
 """Query frozen chart readings with only their recorded scan corrections."""
 import argparse
-from copy import deepcopy
 import hashlib
 import json
-from pathlib import Path
 import re
+from copy import deepcopy
+from pathlib import Path
 
 import pymupdf
 
@@ -25,6 +25,10 @@ PACKETS = {
                    "70992b1f691b65ef76e5fa8622f7b140136b12ee0311a04cc1a454c4da93052e"),
     (99, "full"): (("15.79",),
                    "2db50a726f2638e4be59bea12648a340782dfadcb253900a2a4c96607e167cee"),
+    (100, "full"): (("17.4", "17.6", "52.8", "40.8"),
+                    "f1f8629f3363ebac74a577b605c419cec71c482f5bc512b4b978f0eeeb657ab2"),
+    (101, "full"): (("19.5", "39.5", "29.61"),
+                    "de9332eb34614f494caf155b36115757c7dfef02bfbabc9353ff01f07f5ec247"),
 }
 
 
@@ -62,8 +66,13 @@ def fields(chart, spec):
         for index, value in enumerate(chart[name], 1):
             yield f"{name}/{index}", value
     require(len(chart["columns"]) == width, "column count")
-    spans = spec["group_spans"]
+    spans = spec.get("capture_group_spans", spec["group_spans"])
     groups = chart["groups"]
+    # Some readers also index section headings that run down the page.
+    sections = spec.get("section_rows", [])
+    if sections and groups:
+        require(not spans, "mixed group axes")
+        spans = [[1, width]] * len(sections)
     require(isinstance(groups, list) and isinstance(spans, list)
             and len(spans) == len(groups), "group count")
     end = 0
@@ -78,6 +87,8 @@ def fields(chart, spec):
             label = group["label"]
         require(isinstance(label, str) and label.strip(), "invalid group label")
         yield f"groups/{index}", group
+        if sections:
+            end = 0
     rows = chart["rows"]
     require(isinstance(rows, list) and len(rows) == height, "row count")
     for i, row in enumerate(rows, 1):
@@ -104,10 +115,10 @@ def check_notes(chart, spec):
     """Check body, header and result-key references without inventing new notes."""
     body, headers = spec["markers"], spec.get("header_markers", {})
     key = spec.get("note_markers", {})
-    for marker in {"*", "†"} | body.keys() | headers.keys() | key.keys():
+    for marker in {"*", "†", "‡"} | body.keys() | headers.keys() | key.keys():
         cells = [[i, j] for i, row in enumerate(chart["rows"], 1)
                  for j, value in enumerate(row, 1) if marker in value]
-        columns = [i for i, value in enumerate(chart["columns"], 1) if marker in value]
+        columns = [i for i, value in enumerate(chart["columns"], 1) if value and marker in value]
         notes = [f"notes/{i}" for i, text in enumerate(chart["notes"], 1) if marker in text]
         require(cells == body.get(marker, []) and all(pair(p) for p in body.get(marker, [])),
                 f"marker locations for {marker}")
@@ -122,9 +133,71 @@ def check_notes(chart, spec):
             require(note.startswith(marker), "note marker")
 
 
+def layout(item, spec, left, right, out):
+    """Check a recorded change and return the raw disagreement paths it consumes."""
+    field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if field == "column_order":
+        require(left["columns"] == right["columns"] and left["columns"][0] == a == b
+                and scan == [*range(2, len(left["columns"]) + 1), 1], "column order")
+        out["columns"] = [left["columns"][i - 1] for i in scan]
+        out["rows"] = [[row[i - 1] for i in scan] for row in left["rows"]]
+        return []
+    if field == "columns":
+        require(left[field] == right[field] == a == b and isinstance(scan, list)
+                and (not scan or (len(scan) == len(a) and all(
+                    x is None or x == y for x, y in zip(scan, a)))), "unexpected lookup headings")
+        out["lookup_columns"], out[field] = a[:], scan[:]
+        return []
+    if field == "groups":
+        require(left[field] == a == [] and scan == spec["section_rows"]
+                and b == [g["label"] for g in right[field]] and len(b) == len(scan),
+                "section groups")
+        for index, label in zip(scan, b):
+            require(left["rows"][index - 1][0] in (label + ":", label + " " + left["columns"][0]),
+                    "section heading")
+        return [f"groups/{i}" for i in range(1, len(b) + 1)]
+    if field == "uncertainties":
+        require(left[field] == a and right[field] == b and scan == [], "unknown uncertainty")
+        out[field] = []
+        return [f"uncertainties/{i + 1}" for i in range(max(len(a), len(b)))
+                if a[i:i+1] != b[i:i+1]]
+    if field == "range_separator":
+        require((a, b, scan) == ("…", "...", "..."), "range separator")
+        paths = []
+        for i, row in enumerate(left["rows"]):
+            for j, value in enumerate(row):
+                if a in value:
+                    printed = value.replace(a, scan)
+                    require(re.fullmatch(r"[0-9]+…[0-9]+", value)
+                            and right["rows"][i][j] == printed, "range endpoints")
+                    out["rows"][i][j] = printed
+                    paths.append(f"rows/{i+1}/{j+1}")
+        require(len(paths) == item["count"], "range count")
+        return paths
+    if field == "notes":
+        start = len(left[field])
+        end = len(right[field])
+        paths = [f"notes/{i}" for i in range(start, end + 1)]
+        require(a == paths[:1] and b == paths and end > start
+                and left[field] == right[field][:start-1] + [" ".join(right[field][start-1:])]
+                and scan in (f"a:notes/{start}", f"b:notes/{start}-{end}"), "note segmentation")
+        out[field] = right[field][:] if scan.startswith("b:") else left[field][:]
+        return paths
+    match = re.fullmatch(r"rows/([1-9][0-9]*)/([1-9][0-9]*)", field)
+    require(match, f"unrecognized resolution {field}")
+    i, j = (int(x) - 1 for x in match.groups())
+    require(left["rows"][i][j] == a and right["rows"][i][j] == b
+            and isinstance(scan, str) and scan.strip() and (a == b or scan in (a, b)),
+            "stale text reading")
+    out["rows"][i][j] = scan
+    return [field] if a != b else []
+
+
 def reconcile(meta, charts, differences):
     """Apply the assessed scope in memory. No arbitrary per-field override is allowed."""
     require(meta.get("canonical_reader", "a") == "a", "unsupported canonical reader")
+    if "reading_sha256" in meta:
+        require(differences == compare(meta["charts"], **charts), "stale differences")
     result = deepcopy(charts["a"])
     remaining = {(d["chart"], d["field"]) for d in differences}
     resolved = set()
@@ -162,21 +235,6 @@ def reconcile(meta, charts, differences):
                     "group label or captured columns differ")
             result[case]["groups"][index] = group["label"]
             remaining.remove((case, field))
-        elif case in ("6.3", "15.53") and field == "notes":
-            # Only note boundaries may differ. Even a one-character change is material.
-            count = 3 if case == "6.3" else 4
-            paths = [f"notes/{i}" for i in range(1, count + 1)]
-            require(item["a"] == ["notes/1"] and item["b"] == paths
-                    and item["scan"] == "a:notes/1" and len(right["notes"]) == count
-                    and left["notes"] == [" ".join(right["notes"])], "note segmentation differs")
-            for path in paths:
-                require((case, path) in remaining, "stale note resolution")
-                remaining.remove((case, path))
-        elif (case, field) == ("11.4", "columns"):
-            require(left[field] == right[field] == item["a"] == item["b"] == ["Type", "Text"]
-                    and item["scan"] == [], "unexpected lookup headings")
-            result[case]["lookup_columns"] = result[case]["columns"]
-            result[case]["columns"] = []
         elif (case, field) == ("12.6", "rows/1-13/1-9"):
             require(item["a"] == item["b"] == ".." and item["scan"] == "...",
                     "unexpected range correction")
@@ -193,12 +251,29 @@ def reconcile(meta, charts, differences):
                         ranges += 1
             require((ranges, dashes) == (85, 31), "unexpected range count")
         else:
-            raise ValueError(f"unrecognized resolution {case} {field}")
+            for path in layout(item, meta["charts"][case], left, right, result[case]):
+                require((case, path) in remaining, f"stale resolution {case} {path}")
+                remaining.remove((case, path))
     require(not remaining, "unaccounted disagreements " + json.dumps(differences, ensure_ascii=False))
-    expected = {"6.3", "15.53", "11.4", "12.6", "15.79"} & result.keys()
-    expected.update(case for case, chart in charts["a"].items()
-                    if any(isinstance(group, dict) for group in chart["groups"]))
-    require({case for case, _ in resolved} == expected, "missing scan resolution")
+    for case, chart in result.items():
+        spec = meta["charts"][case]
+        require(not chart["uncertainties"], f"{case} unresolved: {chart['uncertainties']}")
+        spans = zip(chart["groups"], spec["group_spans"], strict=True)
+        for index, (group, (first, last)) in enumerate(spans):
+            if isinstance(group, dict):
+                require(group["columns"] == chart.get("lookup_columns", chart["columns"])[first-1:last],
+                        "incorrect final group span")
+                chart["groups"][index] = group["label"]
+        check_notes(chart, spec)
+    # Shared capture errors produce no A/B difference. Pin the corrected output too.
+    if "reading_sha256" in meta:
+        content = json.dumps(result, ensure_ascii=False, sort_keys=True).encode()
+        require(hashlib.sha256(content).hexdigest() == meta["reading_sha256"], "changed reading")
+    else:
+        expected = {"6.3", "15.53", "11.4", "12.6", "15.79"} & result.keys()
+        expected.update(case for case, chart in charts["a"].items()
+                        if any(isinstance(group, dict) for group in chart["groups"]))
+        require({case for case, _ in resolved} == expected, "missing scan resolution")
     return result
 
 
@@ -250,12 +325,9 @@ def load(page=None, root=ROOT, *, case=None, panel=None):
     if changed:
         raise ValueError(f"changed reader digests {changed}, disagreements "
                          + json.dumps(differences, ensure_ascii=False))
-    for case, spec in meta["charts"].items():
-        chart = charts["a"][case]
-        require(strings(spec["cases"]) and case in spec["cases"]
+    for chart_id, spec in meta["charts"].items():
+        require(strings(spec["cases"]) and chart_id in spec["cases"]
                 and spec["unit"].strip() and spec["finding"].strip(), "missing chart context")
-        require(not chart["uncertainties"], f"{case} unresolved: {chart['uncertainties']}")
-        check_notes(chart, spec)
     meta.update(panel=panel, assessment=path.relative_to(root).as_posix(),
                 assessment_sha256=digest, reader_differences=differences)
     return meta, reconcile(meta, charts, differences)
@@ -286,11 +358,16 @@ def report(meta, charts, case=None, row=None, column=None):
     if column is not None:
         require(row is not None and 1 <= column <= len(result["values"]), "invalid row/column")
         result.update(column=column, value=result["values"][column - 1])
+        headings = chart["columns"]
+        for start in result.get("header_rows", [12] if case == "15.79" else []):
+            if row >= start:
+                headings = chart["rows"][start - 1]
+        result["heading"] = headings[column - 1] if headings else None
         if "lookup_columns" in chart:
-            result.update(heading=None, lookup_heading=chart["lookup_columns"][column - 1])
-        else:
-            headings = chart["rows"][11] if case == "15.79" and row >= 12 else chart["columns"]
-            result["heading"] = headings[column - 1]
+            result["lookup_heading"] = chart["lookup_columns"][column - 1]
+        for label, (first, last) in zip(chart["groups"], result["group_spans"]):
+            if first <= column <= last:
+                result["group_heading"] = label
     return result
 
 
