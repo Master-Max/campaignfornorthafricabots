@@ -1,0 +1,1329 @@
+{
+  "rule-13-0": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          230,
+          209,
+          336
+        ],
+        "verbatim": "[13.0] RETREAT BEFORE ASSAULT GENERAL RULE: Retreat Before Assault takes place after all Barrages have been completed. Any non-Phasing units that are not Pinned may Retreat Before Assault in the step designated for such movement. Retreat Before Assault is movement and consumes CP’s; it should not be confused with Reaction (8.5).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "window",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "An unpinned non-Phasing unit may retreat in the designated step after all Barrages.",
+        "scope": "Retreat Before Assault after Barrage",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "After all Barrages, before Anti-Armor and Close Assault",
+        "preconditions": [
+          "All Barrages are complete.",
+          "The unit is not Pinned."
+        ],
+        "legal_choices": [
+          "Retreat if eligible.",
+          "Stay in place."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§13.1 bars Cohesion −26 or worse."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "movement",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Retreat Before Assault is movement distinct from Reaction.",
+        "scope": "Retreat Before Assault after Barrage",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "expense",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Expend CPs for Retreat Before Assault.",
+        "scope": "Retreat Before Assault after Barrage",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-5",
+        "relation": "explicit",
+        "reason": "Reaction is a separate response during movement."
+      },
+      {
+        "target": "rule-8-53",
+        "relation": "incoming",
+        "reason": "The motorized infantry facing CPA 45 Recce in the example cannot React but can still Retreat Before Assault. The Reaction speed test and its figurative “pin” do not establish a Barrage Pin."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "incoming",
+        "reason": "Resolve Barrage casualties and Pins after all Barrages, then allow retreat before assigning Anti-Armor and Close Assault. The general rule also calls this Retreat Before Combat."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Player B may move eligible units in the Retreat Before Assault Step."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "incoming",
+        "reason": "Player B may move eligible units in the Retreat Before Assault Step."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Player B may move eligible units in the Retreat Before Assault Step."
+      },
+      {
+        "target": "rule-6-14",
+        "relation": "context",
+        "reason": "Retreat CPs count against the same Operations Stage CPA across both players’ portions. In the no-Barrage example the 1st RNF retreats three hexes for six CPs. Neither side spends Close Assault CPs and the battalion has two CPs left before exceeding CPA."
+      },
+      {
+        "target": "rule-6-24",
+        "relation": "context",
+        "reason": "Vacating by this movement does not qualify the opponent for the three RP award for a victorious Close Assault."
+      },
+      {
+        "target": "rule-12-45",
+        "relation": "context",
+        "reason": "Take numerical Barrage casualties after all Barrages are complete."
+      },
+      {
+        "target": "rule-8-55",
+        "relation": "context",
+        "reason": "Reaction forbids entry into Enemy control outright. Compare the stop on entry in §13.26."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-13-1": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          340,
+          209,
+          398
+        ],
+        "verbatim": "[13.1] WHICH UNITS MAY RETREAT BEFORE ASSAULT Any non-Phasing Unit that is not Pinned may Retreat Before Assault. Units with a Cohesion Level of — 26 or worse may not Retreat Before Assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligibility",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Any unpinned non-Phasing unit may elect to retreat.",
+        "scope": "Eligibility for voluntary Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "The unit is not Pinned."
+        ],
+        "legal_choices": [
+          "Retreat subject to the movement restrictions.",
+          "Decline."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Cohesion −26 or worse precludes retreat."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cohesion",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit at Cohesion −26 or worse may not Retreat Before Assault.",
+        "scope": "Eligibility for voluntary Retreat Before Assault",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "Cohesion Level ≤ −26."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "A Barrage P bars movement for the remainder of the Combat Segment. Gun-class units and Artillery HQ units do not receive Barrage Pins. September print p. 1 col. 2, sep1979-030, limits the Pin to the targeted battalion-equivalent, not its division or hex."
+      },
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "At-press clarification extends §12 artillery references to units composed of TOE Strength Points with a Barrage Rating."
+      },
+      {
+        "target": "rule-41-92",
+        "relation": "context",
+        "reason": "A Player B air Pin bars voluntary movement during A’s OpStage. September print p. 1 col. 1, §3.0, directs air Pin questions to §41.9."
+      },
+      {
+        "target": "rule-8-17",
+        "relation": "context",
+        "reason": "The movement bar includes exactly −26."
+      },
+      {
+        "target": "rule-6-26",
+        "relation": "context",
+        "reason": "Separate surrender trigger on Enemy combat adjacency at −26 or worse. September print p. 1 col. 3, §15.88, distinguishes a −17 assault surrender example."
+      },
+      {
+        "target": "rule-21-63",
+        "relation": "context",
+        "reason": "Broken Down Vehicle and Destroyed Tank markers move only in Repair and cannot Retreat Before Combat."
+      },
+      {
+        "target": "addendum-21-63",
+        "relation": "addendum",
+        "reason": "Partial towing clarification concerns markers in Repair."
+      },
+      {
+        "target": "rule-28-22",
+        "relation": "context",
+        "reason": "Prisoners do not follow their guards on a retreat before combat."
+      },
+      {
+        "target": "rule-31-0",
+        "relation": "context",
+        "reason": "Rommel’s special approach permission excludes an LRDG."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-21-63"
+    ],
+    "discrepancies": [
+      "The reading copy normalizes the spaced dash before 26 to a minus sign and uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-13-2": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          402,
+          209,
+          421
+        ],
+        "verbatim": "[13.2] HOW TO RETREAT BEFORE ASSAULT",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Heading for the Retreat Before Assault procedure in §§13.21–13.28.",
+        "scope": "§13.2 heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-13-21": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          423,
+          209,
+          477
+        ],
+        "verbatim": "[13.21] Retreat Before Assault is Voluntary Movement and is handled exactly as other types of Movement. It expends CP’s (and Fuel, for vehicles), and vehicles are subject to Breakdown. In addition, there are certain other restrictions, as listed below.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "voluntary",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Treat this as Voluntary Movement under the ordinary movement rules, with the additional restrictions below.",
+        "scope": "Ordinary movement rules during Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Apply §§13.22–13.28."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "movement-cost",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Expend CPs for movement.",
+        "scope": "Ordinary movement rules during Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vehicles",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Vehicles also consume Fuel and are subject to Breakdown.",
+        "scope": "Ordinary movement rules during Retreat Before Assault",
+        "actor": [
+          "Non-Phasing vehicle"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Check for Breakdown under the vehicle rules."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-0",
+        "relation": "context",
+        "reason": "General movement permits any direction or combination subject to CPA, terrain, control and vehicle restrictions. §13 states no compulsory bearing toward supply or away from an attacker."
+      },
+      {
+        "target": "rule-8-11",
+        "relation": "context",
+        "reason": "Voluntary movement must follow the sequence. Vehicles check for Breakdown."
+      },
+      {
+        "target": "rule-8-13",
+        "relation": "context",
+        "reason": "Use consecutive hexes without skipping. Enemy occupation bars entry subject to the printed §27.4 qualification."
+      },
+      {
+        "target": "rule-8-19",
+        "relation": "context",
+        "reason": "Commonwealth Land units may never move west of Marble Arch A2109."
+      },
+      {
+        "target": "rule-8-31",
+        "relation": "context",
+        "reason": "Unit, hex and hexside determine actual movement costs."
+      },
+      {
+        "target": "rule-8-32",
+        "relation": "context",
+        "reason": "Prohibited terrain still applies. A road or track can change the Salt Marsh example."
+      },
+      {
+        "target": "rule-32-23",
+        "relation": "context",
+        "reason": "In simplified supply, first land movement and exceeding CPA trigger Fuel expenditures. A new step alone does not set a flat Fuel charge."
+      },
+      {
+        "target": "rule-13-26",
+        "relation": "context",
+        "reason": "Stopping and direct movement restrictions continue to constrain direction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-13-22": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          480,
+          209,
+          509
+        ],
+        "verbatim": "[13.22] Non-Phasing units in the Zone of Control of an Enemy unit must pay the cost to Break Off (Contact or Engaged) as stated in Case 8.6.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "break-off",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Non-Phasing units in an Enemy ZOC must pay to Break Off under §8.6 before retreating.",
+        "scope": "Breaking Off for Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Before movement in Retreat Before Assault",
+        "preconditions": [
+          "In an Enemy ZOC."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "contact",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Pay the §8.6 Contact Break Off cost of 2 CPs before moving.",
+        "scope": "Breaking Off for Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Before movement in Retreat Before Assault",
+        "preconditions": [
+          "In an Enemy ZOC.",
+          "Break Off status is Contact."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "unit Breaking Off (Contact)"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "engaged",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Pay the §8.6 Engaged Break Off cost of 4 CPs before moving.",
+        "scope": "Breaking Off for Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Before movement in Retreat Before Assault",
+        "preconditions": [
+          "In an Enemy ZOC.",
+          "Break Off status is Engaged."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "4",
+            "unit": "CP",
+            "per": "unit Breaking Off (Engaged)"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-6",
+        "relation": "explicit",
+        "reason": "Printed Break Off reference for both statuses."
+      },
+      {
+        "target": "rule-8-62",
+        "relation": "context",
+        "reason": "Contact is defined at Movement Segment start. New adjacency during that segment need not establish that earlier condition."
+      },
+      {
+        "target": "rule-8-63",
+        "relation": "context",
+        "reason": "Engaged can exist outside Enemy control."
+      },
+      {
+        "target": "rule-8-64",
+        "relation": "context",
+        "reason": "Requires payment for Contact or Engaged at the beginning of Retreat Before Assault, even though Reaction is excluded."
+      },
+      {
+        "target": "rule-8-65",
+        "relation": "context",
+        "reason": "Contact costs two CPs."
+      },
+      {
+        "target": "rule-8-66",
+        "relation": "context",
+        "reason": "Engaged costs four CPs."
+      },
+      {
+        "target": "rule-8-68",
+        "relation": "context",
+        "reason": "An existing marker does not attach to later arrivals."
+      },
+      {
+        "target": "rule-10-23",
+        "relation": "context",
+        "reason": "Print points to §8.7 for Movement Segment Break Off. §13.22 explicitly cites §8.6."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "new-control",
+        "reading": "body",
+        "description": "A unit newly in an Enemy ZOC at the retreat step may lack either §8.6 status.",
+        "alternatives": [
+          "Require payment from every unit in Enemy control, treating new unengaged control as Contact.",
+          "Charge only units meeting the separately defined Contact or Engaged conditions."
+        ],
+        "proposed": null,
+        "impact": "Changes CPs required before a newly approached unit can retreat.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-13-23": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          528,
+          209,
+          565
+        ],
+        "verbatim": "[13.23] Non-Phasing units that begin a Retreat Before Assault Step adjacent to an Enemy combat unit may expend as many CP’s in Retreating as desired.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "adjacent",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The unit may expend as many CPs in retreat as desired.",
+        "scope": "Retreat starting adjacent to an Enemy combat unit",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "Adjacent to an Enemy combat unit at the start of the step."
+        ],
+        "legal_choices": [
+          "Choose retreat expenditure subject to applicable movement rules."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§13.26 still constrains the route.",
+          "Air-transported personnel have a separate §42.34 restriction."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-13-24",
+        "relation": "context",
+        "reason": "Only the nonadjacent branch states a four-CP or one-hex limit."
+      },
+      {
+        "target": "rule-10-21",
+        "relation": "context",
+        "reason": "An Escarpment can block control across an adjacent side. Adjacency alone does not establish the §13.22 ZOC condition."
+      },
+      {
+        "target": "rule-8-16",
+        "relation": "context",
+        "reason": "Exceeding CPA affects Cohesion."
+      },
+      {
+        "target": "rule-8-17",
+        "relation": "context",
+        "reason": "The non-motorized own-portion limit does not describe this step in the opponent’s portion. September print p. 1 col. 2 corrects that percentage to 150%. The −26 movement bar remains."
+      },
+      {
+        "target": "rule-42-34",
+        "relation": "context",
+        "reason": "Air-transported personnel may not voluntarily exceed basic CPA through Retreat Before Assault and may not move voluntarily in the transport OpStage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-13-24": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          568,
+          209,
+          613
+        ],
+        "verbatim": "[13.24] Non-Phasing units that do not begin a Retreat Before Assault Step adjacent to an Enemy combat unit may not expend more than four CP’s (or move one hex, whichever is greater) in a Retreat Before Assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not exceed four CPs or one hex of movement, whichever is greater.",
+        "scope": "Retreat starting without adjacent Enemy combat units",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "No Enemy combat unit adjacent at step start."
+        ],
+        "legal_choices": [
+          "Move within four CPs, or move one otherwise legal hex if that allows more."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "One hex may cost more than four CPs. The alternatives are not cumulative."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-13-23",
+        "relation": "context",
+        "reason": "Test adjacency at the beginning of the step. An adjacent Enemy non-combat unit alone does not meet the combat-unit condition."
+      },
+      {
+        "target": "rule-8-31",
+        "relation": "context",
+        "reason": "Costs vary. Four CPs need not mean four hexes."
+      },
+      {
+        "target": "rule-8-32",
+        "relation": "context",
+        "reason": "The one-hex alternative does not authorize prohibited terrain."
+      },
+      {
+        "target": "rule-13-25",
+        "relation": "context",
+        "reason": "Dump demolition can require separate expenditure in this step."
+      },
+      {
+        "target": "rule-8-63",
+        "relation": "context",
+        "reason": "An Engaged unit can be outside Enemy control. Check §8.64 separately."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "allowance",
+        "reading": "body",
+        "description": "§13.24 limits CPs in a retreat while §§13.22 and 13.25 also allow or require non-traversal spending.",
+        "alternatives": [
+          "Count all CPs spent as part of the retreat against the limit.",
+          "Apply the limit to movement distance and charge qualifying ancillary costs separately."
+        ],
+        "proposed": null,
+        "impact": "Changes remaining movement after a dump attempt or an applicable Break Off.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-13-25": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          616,
+          209,
+          653
+        ],
+        "verbatim": "[13.25] During a Retreat Before Assault units may expend CP’s only to move; they may not perform any other function except blowing supply dumps (see Cases 54.14 and 32.3).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "movement-only",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Spend CPs only to move and perform no other function except blowing supply dumps.",
+        "scope": "Functions allowed during Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Supply dump demolition."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "demolition",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A retreating unit may attempt to blow a supply dump under the applicable supply rules.",
+        "scope": "Functions allowed during Retreat Before Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "For §54.14 the unit must be a non-gun unit occupying the dump hex."
+        ],
+        "legal_choices": [
+          "Attempt demolition or leave the dump intact."
+        ],
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "1/3",
+            "unit": "basic CPA",
+            "per": "§54.14 retreat demolition attempt, rounded up"
+          }
+        ],
+        "effects": [
+          "Under §54.14 vacate the hex regardless of the result."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-54-14",
+        "relation": "explicit",
+        "reason": "PDF pp. 69 and 74. The same-hex retreat before combat provision allows only one-third basic CPA, with mandatory departure. The general rule rounds up, prohibits exceeding CPA and limits Phasing attempts. Its extra die-roll expenditures are not part of the retreat allowance."
+      },
+      {
+        "target": "rule-32-3",
+        "relation": "explicit",
+        "reason": "Printed citation leads to Movement of Supply Units in simplified logistics."
+      },
+      {
+        "target": "rule-32-17",
+        "relation": "context",
+        "reason": "Destruction of co-located Supply Units uses half the CPA of all units in the hex rounded up before movement, once per Supply Unit per sub-segment. This is a candidate reference only."
+      },
+      {
+        "target": "rule-54-17",
+        "relation": "context",
+        "reason": "September print p. 2 col. 3, sep1979-103, corrects demolition table endpoints to 0% at −1 and 100% at +7."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "simplified-supply",
+        "reading": "body",
+        "description": "The printed §32.3 concerns transport, whereas §32.17 addresses destruction of Supply Units.",
+        "alternatives": [
+          "Keep the exception limited to supply dumps without inferring a parallel simplified procedure.",
+          "Read the simplified reference as pointing to §32.17 destruction before movement."
+        ],
+        "proposed": null,
+        "impact": "Changes whether simplified Supply Units can be destroyed during this step and at what cost.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-13-26": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          660,
+          209,
+          714
+        ],
+        "verbatim": "[13.26] As in normal Movement, units must cease Retreat Before Assault when they enter an Enemy Zone of Control. They may not Retreat directly from one Enemy ZOC into another, and if they cannot avoid this restriction they may not Retreat Before Assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "End Retreat Before Assault upon entering an Enemy ZOC.",
+        "scope": "Enemy control along a Retreat Before Assault route",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "The unit enters an Enemy ZOC."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No further retreat movement."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Check Friendly combat presence under §10.26 and Rommel under §31.0."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "direct",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not retreat directly from one Enemy ZOC into another.",
+        "scope": "Enemy control along a Retreat Before Assault route",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "The proposed move links two Enemy-controlled hexes."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Check the effect of §10.26 and Rommel’s special rule."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "blocked",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit unable to avoid the prohibited crossing may not Retreat Before Assault.",
+        "scope": "Enemy control along a Retreat Before Assault route",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": [
+          "No route avoids direct Enemy ZOC to Enemy ZOC movement."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-14",
+        "relation": "context",
+        "reason": "Ordinary movement stops on entry. September print p. 1 col. 2, §10.3, excludes the non-Phasing player from that combat requirement."
+      },
+      {
+        "target": "rule-10-23",
+        "relation": "context",
+        "reason": "Bars retreat into Enemy control except under §10.26. Compare its movement stop and exit timing with the specific stop here."
+      },
+      {
+        "target": "rule-10-24",
+        "relation": "context",
+        "reason": "The terrain-permitting, paid advance into an adjacent hex vacated by retreat belongs to the ensuing Movement Segment. It supplies no immediate retreat route."
+      },
+      {
+        "target": "rule-10-25",
+        "relation": "context",
+        "reason": "An adjacent hex outside the Enemy unit’s control can be traversed."
+      },
+      {
+        "target": "rule-10-26",
+        "relation": "context",
+        "reason": "A Friendly combat unit negates Enemy ZOC effects for movement. Friendly occupancy in §13.28 is worded more broadly."
+      },
+      {
+        "target": "rule-10-29",
+        "relation": "context",
+        "reason": "Truck Convoys need a Friendly combat unit already present to enter Enemy control. Non-combat units may not voluntarily enter an unoccupied hex in Enemy control."
+      },
+      {
+        "target": "rule-13-28",
+        "relation": "context",
+        "reason": "Addresses Friendly-occupied Enemy-controlled destinations. Combat exposure alone does not authorize entry."
+      },
+      {
+        "target": "rule-31-0",
+        "relation": "context",
+        "reason": "Rommel may retreat through Enemy control with impunity. His Retreat Before Assault permission when approached excepts LRDG."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "retreat-entry",
+        "reading": "body",
+        "description": "§10.23 bars retreat into Enemy control except under §10.26, while §13.26 requires a stop upon entry.",
+        "alternatives": [
+          "Apply §10.23 to mandatory retreats and permit otherwise legal voluntary entry from outside control with a stop.",
+          "Apply §10.23 to both types and require its exception for entry."
+        ],
+        "proposed": null,
+        "impact": "Determines whether an ordinary combat unit can end this retreat in an empty Enemy-controlled hex.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "friendly-presence",
+        "reading": "body",
+        "description": "§10.26 negates control effects for movement in the presence of a Friendly combat unit. §13.26 states both restrictions without that qualification.",
+        "alternatives": [
+          "Negate both the direct-crossing ban and the stop where Friendly combat presence applies.",
+          "Retain the specific §13.26 route and stop restrictions even where Friendly combat presence permits entry."
+        ],
+        "proposed": null,
+        "impact": "Changes movement through Friendly-held hexes and whether a unit is blocked.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-13-27": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          717,
+          209,
+          754
+        ],
+        "verbatim": "[13.27] Retreat Before Assault is voluntary; as such it is handled somewhat differently from retreats mandated by the Close Assault CRT (Case 15.82).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "distinction",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Retreat Before Assault is voluntary and differs from retreat mandated by the Close Assault CRT.",
+        "scope": "Voluntary versus Close Assault CRT retreat",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Retreat Before Assault Step",
+        "preconditions": null,
+        "legal_choices": [
+          "Decline the voluntary retreat."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-82",
+        "relation": "explicit",
+        "reason": "The CRT specifies minimum distance away from the inflicting Enemy, including withheld units, and recommends the path of least resistance toward the nearest Supply Dump or City. It charges CPs, adds 10% loss per unfulfilled hex and permits ignoring remaining retreat in a major city. §13 gives no such distance, bearing or shortfall penalty."
+      },
+      {
+        "target": "rule-8-12",
+        "relation": "context",
+        "reason": "Forced movement also costs CPs and entails Breakdown checks."
+      },
+      {
+        "target": "rule-9-35",
+        "relation": "context",
+        "reason": "Involuntary retreat stacking, splitting and Stand consequences are stated for CRT retreats."
+      },
+      {
+        "target": "rule-13-24",
+        "relation": "context",
+        "reason": "For nonadjacent starts one hex is an alternative expenditure limit, not a mandatory retreat distance."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-13-28": {
+    "author": "s10-retreat-before-assault-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          219,
+          28,
+          394,
+          138
+        ],
+        "verbatim": "[13.28] Units that Retreat Before Assault into Friendly-occupied Enemy-controlled hexes, or into any hex that is attacked in the ensuing Anti-Armor and Close Assault sub-segments are affected by such combat. They will take — and are susceptible to — Anti-Armor Fire, but they may not direct Anti-Armor fire against Enemy units. They may not add their Offensive or Defensive Close Assault Ratings into the Assault combat in that hex, but their TOE Strength Points are included when taking percentage losses from that Assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "exposure",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The retreating units are affected by the ensuing combat in that hex.",
+        "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Ensuing Anti-Armor and Close Assault sub-segments",
+        "preconditions": [
+          "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "receive",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Retreating units are susceptible to and take Anti-Armor Fire.",
+        "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Ensuing Anti-Armor Fire",
+        "preconditions": [
+          "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply applicable Anti-Armor target and loss rules."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "no-fire",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Retreating units may not direct Anti-Armor fire against Enemy units.",
+        "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Ensuing Anti-Armor Fire",
+        "preconditions": [
+          "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "no-ratings",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not add either Offensive or Defensive Close Assault Ratings of retreating units to that Assault.",
+        "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Ensuing Close Assault",
+        "preconditions": [
+          "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "losses",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Include their TOE Strength Points when taking percentage losses from that Assault.",
+        "scope": "Combat after retreat into a Friendly-occupied Enemy-controlled hex or a hex attacked in the ensuing sub-segments",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Assessing ensuing Close Assault losses",
+        "preconditions": [
+          "Retreated into a Friendly-occupied Enemy-controlled hex or into a hex attacked in the ensuing Anti-Armor and Close Assault sub-segments."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The exclusion of combat ratings does not exempt these units from percentage losses."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "At-press clarification places fire in a non-Phasing occupied hex and allows either Player to attack or defend."
+      },
+      {
+        "target": "rule-14-12",
+        "relation": "context",
+        "reason": "For units that retreated into a hex receiving Anti-Armor fire, withholding is forbidden and return fire barred. This rule does not require a Close Assault as well."
+      },
+      {
+        "target": "rule-14-44",
+        "relation": "incoming",
+        "reason": "Ordinarily withheld armor is exempt. The case cites §13.28 and limits armor losses to units with Armor Protection Ratings."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "September print p. 1 col. 3, sep1979-031, gives SP guns ordinary armor protection but excludes those barraging Back from absorbing or suffering Anti-Armor fire."
+      },
+      {
+        "target": "rule-14-48",
+        "relation": "context",
+        "reason": "September print p. 1 col. 3, sep1979-032, caps halftrack-motorized losses at two TOE points per Anti-Armor segment."
+      },
+      {
+        "target": "rule-15-12",
+        "relation": "context",
+        "reason": "Independently addresses entry into a hex under Close Assault. Non-Phasing defenders contribute no defensive ratings but count toward casualties."
+      },
+      {
+        "target": "rule-15-83",
+        "relation": "context",
+        "reason": "The defender adds previously retreated units’ Raw Assault Strength Points in the percentage calculation, then removes TOE to absorb Raw Points. The final absorption list names participants, pinned or withheld defenders."
+      }
+    ],
+    "addenda": [
+      "addendum-14-0"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "loss-basis",
+        "reading": "body",
+        "description": "§13.28 and §15.12 refer to TOE Strength Points while §15.83 uses Raw Assault Strength Points for the loss base.",
+        "alternatives": [
+          "Include retreated TOE directly in a percentage of TOE as described in §15.12.",
+          "Use retreated TOE to derive Raw Assault Strength for the percentage under §15.83, then convert losses to TOE."
+        ],
+        "proposed": null,
+        "impact": "Different ratings per TOE can change how many points the defender loses.",
+        "addenda": [
+          "addendum-14-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
