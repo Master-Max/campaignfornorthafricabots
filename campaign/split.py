@@ -16,10 +16,14 @@ STARTS = {
 }
 
 
-def split(pdf, output, index):
+def check_source(pdf):
     with pdf.open('rb') as f:
         if hashlib.file_digest(f, 'sha256').hexdigest() != DIGEST:
             raise ValueError('Page ranges are calibrated only for the supplied scan')
+
+
+def split(pdf, output, index):
+    check_source(pdf)
     output.mkdir(exist_ok=True, parents=True)
     chunks = []
     with pymupdf.open(pdf) as doc:

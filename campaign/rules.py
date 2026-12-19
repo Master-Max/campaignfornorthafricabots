@@ -200,6 +200,11 @@ def blocks(page, raw):
 
 
 def build(cache=Path('data/ocr')):
+    from campaign.ocr import cached, read_cache
+    pages = read_cache(cache)
+    for n in range(1, 91):
+        if not cached(cache, pages, n):
+            raise ValueError(f'OCR page {n} is missing or differs from its manifest')
     refs = reference()
     index = []
     for part in json.loads(Path('data/chunks.json').read_text())['chunks']:

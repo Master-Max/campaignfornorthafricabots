@@ -1,12 +1,16 @@
 """Cache OCR by original page and column. Use Tesseract 5 with English data."""
 import argparse
 from concurrent.futures import ProcessPoolExecutor
+import hashlib
+import json
 import os
 from pathlib import Path
 import subprocess
 
 import pymupdf
 from PIL import Image
+
+from campaign.split import check_source, DIGEST
 
 
 def columns(im, count):
@@ -27,8 +31,6 @@ def columns(im, count):
 def extract(job):
     pdf, n, dest = job
     path = dest / f'{n:03}.txt'
-    if path.exists():
-        return n
     with pymupdf.open(pdf) as doc:
         dpi = 150 if n >= 180 else 300
         pix = doc[n-1].get_pixmap(dpi=dpi, colorspace=pymupdf.csGRAY)
@@ -43,8 +45,51 @@ def extract(job):
         text = subprocess.run(args, input=raw, stdout=subprocess.PIPE, check=True,
                               env=dict(os.environ, OMP_THREAD_LIMIT='1')).stdout.decode()
         parts.append(text.strip())
-    path.write_text('\n\f\n'.join(parts)+'\n')
+    temp = path.with_suffix('.tmp')
+    temp.write_text('\n\f\n'.join(parts)+'\n')
+    temp.replace(path)
     return n
+
+
+def page_hash(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def read_cache(folder):
+    path = folder / 'index.json'
+    if not path.exists():
+        return {}
+    meta = json.loads(path.read_text())
+    if meta.get('source_sha256') != DIGEST or meta.get('schema') != 1:
+        raise ValueError(f'Incompatible OCR cache in {folder}. Choose a separate output directory.')
+    return meta['pages']
+
+
+def save_cache(folder, pages):
+    data = dict(schema=1, source_sha256=DIGEST, pages=pages)
+    temp = folder / 'index.tmp'
+    temp.write_text(json.dumps(data, sort_keys=True, indent=2)+'\n')
+    temp.replace(folder / 'index.json')
+
+
+def cached(folder, pages, page):
+    path = folder / f'{page:03}.txt'
+    return path.is_file() and path.stat().st_size > 0 and pages.get(path.name) == page_hash(path)
+
+
+def run(pdf, output, pages, jobs):
+    check_source(pdf)
+    output.mkdir(exist_ok=True, parents=True)
+    previous = read_cache(output)
+    pending = [p for p in dict.fromkeys(pages) if not cached(output, previous, p)]
+    if not pending:
+        return
+    with ProcessPoolExecutor(jobs) as pool:
+        for page in pool.map(extract, [(pdf, n, output) for n in pending]):
+            name = f'{page:03}.txt'
+            previous[name] = page_hash(output / name)
+            save_cache(output, previous)
+            print(page, flush=True)
 
 
 if __name__ == '__main__':
@@ -53,9 +98,8 @@ if __name__ == '__main__':
     parser.add_argument('--jobs', type=int, default=8)
     parser.add_argument('--output', type=Path, default=Path('build/ocr'))
     parser.add_argument('pages', type=int, nargs='*')
-    args = parser.parse_args()
-    args.output.mkdir(exist_ok=True, parents=True)
-    pages = args.pages or [*range(1,91), *range(96,182), *range(91,96)]
-    with ProcessPoolExecutor(args.jobs) as pool:
-        for page in pool.map(extract, [(args.pdf, n, args.output) for n in pages]):
-            print(page, flush=True)
+    args = parser.parse_intermixed_args()
+    pages = args.pages or list(range(1, 182))
+    if not all(1 <= p <= 181 for p in pages):
+        parser.error('OCR covers pages 1–181')
+    run(args.pdf, args.output, pages, args.jobs)
