@@ -5,6 +5,7 @@
 pub mod airfields;
 pub mod allowance;
 pub mod ammo;
+pub mod assault_chart;
 pub mod board;
 pub mod breakdown;
 pub mod calendar;
