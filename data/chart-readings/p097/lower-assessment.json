@@ -1,0 +1,43 @@
+{
+  "page": 97,
+  "clip": [0, 246, 612, 792],
+  "crop_sha256": "2e087dfd5e300368de1c4893234c2f4c26c0375ffefa2e10d2d336e1f24c4fd1",
+  "readers": {
+    "a": "8e79a2415b30c9820a758dc48b7c4fa095bf1cfe31d94f6bee023c2d5de7c245",
+    "b": "aff2e301086cd2060a65020c90e0ae1bf1e8cfb2b88cfaf21be41d17f00f84d8"
+  },
+  "disposition": "Original PDF inspected before both readings. Checked all 149 positions in 16 rows, titles, groups, labels and the result key. Readers agree throughout. Restore printed range punctuation as specified below. Print comparison only.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "11.4", "field": "columns",
+      "a": ["Type", "Text"], "b": ["Type", "Text"],
+      "scan": [],
+      "reason": "No column headings appear above the three prose sections. Retain Type and Text solely as lookup labels."
+    },
+    {
+      "chart": "12.6", "field": "rows/1-13/1-9",
+      "a": "..", "b": "..", "scan": "...",
+      "reason": "Three dots separate the two endpoints in all 85 ranges. Replace only the separator. Leave the 31 dashes and the single 66 at rows/3/3 intact."
+    }
+  ],
+  "charts": {
+    "11.4": {
+      "shape": [3, 2],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Raw and Actual Points",
+      "cases": ["11.32", "11.4"],
+      "finding": "Middle panel. Barrage: and Anti-armor: are stacked on the left. Close Assault heads the right without a colon. Each calculation prints × for raw points and ÷ 10 for actual points. Preserve singular Actual Anti-armor Point and the 2:1 Close Assault qualification."
+    },
+    "12.6": {
+      "shape": [13, 11],
+      "group_spans": [[1, 9]],
+      "markers": {},
+      "note_markers": {"*": ["notes/1"]},
+      "unit": "Sequential dice by Barrage Points and Target Class",
+      "cases": ["12.0", "12.6"],
+      "finding": "Bottom. Target Class labels at rows 2, 6, 9 and 12 cover Infantry 1–4, Armor 5–7, Gun 8–10 and Truck 11–13. Other class cells are blank. The asterisk follows Infantry in the result key. The first Truck column prints 11...66 and two dashes. Infantry column 6 goes from 11...16 to 21...44 and column 8 from 33...56 to 61...66. Both transitions are consecutive on sequential dice. Each of the 36 class and column combinations covers all 36 rolls exactly once."
+    }
+  }
+}
