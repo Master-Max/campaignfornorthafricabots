@@ -1,0 +1,1441 @@
+{
+  "rule-59-0": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "design",
+        "page": 76,
+        "column": 2,
+        "box_pt": [
+          215,
+          402,
+          392,
+          576
+        ],
+        "verbatim": "SCENARIOS\n[59.0] INTRODUCTION TO SCENARIOS\nCOMMENTARY:\nThere are five scenario groups in Campaign for North Africa. Each scenario group contains at least one separate game. Of course, one is for the playing of a campaign game. The groups cover what the designer felt were the most important — and most accessible, in terms of information — areas of the campaign. Specific battles, such as Gazala, were avoided as they did not fit within the concept of the game (operational). Each scenario is a self-contained game and each highlights certain problems.",
+        "confidence": "high"
+      },
+      {
+        "id": "selection",
+        "page": 76,
+        "column": 2,
+        "box_pt": [
+          215,
+          578,
+          392,
+          688
+        ],
+        "verbatim": "Those wishing to get the most out of CNA without becoming enmeshed in a lifetime occupation are advised to try the Rommel’s Arrival scenario — it is fast-moving and a lot of fun. It is also not too long or difficult (the small number of units involved keeps paperwork to a minimum). For those interested in seeing why trucks are so important and want to keep all their work in a small area, try the Italian scenario. For those interested in seeing a lot of units sit around doing nothing, try El Alamein — a remarkably boring situation (in game terms, if not historically).",
+        "confidence": "high"
+      },
+      {
+        "id": "preparation",
+        "page": 76,
+        "column": 2,
+        "box_pt": [
+          215,
+          689,
+          392,
+          762
+        ],
+        "verbatim": "Players should take great care in setting up each scenario, as a great deal of information is provided. The bigger scenarios could take 10 to 15 hours to prepare. A further word to the Africa buffs: given all the information in the game, it should be fairly easy to concoct your own situations and scenarios. Your major problem would be logistical information.",
+        "confidence": "high"
+      },
+      {
+        "id": "victory",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          37,
+          579,
+          175
+        ],
+        "verbatim": "On the subject of Victory Conditions, it is the designer’s feeling that, in a game of this size and scope, few Players will patiently battle through 100-200 hours of playing time and feel they have actually lost (or won). Finishing is an event in itself. The Victory Conditions have been thought out carefully, in light of not only what was actually accomplished, but also what had to be accomplished. Yet the conditions are somewhat general, especially the campaign game objectives. This is because outside considerations that could not possibly have been simulated had to be taken into effect. Any Player worth his salt will know whether he has accomplished what he set out to do without checking what we’ve told him he must do.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "design",
+        "readings": [
+          "design"
+        ],
+        "modality": "commentary",
+        "scope": "Operational coverage",
+        "normalized": "Each of five groups contains at least one self-contained game highlighting specific problems. One covers the campaign. Importance and available information drove selection, with individual engagements such as Gazala excluded on grounds of scale.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "selection",
+        "readings": [
+          "selection"
+        ],
+        "modality": "guidance",
+        "scope": "Choosing a scenario",
+        "normalized": "The designer recommends Rommel’s Arrival for speed and little paperwork, the Italian scenario for truck problems in a small area, and El Alamein for a situation with many idle units.",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Before setup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "preparation",
+        "readings": [
+          "preparation"
+        ],
+        "modality": "guidance",
+        "scope": "Preparation and custom scenarios",
+        "normalized": "Check setup information carefully. Large scenarios may take 10 to 15 hours to prepare. Logistics data are the main difficulty for players devising their own scenarios.",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Before play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "victory",
+        "readings": [
+          "victory"
+        ],
+        "modality": "commentary",
+        "scope": "Victory Conditions",
+        "normalized": "The designer discusses how players judge success after 100–200 hours. Conditions reflect both historical results and required accomplishments. Outside factors make campaign objectives especially general.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-11",
+        "relation": "context",
+        "reason": "Identifies the campaign group and describes the four shorter groups."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript moves SCENARIOS to the file opening and splits the paragraph after “Africa buffs:”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-1": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          178,
+          579,
+          204
+        ],
+        "verbatim": "CASES:\n[59.1] SCENARIO ORGANIZATION",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "definition",
+        "scope": "Scenario Organization",
+        "normalized": "Introduces the division into scenario groups and the information supplied for the first four.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-11",
+        "relation": "context",
+        "reason": "Group structure."
+      },
+      {
+        "target": "rule-59-12",
+        "relation": "context",
+        "reason": "Contents of groups one through four."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-11": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "groups",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          206,
+          579,
+          242
+        ],
+        "verbatim": "[59.11] The scenarios in CNA are divided into five groups. The first four of these groups deal with individual battles or offensives, and the fifth covers the campaign game.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "groups",
+        "readings": [
+          "groups"
+        ],
+        "modality": "definition",
+        "scope": "Five scenario groups",
+        "normalized": "Groups one through four cover individual battles or offensives. Group five covers the campaign game.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-0",
+        "relation": "context",
+        "reason": "The introduction explains the operational scale and gives Gazala as an excluded battle."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-12": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "contents",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          245,
+          579,
+          371
+        ],
+        "verbatim": "[59.12] Each of the first four scenario groups contains the following information:\na. Length of the scenarios in the group.\nb. Victory Conditions of the scenarios in the group.\nc. Initial location and strength of all land and air forces.\nd. Initial location and amount of all supplies.\ne. Initial location and number of all trucks.\nf. Forces available on Malta & Crete/Italy/Sicily.\ng. Abstractions necessary to play the scenarios without the Air and/or Logistics Games.\nh. Special rules for the individual scenarios.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "contents",
+        "readings": [
+          "contents"
+        ],
+        "modality": "definition",
+        "scope": "First four scenario groups",
+        "normalized": "Each group gives lengths, Victory Conditions, starting locations and strengths of land and air forces, locations and quantities of supplies and trucks, forces on Malta and Crete/Italy/Sicily, abstractions for omitting Air, Logistics or both, and individual special rules.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-11",
+        "relation": "context",
+        "reason": "Distinguishes the fifth group."
+      },
+      {
+        "target": "rule-59-6",
+        "relation": "context",
+        "reason": "Abstraction instructions for omitted games."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-2": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "roster",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          380,
+          579,
+          483
+        ],
+        "verbatim": "[59.2] HOW TO READ THE SCENARIO SET-UPS\nBasically, all air and land units, supplies, and trucks available at the start of a scenario are listed by hex location. Generally, the parent unit will be listed, and Players must refer to the appropriate OA Chart to determine which subordinate units are assigned to that parent unit. Whenever a given unit has a composition different from the one listed on the OA Chart, that is noted in parentheses.",
+        "confidence": "high"
+      },
+      {
+        "id": "hexes",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          486,
+          579,
+          531
+        ],
+        "verbatim": "Hex Location. If more than one hex is listed for a given group of units, the Player may divide the listed units between the hexes in any way he chooses, so long as stacking limitations are not exceeded.",
+        "confidence": "high"
+      },
+      {
+        "id": "type",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          534,
+          579,
+          598
+        ],
+        "verbatim": "Unit Type. If not apparent from the name, this is noted with an abbreviation. Where noted, it is always the first item enclosed in parentheses.\nI = infantry; R = reconnaissance (recce); T = tank; Ar = artillery; AT = anti-tank; AA = anti-air; HQ = headquarters (the headquarters counter only).",
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          600,
+          579,
+          646
+        ],
+        "verbatim": "Parent of Listed Unit. If the listed unit has been assigned to a parent unit (whether or not it still is), that parent unit’s designation is listed, in bold type, as it appears on the listed unit’s counter. This is to facilitate identification of the listed unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "less",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          648,
+          579,
+          684
+        ],
+        "verbatim": "Listed Unit Lacks Subordinate Units Originally Assigned. All such subtractions from what is listed on the OA Chart are noted after the indicator “Less.”",
+        "confidence": "high"
+      },
+      {
+        "id": "assigned",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          687,
+          579,
+          723
+        ],
+        "verbatim": "Listed Unit Includes Subordinate Units Not Originally Assigned. All such additional units (which may be detached) are listed after the indicator “Assg.”",
+        "confidence": "high"
+      },
+      {
+        "id": "detached",
+        "page": 76,
+        "column": 3,
+        "box_pt": [
+          400,
+          726,
+          579,
+          763
+        ],
+        "verbatim": "Assigned Subordinate Units Are Detached. These are listed under the parent unit after the indicator “Det.” Of course, they are listed separately in the hex(es) they themselves are in.",
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          38,
+          208,
+          73
+        ],
+        "verbatim": "Listed Unit Has Entirely New/Different Roster of Assigned Units from Those Listed on OA Chart. All subordinate units listed after indicator “Consists of.”",
+        "confidence": "high"
+      },
+      {
+        "id": "nested",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          77,
+          208,
+          104
+        ],
+        "verbatim": "Note. Whenever a unit inside parentheses requires expanded explanation, that explanation is enclosed inside double parentheses: e.g., ((....)).",
+        "confidence": "high"
+      },
+      {
+        "id": "excess",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          106,
+          208,
+          170
+        ],
+        "verbatim": "Listed Unit Exceeds Formation Organization Limits. Such units may operate normally, including being themselves assigned and/or attached, with the exception that no new subordinate units may be assigned or attached to them, and should any units be detached, no new ones may be attached in violation of the limits.",
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          173,
+          208,
+          199
+        ],
+        "verbatim": "Listed Unit Includes Subordinate Units Attached But Not Assigned. All such units are listed after the abbreviation “Att.”",
+        "confidence": "high"
+      },
+      {
+        "id": "reorganize",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          203,
+          208,
+          274
+        ],
+        "verbatim": "Disposition of the Units in a Hex. All units listed to begin in the same hex may be organized as the owning Player chooses, within the limits of the Formation Organization rules and stacking limitations. In other words, units in the same hex may be freely detached or attached to each other at the start of the scenario, in any fashion deemed desirable.",
+        "confidence": "high"
+      },
+      {
+        "id": "trucks",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          278,
+          208,
+          304
+        ],
+        "verbatim": "Trucks. All listed trucks are first line trucks and must be assigned to the units in the hex, in any manner deemed desirable.",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          308,
+          208,
+          398
+        ],
+        "verbatim": "Abbreviations Used in Scenario Set-Ups.\nDiv = division; Bde = brigade; Regt = regiment; Bn = battalion; Coy = company; In = Indian; Gds = Guards; RTR = Royal Tank Regiment; RHA = Royal Horse Artillery; Hus = Hussars; SA = South African; NZ = New Zealand;Cp = Conps; CLY = County of London Yeomanry; Gaf = Garrison troops; CCNN = Blackshirts; • = no parent organization.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "locations",
+        "readings": [
+          "roster"
+        ],
+        "modality": "definition",
+        "scope": "Starting lists",
+        "normalized": "Initial air and land units, supplies and trucks are generally listed by hex. Unit entries usually name the parent. Parentheses indicate deviations from the OA Chart.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "roster",
+        "readings": [
+          "roster"
+        ],
+        "modality": "requirement",
+        "scope": "Subordinate assignments",
+        "normalized": "Consult the appropriate OA Chart to identify the parent’s assigned units.",
+        "actor": [
+          "Players"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": [
+          "A parent unit is listed."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Apply parenthetical changes to the chart composition."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "hexes",
+        "readings": [
+          "hexes"
+        ],
+        "modality": "permission",
+        "scope": "Group with multiple listed hexes",
+        "normalized": "Divide the listed units among those hexes as desired within stacking limits.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": [
+          "More than one hex is listed for the group."
+        ],
+        "legal_choices": [
+          "Any distribution across listed hexes that respects stacking."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "type",
+        "readings": [
+          "type"
+        ],
+        "modality": "definition",
+        "scope": "First parenthetical item",
+        "normalized": "When the name does not establish type, the first parenthetical abbreviation gives it. I means infantry, R reconnaissance, T tank, Ar artillery, AT anti-tank, AA anti-air and HQ the headquarters counter alone.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "readings": [
+          "parent"
+        ],
+        "modality": "definition",
+        "scope": "Counter identification",
+        "normalized": "Bold type repeats the parent designation from the counter even if that assignment has ended.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "less",
+        "readings": [
+          "less"
+        ],
+        "modality": "definition",
+        "scope": "OA Chart deductions",
+        "normalized": "Remove the subordinates following Less from the chart roster.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assigned",
+        "readings": [
+          "assigned"
+        ],
+        "modality": "definition",
+        "scope": "Additional assignments",
+        "normalized": "Assg. adds subordinates absent from the original roster. These units may be detached.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "detached",
+        "readings": [
+          "detached"
+        ],
+        "modality": "definition",
+        "scope": "Detached assignments",
+        "normalized": "Det. under the parent identifies assigned but detached units. Their separate hex entries give their locations.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The parent and hex listings refer to the same detached units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "readings": [
+          "replacement"
+        ],
+        "modality": "definition",
+        "scope": "Replacement roster",
+        "normalized": "The indicator “Consists of” introduces the full set of assigned subordinates in place of the OA Chart roster.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "nested",
+        "readings": [
+          "nested"
+        ],
+        "modality": "definition",
+        "scope": "Expanded notes",
+        "normalized": "Double parentheses enclose explanations of units already inside parentheses.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "notation",
+        "readings": [
+          "nested"
+        ],
+        "modality": "example",
+        "scope": "Expanded notes",
+        "normalized": "The printed example is ((....)).",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "excess",
+        "readings": [
+          "excess"
+        ],
+        "modality": "permission",
+        "scope": "Listed formation above organization limits",
+        "normalized": "An over-limit formation can operate normally and can itself be assigned, attached or both.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "While the listed formation exceeds the limits",
+        "preconditions": [
+          "The setup lists an over-limit formation."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Restrictions on new subordinates remain in force."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "additions",
+        "readings": [
+          "excess"
+        ],
+        "modality": "prohibition",
+        "scope": "Over-limit parent",
+        "normalized": "Do not assign or attach new subordinate units to the over-limit formation.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "While above the limits",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "after-detachment",
+        "readings": [
+          "excess"
+        ],
+        "modality": "prohibition",
+        "scope": "New attachments after detachment",
+        "normalized": "Do not attach new units in violation of the limits after any detachments.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "After detachment",
+        "preconditions": [
+          "The listed formation began above the limits."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "readings": [
+          "attached"
+        ],
+        "modality": "definition",
+        "scope": "Attachment only",
+        "normalized": "Att. lists attached subordinates without assignment.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "reorganize",
+        "readings": [
+          "reorganize"
+        ],
+        "modality": "permission",
+        "scope": "Units listed to start together",
+        "normalized": "The owner may reorganize units starting in the same hex within Formation Organization and stacking limits.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": [
+          "Units are listed to start in the same hex."
+        ],
+        "legal_choices": [
+          "Detach units.",
+          "Attach units to one another."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Observe the separate restrictions on over-limit formations."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "trucks",
+        "readings": [
+          "trucks"
+        ],
+        "modality": "requirement",
+        "scope": "Trucks in hex listings",
+        "normalized": "Treat all trucks in these listings as first line and assign them to units in their hex.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": [
+          "Any allocation among units in the hex."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "readings": [
+          "key"
+        ],
+        "modality": "definition",
+        "scope": "Scenario abbreviations",
+        "normalized": "Div, Bde, Regt, Bn and Coy mean division, brigade, regiment, battalion and company. In, Gds, RTR, RHA, Hus, SA and NZ identify Indian, Guards, Royal Tank Regiment, Royal Horse Artillery, Hussars, South African and New Zealand. CLY means County of London Yeomanry, Gaf Garrison troops and CCNN Blackshirts. A bullet denotes no parent organization. The original prints Conps for Cp.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-0",
+        "relation": "context",
+        "reason": "Stacking limits constrain placement and organization."
+      },
+      {
+        "target": "rule-19-1",
+        "relation": "context",
+        "reason": "Assignment and attachment differ."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "context",
+        "reason": "Formation Organization Chart."
+      },
+      {
+        "target": "rule-19-4",
+        "relation": "context",
+        "reason": "Attachment and detachment restrictions."
+      },
+      {
+        "target": "rule-59-42",
+        "relation": "context",
+        "reason": "Confirms the first-line land deployment scope and free allocation within the hex."
+      },
+      {
+        "target": "rule-59-6",
+        "relation": "context",
+        "reason": "Abstract games modify handling of setup resources."
+      },
+      {
+        "target": "rule-19-41",
+        "relation": "context",
+        "reason": "Attachment during play costs one Capability Point for each participant in this case."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript joins the Att. paragraph to Disposition of the Units in a Hex. The scan separates them.",
+      "The supplied scan and transcript both read “Cp = Conps”. September 1979 print correction §59.2 (sep1979-109, grog.pdf p. 4, column 1 continuing in column 2) gives Cp as Corps and TOE as Table of Organization and Equipment, qualifying the literal expansion because usage in the game is loose. The separate retyping locates this on p. 3, column 3."
+    ],
+    "issues": [
+      {
+        "id": "restored-limits",
+        "reading": "excess",
+        "description": "When does the ban on new subordinates end after detachments restore compliance?",
+        "alternatives": [
+          "The listed formation remains barred from all new assignments and attachments.",
+          "Once back within limits, it may accept new attachments within those limits. The last sentence does not expressly restore assignments."
+        ],
+        "impact": "Determines whether a formerly over-limit formation can take replacement attachments.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      },
+      {
+        "id": "setup-cost",
+        "reading": "reorganize",
+        "description": "Does “freely” waive ordinary attachment costs during setup?",
+        "alternatives": [
+          "Setup reorganization is free of Capability Point costs.",
+          "Choice of organization is free but ordinary attachment costs still apply."
+        ],
+        "impact": "Changes initial Capability Point accounting for units reorganized in their starting hex.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-59-3": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          409,
+          208,
+          418
+        ],
+        "verbatim": "[59.3] INITIAL AIR STRENGTHS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "definition",
+        "scope": "Initial Air Strengths",
+        "normalized": "Introduces the starting air inventories, deployment choices, aircraft condition and first-stage maintenance restriction.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-31",
+        "relation": "context",
+        "reason": "Defines the contents and geographical divisions of the lists."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-31": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "inventory",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          419,
+          208,
+          484
+        ],
+        "verbatim": "[59.31] Each scenario lists the starting Axis and Allied plane types, numbers, pilots, air facilities, and squadron ground support units. This listing is divided into forces available in North Africa and Malta for the Allied Player and to forces available in North Africa and Sicily/Italy/Crete for the Axis Player.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "inventory",
+        "readings": [
+          "inventory"
+        ],
+        "modality": "definition",
+        "scope": "Scenario air inventories",
+        "normalized": "Each scenario lists initial plane types and numbers, pilots, air facilities and squadron ground support units for each side.",
+        "actor": null,
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "areas",
+        "readings": [
+          "inventory"
+        ],
+        "modality": "definition",
+        "scope": "Geographical divisions",
+        "normalized": "Allied forces are listed for North Africa and Malta. Axis forces are listed for North Africa and Sicily/Italy/Crete.",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-59-12",
+        "relation": "context",
+        "reason": "Lists the offshore forces among group contents."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-32": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "ready",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          488,
+          208,
+          506
+        ],
+        "verbatim": "[59.32] Planes are listed by type, with the ready planes indicated as a portion of the total available.",
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          506,
+          208,
+          533
+        ],
+        "verbatim": "All planes (refitted or not) are considered to begin a scenario fueled and armed (at no cost to the supplies available).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ready",
+        "readings": [
+          "ready"
+        ],
+        "modality": "definition",
+        "scope": "Aircraft counts by type",
+        "normalized": "Ready aircraft are a subset of the total available for each type.",
+        "actor": null,
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "readings": [
+          "fuel"
+        ],
+        "modality": "consequence",
+        "scope": "Every starting aircraft",
+        "normalized": "All planes begin fueled and armed, whether refitted or not, without drawing on available supplies.",
+        "actor": null,
+        "timing": "At scenario start",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Available supplies",
+            "quantity": "0",
+            "unit": "supply points",
+            "per": "starting plane"
+          }
+        ],
+        "effects": [
+          "Aircraft start fueled and armed.",
+          "Available supplies remain unchanged."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-38-0",
+        "relation": "context",
+        "reason": "Readiness also requires refitting. Starting fuel and arms alone do not establish readiness."
+      },
+      {
+        "target": "rule-59-36",
+        "relation": "context",
+        "reason": "First-stage maintenance restriction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-33": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "distribution",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          536,
+          208,
+          571
+        ],
+        "verbatim": "[59.33] Planes may be distributed among the squadron ground support units as the owning Player desires within the restrictions on squadron composition listed in Case 35.2.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "distribution",
+        "readings": [
+          "distribution"
+        ],
+        "modality": "permission",
+        "scope": "Starting plane allocations",
+        "normalized": "Allocate planes among squadron ground support units subject to Case 35.2.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": [
+          "Any distribution meeting the squadron composition restrictions."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-35-2",
+        "relation": "explicit",
+        "reason": "The printed reference governs squadron composition."
+      },
+      {
+        "target": "rule-35-21",
+        "relation": "context",
+        "reason": "Aircraft classes, exceptions and the recommendation to use one type."
+      },
+      {
+        "target": "rule-35-23",
+        "relation": "context",
+        "reason": "Nationality determines ready and reserve limits."
+      },
+      {
+        "target": "rule-35-28",
+        "relation": "context",
+        "reason": "Italian and German aircraft restrictions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The referenced composition rules include §35.23. September 1979 correction and clarification sep1979-072 (grog.pdf p. 2, column 2) favors the chart book’s initial British capacity of 12 ready and 4 reserve over the rulebook’s 15 and 5. The retyping places this on p. 2, column 3."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-34": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "pilots",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          575,
+          208,
+          593
+        ],
+        "verbatim": "[59.34] Pilots may be assigned to planes and squadrons as the owning Player desires.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pilots",
+        "readings": [
+          "pilots"
+        ],
+        "modality": "permission",
+        "scope": "Initial pilot allocation",
+        "normalized": "The owner may assign pilots to planes and squadrons as desired.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose plane and squadron assignments."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-35-24",
+        "relation": "context",
+        "reason": "Fighter and fighter-bomber pilots are normally assigned to squadrons and receive specific planes when flying missions."
+      },
+      {
+        "target": "rule-40-1",
+        "relation": "context",
+        "reason": "Pilot rules referenced by §35.24."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "fighter-pilots",
+        "reading": "pilots",
+        "description": "Does the setup choice override §35.24 for fighter and fighter-bomber pilots?",
+        "alternatives": [
+          "Allow individual plane assignments at setup as a special case.",
+          "Assign these pilots to squadrons only until missions, retaining §35.24."
+        ],
+        "impact": "Determines which initial pilot-to-aircraft links may be recorded.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-59-35": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "facilities",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          596,
+          208,
+          632
+        ],
+        "verbatim": "[59.35] Squadron ground support units may be placed on any of the air facilities owned by the Player. However the number of SGSU’s may not exceed an air facility’s readying capability.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "facilities",
+        "readings": [
+          "facilities"
+        ],
+        "modality": "permission",
+        "scope": "Initial SGSU placement",
+        "normalized": "Place squadron ground support units on air facilities the player owns.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose any owned facility within its readying limit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capacity",
+        "readings": [
+          "facilities"
+        ],
+        "modality": "prohibition",
+        "scope": "Each owned air facility",
+        "normalized": "The number of SGSUs placed at a facility may not exceed its readying capability.",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At scenario setup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-36-14",
+        "relation": "context",
+        "reason": "Distinguishes reduced operating capacity from the number of SGSUs that may remain at an airfield after damage."
+      },
+      {
+        "target": "rule-36-2",
+        "relation": "context",
+        "reason": "Landing strip capacity."
+      },
+      {
+        "target": "rule-36-3",
+        "relation": "context",
+        "reason": "Flying boat basin capacity and aircraft restrictions."
+      },
+      {
+        "target": "rule-38-0",
+        "relation": "context",
+        "reason": "Current squadron capacity limits maintenance."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-59-36": {
+    "author": "scenario-setup-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "maintenance",
+        "page": 77,
+        "column": 1,
+        "box_pt": [
+          31,
+          635,
+          208,
+          654
+        ],
+        "verbatim": "[59.36] Maintenance may not be performed onplanes during the first OpStage of a Scenario.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "maintenance",
+        "readings": [
+          "maintenance"
+        ],
+        "modality": "prohibition",
+        "scope": "Maintenance on planes",
+        "normalized": "Neither side may perform aircraft maintenance during the first OpStage of a scenario.",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "First OpStage of the scenario",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-38-0",
+        "relation": "context",
+        "reason": "Defines aircraft maintenance and readying."
+      },
+      {
+        "target": "rule-59-32",
+        "relation": "context",
+        "reason": "Even unrefitted planes begin fueled and armed."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan and transcript print “onplanes” without a space. The normalized clause reads “on planes”."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
