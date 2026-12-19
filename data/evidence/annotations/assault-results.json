@@ -43,7 +43,13 @@
       "The heading is printed in capitals and set in title case in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "P. 24 middle introduces the table procedure. The chart pointer follows at §15.79.",
+      "digest": "14fb7e5ee8d8ecd400504f817d9ff739f60ba5ad9c2459f41c8d1ff6d81f8a4c"
+    }
   },
   "rule-15-71": {
     "author": "s10-assault-results-reader",
@@ -121,7 +127,13 @@
       "“added three different ways” describes three uses. §15.73a reads the dice sequentially and b–c reuse the same sum."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "One pair per player, with the extra capture die in §15.73d. The three uses include sequential reading.",
+      "digest": "d091e5df3bf057260942d819c9ae21ee7e540301ad181e2bedde81a5118bf210"
+    }
   },
   "rule-15-72": {
     "author": "s10-assault-results-reader",
@@ -205,7 +217,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "P. 99 confirms differential columns, loss rows, separate Eng and Retreat panels and Capt checks on both sides.",
+      "digest": "cd5014ab468646d2eb8452a4eb80887290c9a4bc2b6c436f744a78642e3ed206"
+    }
   },
   "rule-15-73": {
     "author": "s10-assault-results-reader",
@@ -416,7 +434,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Checked the column join and +3 examples. Attacker 34 gives 5%, sum 7 misses Eng. Defender 12 gives 20%, sum 3 triggers Capt and 4 gives 50% on p. 98. September §15.27 confirms addition.",
+      "digest": "21da2f87897e8f60fb352b0fb715ba588e87907ce7955e4c5b11da5c77b03340"
+    }
   },
   "rule-15-74": {
     "author": "s10-assault-results-reader",
@@ -486,7 +510,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve the difference between a Retreat result here and actual retreat in the ENG note. Determine priority if the defender stays through losses or the city exception.",
+      "digest": "3b3feb520d1e3f7d476281475f7094d8db0b174c7e1daa0b0babc90eea69a92c"
+    }
   },
   "rule-15-75": {
     "author": "s10-assault-results-reader",
@@ -533,7 +563,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Both players use their own pair and panel at the same differential.",
+      "digest": "f2e54e1f538d4b006ec466f0611cff897f29dcd08a66ed8b0329754b16bce94e"
+    }
   },
   "rule-15-76": {
     "author": "s10-assault-results-reader",
@@ -583,7 +619,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Zero loss leaves Engaged and Retreat possible. The scan uses may.",
+      "digest": "dbedf23012368a0b0742f36697afa6e1b3cb637c353a2113098d269b5af5d328"
+    }
   },
   "rule-15-77": {
     "author": "s10-assault-results-reader",
@@ -671,7 +713,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "The three Overrun bands on p. 99 begin at +11 and continue beyond +17. Defender losses round up.",
+      "digest": "64c3203d471740263c4f56e5398acbd0e70d5f14d5f313f5d4fc0acd0b0c2e69"
+    }
   },
   "rule-15-78": {
     "author": "s10-assault-results-reader",
@@ -715,7 +763,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "The passage comments on learning and variety without imposing another procedure.",
+      "digest": "29838013fc9e2569e2d8dae1b5b2dd5e715012982ede0e371b03548e85f57ba9"
+    }
   },
   "rule-15-79": {
     "author": "s10-assault-results-reader",
@@ -996,7 +1050,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Correct the gap box. It clips both upper endpoints. [210,382,236,410] shows 24-33 and 41-52 on p. 99. Keep the +2 gap, +4 overlap, separate September correction and conflicting CAPT locator open.",
+      "digest": "9806668f7ec02e612b2dfa892006461bf344fd19da98255f6e0fb92728009912"
+    }
   },
   "rule-15-8": {
     "author": "s10-assault-results-reader",
@@ -1042,7 +1102,13 @@
       "The heading is printed in capitals and set in title case in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "P. 24 right confirms the heading. The Eng illustration belongs with the next case.",
+      "digest": "0356b49d829ab8404c5a88d5d2de52c76756010b942d5b2af03e057fd80b153d"
+    }
   },
   "rule-15-81": {
     "author": "s10-assault-results-reader",
@@ -1198,7 +1264,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Confirmed the Eng marker, end of Operations Stage removal and continued adjacency for Contact. Preserve the Probe exception.",
+      "digest": "56a949200b440fd69d3585e93c255b11106a4d3ecc826ce39985de96e3870b74"
+    }
   },
   "rule-15-82": {
     "author": "s10-assault-results-reader",
@@ -1329,7 +1401,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Confirmed minimum movement and final distance, recommended direction, withheld units, CP cost, extra 10% per missing hex and the major-city option.",
+      "digest": "44ab4813f5c52b95bda811f63d1ccc3c2cf8a5698e63733d8e788a26463bb444"
+    }
   },
   "rule-15-83": {
     "author": "s10-assault-results-reader",
@@ -1530,7 +1608,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep proportional remainders open. Distinguish previously retreated defenders included in b from the absorption list in d. Reconcile §15.12 and §13.28 before allocating losses.",
+      "digest": "c9c75e4bddf750391a3200f0e79522f6398963db319b1bf3186b51a93e5ff265"
+    }
   },
   "rule-15-84": {
     "author": "s10-assault-results-reader",
@@ -1664,7 +1748,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Part b exempts AA/Flak. Determine whether c carries that exemption into Overrun when it refers to b but names all defending guns.",
+      "digest": "0ae3320510d268bb78ad4ac6be0efaff9fd952a43d53ade53946474598dfe199"
+    }
   },
   "rule-15-85": {
     "author": "s10-assault-results-reader",
@@ -1744,7 +1834,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Upward rounding and transfer follow §§15.83–15.84. Acceptance leaves the calculation base in §15.86 open. P. 45 limits prisoner information.",
+      "digest": "c90cc75b11f2db373b0070083463732cef9eccb5e48840ce1922ea8b740e6d4c"
+    }
   },
   "rule-15-86": {
     "author": "s10-assault-results-reader",
@@ -1935,7 +2031,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep b’s eliminated TOE and c’s Raw Assault basis distinct. P. 26 uses 10 Raw lost, 4 Raw captured and two infantry TOE. Its die percentage is independently disputed.",
+      "digest": "d3ab870377355144638d2855b62b98de8395705b48b7e9d9b42f1f2bb5fe12b9"
+    }
   },
   "rule-15-87": {
     "author": "s10-assault-results-reader",
@@ -2006,7 +2108,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Reconcile the player-wide committed TOE denominator and all involved recipients with the unit and formation wording in §6.21. Both sides can qualify.",
+      "digest": "6beb44095cb1f0a76b9814889f1051a94257321981ab266f7b79c5c161e17535"
+    }
   },
   "rule-15-88": {
     "author": "s10-assault-results-reader",
@@ -2090,7 +2198,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "September §15.88 confirms automatic surrender on assault at −17 and distinguishes enemy movement adjacent at −26. The ammunition alternative is also printed.",
+      "digest": "98571e8676e63c2f09334fbae11489389ee9dbf491a993bd527c5376c0259930"
+    }
   },
   "rule-15-89": {
     "author": "s10-assault-results-reader",
@@ -2196,7 +2310,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Retain die 4 as 50% on p. 98 and in §15.73d alongside 33% on p. 26. The table gives 33% on 3. No correction found.",
+      "digest": "603c45679cadebd8f70a7117434d7955e1f5f191286c7d9b3f465aebbf2ebeae"
+    }
   },
   "rule-15-9": {
     "author": "s10-assault-results-reader",
@@ -2242,7 +2362,13 @@
       "The heading is printed in capitals and set in title case in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "P. 25 middle starts Probes after the plural table pointer.",
+      "digest": "9776573401be2a58f74d3e620c8d2fe272d535f6e5f0f878e444840391b8c5ce"
+    }
   },
   "rule-15-91": {
     "author": "s10-assault-results-reader",
@@ -2303,7 +2429,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "The test is strictly below half and includes other attacks. September corrects the §15.25 example and limits §10.3 to the phasing side.",
+      "digest": "53cb33e4b94c2af4d82aa61ce4456edffdb68c15c995c4a324caaf6b52829449"
+    }
   },
   "rule-15-92": {
     "author": "s10-assault-results-reader",
@@ -2359,7 +2491,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "The unit count permission remains subject to §15.91’s strength restriction.",
+      "digest": "05b082c9b1c5bab666b4fba6c7d2ead999485bc92cd14fcad80e86dea327c16b"
+    }
   },
   "rule-15-93": {
     "author": "s10-assault-results-reader",
@@ -2422,7 +2560,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Both sides ignore Engaged and avoid Contact. The separate Recce reduction remains open.",
+      "digest": "99aa8330f4b8561a17b6a2c6a5d708a8a142d9556a28c10b7c7f088b1b36ffbc"
+    }
   },
   "rule-15-94": {
     "author": "s10-assault-results-reader",
@@ -2507,7 +2651,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Correct the §14.27 reference. P. 45 allows a Phasing unit’s TOE points to go into different hexes even if all engage in one combat type. It does not grant a split between phases. The announcement and assignment timings match p. 25.",
+      "digest": "4fe924f2376293cc2c7bf8d0bd0db98cbfae210cdb2298324f1e3d044f421392"
+    }
   },
   "rule-15-95": {
     "author": "s10-assault-results-reader",
@@ -2571,7 +2721,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "changes_requested",
+      "notes": "Retain the ambiguity between a proportional reduction and ten percentage points. The scan specifies neither the calculation step nor rounding.",
+      "digest": "e51ff1feb348dec7e431b3735809ba14015dbf447c3efc902ea50af3f01142b5"
+    }
   },
   "rule-15-96": {
     "author": "s10-assault-results-reader",
@@ -2634,6 +2790,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-results-independent-scan-reviewer",
+      "at": "2026-12-19T16:18:49-05:00",
+      "outcome": "accepted",
+      "notes": "Worse than −3 excludes equality. This defense cost uses Final Adjusted Differential, distinct from the Basic Differential in §10.31.",
+      "digest": "33cbe23057c8a62a37fa0ee020a7a1e1ec4015743b154e4993816c3ee81a64b1"
+    }
   }
 }
