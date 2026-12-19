@@ -54,7 +54,13 @@
       "The heading occupies two lines in print. No separate rule text intervenes before §5.1. No direct §5.0 changes found in the at-press addenda (PDF pp. 45–46) or September 1979 print (pp. 1–4)."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-land-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the two-line heading and definition on p. 11 right, the transition to §5.1 and both amendment sets. No direct change found.",
+      "at": "2026-12-19T20:56:42+00:00",
+      "digest": "a77570d9d523979fa31b5cc8e810a59005aa63c2395117fd7cb6390ae599a227"
+    }
   },
   "rule-5-2": {
     "author": "s08-land-outline-first-reader",
@@ -1952,6 +1958,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-land-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Checked all 30 readings and 53 clauses against pp. 11–12, the at-press addenda and September print. Preserve the printed order, roles, (2.10) and two-turn wording. Obtain dispositions for all nine issues before acceptance. See docs/land-sequence-review.md.",
+      "at": "2026-12-19T20:56:42+00:00",
+      "digest": "da365e182614050829a31f588984bcf62fb89e00b819792ffcfcd7f66a89940c"
+    }
   }
 }
