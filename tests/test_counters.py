@@ -94,6 +94,58 @@ class CounterArchiveTests(unittest.TestCase):
         self.assertEqual(self.items["s09-r01-c11"]["back"]["label"], "Contact")
         self.assertEqual(self.items["s09-r04-c02"]["back"]["label"], "Blank")
 
+    def test_reviewed_faces(self):
+        def ids(section, *ranges):
+            return {f"s{section:02}-r{r:02}-c{c:02}"
+                    for r, lo, hi in ranges for c in range(lo, hi + 1)}
+
+        evidence = {k: v["face_evidence"] for k, v in self.items.items() if "face_evidence" in v}
+        pipeline = ids(9, (6, 12, 19))
+        rail = ids(9, (3, 16, 20))
+        road = ids(9, (4, 11, 20))
+        for k in pipeline:
+            self.assertEqual(self.items[k]["label"], "Destroyed Pipeline")
+            self.assertEqual(evidence[k]["back"]["printed_text"],
+                             "Off Road" if self.items[k]["column"] <= 15 else "In Training")
+        for k in rail | road:
+            self.assertEqual(self.items[k]["back"]["label"],
+                             "Destroyed Railroad" if k in rail else "Destroyed Road")
+        guards = ids(9, (3, 1, 1), (4, 1, 1), (5, 1, 6), (6, 1, 4))
+        camps = ids(9, (6, 5, 6), (7, 1, 4))
+        prisoners = ids(9, (7, 5, 6), (8, 1, 6), (9, 1, 4), (10, 1, 4))
+        mines = ids(9, (5, 7, 11), (6, 7, 11), (7, 7, 12), (8, 7, 12),
+                    (9, 5, 12), (10, 5, 12))
+        dummy = ids(9, (6, 11, 11), *((r, 11, 12) for r in range(7, 11)))
+        for k in guards | camps | prisoners | mines:
+            front, back = evidence[k]["front"], evidence[k]["back"]
+            if k in mines:
+                self.assertEqual(back["caption"], "Dummy Minefield" if k in dummy else "Real Minefield")
+                self.assertEqual(self.items[k]["back"]["label"] == "Blank", k in dummy)
+            else:
+                self.assertEqual(front["side"], "Axis")
+                self.assertEqual(front["printed_text"], back["printed_text"])
+            for face in ([front, back] if k in mines else [back]):
+                self.assertEqual(face["printed_legend"], "ALLIES")
+                self.assertEqual(face["side"], "Commonwealth")
+                self.assertEqual(face["amendment"], {"page": 46, "section": "9A"})
+        strips = ids(3, (1, 11, 20), (2, 11, 20))
+        taps = ids(9, (2, 11, 20), (3, 11, 15))
+        for k in strips | taps:
+            face = "front" if k in strips else "back"
+            self.assertEqual(evidence[k][face]["status"], "provisional")
+            row = self.items[k]
+            self.assertEqual(row["label"] if k in strips else row["back"]["label"],
+                             "Track" if k in strips else "Tap and skull")
+        units = {"s02-r01-c13": "2A", "s04-r09-c17": "4B",
+                 "s05-r09-c12": "5A", "s08-r06-c03": "8A"}
+        for k, section in units.items():
+            self.assertEqual(evidence[k]["front"]["amendment"]["section"], section)
+        sgsu = "s03-r10-c09"
+        self.assertEqual(self.items[sgsu]["label"], "SGSU 2nd")
+        self.assertEqual(evidence[sgsu]["front"]["allowance"], "20")
+        self.assertEqual(set(evidence), pipeline | rail | road | guards | camps | prisoners |
+                         mines | strips | taps | set(units) | {sgsu})
+
     def test_export(self):
         with tempfile.TemporaryDirectory() as directory:
             svg = Path(directory) / "face.svg"

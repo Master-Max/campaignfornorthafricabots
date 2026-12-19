@@ -4917,7 +4917,17 @@
       "side": "Axis",
       "faction": "Italian",
       "kind": "Ground unit",
-      "label": "30 GaF"
+      "label": "30 GaF",
+      "face_evidence": {
+        "front": {
+          "printed_mark": "No HQ stripe (Bardia)",
+          "amendment": {
+            "page": 46,
+            "section": "2A",
+            "corrected_mark": "Add HQ stripe"
+          }
+        }
+      }
     },
     {
       "id": "s02-r01-c14",
@@ -9471,7 +9481,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c12",
@@ -9494,7 +9511,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c13",
@@ -9517,7 +9541,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c14",
@@ -9540,7 +9571,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c15",
@@ -9563,7 +9601,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c16",
@@ -9586,7 +9631,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c17",
@@ -9609,7 +9661,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c18",
@@ -9632,7 +9691,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c19",
@@ -9655,7 +9721,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r01-c20",
@@ -9678,7 +9751,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c01",
@@ -9931,7 +10011,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c12",
@@ -9954,7 +10041,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c13",
@@ -9977,7 +10071,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c14",
@@ -10000,7 +10101,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c15",
@@ -10023,7 +10131,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c16",
@@ -10046,7 +10161,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c17",
@@ -10069,7 +10191,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c18",
@@ -10092,7 +10221,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c19",
@@ -10115,7 +10251,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r02-c20",
@@ -10138,7 +10281,14 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Track"
+      "label": "Track",
+      "face_evidence": {
+        "front": {
+          "status": "provisional",
+          "candidate": "Pipeline",
+          "rule": "52.25"
+        }
+      }
     },
     {
       "id": "s03-r03-c01",
@@ -13565,7 +13715,15 @@
       "side": "Axis",
       "faction": "Italian",
       "kind": "SGSU",
-      "label": "SGSU 2"
+      "label": "SGSU 2nd",
+      "face_evidence": {
+        "front": {
+          "archive_label": "SGSU 2",
+          "printed_text": "SGSU 2nd 20",
+          "allowance": "20",
+          "rule": "4.21"
+        }
+      }
     },
     {
       "id": "s03-r10-c10",
@@ -17889,7 +18047,17 @@
       "side": "Axis",
       "faction": "German",
       "kind": "Ground unit",
-      "label": "368"
+      "label": "368",
+      "face_evidence": {
+        "front": {
+          "printed_mark": "AA",
+          "amendment": {
+            "page": 46,
+            "section": "4B",
+            "corrected_mark": "Heavy AA"
+          }
+        }
+      }
     },
     {
       "id": "s04-r09-c18",
@@ -22374,7 +22542,17 @@
       "side": "Allies",
       "faction": "New Zealand",
       "kind": "Ground unit",
-      "label": "2NZ Cv"
+      "label": "2NZ Cv",
+      "face_evidence": {
+        "front": {
+          "printed_mark": "Tank",
+          "amendment": {
+            "page": 46,
+            "section": "5A",
+            "corrected_mark": "Armored Recon"
+          }
+        }
+      }
     },
     {
       "id": "s05-r09-c13",
@@ -34587,7 +34765,17 @@
       "side": "Allies",
       "faction": "Indian",
       "kind": "Ground unit",
-      "label": "13DCL"
+      "label": "13DCL",
+      "face_evidence": {
+        "front": {
+          "printed_mark": "18 In X",
+          "amendment": {
+            "page": 46,
+            "section": "8A",
+            "corrected_mark": "\u2013 (attached to 18th Indian Brigade, not assigned)"
+          }
+        }
+      }
     },
     {
       "id": "s08-r06-c04",
@@ -37903,7 +38091,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c12",
@@ -37938,7 +38134,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c13",
@@ -37973,7 +38177,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c14",
@@ -38008,7 +38220,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c15",
@@ -38043,7 +38263,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c16",
@@ -38078,7 +38306,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c17",
@@ -38113,7 +38349,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c18",
@@ -38148,7 +38392,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c19",
@@ -38183,7 +38435,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r02-c20",
@@ -38218,7 +38478,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r03-c01",
@@ -38253,7 +38521,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 1"
+      "label": "Prison guard 1",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 1"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 1"
+        }
+      }
     },
     {
       "id": "s09-r03-c02",
@@ -38603,7 +38887,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r03-c12",
@@ -38638,7 +38930,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r03-c13",
@@ -38673,7 +38973,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r03-c14",
@@ -38708,7 +39016,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r03-c15",
@@ -38743,7 +39059,15 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Depl"
+      "label": "Depl",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Depl"
+        },
+        "back": {
+          "status": "provisional"
+        }
+      }
     },
     {
       "id": "s09-r03-c16",
@@ -38773,12 +39097,21 @@
           1055,
           897
         ],
-        "label": "Damaged railway"
+        "label": "Destroyed Railroad"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Blocked harbor"
+      "label": "Blocked harbor",
+      "face_evidence": {
+        "front": {
+          "printed_text": "BLOCKED HARBOR"
+        },
+        "back": {
+          "archive_label": "Damaged railway",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r03-c17",
@@ -38808,12 +39141,21 @@
           854,
           897
         ],
-        "label": "Damaged railway"
+        "label": "Destroyed Railroad"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Blocked harbor"
+      "label": "Blocked harbor",
+      "face_evidence": {
+        "front": {
+          "printed_text": "BLOCKED HARBOR"
+        },
+        "back": {
+          "archive_label": "Damaged railway",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r03-c18",
@@ -38843,12 +39185,21 @@
           653,
           897
         ],
-        "label": "Damaged railway"
+        "label": "Destroyed Railroad"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Blocked harbor"
+      "label": "Blocked harbor",
+      "face_evidence": {
+        "front": {
+          "printed_text": "BLOCKED HARBOR"
+        },
+        "back": {
+          "archive_label": "Damaged railway",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r03-c19",
@@ -38878,12 +39229,21 @@
           453,
           897
         ],
-        "label": "Damaged railway"
+        "label": "Destroyed Railroad"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Blocked harbor"
+      "label": "Blocked harbor",
+      "face_evidence": {
+        "front": {
+          "printed_text": "BLOCKED HARBOR"
+        },
+        "back": {
+          "archive_label": "Damaged railway",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r03-c20",
@@ -38913,12 +39273,21 @@
           253,
           897
         ],
-        "label": "Damaged railway"
+        "label": "Destroyed Railroad"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Blocked harbor"
+      "label": "Blocked harbor",
+      "face_evidence": {
+        "front": {
+          "printed_text": "BLOCKED HARBOR"
+        },
+        "back": {
+          "archive_label": "Damaged railway",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c01",
@@ -38953,7 +39322,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 2"
+      "label": "Prison guard 2",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 2"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 2"
+        }
+      }
     },
     {
       "id": "s09-r04-c02",
@@ -39298,12 +39683,21 @@
           2057,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c12",
@@ -39333,12 +39727,21 @@
           1857,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c13",
@@ -39368,12 +39771,21 @@
           1656,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c14",
@@ -39403,12 +39815,21 @@
           1455,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c15",
@@ -39438,12 +39859,21 @@
           1255,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c16",
@@ -39473,12 +39903,21 @@
           1055,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c17",
@@ -39508,12 +39947,21 @@
           854,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c18",
@@ -39543,12 +39991,21 @@
           653,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Pick and shovel"
+      "label": "Pick and shovel",
+      "face_evidence": {
+        "front": {
+          "caption": "Construction Underway"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c19",
@@ -39578,12 +40035,21 @@
           453,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Repair facility damaged"
+      "label": "Repair facility damaged",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Repair Facility Damagd"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r04-c20",
@@ -39613,12 +40079,21 @@
           253,
           1097
         ],
-        "label": "Damaged road"
+        "label": "Destroyed Road"
       },
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Repair facility damaged"
+      "label": "Repair facility damaged",
+      "face_evidence": {
+        "front": {
+          "printed_text": "Repair Facility Damagd"
+        },
+        "back": {
+          "archive_label": "Damaged road",
+          "rule": "4.24"
+        }
+      }
     },
     {
       "id": "s09-r05-c01",
@@ -39653,7 +40128,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 3"
+      "label": "Prison guard 3",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 3"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 3"
+        }
+      }
     },
     {
       "id": "s09-r05-c02",
@@ -39688,7 +40179,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 4"
+      "label": "Prison guard 4",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 4"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 4"
+        }
+      }
     },
     {
       "id": "s09-r05-c03",
@@ -39723,7 +40230,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 5"
+      "label": "Prison guard 5",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 5"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 5"
+        }
+      }
     },
     {
       "id": "s09-r05-c04",
@@ -39758,7 +40281,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 6"
+      "label": "Prison guard 6",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 6"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 6"
+        }
+      }
     },
     {
       "id": "s09-r05-c05",
@@ -39793,7 +40332,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 7"
+      "label": "Prison guard 7",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 7"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 7"
+        }
+      }
     },
     {
       "id": "s09-r05-c06",
@@ -39828,7 +40383,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 8"
+      "label": "Prison guard 8",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 8"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 8"
+        }
+      }
     },
     {
       "id": "s09-r05-c07",
@@ -39863,7 +40434,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r05-c08",
@@ -39898,7 +40489,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r05-c09",
@@ -39933,7 +40544,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r05-c10",
@@ -39968,7 +40599,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r05-c11",
@@ -40003,7 +40654,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r05-c12",
@@ -40353,7 +41024,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 9"
+      "label": "Prison guard 9",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 9"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 9"
+        }
+      }
     },
     {
       "id": "s09-r06-c02",
@@ -40388,7 +41075,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 10"
+      "label": "Prison guard 10",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 10"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 10"
+        }
+      }
     },
     {
       "id": "s09-r06-c03",
@@ -40423,7 +41126,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 11"
+      "label": "Prison guard 11",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 11"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 11"
+        }
+      }
     },
     {
       "id": "s09-r06-c04",
@@ -40458,7 +41177,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison guard",
-      "label": "Prison guard 12"
+      "label": "Prison guard 12",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON GUARD 12"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON GUARD 12"
+        }
+      }
     },
     {
       "id": "s09-r06-c05",
@@ -40493,7 +41228,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison camp",
-      "label": "Prison camp 1"
+      "label": "Prison camp 1",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON CAMP 1"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON CAMP 1"
+        }
+      }
     },
     {
       "id": "s09-r06-c06",
@@ -40528,7 +41279,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison camp",
-      "label": "Prison camp 2"
+      "label": "Prison camp 2",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON CAMP 2"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON CAMP 2"
+        }
+      }
     },
     {
       "id": "s09-r06-c07",
@@ -40563,7 +41330,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r06-c08",
@@ -40598,7 +41385,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r06-c09",
@@ -40633,7 +41440,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r06-c10",
@@ -40668,7 +41495,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r06-c11",
@@ -40703,7 +41550,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r06-c12",
@@ -40738,7 +41605,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "Off Road"
+        }
+      }
     },
     {
       "id": "s09-r06-c13",
@@ -40773,7 +41649,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "Off Road"
+        }
+      }
     },
     {
       "id": "s09-r06-c14",
@@ -40808,7 +41693,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "Off Road"
+        }
+      }
     },
     {
       "id": "s09-r06-c15",
@@ -40843,7 +41737,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "Off Road"
+        }
+      }
     },
     {
       "id": "s09-r06-c16",
@@ -40878,7 +41781,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "In Training"
+        }
+      }
     },
     {
       "id": "s09-r06-c17",
@@ -40913,7 +41825,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "In Training"
+        }
+      }
     },
     {
       "id": "s09-r06-c18",
@@ -40948,7 +41869,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "In Training"
+        }
+      }
     },
     {
       "id": "s09-r06-c19",
@@ -40983,7 +41913,16 @@
       "side": "Neutral",
       "faction": "Neutral",
       "kind": "Marker",
-      "label": "Damaged track"
+      "label": "Destroyed Pipeline",
+      "face_evidence": {
+        "front": {
+          "archive_label": "Damaged track",
+          "rule": "4.24"
+        },
+        "back": {
+          "printed_text": "In Training"
+        }
+      }
     },
     {
       "id": "s09-r06-c20",
@@ -41053,7 +41992,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison camp",
-      "label": "Prison camp 3"
+      "label": "Prison camp 3",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON CAMP 3"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON CAMP 3"
+        }
+      }
     },
     {
       "id": "s09-r07-c02",
@@ -41088,7 +42043,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison camp",
-      "label": "Prison camp 4"
+      "label": "Prison camp 4",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON CAMP 4"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON CAMP 4"
+        }
+      }
     },
     {
       "id": "s09-r07-c03",
@@ -41123,7 +42094,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison camp",
-      "label": "Prison camp 5"
+      "label": "Prison camp 5",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON CAMP 5"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON CAMP 5"
+        }
+      }
     },
     {
       "id": "s09-r07-c04",
@@ -41158,7 +42145,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "Prison camp",
-      "label": "Prison camp 6"
+      "label": "Prison camp 6",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "PRISON CAMP 6"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "PRISON CAMP 6"
+        }
+      }
     },
     {
       "id": "s09-r07-c05",
@@ -41193,7 +42196,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 1"
+      "label": "POW 1",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 1"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 1"
+        }
+      }
     },
     {
       "id": "s09-r07-c06",
@@ -41228,7 +42247,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 2"
+      "label": "POW 2",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 2"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 2"
+        }
+      }
     },
     {
       "id": "s09-r07-c07",
@@ -41263,7 +42298,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r07-c08",
@@ -41298,7 +42353,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r07-c09",
@@ -41333,7 +42408,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r07-c10",
@@ -41368,7 +42463,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r07-c11",
@@ -41403,7 +42518,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r07-c12",
@@ -41438,7 +42573,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r07-c13",
@@ -41753,7 +42908,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 3"
+      "label": "POW 3",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 3"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 3"
+        }
+      }
     },
     {
       "id": "s09-r08-c02",
@@ -41788,7 +42959,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 4"
+      "label": "POW 4",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 4"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 4"
+        }
+      }
     },
     {
       "id": "s09-r08-c03",
@@ -41823,7 +43010,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 5"
+      "label": "POW 5",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 5"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 5"
+        }
+      }
     },
     {
       "id": "s09-r08-c04",
@@ -41858,7 +43061,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 6"
+      "label": "POW 6",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 6"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 6"
+        }
+      }
     },
     {
       "id": "s09-r08-c05",
@@ -41893,7 +43112,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 7"
+      "label": "POW 7",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 7"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 7"
+        }
+      }
     },
     {
       "id": "s09-r08-c06",
@@ -41928,7 +43163,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 8"
+      "label": "POW 8",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 8"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 8"
+        }
+      }
     },
     {
       "id": "s09-r08-c07",
@@ -41963,7 +43214,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r08-c08",
@@ -41998,7 +43269,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r08-c09",
@@ -42033,7 +43324,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r08-c10",
@@ -42068,7 +43379,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r08-c11",
@@ -42103,7 +43434,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r08-c12",
@@ -42138,7 +43489,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r08-c13",
@@ -42453,7 +43824,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 9"
+      "label": "POW 9",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 9"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 9"
+        }
+      }
     },
     {
       "id": "s09-r09-c02",
@@ -42488,7 +43875,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 10"
+      "label": "POW 10",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 10"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 10"
+        }
+      }
     },
     {
       "id": "s09-r09-c03",
@@ -42523,7 +43926,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 11"
+      "label": "POW 11",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 11"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 11"
+        }
+      }
     },
     {
       "id": "s09-r09-c04",
@@ -42558,7 +43977,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 12"
+      "label": "POW 12",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 12"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 12"
+        }
+      }
     },
     {
       "id": "s09-r09-c05",
@@ -42593,7 +44028,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c06",
@@ -42628,7 +44083,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c07",
@@ -42663,7 +44138,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c08",
@@ -42698,7 +44193,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c09",
@@ -42733,7 +44248,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c10",
@@ -42768,7 +44303,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c11",
@@ -42803,7 +44358,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c12",
@@ -42838,7 +44413,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r09-c13",
@@ -43153,7 +44748,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 13"
+      "label": "POW 13",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 13"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 13"
+        }
+      }
     },
     {
       "id": "s09-r10-c02",
@@ -43188,7 +44799,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 14"
+      "label": "POW 14",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 14"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 14"
+        }
+      }
     },
     {
       "id": "s09-r10-c03",
@@ -43223,7 +44850,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 15"
+      "label": "POW 15",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 15"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 15"
+        }
+      }
     },
     {
       "id": "s09-r10-c04",
@@ -43258,7 +44901,23 @@
       "side": "Axis",
       "faction": "Axis",
       "kind": "POW",
-      "label": "POW 16"
+      "label": "POW 16",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "AXIS",
+          "side": "Axis",
+          "printed_text": "POW 16"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "printed_text": "POW 16"
+        }
+      }
     },
     {
       "id": "s09-r10-c05",
@@ -43293,7 +44952,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c06",
@@ -43328,7 +45007,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c07",
@@ -43363,7 +45062,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c08",
@@ -43398,7 +45117,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c09",
@@ -43433,7 +45172,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c10",
@@ -43468,7 +45227,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Real Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c11",
@@ -43503,7 +45282,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c12",
@@ -43538,7 +45337,27 @@
       "side": "Allies",
       "faction": "Allies",
       "kind": "Marker",
-      "label": "Dashed circle"
+      "label": "Dashed circle",
+      "face_evidence": {
+        "front": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Minefield (status unknown)"
+        },
+        "back": {
+          "printed_legend": "ALLIES",
+          "side": "Commonwealth",
+          "amendment": {
+            "page": 46,
+            "section": "9A"
+          },
+          "caption": "Dummy Minefield"
+        }
+      }
     },
     {
       "id": "s09-r10-c13",

@@ -77,7 +77,10 @@ def metadata(s, r, c):
         else "Allies"
     )
     kind, label = designation(s, r, c)
-    return {"side": side, "faction": faction, "kind": kind, "label": label}
+    tags = {"side": side, "faction": faction, "kind": kind, "label": label}
+    if evidence := face_evidence(s, r, c, kind, label):
+        tags["face_evidence"] = evidence
+    return tags
 
 
 def designation(s, r, c):
@@ -143,7 +146,7 @@ def designation(s, r, c):
                 89: 88,
                 96: 70,
                 97: 75,
-                98: 2,
+                98: "2nd",
                 99: 210,
             }[i]
             return "SGSU", f"SGSU {number}"
@@ -342,7 +345,7 @@ def designation(s, r, c):
         if i < 49:
             return "Marker", "Pinned"
         if i < 59:
-            return "Marker", "Damaged track"
+            return "Marker", "Destroyed Pipeline"
         if i < 68:
             return "Marker", "Reserve 1"
         return "Marker", "Sun 1"
@@ -359,9 +362,9 @@ def reverse_label(r, c, front):
     if r == 2 or r == 3 and c <= 15:
         return "Tap and skull"
     if r == 3:
-        return "Damaged railway"
+        return "Destroyed Railroad"
     if r == 4:
-        return "Damaged road"
+        return "Destroyed Road"
     if front == "Dashed circle":
         return "Solid circle" if r == 5 else "Blank"
     if c == 20 and r <= 7:
@@ -375,3 +378,52 @@ def reverse_label(r, c, front):
     if r == 7 or r == 8 and c >= 17:
         return "Sun 0"
     return "Sun 2"
+
+
+# Counter Section amendments, supplied rulebook p. 46. The printed marks
+# remain evidence even when a correction changes the unit's interpretation.
+UNIT_ERRATA = {
+    (2, 1, 13): ("2A", "No HQ stripe (Bardia)", "Add HQ stripe"),
+    (4, 9, 17): ("4B", "AA", "Heavy AA"),
+    (5, 9, 12): ("5A", "Tank", "Armored Recon"),
+    (8, 6, 3): ("8A", "18 In X", "– (attached to 18th Indian Brigade, not assigned)"),
+}
+
+
+def face_evidence(s, r, c, kind, label):
+    """Additional readings by physical face, separate from sheet-level tags."""
+    if (s, r, c) in UNIT_ERRATA:
+        section, printed, corrected = UNIT_ERRATA[s, r, c]
+        return {"front": {"printed_mark": printed, "amendment": {
+            "page": 46, "section": section, "corrected_mark": corrected,
+        }}}
+    if (s, r, c) == (3, 10, 9):
+        return {"front": {"archive_label": "SGSU 2", "printed_text": "SGSU 2nd 20",
+                          "allowance": "20", "rule": "4.21"}}
+    if s == 3 and r <= 2 and c >= 11:
+        return {"front": {"status": "provisional", "candidate": "Pipeline", "rule": "52.25"}}
+    if s != 9:
+        return {}
+    commonwealth = {"printed_legend": "ALLIES", "side": "Commonwealth",
+                    "amendment": {"page": 46, "section": "9A"}}
+    if kind in ("POW", "Prison guard", "Prison camp"):
+        text = label.upper()
+        return {"front": {"printed_legend": "AXIS", "side": "Axis", "printed_text": text},
+                "back": {**commonwealth, "printed_text": text}}
+    if label == "Dashed circle" and faction_for(s, r, c) == "Allies":
+        back = "Dummy Minefield" if reverse_label(r, c, label) == "Blank" else "Real Minefield"
+        return {"front": {**commonwealth, "caption": "Minefield (status unknown)"},
+                "back": {**commonwealth, "caption": back}}
+    if label == "Depl":
+        return {"front": {"printed_text": "Depl"}, "back": {"status": "provisional"}}
+    if label == "Destroyed Pipeline":
+        return {"front": {"archive_label": "Damaged track", "rule": "4.24"},
+                "back": {"printed_text": "Off Road" if c <= 15 else "In Training"}}
+    if r == 3 and c >= 16:
+        return {"front": {"printed_text": "BLOCKED HARBOR"},
+                "back": {"archive_label": "Damaged railway", "rule": "4.24"}}
+    if r == 4 and c >= 11:
+        front = ({"printed_text": "Repair Facility Damagd"} if c >= 19
+                 else {"caption": "Construction Underway"})
+        return {"front": front, "back": {"archive_label": "Damaged road", "rule": "4.24"}}
+    return {}

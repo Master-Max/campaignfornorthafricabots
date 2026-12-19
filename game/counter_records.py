@@ -15,6 +15,8 @@ def records(index):
             face = row[side]
             record[side] = (dict(page=face['page'], label=face.get('label', row['label']))
                             if face else None)
+        if "face_evidence" in row:
+            record["face_evidence"] = row["face_evidence"]
         yield record
 
 
