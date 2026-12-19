@@ -641,7 +641,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Reconcile +10, September ×10 and division on pp. 19 and 97. Die identity is supported by §15.73(a). Check the separate Position Determination Step on p. 12 before calling Barrage first.",
+      "digest": "18ea4619dce3c2054f7552ffa9ce6fe950c59fb129041eb8966d507782076cca"
+    }
   },
   "rule-12-1": {
     "author": "s10-barrage-first-reader",
@@ -700,7 +706,13 @@
       "The reading copy uses title case for the printed capitals."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The heading introduces gun positions in §§12.11–19.",
+      "digest": "64df0a9fddef79d928a5272d6fb96f37515863b6cccaed4d895ebf4fc7a2de9e"
+    }
   },
   "rule-12-11": {
     "author": "s10-barrage-first-reader",
@@ -771,7 +783,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The whole unit shares one choice even when mixed weapons count as two targets under §3.22.",
+      "digest": "bbd3d3de4a208d4994c76118f02be08cbefd0fa28529d12abf4ee223c9b14933"
+    }
   },
   "rule-12-12": {
     "author": "s10-barrage-first-reader",
@@ -893,7 +911,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The change window, fixed position and optional written record agree with pp. 18 and 20.",
+      "digest": "78b4cb0eb55485363bfbea2795d342a0c056c70ecf6c9626b34633f01d0d4d33"
+    }
   },
   "rule-12-13": {
     "author": "s10-barrage-first-reader",
@@ -974,7 +998,13 @@
       "The period before “i.e.,” and the change from “they” to “its” are printed."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "Both contributing units must be Forward. The same-target condition and Italian exception are retained.",
+      "digest": "1e6022a0e19e4d307d2b3e12cd945658f8d7e409482b46c821dc36b6606d560c"
+    }
   },
   "rule-12-14": {
     "author": "s10-barrage-first-reader",
@@ -1037,7 +1067,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The Italian restriction applies to the firing units sharing a hex.",
+      "digest": "9ff327bdbd4c6464c011540ebefe8594002904e436f8d6717da17677a1aa298c"
+    }
   },
   "rule-12-15": {
     "author": "s10-barrage-first-reader",
@@ -1102,7 +1138,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The split is by TOE Strength assigned to distinct targets.",
+      "digest": "70b232782e88cfa3ca574caf9bdcf825bebb1ed2abc94e35fab0e2739d8c4a8f"
+    }
   },
   "rule-12-16": {
     "author": "s10-barrage-first-reader",
@@ -1201,7 +1243,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "Both Back restrictions and the whole Heavy Weapons unit consequence match. September §14.47 separately covers Back SP guns.",
+      "digest": "c4a6138768e1664ca95395d917bfe67bd87f486613fbf2c0c8909ab559f2e5b6"
+    }
   },
   "rule-12-17": {
     "author": "s10-barrage-first-reader",
@@ -1311,7 +1359,13 @@
       "The sentence across columns reads “All non-Phasing (Forward or Back)” without a noun. The preceding sentence and §15.84 identify guns."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The column join is faithful. §15.84 confirms Overrun exposure and limits the AA/Flak exception to the stated rule.",
+      "digest": "feabf1c45ad6dfc61f65d714de2a281a2f75513b1698f4b8231400e39a22fd97"
+    }
   },
   "rule-12-18": {
     "author": "s10-barrage-first-reader",
@@ -1430,7 +1484,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The offensive qualification, ammunition, ratings and upward rounding from 7 to 4 match.",
+      "digest": "7714ec64563f666646a1ee686c0af2c9789a8a6a880f02b35808ad6f4255e10d"
+    }
   },
   "rule-12-19": {
     "author": "s10-barrage-first-reader",
@@ -1498,7 +1558,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The automatic 2 is repeated in §14.14 on p. 21.",
+      "digest": "c90a38042eb6e53c60fe37f2b4bbc2c50263fc0ae2281deb7700c62153f7c797"
+    }
   },
   "rule-12-2": {
     "author": "s10-barrage-first-reader",
@@ -1575,7 +1641,13 @@
       "The reading copy uses title case for the printed capitals."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The heading and individual-target scope agree with the following cases.",
+      "digest": "b1f4e99d9ffdeb60781575b54196ba227ea73c5a574605f9ae47e461c86cc785"
+    }
   },
   "rule-12-21": {
     "author": "s10-barrage-first-reader",
@@ -1654,7 +1726,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The formation breakdown and thirteen-unit example match the print.",
+      "digest": "c29fb1231f5e6884abc3f03553c3ca99ca0d1d5097f399ab381182067767aab0"
+    }
   },
   "rule-12-22": {
     "author": "s10-barrage-first-reader",
@@ -1823,7 +1901,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Resolve dummy losses and the same-hex ship procedure. Distinguish SGSU classification on p. 6 from direct eligibility on p. 20.",
+      "digest": "dd5adafaf5aee6fb599e50def19808c897b9ffaac98e0f353eb6aaf8714a5b8c"
+    }
   },
   "rule-12-23": {
     "author": "s10-barrage-first-reader",
@@ -2003,7 +2087,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The disclosure sequence, withheld details, mixed weapons and known-target exception agree with pp. 6, 20 and 45.",
+      "digest": "b02bd0999021b8f0d5d146247c36887f0a6c5a5f22b2bac4add6576644cf5956"
+    }
   },
   "rule-12-24": {
     "author": "s10-barrage-first-reader",
@@ -2129,7 +2219,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "Temporary IDs are guidance for one step. The Infantry example and known-unit exception match.",
+      "digest": "ebd9c86087d6d83cf38529c632a400dfbf6e82c03bbc3aaac131ef56b8d6fc81"
+    }
   },
   "rule-12-3": {
     "author": "s10-barrage-first-reader",
@@ -2194,7 +2290,13 @@
       "The reading copy uses title case for the printed capitals."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The three-line heading covers terrain and other restrictions.",
+      "digest": "8536df49248b0c35a97a01640a51f912ca673a7163b1f9fc7a414f8aab29a9d9"
+    }
   },
   "rule-12-31": {
     "author": "s10-barrage-first-reader",
@@ -2289,7 +2391,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The adjacent-target permission and empty-hex prohibition retain the facility exception.",
+      "digest": "c25fe0de62a3e0b93fb42cfee554e73a965ebd4202cf798e05722b751b75f839"
+    }
   },
   "rule-12-32": {
     "author": "s10-barrage-first-reader",
@@ -2388,7 +2496,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The limit is per target, firing hex and segment. Forward combination remains possible.",
+      "digest": "127072e746b1a8e6a51dd7f6293d78e4133d19653a21fa73c93adeac8870a95d"
+    }
   },
   "rule-12-33": {
     "author": "s10-barrage-first-reader",
@@ -2503,7 +2617,13 @@
       "The text says “rows” and prints “left,” followed by another comma. The example and p. 97 use points columns."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The two-column join and shift from 11–12 to 7–8 match the example and p. 97 bands.",
+      "digest": "c547d0dabfc450f42ea15911b32b03ae1b94b7d6c9f14b4c298b053b558ec24b"
+    }
   },
   "rule-12-34": {
     "author": "s10-barrage-first-reader",
@@ -2603,7 +2723,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The best single benefit applies. Below 1–2 there is no effect. The truck exception is preserved.",
+      "digest": "9e7aceccd8303f1044b177eef4bd846720822cc36d185736a7371bfd447a5391"
+    }
   },
   "rule-12-35": {
     "author": "s10-barrage-first-reader",
@@ -2674,7 +2800,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "No sight test is required. Adjacency and target eligibility remain separate.",
+      "digest": "534433f1f41342413e87b767593ec5219f9b4a48e5bec742d3141f63341c96dd"
+    }
   },
   "rule-12-4": {
     "author": "s10-barrage-first-reader",
@@ -2739,7 +2871,13 @@
       "The reading copy uses title case for the printed capitals."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The heading introduces the printed explanation of results.",
+      "digest": "4fb97ce2dfea7b1c84dd69f0bca03b9a20414c0ba30ae0a99ddd89894aa41107"
+    }
   },
   "rule-12-41": {
     "author": "s10-barrage-first-reader",
@@ -2838,7 +2976,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Reconcile the blanket table instruction with the separate facility lookup on p. 21.",
+      "digest": "71549be4104204f38481ced5d3769daa39ce0f499773eedf04f38f1fa05d150b"
+    }
   },
   "rule-12-42": {
     "author": "s10-barrage-first-reader",
@@ -2969,7 +3113,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep the printed larget and 34. §15.73(a) supports die identity. Reconcile the reversed axes with p. 97.",
+      "digest": "e457496372efd7be5a6452b1c1551713104a3fb0da3fdad409b1a45e74c1f4bc"
+    }
   },
   "rule-12-43": {
     "author": "s10-barrage-first-reader",
@@ -3051,7 +3201,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The points adjustment precedes the roll and class lookup. The clause leaves digit ordering open.",
+      "digest": "cb8e6b187bd618e73561877609a668ed82aff3eb0699fe9f4b271db949cd9e3e"
+    }
   },
   "rule-12-44": {
     "author": "s10-barrage-first-reader",
@@ -3202,7 +3358,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "September limits the target to the component. Reconcile duration with §3.1, add §25.24 immunity and qualify §15.12 casualty inclusion as non-Phasing defense.",
+      "digest": "0330fcd8efa0a923bf9f27f2c0873698e9937dde9cb67995f4008c72f99bff22"
+    }
   },
   "rule-12-45": {
     "author": "s10-barrage-first-reader",
@@ -3279,7 +3441,13 @@
       "The printed text omits a linking word in “number of TOE Strength Points are destroyed”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "Numeric losses wait for completion of all Barrages. The chart key adds class-specific effects.",
+      "digest": "23ed929652e605b07d0dc698117634a21ab718dc18ed28fab7ed931360b8b3d6"
+    }
   },
   "rule-12-46": {
     "author": "s10-barrage-first-reader",
@@ -3594,7 +3762,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Resolve eligible trucks, roll trigger, missing digit on p. 25, carrier count and competing allocation requirements. Preserve the terrain exemption.",
+      "digest": "ce0bab946e3a0bd8b9c9e52bcb643d53bfe083378f51d41ef30a549ab4d015e9"
+    }
   },
   "rule-12-5": {
     "author": "s10-barrage-first-reader",
@@ -3653,7 +3827,13 @@
       "The reading copy uses title case for the printed capitals."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The heading introduces the facility cases continuing on p. 21.",
+      "digest": "a42a0ff694d73cad0885bd8652f1a4236c04753fc60800836a6e2257881e8659"
+    }
   },
   "rule-12-51": {
     "author": "s10-barrage-first-reader",
@@ -3726,7 +3906,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "All six facility categories match. §36.4 confirms Alighting Area immunity.",
+      "digest": "30968f33bb806151ab3a16e129646d05b8709c690673db70a2a35e95b12e56a2"
+    }
   },
   "rule-12-52": {
     "author": "s10-barrage-first-reader",
@@ -3823,7 +4009,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Clarify the separate truck check for facilities and distinguish supply-dump collateral damage under §41.35 and the p. 108 key.",
+      "digest": "a1835c98bac3344074291392803e84e7d8b005b6c437a62c19f35001efcc94ff"
+    }
   },
   "rule-12-53": {
     "author": "s10-barrage-first-reader",
@@ -3916,7 +4108,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Retain both p. 107 and September §41.5 scales. Identify the Major City route via §§25.11 and 41.37 because the chart labels Fortification.",
+      "digest": "6428c0414e520cf74d398c226982d7abcf58e5799f84560c4f9c84c214ee535c"
+    }
   },
   "rule-12-54": {
     "author": "s10-barrage-first-reader",
@@ -4018,7 +4216,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The Raw exception and 78 in the 41–80 Bomb Points band match pp. 19, 21 and 107. September changes the separate Barrage scale.",
+      "digest": "aff7332c18853d59c8e82135104345144274099497fccf169f3892107d35057b"
+    }
   },
   "rule-12-55": {
     "author": "s10-barrage-first-reader",
@@ -4125,7 +4329,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "§§30.12 and 30.22 supply Actual strength only. Resolve the Raw requirement and check the two-hex wording against §30.21.",
+      "digest": "b1c108449188945f8278729cfc8ef0e07d658c8c5daf02420824f58812f33ce0"
+    }
   },
   "rule-12-6": {
     "author": "s10-barrage-first-reader",
@@ -4392,7 +4602,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "changes_requested",
+      "notes": "Reconcile both p. 25 examples with p. 97. Armor 7–8 at 25 has no effect and Infantry 5–6 at 61 is pinned.",
+      "digest": "f3e36882b9308dfc72ed6d3cbcd022b6ea4050b7d436958db40f9fe0eea3575e"
+    }
   },
   "addendum-12-0": {
     "author": "s10-barrage-first-reader",
@@ -4455,7 +4671,13 @@
       "“Addendum” is an editorial heading in the reading copy. The scan places the parenthetical label immediately after the case number."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The p. 45 clarification extends artillery references throughout §12 by TOE Barrage Rating.",
+      "digest": "12d4a8c3667576fb6b370fed695681e3630a1d83cdc7635d713816a637d1d016"
+    }
   },
   "addendum-12-23": {
     "author": "s10-barrage-first-reader",
@@ -4523,7 +4745,13 @@
       "“Addendum” is an editorial heading in the reading copy. The scan places the parenthetical label immediately after the case number."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The addition establishes automatic historical identification only. Attack eligibility remains separate.",
+      "digest": "624ef2fe528a31884f2b415dbed6328a298833579e16468af2ce32c91a432b0a"
+    }
   },
   "addendum-12-46": {
     "author": "s10-barrage-first-reader",
@@ -4586,6 +4814,12 @@
       "“Addendum” is an editorial heading in the reading copy. The scan places the parenthetical label immediately after the case number."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-barrage-independent-scan-reviewer",
+      "at": "2026-12-19T16:19:00-05:00",
+      "outcome": "accepted",
+      "notes": "The clarification denies terrain benefits to trucks without defining the pool or roll trigger.",
+      "digest": "65c44702c5a83b957bf40416f7d47c516d8ce9b8565fbed4ad7055d41fff9f87"
+    }
   }
 }
