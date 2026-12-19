@@ -1,0 +1,80 @@
+{
+  "reader": "b",
+  "page": 179,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "297e8816c6cfa08f11083c70bc5480d9d4af66221058b687730d090935098544",
+  "charts": {
+    "56.4": {
+      "title": "[56.4] AXIS NAVAL CONVOY LEVEL CHART",
+      "groups": [
+        "Month"
+      ],
+      "columns": [
+        "Year",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "July",
+        "Aug",
+        "Sept",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "rows": [
+        [
+          "1940",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        [
+          "1941",
+          "B",
+          "E",
+          "F",
+          "E",
+          "D",
+          "G",
+          "C",
+          "E",
+          "C",
+          "D",
+          "E",
+          "A"
+        ],
+        [
+          "1942",
+          "C",
+          "B",
+          "B",
+          "G",
+          "F",
+          "A",
+          "F",
+          "B",
+          "D",
+          "A",
+          "G",
+          "C"
+        ]
+      ],
+      "notes": [
+        "Letter = Axis Naval Convoy Level for that month."
+      ],
+      "uncertainties": []
+    }
+  }
+}
