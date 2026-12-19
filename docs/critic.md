@@ -1,6 +1,6 @@
 # Independent methods audit · 2026-12-19
 
-**Keep G1 open.** G0 establishes reproducibility of an archive. The [evidence totals](../data/evidence/coverage.json) cover 1,765 indexed headings with zero reviewed, 13 proposed clauses and two open issues. They give no denominator for unindexed print. This spot check covers the pilot through `da599b2`, [external registry](../data/external/sources.json) at `d1376dd` and the concurrent rule inventory and Living Rules comparison drafts. It grants no source approvals.
+**Keep G1 open.** G0 establishes reproducibility of an archive. The [evidence totals](../data/evidence/coverage.json) cover 1,765 indexed headings with zero reviewed, 13 proposed clauses and two open issues. They give no denominator for unindexed print. This spot check covers the pilot through `da599b2`, [external registry](../data/external/sources.json) at `d1376dd` and the rule inventory at `6c3f617` and Living Rules comparison at `ab55453`. It grants no source approvals.
 
 ## 1. Reopen matching readings before calibrating map extraction
 
@@ -24,7 +24,7 @@ Start S02 with a page, column and region ledger independent of the heading list.
 ## 3. Keep print, corrections and interpretation independently queryable
 
 - [Chart 8.37, p70](../source/CampaignNorthAfrica.pdf#page=70) places note 11 on motorized P. [The CSV](../data/terrain.csv#L22) only retains a row note. Preserve exact cells, spanning headers and superscript attachment before interpreting scope. The chart prints 1 for Track alongside note 8. [§8.46, p15](../source/CampaignNorthAfrica.pdf#page=15) also states 1 CP per hex. The [September transcription](external-sources.md) p1 favors halving terrain cost and moves note 4 from Swamp to Major City. A chart-only patch leaves conflicting prose. Cross-link and review all affected clauses and exceptions together.
-- The [p191](../source/CampaignNorthAfrica.pdf#page=191) escarpment band breaks at `D2228/D2328`. September p1 adds an escarpment without naming the higher hex. Living Rules `c876922` gives `up=D2328`. Direction changes vehicle restrictions under §§8.35 and 8.42. Keep direction unresolved. The comparison draft assigns `erratum` by key and kind. Preserve raw presence comparison alongside the correction claim, its provenance and separate disposition.
+- The [p191](../source/CampaignNorthAfrica.pdf#page=191) escarpment band breaks at `D2228/D2328`. September p1 adds an escarpment without naming the higher hex. Living Rules `c876922` gives `up=D2328`. Direction changes vehicle restrictions under §§8.35 and 8.42. Keep direction unresolved. The [comparison](../campaign/living_map.py) now records the correction with unknown direction separately from raw presence. Keep its disposition separate through acceptance.
 - [Counter addenda p45](../source/CampaignNorthAfrica.pdf#page=45), section 1 A prints `101 Tst`, B says 101st Trieste but prints `102 Tst`. [Face](../source/CampaignNorthAfrica.pdf#page=182) `s01-r04-c14`, [guide p91](../source/CampaignNorthAfrica.pdf#page=91) and [OA p151](../source/CampaignNorthAfrica.pdf#page=151) support `101 Tst`. Preserve both target strings. For `s01-r05-c19`, matching IV/66 artwork still needs correction E. S06 needs separate physical, printed, formation and corrected identities. S07 likewise needs ownership, visibility, timing and authority for each field beyond a successful form round trip.
 
 ## 4. Change the order of acceptance
@@ -36,7 +36,7 @@ Start S02 with a page, column and region ledger independent of the heading list.
 
 ## Reproduce the checks
 
-Run at repository root with the inventory draft available. The 19 focused structural tests passed alongside the discrepancies above.
+Run in Bash at the repository root. The 19 focused structural tests passed alongside the discrepancies above.
 
 ```sh
 .venv/bin/python -m campaign.lookup rule 8.31
