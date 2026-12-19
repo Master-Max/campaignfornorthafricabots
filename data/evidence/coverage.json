@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "2e9f57fcecbab7e83fbca40ce3deb53e5fb6ec4a651ed428bb0f1470b655dbef",
+  "index_sha256": "d127791c765ce0d70c7b5ab1c2c42744188eb321ad05db60c266b8a2bb62f925",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
-    "indexed": 1504,
-    "draft": 6,
-    "disputed": 89,
-    "reviewed": 166
+    "indexed": 1402,
+    "draft": 53,
+    "disputed": 121,
+    "reviewed": 189
   },
   "kind": {
     "rule": 1737,
     "addendum": 21,
     "chart": 7
   },
-  "clauses": 1278,
-  "open_issues": 155,
+  "clauses": 1513,
+  "open_issues": 209,
   "sections": {
     "1": {
       "title": "INTRODUCTION",
@@ -69,15 +69,15 @@
       "status": {
         "indexed": 0,
         "draft": 0,
-        "disputed": 8,
-        "reviewed": 12
+        "disputed": 7,
+        "reviewed": 13
       },
       "kind": {
         "rule": 15,
         "addendum": 5
       },
-      "clauses": 196,
-      "open_issues": 10
+      "clauses": 207,
+      "open_issues": 13
     },
     "4": {
       "title": "GAME EQUIPMENT",
@@ -195,15 +195,15 @@
       "total": 25,
       "status": {
         "indexed": 0,
-        "draft": 0,
-        "disputed": 10,
+        "draft": 1,
+        "disputed": 9,
         "reviewed": 15
       },
       "kind": {
         "rule": 25
       },
-      "clauses": 81,
-      "open_issues": 8
+      "clauses": 85,
+      "open_issues": 13
     },
     "10": {
       "title": "ZONES OF CONTROL",
@@ -234,16 +234,16 @@
       ],
       "total": 25,
       "status": {
-        "indexed": 25,
+        "indexed": 0,
         "draft": 0,
-        "disputed": 0,
-        "reviewed": 0
+        "disputed": 9,
+        "reviewed": 16
       },
       "kind": {
         "rule": 25
       },
-      "clauses": 0,
-      "open_issues": 0
+      "clauses": 71,
+      "open_issues": 11
     },
     "12": {
       "title": "BARRAGE (Artillery Combat)",
@@ -256,17 +256,17 @@
       ],
       "total": 39,
       "status": {
-        "indexed": 39,
-        "draft": 0,
-        "disputed": 0,
+        "indexed": 0,
+        "draft": 29,
+        "disputed": 10,
         "reviewed": 0
       },
       "kind": {
         "rule": 36,
         "addendum": 3
       },
-      "clauses": 0,
-      "open_issues": 0
+      "clauses": 79,
+      "open_issues": 18
     },
     "13": {
       "title": "RETREAT BEFORE ASSAULT",
@@ -277,9 +277,9 @@
       "total": 11,
       "status": {
         "indexed": 0,
-        "draft": 6,
+        "draft": 0,
         "disputed": 5,
-        "reviewed": 0
+        "reviewed": 6
       },
       "kind": {
         "rule": 11
@@ -297,17 +297,17 @@
       ],
       "total": 38,
       "status": {
-        "indexed": 38,
-        "draft": 0,
-        "disputed": 0,
+        "indexed": 0,
+        "draft": 23,
+        "disputed": 15,
         "reviewed": 0
       },
       "kind": {
         "rule": 35,
         "addendum": 3
       },
-      "clauses": 0,
-      "open_issues": 0
+      "clauses": 70,
+      "open_issues": 17
     },
     "15": {
       "title": "CLOSE ASSAULT",
@@ -1355,7 +1355,6 @@
     }
   },
   "pending_review": [
-    "rule-3-21",
     "rule-3-22",
     "rule-3-32",
     "rule-3-33",
@@ -1427,19 +1426,99 @@
     "rule-10-32",
     "rule-10-34",
     "rule-10-36",
-    "rule-13-0",
-    "rule-13-1",
-    "rule-13-2",
-    "rule-13-21",
+    "rule-11-0",
+    "rule-11-21",
+    "rule-11-23",
+    "rule-11-24",
+    "rule-11-26",
+    "rule-11-27",
+    "rule-11-32",
+    "rule-11-33",
+    "rule-11-38",
+    "rule-12-0",
+    "rule-12-1",
+    "rule-12-11",
+    "rule-12-12",
+    "rule-12-13",
+    "rule-12-14",
+    "rule-12-15",
+    "rule-12-16",
+    "rule-12-17",
+    "rule-12-18",
+    "rule-12-19",
+    "rule-12-2",
+    "rule-12-21",
+    "rule-12-22",
+    "rule-12-23",
+    "rule-12-24",
+    "rule-12-3",
+    "rule-12-31",
+    "rule-12-32",
+    "rule-12-33",
+    "rule-12-34",
+    "rule-12-35",
+    "rule-12-4",
+    "rule-12-41",
+    "rule-12-42",
+    "rule-12-43",
+    "rule-12-44",
+    "rule-12-45",
+    "rule-12-46",
+    "rule-12-5",
+    "rule-12-51",
+    "rule-12-52",
+    "rule-12-53",
+    "rule-12-54",
+    "rule-12-55",
+    "rule-12-6",
     "rule-13-22",
-    "rule-13-23",
     "rule-13-24",
     "rule-13-25",
     "rule-13-26",
-    "rule-13-27",
     "rule-13-28",
+    "rule-14-0",
+    "rule-14-1",
+    "rule-14-11",
+    "rule-14-12",
+    "rule-14-13",
+    "rule-14-14",
+    "rule-14-2",
+    "rule-14-21",
+    "rule-14-22",
+    "rule-14-23",
+    "rule-14-24",
+    "rule-14-25",
+    "rule-14-26",
+    "rule-14-3",
+    "rule-14-31",
+    "rule-14-32",
+    "rule-14-33",
+    "rule-14-34",
+    "rule-14-35",
+    "rule-14-4",
+    "rule-14-41",
+    "rule-14-42",
+    "rule-14-43",
+    "rule-14-44",
+    "rule-14-45",
+    "rule-14-46",
+    "rule-14-47",
+    "rule-14-48",
+    "rule-14-5",
+    "rule-14-51",
+    "rule-14-52",
+    "rule-14-53",
+    "rule-14-54",
+    "rule-14-55",
+    "rule-14-6",
     "addendum-3-4",
     "addendum-3-62",
+    "addendum-12-0",
+    "addendum-12-23",
+    "addendum-12-46",
+    "addendum-14-0",
+    "addendum-14-15",
+    "addendum-14-27",
     "rule-33-0",
     "rule-48-0",
     "rule-52-6",
