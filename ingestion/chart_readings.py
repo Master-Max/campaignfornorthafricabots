@@ -23,6 +23,8 @@ PACKETS = {
                     "94a5f339cb44842b1cb0e0427e763487e8ea2ba9ffc17cb9cae5d504f7e999bd"),
     (98, "full"): (("14.6", "15.89", "27.93", "16.7", "16.8"),
                    "70992b1f691b65ef76e5fa8622f7b140136b12ee0311a04cc1a454c4da93052e"),
+    (99, "full"): (("15.79",),
+                   "2db50a726f2638e4be59bea12648a340782dfadcb253900a2a4c96607e167cee"),
 }
 
 
@@ -126,12 +128,32 @@ def reconcile(meta, charts, differences):
     result = deepcopy(charts["a"])
     remaining = {(d["chart"], d["field"]) for d in differences}
     resolved = set()
+    if "15.79" in result:
+        require(meta["charts"]["15.79"]["group_spans"] == [[2, 16], [17, 19]],
+                "unexpected differential spans")
+        require(differences == compare(meta["charts"], **charts), "stale close assault differences")
+        retreat = {"rows/23/1": ("Retreat: 1Hex", "Retreat: 1 Hex"),
+                   "rows/23/2": ("", "-"), "rows/24/2": ("", "-"), "rows/25/2": ("", "-")}
+        readings = {d["field"]: (d["a"], d["b"]) for d in differences}
+        require(readings.keys() == retreat.keys() | {"notes/5"},
+                "unexpected close assault differences")
     for item in meta.get("resolutions", []):
         case, field = item["chart"], item["field"]
         require((case, field) not in resolved and item["reason"].strip(), "invalid resolution")
         resolved.add((case, field))
         left, right = (charts[r][case] for r in "ab")
-        if field.startswith("groups/"):
+        if case == "15.79":
+            require((case, field) in remaining and readings[field] == (item["a"], item["b"]),
+                    "stale close assault resolution")
+            if field == "notes/5":
+                require(len(left["notes"]) == len(right["notes"]) == 5
+                        and item["scan"] is None, "invalid layout annotation")
+                result[case]["notes"].pop()
+            else:
+                require(readings[field] == retreat[field]
+                        and item["scan"] == item["a"], "invalid retreat resolution")
+            remaining.remove((case, field))
+        elif field.startswith("groups/"):
             require((case, field) in remaining, "stale group resolution")
             index = int(field.split("/")[1]) - 1
             group = left["groups"][index]
@@ -173,7 +195,7 @@ def reconcile(meta, charts, differences):
         else:
             raise ValueError(f"unrecognized resolution {case} {field}")
     require(not remaining, "unaccounted disagreements " + json.dumps(differences, ensure_ascii=False))
-    expected = {"6.3", "15.53", "11.4", "12.6"} & result.keys()
+    expected = {"6.3", "15.53", "11.4", "12.6", "15.79"} & result.keys()
     expected.update(case for case, chart in charts["a"].items()
                     if any(isinstance(group, dict) for group in chart["groups"]))
     require({case for case, _ in resolved} == expected, "missing scan resolution")
@@ -267,7 +289,8 @@ def report(meta, charts, case=None, row=None, column=None):
         if "lookup_columns" in chart:
             result.update(heading=None, lookup_heading=chart["lookup_columns"][column - 1])
         else:
-            result["heading"] = chart["columns"][column - 1]
+            headings = chart["rows"][11] if case == "15.79" and row >= 12 else chart["columns"]
+            result["heading"] = headings[column - 1]
     return result
 
 

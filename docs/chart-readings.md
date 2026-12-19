@@ -1,12 +1,14 @@
 # Rectangular charts · S03
 
-Query twelve charts on [PDF pp. 96–98](../source/CampaignNorthAfrica.pdf#page=96). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
+Query thirteen charts on [PDF pp. 96–99](../source/CampaignNorthAfrica.pdf#page=96). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
 .venv/bin/python -m campaign.chart_readings --page 97
 .venv/bin/python -m campaign.chart_readings --page 97 --panel lower
 .venv/bin/python -m campaign.chart_readings --page 98
+.venv/bin/python -m campaign.chart_readings --page 99
+.venv/bin/python -m campaign.chart_readings 15.79 23 2
 .venv/bin/python -m campaign.chart_readings 16.8 2 2
 .venv/bin/python -m campaign.chart_readings 6.3 23 2
 .venv/bin/python -m campaign.chart_readings 15.53 5
@@ -26,7 +28,8 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [97 upper](../data/chart-readings/p097/assessment.json) | 7.2, 9.4 | 13 | 39 | 3 | 0 |
 | [97 lower](../data/chart-readings/p097/lower-assessment.json) | 11.4, 12.6 | 16 | 149 | 1 | 0 |
 | [98](../data/chart-readings/p098/assessment.json) | 14.6, 15.89, 27.93, 16.7, 16.8 | 29 | 368 | 7 | 3 |
-| **Total** | **12** | **110** | **668** | **14** | **10** |
+| [99](../data/chart-readings/p099/assessment.json) | 15.79 | 25 | 500 | 4 | 5 |
+| **Total** | **13** | **135** | **1168** | **18** | **15** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -61,6 +64,22 @@ The [scan assessment](../data/chart-readings/p097/lower-assessment.json) records
 - **15.89** and **27.93** run from die 1 to 6 across the page. The percentage rows read `% Prisoners` and `% Planes:` respectively.
 - **16.7** uses `#` in the count key and prints `All` at die 6 under 3 Net Patrol Points. Compare the [information clarification](../data/rules/land.md#addendum-16-51) separately.
 - **16.8** prints `1...4`, `5`, `6` down the stub. Only the paired Killed / Captured result `0 / 1*` carries the note about complete elimination of the Patrolling Force.
+
+## Page 99
+
+The [close assault table](../source/CampaignNorthAfrica.pdf#page=99) spans columns 2–16 under Final Close Assault Differential and 17–19 under Overrun. Row 12 repeats the 18 bands and changes both edge headings to `Dfndr. Losses`. Cell queries use those headings from row 12 onward.
+
+The [assessment](../data/chart-readings/p099/assessment.json) keeps all 500 positions from [reader A](../data/chart-readings/p099/a.json). Row 23 reads `Retreat: 1Hex` at left and `RETREAT: 1 Hex` at right. In rows 23–25 the distances occupy column 2, leaving the result blank. The first dash appears in column 3. [Reader B](../data/chart-readings/p099/b.json) recorded a space in the left label and dashes in column 2. Both readers’ fifth notes describe the layout. They remain in the differences and resolutions only. The four printed notes retain `ragne` and the CAPT reference to (15.7), where [§15.73d](../data/rules/land.md#rule-15-73) cites 15.89.
+
+Tests compare all 36 sequential labels against nine loss rows per side and band. Of 1,296 cases, 1,287 match exactly one row. The query exposes three findings in `loss_coverage`.
+
+| Side and band | Printed intervals | Coverage |
+|---|---|---|
+| Attacker −2 | `13-18` | Only 13–16 are valid pairs in this interval. The next interval starts at 21. |
+| Defender +2 | `24-33`, `41-52` | 34, 35 and 36 have no match. |
+| Defender +4 | `21-33`, `24-45` | 24, 25, 26, 31, 32 and 33 match both 15% and 10%. |
+
+The separate `sum_coverage` records where defender Capt and one-hex retreat share sums. These checks preserve the printed ranges without filling gaps or choosing between matches.
 
 ## Recheck a packet
 

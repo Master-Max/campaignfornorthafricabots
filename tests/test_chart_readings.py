@@ -109,11 +109,13 @@ class AdditionalReadings(unittest.TestCase):
     def setUpClass(cls):
         cls.full = cr.load(96)
         cls.p98 = cr.load(98)
+        cls.p99 = cr.load(99)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
         for packet, expected in ((self.full, (3, 52, 112, 3, 7, 2, 0)),
                                  (self.p98, (5, 29, 368, 7, 3, 3, 0)),
+                                 (self.p99, (1, 25, 500, 4, 5, 5, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -124,7 +126,8 @@ class AdditionalReadings(unittest.TestCase):
                                   ("9.4", 97, "upper"), ("11.4", 97, "lower"),
                                   ("12.6", 97, "lower"), ("14.6", 98, "full"),
                                   ("15.89", 98, "full"), ("27.93", 98, "full"),
-                                  ("16.7", 98, "full"), ("16.8", 98, "full")):
+                                  ("16.7", 98, "full"), ("16.8", 98, "full"),
+                                  ("15.79", 99, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -132,7 +135,7 @@ class AdditionalReadings(unittest.TestCase):
                 self.assertEqual(set(result["readers"]), {"a", "b"})
                 self.assertTrue((cr.ROOT / result["assessment"]).is_file())
         for args in (dict(page=97, case="6.3"), dict(panel="upper", case="12.6"),
-                     dict(page=96, panel="lower"), dict(case="6.30"), dict(page=99),
+                     dict(page=96, panel="lower"), dict(case="6.30"), dict(page=99, panel="lower"), dict(page=100),
                      dict(page=98, panel="upper"), dict(page=97, case="16.8")):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(**args)
@@ -300,3 +303,109 @@ class AdditionalReadings(unittest.TestCase):
             path.write_text(json.dumps(data))
             with self.assertRaisesRegex(ValueError, "changed assessment digest"):
                 cr.load(root=root, case="12.6")
+
+    def test_close_assault_scan(self):
+        result = cr.report(*self.p99, "15.79")
+        rows = result["rows"]
+        self.assertEqual(result["groups"], ["Final Close Assault Differential", "Overrun"])
+        self.assertEqual(result["group_spans"], [[2, 16], [17, 19]])
+        self.assertEqual(rows[11], ["Dfndr. Losses", *result["columns"][1:-1], "Dfndr. Losses"])
+        for i, heading in ((1, "Attkr. Losses"), (13, "Dfndr. Losses")):
+            for j in (1, 20):
+                self.assertEqual(cr.report(*self.p99, "15.79", i, j)["heading"], heading)
+                self.assertEqual([r[j-1] for r in rows[i-1:i+8]],
+                                 "50% 40% 30% 25% 20% 15% 10% 5% 0".split())
+        self.assertEqual(sum(r.count("-") for r in rows), 152)
+        self.assertEqual(sum(r.count("") for r in rows), 18)
+        self.assertEqual([r[:3] for r in rows[22:]],
+                         [[label, "", "-"] for label in ("Retreat: 1Hex", "2 Hexes", "3 Hexes")])
+        self.assertEqual(rows[22][-1], "RETREAT: 1 Hex")
+        self.assertIn("(15.7)", result["notes"][0])
+        self.assertIn("ragne", result["notes"][2])
+        self.assertTrue(result["notes"][-1].endswith("an Involuntary Retreat."))
+
+    def test_close_assault_resolutions(self):
+        meta, result = self.p99
+        folder = cr.ROOT / "data/chart-readings/p099"
+        raw = {r: json.loads((folder / f"{r}.json").read_bytes())["charts"] for r in "ab"}
+        original = copy.deepcopy(raw)
+        differences = meta["reader_differences"]
+        self.assertEqual(cr.reconcile(meta, raw, differences), result)
+        self.assertEqual(raw, original)
+        self.assertEqual(result["15.79"]["rows"], raw["a"]["15.79"]["rows"])
+        self.assertEqual(result["15.79"]["notes"], raw["a"]["15.79"]["notes"][:4])
+        for i in range(5):
+            for key in ("a", "b", "scan"):
+                bad = copy.deepcopy(meta)
+                item = bad["resolutions"][i]
+                item[key] = item["b"] if key != "b" else item["a"]
+                with self.subTest(field=item["field"], key=key), self.assertRaises(ValueError):
+                    cr.reconcile(bad, raw, differences)
+        with self.assertRaisesRegex(ValueError, "unaccounted"):
+            cr.reconcile(dict(meta, resolutions=meta["resolutions"][:-1]), raw, differences)
+        bad = copy.deepcopy(meta)
+        bad["charts"]["15.79"]["group_spans"] = [[2, 15], [16, 19]]
+        with self.assertRaisesRegex(ValueError, "spans"):
+            cr.reconcile(bad, raw, differences)
+        raw["b"]["15.79"]["rows"][22][1] = ""
+        with self.assertRaisesRegex(ValueError, "stale"):
+            cr.reconcile(meta, raw, differences)
+        with self.assertRaisesRegex(ValueError, "unexpected"):
+            cr.reconcile(meta, raw, cr.compare(meta["charts"], **raw))
+
+    def test_close_assault_loss_intervals(self):
+        chart = cr.report(*self.p99, "15.79")
+        pairs = [a + b for a in "123456" for b in "123456"]
+        counts = []
+        exceptions = {}
+        invalid = []
+        for side, first in (("attacker", 1), ("defender", 13)):
+            for col, band in enumerate(chart["columns"][1:-1], 2):
+                hits = {pair: [] for pair in pairs}
+                for i in range(first, first + 9):
+                    row = chart["rows"][i-1]
+                    cell = row[col-1]
+                    if cell == "-":
+                        continue
+                    ends = cell.split("-")
+                    if any(end not in pairs for end in ends):
+                        invalid.append((i, col, cell))
+                    for pair in pairs:
+                        if ends[0] <= pair <= ends[-1]:
+                            hits[pair].append(row[0])
+                for pair, labels in hits.items():
+                    counts.append(len(labels))
+                    if len(labels) != 1:
+                        exceptions[side, band, pair] = labels
+        gap = ["34", "35", "36"]
+        overlap = ["24", "25", "26", "31", "32", "33"]
+        self.assertEqual(exceptions, {("defender", "+2", p): [] for p in gap} |
+                         {("defender", "+4", p): ["15%", "10%"] for p in overlap})
+        self.assertEqual((len(counts), counts.count(1)), (1296, 1287))
+        self.assertEqual(invalid, [(5, 7, "13-18")])
+        anomaly, missing, double = chart["loss_coverage"]["exceptions"]
+        self.assertEqual((anomaly["field"], anomaly["printed"]), ("rows/5/7", "13-18"))
+        self.assertEqual((missing["gap"], missing["printed"]), (gap, ["24-33", "41-52"]))
+        self.assertEqual((double["overlap"], double["printed"]), (overlap, ["21-33", "24-45"]))
+
+    def test_close_assault_sum_intersections(self):
+        def sums(cell):
+            values = set()
+            if cell not in ("", "-"):
+                for part in cell.split(","):
+                    ends = list(map(int, part.split("-")))
+                    self.assertTrue(2 <= ends[0] <= ends[-1] <= 12)
+                    values.update(range(ends[0], ends[-1] + 1))
+            return values
+
+        chart = cr.report(*self.p99, "15.79")
+        intersections = {}
+        for j, band in enumerate(chart["columns"][1:-1], 1):
+            capt, eng, defender, one, two, three = (
+                sums(chart["rows"][i-1][j]) for i in (10, 11, 22, 23, 24, 25))
+            self.assertFalse(capt & eng)
+            self.assertFalse((one & two) | (one & three) | (two & three))
+            if defender & one:
+                intersections[band] = defender & one
+        recorded = chart["sum_coverage"]["defender_capture_and_one_hex"]
+        self.assertEqual(intersections, {band: sums(cell) for band, cell in recorded.items()})
