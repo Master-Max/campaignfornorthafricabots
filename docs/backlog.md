@@ -1,0 +1,97 @@
+# Campaign work queue
+
+**Current gate — G0 in review. G1 is closed.** The scan is the source of evidence. No game execution, event viewer, scripted gameplay, or bot work is authorized by this checklist until the applicable gate passes. A/B comparisons and blank or filled source forms are extraction checks. The unfinished viewer snapshot in commit `7d075d0` predates the hold. Keep it dormant.
+
+See the [architecture plan](architecture.md), [rulebook](rules.md), [map](map.md) and [counter inventory](counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
+
+## How to run this queue
+
+The orchestrator owns dependencies and acceptance. Each implementation task goes to a subagent after its prerequisites pass. Give it a bounded input range, file ownership, applicable rules and exceptions, a concrete output, and a test or review procedure. Use a fresh reviewer for the same evidence. Overlapping writes run in sequence. Independent tasks may run together. Use local commits and retain the original scan. Keep working files and visual comparisons in T3.
+
+- A check marks completion at the scope of that line only. Extraction, independent review and gate acceptance are separate decisions. Evidence attached to an extraction never certifies its correctness.
+- Append a dated entry to the decision record below on each gate change. Include the input commit, produced artifacts, tests, reviewer findings, remaining issues and affected task IDs. A later source or interpretation change reopens dependent checks.
+- For each dispute retain competing readings, page and region, applicable errata, proposed interpretation, effect on play and reviewer disposition. Escalate unresolved choices to the user. Keep unknown values explicit. No inference of zero, passability or permission from missing evidence.
+- Individual verification requires a different reader to check the scan, not a second pass over the generated text. Preserve discrepancies even after resolution. Never let the agent that extracted a batch certify it.
+
+## G0 · Reproducible source archive
+
+- [x] A01 Preserve [all 192 source pages](../source/CampaignNorthAfrica.pdf). Git blob and original SHA-256 match [the manifest](../data/chunks.json).
+- [x] A02 Split into 21 contiguous subject ranges. Compare every embedded image stream and rotation to the source. Dependency A01.
+- [x] A03 Preserve raw OCR and produce page-linked text, Markdown, numbered outline and addenda. Dependency A02. See [the index](../data/rules/index.json).
+- [x] A04 Extract the five scan layers, grid addresses, seam aliases and terrain estimates. Keep Malta distinct. Dependency A02. See [the atlas](../data/map/atlas.json).
+- [x] A05 Inventory all 1,800 physical pieces, front and supplied reverse images, primary labels and vector paths. Dependency A02. See [the counter index](../data/counters/index.json).
+- [x] A06 Compare six pieces, Tobruk and a sheet join [side by side](../review.html). Dependencies A04–A05.
+- [ ] A07 Index common, Commonwealth and Axis charts, including guides and rotated panels. Require links back to original pages and readable OCR with risks flagged. Dependency A02.
+- [ ] A08 Reconstruct 13 log forms and field references. Round-trip entries, corrections, player notes and a filled SVG example against the originals. Dependency A02.
+- [ ] A09 Review and fix false color bands, filled lettering and weak strokes seen in A06. Regenerate the comparisons. Dependencies A05–A06.
+- [ ] A10 Verify a fresh checkout with documented dependencies. Check source hash, page partition, all image extents, coverage and IDs, output references and deterministic rebuilds. Dependencies A03–A09.
+- [ ] **Accept G0** when another reader can retrieve the evidence for every output from a clean local checkout. Record any asset limitations for G1.
+
+## G1 · Reviewed rules and semantic game definition
+
+A source inventory is the prerequisite for each batch. Review can start as soon as that inventory exists. No execution work starts until all batches and the G1 sign-off are complete.
+
+- [ ] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
+- [ ] S02 Reconcile the two contents lists, 65 major sections, every subcase, worked example, note, diagram, addendum and printing discrepancy. Identify omitted or duplicate clauses by page and column. Dependencies S01, A03.
+- [ ] S03 Catalog charts by rule, row, column and units. Independently double-enter each gameplay cell, including ditto marks, dashes, fractions, footnotes, modifiers, limits, overflow and rounding. Reconcile duplicates across booklets. Dependencies S01, A07.
+- [ ] S04 Verify all map addresses against printed hexes, including sea, boundaries, sheet joins, off-map areas and Malta. Resolve p7 against p72 and the actual panels. Dependencies S01, A04.
+- [ ] S05 Verify every terrain fill, place, facility, garrison, victory location, boundary and initial construction state. Record both ends of roads, tracks, rail, water, slopes, ridges and directional escarpments. Check topology reciprocally and keep scenario overlays separate. Dependencies S04, S03.
+- [ ] S06 Reconcile pieces with the replacement guides, corrections, organization and arrival charts, parent formations, strength points, equipment, ratings, nationality, side, dates, reverse faces and markers. Record non-unique labels and non-counter units explicitly. Dependencies S01, A05, A07.
+- [ ] S07 Map the 13 log forms to §4.5, ownership, allowed knowledge, timing, notes, authoritative quantities and historical changes. Check every row, box and capacity. Dependencies S01, A08.
+- [ ] S08 Verify game modes, responsibilities, setup and sequence of play for §§1–5, 33, 48, 59. Cross-check phase order, timing and simultaneous commitments. Dependencies S01–S02.
+- [ ] S09 Verify capability, initiative, movement, stacking and control §§6–10, with edge cases for terrain and supply. Dependencies S03, S05, S08.
+- [ ] S10 Verify fire, retreat, assault, patrols, morale and reserves §§11–18. Dependencies S03, S06, S09.
+- [ ] S11 Verify organization, replacements, breakdown, repair, engineers, construction, fortifications and mines §§19–26. Dependencies S03, S05–S09.
+- [ ] S12 Verify raids, POWs, weather, fleet, Rommel and simplified rules §§27–32. Dependencies S09–S11.
+- [ ] S13 Verify aircraft, squadrons, facilities, range, missions, Malta, air combat, flak and simplified logistics §§34–47. Dependencies S03, S05–S08.
+- [ ] S14 Verify fuel, ammunition, stores, water, transport, dumps, ports, convoys, Commonwealth supply and abstract air §§49–58. Dependencies S03, S05–S08.
+- [ ] S15 Reconcile mode-specific substitutions, errata, schedules, joint operations and circular references across S08–S14. Preserve units, dice distributions and the order of every rounding step.
+- [ ] S16 Check each scenario §§60–64 independently. Record initial placements, formations, strengths, reinforcements, dates, modifiers, special rules and victory tests. Classify §65 and other non-operative material. Dependencies S05–S06, S15.
+- [ ] S17 Produce source-derived **paper examples** with expected inputs and results for every decision family. Include negative cases, timing, exceptions, hidden facts and losses. No simulated moves or engine code. Dependencies S15–S16.
+- [ ] S18 Independent audit of S01–S17. Require every operative clause, table cell, map feature and scenario datum to have a reviewed source or an explicitly adjudicated disposition. Check cross-references both ways. Publish coverage totals, disagreement list and versioned data digest.
+- [ ] **Accept G1** only after G0, S18, zero unresolved gameplay-affecting issues and recorded orchestrator approval. A green test run alone cannot open this gate.
+
+## G2 · Rust authority and replay contracts
+
+Every task below depends on G1. Follow [the engine plan](architecture.md). Keep implementation separate from its conformance review.
+
+- [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings.
+- [ ] K02 Load the verified data snapshot and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
+- [ ] K03 Implement deterministic clocks, phases, decision windows, ordering and audited randomness. Depends on K01–K02.
+- [ ] K04 Implement isolated command validation, capability checks, revision checks, idempotence, cancellation and atomic commits. Depends on K03.
+- [ ] K05 Build audience-specific queries, event projections and private notebooks. Verify indistinguishability when only hidden state differs. Depends on K04.
+- [ ] K06 Implement durable events, checkpoints, recovery, version migrations and replay to any revision. Prove crash recovery and state equality. Depends on K04.
+- [ ] K07 Add a bounded external test client. Check malformed, stale, duplicate, unauthorized and simultaneous commands, timeouts and resource exhaustion. Dependencies K05–K06.
+- [ ] **Accept G2** with deterministic replay across worker counts, no unauthorized disclosures, and no partial writes on rejection or interruption.
+
+## G3 · First visual slice
+
+- [ ] V01 Select a vector renderer by testing local assets, licensing, accessibility, frame pacing and headless support. Reassess the dormant draft. Depends on G2.
+- [ ] V02 Implement one small verified movement example using real command and projection contracts. No bot strategy. Depends on G2.
+- [ ] V03 Display projected events with pan, zoom, selection, play, pause, stepping, speed, seek and reverse. Interpolate movement without mutating history. Depends on V01–V02.
+- [ ] V04 Review the same scripted moves from authorized seats and referee view. Compare start, middle, end and rewind to golden states. Verify no hidden labels, events or notes leak. Depends on V03.
+- [ ] **Accept G3** when the same revision renders identically after forward and backward seeks and playback cannot affect a live game.
+
+## G4 · Complete simulation and conformance
+
+- [ ] E01 Implement setup, turn windows and verified mode switches. Depends on G2.
+- [ ] E02 Implement map movement, costs, contact and stacking. Depends on E01 and the V02 movement contract.
+- [ ] E03 Implement organization, maintenance and logistics accounting with conservation tests. Depends on E01.
+- [ ] E04 Implement ground combat, fire, retreat, morale and losses. Depends on E02–E03.
+- [ ] E05 Implement air and naval operations, special units, weather and joint effects. Depends on E02–E04.
+- [ ] E06 Complete five scenario groups, endings and scoring. Cross-check every S17 example and map each implemented rule to a passing case. Depends on E01–E05.
+- [ ] E07 Run restart, replay, concurrency, privacy and long-duration tests. Profile memory and throughput. Parallelize pure computations only where equality to the serial baseline is demonstrated. Depends on E06.
+- [ ] **Accept G4** after G3 and independent conformance review. Resolve all divergence, authority and privacy failures before strategy optimization.
+
+## G5 · Ten-seat bot campaign
+
+- [ ] B01 Provide external protocol examples, command budgets and per-seat persistence. Depends on G4.
+- [ ] B02 Assign commander-in-chief, logistics, rear area, air and front-line seats on each side under §2.3. Verify handoffs, communication and private logs. Depends on B01.
+- [ ] B03 Run a baseline ten-process campaign with scripted policies, disconnections, reconnects and archived replays. Depends on B02.
+- [ ] B04 Add strategy agents behind the same interface. Compare policies with fixed scenario sets, paired seats and held-out seeds. Investigate apparent exploits before counting wins. Depends on B03.
+- [ ] **Accept G5** after an independently replayed full campaign, no outstanding correctness defects and measured performance under sustained load.
+
+## Decision record
+
+- 2026-12-19 · Source retention confirmed at `fed196b`. Original digest and committed blob agree. All 21 chunks were checked against matching compressed image streams. This establishes page preservation only.
+- 2026-12-19 · Extraction checkpoints `57c129f`, `3cc99bc`, `65524ec`, `53f9010`. The first 13 structural tests passed. The A/B sample exposed false ink and missing map details. G0 remains under review. Gameplay work is held at G1.
