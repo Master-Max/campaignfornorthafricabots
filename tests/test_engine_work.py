@@ -15,21 +15,72 @@ def example(*rows):
     )
 
 
-class EngineWorkTests(unittest.TestCase):
-    def test_campaign_has_all_sections_and_no_unconsumed_branches(self):
-        tasks = work.parse((work.DOCS / "engine-work.md").read_text())
+class FullCampaignTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tasks = work.parse((work.DOCS / "engine-work.md").read_text())
+
+    def test_one_release_path_and_explicit_competitive_gate(self):
         with redirect_stdout(StringIO()):
             work.main(["--check"])
-        inputs = {i for t in tasks.values() for i in t.build + t.join}
-        self.assertEqual(tasks.keys() - inputs, {"baseline"})
-        self.assertIn("G4", tasks["baseline"].build)
-        domains = {
-            int(n) for task in tasks.values() for n in re.findall(r"§(\d+)", task.scope)
-        }
-        self.assertEqual(domains, set(range(1, 66)))
-        for row in tasks.values():
+        # In the checked acyclic graph every other row must feed baseline.
+        inputs = {i for t in self.tasks.values() for i in t.build + t.join}
+        self.assertEqual(self.tasks.keys() - inputs, {"baseline"})
+        self.assertIn("G4", self.tasks["baseline"].build)
+        for row in self.tasks.values():
             self.assertTrue(row.bot.startswith(("Act ", "Observe ")), row.name)
 
+    def test_full_campaign_sections_and_imported_opening(self):
+        # §65 is closing material. §§64.3–4 import setup and initiative
+        # from §60 without adding the standalone Italian scenario.
+        domains = {
+            int(n)
+            for task in self.tasks.values()
+            for n in re.findall(r"§(\d+)", task.scope)
+        }
+        self.assertEqual(
+            domains,
+            {*range(1, 32), *range(33, 47), *range(48, 58), 59, 60, 64},
+        )
+        self.assertIn("§60", self.tasks["opening"].scope)
+        self.assertIn("§48", self.tasks["full-clock"].scope)
+
+    def test_alternate_scenarios_and_abstract_exercises_stay_off_the_graph(self):
+        archived = {
+            "alamein",
+            "crusader",
+            "engagement",
+            "engagement-turn",
+            "fox",
+            "italians",
+            "land-arrivals",
+            "land-barrage",
+            "land-rollover",
+            "modes",
+            "renewed-contact",
+            "scenarios",
+            "simplified",
+            "supply-plan",
+        }
+        self.assertEqual(self.tasks.keys() & archived, set())
+
+    def test_full_clock_feeds_the_turn_and_the_campaign_through_turn_111(self):
+        for name, required in (
+            ("opening", {"setup", "initiative"}),
+            ("turn", {"full-clock"}),
+            ("campaign", {"opening", "turn", "victory"}),
+            ("endurance", {"campaign"}),
+            ("baseline", {"endurance"}),
+        ):
+            row = self.tasks[name]
+            self.assertEqual(required - set(row.build + row.join), set(), name)
+        scope = self.tasks["campaign"].scope
+        for turn, stage in ((1, 1), (111, 3)):
+            self.assertRegex(scope, rf"(?i)\b(?:turn|GT)\s*{turn}\b,?\s+stage\s*{stage}\b")
+        self.assertNotRegex(scope, r"(?i)\b(?:turn|GT)\s*26\b,?\s+stage\s*3\b")
+
+
+class EngineWorkTests(unittest.TestCase):
     def test_build_can_start_before_join(self):
         tasks = example("a | bot* | - | -", "b | build | - | -", "c | build | a | b")
         work.check(tasks, {})
