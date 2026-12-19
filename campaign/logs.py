@@ -1,15 +1,21 @@
 """Read, append, review and render campaign log sheets."""
 
 import argparse
+import io
 import json
 import os
 import re
 import tempfile
 import textwrap
 import xml.etree.ElementTree as ET
+from base64 import b64encode
 from datetime import UTC, datetime
 from functools import cache
 from pathlib import Path
+
+import pymupdf
+
+from .log_build import source_image
 
 ROOT = Path(__file__).resolve().parents[1]
 NS = "http://www.w3.org/2000/svg"
@@ -134,13 +140,32 @@ def _wrap(value, columns):
     ]
 
 
-def render(log):
+def render(log, *, background="native", pdf=ROOT / "source/CampaignNorthAfrica.pdf"):
     """Fill the SVG, adding a separate lower margin for notes and long values."""
     state = current(log)
     form = forms()[log["form"]]
     ET.register_namespace("", NS)
     svg = ET.parse(ROOT / form["asset"]).getroot()
-    if not log["entries"]:
+    if background == "scan":
+        with pymupdf.open(pdf) as doc:
+            source = source_image(doc, form)
+        stream = io.BytesIO()
+        source.save(stream, format="PNG")
+        svg.remove(svg.find("{*}style"))
+        layer = svg.find(".//*[@id='print']")
+        layer.clear()
+        layer.set("id", "print")
+        ET.SubElement(
+            layer,
+            "image",
+            width=str(form["width"]),
+            height=str(form["height"]),
+            preserveAspectRatio="none",
+            href="data:image/png;base64," + b64encode(stream.getvalue()).decode(),
+        )
+    elif background != "native":
+        raise ValueError("Use native or scan for the background")
+    elif not log["entries"]:
         return (ROOT / form["asset"]).read_text()
     ink = ET.SubElement(
         svg,
@@ -246,6 +271,7 @@ def main():
         "--set", dest="changes", action="append", default=[], metavar="FIELD=VALUE"
     )
     draw.add_argument("output", type=Path)
+    draw.add_argument("--background", choices=("native", "scan"), default="native")
     args = parser.parse_args()
     try:
         if args.action == "list":
@@ -271,7 +297,9 @@ def main():
                     or args.output.suffix.lower() != ".svg"
                 ):
                     raise ValueError("Choose a separate .svg output file")
-                args.output.write_text(render(log), encoding="utf-8")
+                args.output.write_text(
+                    render(log, background=args.background), encoding="utf-8"
+                )
             else:
                 changes = {}
                 checks = {

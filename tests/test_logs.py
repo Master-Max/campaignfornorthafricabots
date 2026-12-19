@@ -23,6 +23,9 @@ class LogTests(unittest.TestCase):
             with self.subTest(form=form["id"]):
                 template = ET.parse(logs.ROOT / form["asset"])
                 self.assertFalse(template.findall(".//{*}image"))
+                self.assertFalse(template.findall(".//{*}path"))
+                self.assertTrue(template.findall(".//{*}text"))
+                self.assertTrue(template.findall(".//{*}line"))
                 ids = [f["id"] for f in form["fields"]]
                 self.assertEqual(len(set(ids)), len(ids))
                 actual = {
@@ -122,6 +125,17 @@ class LogTests(unittest.TestCase):
             with self.assertRaises(subprocess.CalledProcessError):
                 cli("new", "pow", path)
             self.assertEqual(logs.load(path)["form"], "supply-dump")
+
+    def test_scan_background(self):
+        example = logs.load(logs.ROOT / "data/logs/example.json")
+        scan = ET.fromstring(logs.render(example, background="scan"))
+        self.assertTrue(
+            scan.find(".//{*}image").attrib["href"].startswith("data:image/png;base64,")
+        )
+        self.assertEqual(
+            scan.find(".//*[@data-field='vehicles.01.location']").text, "Workshop A"
+        )
+        self.assertIsNotNone(scan.find(".//*[@id='ledger']"))
 
     def test_example(self):
         example = logs.load(logs.ROOT / "data/logs/example.json")

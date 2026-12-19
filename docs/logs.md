@@ -1,6 +1,6 @@
 # Paper log sheets
 
-The [form catalog](../data/logs/forms.json) describes 2,584 writable areas across the 13 forms listed on the cover. The printed backgrounds are tracings of the supplied PDF. Each [blank SVG](../assets/logs/) contains a named rectangle for every writable field. See the [source comparison](../review-logs.html), [example history](../data/logs/example.json) and [filled example](../assets/logs/example.svg). All example values are illustrative.
+The [form catalog](../data/logs/forms.json) describes 2,584 writable areas across the 13 forms listed on the cover. Choose the original upright scan or a native SVG reconstruction with editable labels and ruled geometry. Each [blank SVG](../assets/logs/) contains a named rectangle for every writable field. See the [source comparison](../review-logs.html), [example history](../data/logs/example.json) and [filled example](../assets/logs/example.svg). All example values are illustrative.
 
 ## Recording and reviewing entries
 
@@ -17,6 +17,7 @@ Run these commands from the repository root. Each file holds one physical sheet.
   --set vehicles.01.count=2 --note 'Count corrected from three to two.'
 .venv/bin/python -m campaign.logs review build/workshop.json
 .venv/bin/python -m campaign.logs render build/workshop.json build/workshop.svg
+.venv/bin/python -m campaign.logs render build/workshop.json build/original.svg --background scan
 ```
 
 `new` refuses to overwrite existing files. An entry requires an actor and at least one field change or note. A timestamp with time zone is recorded automatically. Turn and stage are optional. Use `--set key=` to clear text. Use `true` or `false` for fuel and ready checkboxes. Use a new entry for corrections so earlier readings remain visible. Review reports the full entry history and current values. The original paper Notes box, where present, is a separate field named `notes`. Timestamped notes appear beneath the sheet, along with any text too long to fit a box.
@@ -59,7 +60,9 @@ Named boxes use top-left SVG coordinates in the order x, y, width, height. Repea
 
 ## Rebuilding
 
-The checked-in templates work without tracing software. To regenerate them, put Potrace 1.16 on the executable path, then run the commands below. The builder renders individual PDF panels at 240 dpi, rotates each to its reading direction, separates the summary and requisition, and traces the monochrome image. Small specks, thin strokes, line positions and letter shapes can vary slightly from the scan.
+The default native background uses editable text, boxes and lines. Embedded Tinos, Arimo and Jost approximate the original typography. They are substitutes, and some lettering or spacing differs. The native template uses the same measured field layout as the scan option.
+
+Use `render(sheet, background="scan")` or `--background scan` for the printed artwork. This option reads the original PDF at 240 dpi on demand, rotates the panel into reading direction and embeds a lossless PNG. It separates summary and requisition before adding entries. The scan retains the original lettering and paper imperfections. Entries and notes remain editable SVG text with either option. Rebuild the templates and sample from the repository root.
 
 ```sh
 .venv/bin/python -m campaign.log_build source/CampaignNorthAfrica.pdf

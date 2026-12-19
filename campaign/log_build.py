@@ -1,16 +1,16 @@
 """Rebuild the original printed form layers and their offline field catalog."""
 
 import argparse
-import io
 import json
-import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import pymupdf
 from PIL import Image
 
+from .fonts import font_css
 from .log_forms import catalog
+from .log_print import Paper
 
 
 def source_image(doc, form):
@@ -38,23 +38,7 @@ def source_image(doc, form):
     return image
 
 
-def backdrop(image):
-    bitmap = io.BytesIO()
-    image.point(lambda v: 255 if v >= 158 else 0, mode="1").save(bitmap, format="PPM")
-    result = subprocess.run(
-        ["potrace", "-s", "--flat", "-t", "9", "-o", "-", "-"],
-        input=bitmap.getvalue(),
-        capture_output=True,
-        check=True,
-    )
-    root = ET.fromstring(result.stdout)
-    group = root.find("{*}g")
-    for el in group.iter():
-        el.tag = el.tag.split("}")[-1]
-    return ET.tostring(group, encoding="unicode")
-
-
-def template(form, image):
+def template(form):
     w, h = form["width"], form["height"]
     svg = ET.Element(
         "svg",
@@ -65,13 +49,8 @@ def template(form, image):
     )
     ET.SubElement(svg, "title").text = form["title"]
     ET.SubElement(svg, "rect", width="100%", height="100%", fill="white")
-    layer = ET.SubElement(
-        svg,
-        "g",
-        id="print",
-        transform=f"scale({w / image.width:.10f} {h / image.height:.10f})",
-    )
-    layer.append(ET.fromstring(backdrop(image)))
+    ET.SubElement(svg, "style").text = font_css("serif", "sans", "display")
+    Paper(svg, form).print_form()
     fields = ET.SubElement(svg, "g", id="fields", fill="none")
     for f in form["fields"]:
         x, y, width, height = map(str, f["box"])
@@ -91,8 +70,9 @@ def build(pdf, root):
     )
     with pymupdf.open(pdf) as doc:
         for form in forms["forms"]:
-            image = source_image(doc, form)
-            (root / form["asset"]).write_text(template(form, image) + "\n")
+            if form["page"] > len(doc):
+                raise ValueError("Missing log sheet page")
+            (root / form["asset"]).write_text(template(form) + "\n")
             print(form["id"], flush=True)
 
 
