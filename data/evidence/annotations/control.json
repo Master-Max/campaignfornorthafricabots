@@ -1,0 +1,2863 @@
+{
+  "rule-10-0": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          469,
+          576,
+          574
+        ],
+        "verbatim": "[10.0] ZONES OF CONTROL GENERAL RULE: The six hexagons immediately surrounding a hex constitute the Zone of Control (ZOC) of any unit in that hex. However, only certain types and sizes of units exert ZOC’s. Hexes upon which a unit exerts a ZOC are called controlled hexes, and these inhibit movement of Enemy units. All units must cease movement upon entering an Enemy-controlled hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "extent",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The six immediately surrounding hexes form the potential ZOC. A hex actually subject to a unit’s ZOC is controlled.",
+        "scope": "Zone of Control (ZOC)",
+        "actor": [
+          "Unit on the map"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Eligible type and size under §10.1"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Projection limits in §10.21"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A unit entering an Enemy-controlled hex must stop.",
+        "scope": "Zone of Control (ZOC)",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "Entry into Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "End movement for this Movement Segment."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Friendly combat presence under §10.26",
+          "Desert raiders under §27.34"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-1",
+        "relation": "context",
+        "reason": "Eligibility limits the general definition."
+      },
+      {
+        "target": "rule-10-21",
+        "relation": "context",
+        "reason": "Test each side and destination."
+      },
+      {
+        "target": "rule-8-14",
+        "relation": "incoming",
+        "reason": "Restates immediate stop and possible combat."
+      },
+      {
+        "target": "rule-10-23",
+        "relation": "context",
+        "reason": "Duration of the stop and later departure."
+      },
+      {
+        "target": "rule-10-26",
+        "relation": "context",
+        "reason": "Movement negation by Friendly combat occupancy."
+      },
+      {
+        "target": "rule-27-34",
+        "relation": "context",
+        "reason": "Desert raiders neither exert control nor have to stop on entry."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The unlabelled diagram above the heading on p. 17, column 3 (515, 405, 577, 468 pt), shows six outward arrows around a central counter. It supplies no additional wording."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-1": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          575,
+          576,
+          596
+        ],
+        "verbatim": "[10.1] WHICH UNITS EXERT A ZONE OF CONTROL",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces which units exert a Zone of Control.",
+        "scope": "Which units exert a Zone of Control",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy changes the capitalization of the printed heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-11": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          597,
+          576,
+          670
+        ],
+        "verbatim": "[10.11] All combat units above battalion-equivalent (i.e. with more than one Stacking Point) exert a Zone of Control. In addition, if there is more than one Stacking Point in a hex even if no larger-than-battalion unit is present, the units in that hex also exert a ZOC. Truck Convoys never exert a ZOC, nor do HQ units that have no attached combat units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "size",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A combat unit above battalion-equivalent qualifies by itself.",
+        "scope": "ZOC eligibility by size and composition",
+        "actor": [
+          "Combat unit or stack"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "More than 1 Stacking Point"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exert a ZOC subject to the remaining tests."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Apply §§10.12–10.15 and unit-specific exclusions, including §27.34."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "stack",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The units in a hex qualify together even without a larger-than-battalion unit.",
+        "scope": "ZOC eligibility by size and composition",
+        "actor": [
+          "Combat unit or stack"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Hex total exceeds 1 Stacking Point"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exert a ZOC subject to the remaining tests."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Apply §§10.12–10.15 and unit-specific exclusions, including §27.34. Convoys and HQs without attached combat units cannot project."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "excluded",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Truck Convoys and HQs with no attached combat units never exert control.",
+        "scope": "ZOC eligibility by size and composition",
+        "actor": [
+          "Combat unit or stack"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Truck Convoy or HQ without attached combat units"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No ZOC from that unit."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-23",
+        "relation": "context",
+        "reason": "Combat status can be determination-specific."
+      },
+      {
+        "target": "rule-9-12",
+        "relation": "context",
+        "reason": "Empty HQ stacking value."
+      },
+      {
+        "target": "rule-9-2",
+        "relation": "context",
+        "reason": "Unit equivalents and counting attached formations."
+      },
+      {
+        "target": "rule-9-28",
+        "relation": "context",
+        "reason": "Shells drop a level for size determinations."
+      },
+      {
+        "target": "rule-9-29",
+        "relation": "context",
+        "reason": "Truck stacking treatment."
+      },
+      {
+        "target": "rule-10-14",
+        "relation": "context",
+        "reason": "Cohesion exclusion."
+      },
+      {
+        "target": "rule-10-15",
+        "relation": "context",
+        "reason": "Raw defensive threshold overrides size."
+      },
+      {
+        "target": "rule-27-34",
+        "relation": "context",
+        "reason": "Desert raider exclusion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "mixed-stack",
+        "reading": "body",
+        "description": "The hex-total test coexists with individual exclusions in §§10.11–10.15. Neither total specifies how to treat the contribution of an excluded unit in a mixed stack.",
+        "alternatives": [
+          "Count the entire hex toward both thresholds and restrict only who projects.",
+          "Exclude non-projecting units before totaling Stacking Points and Raw Defensive Close Assault Points."
+        ],
+        "proposed": null,
+        "impact": "May change whether the remaining units control adjacent hexes.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-12": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          671,
+          576,
+          691
+        ],
+        "verbatim": "[10.12] Aircraft, Squadron Ground Support units, and warships exert no ZOC.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "excluded",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Aircraft, Squadron Ground Support units and warships do not exert a ZOC.",
+        "scope": "Exclusions from ZOC projection",
+        "actor": [
+          "Aircraft, Squadron Ground Support units and warships"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Any listed type"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No control projected."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-11",
+        "relation": "context",
+        "reason": "Size qualification remains subject to this exclusion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-13": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          692,
+          576,
+          713
+        ],
+        "verbatim": "[10.13] Informational markers, such as dumps, minefields, airfields, etc., do not exert a ZOC.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "excluded",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Informational markers, including dumps, minefields and airfields do not exert a ZOC.",
+        "scope": "Exclusions from ZOC projection",
+        "actor": [
+          "Informational markers, including dumps, minefields and airfields"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Informational marker"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No control projected."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-11",
+        "relation": "context",
+        "reason": "Size qualification remains subject to this exclusion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-14": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          714,
+          576,
+          733
+        ],
+        "verbatim": "[10.14] Units with a Cohesion Level of −26 or worse do not exert a ZOC.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "excluded",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Units at Cohesion Level −26 or worse do not exert a ZOC.",
+        "scope": "Exclusions from ZOC projection",
+        "actor": [
+          "Units at Cohesion Level −26 or worse"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Cohesion Level ≤ −26"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No control projected."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-11",
+        "relation": "context",
+        "reason": "Size qualification remains subject to this exclusion."
+      },
+      {
+        "target": "rule-6-26",
+        "relation": "context",
+        "reason": "Separate surrender trigger at low Cohesion. September print p. 1 right, §15.88, distinguishes adjacency at −26 from assault at −17."
+      },
+      {
+        "target": "rule-8-17",
+        "relation": "context",
+        "reason": "Separate movement prohibition at −26 or worse."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-15": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 17,
+        "column": 3,
+        "box_pt": [
+          399,
+          735,
+          576,
+          755
+        ],
+        "verbatim": "[10.15] Regardless of 10.11, any unit(s) in a hex that total less than ten Raw Defensive Close",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          19,
+          211,
+          56
+        ],
+        "verbatim": "Assault Points do not exert a ZOC, whatever the organizational size of the unit. For this purpose, anti-tank units are always presumed to be Up Front (see Case 12.1).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "minimum",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "Regardless of organizational size, a hex total below 10 Raw Defensive Close Assault Points prevents projection.",
+        "scope": "Hex defensive strength for ZOC",
+        "actor": [
+          "Units in the hex"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Total < 10 before conversion to Actual Points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No ZOC even if §10.11 is met."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-tank",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat anti-tank units as Up Front for this test only.",
+        "scope": "Hex defensive strength for ZOC",
+        "actor": [
+          "Units in the hex"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Anti-tank units present"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use their Up Front contribution for the threshold."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-11",
+        "relation": "explicit",
+        "reason": "Size alone does not suffice."
+      },
+      {
+        "target": "rule-12-1",
+        "relation": "explicit",
+        "reason": "Position assumption for anti-tank units."
+      },
+      {
+        "target": "rule-11-33",
+        "relation": "context",
+        "reason": "Raw Points are rating times TOE Strength."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Actual combat positions are chosen separately."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-16": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          58,
+          211,
+          113
+        ],
+        "verbatim": "[10.16] The non-Phasing Player must inform the Phasing Player whether or not a particular unit exerts a Zone of Control if that unit could exert a Zone into a hex and a unit belonging to the Phasing Player either begins a Movement Segment in that hex or is moved into that hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "disclose",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Tell the Phasing Player whether the particular unit exerts a ZOC.",
+        "scope": "Disclosure of potential Enemy control",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "At the start of a Movement Segment or on movement into the hex",
+        "preconditions": [
+          "Unit could project into this hex.",
+          "A Phasing unit begins the segment there or moves there."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Report a positive or negative answer."
+        ],
+        "visibility": "Phasing Player receives the unit’s ZOC status. The provision does not reveal its composition or strength.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-21",
+        "relation": "context",
+        "reason": "Check possible projection into this specific hex."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Disclosure is expressly authorized within the general secrecy rule."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Inspection of counters does not reveal their contents."
+      }
+    ],
+    "addenda": [
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-2": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          116,
+          211,
+          136
+        ],
+        "verbatim": "[10.2] EFFECTS OF ZONES OF CONTROL",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces effects of Zones of Control.",
+        "scope": "Effects of Zones of Control",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy changes the capitalization of the printed heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-21": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          138,
+          211,
+          252
+        ],
+        "verbatim": "[10.21] ZOC’s extend into all hexes on the game-map, with the following exceptions: a. ZOC’s do not extend through All-Sea hexsides, Major River hexsides, or Lake hexsides; and b. ZOC’s do not extend through Escarpment hexsides; and c. ZOC’s do not extend into any adjacent hex into which the unit wishing to exert the ZOC could not enter from its present location. (Example: a Tank Battalion could not exert a ZOC into a Salt Marsh hex unless there was a Track or Road connecting the two hexes.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "reach",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Control extends to every adjacent map hex unless a side or entry restriction intervenes.",
+        "scope": "Projection into adjacent map hexes",
+        "actor": [
+          "Unit eligible to exert control"
+        ],
+        "timing": "When testing each adjacent hex",
+        "preconditions": [
+          "Projecting unit qualifies under §10.1"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Destination controlled if all tests pass."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "All-Sea, Major River, Lake or Escarpment hexside",
+          "Projecting unit cannot enter from its current location."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "sides",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not project across All-Sea, Major River, Lake or Escarpment hexsides.",
+        "scope": "Projection into adjacent map hexes",
+        "actor": [
+          "Unit eligible to exert control"
+        ],
+        "timing": "When testing each adjacent hex",
+        "preconditions": [
+          "Any listed side intervenes"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No projection across that side."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not project where this unit could not enter from its present hex.",
+        "scope": "Projection into adjacent map hexes",
+        "actor": [
+          "Unit eligible to exert control"
+        ],
+        "timing": "When testing each adjacent hex",
+        "preconditions": [
+          "Destination inaccessible to the projecting unit from here"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No projection into this destination."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "marsh",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A Tank Battalion needs a connecting Track or Road to project into Salt Marsh.",
+        "scope": "Projection into adjacent map hexes",
+        "actor": [
+          "Unit eligible to exert control"
+        ],
+        "timing": "When testing each adjacent hex",
+        "preconditions": [
+          "Tank Battalion facing adjacent Salt Marsh"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Without that connection the terrain test fails."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Other projection and eligibility tests still apply."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-11",
+        "relation": "context",
+        "reason": "Example does not independently grant a single battalion a ZOC."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "Terrain Effects Chart supplies movement restrictions."
+      },
+      {
+        "target": "rule-8-13",
+        "relation": "context",
+        "reason": "Enemy occupancy generally prohibits entry."
+      },
+      {
+        "target": "rule-10-27",
+        "relation": "context",
+        "reason": "Mutual ZOCs require projection into Enemy-occupied hexes."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "entry-scope",
+        "reading": "body",
+        "description": "Clause c uses inability to enter without specifying whether it includes occupancy. §8.13 generally bars entering Enemy units’ hexes, while §10.27 expressly allows mutual control.",
+        "alternatives": [
+          "Use terrain and unit passability independent of Enemy occupancy.",
+          "Apply all entry prohibitions literally, including occupancy."
+        ],
+        "proposed": "Read the entry test as terrain access by that unit, consistent with the Salt Marsh example and §10.27.",
+        "impact": "The literal occupancy test would prevent ordinary mutual control and mandatory attacks.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-22": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          254,
+          211,
+          273
+        ],
+        "verbatim": "[10.22] There is no cost in CP’s to enter an Enemy ZOC. However, see Section 10.3.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "entry",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Enemy control itself adds no CP charge to entry.",
+        "scope": "Additional entry cost for Enemy control",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "On otherwise legal entry",
+        "preconditions": [
+          "Otherwise legal movement into an Enemy ZOC"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "entry surcharge for Enemy control"
+          }
+        ],
+        "effects": [
+          "Ordinary movement costs and possible combat obligations remain."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "explicit",
+        "reason": "Check subsequent combat requirements."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "Normal terrain costs."
+      },
+      {
+        "target": "rule-10-23",
+        "relation": "context",
+        "reason": "Stopping and Breaking Off are separate from entry cost."
+      },
+      {
+        "target": "rule-10-29",
+        "relation": "context",
+        "reason": "Entry may be prohibited altogether."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-23": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          275,
+          211,
+          366
+        ],
+        "verbatim": "[10.23] A unit must cease movement upon entering an Enemy-controlled hex. The moving unit may not exit that Enemy-controlled hex until the next Movement Segment (within that Operations Stage or in the next Operations Stage). If a unit begins a Movement Segment in an Enemy-controlled hex it may leave that ZOC, at a cost in CP’s to Break Off (8.7). Units may not be retreated into a hex in an Enemy ZOC (exception: see Case 10.26).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Stop on entering an Enemy-controlled hex.",
+        "scope": "Entry, exit and retreat in Enemy control",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "On entry",
+        "preconditions": [
+          "Enter Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Movement ceases immediately."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§10.26 Friendly combat occupancy",
+          "§27.34 desert raiders"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "wait",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not exit before the next Movement Segment, whether in this Operations Stage or the next.",
+        "scope": "Entry, exit and retreat in Enemy control",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "Remainder of entry segment",
+        "preconditions": [
+          "Entered an Enemy-controlled hex this segment"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remain through the rest of this Movement Segment."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§10.26 movement negation"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "exit",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A unit starting in Enemy control may leave after paying the applicable Break Off CP cost.",
+        "scope": "Entry, exit and retreat in Enemy control",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "Start of Movement Segment",
+        "preconditions": [
+          "In Enemy control at the beginning of the Movement Segment"
+        ],
+        "legal_choices": [
+          "Remain",
+          "Break Off and leave if otherwise legal"
+        ],
+        "costs": null,
+        "effects": [
+          "Pay before moving."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Direct movement to another controlled hex is restricted by §10.24.",
+          "See §10.26 for Friendly occupancy and §8.63 for independent Engaged status."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "retreat",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not retreat a unit into an Enemy ZOC.",
+        "scope": "Entry, exit and retreat in Enemy control",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "During retreat",
+        "preconditions": [
+          "Retreat destination in Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Destination barred."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§10.26 Friendly combat occupancy",
+          "Compare §§13.26 and 31.0."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-7",
+        "relation": "explicit",
+        "reason": "Printed Break Off citation points to Rail Movement."
+      },
+      {
+        "target": "rule-10-26",
+        "relation": "explicit",
+        "reason": "Express retreat exception for Friendly combat presence."
+      },
+      {
+        "target": "rule-8-14",
+        "relation": "context",
+        "reason": "Immediate stop on entry."
+      },
+      {
+        "target": "rule-8-15",
+        "relation": "context",
+        "reason": "Direct step restriction and alternative Break Off costs."
+      },
+      {
+        "target": "rule-8-24",
+        "relation": "context",
+        "reason": "Phase-start wording and Engaged cost even without control."
+      },
+      {
+        "target": "rule-8-62",
+        "relation": "context",
+        "reason": "Contact from Enemy control at segment start."
+      },
+      {
+        "target": "rule-8-63",
+        "relation": "context",
+        "reason": "Engaged results arise from Close Assault independently of control."
+      },
+      {
+        "target": "rule-8-64",
+        "relation": "context",
+        "reason": "Payment before movement or Retreat Before Assault, excluding Reaction."
+      },
+      {
+        "target": "rule-8-65",
+        "relation": "context",
+        "reason": "Contact requires 2 CP."
+      },
+      {
+        "target": "rule-8-66",
+        "relation": "context",
+        "reason": "Engaged requires 4 CP."
+      },
+      {
+        "target": "rule-8-67",
+        "relation": "context",
+        "reason": "Enemy status clears after all affected Friendly units Break Off."
+      },
+      {
+        "target": "rule-8-68",
+        "relation": "context",
+        "reason": "Markers do not transfer to later arrivals."
+      },
+      {
+        "target": "rule-10-24",
+        "relation": "context",
+        "reason": "Direct step prohibition and ensuing movement exception."
+      },
+      {
+        "target": "rule-13-22",
+        "relation": "context",
+        "reason": "Retreat Before Assault can require Break Off."
+      },
+      {
+        "target": "rule-13-26",
+        "relation": "context",
+        "reason": "Retreat Before Assault stops on entry and bars direct ZOC-to-ZOC retreat."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Assault status, adjacency and marker expiry."
+      },
+      {
+        "target": "rule-27-34",
+        "relation": "context",
+        "reason": "Desert raider exception to stopping."
+      },
+      {
+        "target": "rule-31-0",
+        "relation": "context",
+        "reason": "Rommel may retreat through Enemy control."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print and transcript both cite 8.7 for Breaking Off. The heading there is Rail Movement."
+    ],
+    "issues": [
+      {
+        "id": "break-off-citation",
+        "reading": "body",
+        "description": "The printed Break Off pointer leads to rail rules.",
+        "alternatives": [
+          "Follow the literal §8.7 citation, which supplies no Break Off procedure.",
+          "Use §§8.6 and 8.15 for the applicable Contact or Engaged charge."
+        ],
+        "proposed": "Retain 8.7 in the reading and consult §§8.64–8.66 for costs.",
+        "impact": "Determines departure cost and when it must be paid.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "retreat-scope",
+        "reading": "body",
+        "description": "§13.26 anticipates entry during Retreat Before Assault, whereas §10.23 bars retreat into Enemy control subject to §10.26.",
+        "alternatives": [
+          "Apply §10.23 to involuntary retreat and use §13.26 for Retreat Before Assault.",
+          "Apply the entry ban to both, allowing only exceptions such as §10.26."
+        ],
+        "proposed": null,
+        "impact": "Changes legal retreat paths and whether a defender can withdraw.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-24": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          368,
+          211,
+          470
+        ],
+        "verbatim": "[10.24] No units may be moved directly from one Enemy-controlled hex into another Enemy-controlled hex. However, terrain permitting, a unit may always “advance” into an adjacent hex vacated by an Enemy unit as a result of Combat, Retreat Before Assault, or Reaction. Such advance is taken as part of movement in the ensuing Movement Segment and costs CP’s. (There is no literal Advance After Combat rule in CNA; this rule is simply an exception to the no-movement-into-Enemy-ZOC’s rule).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "direct",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not move directly from one Enemy-controlled hex to another.",
+        "scope": "Direct moves between Enemy-controlled hexes",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "During movement",
+        "preconditions": [
+          "Origin and destination both Enemy-controlled"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Direct step prohibited."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Qualifying vacated-hex advance",
+          "§10.26 movement negation"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "advance",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A unit may advance into an adjacent hex vacated by an Enemy unit through Combat, Retreat Before Assault or Reaction.",
+        "scope": "Direct moves between Enemy-controlled hexes",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "Ensuing Movement Segment",
+        "preconditions": [
+          "Adjacent vacated hex",
+          "One of the three stated causes",
+          "Terrain permits entry"
+        ],
+        "legal_choices": [
+          "Take the qualifying movement step",
+          "Decline the advance"
+        ],
+        "costs": null,
+        "effects": [
+          "Spend movement CPs in the ensuing segment. This creates no immediate Advance After Combat step."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-15",
+        "relation": "incoming",
+        "reason": "Departure restrictions explicitly recognize this exception."
+      },
+      {
+        "target": "rule-10-23",
+        "relation": "context",
+        "reason": "Stopping and departure cost still require separate checks."
+      },
+      {
+        "target": "rule-10-26",
+        "relation": "context",
+        "reason": "Movement effects of Friendly combat occupancy."
+      },
+      {
+        "target": "rule-8-5",
+        "relation": "context",
+        "reason": "Reaction can vacate a hex."
+      },
+      {
+        "target": "rule-13-0",
+        "relation": "context",
+        "reason": "Retreat Before Assault can vacate a hex."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "Terrain access and movement costs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-25": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          471,
+          211,
+          508
+        ],
+        "verbatim": "[10.25] Friendly units may move through hexes adjacent to an Enemy combat unit that are not controlled by that Enemy unit’s ZOC. (See Cases 10.1 and 10.21).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "passage",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Friendly unit may move through an adjacent hex outside that Enemy combat unit’s ZOC.",
+        "scope": "Passage adjacent to an Enemy combat unit",
+        "actor": [
+          "Friendly unit"
+        ],
+        "timing": "During movement",
+        "preconditions": [
+          "Adjacent to Enemy combat unit",
+          "That unit does not control the hex"
+        ],
+        "legal_choices": [
+          "Move through the hex if otherwise legal."
+        ],
+        "costs": null,
+        "effects": [
+          "Adjacency alone does not stop movement."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Check control from other units and independent entry restrictions."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-1",
+        "relation": "explicit",
+        "reason": "Check eligibility."
+      },
+      {
+        "target": "rule-10-21",
+        "relation": "explicit",
+        "reason": "Check projection."
+      },
+      {
+        "target": "rule-10-27",
+        "relation": "context",
+        "reason": "Control by other units remains relevant."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-26": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          509,
+          211,
+          546
+        ],
+        "verbatim": "[10.26] For all movement purposes, the presence of a Friendly combat unit in a hex negates the effect of an Enemy ZOC. Friendly ZOC’s never affect Friendly units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "negate",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A Friendly combat unit in a hex negates the effect of an Enemy ZOC there for all movement purposes.",
+        "scope": "Friendly presence and movement effects",
+        "actor": [
+          "Friendly unit"
+        ],
+        "timing": "For movement purposes",
+        "preconditions": [
+          "Friendly combat presence in the hex"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Ignore movement effects there, including the §10.23 retreat-entry restriction."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "No stated removal of control for combat or of an independent Engaged result."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "friendly",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Friendly ZOCs never affect Friendly units.",
+        "scope": "Friendly presence and movement effects",
+        "actor": [
+          "Friendly unit"
+        ],
+        "timing": "At all times",
+        "preconditions": [
+          "ZOC and unit belong to the same side"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No Friendly ZOC effect."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-23",
+        "relation": "incoming",
+        "reason": "Cites this exception for retreats."
+      },
+      {
+        "target": "rule-10-27",
+        "relation": "context",
+        "reason": "Opposing control can coexist."
+      },
+      {
+        "target": "rule-10-29",
+        "relation": "context",
+        "reason": "Convoys explicitly require prior Friendly combat occupancy."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "Combat obligation is separate from movement."
+      },
+      {
+        "target": "rule-8-62",
+        "relation": "context",
+        "reason": "Contact depends on Enemy control at segment start."
+      },
+      {
+        "target": "rule-8-63",
+        "relation": "context",
+        "reason": "Engagement need not involve a ZOC."
+      },
+      {
+        "target": "rule-8-55",
+        "relation": "context",
+        "reason": "Reaction forbids entering Enemy control."
+      },
+      {
+        "target": "rule-8-73",
+        "relation": "context",
+        "reason": "Rail movement forbids Enemy control."
+      },
+      {
+        "target": "rule-10-36",
+        "relation": "context",
+        "reason": "Special retreat prohibition and surrender."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "occupant",
+        "reading": "body",
+        "description": "§10.26 does not specify whether a moving combat unit counts itself or when presence is tested against §§10.23 and 8.62.",
+        "alternatives": [
+          "Require a separate Friendly combat unit already present.",
+          "Count the moving unit itself once present, potentially negating its own stop or departure restriction."
+        ],
+        "proposed": "Test for other Friendly combat occupancy before applying the moving unit’s own presence.",
+        "impact": "Affects passage, Contact and Break Off costs.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "special-movement",
+        "reading": "body",
+        "description": "The all-movement wording overlaps categorical bans such as §§8.55, 8.73 and 10.36.",
+        "alternatives": [
+          "Negate ZOC effects for all these moves when Friendly combat units occupy the hex.",
+          "Keep special prohibitions based on actual control even where ordinary movement effects are negated."
+        ],
+        "proposed": null,
+        "impact": "Changes Reaction, rail and compulsory retreat routes and possible surrender.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-27": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          548,
+          211,
+          593
+        ],
+        "verbatim": "[10.27] Opposing units exerting ZOC’s on each other are considered to be in each other’s ZOC. Furthermore, if opposing units exert a ZOC into the same hex that hex is considered to be controlled by both Players.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "mutual",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Opposing units projecting onto each other are each in the other’s ZOC.",
+        "scope": "Overlapping control",
+        "actor": [
+          "Opposing units"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Reciprocal projection"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Both units are in Enemy control."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shared",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Both Players control a hex into which both sides project.",
+        "scope": "Overlapping control",
+        "actor": [
+          "Opposing units"
+        ],
+        "timing": "When determining control",
+        "preconditions": [
+          "Opposing projections into the same hex"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Neither side cancels the other’s control."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-21",
+        "relation": "context",
+        "reason": "Projection across each intervening side."
+      },
+      {
+        "target": "rule-10-26",
+        "relation": "context",
+        "reason": "Friendly occupancy affects movement separately."
+      },
+      {
+        "target": "rule-10-28",
+        "relation": "context",
+        "reason": "Multiple projections do not compound effects."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-28": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          595,
+          211,
+          615
+        ],
+        "verbatim": "[10.28] There is no additional effect when more than one unit exerts a ZOC into a given hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "overlap",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Multiple projections into one hex have no additional effect.",
+        "scope": "Multiple ZOCs in one hex",
+        "actor": [
+          "Units exerting control"
+        ],
+        "timing": "When applying control",
+        "preconditions": [
+          "More than one projecting unit"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Do not multiply the effect of control in the receiving hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-27",
+        "relation": "context",
+        "reason": "Shared control remains possible."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "Check each qualifying Enemy source hex."
+      },
+      {
+        "target": "rule-10-33",
+        "relation": "context",
+        "reason": "Two Enemy source hexes can require different responses."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-29": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          617,
+          211,
+          708
+        ],
+        "verbatim": "[10.29] Truck Convoys may not enter an Enemy ZOC unless such hex is already occupied by a Friendly combat unit. Furthermore, no non-combat unit (i.e., bare HQ’s, Engineers, Air Squadron Ground Support Units, etc.) may ever enter an unoccupied hex in an enemy ZOC voluntarily. If such a unit is alone in an Enemy ZOC at any time during the Enemy Movement/Combat Phase and it has no strength of any type, such Friendly non-combat unit is Captured.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "convoy",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A Truck Convoy cannot enter an Enemy ZOC unless a Friendly combat unit already occupies that hex.",
+        "scope": "Truck Convoys and non-combat units",
+        "actor": [
+          "Truck Convoy"
+        ],
+        "timing": "Before entry",
+        "preconditions": [
+          "Destination in Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Bar entry absent the stated condition."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Friendly combat unit already in destination"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "voluntary",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "No non-combat unit may voluntarily enter an unoccupied Enemy-controlled hex. Examples include bare HQs, Engineers and Air Squadron Ground Support Units.",
+        "scope": "Truck Convoys and non-combat units",
+        "actor": [
+          "Friendly non-combat unit"
+        ],
+        "timing": "Before voluntary movement",
+        "preconditions": [
+          "Voluntary entry",
+          "Unoccupied destination in Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Entry forbidden."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Capture a non-combat unit alone in an Enemy ZOC with no strength of any type.",
+        "scope": "Truck Convoys and non-combat units",
+        "actor": [
+          "Friendly non-combat unit"
+        ],
+        "timing": "At any time during the Enemy Movement/Combat Phase",
+        "preconditions": [
+          "Alone in Enemy control",
+          "No strength of any type"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Unit becomes Captured."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-26",
+        "relation": "context",
+        "reason": "Movement negation requires Friendly combat presence."
+      },
+      {
+        "target": "rule-3-36",
+        "relation": "context",
+        "reason": "Instant capture of HQs without combat values in the absence of combat units. September p. 1 left confirms parenthesized values matter."
+      },
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Parenthesized defensive ratings may apply."
+      },
+      {
+        "target": "rule-23-11",
+        "relation": "context",
+        "reason": "September p. 2 left permits Engineer entry into Friendly-occupied Enemy-controlled hexes and limits use of parenthesized strengths."
+      },
+      {
+        "target": "rule-22-63",
+        "relation": "context",
+        "reason": "Tank Delivery Squadrons have separate entry and elimination rules."
+      },
+      {
+        "target": "rule-28-0",
+        "relation": "context",
+        "reason": "Prisoner treatment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "alone",
+        "reading": "body",
+        "description": "§10.29 requires being alone and without strength. §3.36 captures a valueless HQ immediately if no combat units accompany it.",
+        "alternatives": [
+          "Treat §3.36 as a distinct HQ trigger even with other non-combat units present.",
+          "Interpret alone as lacking combat companions throughout §10.29."
+        ],
+        "proposed": null,
+        "impact": "Changes capture of stacked non-combat units and timing.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-3": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          711,
+          211,
+          730
+        ],
+        "verbatim": "[10.3] ZOC COMBAT REQUIREMENTS (HOLDING OFF)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces zOC combat requirements and Holding Off.",
+        "scope": "ZOC combat requirements and Holding Off",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-0",
+        "relation": "incoming",
+        "reason": "After movement and reactions, the Phasing Player checks required attacks and identifies Holding Off barrages."
+      },
+      {
+        "target": "rule-11-21",
+        "relation": "incoming",
+        "reason": "Being subjected to Holding Off can still cost the non-Phasing unit 3 CP."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "incoming",
+        "reason": "Resolve Holding Off as normal Barrage."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "Required attacks and qualifying Probes."
+      },
+      {
+        "target": "rule-10-36",
+        "relation": "context",
+        "reason": "Failure to Assault or Hold Off."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy changes the capitalization of the printed heading.",
+      "No direct §10 amendment on supplied pp. 45–46. September 1979 printed addenda, p. 1 middle column, item sep1979-028 (retyping locator differs), reads “[10.3] (clarification) This Case does not apply to the non-Phasing player.” This limits §§10.31–10.36 to the Phasing side. The supplied heading alone does not specify a side."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-31": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 1,
+        "box_pt": [
+          36,
+          732,
+          211,
+          744
+        ],
+        "verbatim": "[10.31] All hexes containing Enemy units exerting",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          19,
+          395,
+          71
+        ],
+        "verbatim": "Zones of Control on Friendly combat units must be attacked—either by Artillery Barrage or by Close Assault. Note: A Probe (see Case 15.9) satisfies this requirement if the basic differential is −4 or better.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attack",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Attack every Enemy hex from which a unit projects control onto a Friendly combat unit.",
+        "scope": "Required attacks by Enemy source hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Combat Segment after movement and reactions",
+        "preconditions": [
+          "Enemy unit projects a ZOC onto a Friendly combat unit"
+        ],
+        "legal_choices": [
+          "Artillery Barrage subject to Holding Off requirements",
+          "Close Assault including a qualifying Probe"
+        ],
+        "costs": null,
+        "effects": [
+          "Each qualifying source hex must be covered."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§10.32 exempt composition or pinning",
+          "§10.36 inability to use either method"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "probe",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "A Probe satisfies the attack requirement if its basic differential is −4 or better.",
+        "scope": "Required attacks by Enemy source hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Combat Segment after movement and reactions",
+        "preconditions": [
+          "Probe",
+          "Basic differential ≥ −4"
+        ],
+        "legal_choices": [
+          "Use a qualifying Probe."
+        ],
+        "costs": null,
+        "effects": [
+          "Count the Probe as the required attack."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 middle, sep1979-028, excludes the non-Phasing player from §10.3."
+      },
+      {
+        "target": "rule-15-9",
+        "relation": "explicit",
+        "reason": "Probe rules."
+      },
+      {
+        "target": "rule-15-91",
+        "relation": "incoming",
+        "reason": "Less than half the available TOE Strength participating as specified."
+      },
+      {
+        "target": "rule-15-93",
+        "relation": "context",
+        "reason": "Ignore Engaged results and neither side is in Contact from the Probe."
+      },
+      {
+        "target": "rule-15-96",
+        "relation": "context",
+        "reason": "Final adjusted differential for defensive CPs differs from this basic test."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Procedure specifies the Phasing Player and timing."
+      },
+      {
+        "target": "rule-10-32",
+        "relation": "context",
+        "reason": "Exempt groups."
+      },
+      {
+        "target": "rule-10-34",
+        "relation": "context",
+        "reason": "Barrage minimum."
+      },
+      {
+        "target": "rule-10-35",
+        "relation": "context",
+        "reason": "Assault if Holding Off fails."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "incoming",
+        "reason": "No attacker allocation means no Assault."
+      },
+      {
+        "target": "rule-11-23",
+        "relation": "context",
+        "reason": "Phasing Probe cost is 2 CP subject to other activity."
+      },
+      {
+        "target": "rule-11-26",
+        "relation": "context",
+        "reason": "Barrage in the same hex can still cost 5 CP."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-32": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          77,
+          395,
+          131
+        ],
+        "verbatim": "[10.32] As an exception to 10.31, if the Friendly units in such Enemy ZOC consist solely of Artillery, anti-tank, or anti-aircraft (or non-combat) units, or there are other type units but they are pinned (12.42), these units do not have to attack as in Case 10.31.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "listed",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Friendly group need not attack if it consists solely of Artillery, anti-tank, anti-aircraft or non-combat units.",
+        "scope": "Exempt Friendly units within the Enemy ZOC",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "All Friendly units in the relevant Enemy ZOC are of listed types."
+        ],
+        "legal_choices": [
+          "Omit the otherwise required attack."
+        ],
+        "costs": null,
+        "effects": [
+          "Waive §10.31 for these units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pinned",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The exemption also applies when all other Friendly types present are pinned.",
+        "scope": "Exempt Friendly units within the Enemy ZOC",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Every Friendly unit outside the listed classes is pinned."
+        ],
+        "legal_choices": [
+          "Omit the attack. This grants no permission for pinned units to attack."
+        ],
+        "costs": null,
+        "effects": [
+          "No required attack from these units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 middle, sep1979-028, excludes the non-Phasing player from §10.3."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "explicit",
+        "reason": "Underlying requirement."
+      },
+      {
+        "target": "rule-12-42",
+        "relation": "explicit",
+        "reason": "Printed reference describes table layout and dice."
+      },
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "Pinned result and movement and attack restrictions. September print p. 1 middle limits the pin to the targeted battalion-equivalent."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Barrage results apply after all Barrages and before Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The printed 12.42 citation appears in the transcript too. The Pinned result is described in §12.44. September §12.44 does not explicitly repair §10.32."
+    ],
+    "issues": [
+      {
+        "id": "pin-citation",
+        "reading": "body",
+        "description": "The stated pin reference lacks the Pinned result definition.",
+        "alternatives": [
+          "Follow §12.42 literally for the table procedure.",
+          "Use §12.44 and the September clarification for affected units."
+        ],
+        "proposed": "Preserve 12.42 as printed and use §12.44 for pin scope.",
+        "impact": "Determines which non-exempt types can be removed from the attack obligation.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-33": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          134,
+          395,
+          207
+        ],
+        "verbatim": "[10.33] Players may use a special “Holding Off” Artillery Barrage to satisfy the requirements of 10.31. (For experienced gamers, this is a sophisticated version of “Soaking Off”.) Thus a Friendly Division that is in the ZOC of Enemy units from two different hexes may choose to Hold Off one of those hexes and Close Assault the other.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "substitute",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use a special Holding Off Artillery Barrage to satisfy the attack obligation for a hex.",
+        "scope": "Holding Off as an alternative to Close Assault",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Barrage Step of the Combat Segment",
+        "preconditions": [
+          "Required Enemy hex under §10.31",
+          "Meet §10.34"
+        ],
+        "legal_choices": [
+          "Hold Off that hex instead of Close Assault."
+        ],
+        "costs": null,
+        "effects": [
+          "Satisfy that hex’s attack obligation."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "split",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A division under control from two Enemy hexes can Hold Off one and Close Assault the other.",
+        "scope": "Holding Off as an alternative to Close Assault",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Barrage Step of the Combat Segment",
+        "preconditions": [
+          "Two different Enemy source hexes"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Both obligations can be met by different methods."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 middle, sep1979-028, excludes the non-Phasing player from §10.3."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "explicit",
+        "reason": "Attack requirement."
+      },
+      {
+        "target": "rule-10-34",
+        "relation": "context",
+        "reason": "Minimum strength."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Record Holding Off actions during Barrage."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "context",
+        "reason": "Normal Barrage procedure, including ammunition and simultaneous effects."
+      },
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "For §12 artillery includes any unit with TOE Strength Points having a Barrage Rating."
+      },
+      {
+        "target": "rule-11-22",
+        "relation": "context",
+        "reason": "Phasing Barrage costs 5 CP."
+      },
+      {
+        "target": "rule-11-21",
+        "relation": "context",
+        "reason": "Non-Phasing target normally spends 3 CP for undergoing Holding Off."
+      },
+      {
+        "target": "rule-11-24",
+        "relation": "context",
+        "reason": "Combat Segment caps apply."
+      },
+      {
+        "target": "rule-11-25",
+        "relation": "context",
+        "reason": "Expenditures extend to all units in the hex."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-34": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          215,
+          395,
+          333
+        ],
+        "verbatim": "[10.34] To perform a Holding Off Barrage, a Friendly Player must Barrage an Enemy hex with at least as many Actual Barrage Strength Points (i.e., Barrage Rating × TOE Strength ÷ 10) as there are individual non-Gun (i.e., Artillery, Anti-Tank or AA units) Enemy battalion-equivalent combat units (units with less than 1 Stacking Point and Gun units do not count) in that hex. Remember, an Enemy Division may consist of, say, eleven battalion-equivalent units, so the Friendly Barraging Player would need 11 Actual Barrage Points to perform a Holding Off action against such a Division.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "minimum",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign at least one Actual Barrage Strength Point per qualifying individual Enemy battalion-equivalent combat unit in the hex.",
+        "scope": "Holding Off strength per Enemy hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When assigning Barrage strength",
+        "preconditions": [
+          "Attempting Holding Off"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Actual Barrage Strength",
+            "quantity": "1",
+            "unit": "point",
+            "per": "qualifying Enemy battalion-equivalent combat unit in the hex"
+          }
+        ],
+        "effects": [
+          "Total Actual Barrage Strength must equal or exceed the count."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Exclude Gun units (Artillery, Anti-Tank or AA) and units below 1 Stacking Point."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "formula",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Actual Barrage Strength equals Barrage Rating × TOE Strength ÷ 10.",
+        "scope": "Holding Off strength per Enemy hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When assigning Barrage strength",
+        "preconditions": [
+          "Calculating strength for Holding Off"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use Actual Points for the threshold."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "division",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A division containing eleven counted battalion-equivalents requires 11 Actual Barrage Points.",
+        "scope": "Holding Off strength per Enemy hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When assigning Barrage strength",
+        "preconditions": [
+          "Eleven qualifying units in the Enemy hex"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Minimum 11 Actual Barrage Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 middle, sep1979-028, excludes the non-Phasing player from §10.3."
+      },
+      {
+        "target": "rule-3-22",
+        "relation": "context",
+        "reason": "Compare Gun-class definition and mixed weapons."
+      },
+      {
+        "target": "rule-9-2",
+        "relation": "context",
+        "reason": "Battalion equivalents within formations."
+      },
+      {
+        "target": "rule-11-32",
+        "relation": "context",
+        "reason": "General strength formula and rounding. Compare September correction."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Total Raw Points before division by ten."
+      },
+      {
+        "target": "rule-11-35",
+        "relation": "context",
+        "reason": "Worked Barrage example divides 108 by 10 and rounds to 11."
+      },
+      {
+        "target": "rule-12-21",
+        "relation": "context",
+        "reason": "Count components of a Parent Formation."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Specific targets and limited disclosure of target counts and classes."
+      },
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "September p. 1 middle clarifies fire is against specific targets, never the hex itself."
+      },
+      {
+        "target": "rule-10-35",
+        "relation": "context",
+        "reason": "Failure to Hold Off requires Close Assault unless exempt."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The parenthetical list immediately follows “non-Gun” but the later explicit exclusion says Gun units do not count. The print gives ÷ 10 here. Supplied p. 19 middle §11.32 prints + 10 and September p. 1 middle §11.32 changes + to ×."
+    ],
+    "issues": [
+      {
+        "id": "conversion",
+        "reading": "body",
+        "description": "The September correction to §11.32 gives multiplication where §10.34 and the §11.35 example divide by ten.",
+        "alternatives": [
+          "Divide the Raw total by 10 for Holding Off.",
+          "Apply the September change to the general formula and multiply by 10."
+        ],
+        "proposed": "Retain the explicit local division and the conflicting general correction pending adjudication.",
+        "impact": "Changes the strength available to meet the Holding Off minimum.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "distribution",
+        "reading": "body",
+        "description": "The minimum compares total strength with a hex count. September §12.44 requires individual targets but does not specify Holding Off distribution.",
+        "alternatives": [
+          "Meet the hex total while assigning fire to legal specific targets.",
+          "Assign at least one Actual Point to each counted target."
+        ],
+        "proposed": null,
+        "impact": "Changes whether concentrating fire satisfies the obligation.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-10-35": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          335,
+          395,
+          381
+        ],
+        "verbatim": "[10.35] If, according to the precepts of 10.34, a Friendly Phasing Player can not Hold Off Enemy units in a given hex he must Close Assault that hex. (Remember Case 10.32). There is no minimum point requirement for a Close Assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "assault",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Close Assault the required Enemy hex if the Phasing Player cannot Hold Off its units under §10.34.",
+        "scope": "Close Assault fallback for each required Enemy hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When Holding Off cannot be performed",
+        "preconditions": [
+          "Attack required",
+          "Holding Off unavailable or insufficient"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Close Assault required."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§10.32 exemptions",
+          "§10.36 if unable to Assault"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "points",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This rule sets no minimum point requirement for Close Assault.",
+        "scope": "Close Assault fallback for each required Enemy hex",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When Holding Off cannot be performed",
+        "preconditions": [
+          "Choosing Close Assault"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No fixed point floor."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Probe qualification under §10.31 and allocation rules remain relevant."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 middle, sep1979-028, excludes the non-Phasing player from §10.3."
+      },
+      {
+        "target": "rule-10-34",
+        "relation": "explicit",
+        "reason": "Holding Off test."
+      },
+      {
+        "target": "rule-10-32",
+        "relation": "explicit",
+        "reason": "Exceptions to attack."
+      },
+      {
+        "target": "rule-10-36",
+        "relation": "context",
+        "reason": "Fallback if neither method possible."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "Basic differential threshold for Probes."
+      },
+      {
+        "target": "rule-15-25",
+        "relation": "context",
+        "reason": "Commitment below half makes the attack a Probe."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "context",
+        "reason": "No attacker allocation produces no Assault."
+      },
+      {
+        "target": "rule-15-34",
+        "relation": "context",
+        "reason": "Terrain can preclude Assault."
+      },
+      {
+        "target": "rule-11-22",
+        "relation": "context",
+        "reason": "Full Phasing Close Assault costs 5 CP subject to segment limits."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-10-36": {
+    "author": "s09-control-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          383,
+          395,
+          482
+        ],
+        "verbatim": "[10.36] If, for any reason, a unit can neither Assault nor Hold Off an Enemy unit, that Friendly unit must Retreat three hexes (playing all CP’s for such movement) and earn three Disorganization Points, in addition to any garnered by the retreat. Such retreat must place the retreating unit three hexes distant from the Enemy unit (no doubling back, etc.) and may not be made through any hexes in Enemy Zones of Control. If forced to enter an Enemy ZOC the unit Surrenders in entirety.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "retreat",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "For any reason preventing both methods, the affected Friendly unit must retreat three hexes and account for all CPs for that movement.",
+        "scope": "Failure of both attack methods",
+        "actor": [
+          "Affected Phasing unit"
+        ],
+        "timing": "When neither Assault nor Holding Off is possible",
+        "preconditions": [
+          "Unit subject to the attack obligation",
+          "Cannot Assault the Enemy unit",
+          "Cannot Hold Off that Enemy unit"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retreat three hexes and incur the movement CPs."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "penalty",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Add three Disorganization Points to any incurred by the retreat itself.",
+        "scope": "Failure of both attack methods",
+        "actor": [
+          "Retreating Phasing unit"
+        ],
+        "timing": "When neither Assault nor Holding Off is possible",
+        "preconditions": [
+          "Compulsory retreat under §10.36"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Disorganization",
+            "quantity": "3",
+            "unit": "DP",
+            "per": "affected unit in addition to retreat DP"
+          }
+        ],
+        "effects": [
+          "Accumulate the extra points in addition to ordinary retreat consequences."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "route",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "End three hexes distant from the Enemy unit without doubling back or traversing Enemy ZOCs.",
+        "scope": "Failure of both attack methods",
+        "actor": [
+          "Retreating Phasing unit"
+        ],
+        "timing": "When neither Assault nor Holding Off is possible",
+        "preconditions": [
+          "Compulsory three-hex retreat"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Maintain the prescribed separation and avoid all Enemy-controlled hexes."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "surrender",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "If forced into an Enemy ZOC the whole unit Surrenders.",
+        "scope": "Failure of both attack methods",
+        "actor": [
+          "Retreating Phasing unit"
+        ],
+        "timing": "When neither Assault nor Holding Off is possible",
+        "preconditions": [
+          "Forced to enter Enemy control on this retreat"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Entire unit Surrenders."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 middle, sep1979-028, excludes the non-Phasing player from §10.3."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "Attack requirement stated per Enemy hex."
+      },
+      {
+        "target": "rule-10-32",
+        "relation": "context",
+        "reason": "Exemptions from attack."
+      },
+      {
+        "target": "rule-10-35",
+        "relation": "context",
+        "reason": "Close Assault fallback."
+      },
+      {
+        "target": "rule-10-26",
+        "relation": "context",
+        "reason": "Movement negation with Friendly combat presence."
+      },
+      {
+        "target": "rule-15-34",
+        "relation": "context",
+        "reason": "One-hex retreat unless another unit attacks."
+      },
+      {
+        "target": "rule-15-82",
+        "relation": "context",
+        "reason": "Compare retreat distance, CPs and alternatives for Assault retreat results."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "context",
+        "reason": "Distinct consequences of no Assault allocation for either side."
+      },
+      {
+        "target": "rule-28-0",
+        "relation": "context",
+        "reason": "Surrender and prisoners."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print and reading copy both say “playing all CP’s for such movement”. Interpreting this as paying movement costs is provisional. Neither at-press addenda nor September §10.3 repairs that wording."
+    ],
+    "issues": [
+      {
+        "id": "cp-wording",
+        "reading": "body",
+        "description": "“playing all CP’s for such movement” is anomalous.",
+        "alternatives": [
+          "Pay all applicable movement CP costs.",
+          "Leave the literal “playing” instruction unresolved without inferring a charge from it."
+        ],
+        "proposed": "Read as paying applicable costs in line with §15.82.",
+        "impact": "Affects retreat expenditure and resulting Cohesion.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "retreat-distance",
+        "reading": "body",
+        "description": "§10.36 requires three hexes and additional DP. §15.34 orders one hex for inability to attack unless another unit attacks. §10.31 frames the obligation by hex while §10.36 names a unit.",
+        "alternatives": [
+          "Apply §15.34 as a terrain-specific one-hex exception with relief if another unit attacks.",
+          "Apply §10.36 whenever the unit cannot use either method, even where §15.34 also appears to apply."
+        ],
+        "proposed": null,
+        "impact": "Changes who must withdraw, how far, DP, movement expenditure and surrender exposure.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "protected-route",
+        "reading": "body",
+        "description": "§10.36 bars all Enemy ZOCs and mandates surrender on forced entry. §10.26 negates movement effects with Friendly combat presence.",
+        "alternatives": [
+          "Allow Friendly combat occupancy to protect the retreat path.",
+          "Apply the special prohibition and surrender even in such occupied hexes."
+        ],
+        "proposed": null,
+        "impact": "Determines whether a blocked unit can escape or must surrender.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
