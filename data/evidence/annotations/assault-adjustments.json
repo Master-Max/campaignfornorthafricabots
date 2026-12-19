@@ -54,7 +54,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Terrain heading matches p. 23 column 2.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "5e872c7f82a168d8d12a01259f71497caf2d0a9a10e6ad4369475dee625a8e0f"
+    }
   },
   "rule-15-31": {
     "author": "s10-assault-adjustments-reader",
@@ -128,7 +134,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Occupied and crossed terrain both matter. Chart §8.37 supplies the directional adjustments.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "8bdb3cfbff5847aa99422eeff71cf0e7c1aa8a720b6a05a69c45a216b94f8c69"
+    }
   },
   "rule-15-32": {
     "author": "s10-assault-adjustments-reader",
@@ -210,7 +222,13 @@
       "The scan retains the awkward “unit is defending”, “vis a vir” and a small mark after “on” transcribed as a period."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Mountain L3 takes +4 to +1. Salt Marsh R1 is the explicit exception on p. 70.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "a4259a62bd9833752bc0dd34d23c89e62eef9ea930ea277d217f7acb49b4cb12"
+    }
   },
   "rule-15-33": {
     "author": "s10-assault-adjustments-reader",
@@ -288,7 +306,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Wadi L1 applies to the entire attack in addition to occupied terrain, subject to §15.35.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "a3f5a38053c57de3061ee152bc2e7651dd5acd082eee40eb2a2043a26cf8b3ae"
+    }
   },
   "rule-15-34": {
     "author": "s10-assault-adjustments-reader",
@@ -427,7 +451,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Reconcile the direction of the Salt Marsh restriction with p. 70 note 2. The one-hex retreat exception and uphill prohibition match.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "46966fe498cd7cd2624d79a021d5477ffc501127f782bcc4bd171f443ab10e9e"
+    }
   },
   "rule-15-35": {
     "author": "s10-assault-adjustments-reader",
@@ -603,7 +633,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Resolve the six-column example against L3 + L2 + L2 on p. 70 and identify how competing defensive hexsides are selected.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "7ba9944e2b05eeb717c64f2bd1e5453daf9fa2cbd26d4b363a95f6fbb467a1a7"
+    }
   },
   "rule-15-36": {
     "author": "s10-assault-adjustments-reader",
@@ -699,7 +735,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Down slope R1 offsets up Escarpment L3 to give two defensive columns on p. 70.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "9dcd93961a7714a80e0721c7a937844be26cf64bd7e672c9e805fc0f624870de"
+    }
   },
   "rule-15-4": {
     "author": "s10-assault-adjustments-reader",
@@ -881,7 +923,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Resolve the four-tank example, grouping and cap scope. Compare p. 97 rating reduction with the printed Actual deduction and September’s one-point result.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "7adcb101234dd167dc2b63d72d14097cad97d3a5042238159e3bbb0388fc74c8"
+    }
   },
   "rule-15-5": {
     "author": "s10-assault-adjustments-reader",
@@ -955,7 +1003,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The general organizational advantage is independent of the Basic Differential. Specific shifts are addressed separately.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "15dd2dde1553f50c4a78a94df164028ebd4918ab316f1bb4d38761a7589beee4"
+    }
   },
   "rule-15-51": {
     "author": "s10-assault-adjustments-reader",
@@ -1061,7 +1115,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The 24 versus 12 Raw example matches. Reconcile September §15.56 with §15.29 and avoid duplicating the superiority shift.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "b32bbb9f9d9ed467090525689d3542bf61c18c25d3a20d22d5206e7ca9bbfd7d"
+    }
   },
   "rule-15-52": {
     "author": "s10-assault-adjustments-reader",
@@ -1142,7 +1202,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Largest participating equivalents govern. The p. 96 chart qualification and explicit zero for 3 versus 2 are preserved.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "67c596a6a5d829a5a6907c97b1cb61cafcc24483013692597e81cfdec75c0bde"
+    }
   },
   "rule-15-53": {
     "author": "s10-assault-adjustments-reader",
@@ -1365,7 +1431,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Seven printed rows match after September’s Brigade relocation. Resolve the extra p. 96 zero row against §15.52.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "3276c1907d0aa0d78d2ef78d659403ec77fc92d1a4e4122c64e2b30b44e6a8f0"
+    }
   },
   "rule-15-54": {
     "author": "s10-assault-adjustments-reader",
@@ -1495,7 +1567,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Lone unrated defender gives zero defense, no attacking casualties and three attacking columns in addition to size. Exclude §15.51.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "6e666695a85f7e8a3f9ea9ff0903df4093dadc2493aa40e79752989d96eb6e98"
+    }
   },
   "rule-15-55": {
     "author": "s10-assault-adjustments-reader",
@@ -1612,7 +1690,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Resolve how the Italian whole-brigade counters meet the HQ attachment test. September supplies no replacement rule.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "c3a5fe5bb55509644a07c5e86fe3e2188dadec56e7cc0707cc7f0e739bde7961"
+    }
   },
   "rule-15-6": {
     "author": "s10-assault-adjustments-reader",
@@ -1676,7 +1760,13 @@
       "A small raised mark after “Assault” is retained as in the transcript."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Both sides’ Morale affects the differential. Section 17 is the printed reference.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "ab7e9d220ab022b3eee6271a3fbf12b251e9fb38c1128c9ce0e367183d8013f1"
+    }
   },
   "rule-15-61": {
     "author": "s10-assault-adjustments-reader",
@@ -1760,7 +1850,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The attacker subtracts defending Adjusted Morale from attacking Adjusted Morale, yielding the column shift.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "d8580e18a93577df889c0aafb19c78b44d8492ed0d9a30ccd7c4b583708aa9ef"
+    }
   },
   "rule-15-62": {
     "author": "s10-assault-adjustments-reader",
@@ -1840,7 +1936,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Positive shifts right for the attacker and negative shifts left for the defender.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "1948e95a0578849e3a0dc7818b31598fd1c7f25072b648d43548ef412097f358"
+    }
   },
   "rule-15-63": {
     "author": "s10-assault-adjustments-reader",
@@ -1906,7 +2008,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The largest-unit instruction is guidance. The tied divisions in §15.64 illustrate averaging.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "f6462d21991f17683e6a7bf8901ae63ffa7e75309372b597c36eebaecffdb989"
+    }
   },
   "rule-15-64": {
     "author": "s10-assault-adjustments-reader",
@@ -2131,6 +2239,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-assault-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Chart §17.4 confirms −2 at −4/43 and no change at +2/63. Reconcile part d’s +1 with part e’s +2 and reported −1.",
+      "at": "2026-12-19T16:19:09-05:00",
+      "digest": "6fe9a273e0280fa7cdcd216a1150b09dd7ff0a0b7208ed23856e9d4c7be6af05"
+    }
   }
 }
