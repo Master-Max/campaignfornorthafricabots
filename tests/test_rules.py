@@ -3,7 +3,7 @@ import re
 import unittest
 from pathlib import Path
 
-from campaign.rules import OUTLINE, ROOT
+from campaign.rules import OUTLINE, ROOT, blocks
 
 
 class RulebookTests(unittest.TestCase):
@@ -37,6 +37,17 @@ class RulebookTests(unittest.TestCase):
         self.assertEqual(sorted(pages), list(range(1, 91)))
         for n in range(1, 182):
             self.assertTrue(Path(f'data/ocr/{n:03}.txt').read_text().strip(), n)
+
+    def test_motorized_road_fraction(self):
+        raw = Path('data/ocr/014.txt').read_text()
+        self.assertIn('The costs range from % CP', raw.split('\n')[129])
+        for suffix in ('txt', 'md'):
+            copy = (ROOT / f'land.{suffix}').read_text()
+            self.assertIn('range from ½ CP for roads (for motorized units) to + 8', copy)
+        phrase = 'The costs range from % CP for roads (for motorized units)'
+        for page, number in ((14, '8.32'), (15, '8.31')):
+            sample = f'{page}\n[{number}] {phrase}'
+            self.assertEqual(list(blocks(page, sample))[-1][-1], [phrase])
 
     def test_source_exceptions(self):
         land = (ROOT / 'land.txt').read_text()

@@ -196,7 +196,13 @@ def blocks(page, raw):
             lines = lines[size:]
         else:
             title = OUTLINE.get(number, OUTLINE.get(number[:-1], ''))
-        yield number, title, kind, list(reflow(lines))
+        paragraphs = list(reflow(lines))
+        if (page, number) == (14, '8.31'):
+            # The middle column prints a half, misread as % in OCR line 130.
+            paragraphs = [p.replace('range from % CP for roads (for motorized units)',
+                                    'range from ½ CP for roads (for motorized units)')
+                          for p in paragraphs]
+        yield number, title, kind, paragraphs
 
 
 def build(cache=Path('data/ocr')):

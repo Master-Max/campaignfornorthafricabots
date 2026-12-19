@@ -1134,7 +1134,7 @@ A Friendly unit may attack a given Enemy unit more than once in a given Operatio
 
 **[8.31]**
 
-Units expend a varying number of CP’s to enter hexes or cross certain hexsides, depending upon the type of unit and/or what type of hex or hexside is involved. The costs range from % CP for roads (for motorized units) to + 8 for a vehicle to move down an escarpment via a track or an infantry-type unit to cross The Nile without a “‘bridge”. See the Terrain Effects Chart for all effects (8.9).
+Units expend a varying number of CP’s to enter hexes or cross certain hexsides, depending upon the type of unit and/or what type of hex or hexside is involved. The costs range from ½ CP for roads (for motorized units) to + 8 for a vehicle to move down an escarpment via a track or an infantry-type unit to cross The Nile without a “‘bridge”. See the Terrain Effects Chart for all effects (8.9).
 
 <a id="rule-8-32"></a>
 

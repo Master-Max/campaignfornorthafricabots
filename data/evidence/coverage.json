@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "e03c3ded5c54e7c2185148b538e0a76a5fe1c63a901658b8f04a50d1b62d2097",
+  "index_sha256": "d3922ffae5089e45b726c5d15384d2b82fbbc543562b6dd2399f41a986b624d3",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
-    "indexed": 1763,
-    "draft": 1,
-    "disputed": 1,
+    "indexed": 1754,
+    "draft": 9,
+    "disputed": 2,
     "reviewed": 0
   },
   "kind": {
@@ -15,8 +15,8 @@
     "addendum": 21,
     "chart": 7
   },
-  "clauses": 13,
-  "open_issues": 2,
+  "clauses": 39,
+  "open_issues": 3,
   "sections": {
     "1": {
       "title": "INTRODUCTION",
@@ -110,15 +110,15 @@
       ],
       "total": 3,
       "status": {
-        "indexed": 3,
-        "draft": 0,
+        "indexed": 2,
+        "draft": 1,
         "disputed": 0,
         "reviewed": 0
       },
       "kind": {
         "rule": 3
       },
-      "clauses": 0,
+      "clauses": 3,
       "open_issues": 0
     },
     "6": {
@@ -149,15 +149,15 @@
       ],
       "total": 9,
       "status": {
-        "indexed": 9,
-        "draft": 0,
+        "indexed": 3,
+        "draft": 6,
         "disputed": 0,
         "reviewed": 0
       },
       "kind": {
         "rule": 9
       },
-      "clauses": 0,
+      "clauses": 13,
       "open_issues": 0
     },
     "8": {
@@ -173,17 +173,17 @@
       ],
       "total": 82,
       "status": {
-        "indexed": 82,
-        "draft": 0,
-        "disputed": 0,
+        "indexed": 80,
+        "draft": 1,
+        "disputed": 1,
         "reviewed": 0
       },
       "kind": {
         "rule": 80,
         "chart": 2
       },
-      "clauses": 0,
-      "open_issues": 0
+      "clauses": 10,
+      "open_issues": 1
     },
     "9": {
       "title": "STACKING",
@@ -1356,6 +1356,15 @@
   },
   "pending_review": [
     "rule-2-3",
+    "rule-5-1",
+    "rule-7-11",
+    "rule-7-12",
+    "rule-7-13",
+    "rule-7-14",
+    "rule-7-15",
+    "rule-7-16",
+    "rule-8-31",
+    "rule-8-35",
     "rule-52-6"
   ]
 }

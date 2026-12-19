@@ -1270,7 +1270,7 @@
       "number": "5.1",
       "title": "The Game-Turn",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 11,
@@ -1282,7 +1282,103 @@
         "markdown": "data/rules/land.md#rule-5-1",
         "ocr": "data/ocr/011.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 11,
+            "column": 3,
+            "box_pt": [
+              397,
+              381,
+              572,
+              540
+            ],
+            "verbatim": "[5.1] THE GAME-TURN\nIn CNA each Game-Turn covers a period of approximately one week. However, to better handle combat operations, each Game-Turn is divided into three Operations Stages. Each Operation Stage is the equivalent of 2-3 days of activities and, within each such Stage, each Player performs a sequence of events covering all aspects of the game. Thus the Players complete their operations within one Operations Stage, proceed to the second, and then the third, thus finishing one full Game-Turn. Certain operations are performed only at the beginning of the actual Game-Turn. Most of the game operations — movement and land combat — are performed within the Operations Stage. The basic unit of time within the game is thus the Operations Stage.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "scale",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "A Game-Turn represents approximately one week. Each of its three Operations Stages represents 2–3 days and is the basic unit of time.",
+            "scope": "Land Game time scale",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "sequence",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Each Player performs the sequence of events in each Operations Stage. Complete each stage before proceeding to the next.",
+            "scope": "Land Game",
+            "actor": [
+              "Each Player"
+            ],
+            "timing": "First, second and third Operations Stages in order",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Completing the third stage finishes the Game-Turn."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "timing",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Some operations occur only at the start of the Game-Turn. Most operations, including movement and land combat, occur within an Operations Stage.",
+            "scope": "Land Game operations",
+            "actor": null,
+            "timing": "Start of Game-Turn or within Operations Stages as specified by the sequence",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "The adjacent outline specifies the Land Game sequence without the Air and Logistics Games."
+          },
+          {
+            "target": "rule-7-12",
+            "relation": "context",
+            "reason": "Initiative is determined at the beginning of a Game-Turn and retained through all three stages."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The copy changes heading case and breaks the continuous text before “Thus” and “Certain”. The scan uses both “Operation Stage” and “Operations Stage”."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-5-2",
@@ -1726,7 +1822,7 @@
       "number": "7.11",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1738,14 +1834,82 @@
         "markdown": "data/rules/land.md#rule-7-11",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 13,
+            "column": 2,
+            "box_pt": [
+              213,
+              622,
+              389,
+              651
+            ],
+            "verbatim": "[7.11] The Player who has “Initiative” for a Game-Turn may choose whether he wishes to move first or last in a given Operations Stage.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "choice",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "Choose first or last movement for a given Operations Stage.",
+            "scope": "Movement order",
+            "actor": [
+              "Player holding Initiative"
+            ],
+            "timing": "Each Operations Stage",
+            "preconditions": [
+              "The Player has Initiative for the Game-Turn."
+            ],
+            "legal_choices": [
+              "Move first",
+              "Move last"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-12",
+            "relation": "context",
+            "reason": "One holder may make different choices across three stages."
+          },
+          {
+            "target": "rule-7-14",
+            "relation": "context",
+            "reason": "The example names the Initiative Declaration Phase."
+          },
+          {
+            "target": "rule-7-16",
+            "relation": "context",
+            "reason": "The choice determines the Player A and Player B roles."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The OCR and copy introduce stray quotation marks before “Initiative”."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-12",
       "number": "7.12",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1757,14 +1921,124 @@
         "markdown": "data/rules/land.md#rule-7-12",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 13,
+            "column": 2,
+            "box_pt": [
+              213,
+              652,
+              389,
+              735
+            ],
+            "verbatim": "[7.12] The Player who will have the Initiative is determined at the beginning of each Game-Turn (not Operation Stage). The Player who gains the Initiative keepts that Initiative for all three Operations Stages in that Game-Turn. Thus, the Player with Initiative may choose to move first in the first Operations Stage, last in the second stage and then first in the third Stage (which would give him, in effect, two “turns” in a row).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "determination",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine the holder once per Game-Turn. Do not redetermine Initiative for each Operations Stage.",
+            "scope": "Initiative",
+            "actor": null,
+            "timing": "Beginning of each Game-Turn",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Check §7.15 for predetermined first-turn Initiative."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "duration",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "The holder retains Initiative for all three Operations Stages.",
+            "scope": "One Game-Turn",
+            "actor": [
+              "Player gaining Initiative"
+            ],
+            "timing": "All three Operations Stages",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "The same Player chooses movement order in each stage."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "order",
+            "readings": [
+              "body"
+            ],
+            "modality": "example",
+            "normalized": "Choosing first, last, first gives successive moves across the boundary between stages two and three.",
+            "scope": "Illustrative order within one Game-Turn",
+            "actor": [
+              "Player holding Initiative"
+            ],
+            "timing": "Three successive Operations Stages",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-5-1",
+            "relation": "context",
+            "reason": "Defines the three stages."
+          },
+          {
+            "target": "rule-7-11",
+            "relation": "context",
+            "reason": "Supplies the choice in each stage."
+          },
+          {
+            "target": "rule-7-14",
+            "relation": "context",
+            "reason": "Describes the determination procedure."
+          },
+          {
+            "target": "rule-7-15",
+            "relation": "context",
+            "reason": "Check the opening turn of each scenario."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The scan itself prints “keepts”. The copy adds quotation marks around “turns”. OCR joins “in a” as “ina”."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-13",
       "number": "7.13",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1776,14 +2050,77 @@
         "markdown": "data/rules/land.md#rule-7-13",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 13,
+            "column": 2,
+            "box_pt": [
+              213,
+              737,
+              389,
+              765
+            ],
+            "verbatim": "[7.13] Each side possesses an Initiative Rating (7.2), which is dependent on the date of the Game-Turn.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "rating",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Each side has an Initiative Rating dependent on the Game-Turn date.",
+            "scope": "Initiative Ratings",
+            "actor": [
+              "Each side"
+            ],
+            "timing": "Date of the Game-Turn",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-2",
+            "relation": "explicit",
+            "reason": "The printed reference identifies the Initiative Ratings Chart."
+          },
+          {
+            "target": "rule-7-14",
+            "relation": "context",
+            "reason": "Each Player adds the applicable rating to one die."
+          },
+          {
+            "target": "rule-31-0",
+            "relation": "context",
+            "reason": "Check the Rommel provision for a possible change to Axis Initiative."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "OCR reads “{7.13}”. The standalone 13 following the case in the reading copy is the page number at the upper right."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-14",
       "number": "7.14",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1795,14 +2132,176 @@
         "markdown": "data/rules/land.md#rule-7-14",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 13,
+            "column": 3,
+            "box_pt": [
+              401,
+              40,
+              576,
+              195
+            ],
+            "verbatim": "[7.14] To determine which Player has the Initiative for a given Game-Turn, each Player, in the Initiative Determinate Stage, rolls one die and adds his Initiative Rating to the result of the thrown die. The Player with the highest total (ties roll again) gains the Initiative. Thus, in October of 1940, if the Italian Player, with an Initiative Rating of ‘1’, were to roll a ‘4’ and the Commonwealth Player, with an Initiative Rating of ‘3’, were to roll a ‘1’, the Italian Player would gain the Initiative by virtue of having a total of five (1 + 4 = 5) to the Commonwealth total of ‘4’ (3 + 1 = 4). The Italian Player would now be able to choose, in his Initiative Declaration Phase, whether he wants to move first or last in the Operations Stage for each of three Operations Stages in the Game-Turn.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "total",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Roll one die and add the applicable Initiative Rating.",
+            "scope": "Initiative determination",
+            "actor": [
+              "Each Player"
+            ],
+            "timing": "Initiative Determinate Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Check §7.15 for a predetermined first Game-Turn."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "tie",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Roll again on a tie.",
+            "scope": "Initiative determination",
+            "actor": [
+              "Each Player"
+            ],
+            "timing": "After comparing totals",
+            "preconditions": [
+              "The totals are equal."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "winner",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "The highest total wins Initiative for the Game-Turn.",
+            "scope": "Initiative determination",
+            "actor": [
+              "Player with the highest total"
+            ],
+            "timing": "After comparing totals",
+            "preconditions": [
+              "The totals differ."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Gain Initiative for that Game-Turn."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "october",
+            "readings": [
+              "body"
+            ],
+            "modality": "example",
+            "normalized": "Italian rating 1 plus roll 4 gives 5. Commonwealth rating 3 plus roll 1 gives 4. The Italian Player gains Initiative.",
+            "scope": "October 1940 example",
+            "actor": [
+              "Italian and Commonwealth Players"
+            ],
+            "timing": "Initiative determination",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "declaration",
+            "readings": [
+              "body"
+            ],
+            "modality": "example",
+            "normalized": "The Italian Player may choose first or last for each of the three Operations Stages.",
+            "scope": "October 1940 example",
+            "actor": [
+              "Italian Player"
+            ],
+            "timing": "Initiative Declaration Phase",
+            "preconditions": [
+              "The Italian Player has gained Initiative."
+            ],
+            "legal_choices": [
+              "Move first",
+              "Move last"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "Stage I names Initiative Determination. The Operations Stage declaration is a separate phase."
+          },
+          {
+            "target": "rule-7-11",
+            "relation": "context",
+            "reason": "The holder chooses first or last."
+          },
+          {
+            "target": "rule-7-13",
+            "relation": "context",
+            "reason": "The rating depends on the date."
+          },
+          {
+            "target": "rule-7-15",
+            "relation": "context",
+            "reason": "Check for predetermined first-turn Initiative."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The scan prints “Initiative Determinate Stage”. The §5.2 heading on p. 11 says “INITIATIVE DETERMINATION STAGE”.",
+          "The copy joins both instances of “roll a”, corrupts ‘4’ to ‘47 in the Commonwealth total and adds a stray apostrophe after “Phase,”. The scan prints 3 + 1 = 4."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-15",
       "number": "7.15",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1814,14 +2313,72 @@
         "markdown": "data/rules/land.md#rule-7-15",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 13,
+            "column": 3,
+            "box_pt": [
+              401,
+              198,
+              576,
+              235
+            ],
+            "verbatim": "[7.15] The Player with Initiative for the first Game-Turn of a given scenario is usually predetermined. Check the individual scenarios for who has the Initiative for the first Game-Turn.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "opening",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Consult the individual scenario for the first Game-Turn Initiative holder. The holder is usually predetermined.",
+            "scope": "Scenario opening",
+            "actor": null,
+            "timing": "First Game-Turn of a scenario",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Use the scenario assignment when specified."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-12",
+            "relation": "context",
+            "reason": "Defines the duration of Initiative."
+          },
+          {
+            "target": "rule-7-14",
+            "relation": "context",
+            "reason": "Compare the general determination procedure with the scenario instructions."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "OCR reads “(7.15]”. The scan has a full stop after “predetermined” where the copy has a comma."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-16",
       "number": "7.16",
       "title": "The Mechanics of Initiative",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 13,
@@ -1833,7 +2390,88 @@
         "markdown": "data/rules/land.md#rule-7-16",
         "ocr": "data/ocr/013.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 13,
+            "column": 3,
+            "box_pt": [
+              401,
+              237,
+              576,
+              275
+            ],
+            "verbatim": "[7.16] For purposes of the Sequence of Play, the Player who moves first in an Operations Stage is called “Player A”; the Player who moves last in an Operations Stage is called “Player B”.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "first",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "The first mover is Player A.",
+            "scope": "Sequence of Play",
+            "actor": [
+              "First mover"
+            ],
+            "timing": "In the given Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "last",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "The last mover is Player B.",
+            "scope": "Sequence of Play",
+            "actor": [
+              "Last mover"
+            ],
+            "timing": "In the given Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "The Land Game outline uses Player A and Player B."
+          },
+          {
+            "target": "rule-7-11",
+            "relation": "context",
+            "reason": "The Initiative holder chooses movement order."
+          },
+          {
+            "target": "rule-7-12",
+            "relation": "context",
+            "reason": "Order may vary from stage to stage."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-7-2",
@@ -2201,7 +2839,7 @@
       "number": "8.31",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 14,
@@ -2213,7 +2851,215 @@
         "markdown": "data/rules/land.md#rule-8-31",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 14,
+            "column": 2,
+            "box_pt": [
+              221,
+              483,
+              396,
+              565
+            ],
+            "verbatim": "[8.31] Units expend a varying number of CP’s to enter hexes or cross certain hexsides, depending upon the type of unit and/or what type of hex or hexside is involved. The costs range from ½ CP for roads (for motorized units) to + 8 for a vehicle to move down an escarpment via a track or an infantry-type unit to cross The Nile without a “bridge”. See the Terrain Effects Chart for all effects (8.9).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "terrain",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Expend CPs for entering hexes or crossing certain hexsides according to the unit and terrain involved.",
+            "scope": "Land movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hex entry or hexside crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "road",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "The stated road rate for motorized units is ½ CP.",
+            "scope": "Road movement",
+            "actor": [
+              "Motorized unit"
+            ],
+            "timing": "Hex entry",
+            "preconditions": [
+              "The unit qualifies for road movement."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "1/2",
+                "unit": "CP",
+                "per": "road hex entered"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "descent",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "The stated vehicle cost to descend an escarpment via a track is +8 CP.",
+            "scope": "Escarpment crossing",
+            "actor": [
+              "Vehicle"
+            ],
+            "timing": "Hexside crossing",
+            "preconditions": [
+              "Moving down the escarpment via a track."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "8",
+                "unit": "CP",
+                "per": "additional cost per descent via track"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "nile",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "The stated cost to cross The Nile without a “bridge” is +8 CP for an infantry-type unit.",
+            "scope": "Nile crossing",
+            "actor": [
+              "Infantry-type unit"
+            ],
+            "timing": "Hexside crossing",
+            "preconditions": [
+              "Crossing The Nile without a “bridge”."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "8",
+                "unit": "CP",
+                "per": "additional cost per unbridged Nile crossing"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "chart",
+            "readings": [
+              "body"
+            ],
+            "modality": "guidance",
+            "normalized": "Consult the Terrain Effects Chart for all effects. The printed number conflicts with the chart heading.",
+            "scope": "Land movement",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-9",
+            "relation": "explicit",
+            "reason": "The printed citation is (8.9), indexed as Motorized Units/Trucks."
+          },
+          {
+            "target": "rule-8-37",
+            "relation": "context",
+            "reason": "The Terrain Effects Chart heading appears in the next column."
+          },
+          {
+            "target": "rule-8-0",
+            "relation": "context",
+            "reason": "Land Movement procedure cites 8.37 for terrain costs."
+          },
+          {
+            "target": "rule-8-33",
+            "relation": "context",
+            "reason": "Check connecting roads and tracks and the escarpment exception."
+          },
+          {
+            "target": "rule-8-35",
+            "relation": "context",
+            "reason": "Defines the down side of an escarpment."
+          },
+          {
+            "target": "rule-8-42",
+            "relation": "context",
+            "reason": "Check vehicle direction and separate Breakdown costs."
+          },
+          {
+            "target": "rule-8-46",
+            "relation": "context",
+            "reason": "Track movement and hexside effects require separate checks."
+          },
+          {
+            "target": "rule-8-47",
+            "relation": "context",
+            "reason": "Check construction status before applying road effects."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR at data/ocr/014.txt line 130 reads “% CP”. The scan reads “½ CP”. The reading copies restore the fraction.",
+          "OCR opens the identifier with a brace and adds a stray quotation mark before “bridge”. The scan prints one plus sign before 8, shared by the two crossing examples."
+        ],
+        "issues": [
+          {
+            "id": "chart-reference",
+            "reading": "body",
+            "description": "The chart name and printed number point to different indexed sections.",
+            "alternatives": [
+              "Follow the literal (8.9) to Motorized Units/Trucks.",
+              "Follow the named Terrain Effects Chart to §8.37."
+            ],
+            "proposed": "Keep (8.9) in the transcription and compare §8.37 and the chart notes before resolving the reference.",
+            "impact": "The choice changes where to check terrain rates, restrictions and exceptions.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-32",
@@ -2277,7 +3123,7 @@
       "number": "8.35",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 14,
@@ -2289,7 +3135,190 @@
         "markdown": "data/rules/land.md#rule-8-35",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "road-evidence-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "introduction",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              87,
+              582,
+              160
+            ],
+            "verbatim": "[8.35] Most of the terrain in CNA is self-explanatory, especially when the Terrain Effects Chart is consulted. However, at this point it would help to be able to visualize the difference between slopes, ridges and escarpments. An idealized sideview of each of the above types of terrain is provided below so that players can see what is being abstracted:",
+            "confidence": "high"
+          },
+          {
+            "id": "profiles",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              164,
+              582,
+              234
+            ],
+            "verbatim": "Slope    Ridge    Escarpment",
+            "confidence": "high"
+          },
+          {
+            "id": "splash",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              242,
+              583,
+              307
+            ],
+            "verbatim": "Slopes and Escarpments always have an “up” side and a “down” side (see the Terrain Key). The splash contours of the respective terrain symbols are always on the “down” side of the slope or escarpment. Thus, when a unit is crossing a slope or escarpment hexside it is moving either up the slope/escarpment or down the slope/escarpment.",
+            "confidence": "high"
+          },
+          {
+            "id": "ridge",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              309,
+              583,
+              346
+            ],
+            "verbatim": "Ridges have no “direction”; crossing a Ridge hexside has the same effect regardless of which direction the unit is coming from. In essence, ridges are two-sided slopes.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "profiles",
+            "readings": [
+              "introduction",
+              "profiles"
+            ],
+            "modality": "commentary",
+            "normalized": "The idealized side views show a descending slope, a ridge rising and falling, and a steep escarpment rising to a plateau, left to right.",
+            "scope": "Profile diagram below the introduction on p. 14, column 3",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "direction",
+            "readings": [
+              "splash"
+            ],
+            "modality": "definition",
+            "normalized": "Each slope and escarpment has an up side and a down side. The Terrain Key is the printed reference.",
+            "scope": "Slopes and escarpments",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "contours",
+            "readings": [
+              "splash"
+            ],
+            "modality": "definition",
+            "normalized": "The splash contours of a slope or escarpment symbol mark the down side.",
+            "scope": "Identified splash contours on slope and escarpment symbols",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "crossing",
+            "readings": [
+              "splash"
+            ],
+            "modality": "definition",
+            "normalized": "Crossing a slope or escarpment hexside entails movement either up or down.",
+            "scope": "Slopes and escarpments",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hexside crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "ridge",
+            "readings": [
+              "ridge"
+            ],
+            "modality": "definition",
+            "normalized": "Ridges are two-sided slopes with no direction. Crossing has the same effect from either side.",
+            "scope": "Ridge hexsides",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hexside crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-37",
+            "relation": "explicit",
+            "reason": "The introduction names the Terrain Effects Chart."
+          },
+          {
+            "target": "rule-8-31",
+            "relation": "context",
+            "reason": "The track descent example depends on direction."
+          },
+          {
+            "target": "rule-8-42",
+            "relation": "context",
+            "reason": "Vehicle crossing restrictions depend on direction."
+          },
+          {
+            "target": "rule-8-43",
+            "relation": "incoming",
+            "reason": "Slopes and Ridges refers back to 8.35."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The reading copy merges the three labels into the following paragraph and omits the drawn profiles. The scan breaks “side-” and “view” across lines. The reflow follows the copy’s “sideview”. The break leaves a possible compound hyphen uncertain.",
+          "The diagram shows idealized profiles. The separate Terrain Key reference has no numbered target here. A particular map side remains unknown where splash contours cannot be identified."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-36",
