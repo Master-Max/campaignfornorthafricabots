@@ -1,0 +1,93 @@
+{
+  "rule-5-2/breakdown-reference": {
+    "rules": ["21.0", "33.0"],
+    "pages": [32, 33, 50]
+  },
+  "rule-5-2/breakdown-coverage": {
+    "rules": ["8.11", "8.12", "21.11", "21.15", "21.22", "21.24", "21.25", "21.26", "21.27", "33.0", "48.0"],
+    "pages": [13, 14, 33, 45, 50, 66]
+  },
+  "chart-8-37/r04-breakdown": {
+    "rules": ["21.21"],
+    "pages": [33],
+    "chart": "data/terrain-review/chart.json"
+  },
+  "rule-8-41/storm-breakdown": {
+    "rules": ["8.37", "21.21", "21.37", "29.56"],
+    "pages": [14, 33, 34, 41, 70],
+    "chart": "data/terrain-review/chart.json"
+  },
+  "rule-21-0/dice": {
+    "rules": ["21.31", "21.34", "21.38"],
+    "pages": [34, 102],
+    "chart": "data/chart-readings/p102/assessment.json"
+  },
+  "rule-21-31/dice": {
+    "rules": ["21.0", "21.34", "21.38"],
+    "pages": [34, 102],
+    "chart": "data/chart-readings/p102/assessment.json"
+  },
+  "rule-21-34/dice": {
+    "rules": ["21.0", "21.31", "21.38"],
+    "pages": [34, 102],
+    "chart": "data/chart-readings/p102/assessment.json"
+  },
+  "rule-21-12/m13-rating": {
+    "rules": ["21.13", "21.23", "21.26", "21.32", "21.38"],
+    "pages": [34, 102],
+    "chart": "data/chart-readings/p102/assessment.json",
+    "september": ["sep1979-052"]
+  },
+  "rule-21-26/m13-rating": {
+    "rules": ["21.12", "21.13", "21.23", "21.32", "21.38"],
+    "pages": [34, 102],
+    "chart": "data/chart-readings/p102/assessment.json",
+    "september": ["sep1979-052"]
+  },
+  "rule-21-34/third": {
+    "rules": ["21.35", "21.38"],
+    "pages": [33, 102],
+    "chart": "data/chart-readings/p102/assessment.json"
+  },
+  "rule-21-37/sandstorm-basis": {
+    "rules": ["21.32", "21.38", "29.45"],
+    "pages": [33, 41, 102],
+    "chart": "data/chart-readings/p102/assessment.json"
+  },
+  "rule-21-38/sandstorm-basis": {
+    "rules": ["21.32", "21.37", "29.45"],
+    "pages": [33, 34, 41],
+    "chart": "data/chart-readings/p102/assessment.json"
+  },
+  "breakdown/repeat-at-cap": {
+    "rules": ["21.24", "21.25", "21.26", "21.31", "21.32", "21.33", "21.38"],
+    "pages": [33, 34, 102],
+    "chart": "data/chart-readings/p102/assessment.json",
+    "issue": {
+      "description": "After a check in the 71+ column, does §21.26 compare the accumulated BP bands or the columns after adjustments and the §21.33 ceiling?",
+      "scope": "The printed §21.26 example gives 15, 17 and 27 BP with a one-column shift right. The two comparisons agree there.",
+      "impact": "Derived example with a constant 1R shift. After checking at 65 BP, the next stop is at 75 BP in the same Operations Stage. The raw band rises from 61–70 to 71+, calling for a repeat under that reading. Both adjusted columns are 71+, so comparing them gives no repeat.",
+      "disposition": null
+    }
+  },
+  "breakdown/below-table-roll": {
+    "rules": ["21.14", "21.24", "21.26", "21.27", "21.31", "21.32", "21.33", "21.34", "21.38"],
+    "pages": [33, 34, 102],
+    "chart": "data/chart-readings/p102/assessment.json",
+    "issue": {
+      "description": "Above three accumulated BP, does a shift below 4–10 consume a roll and count as a check? §21.33 guarantees no breakdown there. The table gives 0% on every roll in 0–3.",
+      "impact": "Derived example. Trucks at 20 BP in normal weather shift two columns left from 11–20 to 0–3. Recording a zero-result roll or skipping it gives the same loss but changes the dice history and whether a check was recorded for §21.26.",
+      "disposition": null
+    }
+  },
+  "breakdown/single-truck": {
+    "rules": ["21.14", "21.31", "21.32", "21.34", "21.35", "21.37", "21.38"],
+    "pages": [33, 34, 102],
+    "chart": "data/chart-readings/p102/assessment.json",
+    "issue": {
+      "description": "Does §21.34's equivalence of a Truck Point and a TOE Strength Point for breakdown extend to the §21.35 exception for a unit with only one TOE Strength Point?",
+      "impact": "Derived example. One Truck Point at 10.5 BP in hot weather shifts from 11–20 to 4–10 after 2L and 1R. Roll 43 gives 10%. Applying the exception ignores the result. Restricting it to units with an actual TOE Strength Point rounds the loss up to one truck point.",
+      "disposition": null
+    }
+  }
+}

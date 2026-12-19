@@ -113,6 +113,40 @@ class AmbiguitiesTests(unittest.TestCase):
         found = query("--search", "heaVY veGETation", "--page", "70", "--json")
         self.assertIn("chart-8-37/r04-breakdown", {r["id"] for r in found})
 
+    def test_breakdown_stop_queries_preserve_open_readings(self):
+        losses = {r["id"] for r in query("--rule", "21.35", "--json")}
+        self.assertTrue({"rule-21-34/third", "breakdown/single-truck"} <= losses)
+        stops = {r["id"] for r in query("--rule", "21.26", "--json")}
+        self.assertTrue(
+            {
+                "breakdown/repeat-at-cap",
+                "breakdown/below-table-roll",
+                "rule-5-2/breakdown-coverage",
+            }
+            <= stops
+        )
+        table = {
+            r["id"]: r for r in query("--rule", "21.38", "--page", "102", "--json")
+        }
+        for key in (
+            "rule-21-0/dice",
+            "rule-21-31/dice",
+            "rule-21-34/dice",
+            "rule-21-34/third",
+            "rule-21-37/sandstorm-basis",
+            "rule-21-38/sandstorm-basis",
+            "breakdown/repeat-at-cap",
+            "breakdown/below-table-roll",
+            "breakdown/single-truck",
+        ):
+            self.assertEqual(table[key]["status"], "open")
+            self.assertEqual(
+                table[key]["chart"], "data/chart-readings/p102/assessment.json"
+            )
+        for key in ("rule-21-12/m13-rating", "rule-21-26/m13-rating"):
+            self.assertIn(key, stops)
+            self.assertEqual(table[key]["september"], ["sep1979-052"])
+
     def test_fuel_examples_are_not_rulings(self):
         rows = {
             r["id"]: r

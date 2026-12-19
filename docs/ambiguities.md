@@ -25,6 +25,14 @@ Filters combine. Rule numbers match exact strings in the recorded links. Pages r
 
 The [Rust example](../engine/fixtures/route.md) follows §49.13 for one path. With 2 FP on board and no other supply, B1219 to B1220 costs 2 CP. Charging 4 FP prevents movement. Applying the chart at the same scale would allow it for 1.6 FP. This is an open choice. The chart describes each vehicle, while the example uses a TOE Strength Point. September §49.13 limits the non-movement note to land units.
 
+## Breakdown at a stop
+
+Use `--rule 21.26` for repeat checks, `--rule 21.35` for losses and `--rule 21.38 --page 102` for the [table](../source/CampaignNorthAfrica.pdf#page=102). The [independent stop cases](../engine/fixtures/breakdown-cases.md) mark conditional results with an asterisk.
+
+* **When to roll** — [§§21.24–27 and 21.33](../source/CampaignNorthAfrica.pdf#page=33) leave two procedural questions. In `breakdown/repeat-at-cap`, the accumulated BP band rises while both adjusted columns remain at 71+. In `breakdown/below-table-roll`, loss is impossible but drawing dice would change the roll history. The M 13/40 example shifts 1R while §21.12 prints 2R. See `rule-21-26/m13-rating` and [September item 052](../data/external/sep1979-crosswalk.json).
+* **How many break down** — [§§21.34–35](../source/CampaignNorthAfrica.pdf#page=34) give seven losses from 20 Crusader points. Both 33% and one third round up to seven. For `rule-21-34/third`, the **derived arithmetic example** uses 100 Truck Points at 21 BP in normal weather. The 2L shift takes 21–30 to 4–10. Roll 66 gives the printed 33% and 33 losses. One third rounds up to 34 losses. This tests the arithmetic without assuming a historical formation of that size.
+* **One Truck Point** — `breakdown/single-truck` asks whether the Truck Point equivalence in §21.34 also carries the §21.35 exception. A 10% result leaves the point mobile with that exception and breaks it otherwise.
+
 ## Chart questions
 
 * [Terrain, p. 70](terrain-review.md) has nine unresolved cells under `chart-8-37/`. Start with `chart-8-37/r04-breakdown` for the dot after 3 or `chart-8-37/r11-stacking` for the reach of the printed text. See `chart-8-37/track-entry` and `chart-8-37/note-4-attachment` for the September changes.
