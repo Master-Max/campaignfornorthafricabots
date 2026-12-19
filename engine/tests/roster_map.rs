@@ -121,3 +121,72 @@ fn halfaya_deployment_is_precise_even_though_the_pass_is_one_named_place() {
             .any(|mark| mark.kind == kind && mark.status == Status::Candidate));
     }
 }
+
+#[test]
+fn larger_opening_adds_units_but_only_one_first_line_pool_at_halfaya() {
+    use cna_engine::setup::{Placement, Setup};
+    use std::collections::BTreeSet;
+
+    let opening = Roster::opening().unwrap();
+    let setup = Setup::opening().unwrap();
+    let owner = setup.seat(Commonwealth);
+    let center = Geography::atlas().hex("C3922").unwrap().cell.id;
+    let sample: BTreeSet<_> = opening
+        .seat(Commonwealth)
+        .represented()
+        .filter(|unit| unit.hex == Some(center))
+        .map(|unit| unit.id)
+        .collect();
+    let deployed: BTreeSet<_> = owner
+        .owned()
+        .filter(|unit| unit.placement == Placement::Hex(center))
+        .map(|unit| unit.front().unwrap())
+        .collect();
+    // §60.41 also locates the 3rd Coldstream Guards and 7th Medium
+    // Artillery here. A smaller selection is no proof of unoccupied space.
+    assert!(sample.is_subset(&deployed));
+    assert_eq!(
+        deployed.difference(&sample).copied().collect::<Vec<_>>(),
+        ["s07-r05-c19", "s07-r08-c16"]
+    );
+    let pools: Vec<_> = owner
+        .first_line()
+        .filter(|pool| pool.location == Placement::Hex(center))
+        .map(|pool| (pool.light, pool.medium, pool.heavy))
+        .collect();
+    assert_eq!(pools, [(0, 15, 5)]);
+}
+
+#[test]
+fn italian_organization_and_arrival_do_not_supply_opening_hexes() {
+    use cna_engine::board::LookupError;
+    use cna_engine::setup::{Placement, Setup};
+
+    let opening = Roster::opening().unwrap();
+    let setup = Setup::opening().unwrap();
+    let owner = setup.seat(Axis);
+    // §60.31 deploys Aresca separately from its temporarily attached tanks.
+    let regiment = owner.find("s02-r05-c10").unwrap();
+    assert_eq!(regiment.placement, Placement::Hex("C3919"));
+    let sample = opening.seat(Axis);
+    let tanks: Vec<_> = sample
+        .owned()
+        .filter(|u| u.regiment == Some("Aresca"))
+        .collect();
+    assert_eq!(tanks.len(), 2);
+    for tank in tanks {
+        let placed = owner.find(tank.id).unwrap();
+        assert_eq!(placed.formation, Some("Aresca/LTC"));
+        assert_ne!(placed.placement, regiment.placement);
+        assert_ne!(placed.attached_to, Some(regiment.name));
+    }
+    // §§20.14–15. The 61st Sirte HQ has a future entry box, not a
+    // starting position or a hex with navigable sides.
+    let pending = sample.owned().find(|u| u.hex.is_none()).unwrap().id;
+    let Placement::Deferred { default_entry, .. } = owner.find(pending).unwrap().placement else {
+        panic!("expected a deferred arrival")
+    };
+    let map = Geography::atlas();
+    assert_eq!(map.map_box(default_entry).unwrap().kind, "off_map_land");
+    assert_eq!(map.hex(default_entry), Err(LookupError::OffMapBox));
+}

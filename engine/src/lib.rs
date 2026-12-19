@@ -28,6 +28,7 @@ pub mod retreat;
 pub mod roster;
 pub mod route;
 pub mod secrets;
+pub mod setup;
 pub mod stacking;
 pub mod trucks;
 pub mod victory;
