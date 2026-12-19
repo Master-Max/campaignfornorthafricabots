@@ -17,6 +17,7 @@ pub mod fire;
 pub mod fuel;
 pub mod geography;
 pub mod initiative;
+pub mod land_barrage;
 pub mod land_cycle;
 pub mod logistics_clock;
 pub mod morale;
