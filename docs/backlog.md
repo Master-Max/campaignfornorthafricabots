@@ -19,12 +19,15 @@ The orchestrator owns dependencies and acceptance. Each implementation task goes
 - [x] A02 Split into 21 contiguous subject ranges. Compare every embedded image stream and rotation to the source. Dependency A01.
 - [x] A03 Preserve raw OCR and produce page-linked text, Markdown, numbered outline and addenda. Dependency A02. See [the index](../data/rules/index.json).
 - [x] A04 Extract the five scan layers, grid addresses, seam aliases and terrain estimates. Keep Malta distinct. Dependency A02. See [the atlas](../data/map/atlas.json).
-- [x] A05 Inventory all 1,800 physical pieces, front and supplied reverse images, primary labels and vector paths. Dependency A02. See [the counter index](../data/counters/index.json).
+- [x] A05 Inventory all 1,800 physical pieces, front and supplied reverse images, primary labels and scan-backed exports. Dependency A02. See [the counter index](../data/counters/index.json).
 - [x] A06 Compare six pieces, Tobruk and a sheet join [side by side](../review.html). Dependencies A04–A05.
-- [ ] A07 Index common, Commonwealth and Axis charts, including guides and rotated panels. Require links back to original pages and readable OCR with risks flagged. Dependency A02.
-- [ ] A08 Reconstruct 13 log forms and field references. Round-trip entries, corrections, player notes and a filled SVG example against the originals. Dependency A02.
-- [ ] A09 Review and fix false color bands, filled lettering and weak strokes seen in A06. Regenerate the comparisons. Dependencies A05–A06.
-- [ ] A10 Verify a fresh checkout with documented dependencies. Check source hash, page partition, all image extents, coverage and IDs, output references and deterministic rebuilds. Dependencies A03–A09.
+- [x] A07 Index common, Commonwealth and Axis charts, including guides and rotated panels. Require links back to original pages and readable OCR with risks flagged. Dependency A02.
+- [x] A08 Reconstruct 13 log forms and field references. Round-trip entries, corrections, player notes and a filled SVG example against the originals. Dependency A02.
+- [x] A09 Review and fix false color bands, filled lettering and weak strokes seen in A06. Regenerate the comparisons. Dependencies A05–A06.
+- [ ] A10 Verify a fresh checkout with documented dependencies. Check source hash, page partition, all image extents, coverage and IDs, output references and deterministic rebuilds. Dependencies A03–A09, A11–A13.
+- [ ] A11 Fit all four sheet joins from shared hexes, inspect local registration, retain each source reading and provide a tiled mosaic with provenance. Dependency A04.
+- [ ] A12 Route agent tasks through bounded queries, link to exact pages and report evidence status. Dependencies A03–A08.
+- [ ] A13 Export separate headless records for hexes and pieces. Verify without graphics files or rendering libraries. Dependencies A04–A05.
 - [ ] **Accept G0** when another reader can retrieve the evidence for every output from a clean local checkout. Record any asset limitations for G1.
 
 ## G1 · Reviewed rules and semantic game definition
@@ -55,7 +58,7 @@ A source inventory is the prerequisite for each batch. Review can start as soon 
 
 Every task below depends on G1. Follow [the engine plan](architecture.md). Keep implementation separate from its conformance review.
 
-- [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings.
+- [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings. Build and test the Rust engine with no presentation dependencies or artwork present.
 - [ ] K02 Load the verified data snapshot and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
 - [ ] K03 Implement deterministic clocks, phases, decision windows, ordering and audited randomness. Depends on K01–K02.
 - [ ] K04 Implement isolated command validation, capability checks, revision checks, idempotence, cancellation and atomic commits. Depends on K03.
@@ -95,3 +98,6 @@ Every task below depends on G1. Follow [the engine plan](architecture.md). Keep 
 
 - 2026-12-19 · Source retention confirmed at `fed196b`. Original digest and committed blob agree. All 21 chunks were checked against matching compressed image streams. This establishes page preservation only.
 - 2026-12-19 · Extraction checkpoints `57c129f`, `3cc99bc`, `65524ec`, `53f9010`. The first 13 structural tests passed. The A/B sample exposed false ink and missing map details. G0 remains under review. Gameplay work is held at G1.
+- 2026-12-19 · Chart directory and rotation checks landed in `36d48c8`. An isolated archive of `255b559` passed source verification and 23 tests. This checkpoint predates the final asset changes and does not close A10.
+- 2026-12-19 · [Architecture](architecture.md) recorded in `a93487a`. The dormant prototype is on local branch `draft/inspector`, removed from main by `f8bbfd0`. New work stays within extraction, archival review and the semantic evidence system.
+- 2026-12-19 · A09 resolved by using original cropped artwork for the counter atlas (`0db6d98`, `8b496c7`). A08 now supports editable SVG text and geometry or original form backgrounds with live entries (`a16b32d`). Preserve source pixels for fidelity. Benchmark redraw separately from decoding. Keep visual files and inferred gameplay facts separate.
