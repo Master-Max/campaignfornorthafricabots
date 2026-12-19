@@ -1,0 +1,39 @@
+{
+  "chart-15-79/attacker-endpoint": {
+    "rules": ["15.79"],
+    "pages": [99],
+    "chart": "data/chart-readings/p099/assessment.json",
+    "issue": {
+      "description": "The attacker −2 band prints 13-18 in rows/5/7. A sequential pair cannot end in 8.",
+      "impact": "The valid pairs in this interval run from 13 to 16 and the next interval starts at 21. No valid roll is missing here.",
+      "disposition": "Print only. The p. 99 loss coverage assessment retains 13-18 without normalizing the endpoint."
+    }
+  },
+  "rule-15-79/gap": {
+    "chart": "data/chart-readings/p099/assessment.json"
+  },
+  "rule-15-79/overlap": {
+    "chart": "data/chart-readings/p099/assessment.json",
+    "september": ["sep1979-040"]
+  },
+  "rule-17-4/missing-roll": {
+    "chart": "data/chart-readings/p100/assessment.json"
+  },
+  "chart-8-37/note-4-attachment": {
+    "september": ["sep1979-021"]
+  },
+  "chart-8-37/track-entry": {
+    "rules": ["8.46"],
+    "pages": [15],
+    "september": ["sep1979-021"]
+  },
+  "rule-8-46/track-entry": {
+    "rules": ["8.37"],
+    "pages": [70],
+    "september": ["sep1979-021"]
+  },
+  "rule-23-21/entry-cost": {
+    "rules": ["8.37", "26.24"],
+    "pages": [70, 38]
+  }
+}

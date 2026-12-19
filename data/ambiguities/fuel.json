@@ -1,0 +1,34 @@
+{
+  "fuel/rounding": {
+    "rules": ["49.13", "49.19", "8.37"],
+    "pages": [67, 106, 70],
+    "september": ["sep1979-097"],
+    "issue": {
+      "description": "§49.13 charges each five movement CP or fraction. Its tank example spends 12 CP at rate 4 and consumes 12 FP. The p. 106 Fuel Consumption Chart headed §49.19 gives 0.8 FP for 1 CP at rate 4 and 1.6 FP for 2 CP. There is no 12 CP row.",
+      "scope": "Land movement. September §49.13 limits the non-movement note to land units. The same-numbered §49.19 prose on p. 67 concerns either side using fuel. The chart labels its amounts per vehicle and the example uses one TOE Strength Point.",
+      "impact": "For one eligible tank strength point going B1219 to B1220 over clear terrain at 2 CP with 2 FP on board and no other supply, whole groups cost 4 FP and prevent movement. Using the fractional chart cell at the same scale would cost 1.6 FP and allow it.",
+      "working_example": "The first Rust segment follows the §49.13 example and charges whole groups for one path. This leaves the chart conflict open.",
+      "disposition": null
+    }
+  },
+  "fuel/segments": {
+    "rules": ["49.13", "49.15", "49.16"],
+    "pages": [67],
+    "issue": {
+      "description": "If charging whole groups, does an incomplete five-CP group carry across separate Movement Segments before refueling? §49.15 tracks movement since replenishment. §49.16 charges before each segment from its starting hex or the unit's own fuel.",
+      "impact": "For the same rate-4 strength point moving 2 CP twice in one Operations Stage without refueling, rounding each segment costs 8 FP. Accumulating the 4 CP would cost 4 FP. A single path does not test this difference.",
+      "disposition": null
+    }
+  },
+  "fuel/partial-supply": {
+    "rules": ["49.14", "49.15", "49.16", "49.17", "49.18"],
+    "pages": [67],
+    "september": ["sep1979-098", "sep1979-099"],
+    "issue": {
+      "description": "When fuel on board covers only part of a declared segment, may the player combine that balance and other eligible stocks in the starting hex, and how are the withdrawals allocated? §49.16 requires expenditure before movement. September §49.14 allows same-hex supply and travel beyond capacity when the necessary fuel is spent.",
+      "scope": "Second- and third-line convoy fuel must first be off-loaded for another unit. Emergency siphoning and a truck using its own cargo have separate rules. September §49.4 addresses combat without fuel.",
+      "impact": "For a 4 FP charge with 2 FP on board and 2 FP in a dump, combining stocks affects whether movement is possible. A debit against one source alone cannot cover the charge. No permission to move on unpaid fuel is assumed.",
+      "disposition": null
+    }
+  }
+}
