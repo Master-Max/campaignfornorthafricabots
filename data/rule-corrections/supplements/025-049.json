@@ -1,0 +1,219 @@
+[
+  {
+    "page": 27,
+    "line": 2643,
+    "position": "before",
+    "kind": "figure",
+    "text": "The counter has XXXX above a crossed rectangle, 0 to its left and Rommel over DAK below."
+  },
+  {
+    "page": 28,
+    "line": 2695,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The heading reads “THE MORALE MODIFICATION TABLE” with TABLE printed once."
+  },
+  {
+    "page": 28,
+    "line": 2751,
+    "position": "after",
+    "kind": "figure",
+    "text": "The square counter beside the heading reads Reserve above the numeral 1."
+  },
+  {
+    "page": 31,
+    "line": 3100,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading has no comma after REPLACEMENTS."
+  },
+  {
+    "page": 31,
+    "line": 3164,
+    "position": "before",
+    "kind": "figure",
+    "text": "The replacement counter has three centered lines with B below REPL."
+  },
+  {
+    "page": 32,
+    "line": 3248,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “AXIS PLANNED REPLACEMENTS”."
+  },
+  {
+    "page": 33,
+    "line": 3368,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “WHICH UNITS BREAKDOWN”."
+  },
+  {
+    "page": 33,
+    "line": 3417,
+    "position": "before",
+    "kind": "figure",
+    "text": "The LII(M) counter starts in the second hex of the middle row, with 1 left of the armor symbol and II above it. A dashed arrow runs four hexes right, following the road for two hexes, then continuing straight where the road bends upward, through Rough and across the Ridge into Clear terrain."
+  },
+  {
+    "page": 34,
+    "line": 3507,
+    "position": "after",
+    "kind": "figure",
+    "text": "The broken vehicle marker shows 16 above a truck with its hood raised."
+  },
+  {
+    "page": 35,
+    "line": 3743,
+    "position": "after",
+    "kind": "figure",
+    "text": "The tank silhouette sits below TNKDEL with B at upper right."
+  },
+  {
+    "page": 36,
+    "line": 3939,
+    "position": "after",
+    "kind": "figure",
+    "text": "Fortification counter with crossed shovel and pick."
+  },
+  {
+    "page": 37,
+    "line": 4073,
+    "position": "before",
+    "kind": "figure",
+    "text": "T and HH show three runways forming a triangle, C and R two crossing strips. Capacity is at upper right and the designation below. HH and R also have an anchor at left."
+  },
+  {
+    "page": 38,
+    "line": 4187,
+    "position": "after",
+    "kind": "figure",
+    "text": "Minefield counter with a shaded dot inside a dashed ring."
+  },
+  {
+    "page": 38,
+    "line": 4201,
+    "position": "after",
+    "kind": "figure",
+    "text": "Minefield counter with a shaded dot inside a solid ring."
+  },
+  {
+    "page": 40,
+    "line": 4521,
+    "position": "after",
+    "kind": "figure",
+    "text": "The square counter beside the heading shows POW above 5."
+  },
+  {
+    "page": 41,
+    "line": 4653,
+    "position": "after",
+    "kind": "figure",
+    "text": "The sandstorm counter shows blowing sand beneath the two lines of lettering."
+  },
+  {
+    "page": 41,
+    "line": 4693,
+    "position": "before",
+    "kind": "figure",
+    "text": "Rainstorm counter with rain falling from a dark cloud."
+  },
+  {
+    "page": 41,
+    "line": 4735,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The heading reads “FOUR WEATHER LOCATION TABLE”. Case 29.1 calls it the “Foul Weather Location Table”."
+  },
+  {
+    "page": 42,
+    "line": 4853,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed title reads “THE ITALIAN 10TH LIGHT FLOTILLA: Chariot Raids”."
+  },
+  {
+    "page": 42,
+    "line": 4939,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The space between “and no” and the closing parenthesis is blank in print."
+  },
+  {
+    "page": 43,
+    "line": 4979,
+    "position": "before",
+    "kind": "figure",
+    "text": "Supply Unit counter with an outlined circle shaded on the left above 9."
+  },
+  {
+    "page": 45,
+    "line": 5259,
+    "position": "before",
+    "kind": "heading",
+    "text": "ADDENDA"
+  },
+  {
+    "page": 45,
+    "line": 5275,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The heading reads “LIMITED INTELLIGENCE” with “(addition)” underneath."
+  },
+  {
+    "page": 45,
+    "line": 5369,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The pipeline clarification is numbered [27.52] in print."
+  },
+  {
+    "page": 48,
+    "line": 5,
+    "position": "before",
+    "kind": "heading",
+    "text": "THE CAMPAIGN FOR NORTH AFRICA"
+  },
+  {
+    "page": 48,
+    "line": 5,
+    "position": "before",
+    "kind": "heading",
+    "text": "THE DESERT WAR 1940-43"
+  },
+  {
+    "page": 48,
+    "line": 9,
+    "position": "before",
+    "kind": "heading",
+    "text": "THE AIR GAME"
+  },
+  {
+    "page": 48,
+    "line": 135,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The contents print “andCapabilities” without a space."
+  },
+  {
+    "page": 48,
+    "line": 147,
+    "position": "after",
+    "kind": "text",
+    "text": "214P12"
+  },
+  {
+    "page": 49,
+    "line": 195,
+    "position": "before",
+    "kind": "heading",
+    "text": "THE LOGISTICS GAME"
+  },
+  {
+    "page": 49,
+    "line": 287,
+    "position": "before",
+    "kind": "heading",
+    "text": "SCENARIOS"
+  }
+]
