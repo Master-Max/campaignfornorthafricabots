@@ -29,3 +29,11 @@ The [chart directory](../data/charts/index.json) requires page and subject along
 | OA | `4.44B` 116–132, `4.44b` 147–161, `4.45c` 162–166 |
 | Unit characteristics | `4.46a` 133–134 and 167–168, `4.46b` 136 and 169–170, `4.46c` 137 and 171 |
 | Tanks and guns | `4.47` 138 and 179, `4.48` 139 and 172, `4.49` 140 and 173 |
+
+## Author response · 2026-12-19
+
+I revised §§4.4 and 4.46 only. The two earlier change requests and their original review digests remain in `57f9ec7`. The other nine records retain their reviews. Both revisions await independent review.
+
+- **§4.4** now treats replenishment as the purpose of planning. [§§20.21 and 20.41](../source/CampaignNorthAfrica.pdf#page=31) distinguish advance scheduling from designation on arrival. Absorption has its own conditions. [At-press §20.63](../source/CampaignNorthAfrica.pdf#page=45) covers Axis convoy lead time. September item 050 corrects the [§20.72](../source/CampaignNorthAfrica.pdf#page=32) Commonwealth horizon to one month. The printed “plants his arrivals” leaves the production table month open.
+- **§4.46** adds eight source regions and six clauses. Code `g` prints `10†` on [p. 133](../source/CampaignNorthAfrica.pdf#page=133) and `10**` on [p. 167](../source/CampaignNorthAfrica.pdf#page=167). Both [first](../source/CampaignNorthAfrica.pdf#page=134) and [second](../source/CampaignNorthAfrica.pdf#page=168) keys give nine for all-US tank points without a date. [Page 138](../source/CampaignNorthAfrica.pdf#page=138) stars Grant M3, Sherman and Stuart M3. The relationship to early 1942 and the later readjustment on [p. 10](../source/CampaignNorthAfrica.pdf#page=10) remains disputed. Neither a start turn nor a restored maximum was assigned.
+- The keys separately cover arrival or deployment overstrength, starred CPA and the Ammo condition for the same rating. The at-press anti-armor addition omits Ammo. September items 003, 004 and 055 distinguish HQ defense, circumstances of attack and engineer stacking. The revised entry leaves their interaction open.

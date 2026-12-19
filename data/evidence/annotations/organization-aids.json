@@ -103,17 +103,15 @@
           "sources"
         ],
         "modality": "permission",
-        "normalized": "Players may plan for Replacement Points under §20.2.",
-        "scope": "Replenishing depleted units",
+        "normalized": "Players may plan for Replacement Points under §20.2 to augment depleted units.",
+        "scope": "Planning for Replacement Points",
         "actor": [
           "Players"
         ],
         "timing": null,
-        "preconditions": [
-          "Units are depleted."
-        ],
+        "preconditions": null,
         "legal_choices": [
-          "Plan for Replacement Points to augment those units."
+          "Plan for Replacement Points."
         ],
         "costs": null,
         "effects": null,
@@ -132,20 +130,53 @@
         "target": "rule-4-42",
         "relation": "context",
         "reason": "Procedure for locating scheduled arrivals."
+      },
+      {
+        "target": "rule-20-21",
+        "relation": "context",
+        "reason": "The Reinforcement Track fixes some arrivals. Axis pool arrivals are planned two full Game-Turns ahead and Commonwealth production arrivals four Game-Turns ahead in this case."
+      },
+      {
+        "target": "rule-20-41",
+        "relation": "context",
+        "reason": "Designate specific units for eventual delivery immediately upon arrival. Reassign immediately on elimination or withdrawal of a designated unit. Assignment and absorption of trained points require the same hex."
+      },
+      {
+        "target": "rule-20-49",
+        "relation": "context",
+        "reason": "Absorption takes place only during the Reorganization Segment. This is a later step than planning."
+      },
+      {
+        "target": "rule-20-65",
+        "relation": "context",
+        "reason": "The Axis restriction on absorption by units lacking space concerns receipt. It supplies no test of current losses when planning."
+      },
+      {
+        "target": "rule-20-63",
+        "relation": "context",
+        "reason": "The original Axis pool case specifies at least two turns of advance planning."
+      },
+      {
+        "target": "addendum-20-63",
+        "relation": "addendum",
+        "reason": "Axis pool points sent by naval convoy are scheduled at least two weeks ahead. They may arrive in any Operations Stage. The August example distinguishes scheduling from later determination of shipping tonnage."
+      },
+      {
+        "target": "rule-20-72",
+        "relation": "context",
+        "reason": "The original Commonwealth production case says two months unless a scenario specifies otherwise, but illustrates planning in July for August and uses the arrival month for the table. Compare September item 050."
       }
     ],
-    "addenda": [],
+    "addenda": [
+      "addendum-20-63"
+    ],
     "discrepancies": [
-      "land.txt:417 uses title case for the all-capital heading."
+      "land.txt:417 uses title case for the all-capital heading.",
+      "Page 9 names the purpose of replenishment. Pages 31–32 separate planning, designation on arrival and subsequent absorption. No currently depleted recipient is specified as a planning precondition.",
+      "September 1979 print p. 2 column 1 (spi-sep1979-scan, sep1979-050) corrects §20.72 to one month ahead. Its separate Production Tables direction prints “plants his arrivals” and says the original did the opposite. Preserve the planning-month versus arrival-month question independently of lead time. §4.4 sets neither interval nor table month."
     ],
     "issues": [],
-    "review": {
-      "reviewer": "organization-aids-independent-scan-reviewer",
-      "at": "2026-12-19T16:03:54-05:00",
-      "outcome": "changes_requested",
-      "notes": "Remove the current-depletion precondition from replacements. Page 9 describes the purpose of planning. Page 31 §§20.21 and 20.41 separate advance planning from designation on arrival. Neither requires a depleted recipient when plans are made.",
-      "digest": "8f99965a9d0aa43a695e616b4d94d8922bbf953f236bc21c5c6a0a27a0bf3fab"
-    }
+    "review": null
   },
   "rule-4-41": {
     "author": "organization-aids-source-reader",
@@ -1308,6 +1339,110 @@
         ],
         "verbatim": "Players should note that the maximum number of assigned TOE Strength Points for British Tank Regiments (battalion-equivalents) changes slightly in early 1942, with the influx of the first American tanks. Tank regiments with only American tanks (Grants and/or Shermans and/or Stuarts) now have a maximum of 9 TOE Strength Points, not ten. The reason for this decision is not clear; the allotment of tanks to a regiment, however, was dropped from 52 to 44 when the tanks were American. This was readjusted later on.",
         "confidence": "high"
+      },
+      {
+        "id": "cw-133-g",
+        "page": 133,
+        "column": 1,
+        "box_pt": [
+          88,
+          291,
+          545,
+          320
+        ],
+        "verbatim": "Tank Bn-Eq   g   25   –   –   –   –   –   –   –\nmay assign up to ten tank TOE Strength Points   10†",
+        "confidence": "high"
+      },
+      {
+        "id": "cw-134-key",
+        "page": 134,
+        "column": 1,
+        "box_pt": [
+          83,
+          515,
+          305,
+          646
+        ],
+        "verbatim": "Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength. - = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that Replacement Points do not prevent the unit from using this Rating. *The unit retains this Capability Point Allowance regardless of the CPA of the TOE Strength Points assigned. †If the unit is comprised entirely of US tank TOE Strength Points, its maximum TOE Strength is nine points. See Commonwealth Tank and Gun Characteristics Chart for a list of US tank TOE Strength Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "cw-167-g",
+        "page": 167,
+        "column": 1,
+        "box_pt": [
+          79,
+          281,
+          538,
+          308
+        ],
+        "verbatim": "Tank Bn-Equivalent   g   25   –   –   –   –   –   –   –\nmay assign up to ten tank TOE Strength Points   10**",
+        "confidence": "high"
+      },
+      {
+        "id": "cw-168-key",
+        "page": 168,
+        "column": 1,
+        "box_pt": [
+          76,
+          535,
+          301,
+          665
+        ],
+        "verbatim": "Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength. - = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that Replacement Points do not prevent the unit from using this Rating. * = The unit retains this Capability Point Allowance regardless of the CPA of the TOE Strength Points assigned. ** = If the unit is comprised entirely of US tank TOE Strength Points, its maximum TOE Strength is nine points. See Commonwealth Tank and Gun Characteristics Chart (Case 4.47) for a list of US tank",
+        "confidence": "high"
+      },
+      {
+        "id": "cw-168-end",
+        "page": 168,
+        "column": 2,
+        "box_pt": [
+          302,
+          498,
+          384,
+          510
+        ],
+        "verbatim": "TOE Strength Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "grant",
+        "page": 138,
+        "column": 1,
+        "box_pt": [
+          56,
+          193,
+          111,
+          207
+        ],
+        "verbatim": "Grant M3*",
+        "confidence": "high"
+      },
+      {
+        "id": "sherman-stuart",
+        "page": 138,
+        "column": 1,
+        "box_pt": [
+          56,
+          232,
+          116,
+          259
+        ],
+        "verbatim": "Sherman*\nStuart M3*",
+        "confidence": "high"
+      },
+      {
+        "id": "weapons-key",
+        "page": 138,
+        "column": 1,
+        "box_pt": [
+          58,
+          672,
+          303,
+          719
+        ],
+        "verbatim": "( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for that rating. Note that replacement points do not prevent the unit from using this rating. *US tank. This affects solely the number of tanks that may be contained by a Commonwealth tank battalion-equivalent.",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -1517,6 +1652,138 @@
         "visibility": null,
         "exceptions": null,
         "confidence": "high"
+      },
+      {
+        "id": "cw-maximum",
+        "readings": [
+          "cw-134-key",
+          "cw-168-key"
+        ],
+        "modality": "requirement",
+        "normalized": "Maximum TOE limits the number of TOE Strength Points the unit may contain. Only arrival or deployment strength can account for an excess.",
+        "scope": "Both Commonwealth §4.46a keys",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The unit’s arrival or deployment TOE strength exceeds the listed maximum."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cw-dash",
+        "readings": [
+          "cw-134-key",
+          "cw-168-key"
+        ],
+        "modality": "definition",
+        "normalized": "A dash means inapplicable. Infantry without a Vulnerability rating is the example.",
+        "scope": "Both Commonwealth §4.46a keys",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cw-cpa",
+        "readings": [
+          "cw-134-key",
+          "cw-168-key"
+        ],
+        "modality": "consequence",
+        "normalized": "A single star on the CPA preserves the listed allowance regardless of the CPA of assigned TOE Strength Points.",
+        "scope": "Both Commonwealth §4.46a keys",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "The CPA is starred."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retain the marked CPA."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cw-parentheses",
+        "readings": [
+          "cw-134-key",
+          "cw-168-key",
+          "weapons-key"
+        ],
+        "modality": "prohibition",
+        "normalized": "The Commonwealth keys bar the parenthesized rating when a unit in the hex has both Ammo and a non-parenthesized number for that rating.",
+        "scope": "Parentheses in Commonwealth §§4.46a and 4.47 keys only",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "A unit in that hex possesses Ammo and a non-parenthesized number for the rating in question."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Replacement Points do not prevent use of the rating."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cw-g",
+        "readings": [
+          "cw-133-g",
+          "cw-134-key",
+          "cw-167-g",
+          "cw-168-key",
+          "cw-168-end"
+        ],
+        "modality": "definition",
+        "normalized": "Code g lists CPA 25 and up to ten tank TOE Strength Points. The dagger on p. 133 and double star on p. 167 refer to the same nine-point maximum for an entirely US tank composition. Neither key states a date.",
+        "scope": "Commonwealth §4.46a tank battalion-equivalent, code g",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The maximum is nine when all tank TOE Strength Points are US.",
+          "Both keys separately qualify Maximum TOE for arrival or deployment strength."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cw-us",
+        "readings": [
+          "grant",
+          "sherman-stuart",
+          "weapons-key"
+        ],
+        "modality": "definition",
+        "normalized": "The single star on Grant M3, Sherman and Stuart M3 identifies US tanks. Its stated effect is confined to the number of tanks in a Commonwealth tank battalion-equivalent.",
+        "scope": "Commonwealth Tank and Gun Characteristics Chart §4.47 on p. 138",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
       }
     ],
     "cross_references": [
@@ -1549,6 +1816,26 @@
         "target": "rule-4-49",
         "relation": "context",
         "reason": "German Tank and Gun Characteristics Chart pointer."
+      },
+      {
+        "target": "rule-4-45",
+        "relation": "context",
+        "reason": "The OA strength field distinguishes normal, understrength and overstrength arrivals. Compare the arrival or deployment exception in both §4.46a keys."
+      },
+      {
+        "target": "rule-3-36",
+        "relation": "context",
+        "reason": "Compare the capture of an HQ with no combat values with the separate September §3.36 clarification on HQ defense."
+      },
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Close Assault separately addresses hex occupancy, loss absorption and the two-hex example. September §3.36 refers to this case for HQ defense."
+      },
+      {
+        "target": "rule-23-11",
+        "relation": "context",
+        "reason": "The original engineer case requires stacking with a Friendly combat unit for parenthesized strength. September item 055 reverses that condition."
       }
     ],
     "addenda": [
@@ -1558,30 +1845,44 @@
       "Print retains “individiual” and “Certain unit posses” as in land.txt:475.",
       "September 1979 print, p. 1, column 2 (spi-sep1979-scan, sep1979-016): [4.46] (note) calls this a long case and says it becomes clear later. It supplies no revised strength or date.",
       "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-003): [3.36] distinguishes HQ without combat values from HQ with parenthesized combat values that may defend under §15.17.",
-      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-004): [3.4] limits parenthesized strengths to a unit attacked alone in a hex or with other units having only parenthesized strengths. Compare the separate p. 45 §14.15 anti-armor restriction."
+      "September 1979 print, p. 1, column 1 (spi-sep1979-scan, sep1979-004): [3.4] limits parenthesized strengths to a unit attacked alone in a hex or with other units having only parenthesized strengths. Compare the separate p. 45 §14.15 anti-armor restriction.",
+      "Commonwealth §4.46a prints Tank Bn-Eq and 10† on p. 133, Tank Bn-Equivalent and 10** on p. 167. The latter key runs into column 2 of p. 168. Both keys give the same composition test without the p. 10 historical timing. On p. 138 the star after a tank name marks US origin, distinct from a starred CPA on §4.46a.",
+      "Pages 134, 168 and 138 mention Ammo and a non-parenthesized number for the same rating. The p. 45 §14.15 addition addresses only anti-armor, omits Ammo and also excepts replacement points. These are restrictions, not complete permissions.",
+      "September 1979 print p. 2 column 1 (spi-sep1979-scan, sep1979-055) corrects §23.11. Engineers may use parenthesized strengths only when not stacked with a Friendly combat unit. The separate permission to enter Friendly-occupied, Enemy-controlled hexes concerns entry only."
     ],
     "issues": [
       {
         "id": "regiment-timing",
         "reading": "regiments",
-        "description": "The text gives only early 1942 and the influx of American tanks, then mentions a later readjustment without specifying its effect on the game limit.",
+        "description": "Page 10 describes early 1942 and a later readjustment after 52 tanks became 44. Both Commonwealth §4.46a keys on pp. 134 and 168 qualify the code g maximum of 10 on pp. 133 and 167 by US-only composition without dates. Page 138 identifies Grant M3, Sherman and Stuart M3. September item 016 supplies neither a turn nor a restored maximum.",
         "alternatives": [
-          "Treat the later readjustment as historical commentary on the tank allotment only.",
-          "A later readjustment also changes the game maximum at a time and value requiring further evidence."
+          "Use composition alone as in both chart keys. Treat early 1942 and the later readjustment of physical allotments as historical context.",
+          "Read early 1942 as a separate onset condition in addition to composition. The text does not identify an exact turn.",
+          "The later readjustment may also change the game maximum, but the text gives neither a date nor a revised limit."
         ],
-        "proposed": "Preserve the 9-point maximum and the printed timing condition. Seek dated chart or scenario evidence before assigning a turn or subsequent maximum.",
+        "proposed": "Retain the chart and prose readings separately. Seek dated scenario or amendment evidence before assigning a start turn or later maximum.",
         "impact": "The applicable maximum for British all-American tank regiments at a particular date can affect assigned strength.",
         "addenda": [],
         "disposition": null
+      },
+      {
+        "id": "parenthesized-use",
+        "reading": "parentheses",
+        "description": "Inheriting a parenthesized rating under §4.46 does not settle its use. The Commonwealth keys on pp. 134, 168 and 138 mention Ammo for the same rating. At-press §14.15 omits Ammo for anti-armor. September §§3.36, 3.4 and 23.11 address HQ defense, attack circumstances and engineer stacking separately.",
+        "alternatives": [
+          "Read the Commonwealth chart condition as requiring Ammo for a non-parenthesized rating to block the corresponding parenthesized one, subject to applicable combat and unit restrictions.",
+          "Apply the at-press anti-armor bar whenever the specified non-parenthesized anti-armor rating is present, even without Ammo. Retain the other chart conditions for their own scopes.",
+          "September §3.4 may independently bar a defending unit stacked with any unit having a non-parenthesized strength, even one for a different rating. HQ and engineer qualifications still require separate comparison."
+        ],
+        "proposed": "Keep the chart test, anti-armor addition and later unit and attack conditions distinct. Do not infer permission from the absence of any one bar.",
+        "impact": "A stack containing an out-of-ammunition unit or a unit rated in a different category may have different usable defensive strengths under these readings.",
+        "addenda": [
+          "addendum-14-15"
+        ],
+        "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "organization-aids-independent-scan-reviewer",
-      "at": "2026-12-19T16:03:54-05:00",
-      "outcome": "changes_requested",
-      "notes": "Keep regiment-timing open. Include both 4.46a keys (pp. 133–134 and 167–168) in the comparison. They specify nine by US-only composition for code g without a date, allow arrival/deployment overstrength and qualify parenthesized ratings by Ammo. Reconcile the latter with at-press §14.15 and September §3.4 before generalizing. The mixed-system example and normal CPA agree.",
-      "digest": "2af229be7b313928cb6a0384cc8ee8709608f85e6e9d97ed7ba5e7fd79d76d66"
-    }
+    "review": null
   },
   "rule-4-47": {
     "author": "organization-aids-source-reader",
