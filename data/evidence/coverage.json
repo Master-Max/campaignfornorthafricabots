@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "5147f2a3c43068a9fd26356787f9371c41b8840da817b986a4d6f526f1887ddd",
+  "index_sha256": "3f68e2b13d12f62d18636751d218e024d6c561aff93c07dd24a0fdbe0dda9888",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
-    "indexed": 1719,
-    "draft": 0,
-    "disputed": 12,
+    "indexed": 1668,
+    "draft": 36,
+    "disputed": 27,
     "reviewed": 34
   },
   "kind": {
@@ -15,8 +15,8 @@
     "addendum": 21,
     "chart": 7
   },
-  "clauses": 167,
-  "open_issues": 22,
+  "clauses": 310,
+  "open_issues": 42,
   "sections": {
     "1": {
       "title": "INTRODUCTION",
@@ -173,17 +173,17 @@
       ],
       "total": 82,
       "status": {
-        "indexed": 53,
-        "draft": 0,
-        "disputed": 10,
+        "indexed": 2,
+        "draft": 36,
+        "disputed": 25,
         "reviewed": 19
       },
       "kind": {
         "rule": 80,
         "chart": 2
       },
-      "clauses": 98,
-      "open_issues": 15
+      "clauses": 241,
+      "open_issues": 35
     },
     "9": {
       "title": "STACKING",
@@ -952,7 +952,7 @@
       "open_issues": 0
     },
     "46": {
-      "title": "ANTI-AIRCRAFT (Flak)",
+      "title": "ANTI-AIRCRAFT FIRE (FLAK)",
       "anchor": "rule-46-0",
       "pages": [
         64
@@ -1228,7 +1228,7 @@
       "open_issues": 0
     },
     "60": {
-      "title": "SCENARIO GROUP I: The Italians",
+      "title": "SCENARIO GROUP ONE: The Italians",
       "anchor": "rule-60-0",
       "pages": [
         77,
@@ -1356,16 +1356,67 @@
   },
   "pending_review": [
     "rule-7-2",
+    "rule-8-0",
+    "rule-8-1",
     "rule-8-17",
     "rule-8-18",
+    "rule-8-2",
     "rule-8-23",
     "rule-8-24",
+    "rule-8-3",
     "rule-8-31",
     "rule-8-33",
     "rule-8-34",
+    "rule-8-4",
     "rule-8-41",
     "rule-8-44",
     "rule-8-46",
+    "rule-8-49",
+    "rule-8-5",
+    "rule-8-51",
+    "rule-8-52",
+    "rule-8-53",
+    "rule-8-54",
+    "rule-8-55",
+    "rule-8-56",
+    "rule-8-6",
+    "rule-8-61",
+    "rule-8-62",
+    "rule-8-63",
+    "rule-8-64",
+    "rule-8-65",
+    "rule-8-66",
+    "rule-8-67",
+    "rule-8-68",
+    "rule-8-7",
+    "rule-8-71",
+    "rule-8-72",
+    "rule-8-73",
+    "rule-8-74",
+    "rule-8-75",
+    "rule-8-76",
+    "rule-8-77",
+    "rule-8-78",
+    "rule-8-8",
+    "rule-8-81",
+    "rule-8-82",
+    "rule-8-83",
+    "rule-8-84",
+    "rule-8-85",
+    "rule-8-86",
+    "rule-8-87",
+    "rule-8-88",
+    "rule-8-89",
+    "rule-8-9",
+    "rule-8-91",
+    "rule-8-92",
+    "rule-8-93",
+    "rule-8-94",
+    "rule-8-95",
+    "rule-8-96",
+    "rule-8-97",
+    "rule-8-98",
+    "rule-8-99",
     "rule-52-6"
   ]
 }

@@ -1979,8 +1979,6 @@ The Player who will have the Initiative is determined at the beginning of each G
 
 Each side possesses an Initiative Rating (7.2), which is dependent on the date of the Game-Turn.
 
-13
-
 <a id="rule-7-14"></a>
 
 **\[7.14\]**
@@ -3391,8 +3389,6 @@ In Barrages directed against Supply Dumps or Air Facilities the Player uses Air 
 
 Off-Shore Bombardment may be used to Barrage facilities; see Case 30.12.
 
-4
-
 <a id="rule-12-6"></a>
 
 #### \[12.6\] Artillery Barrage Table
@@ -3506,8 +3502,6 @@ Each Anti-Armor attack is performed separately in any order the Players wish, as
 Anti-Armor Combat pits units with Anti-Armor Ratings firing against targets that have Armor Protection Ratings. Only units assigned to the Anti-Armor Sub-Segment of the Combat Segment may fire their Anti-Armor Points, and only those units actually committed to Anti-Armor or Close Assault are affected by such fire (see Case 14.12).
 
 Units with Armor Protection Ratings withheld from combat are not affected by Anti-Armor fire.
-
-21
 
 <a id="rule-14-12"></a>
 
@@ -8802,8 +8796,6 @@ Chief of Mission:Tom Herman
 Production: Orhan Agis, Mike W. Barr, Rosalind Fruchtman, Ted Koller,
 Manfred F. Milkuhn, Bob Ryer
 
-47
-
 <a id="page-48"></a>
 
 ## [PDF page 48](../../source/CampaignNorthAfrica.pdf#page=48)
@@ -9614,9 +9606,7 @@ Bibliography
 
 <a id="block-p050-l5"></a>
 
-THE AIR
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “THE AIR GAME”.
+THE AIR GAME
 
 The following rules Sections cover the air war in CNA. In essence, all planes are represented individually, and fighters have pilots. Each type of plane has differing characteristics and mission capabilities. All of these are listed in the Aircraft Characteristics Charts for each nationality. Yet, in keeping with the tone of the land game, the feel of the game is operational. While there is plane-to-plane combat, it is not resolved tactically, and all strengths have been considered operationally.
 
@@ -9642,9 +9632,7 @@ I. INITIATIVE DETERMINATION STAGE
 
 The Players determine who will have the initiative for the coming Game-Turn (see Section 7.0). The Player going first within the Operations Stage (see below) is known as “Player A”; the other is “Player B”.
 
-Il. STRATEGIC AIR PLANNING STAGE
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “II. STRATEGIC AIR PLANNING STAGE”.
+II. STRATEGIC AIR PLANNING STAGE
 
 A. Designation Phase:
 
@@ -9698,9 +9686,7 @@ b. Training Initiation/Continuation Step: Any units beginning or continuing trai
 
 D. Naval Convoy Arrival Phase All land and air reinforcements, Replacement Points, and Supplies scheduled for arrival (and actually arriving) appear in their designated ports of arrival or entrance hexes. Check Reinforcement Tables and Convoy Rules. The Axis Player plans for the arrival of future Replacement Points from the Axis Replacement Points Pool, if he is the phasing Player. In his first Naval Convoy Arrival Phase of each month, the Commonwealth Player consults the Commonwealth Production Table and determines how many Replacement Points he will receive one month hence and plans for their arrival.
 
-E. Commonweaith Fleet Phase L
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “E. Commonwealth Fleet Phase”.
+E. Commonwealth Fleet Phase
 
 1\. Fleet Assignment Segment: The Commonwealth Player assigns his Ships to any Sea or Coastal hexes for Bombardment purposes.
 
@@ -9770,9 +9756,7 @@ M. Patrol Phase If the Phasing Player has not engaged in Assault, he may use pat
 
 At this point, Phases G, H, J, K, L, and M are repeated, except that for “Player ‘A’” read “Player ‘B’”.
 
-V¥. SECOND OPERATIONS STAGE
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “V. SECOND OPERATIONS STAGE”.
+V. SECOND OPERATIONS STAGE
 
 Both Players repeat all facets of the First Operations Stage.
 
@@ -9780,17 +9764,13 @@ VI. THIRD OPERATIONS STAGE
 
 Both Players repeat all facets of the First Operations Stage.
 
-VIL. STRATEGIC AIR RECOVERY STAGE
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “VII. STRATEGIC AIR RECOVERY STAGE”.
+VII. STRATEGIC AIR RECOVERY STAGE
 
 A. Return to Base Phase All surviving planes from missions flown in Stage II are returned to their base or origin if possible.
 
 B. Aircraft Maintenance Phase Both Players may attempt to ready planes that have flown missions during the Strategic Air Stage.
 
-VU. END OF GAME-TURN
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “VIII. END OF GAME-TURN”.
+VIII. END OF GAME-TURN
 
 You have now completed one full Game-Turn, replete with airplanes and sandstorms and the lot!
 
@@ -9998,11 +9978,9 @@ Transports may never initiate air-to-air combat. They receive no benefit from fo
 
 <a id="rule-34-6"></a>
 
-#### \[34.6\] Aircraft Capability Chart
+#### \[34.6\] AIRCRAFT CHARACTERISTICS CHARTS
 
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[34.6\] AIRCRAFT CHARACTERISTICS CHARTS”.
-
-CHARTS (see Charts and Tables)
+(see Charts and Tables)
 
 <a id="rule-34-7"></a>
 
@@ -10601,9 +10579,7 @@ CASES:
 
 <a id="rule-38-1"></a>
 
-#### \[38.1\] Rearming Aircraft
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[38.1\] READYING AIRCRAFT”.
+#### \[38.1\] READYING AIRCRAFT
 
 An airplane that is readied is one capable of performing a mission. Readying aircraft is performing maintenance so that the planes may be capable of flight and combat. There are three different types of maintenance. The different types of maintenance are:
 
@@ -10947,9 +10923,7 @@ Aircraft may also abort involuntarily; e.g., as a result of AA/flak fire (see Ca
 
 <a id="rule-39-4"></a>
 
-#### \[39.4\] Night Missions
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[39.4\] NIGHT MISSION”.
+#### \[39.4\] NIGHT MISSION
 
 <a id="rule-39-41"></a>
 
@@ -11016,8 +10990,6 @@ Rather, pilots enter the game through the Reinforcement Track as “numbers,” 
 **\[40.12\]**
 
 Pilots are assigned to squadrons. They are assigned to a particular squadron — and become available for use by that squadron — in the first Operations Stage of the turn of their Arrival. As each squadron usually contains only one type of plane, that is the type of plane the pilot is trained to fly. Thus a pilot assigned to a squadron of Hurricanes is trained to fly Hurricanes.
-
-9
 
 <a id="rule-40-13"></a>
 
@@ -11442,8 +11414,6 @@ Bombers assigned to land support missions for a Game-Turn are assigned a specifi
 **\[41.22\]**
 
 Once a bomber has reached the target hex, any air-to-air combat is resolved. Then any flak fire is resolved. Then, after any losses are subtracted, any remaining bombers may drop their bombload, and the opposing Player determines the effects of same. He does this by totaling the number of bomb tons delivered against the particular target and referencing the proper portion of the Air Bombardment and Secondary Barrage Target Combat Results Table (41.5). He then rolls two dice reading sequentially and applies any results. Any surviving planes are then returned to base (subject to Enemy CAP interception on the way).
-
-11
 
 <a id="rule-41-3"></a>
 
@@ -11984,8 +11954,6 @@ However, they must start from a Friendly air facility.
 **\[42.43\]**
 
 Units may be airdropped into any clear, gravel or desert hex. They may not be airdropped into major cities and they may not be airdropped into hexes occupied by Enemy units or hexes in an Enemy Zone of Control. Units may be airdropped into a Friendly occupied hex, within stacking restrictions, as long as such hex is not in an Enemy ZOC. In addition, the drop-zone hex may not be more than two hexes from a recognizable land feature (42.44).
-
-13
 
 <a id="rule-42-44"></a>
 
@@ -12656,9 +12624,7 @@ Certain aircraft have more than one maneuver rating. Such an aircraft must utili
 
 <a id="rule-46-0"></a>
 
-### \[46.0\] ANTI-AIRCRAFT (Flak)
-
-> **[Editorial print note](../../data/rule-corrections/supplements/050-065.json)** — The printed heading reads “\[46.0\] ANTI-AIRCRAFT FIRE (FLAK)”.
+### \[46.0\] ANTI-AIRCRAFT FIRE (FLAK)
 
        III          III
     1            1
@@ -14143,9 +14109,7 @@ Supply Dump Demolition Table (see Charts and Tables)
 
 <a id="rule-54-3"></a>
 
-#### \[54.3\] The Commonwealth Railroad
-
-> **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[54.3\] THE COMMONWEALTH RAILROAD: Supplies”.
+#### \[54.3\] THE COMMONWEALTH RAILROAD: Supplies
 
 <a id="rule-54-31"></a>
 
@@ -14211,7 +14175,7 @@ To make use of controlled Commonwealth Raillines the Axis Player must convoy Rol
 
 **\[54.44\]**
 
-In order to transport one Stacking Point of any.type of unit the Axis Player must have active enough Rolling Stock to transport thé equivalent of 900 Tons of Supplies in any one direction.
+In order to transport one Stacking Point of any type of unit the Axis Player must have active enough Rolling Stock to transport thé equivalent of 900 Tons of Supplies in any one direction.
 
 <a id="rule-54-45"></a>
 
@@ -14887,9 +14851,7 @@ C. Unattached Motorization Points (see Case 59.63 “B”) are divided into thos
 
 <a id="rule-60-0"></a>
 
-### \[60.0\] SCENARIO GROUP I: The Italians
-
-> **[Editorial print note](../../data/rule-corrections/supplements/066-090.json)** — The printed heading reads “\[60.0\] SCENARIO GROUP ONE: The Italians”.
+### \[60.0\] SCENARIO GROUP ONE: The Italians
 
 CASES:
 
@@ -15496,7 +15458,7 @@ Msus (B4004): 1st Coy French Motor Marines Trucks: 3 Medium.
 
 Any hex within the triangle formed by Tocra (B5501), Er Regima (A4830) and Benghazi: 24 Aus Bde (9 Aus; Less: 2/32 Bn); 20th Aus Bde (9 Aus Bde); 2/3 Aus AT Regt (9 Aus); 51st Field Arty Regt; Trucks: 5 Light, 35 Medium.
 
-Jalo (B0513): One unit of the LRDG Tobruk (C4807): HQ: 9 Aus Division; 26th Aus Bde (9 Aus); 1st RHA; 8th Field Arty Regt; 104th RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th Heavy AA Regt; 15th Light AA Regt; 57th Light AA Regt Trucks: 5 light, 5 Medium.
+Jalo (B0513): One unit of the LRDG \| Tobruk (C4807): HQ: 9 Aus Division; 26th Aus Bde (9 Aus); 1st RHA; 8th Field Arty Regt; 104th RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th Heavy AA Regt; 15th Light AA Regt; 57th Light AA Regt Trucks: 5 light, 5 Medium.
 
 Anywhere within one hex of:
 
