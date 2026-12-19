@@ -14,6 +14,7 @@ pub mod fuel;
 pub mod initiative;
 pub mod morale;
 pub mod movement;
+pub mod occupancy;
 pub mod orders;
 pub mod ports;
 pub mod protocol;
