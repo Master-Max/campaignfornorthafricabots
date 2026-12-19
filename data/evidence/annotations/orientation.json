@@ -151,7 +151,13 @@
       "A small mark before “familiar” on the scan appears to be noise. The reading copy omits it."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "p. 4 left. All four paragraphs match. Staffing and calculator advice remain guidance. The hex, week and unit scales retain their printed qualifications. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "698fab00c46c175d2e28dea85f50f173daca10bee4dc3fafd0fd42bc8fcc96b4"
+    }
   },
   "rule-2-0": {
     "author": "orientation-source-reader",
@@ -201,7 +207,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "p. 4 left. Heading, commentary and CASES transition accounted for. The overview imposes no procedure. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "165e4cb095db2b5cfe857d78bc5e402ef1f687024c22260b770ee3522fd79fc5"
+    }
   },
   "rule-2-1": {
     "author": "orientation-source-reader",
@@ -494,7 +506,13 @@
       "The scan describes three parts but prints four numbered cases through §2.4. The description is retained without dropping the separate Playing Time case."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "p. 4 left to middle. Verified the split §5 sentence, reading order, section ranges, four combinations and 111 turns. Retain the printed three-part description alongside four numbered cases. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "e49f301221c8b89bac63e1328b861a859203ef656cb7b10052cb7450e06f4db3"
+    }
   },
   "rule-2-2": {
     "author": "orientation-source-reader",
@@ -820,7 +838,13 @@
       "Raw OCR includes stray marks in the right margin and at the column break before “with game terms”. The introductory sentence continues from the middle column into the right column."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "p. 4 middle to right. Verified paper status fields, truck example, three TOE forms, one log per map counter, copies or designs, preparation and §60 practice. At-press §§3.61–62 limit opposing information. September setup corrections do not change this wording. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "c772499b1190f1d30e11acfde451981bb2591cb248f393cdc8bbbb6ff9df503b"
+    }
   },
   "rule-2-4": {
     "author": "orientation-source-reader",
@@ -922,6 +946,12 @@
       "The reading copy uses title case for the uppercase heading. On p. 5, raw OCR and the reading copy render a mark before “takes” as a quotation mark and italic “all” as “a//”. The example continues directly from “under” on p. 4 to “two hours” on p. 5."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "pp. 4–5. Verified the page join, at least 1200 playing hours, about 10 per turn and the under-two-hour example with both sides logistically exhausted. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "a51859d330654bb6240632f0cadace883dc3896a33532f2a91f73a607e10f97b"
+    }
   }
 }

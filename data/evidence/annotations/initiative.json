@@ -79,7 +79,13 @@
       "Raw OCR reads “17.0]” and inserts an apostrophe before “given army.” The scan reads “[7.0]” and “of a given army.”"
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "p. 13 middle. The rating determines who has the choice. The operational advantage is commentary, with no guaranteed first move or material superiority. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "e88230c1535404d2b9efe6fa2267348a90752597e5f74465c19ebe6ff270ffba"
+    }
   },
   "rule-7-1": {
     "author": "initiative-source-reader",
@@ -154,7 +160,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "accepted",
+      "notes": "p. 13 middle. The heading groups §§7.11–16 across two columns and adds no procedure. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "25c2db9ff93b5d8f4716c049c4e3b2531b892bbdc829d60c77ddba35c49ab42d"
+    }
   },
   "rule-7-2": {
     "author": "initiative-source-reader",
@@ -658,6 +670,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "orientation-initiative-independent-reader",
+      "outcome": "changes_requested",
+      "notes": "Verified the p. 13 pointer, all six p. 97 rows and three markers, p. 42 absence paragraph and five scenario passages including printed anomalies. Preserve the readings. Before acceptance, resolve or formally dispose of all five issues concerning date dependence, German unit scope, Rommel timing and presence, and later rolls in §§62.7 and 63.6. Neither addenda set settles them. See docs/initiative-sources.md for print and addenda checks.",
+      "at": "2026-12-19T15:39:55-05:00",
+      "digest": "74066fa21fd50c336e8e3b05e938eeed9f08539000ff7f282faf855318dfe07c"
+    }
   }
 }
