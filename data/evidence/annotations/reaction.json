@@ -1,0 +1,1729 @@
+{
+  "rule-8-5": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          73,
+          390,
+          159
+        ],
+        "verbatim": "[8.5] REACTION Reaction is the capability of a unit to “get out of the way” of an attacking unit or units before the enemy can launch an attack against the reacting unit. Reaction is movement conducted by the non-Phasing Player — as defender — in the opposing Player’s Movement/Combat Phase. A unit’s ability to react is limited to certain specific situations. Reaction expends CP’s.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "purpose",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Reaction lets the defending non-Phasing Player move a unit out of the way before the enemy launches an attack, only in specified situations.",
+        "scope": "Reaction",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "Opposing Player’s Movement/Combat Phase, before the attack",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "movement-cost",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Reaction expends CPs.",
+        "scope": "Reaction",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "During Reaction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "The Movement Segment permits Player B to React when eligible."
+      },
+      {
+        "target": "rule-13-0",
+        "relation": "incoming",
+        "reason": "Distinguishes Retreat Before Assault from Reaction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-51": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          161,
+          390,
+          215
+        ],
+        "verbatim": "[8.51] Reaction is the process of movement by a Friendly, non-Phasing unit in response to an Enemy Combat unit moving adjacent to that Friendly, non-Phasing combat unit. Reaction follows all the standard rules of movement, except as stated below.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "trigger",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A Friendly non-Phasing unit reacts by moving in response to an Enemy Combat unit moving adjacent to that Friendly combat unit.",
+        "scope": "Reaction trigger and movement rules",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "When an Enemy combat unit moves adjacent",
+        "preconditions": [
+          "The Enemy Combat unit moves adjacent to the Friendly non-Phasing combat unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "normal-rules",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply standard movement rules to Reaction.",
+        "scope": "Reaction trigger and movement rules",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "During Reaction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The following Reaction provisions modify the general rules."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-53",
+        "relation": "context",
+        "reason": "Compare the broader eligibility wording and Truck Convoy exception."
+      },
+      {
+        "target": "rule-8-98",
+        "relation": "context",
+        "reason": "Both attached and unattached trucks may have opposing-turn movement opportunities."
+      },
+      {
+        "target": "rule-27-36",
+        "relation": "context",
+        "reason": "Desert raider Reaction has separate context. September item 060 addresses spotting attempts under §27.36."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "trigger-scope",
+        "reading": "body",
+        "description": "The trigger names a Friendly combat unit, while §8.53 allows all units subject to exceptions and discusses stacked trucks.",
+        "alternatives": [
+          "Require an adjacent Friendly combat unit to trigger Reaction for the stack.",
+          "Allow any otherwise eligible unit to trigger Reaction upon enemy adjacency."
+        ],
+        "proposed": null,
+        "impact": "Determines eligibility when only noncombat units are present.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-52": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          218,
+          390,
+          264
+        ],
+        "verbatim": "[8.52] A given unit may React as many times as the Player wishes during an Operations Stage. A unit “reacting” expends CP’s; however, it does not expend CP’s for Breaking Contact/Engaged, as defined in 8.24.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "frequency",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A given unit may React as often as its Player wishes.",
+        "scope": "Repeated Reaction and CP expenditure",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Within an Operations Stage",
+        "preconditions": null,
+        "legal_choices": [
+          "React again on a qualifying occasion."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "expenditure",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Pay CPs for Reaction movement.",
+        "scope": "Repeated Reaction and CP expenditure",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "During Reaction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "No CP expenditure for Breaking Contact/Engaged."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-24",
+        "relation": "explicit",
+        "reason": "Cited for Breaking Contact/Engaged."
+      },
+      {
+        "target": "rule-8-64",
+        "relation": "context",
+        "reason": "The Break Off payment rule expressly excludes Reaction."
+      },
+      {
+        "target": "rule-8-53",
+        "relation": "context",
+        "reason": "The payment exception does not grant an Engaged unit permission to React."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-53": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          267,
+          390,
+          535
+        ],
+        "verbatim": "[8.53] All units may react, with the following exceptions: a. Non-motorized units, Squadron Ground Support Units, and Truck Convoys not stacked with Friendly combat units may never React. b. No unit may React if the Enemy unit moving adjacent to it has a CPA six or more points greater than that of the non-Phasing unit and the owner of the Phasing unit announces there will be a Close Assault by his unit against the non-Phasing unit. Thus, a motorized infantry battalion may react when a tank battalion with a CPA of 25 moves adjacent to it, because a motorized unit will have a minimum CPA of 20 (from its trucks). However, if the same motorized battalion were to be moved adjacent to by an enemy Recce battalion, with a CPA of 45, the motorized battalion could not React. (It could still Retreat Before Assault, however; see Section 13.0). Furthermore, each units is treated individually; thus, Second Line Light Trucks stacked with (but not attached to) that motorized battalion could retreat (as they have an extended CPA of 40, only 5 less than 45). c. If a non-phasing unit is already in an enemy Zone of Control (usually as a result of (b) above) it may not React. In this way, faster units “pin” slower units. d. A unit that is in combat or Engaged may not react.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligibility",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "All units may react subject to the listed exclusions.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "When an Enemy combat unit moves adjacent",
+        "preconditions": null,
+        "legal_choices": [
+          "React when eligible."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Unit types and stacking in (a).",
+          "CPA differential with announced Close Assault in (b).",
+          "Existing Enemy Zone of Control in (c).",
+          "Combat or Engaged status in (d)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "types",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Non-motorized units, Squadron Ground Support Units and Truck Convoys not stacked with Friendly combat units may never React.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "When an Enemy combat unit moves adjacent",
+        "preconditions": [
+          "The unit falls within the list in (a)."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "assault",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Prevent Reaction when both the CPA test and Close Assault announcement apply.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "When an Enemy combat unit moves adjacent",
+        "preconditions": [
+          "The adjacent mover’s CPA exceeds the non-Phasing unit’s CPA by at least 6 points.",
+          "The Phasing unit’s owner announces that this unit will Close Assault the non-Phasing unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The owner announces the Close Assault. No disclosure of CPA values is specified here.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "individual",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Assess each unit individually.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Comparing CPAs for Reaction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The motorized infantry battalion may react to a CPA 25 tank battalion because its trucks give it a minimum CPA of 20.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Motorized infantry battalion"
+        ],
+        "timing": "When the tank battalion moves adjacent",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Against a CPA 45 Recce battalion the example denies Reaction but still allows Retreat Before Assault.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Motorized infantry battalion"
+        ],
+        "timing": "When the Recce battalion moves adjacent",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "trucks",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The example says the Second Line Light Trucks could retreat. Their extended CPA of 40 is only 5 below 45.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Second Line Light Trucks"
+        ],
+        "timing": "In the Recce example",
+        "preconditions": [
+          "Stacked with the motorized battalion but not attached to it."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "existing-zone",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A non-phasing unit already in an enemy Zone of Control may not React.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "When an Enemy combat unit moves adjacent",
+        "preconditions": [
+          "The unit is already in an enemy Zone of Control, usually following (b)."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Faster units can thereby pin slower ones."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit in combat or Engaged may not react.",
+        "scope": "Reaction eligibility and pinning",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "When an Enemy combat unit moves adjacent",
+        "preconditions": [
+          "The unit is in combat or Engaged."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-13-0",
+        "relation": "explicit",
+        "reason": "Cited for the distinct Retreat Before Assault opportunity."
+      },
+      {
+        "target": "rule-8-54",
+        "relation": "incoming",
+        "reason": "Limits pinning by relative unit size."
+      },
+      {
+        "target": "rule-8-56",
+        "relation": "incoming",
+        "reason": "Applies these restrictions to attached units."
+      },
+      {
+        "target": "rule-32-58",
+        "relation": "context",
+        "reason": "Supply-carrying Motorization Points have a separate adjacent-mover CPA threshold."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing counter attributes are hidden unless expressly available."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Stack inspection does not disclose counter contents. Truck numbers and types are secret."
+      }
+    ],
+    "addenda": [
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The scan and transcript both read “each units is treated individually”. The grammatical error is retained."
+    ],
+    "issues": [
+      {
+        "id": "stacking",
+        "reading": "body",
+        "description": "The placement of “not stacked with Friendly combat units” leaves its scope uncertain.",
+        "alternatives": [
+          "Apply the qualifier only to Truck Convoys.",
+          "Apply the qualifier to all three listed classes."
+        ],
+        "proposed": null,
+        "impact": "Changes which stacked units may React.",
+        "addenda": [
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "announcement",
+        "reading": "body",
+        "description": "The Recce example omits the announcement required in (b).",
+        "alternatives": [
+          "The example assumes an announced Close Assault.",
+          "Treat the CPA gap alone as sufficient in the example."
+        ],
+        "proposed": "Retain both express conditions in (b).",
+        "impact": "Determines whether a faster mover can prevent Reaction without announcing Close Assault.",
+        "addenda": [
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "truck-retreat",
+        "reading": "body",
+        "description": "The example says “could retreat” after distinguishing Reaction from Retreat Before Assault.",
+        "alternatives": [
+          "The trucks may React based on the CPA comparison.",
+          "The example refers to Retreat Before Assault."
+        ],
+        "proposed": null,
+        "impact": "Changes the timing of the trucks’ movement and possible Break Off costs.",
+        "addenda": [
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-54": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          538,
+          390,
+          647
+        ],
+        "verbatim": "[8.54] Notwithstanding anything said in 8.53, no battalion size unit may ever pin a division and no company-size unit may ever pin a brigade or larger unit. The terms used here refer to size, and not specifically the unit type/designation. Size of unit may be determined by Stacking Points as well as the TOE. Thus a division may be but a skeleton force, as may other units. The problem should rarely occur, as most units are fairly easy to determine as to size and type, but if there is a question use your Common Sense (or flip a coin if that commodity is in short supply). See Section 9.2.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "battalion",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A battalion-size unit may never pin a division, regardless of §8.53.",
+        "scope": "Size limits on pinning",
+        "actor": [
+          "Battalion-size unit"
+        ],
+        "timing": "Determining pinning",
+        "preconditions": [
+          "The target is division size."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "company",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A company-size unit may never pin a brigade or larger unit, regardless of §8.53.",
+        "scope": "Size limits on pinning",
+        "actor": [
+          "Company-size unit"
+        ],
+        "timing": "Determining pinning",
+        "preconditions": [
+          "The target is brigade size or larger."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "size",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Use actual size. A division or another formation may be a skeleton force. Designation alone is insufficient.",
+        "scope": "Size limits on pinning",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Determining unit size",
+        "preconditions": null,
+        "legal_choices": [
+          "Consider Stacking Points and TOE.",
+          "If uncertain, use common sense or flip a coin."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-53",
+        "relation": "explicit",
+        "reason": "Pinning restrictions override the preceding rule."
+      },
+      {
+        "target": "rule-9-2",
+        "relation": "explicit",
+        "reason": "Cited for determining size."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "pin-scope",
+        "reading": "body",
+        "description": "The case bars pinning without specifying which parts of §8.53 it overrides.",
+        "alternatives": [
+          "Apply the size protection to the faster mover’s denial of Reaction in (b).",
+          "Also apply it to the existing Zone of Control restriction in (c) when caused by the smaller unit."
+        ],
+        "proposed": null,
+        "impact": "Determines whether a large formation can react after the smaller unit has established control.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-55": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          649,
+          390,
+          694
+        ],
+        "verbatim": "[8.55] Reacting units may never enter an Enemy Zone of Control during their Reaction Movement. Otherwise, Reaction is undertaken like normal movement, with no limit as to how far a unit may React/Move.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "zone",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never enter an Enemy Zone of Control during Reaction Movement.",
+        "scope": "Reaction movement distance and route",
+        "actor": [
+          "Reacting unit"
+        ],
+        "timing": "Throughout Reaction Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "distance",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use normal movement without a separate Reaction distance limit.",
+        "scope": "Reaction movement distance and route",
+        "actor": [
+          "Reacting unit"
+        ],
+        "timing": "During Reaction",
+        "preconditions": null,
+        "legal_choices": [
+          "Move as far as normal movement rules allow."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Entry into an Enemy Zone of Control is forbidden."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-52",
+        "relation": "context",
+        "reason": "Reaction still expends CPs."
+      },
+      {
+        "target": "rule-10-24",
+        "relation": "context",
+        "reason": "Separate provision for advance into a vacated hex in the ensuing Movement Segment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-56": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 15,
+        "column": 2,
+        "box_pt": [
+          214,
+          702,
+          390,
+          767
+        ],
+        "verbatim": "[8.56] A unit may react, within the restrictions listed in 8.53 above, even if it is attached to a parent formation. In this case, the CP is expended for detachment and the unit may then react. A brigade HQ may not be detached from a division unless all of the units at present attached to the brigade HQ are also detached. In addition, the",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          42,
+          576,
+          115
+        ],
+        "verbatim": "detachment of units may not be performed such that the parent unit is now “pinned” as a result of its becoming a shell and having Case 8.54 now apply. Attached trucks may be freely divided amongst the parent unit and its detaching and reacting units. Note that this rule does not permit a parent unit to detach low CPA units in order for the parent unit to now be able to react.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "detach",
+        "readings": [
+          "start"
+        ],
+        "modality": "permission",
+        "normalized": "An attached unit may detach and then react subject to §8.53.",
+        "scope": "Detachment for Reaction",
+        "actor": [
+          "Attached unit"
+        ],
+        "timing": "Before Reaction",
+        "preconditions": [
+          "The unit satisfies §8.53."
+        ],
+        "legal_choices": [
+          "Pay the detachment CP and then react."
+        ],
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "detachment for Reaction"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade",
+        "readings": [
+          "start"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not detach a brigade HQ from a division unless all units currently attached to the HQ are also detached.",
+        "scope": "Detachment for Reaction",
+        "actor": [
+          "Brigade HQ"
+        ],
+        "timing": "On detachment from a division",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "All units currently attached to the brigade HQ are also detached."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "shell",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not detach units if reducing the parent to a shell would now leave it pinned under §8.54.",
+        "scope": "Detachment for Reaction",
+        "actor": [
+          "Detaching units"
+        ],
+        "timing": "On detachment",
+        "preconditions": [
+          "The detachment would make the parent a shell and thereby cause pinning."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allocation",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "Attached trucks may be divided freely among the parent and its detaching and reacting units.",
+        "scope": "Detachment for Reaction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "On detachment for Reaction",
+        "preconditions": null,
+        "legal_choices": [
+          "Allocate attached trucks among those units."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "This rule does not authorize detaching low CPA units to enable the parent to react.",
+        "scope": "Detachment for Reaction",
+        "actor": [
+          "Parent unit"
+        ],
+        "timing": "When considering Reaction",
+        "preconditions": [
+          "The proposed detachment would enable the parent to react by removing low CPA units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-53",
+        "relation": "explicit",
+        "reason": "Eligibility restrictions still apply."
+      },
+      {
+        "target": "rule-8-54",
+        "relation": "explicit",
+        "reason": "Cited for the change in pinning after detachment."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "Distinguishes a Parent Unit with attached counters from a Parent Formation with assigned counters."
+      },
+      {
+        "target": "rule-19-43",
+        "relation": "context",
+        "reason": "Assigned and attached units may detach at any time at one CP to each unit."
+      },
+      {
+        "target": "rule-19-44",
+        "relation": "context",
+        "reason": "Unassigned attachments have owning-player timing restrictions and a charge to both units."
+      },
+      {
+        "target": "rule-8-97",
+        "relation": "context",
+        "reason": "Compare the truck detachment limits and September item 025 on trucks accompanying detached units."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "unassigned",
+        "reading": "start",
+        "description": "§8.56 refers to attachment without distinguishing assignment. §19.44 limits detachment of unassigned units to the owning Player’s Reorganization or Movement Segment.",
+        "alternatives": [
+          "Allow Reaction detachment as a special exception for unassigned attachments.",
+          "Restrict Reaction detachment to units otherwise permitted to detach at that time."
+        ],
+        "proposed": null,
+        "impact": "Changes whether unassigned attachments can detach during the opponent’s movement.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "payer",
+        "reading": "start",
+        "description": "The singular detachment CP does not identify the payers. §§19.43–44 charge both units.",
+        "alternatives": [
+          "Apply the usual one CP to each unit.",
+          "Charge only the reacting unit for this detachment."
+        ],
+        "proposed": null,
+        "impact": "Determines the parent’s CP expenditure.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-6": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          117,
+          576,
+          127
+        ],
+        "verbatim": "[8.6] BREAKING OFF",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The heading names the following movement procedure Breaking Off.",
+        "scope": "Breaking Off",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-61",
+        "relation": "context",
+        "reason": "Defines the procedure introduced by this heading."
+      },
+      {
+        "target": "rule-13-22",
+        "relation": "incoming",
+        "reason": "Cites this case for Break Off during Retreat Before Assault."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "incoming",
+        "reason": "Cites this case for Engaged movement penalties."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-61": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          129,
+          576,
+          192
+        ],
+        "verbatim": "[8.61] Breaking Off is a function of Movement that occurs when a unit beings a Friendly Movement Segment in Contact or Engaged with an Enemy Combat unit. Contact and Engaged markers are provided to indicate such status. (There has been some discussion of this in 8.24; see also Case 15.81).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "start",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Breaking Off is a movement procedure for a unit beginning a Friendly Movement Segment in Contact or Engaged with an Enemy Combat unit.",
+        "scope": "Breaking Off",
+        "actor": [
+          "Friendly unit"
+        ],
+        "timing": "Beginning of a Friendly Movement Segment",
+        "preconditions": [
+          "In Contact or Engaged with an Enemy Combat unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "markers",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Contact and Engaged markers indicate the corresponding status.",
+        "scope": "Breaking Off",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-24",
+        "relation": "explicit",
+        "reason": "Cited for the earlier discussion of Break Off."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "explicit",
+        "reason": "Cited for the Engaged combat result."
+      },
+      {
+        "target": "rule-8-64",
+        "relation": "context",
+        "reason": "Also addresses Retreat Before Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan and transcript read “a unit beings a Friendly Movement Segment”. The clause interprets “beings” as “begins” in light of §§8.62 and 8.64."
+    ],
+    "issues": [
+      {
+        "id": "timing",
+        "reading": "body",
+        "description": "§8.24 tests the start of a Movement/Combat Phase whereas this case and §8.62 refer to a Movement Segment.",
+        "alternatives": [
+          "Test at each Friendly Movement Segment start.",
+          "Use phase-start status for the Phasing unit under §8.24."
+        ],
+        "proposed": null,
+        "impact": "Changes Break Off obligations for units acquiring status later in the phase.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-62": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          195,
+          576,
+          222
+        ],
+        "verbatim": "[8.62] Units are in Contact if they are in an Enemy Zone of Control at the beginning of a Movement Segment.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "contact",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Units in an Enemy Zone of Control at the beginning of a Movement Segment are in Contact.",
+        "scope": "Contact status",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Beginning of a Movement Segment",
+        "preconditions": [
+          "The unit is in an Enemy Zone of Control."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The unit is in Contact."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-15",
+        "relation": "incoming",
+        "reason": "Cites this definition for departure costs."
+      },
+      {
+        "target": "rule-8-61",
+        "relation": "context",
+        "reason": "See the unresolved Phase versus Segment timing question."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Also discusses still-adjacent units after assault and distinguishes Engaged units."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-63": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          225,
+          576,
+          261
+        ],
+        "verbatim": "[8.63] Units are Engaged directly as a result of Close Assault; Engaged is a combat result. Engaged units do not necessarily have to be in Enemy Zones of Control.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "result",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Engaged is a combat result directly from Close Assault.",
+        "scope": "Engaged status",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Close Assault resolution",
+        "preconditions": [
+          "An Engaged result occurs."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The unit is Engaged."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "zone",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Engaged status does not require presence in an Enemy Zone of Control.",
+        "scope": "Engaged status",
+        "actor": [
+          "Engaged unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-15",
+        "relation": "incoming",
+        "reason": "Cites this definition for departure costs."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Describes the affected units and marker removal at Operations Stage end."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-64": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          264,
+          576,
+          363
+        ],
+        "verbatim": "[8.64] A unit in Contact or Engaged with an Enemy combat unit at the beginning of a Movement Segment or a Retreat Before Assault (not Reaction) may not move until it has paid a cost in CP’s to break off such contact. In addition, First Line Trucks wishing to detach from an Engaged or Contacted parent unit must expend the necessary CP’s to so detach. Second/Third Line Trucks wishing to attach as First Line Trucks to Engaged or Contacted units do not expend additional CP’s to so attach.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "payment",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not move until the CP cost of Breaking Off has been paid.",
+        "scope": "Break Off payments and truck changes",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Beginning of a Movement Segment or a Retreat Before Assault",
+        "preconditions": [
+          "In Contact or Engaged with an Enemy combat unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Reaction is excluded."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "detach",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "First Line Trucks must expend the necessary CPs to detach.",
+        "scope": "Break Off payments and truck changes",
+        "actor": [
+          "First Line Trucks"
+        ],
+        "timing": "When detaching",
+        "preconditions": [
+          "The parent unit is Engaged or Contacted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "attach",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Second/Third Line Trucks attaching as First Line Trucks incur no additional CP expenditure for this attachment.",
+        "scope": "Break Off payments and truck changes",
+        "actor": [
+          "Second/Third Line Trucks"
+        ],
+        "timing": "When attaching as First Line Trucks",
+        "preconditions": [
+          "The receiving unit is Engaged or Contacted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No additional CP charge for attaching."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "Clarifies the meaning of parent unit for attachments."
+      },
+      {
+        "target": "rule-8-52",
+        "relation": "context",
+        "reason": "Reaction has a specific payment exception."
+      },
+      {
+        "target": "rule-8-61",
+        "relation": "context",
+        "reason": "Compare the general Friendly Segment trigger and timing dispute."
+      },
+      {
+        "target": "rule-8-65",
+        "relation": "context",
+        "reason": "Specifies the Contact cost."
+      },
+      {
+        "target": "rule-8-66",
+        "relation": "context",
+        "reason": "Specifies the Engaged cost."
+      },
+      {
+        "target": "rule-13-22",
+        "relation": "context",
+        "reason": "Discusses Retreat Before Assault in an Enemy Zone of Control."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "truck-cost",
+        "reading": "body",
+        "description": "The case does not quantify the necessary CPs for First Line Trucks to detach.",
+        "alternatives": [
+          "Apply the parent’s Contact or Engaged Break Off rate to the trucks.",
+          "Require the applicable detachment cost without assuming the parent’s Break Off rate."
+        ],
+        "proposed": null,
+        "impact": "Changes how many CPs the trucks expend.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-65": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          366,
+          576,
+          384
+        ],
+        "verbatim": "[8.65] A unit in Contact must expend two CP’s to Break Off before moving.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cost",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A unit in Contact must expend 2 CPs to Break Off before moving.",
+        "scope": "Break Off cost while in Contact",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Before moving",
+        "preconditions": [
+          "The unit is in Contact."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "unit Breaking Off while in Contact"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-64",
+        "relation": "context",
+        "reason": "Defines payment timing and excludes Reaction."
+      },
+      {
+        "target": "rule-8-15",
+        "relation": "context",
+        "reason": "Lists departure costs for units beginning a Segment in an Enemy Zone of Control."
+      },
+      {
+        "target": "rule-8-24",
+        "relation": "context",
+        "reason": "Compare the phase-start wording and Engaged distinction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-66": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          387,
+          576,
+          405
+        ],
+        "verbatim": "[8.66] A unit that is Engaged must expend four CP’s to Break Off before moving.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cost",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A unit Engaged must expend 4 CPs to Break Off before moving.",
+        "scope": "Break Off cost while Engaged",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Before moving",
+        "preconditions": [
+          "The unit is Engaged."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "CP",
+            "per": "unit Breaking Off while Engaged"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-64",
+        "relation": "context",
+        "reason": "Defines payment timing and excludes Reaction."
+      },
+      {
+        "target": "rule-8-15",
+        "relation": "context",
+        "reason": "Lists departure costs for units beginning a Segment in an Enemy Zone of Control."
+      },
+      {
+        "target": "rule-8-24",
+        "relation": "context",
+        "reason": "Compare the phase-start wording and Engaged distinction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-67": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          408,
+          576,
+          444
+        ],
+        "verbatim": "[8.67] When all of the Friendly units that were in Contact or Engaged with an Enemy combat unit Break Off that Enemy unit is no longer Engaged or in Contact.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "release",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The Enemy combat unit is no longer Engaged or in Contact once all relevant Friendly units Break Off.",
+        "scope": "Enemy status after Friendly units Break Off",
+        "actor": [
+          "Enemy combat unit"
+        ],
+        "timing": "When the last relevant Friendly unit Breaks Off",
+        "preconditions": [
+          "All Friendly units that were in Contact or Engaged with that Enemy combat unit have Broken Off."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The Enemy unit is no longer Engaged or in Contact."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Compare the separate end-of-stage Engaged marker removal rule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-68": {
+    "author": "reaction-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          400,
+          447,
+          576,
+          492
+        ],
+        "verbatim": "[8.68] Contact and Engaged markers affect only the combat units in the hex at the time of their placement. Units moving into a hex with a Contact or Engaged marker are not affected by that marker.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "placement",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Contact and Engaged markers affect only combat units in the hex at placement.",
+        "scope": "Contact and Engaged marker scope",
+        "actor": [
+          "Combat units"
+        ],
+        "timing": "At marker placement",
+        "preconditions": [
+          "Present in the marked hex at placement."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "arrival",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A unit moving into a hex with an existing Contact or Engaged marker is unaffected by that marker.",
+        "scope": "Contact and Engaged marker scope",
+        "actor": [
+          "Entering unit"
+        ],
+        "timing": "After marker placement",
+        "preconditions": [
+          "The unit moves into the marked hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The existing marker does not apply to the arriving unit."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-62",
+        "relation": "context",
+        "reason": "The independent Segment-start Contact test concerns Enemy Zones of Control."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Compare placement of Engaged markers after Close Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
