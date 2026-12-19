@@ -1,6 +1,7 @@
 """Exercise dependency changes without touching review history or requiring a PDF."""
 
 import contextlib
+import copy
 import io
 import json
 import shutil
@@ -34,10 +35,9 @@ class ReviewImpactTests(unittest.TestCase):
     def report(self):
         return impact.compare(self.base, impact.load(self.tree))
 
-    def isolate_rule_2_3_reviews(self):
+    def isolate_reviews(self, keep):
         # Keep real citations and transcript anchors while bounding the set of
         # annotations so new review batches cannot expand the expected closure.
-        keep = {"rule-2-3", "rule-1-0", "rule-2-2", "rule-8-35", "rule-52-6"}
         index = self.tree.read(impact.INDEX)
         for row in index["records"]:
             if row["id"] not in keep:
@@ -48,6 +48,10 @@ class ReviewImpactTests(unittest.TestCase):
             notes = self.tree.read(path)
             self.write(path, {key: notes[key] for key in keep if key in notes})
         self.base = impact.load(self.tree)
+        self.assertEqual(set(self.base.decisions), keep)
+
+    def isolate_rule_2_3_reviews(self):
+        self.isolate_reviews({"rule-2-3", "rule-1-0", "rule-2-2", "rule-8-35", "rule-52-6"})
         self.assertEqual(impact.dependents(self.base, "rule-2-3")["direct"], ["rule-1-0"])
         self.assertEqual(self.base.decisions["rule-8-35"], "reviewed")
 
@@ -61,28 +65,38 @@ class ReviewImpactTests(unittest.TestCase):
             self.assertEqual(affected[key]["paths"][cause], path)
 
     def test_chart_note_changes_without_intrinsic_change(self):
-        chart = self.tree.read(impact.CHART)
-        note = chart["notes"]["8"]
+        self.isolate_reviews({"rule-8-37", "rule-8-35", "rule-8-31", "rule-2-3"})
+        self.assertEqual(self.base.decisions["rule-2-3"], "reviewed")
+        original_chart = self.tree.read(impact.CHART)
         original = self.tree.read(impact.INDEX)
         for field in ("text", "attached_to"):
             with self.subTest(field=field):
+                chart = copy.deepcopy(original_chart)
+                note = chart["notes"]["8"]
                 note[field] += "!" if field == "text" else ["r01.label"]
                 self.write(impact.CHART, chart)
                 report = self.report()
-                self.assertEqual(report["inputs"][impact.CHART]["changed"], ["note.8"])
-                self.assertIn("rule-8-35", report["requires_scrutiny"])
-                self.assertNotIn("rule-2-3", report["requires_scrutiny"])
-                self.assertNotIn("rule-8-31", report["requires_scrutiny"])
-                decision = report["affected_annotations"]["rule-8-35"]
-                self.assertEqual(decision["current"], "reviewed")
-                self.assertEqual(decision["paths"][impact.CHART][:2],
-                                 [impact.CHART, "chart-8-37"])
+                self.assertEqual(report["inputs"], {impact.CHART: {"changed": ["note.8"]}})
+                self.assertEqual(report["requires_scrutiny"], ["rule-8-35", "rule-8-37"])
+                affected = report["affected_annotations"]
+                # The chart's later correction also links the indexed §8.33.
+                # Its disputed dependent is affected but has no review to reopen.
+                chart_path = [impact.CHART, "chart-8-37"]
+                expected = {
+                    "rule-8-37": ("reviewed", [*chart_path, "rule-8-37"]),
+                    "rule-8-35": ("reviewed", [*chart_path, "rule-8-37", "rule-8-35"]),
+                    "rule-8-31": ("disputed", [*chart_path, "rule-8-33", "rule-8-31"]),
+                }
+                self.assertEqual(set(affected), set(expected))
+                for key, (status, path) in expected.items():
+                    self.assertEqual(affected[key], {"base": status, "current": status,
+                                                     "paths": {impact.CHART: path}})
                 # Rewriting every inventory row cannot renew a dependent review.
                 self.write(impact.INDEX, original)
                 self.assertEqual(report, self.report())
-                note[field] = note[field][:-1]
-        self.write(impact.CHART, chart)
-        self.assertEqual(self.report()["requires_scrutiny"], [])
+                self.write(impact.CHART, original_chart)
+                self.assertEqual(self.report(), {"inputs": {}, "affected_annotations": {},
+                                                 "requires_scrutiny": []})
 
     def test_missing_chart_and_reverse_cycles(self):
         (self.root / impact.CHART).unlink()
