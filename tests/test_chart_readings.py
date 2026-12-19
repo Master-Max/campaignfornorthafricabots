@@ -257,6 +257,9 @@ class AdditionalReadings(unittest.TestCase):
         cls.p138 = cr.load(138)
         cls.p172 = cr.load(172)
         cls.p173 = cr.load(173)
+        cls.p142 = cr.load(142)
+        cls.p177 = cr.load(177)
+        cls.p179 = cr.load(179)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
@@ -275,6 +278,9 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p138, (1, 32, 320, 4, 1, 2, 0)),
                                  (self.p172, (1, 21, 210, 5, 3, 5, 0)),
                                  (self.p173, (1, 28, 280, 6, 8, 6, 0)),
+                                 (self.p142, (1, 6, 24, 2, 2, 1, 0)),
+                                 (self.p177, (1, 6, 48, 1, 1, 1, 0)),
+                                 (self.p179, (1, 3, 39, 1, 0, 0, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -304,7 +310,9 @@ class AdditionalReadings(unittest.TestCase):
                                   ("54.12", 109, "full"), ("54.17", 109, "full"),
                                   ("54.2", 109, "full"), ("54.5", 110, "full"),
                                   ("55.3", 110, "full"), ("4.47", 138, "full"),
-                                  ("4.48", 172, "full"), ("4.49", 173, "full")):
+                                  ("4.48", 172, "full"), ("4.49", 173, "full"),
+                                  ("32.47", 142, "supply"), ("32.46", 177, "supply"),
+                                  ("56.4", 179, "convoy")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -1008,9 +1016,40 @@ class AdditionalReadings(unittest.TestCase):
                 self.assertEqual(item["printed"][1:], [*expected[1:], ""])
                 self.assertIn("inferred", item["basis"])
 
+    def test_supply_and_convoy_panels(self):
+        for packet, case, group, headings in (
+            (self.p142, "32.47", "Supply Period", ["I", "II", "III"]),
+            (self.p177, "32.46", "Tonnage Availability Letter", list("ABCDEFG")),
+            (self.p179, "56.4", "Month", "Jan Feb Mar Apr May June July Aug Sept Oct Nov Dec".split()),
+        ):
+            self.assertTrue(cr.report(*packet)["source_verified"])
+            self.assertNotIn("group_heading", cr.report(*packet, case, 1, 1))
+            for col, name in enumerate(headings, 2):
+                cell = cr.report(*packet, case, 1, col)
+                self.assertEqual((cell["group_heading"], cell["heading"]), (group, name))
+        commonwealth = cr.report(*self.p142, "32.47", 6, 4)
+        self.assertEqual(commonwealth["value"], "7")
+        diff = commonwealth["reader_differences"]
+        self.assertEqual([d["a"] for d in diff], commonwealth["notes"])
+        self.assertEqual([d["b"] for d in diff], [" ".join(commonwealth["notes"]), None])
+        axis = cr.report(*self.p177, "32.46", 1, 2)
+        self.assertEqual(axis["values"][1:3], ["0", "0"])
+        self.assertEqual(axis["notes"], ["#Supply Units Available for that Game-Turn."])
+        self.assertEqual(axis["reader_differences"][0]["b"], "# Supply Units Available for that Game-Turn.")
+        convoy = cr.report(*self.p179, "56.4")
+        self.assertEqual(convoy["rows"][0], ["1940"] + ["-"] * 8 + ["B"] * 4)
+        self.assertEqual(convoy["rows"][2][-1], "C")
+        for page, others in ((142, ("30.6", "34.86", "42.53")), (177, ("30.46", "32.66", "34.85")),
+                             (179, ("56.5", "4.47"))):
+            with self.assertRaisesRegex(ValueError, "unknown chart"):
+                cr.load(page, panel="full")
+            for case in others:
+                with self.assertRaisesRegex(ValueError, "unknown chart"):
+                    cr.load(page, case=case)
+
     def test_scan_decisions_and_frozen_captures(self):
         packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
-                   self.p109, self.p110, self.p138, self.p172, self.p173)
+                   self.p109, self.p110, self.p138, self.p142, self.p172, self.p173, self.p177, self.p179)
         for meta, result in packets:
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]

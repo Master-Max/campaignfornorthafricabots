@@ -48,10 +48,16 @@ PACKETS = {
                     "0e3048490933b5ea26b3c35d084a92efa172bf7f8eb2e50eabe43759bc8f7044"),
     (138, "full"): (("4.47",),
                     "583eb530e740409566f8dda8e67923897734ff1176b064bb2b20d7684e4142dd"),
+    (142, "supply"): (("32.47",),
+                      "99e1cffaea445de6ef3ba971c3cb5d52f091be54b49fbeb834fee84870050c6a"),
     (172, "full"): (("4.48",),
                     "1612fda4f266bf47d38a586361b19f471b36bf4a75e7f1e290de6d41b6a0766e"),
     (173, "full"): (("4.49",),
                     "91ac4d8a4c3f8fdf8c4f6143866f72d38bbb5c8cd15e830042f7f346630a5361"),
+    (177, "supply"): (("32.46",),
+                      "c53a46ed68a7c9c30e074fe13c5aa9626228e76840af2ec4bb01314808c58faa"),
+    (179, "convoy"): (("56.4",),
+                      "41b1774bce50627694ed72c774cd75b347445efe45630f042ea2bcb72a392b72"),
 }
 
 
@@ -342,7 +348,11 @@ def layout(item, spec, left, right, out):
                 "US tank note spacing")
         out["notes"][1] = scan
         return [field]
-    if item["chart"] in ("24.18", "45.6") and field == "notes":
+    if (item["chart"], field) == ("32.46", "notes/1"):
+        require(left["notes"] == [a] and right["notes"] == [b] and scan == a
+                and a.startswith("#Supply") and b == "# " + a[1:], "Axis supply key spacing")
+        return [field]
+    if item["chart"] in ("24.18", "32.47", "45.6") and field == "notes":
         expected = a[:]
         joined = " ".join(a)
         if item["chart"] == "45.6":
@@ -700,7 +710,7 @@ def main():
     parser.add_argument("--page", type=int)
     parser.add_argument("--verify-source", action="store_true",
                         help="also verify the original PDF and re-render the pinned crop with PyMuPDF")
-    parser.add_argument("--panel", choices=("full", "upper", "lower"))
+    parser.add_argument("--panel", choices=sorted({panel for _, panel in PACKETS}))
     parser.add_argument("case", nargs="?")
     parser.add_argument("row", nargs="?", type=int)
     parser.add_argument("column", nargs="?", type=int)

@@ -1,0 +1,70 @@
+{
+  "page": 142,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "a44b38c475b28d72b77cd6e55ecdbf37c23754c9cd94424681d0f23289640e66",
+  "readers": {
+    "a": "473c43e53be60fa2f821db2ce8ba1a37cf7959ecb8043e1208d9280f51e1088c",
+    "b": "d79750fa5f3ba8555280c2b8ee89af093b4d44e35ebff54e96774fa561a1bceb"
+  },
+  "reader_commits": {
+    "a": "e2f89975211a3e32d18a20ad90651083a71d27d1",
+    "b": "39065010f60e5cc93c8653dd8479f60f1d3e2234"
+  },
+  "disposition": "Section 32.47 only. Both readers agree on all 24 body positions, title and headings. Sections 30.6, 34.86 and 42.53 remain open.",
+  "source_coverage": "The digest covers the full page. Compared every captured field for this panel. Only the note block beneath die row 6 in the upper-right panel (PDF points 410,266–580,334) was inspected to resolve note segmentation. No independent visual audit of matching body cells.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "32.47",
+      "field": "notes",
+      "a": [
+        "# = Number of Supply Units available that Game-Turn.",
+        "Period I = 1940 through end of April, 1941; II = May, 1941 through end of May, 1942; III = June, 1942 to end of game."
+      ],
+      "b": [
+        "# = Number of Supply Units available that Game-Turn. Period I = 1940 through end of April, 1941; II = May, 1941 through end of May, 1942; III = June, 1942 to end of game."
+      ],
+      "scan": [
+        "# = Number of Supply Units available that Game-Turn.",
+        "Period I = 1940 through end of April, 1941; II = May, 1941 through end of May, 1942; III = June, 1942 to end of game."
+      ],
+      "paths": [
+        "notes/1",
+        "notes/2"
+      ],
+      "reason": "Period I starts a new line in bold after Game-Turn. Keep the quantity key and period definitions separate. Joining them with one space reproduces B exactly."
+    }
+  ],
+  "charts": {
+    "32.47": {
+      "shape": [
+        6,
+        4
+      ],
+      "group_spans": [
+        [
+          2,
+          4
+        ]
+      ],
+      "markers": {},
+      "note_markers": {
+        "#": [
+          "notes/1"
+        ]
+      },
+      "unit": "Supply Units available for the Game-Turn by die roll and Supply Period.",
+      "cases": [
+        "32.47"
+      ],
+      "finding": "Columns 2–4 give periods I, II and III. The key prints the period boundaries. Section 32.45 uses the arrival period."
+    }
+  },
+  "reading_sha256": "ce15592f2bd94db6297c86d34a1020510e3a01d4f036f4f0c215d86afb8d248b"
+}

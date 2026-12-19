@@ -1,0 +1,44 @@
+{
+  "page": 179,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "297e8816c6cfa08f11083c70bc5480d9d4af66221058b687730d090935098544",
+  "readers": {
+    "a": "a428b959a761e6d5d9d349e4f591ee5a8023458750a592bd29ffff270a0babd7",
+    "b": "9d234d3f20ea1a559e5f7c0a109892d1002c2e9932447730e3ca273a15d30645"
+  },
+  "reader_commits": {
+    "a": "e2f89975211a3e32d18a20ad90651083a71d27d1",
+    "b": "39065010f60e5cc93c8653dd8479f60f1d3e2234"
+  },
+  "disposition": "Section 56.4 only. Both readers agree on all 39 body positions, title and headings. Sections 56.5 and the duplicate 4.47 remain open.",
+  "source_coverage": "The digest covers the full page. Compared every captured field for this panel. No differing fields required visual inspection. No independent visual audit of matching body cells.",
+  "canonical_reader": "a",
+  "resolutions": [],
+  "charts": {
+    "56.4": {
+      "shape": [
+        3,
+        13
+      ],
+      "group_spans": [
+        [
+          2,
+          13
+        ]
+      ],
+      "markers": {},
+      "unit": "Axis Naval Convoy Level letter for the indicated year and month.",
+      "cases": [
+        "56.4"
+      ],
+      "finding": "Columns 2–13 run from January to December. Preserve the eight dashes before September 1940. The remaining 28 positions give level letters. Capacity is a separate table."
+    }
+  },
+  "reading_sha256": "5cdad03ddd4f27075931ef57896efeeea7cbc28b4e138625cf132c2971ba3d7e"
+}

@@ -1,0 +1,58 @@
+{
+  "page": 177,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "3ce44a194dfbf7f90000f7fd6fa5bf67c932b22ec765dea73c6b90e3d456c8bd",
+  "readers": {
+    "a": "64e5abadd9fa8bf9494724f53b74d1b2fb378cf397e1a259831cfbdb8685dbf2",
+    "b": "55681916830ec16ae84be4cec23e1b4be04e1e77a5b6cbe2e63c22591c1d99e3"
+  },
+  "reader_commits": {
+    "a": "e2f89975211a3e32d18a20ad90651083a71d27d1",
+    "b": "39065010f60e5cc93c8653dd8479f60f1d3e2234"
+  },
+  "disposition": "Section 32.46 only. Both readers agree on all 48 body positions, title and headings. Sections 30.46, 32.66 and 34.85 remain open.",
+  "source_coverage": "The digest covers the full page. Compared every captured field for this panel. Only the note beneath die row 6 in the left panel (PDF points 20,339–200,360) was inspected to resolve spacing after #. No independent visual audit of matching body cells.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "32.46",
+      "field": "notes/1",
+      "a": "#Supply Units Available for that Game-Turn.",
+      "b": "# Supply Units Available for that Game-Turn.",
+      "scan": "#Supply Units Available for that Game-Turn.",
+      "reason": "The # directly precedes Supply without a word space."
+    }
+  ],
+  "charts": {
+    "32.46": {
+      "shape": [
+        6,
+        8
+      ],
+      "group_spans": [
+        [
+          2,
+          8
+        ]
+      ],
+      "markers": {},
+      "note_markers": {
+        "#": [
+          "notes/1"
+        ]
+      },
+      "unit": "Supply Units available for the Game-Turn by die roll and Tonnage Availability Letter.",
+      "cases": [
+        "32.46"
+      ],
+      "finding": "Columns 2–8 give letters A through G. The two zeros in row 1 are numeric results. Section 32.44 uses the planning month and prints the cross-reference (00.00)."
+    }
+  },
+  "reading_sha256": "ddbb2a96b472260fa8c9190a65db1b165a9edba1fc36ddf34bd606872c03cf93"
+}
