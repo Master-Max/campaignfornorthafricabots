@@ -142,7 +142,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "accepted",
+      "notes": "P. 21 places the optional move after all Barrages. The three schedules put it before force assignment. The §8.53 Recce example distinguishes blocked Reaction from a Barrage Pin. The six CPs in §6.14 leave two of eight.",
+      "digest": "392317255b07ca0960058c46f45a8374f03a271a5852cfebbc2f91c21cca1417"
+    }
   },
   "rule-13-1": {
     "author": "s10-retreat-before-assault-reader",
@@ -268,7 +274,13 @@
       "The reading copy normalizes the spaced dash before 26 to a minus sign and uses title case for the uppercase heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "accepted",
+      "notes": "P. 21 excludes exactly −26 and worse. Compare §§6.26 and 8.17. September p. 1 distinguishes the targeted battalion, air Pins and assault surrender. The marker, prisoner and Rommel qualifications agree with §§21.63, 28.22 and 31.0.",
+      "digest": "06498b096f905db5c2cd21a78707afc748672eb758dbe97e9863a83222e7ba49"
+    }
   },
   "rule-13-2": {
     "author": "s10-retreat-before-assault-reader",
@@ -314,7 +326,13 @@
       "The reading copy uses title case for the uppercase heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "accepted",
+      "notes": "P. 21 left prints a procedure heading only. The eight cases continue through §13.28 at the top of the middle column.",
+      "digest": "0cb24dcbf91b1f197c876452713d140530060cb0267c124f9ad3f653da73e9f2"
+    }
   },
   "rule-13-21": {
     "author": "s10-retreat-before-assault-reader",
@@ -445,7 +463,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "accepted",
+      "notes": "P. 21 applies ordinary voluntary movement with added restrictions. CP expenditure, vehicle Fuel and Breakdown agree with §§8.0–8.13 and 32.23. No new flat Fuel charge is stated.",
+      "digest": "9c38e790bd3cd19ef266b04aec19dcbd3b66ec50866da5fb489761d35923d75d"
+    }
   },
   "rule-13-22": {
     "author": "s10-retreat-before-assault-reader",
@@ -608,7 +632,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep new-control open. P. 15 supports two CPs for Contact and four for Engaged. Reconcile §8.62 at Movement Segment start with §8.64 at retreat start and §15.81 after assault. The Engaged cost also matters outside control under §§8.63–8.64.",
+      "digest": "644627286142fa1cfaef7851e6eb6ba6940ca2e95e7de094612861d815770610"
+    }
   },
   "rule-13-23": {
     "author": "s10-retreat-before-assault-reader",
@@ -687,7 +717,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "accepted",
+      "notes": "P. 21 tests adjacency to Enemy combat units at step start, independently of control across an Escarpment. §8.17 and September p. 1 concern the unit’s own portion. §42.34 separately restricts air-transported personnel.",
+      "digest": "5781ecef24f7a1be864c34b2ae9aa06f7fcd3f4fdee4ef0e8b6832c6f179ca35"
+    }
   },
   "rule-13-24": {
     "author": "s10-retreat-before-assault-reader",
@@ -779,7 +815,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep allowance open. The greater of four CPs and one hex is clear. Distinguish the cost of entering that hex from any Break Off or demolition CPs when applying the ceiling. No allocation order is given here.",
+      "digest": "8c76b7ab196c87068bb2806ba4d50159a1c950260b8ef10dd88f052f5f1a61d2"
+    }
   },
   "rule-13-25": {
     "author": "s10-retreat-before-assault-reader",
@@ -895,7 +937,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "changes_requested",
+      "notes": "Retain the printed §32.3 and resolve simplified-supply before applying §32.17. P. 43 separates transport and destruction. The latter charges half the CPA of all units in the hex, unlike the one-third basic CPA and mandatory departure on pp. 69 and 74.",
+      "digest": "510ab98489f2c3bcdf7e83fa2aca6ba0238cfe607b1f5e6ab8129a5af294c7cc"
+    }
   },
   "rule-13-26": {
     "author": "s10-retreat-before-assault-reader",
@@ -1061,7 +1109,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep retreat-entry and friendly-presence open. Compare the §10.23 retreat ban and §10.26 combat-unit exception with both the stop and the direct crossing prohibition. Distinguish a combat unit already present from the mover itself. §13.28 addresses exposure, not entry permission.",
+      "digest": "97e76b3a7c3016f00124c256b8114728832ed974af76c80aa2e14f9d7d9d2566"
+    }
   },
   "rule-13-27": {
     "author": "s10-retreat-before-assault-reader",
@@ -1130,7 +1184,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "accepted",
+      "notes": "P. 21 distinguishes voluntary retreat from §15.82. P. 24 assigns the minimum distance, direction guidance, 10% shortfall loss per hex and major city relief to the CRT result. §9.35 likewise concerns involuntary retreat.",
+      "digest": "2d08d40e88853a7905ca9ed808efd67c68e5fa11ff82a589fbd4e8a446b5230d"
+    }
   },
   "rule-13-28": {
     "author": "s10-retreat-before-assault-reader",
@@ -1324,6 +1384,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-retreat-independent-scan-reader",
+      "at": "2026-12-19T16:14:31-05:00",
+      "outcome": "changes_requested",
+      "notes": "Keep loss-basis open. Compare TOE in §§13.28 and 15.12 with Raw Assault Strength in §15.83 on pp. 24–25. Also clarify whether retreating defenders may absorb losses under §15.83(d) when neither pinned nor withheld. §14.12 separately bars withholding from Anti-Armor fire.",
+      "digest": "83e9360f87d16dffa7b34bfc80a3c28edb6c34a90ef8d276cada04ae4316cec8"
+    }
   }
 }
