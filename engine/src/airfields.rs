@@ -37,6 +37,7 @@ pub enum Period {
 pub enum Facility {
     Airfield { level: u8 },
     LandingStrip { intact: bool },
+    UpgradingStrip,
 }
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -108,6 +109,7 @@ pub enum Error {
     InvalidId,
     DuplicateId,
     InvalidLevel,
+    UnavailableDuringUpgrade,
     TooManySgsus,
     UnsupportedStripOccupancy,
     DisputedCommonwealthPeriod,
@@ -197,6 +199,8 @@ impl Readiness {
         // §36.2 sets strip operating capacity to one. Extra idle SGSUs
         // there are outside this slice.
         let level = match facility {
+            // At-press §24.79 bars all use during the upgrade.
+            Facility::UpgradingStrip => return Err(Error::UnavailableDuringUpgrade),
             Facility::Airfield { level } if level > 6 => return Err(Error::InvalidLevel),
             Facility::Airfield { .. } if roster.len() > 6 => return Err(Error::TooManySgsus),
             Facility::Airfield { level } => usize::from(level),
@@ -454,6 +458,16 @@ mod tests {
 
     #[test]
     fn strip_36_2_destroyed_or_extra_occupancy() {
+        assert_eq!(
+            Readiness::new(
+                "01".into(),
+                Axis,
+                Facility::UpgradingStrip,
+                Years1942To1943,
+                vec![unit("0", German, 1, 0)]
+            ),
+            Err(Error::UnavailableDuringUpgrade)
+        );
         let setup = |intact, roster| {
             Readiness::new(
                 "01".into(),
