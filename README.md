@@ -19,13 +19,13 @@ The original [source](source/), [data](data/) and [assets](assets/) keep stable 
 
 ## Work on one mechanic
 
-Start from the relevant rule, amendments and chart cells. Write Rust tests for the printed examples, limits and rejected orders. Record unresolved interpretations in the ambiguity register (`docs/ambiguities.md`). After the implementer reports what passed and the limits of the claim, [fresh reviewers](docs/review-assignments.md#review-a-rust-mechanic) check test coverage and validity. The first slice covers one Movement Segment with [§8.37 terrain costs](docs/terrain-review.md), [§49.13 on-board fuel](source/CampaignNorthAfrica.pdf#page=67), atomic orders and replay. A mechanic can be implemented without a JSON transcription of its prose.
+Use the [engine work table](docs/engine-work.md) to pick an assignment. Give implementers, blind outcome designers, independent reviewers and practice bot authors only the relevant extracted rules, corrections, chart cells and data. Withhold proposed results, code and tests during blind design. Write Rust tests for the printed examples, limits and rejected orders. Record unresolved interpretations in the [ambiguity register](docs/ambiguities.md). After the implementer reports what passed and the limits of the claim, [fresh reviewers](docs/review-assignments.md#review-a-rust-mechanic) check test coverage and validity. The first slice covers one Movement Segment with [§8.37 terrain costs](docs/terrain-review.md), [§49.13 on-board fuel](data/rulebook/rulebook.md#rule-49-13), atomic orders and replay. A mechanic can be implemented without a JSON transcription of its prose.
 
 Run the [headless Rust tests](engine/README.md) from the repository root with `cargo test --manifest-path engine/Cargo.toml --locked --offline`.
 
 ## Verify a checkout
 
-The original scan is a **134,328,922-byte PDF stored with Git LFS**. Install [Git LFS](https://git-lfs.com/) and run `git lfs install` before cloning. In an existing checkout, run `git lfs pull` from the repository root to download the scan. Keep the full PDF with any offline copy. A Git archive may contain only a small pointer file.
+Full archive verification requires the original scan, a **134,328,922-byte PDF stored with Git LFS**. Routine text lookup and headless mechanic work use the extracted records. Install [Git LFS](https://git-lfs.com/) and run `git lfs install` before cloning. In an existing checkout, run `git lfs pull` from the repository root to download the scan. Keep the full PDF with an offline archive intended for verification or rebuilds. A Git archive may contain only a small pointer file.
 
 The [commit map](docs/lfs-commit-map.csv) translates the original commit IDs in review notes to the published Git history. The scan bytes are unchanged. The expected SHA-256 is `836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5`.
 
@@ -47,7 +47,7 @@ The verifier checks the source digest, page ranges, OCR checksums, rule and char
 .venv/bin/python -m campaign.evidence show rule-8-31
 ```
 
-Check the scan and amendments before changing a reading. The [review procedure](docs/review-assignments.md) explains how to keep independent readings separate.
+Check the extracted case, its continuation and amendments. Follow the [evidence policy](docs/index.md#choose-evidence-first) for a specific omission, suspected transcription error or unresolved interpretation. Inspect only the relevant scan region and cite the trigger and location. [Primary chart, map or asset capture and explicit fidelity checks](docs/review-assignments.md#blind-source-capture) are separate assignments with the same region limit.
 
 ## Rebuild the archive
 
