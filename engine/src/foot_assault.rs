@@ -9,8 +9,9 @@
 //! and least resistance. September 070 cautions that §32 was untested.
 //!
 //! Arrays are Axis then Commonwealth. Authenticate sides and bind clock
-//! revisions to a game and turn. Only Seat, View and Order go to the
-//! defender (§§3.61–62 addenda). Keep host input, stops and audit private.
+//! revisions to a game and turn. Only the defender gets Seat, View and
+//! Order. After settlement send each owner only their own SettledView
+//! (§§3.61–62 addenda). Keep host input, stops and audit private.
 //! Record the dice once, including on an unresolved result. Never reroll
 //! a stop. Dropping a window without successful settlement commits nothing.
 
@@ -126,6 +127,10 @@ pub enum Stop {
     InsufficientAmmo,
     Cost(allowance::Error),
     Surrender,
+    /// §17.25 cancels the assault and leaves both sides Engaged. The
+    /// pre-morale CP/DP (§6.22) and instant-of-combat ammo (§32.21–22)
+    /// treatment on cancellation remains unresolved. Commit nothing yet.
+    BothEngagedWithoutAssault,
     Morale(morale::Error),
     SmallStrengthConflict,
     Chart(chart::Error),
@@ -184,12 +189,34 @@ pub struct Casualties {
     pub dp: u8,
 }
 
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+/// Host audit. Never pass this or its side selector to a player.
+#[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Settlement {
     pub column: Column,
     pub losses: [Casualties; 2],
     pub withdrawn: u8,
     pub victory_rp: u8,
+    owners: [Force; 2],
+}
+
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct SettledView {
+    pub own: Force,
+}
+
+impl SettledView {
+    /// Includes excess CP, casualty DP and any victory recovery.
+    pub fn cohesion(&self) -> i64 {
+        self.own.ledger.cohesion()
+    }
+}
+
+impl Settlement {
+    pub fn settled_view(&self, authenticated: Side) -> SettledView {
+        SettledView {
+            own: self.owners[usize::from(authenticated == Side::Commonwealth)].clone(),
+        }
+    }
 }
 
 pub struct Assault<'a> {
@@ -397,18 +424,20 @@ impl<'a> Assault<'a> {
         .map_err(Stop::Morale)?
         {
             morale::Effect::Shift { columns, .. } => columns,
-            _ => return Err(Stop::Surrender),
+            morale::Effect::Surrender(_) => return Err(Stop::Surrender),
+            morale::Effect::BothEngagedWithoutAssault => {
+                return Err(Stop::BothEngagedWithoutAssault)
+            }
         };
         let column = differential(staged[a].raw(true), staged[d].raw(false), shift)?;
         if column.overrun() {
             return Err(Stop::Overrun);
         }
-        // §11.27 and p.96 *. Only reacquire two CP where there was no
-        // barrage and gross defense caused no DP (refund timing disputed).
-        if column.chart_column() <= 5 {
-            if input.prior != Prior::None
-                || staged[d].ledger.cohesion() != live[d].ledger.cohesion()
-            {
+        // §6.3 p.96 * qualifies §11.27. Both supported barrage cases
+        // retain the original 3 CP. With no barrage the 2 CP refund's
+        // timing remains disputed if gross defense already caused DP.
+        if column.chart_column() <= 5 && input.prior == Prior::None {
+            if staged[d].ledger.cohesion() != live[d].ledger.cohesion() {
                 return Err(Stop::RefundConflict);
             }
             staged[d].ledger = live[d]
@@ -523,6 +552,7 @@ impl<'a> Assault<'a> {
             losses,
             withdrawn: steps,
             victory_rp: if steps == 0 { 0 } else { 3 },
+            owners: self.live.clone(),
         })
     }
 }

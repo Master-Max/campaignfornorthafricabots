@@ -121,6 +121,11 @@ fn printed_ratio_and_roll_examples_both_portions() {
         assert_eq!((&*f[a].hex, &*f[d].hex), ("B1221", "B1223"));
         assert_eq!((f[a].toe, f[d].toe), (7, 5));
         assert_eq!((f[a].ledger.cohesion(), f[d].ledger.cohesion()), (3, 0));
+        for (owner, index) in [(side, a), (side.other(), d)] {
+            let view = r.settled_view(owner);
+            assert_eq!(view.own, f[index]);
+            assert_eq!(view.cohesion(), f[index].ledger.cohesion());
+        }
         assert_eq!(
             (f[a].ledger.spent_half_cp(), f[d].ledger.spent_half_cp()),
             (10, 10)
@@ -169,6 +174,8 @@ fn stay_combines_percent_before_rounding_and_applies_loss_dp() {
         (4, -3, 6)
     );
     assert!(f[1].supply.is_none());
+    assert_eq!(r.settled_view(Commonwealth).cohesion(), -3);
+    assert_eq!(r.settled_view(Commonwealth).own, f[1]);
     assert_eq!(f[1].hex, "B1222");
     assert!(f.iter().all(|unit| unit.marker == Marker::Contact));
 }
@@ -187,6 +194,10 @@ fn two_hex_result_supports_each_prefix_and_excess_cp() {
         assert_eq!(f[1].hex, ["B1222", "B1223", "B1224"][steps as usize]);
         assert_eq!(f[1].ledger.spent_half_cp(), 14 + 4 * u32::from(steps));
         assert_eq!(f[1].ledger.cohesion(), [0, -1, -3][steps as usize]);
+        assert_eq!(
+            r.settled_view(Commonwealth).cohesion(),
+            [0, -1, -3][steps as usize]
+        );
         assert_eq!(r.victory_rp, if steps > 0 { 3 } else { 0 });
     }
 }
@@ -226,6 +237,74 @@ fn net_one_cp_only_for_undisputed_refund() {
         .unwrap();
     assert_eq!(r.column.chart_column(), 5); // 1−3 and −2
     assert_eq!(f[1].ledger.spent_half_cp(), 2);
+}
+
+#[test]
+fn defender_retains_barrage_charge_at_minus_four_and_worse() {
+    for side in [Axis, Commonwealth] {
+        let a = usize::from(side == Commonwealth);
+        let d = 1 - a;
+        for prior in [Prior::BothFired, Prior::DefenderFired] {
+            for (defense, expected_column) in [(5, 5), (8, 3)] {
+                let (mut f, mut input) = battle(side);
+                f[a].toe = 5;
+                f[a].offense = 2;
+                f[d].defense = defense;
+                input.prior = prior;
+                input.rolls[a].assault = [5, 3];
+                input.rolls[d].assault = [6, 6];
+                f[a].ledger = if prior == Prior::BothFired {
+                    Allowance::new(1, 8, 0)
+                        .unwrap()
+                        .spend_barrage(true)
+                        .unwrap()
+                        .into()
+                } else {
+                    ledger(0).spend(Action::OwnVoluntaryMove, 6).unwrap()
+                };
+                f[d].ledger = Allowance::new(1, 8, 0)
+                    .unwrap()
+                    .spend_barrage(false)
+                    .unwrap()
+                    .into();
+                let mut c = clock(side);
+                let result = Assault::open(&mut c, &mut f, input)
+                    .unwrap()
+                    .settle()
+                    .unwrap();
+                assert_eq!(result.column.chart_column(), expected_column);
+                assert_eq!(f[d].ledger.spent_half_cp(), 6);
+                assert_eq!(f[a].ledger.spent_half_cp(), 10);
+                assert_eq!(f[d].supply.as_ref().unwrap().ammo, 4);
+                assert_eq!(f[a].supply.as_ref().unwrap().ammo, 3);
+            }
+        }
+    }
+}
+
+#[test]
+fn mutual_surrender_modifiers_cancel_before_chart_and_leave_accounting_open() {
+    for side in [Axis, Commonwealth] {
+        for affected in [[true, false], [false, true], [true, true]] {
+            let (mut f, mut input) = battle(side);
+            for i in 0..2 {
+                if affected[i] {
+                    f[i].ledger = ledger(-7);
+                    input.rolls[i].morale = [6, 4];
+                }
+                input.rolls[i].assault = [0, 0]; // no CRT roll is used
+            }
+            let mut c = clock(side);
+            let before = (c, f.clone());
+            let expected = if affected == [true, true] {
+                Stop::BothEngagedWithoutAssault
+            } else {
+                Stop::Surrender
+            };
+            assert_eq!(Assault::open(&mut c, &mut f, input).err(), Some(expected));
+            assert_eq!((c, f), before);
+        }
+    }
 }
 
 #[test]
@@ -363,7 +442,32 @@ fn identical_owner_view_across_private_enemy_changes_and_repeatable_settlement()
     assert_eq!(first.0, altered.0);
     assert_ne!(first.1.losses[0], altered.1.losses[0]);
     assert_eq!(first.3[1], altered.3[1]);
+    assert_eq!(
+        first.1.settled_view(Commonwealth),
+        altered.1.settled_view(Commonwealth)
+    );
+    assert_ne!(first.1.settled_view(Axis), altered.1.settled_view(Axis));
     assert!(altered.3[0].supply.is_none());
+}
+
+#[test]
+fn attacker_receives_no_defender_inventory_or_cohesion_after_settlement() {
+    let run = |ammo, cohesion| {
+        let (mut f, input) = battle(Commonwealth);
+        f[0].supply.as_mut().unwrap().ammo = ammo;
+        f[0].ledger = ledger(cohesion);
+        let mut c = clock(Commonwealth);
+        let mut w = Assault::open(&mut c, &mut f, input).unwrap();
+        choose(&mut w, Axis, 1);
+        w.settle().unwrap()
+    };
+    let first = run(1, 0);
+    let second = run(5, 1);
+    assert_ne!(first.settled_view(Axis), second.settled_view(Axis));
+    assert_eq!(
+        first.settled_view(Commonwealth),
+        second.settled_view(Commonwealth)
+    );
 }
 
 #[test]
