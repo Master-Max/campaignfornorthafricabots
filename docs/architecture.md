@@ -134,3 +134,36 @@ For reverse and long jumps, restore the nearest prior audience checkpoint and fo
 **Operations.** Validate manifest and backups before startup. Allocate a match owner, instantiate clean sandboxes and issue scoped sessions. Monitor only authorized health metrics. Pause on integrity failure, preserve evidence and rehearse recovery before resuming. Drain at a safe checkpoint for upgrades. Keep the prior pinned build available. On completion record victory evidence, seal the journal, export separately authorized replays, revoke credentials and destroy sandboxes.
 
 **Decisions still needed.** Agree the exact edition and variant policy, adjudicator and conflict register, role delegation and communication limits, private-roll defaults, permitted bot runtimes and external model access, deterministic planning budgets and timeout policy, post-match disclosure and retention, and acceptable performance targets. Record each choice separately from printed rules. Any unresolved decision affecting rule meaning, data correctness or visibility blocks the corresponding gate.
+
+## 10. Independent headless release contract
+
+[Headless entry point](engine.md) · [Source-review inventory](../data/semantic/hexes.jsonl)
+
+Plan separate repositories or independently releasable workspaces for the
+Rust referee and the presentation client. Publish immutable schema packages
+for approved semantic catalogs and audience events. The referee's build,
+lockfile, test fixtures and CI target depend only on those contracts and
+headless libraries. The client builds against the public protocol and an
+independently versioned display catalog. It requires no private referee
+crate. The one-way data dependency runs from authorized referee output to
+the client. A human command, if supported, returns through the same
+untrusted request port available to bots. The referee never calls a renderer.
+
+The semantic map version owns stable location IDs, alias equivalence,
+topology, rule-defined distances, terrain, directed features, capacities and
+off-map relationships. A display geometry version independently maps IDs to
+vertices, pixel centers, scan transforms, artwork and colors. Keep graphical
+coordinates out of adjudication and match identity. If a rule requires an
+abstract metric or coordinate, approve it explicitly as semantic data with
+its own units and cases. Never calculate rule distance from image pixels.
+A client missing an address must report a display mismatch without affecting
+the match. The current graphics-free JSONL files are unapproved review inputs.
+
+**Future acceptance test after admission.** Start CI in a checkout containing
+only the referee, reviewed semantic snapshot, protocol and command fixtures.
+Deny access to artwork, display catalogs, extraction tooling, fonts, browser,
+GPU, network and display server. Build and run the same approved transcript
+as an installation with the optional client. Compare state digests, rulings,
+audience payloads and recorded draws at every commit. Repeat after replacing
+all artwork and display geometry, and with no client subscribed. No rebuild
+of the semantic snapshot or change in authoritative output is permitted.
