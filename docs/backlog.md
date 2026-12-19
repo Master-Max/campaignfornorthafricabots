@@ -367,3 +367,13 @@ The [armor correction](../engine/src/armor.rs) `189a687` awaits recheck. Both sh
 - [Land cycle](../engine/src/land_cycle/tests.rs) `e7b1ab9` preserves §10.16 answers in order at the start of a Movement Segment and on each accepted entry, including repeated visits. Seat privacy and replay passed. Revising a route in progress and reporting after Reaction remain open.
 - [Anti-armor combat](../engine/src/armor/tests.rs) `189a687` freezes both shots before losses, preserving simultaneous return fire. Each owner can privately split two losses between firing and assault in all three legal ways, 2+0, 1+1 or 0+2. Numerical strengths stay withheld. Wider return-fire eligibility remains provisional.
 - [Foot assault](../engine/src/foot_assault/tests.rs) `89ca0c3` retains the 3 CP barrage charge and shows settled cohesion only to the owner. A §17.25 cancellation has a distinct outcome and stops play pending accounting. Turn handoff remains open.
+
+### Opening, Land and supply decisions
+
+2026-12-19 · The lead accepted the following bounded results. G1 remains open.
+
+- The [opening roster](../engine/tests/roster_map.rs) passed at `ed97deb` for seven selectable provisional counters at six centers, two attached tanks and one deferred arrival. [Board seat replay](../bots/tests/seam.rs) `7a63937` distinguishes neighbors A0433–B0401 and counts aliases A0334/B0301 once. It covers no traversal.
+- [City proposals](../bots/tests/deployment.rs) `da92fea` and the [Halfaya detour](../bots/tests/halfaya.rs) `3da6a05` passed 13 tests before the track revision `daeae17`. The [Land repeat policy](../bots/tests/land_cycle.rs) `17b8a3c` uses the owner’s remembered §10.16 reports. It and the seam policy `7a63937` passed 13 policy tests together.
+- [Armor loss splits](../bots/tests/armor.rs) `6bec928` and [foot withdrawal and owner observations](../bots/tests/foot_assault.rs) `c53dd88` passed 36 focused tests.
+- The [engagement engine](../engine/src/engagement.rs) `1fb6995` passed for [Clear terrain](../engine/fixtures/land-engagement.md), fixed Forward guns firing at guns, one optional repeat and a paid departure at handover. Review covered 1,296 first roll pairs and 11,664 repeat paths.
+- [Supply planning](../engine/src/supply_plan.rs) `6b7c04f` and `a38111c` passed against the [reconciled tables](../engine/fixtures/supply-plan.md#after-chart-reconciliation) `f5b0500` for ordinary rolls and authorized Commonwealth allocation between Cairo and Alexandria. Axis cargo remains pending convoy arrival. Scenario setup is excluded.

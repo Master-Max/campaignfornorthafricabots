@@ -33,3 +33,13 @@ A zero is a completed roll with no cargo. A missing die or face 0 or 7 gives no 
 
 - Commonwealth under §32.42, in (Cairo, Alexandria) order, may place 3 only as (3, 0), 4 as (4, 0) or (3, 1), and 6 as (6, 0), (5, 1) or (4, 2). Read each complete group of three as an optional placement once the total exceeds three. Reject excess, short or duplicate placements without consuming a valid choice. Count by turn, never by accumulated city stock.
 - Axis availability remains pending convoy assignment and actual arrival. Six require at least two available lanes, for example 3 + 3. Four on one lane exceeds §32.62 even if another lane is empty. No automatic port credit, bombing result, transport or detailed §56.5 capacity calculation follows from the planning die.
+
+## After chart reconciliation
+
+The [comparison at `f5b0500`](../../docs/chart-readings.md#supply-and-convoy-panels-on-pages-142-177-and-179) resolves the OCR warnings above. Both readers agreed on all 111 body positions and the headings. The blind cases above remain as derived.
+
+- [§32.47, p. 142](../../data/chart-readings/p142/a.json) gives Period I through April 1941, II from May 1941 through May 1942 and III from June 1942 through game end. In I–III order, die 3 gives **2, 3, 5**.
+- [§32.46, p. 177](../../data/chart-readings/p177/a.json) gives **0, 1** in A/B on die 2 and **1, 1** in B/C on die 3. The joined `122` on die 4 reads **1, 2, 2** in A/B/C.
+- [§56.4, p. 179](../../data/chart-readings/p179/a.json) gives **G** for June 1941 and **C** for July and September 1941 and December 1942. Thus the Axis GT 109 plan on die 6 yields **3** due GT 111. The printed `(00.00)` reference in [§32.44](../../data/rules/land.md#rule-32-44) remains unresolved.
+
+The [calendar questions](../../data/ambiguities/calendar.json) concern separate schedules. The four-week count places November I 1940 at GT 7, while p. 143 lists GT 8. [§64.2](../../data/rules/scenarios.md#rule-64-2) fixes the end at GT 111, but the schedules stop at GT 110. January I 1943 remains an extrapolation. Neither final plan requires a January convoy letter.
