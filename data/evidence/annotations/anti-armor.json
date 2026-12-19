@@ -1,0 +1,3661 @@
+{
+  "rule-14-0": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          218,
+          160,
+          395,
+          355
+        ],
+        "verbatim": "[14.0] ANTI-ARMOR COMBAT GENERAL RULE: Anti-Armor Combat is fire by units with an Anti-Armor Rating directed against Enemy units with an Armor Protection Rating. Anti-Armor Combat occurs before Close Assault, and all losses from Anti-Armor are taken before proceeding to Close Assault, irrespective of what type of combat the armored unit has been assigned to. Units may be assigned to either Anti-Armor or Close Assault; or Players may split the TOE Strength Points within a unit and assign some to one and some to another — but never to both in the same Combat Segment. The Player then determines the Actual Anti-Armor Strength Points firing at a hex, he consults the Anti-Armor CRT and based on the number of Damage Points earned vis a vis the Armor Protection Rating of the Enemy units. Units specifically withheld from both Anti-Armor and Close Assault are not affected by Anti-Armor fire.",
+        "confidence": "high"
+      },
+      {
+        "id": "simultaneous",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          218,
+          367,
+          395,
+          427
+        ],
+        "verbatim": "PROCEDURE: During the Anti-Armor Combat Step, both Players engage in Anti-Armor fire, regardless of which Player is the Phasing Player. All Anti-Armor fire is simultaneous (i.e., all results are applied after all attacks have been resolved).",
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          353,
+          428,
+          395,
+          470
+        ],
+        "verbatim": "A",
+        "confidence": "high"
+      },
+      {
+        "id": "resolution",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          218,
+          471,
+          395,
+          630
+        ],
+        "verbatim": "Anti-Armor fire is directed against a specific hex designated by the Phasing Player and affects only those units in that hex that have an Armor Protection Rating (see Case 14.23) which have not been withheld. Each Player totals his Actual Anti-Armor Strength Points firing in that hex (see Case 11.32), rolls two dice, and consults the Anti-Armor Combat Results Table (14.6) to see how many Damage Points he has inflicted. These points are then applied by the owning (fired upon, so to speak) Player to remove (eliminate) TOE Points with Armor Protection Ratings in that hex (see Case 14.4, Assessing Anti-Armor Damage), and a Destroyed Tank marker is placed in the hex. Each Anti-Armor attack is performed separately in any order the Players wish, as all results are only applied after all fire is complete.",
+        "confidence": "high"
+      },
+      {
+        "id": "conversion",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          217,
+          682,
+          393,
+          729
+        ],
+        "verbatim": "[11.32] The formula for arriving at the Actual Strength of a unit is as follows: Combat Rating × TOE Strength used + 10 = Actual Strength Points. Players should round any decimals to the nearest whole number: 11.4 = 11, 11.5 = 12.",
+        "confidence": "high"
+      },
+      {
+        "id": "pool",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          89,
+          578,
+          126
+        ],
+        "verbatim": "[11.34] All Raw Points are totaled before dividing by 10 for Actual Strength. This applies for units within a hex as well as units attacking from different hexes (against the same target).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ratings",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Units with Anti-Armor Ratings fire against enemy units with Armor Protection Ratings.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Units withheld from both combats are exempt. See §14.12 for Retreat Before Assault."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "assignment",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Assign a unit to one combat or split its TOE Strength Points between the two.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Force Assignment Step of this Combat Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Anti-Armor",
+          "Close Assault",
+          "Divide the points",
+          "Withhold from both"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Both players assign secretly under the Force Assignment steps of §§5.2, 33.0 and 48.0.",
+        "exceptions": [
+          "No individual point serves both in the same Combat Segment. See §14.23 for reassignment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "simultaneous",
+        "readings": [
+          "body",
+          "simultaneous",
+          "resolution"
+        ],
+        "modality": "requirement",
+        "normalized": "Both sides resolve their fire simultaneously regardless of phasing. Resolve each attack separately and defer every result until all attacks are resolved.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Combat Step before Close Assault",
+        "preconditions": null,
+        "legal_choices": [
+          "Resolve attacks in any mutually chosen order."
+        ],
+        "costs": null,
+        "effects": [
+          "Apply all Anti-Armor losses before Close Assault, including losses among points assigned to Close Assault."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "designation",
+        "readings": [
+          "resolution"
+        ],
+        "modality": "requirement",
+        "normalized": "Designate the specific hex for fire. Only non-withheld units with Armor Protection Ratings there are affected.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Under the §3.62 addendum disclose tank and self-propelled gun types and presence of armored recce-type units and/or halftracks actively participating in Assault in the hex. Withhold numbers, origins and which TOE points absorbed damage.",
+        "exceptions": [
+          "§14.12 specifies return fire against assaulting Phasing armor and compulsory exposure after retreat."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "roll",
+        "readings": [
+          "resolution"
+        ],
+        "modality": "requirement",
+        "normalized": "Total Actual Anti-Armor Strength Points firing in the hex, roll two dice and consult the §14.6 CRT.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine Damage Points inflicted on the other side."
+        ],
+        "visibility": "§11.36 keeps combat strengths secret until attack. See the §3.62 addendum for limits on unit-level information.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "apply",
+        "readings": [
+          "body",
+          "marker",
+          "resolution"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply Damage Points to eliminate TOE Points with Armor Protection Ratings in the hex. Place a Destroyed Tank marker there.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Player fired upon"
+        ],
+        "timing": "After all fire, before Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove losses irrespective of combat assignment.",
+          "Mark destroyed tanks in the hex."
+        ],
+        "visibility": "Marker contents remain secret under the §3.62 addendum.",
+        "exceptions": [
+          "§14.51 removes destroyed vehicles other than tanks immediately."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "pool",
+        "readings": [
+          "resolution",
+          "pool"
+        ],
+        "modality": "requirement",
+        "normalized": "Total Raw Points against the same target across all firing hexes before dividing by 10 under §11.34.",
+        "scope": "Actual Anti-Armor strength under the cited §11.32",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before looking up Actual Anti-Armor strength",
+        "preconditions": [
+          "Fire against a common target."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The §11.32 sign and September correction remain disputed."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "round",
+        "readings": [
+          "resolution",
+          "conversion",
+          "pool"
+        ],
+        "modality": "guidance",
+        "normalized": "Round decimal Actual Strength to the nearest whole number. The printed examples round 11.4 to 11 and 11.5 to 12.",
+        "scope": "Actual Anti-Armor strength under the cited §11.32",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "After conversion of combined strength, before CRT lookup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-23",
+        "relation": "explicit",
+        "reason": "No protected targets."
+      },
+      {
+        "target": "rule-11-32",
+        "relation": "explicit",
+        "reason": "Actual strength calculation and rounding."
+      },
+      {
+        "target": "rule-14-6",
+        "relation": "explicit",
+        "reason": "Two-dice lookup."
+      },
+      {
+        "target": "rule-14-4",
+        "relation": "explicit",
+        "reason": "Damage allocation."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Combine Raw Points before conversion."
+      },
+      {
+        "target": "rule-14-12",
+        "relation": "context",
+        "reason": "Target direction and retreat exception."
+      },
+      {
+        "target": "rule-14-51",
+        "relation": "context",
+        "reason": "Tank-only recovery."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "The non-Phasing hex is the combat location. Either side may attack or defend."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Restricts use of parenthesized anti-armor ratings."
+      },
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Phasing TOE points from one unit may go to different hexes."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      },
+      {
+        "target": "rule-11-13",
+        "relation": "context",
+        "reason": "Anti-Armor Rating measures direct fire against opposing armor."
+      },
+      {
+        "target": "rule-11-14",
+        "relation": "context",
+        "reason": "Armor Protection measures resistance to Anti-Armor fire."
+      },
+      {
+        "target": "rule-11-36",
+        "relation": "context",
+        "reason": "Keep strengths secret until attack."
+      }
+    ],
+    "addenda": [
+      "addendum-14-0",
+      "addendum-14-15",
+      "addendum-14-27",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The scan ends an incomplete general-rule sentence at “of the Enemy units.” The procedure supplies the damage operation. Between procedure paragraphs the scan shows a tank silhouette marked A, omitted from the reading copy.",
+      "September scan p. 1 col. 2, box [217, 664, 392, 683] pt, sep1979-029, changes the stated plus to multiplication in §11.32. Preserve the separate §11.3 and §11.34 division-by-ten language and §11.32 nearest-whole rounding (11.4 to 11, 11.5 to 12)."
+    ],
+    "issues": [
+      {
+        "id": "actual-strength",
+        "reading": "conversion",
+        "description": "The referenced §11.32 formula and September sign correction must be reconciled with §11.34.",
+        "alternatives": [
+          "Total raw strength and divide by ten before rounding under §§11.3 and 11.34.",
+          "Apply the September replacement literally to the plus displayed before 10 in the reading copy."
+        ],
+        "impact": "Changes Actual strength and the CRT column. Resolve with the §11 source packet.",
+        "proposed": null,
+        "addenda": [
+          "addendum-14-0",
+          "addendum-14-15",
+          "addendum-14-27",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-1": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          218,
+          641,
+          395,
+          670
+        ],
+        "verbatim": "[14.1] WHICH UNITS MAY PARTICIPATE IN ANTI-ARMOR COMBAT",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Groups the participation rules for Anti-Armor Combat.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Restricts use of parenthesized anti-armor ratings."
+      }
+    ],
+    "addenda": [
+      "addendum-14-15"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-11": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 2,
+        "box_pt": [
+          218,
+          672,
+          395,
+          755
+        ],
+        "verbatim": "[14.11] Anti-Armor Combat pits units with Anti-Armor Ratings firing against targets that have Armor Protection Ratings. Only units assigned to the Anti-Armor Sub-Segment of the Combat Segment may fire their Anti-Armor Points, and only those units actually committed to Anti-Armor or Close Assault are affected by such fire (see Case 14.12). Units with Armor Protection Ratings withheld from combat are not affected by Anti-Armor fire.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "firing",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Only units assigned to the Anti-Armor Sub-Segment may fire Anti-Armor Points.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Firing unit has an Anti-Armor Rating."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The §14.15 addition restricts parenthesized ratings."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "exposure",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Only protected targets committed to Anti-Armor or Close Assault are exposed. Withheld protected units are exempt.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Target has an Armor Protection Rating."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Retreated units under §14.12 cannot be withheld."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-12",
+        "relation": "explicit",
+        "reason": "Retreated units and targeting."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Restricts use of parenthesized anti-armor ratings."
+      },
+      {
+        "target": "rule-14-13",
+        "relation": "context",
+        "reason": "Back artillery excluded."
+      }
+    ],
+    "addenda": [
+      "addendum-14-15"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-12": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          28,
+          581,
+          130
+        ],
+        "verbatim": "[14.12] Anti-Armor fire by the Phasing Player is directed at an entire adjacent hex (not specific target units) occupied by Enemy units. Anti-armor fire by the non-Phasing Player is directed against any Phasing Armor Class units assaulting the hex. Units that are in a hex at which Anti-Armor fire is directed that have Retreated Before Assault are affected by Anti-Armor fire (although they may not use Anti-Armor fire against Enemy units) and they may not be withheld from the effects of Anti-Armor fire.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "outgoing",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Fire at the whole adjacent enemy-occupied hex, without selecting individual targets.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Enemy occupies adjacent hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Under the §3.62 addendum disclose tank and self-propelled gun types and presence of armored recce-type units and/or halftracks actively participating in Assault in the hex. Withhold numbers, origins and which TOE points absorbed damage.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "return",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Fire is directed against Phasing Armor Class units assaulting the hex.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Under the §3.62 addendum disclose tank and self-propelled gun types and presence of armored recce-type units and/or halftracks actively participating in Assault in the hex. Withhold numbers, origins and which TOE points absorbed damage.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retreated",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Units that Retreated Before Assault into a hex under fire cannot fire or be withheld from its effects.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Retreating unit owner"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Retreated Before Assault into the targeted hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Include those units in exposure to fire."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-13-28",
+        "relation": "context",
+        "reason": "Retreat destinations and exposure."
+      },
+      {
+        "target": "rule-14-11",
+        "relation": "context",
+        "reason": "Commitment test."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "The non-Phasing hex is the combat location. Either side may attack or defend."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      }
+    ],
+    "addenda": [
+      "addendum-14-0",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "assaulting",
+        "reading": "body",
+        "description": "Does “assaulting the hex” include Phasing armor assigned only to Anti-Armor?",
+        "alternatives": [
+          "Include armor committed to either combat under §§14.11 and 14.44.",
+          "Restrict return fire to Armor Class units assigned to assault that hex in Close Assault."
+        ],
+        "impact": "Determines which Phasing points can suffer return fire.",
+        "proposed": null,
+        "addenda": [
+          "addendum-14-0",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-13": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          132,
+          581,
+          177
+        ],
+        "verbatim": "[14.13] Any artillery unit with an Anti-Armor Rating that is in a Back position (see Case 12.1) may not participate in (nor is it affected by) Anti-Armor fire. Anti-Armor guns are always Forward when firing.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "back",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Back artillery with an Anti-Armor Rating neither participates in nor suffers Anti-Armor fire.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Artillery in Back position with an Anti-Armor Rating."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude from firing and receiving fire."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "forward",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Anti-Armor guns are always Forward when firing.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "When firing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-1",
+        "relation": "explicit",
+        "reason": "Artillery positions."
+      },
+      {
+        "target": "rule-12-12",
+        "relation": "context",
+        "reason": "Position fixed at segment start."
+      },
+      {
+        "target": "rule-12-18",
+        "relation": "context",
+        "reason": "Forward participation requires ratings and ammunition."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "September SP gun correction also addresses barraging Back."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-14": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          180,
+          581,
+          199
+        ],
+        "verbatim": "[14.14] Artillery units used in an Anti-Armor role have an automatic Vulnerability Rating of 2.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "automatic",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Artillery in an Anti-Armor role automatically has Vulnerability Rating 2.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Artillery used in an Anti-Armor role."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Set Vulnerability Rating to 2."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-19",
+        "relation": "context",
+        "reason": "Same automatic rating."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "Printed SP gun absorption uses Vulnerability. September changes absorption."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-2": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          216,
+          581,
+          235
+        ],
+        "verbatim": "[14.2] RESTRICTIONS ON ANTI-ARMOR COMBAT",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Groups restrictions on Anti-Armor Combat.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Phasing TOE points from one unit may go to different hexes."
+      }
+    ],
+    "addenda": [
+      "addendum-14-27"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-21": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          238,
+          581,
+          274
+        ],
+        "verbatim": "[14.21] Units withheld from both Anti-Armor and Assault Combat are not affected by Anti-Armor fire (although defending units withheld may be affected by Close Assault).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "withheld",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Withholding from both Anti-Armor and Assault Combat exempts units from Anti-Armor fire.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Withheld from both combats."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude from Anti-Armor losses."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Withheld defenders may still suffer Close Assault effects.",
+          "Retreated units cannot be withheld under §14.12."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-12",
+        "relation": "context",
+        "reason": "Retreat exception."
+      },
+      {
+        "target": "rule-15-16",
+        "relation": "context",
+        "reason": "Withheld non-Phasing TOE in percentage losses."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-22": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          277,
+          581,
+          323
+        ],
+        "verbatim": "[14.22] No hex may be attacked by Anti-Armor fire more than once in a Combat Segment, but units from different hexes may direct Anti-Armor fire into the same Target hex, combining their Anti-Armor Strength into one total strength.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "No target hex may receive more than one Anti-Armor attack in a Combat Segment.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Each Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combine",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Units in different hexes may direct fire at the same target hex.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Common target hex."
+        ],
+        "legal_choices": [
+          "Combine fire from multiple hexes."
+        ],
+        "costs": null,
+        "effects": [
+          "Use a single total Anti-Armor strength."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Sum Raw Points across origins before converting."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "The non-Phasing hex is the combat location. Either side may attack or defend."
+      },
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Phasing TOE points from one unit may go to different hexes."
+      }
+    ],
+    "addenda": [
+      "addendum-14-0",
+      "addendum-14-27"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-23": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          325,
+          581,
+          416
+        ],
+        "verbatim": "[14.23] The Player directing the fire may not know whether the opposing Player actually has any armor in a hex; that is his problem to determine. If the “defending” Player has no units with Armor Protection Ratings in a hex being fired on by Anti-Armor the “attacking/firing” Player may reassign up to ½ (rounded down) of those Anti-Armor points to Close Assault for that Combat Segment. Only when there are no defending Armor units in a Target hex may this occur.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "unknown",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The firing player must assess whether opposing armor is present and may lack that information.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Firing player"
+        ],
+        "timing": "When choosing fire",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Under the §3.62 addendum disclose tank and self-propelled gun types and presence of armored recce-type units and/or halftracks actively participating in Assault in the hex. Withhold numbers, origins and which TOE points absorbed damage.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "conversion",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Reassign at most 1/2 of the Anti-Armor points directed there, rounding the cap down.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Attacking/firing player"
+        ],
+        "timing": "Same Combat Segment, for Close Assault",
+        "preconditions": [
+          "No defending units with Armor Protection Ratings in the target hex."
+        ],
+        "legal_choices": [
+          "Reassign none or any amount up to the rounded-down half."
+        ],
+        "costs": null,
+        "effects": [
+          "Reassigned points go to Close Assault."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Unavailable when defending armor is present."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "The non-Phasing hex is the combat location. Either side may attack or defend."
+      },
+      {
+        "target": "rule-14-26",
+        "relation": "context",
+        "reason": "General prohibition on using one TOE point twice."
+      },
+      {
+        "target": "rule-14-21",
+        "relation": "context",
+        "reason": "Withholding affects exposure."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62",
+      "addendum-14-0"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "basis",
+        "reading": "body",
+        "description": "The reassignment sentence says “Anti-Armor points” without naming a conversion basis.",
+        "alternatives": [
+          "Halve Actual Anti-Armor points, rounding down.",
+          "Halve the Raw Anti-Armor pool before Actual conversion, rounding down."
+        ],
+        "impact": "Changes the amount available for Close Assault and where rounding occurs.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-62",
+          "addendum-14-0"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "withheld",
+        "reading": "body",
+        "description": "Presence and eligibility differ for armor withheld from both combats.",
+        "alternatives": [
+          "Any protected unit present bars reassignment even if withheld.",
+          "Test only exposed defending armor."
+        ],
+        "impact": "Affects reassignment and what an opponent can infer about hidden forces.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-62",
+          "addendum-14-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-24": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          418,
+          581,
+          437
+        ],
+        "verbatim": "[14.24] Ammunition for Anti-Armor fire is removed as expended.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "expenditure",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove ammunition for Anti-Armor fire as it is expended.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Firing player"
+        ],
+        "timing": "As ammunition is expended",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Deduct ammunition expended. This case supplies no rate."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-50-2",
+        "relation": "context",
+        "reason": "Ammunition expenditure rules."
+      },
+      {
+        "target": "rule-12-18",
+        "relation": "context",
+        "reason": "Ammunition prerequisite for Forward artillery."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September scan p. 2 col. 3 distinguishes §50.12 surrender on assault (including anti-armor) from mere ZOC or barrage and adds one Ammo Point per infantry TOE point used in §50.2. No universal rate is printed in §14.24."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-25": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          439,
+          581,
+          485
+        ],
+        "verbatim": "[14.25] Certain terrain influences the effectiveness of Anti-Armor fire, and these effects are noted on the Terrain Effects Chart (see Case 8.37) and in Case 14.3. All column adjustments are made before firing.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "adjust",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply all terrain column adjustments before firing.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before Anti-Armor fire",
+        "preconditions": [
+          "Applicable terrain effect."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the adjusted column."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart."
+      },
+      {
+        "target": "rule-14-3",
+        "relation": "explicit",
+        "reason": "Terrain restrictions and shifts."
+      },
+      {
+        "target": "rule-14-6",
+        "relation": "context",
+        "reason": "Chart notes on p. 98."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-26": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          487,
+          581,
+          524
+        ],
+        "verbatim": "[14.26] Remember, a Player may divide a unit’s TOE Strength Points between Anti-Armor or Assault, but he may not use a given TOE Strength Point for both in the same Segment.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "divide",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Divide a unit’s TOE Strength Points between Anti-Armor and Assault.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Force Assignment Step",
+        "preconditions": null,
+        "legal_choices": [
+          "Assign distinct points to different combats."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Both players assign secretly under the Force Assignment steps of §§5.2, 33.0 and 48.0.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exclusive",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not use a given TOE Strength Point for both combats in the same Segment.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Within one Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §14.23 for conditional reassignment of Anti-Armor points."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Phasing TOE points from one unit may go to different hexes."
+      },
+      {
+        "target": "rule-14-23",
+        "relation": "context",
+        "reason": "Conditional reassignment."
+      }
+    ],
+    "addenda": [
+      "addendum-14-27"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-3": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          526,
+          581,
+          545
+        ],
+        "verbatim": "[14.3] TERRAIN EFFECTS ON ANTI-ARMOR FIRE",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Groups terrain effects on Anti-Armor fire.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-31": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          546,
+          581,
+          573
+        ],
+        "verbatim": "[14.31] Certain types of terrain influence the effectiveness of Anti-Armor fire, while certain types of hexsides render Anti-Armor fire impossible.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "effects",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Terrain may modify fire effectiveness. Certain hexsides prevent Anti-Armor fire altogether.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before firing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-32",
+        "relation": "context",
+        "reason": "Column shift."
+      },
+      {
+        "target": "rule-14-34",
+        "relation": "context",
+        "reason": "Prohibited crossings."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-32": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          575,
+          581,
+          666
+        ],
+        "verbatim": "[14.32] Where the defending armor is in a hex where there is a Terrain Effect, there is a Column Shift in favor of the Defender; i.e., it lessens the Anti-Armor firepower of the Attacker. All such effects are listed on the Terrain Effects Chart (Case 8.37). E.g., if units in a Rough Terrain hex are fired on by Anti-Armor Fire worth nine Actual Anti-Armor Strength Points the combat is resolved in the eight column of the Anti-Armor CRT because of the one column shift.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "shift",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Shift the column in favor of the defender, reducing attacker firepower.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before firing",
+        "preconditions": [
+          "Defending armor in a hex with a Terrain Effect."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reduce attacking Anti-Armor firepower as listed on the Terrain Effects Chart."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rough",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Nine Actual Anti-Armor Strength Points firing into Rough use the eight column after a one-column shift.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Attacker"
+        ],
+        "timing": "Before firing",
+        "preconditions": [
+          "Rough target hex",
+          "9 Actual Anti-Armor Strength Points"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use column 8."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart."
+      },
+      {
+        "target": "rule-14-6",
+        "relation": "context",
+        "reason": "Chart terrain note names the non-Phasing side."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "The non-Phasing hex is the combat location. Either side may attack or defend."
+      }
+    ],
+    "addenda": [
+      "addendum-14-0"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "defender",
+        "reading": "body",
+        "description": "§14.32 names the defender while p. 98 names terrain occupied by non-Phasing units.",
+        "alternatives": [
+          "Apply terrain protection to the defender against each direction of fire.",
+          "Determine shifts from the non-Phasing hex even when the non-Phasing player fires."
+        ],
+        "impact": "Changes return-fire strength.",
+        "proposed": null,
+        "addenda": [
+          "addendum-14-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-33": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          669,
+          581,
+          714
+        ],
+        "verbatim": "[14.33] The effects of terrain (including fortifications) are not cumulative; the defending Player must choose the best terrain. However, the effects of terrain across a hexside are in addition to those within the hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "best",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Choose the best applicable terrain within the hex, including fortifications. Do not cumulate these effects.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Defending player"
+        ],
+        "timing": "Before firing",
+        "preconditions": null,
+        "legal_choices": [
+          "Select the most favorable applicable in-hex effect."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "crossing",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Add applicable terrain effects across a hexside to those within the hex.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before firing",
+        "preconditions": [
+          "Applicable hexside effect."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Combine hexside and chosen in-hex effect."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-6",
+        "relation": "context",
+        "reason": "Chart conditions for all attacking forces and escarpments."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-34": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 3,
+        "box_pt": [
+          402,
+          717,
+          581,
+          755
+        ],
+        "verbatim": "[14.34] No Anti-Armor fire may be directed from or against Phasing TOE Strength Points assaulting through Ridges that are not crossed by tracks or roads, or down a Slope hexside uncrossed by a",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          33,
+          19,
+          210,
+          38
+        ],
+        "verbatim": "Road or Track, or down an Escarpment uncrossed by a Track.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ridge",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Prohibit fire both from and against the Phasing TOE Strength Points making this assault.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Phasing TOE Strength Points assault across this hexside.",
+          "Through a Ridge without a track or road crossing."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "slope",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "Prohibit fire both from and against the Phasing TOE Strength Points making this assault.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Phasing TOE Strength Points assault across this hexside.",
+          "Down a Slope hexside without a Road or Track crossing."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "escarpment",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "prohibition",
+        "normalized": "Prohibit fire both from and against the Phasing TOE Strength Points making this assault.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Phasing TOE Strength Points assault across this hexside.",
+          "Down an Escarpment without a Track crossing."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-6",
+        "relation": "context",
+        "reason": "Chart modifiers for slope, ridge and downward escarpment attacks."
+      },
+      {
+        "target": "rule-8-37",
+        "relation": "context",
+        "reason": "Terrain and crossing effects."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "crossing",
+        "reading": "continuation",
+        "description": "The p. 98 shifts omit the road and track tests and protect the attacker down an escarpment.",
+        "alternatives": [
+          "First bar both directions under §14.34, then apply the chart to eligible crossings.",
+          "Read the chart as permitting modified attacks across otherwise barred sides."
+        ],
+        "impact": "Changes whether fire is possible and whether the attacker can take losses.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-35": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          40,
+          210,
+          67
+        ],
+        "verbatim": "[14.35] If a terrain effect shifts the Anti-Armor Strength Point Row lower than ‘1’, use the “0” row.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "floor",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the “0” strength row if terrain shifts Anti-Armor strength below 1.",
+        "scope": "Terrain Effects on Anti-Armor Fire",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "After terrain adjustment, before firing",
+        "preconditions": [
+          "Adjusted strength below 1."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Look up strength 0."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Compare the 0* limitation on p. 98."
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-6",
+        "relation": "context",
+        "reason": "The printed chart has strength columns and dice rows."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "“Row” and “row” in §14.35 refer to strength, which is printed across columns on p. 98."
+    ],
+    "issues": [
+      {
+        "id": "zero",
+        "reading": "body",
+        "description": "The 0* note specifies only 1 through 4 Raw points before terrain. The rule directs all shifts below 1 to zero.",
+        "alternatives": [
+          "Use zero for all terrain reductions below 1, plus eligible low Raw fire.",
+          "Require 1 through 4 Raw even when terrain shifts a higher strength to zero."
+        ],
+        "impact": "Determines whether adjusted fire can score damage.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-4": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          81,
+          210,
+          101
+        ],
+        "verbatim": "[14.4] ASSESSING ANTI-ARMOR DAMAGE",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Groups assessment of Anti-Armor damage.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-41": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          103,
+          210,
+          149
+        ],
+        "verbatim": "[14.41] All results on the Anti-Armor CRT (see Case 14.6) are in Damage Points. Damage Points are applied to the Armor Protection Ratings of any Armor TOE Strength Points in the hex being fired upon.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "damage",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "All Anti-Armor CRT results are Damage Points. Apply them against Armor Protection Ratings of Armor TOE Strength Points in the target hex.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Damage assessment after all fire",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §14.44 for withholding."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-6",
+        "relation": "explicit",
+        "reason": "Anti-Armor CRT."
+      },
+      {
+        "target": "rule-14-44",
+        "relation": "context",
+        "reason": "Loss eligibility."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "units",
+        "reading": "body",
+        "description": "§14.41 calls results Damage Points. The p. 98 Nr note specifies Armor Protection Points that must be lost.",
+        "alternatives": [
+          "Treat Damage Points as a minimum to cover by removing whole protected points under §14.43.",
+          "Require the exact loss of the printed number of Armor Protection Points."
+        ],
+        "impact": "Affects overpayment when no exact mix exists.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-42": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          151,
+          210,
+          197
+        ],
+        "verbatim": "[14.42] The Armor Protection Rating is the number of Damage Points that Point can absorb before it is destroyed. All units comprising Points with an Armor Protection Rating may be affected by anti-tank fire and thus take losses because of it.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "protection",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Armor Protection Rating states how many Damage Points a TOE point absorbs before destruction.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": null,
+        "timing": "Damage assessment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exposure",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Units containing points with Armor Protection Ratings may suffer anti-tank losses.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Unit contains protected points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Apply participation and withholding restrictions in §§14.11–14.13 and 14.44."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-14",
+        "relation": "context",
+        "reason": "Armor Protection as a unit attribute."
+      },
+      {
+        "target": "rule-14-44",
+        "relation": "context",
+        "reason": "Selection of losses."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "Self-propelled guns."
+      },
+      {
+        "target": "rule-14-48",
+        "relation": "context",
+        "reason": "Halftrack exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-43": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          198,
+          210,
+          252
+        ],
+        "verbatim": "[14.43] The Player undergoing Anti-Armor fire must remove at least as many TOE Strength Points as are affected by absorbing Damage Points. Thus, armor units with higher Armor Protection Ratings can absorb more Damage Points and are thus harder to destroy.",
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          33,
+          255,
+          210,
+          355
+        ],
+        "verbatim": "Example: The Commonwealth Player fires five Actual Anti-Armor Strength Points into a hex containing six TOE Points of Italian M/11’s and three TOE Points of M/13’s. The Commonwealth Player rolls a 35 on the dice and earns seven Damage Points. The Axis Player must remove enough TOE Strength Points to absorb at least seven Damage Points. He therefore destroys one TOE point of M/13 (3 Armor Protection Rating) and two M/11’s, (2 Armor Protection times 2 = 4) to cover the necessary seven point absorbtion.",
+        "confidence": "high"
+      },
+      {
+        "id": "counters",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          121,
+          356,
+          209,
+          396
+        ],
+        "verbatim": "II 1 12Lancr 1Spt/1 II 1 XI(M) 133/Littorio",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "absorb",
+        "readings": [
+          "body",
+          "example"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove enough TOE Strength Points to absorb at least the damage inflicted. A higher Armor Protection Rating absorbs more damage per point.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Player fired upon"
+        ],
+        "timing": "After all Anti-Armor fire",
+        "preconditions": null,
+        "legal_choices": [
+          "Allocate among eligible protected points."
+        ],
+        "costs": null,
+        "effects": [
+          "Remove the selected TOE Strength Points."
+        ],
+        "visibility": "Under the §3.62 addendum disclose tank and self-propelled gun types and presence of armored recce-type units and/or halftracks actively participating in Assault in the hex. Withhold numbers, origins and which TOE points absorbed damage.",
+        "exceptions": [
+          "Excess after all armor is destroyed is ignored under §14.45."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "example"
+        ],
+        "modality": "example",
+        "normalized": "The Commonwealth fires 5 Actual points at 6 Italian M/11 and 3 M/13 TOE points. A roll of 35 earns 7 Damage Points.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Commonwealth player",
+          "Axis player"
+        ],
+        "timing": "Worked Anti-Armor example",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Axis destroys 1 M/13 rated 3 and 2 M/11 rated 2 each, absorbing 3 + 4 = 7."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "illustrations",
+        "readings": [
+          "example",
+          "counters"
+        ],
+        "modality": "commentary",
+        "normalized": "Two illustrated counters accompany the example. The text names the M/11 and M/13 losses independently of their labels.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-44",
+        "relation": "context",
+        "reason": "Eligible loss pool."
+      },
+      {
+        "target": "rule-14-45",
+        "relation": "context",
+        "reason": "Excess damage."
+      },
+      {
+        "target": "rule-14-6",
+        "relation": "context",
+        "reason": "Column 5, row 35,36 gives 7. Row 33,34 also gives 7."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The example prints “absorbtion.” The two counter illustrations beneath it each show a battalion mark II and a 1. The reading copy supplies a separator and omits the second II. No numerical combat ratings are inferred from the symbols."
+    ],
+    "issues": [
+      {
+        "id": "overpayment",
+        "reading": "example",
+        "description": "The example covers damage exactly but the case says “at least”.",
+        "alternatives": [
+          "Permit any eligible combination covering at least the damage.",
+          "Require the smallest sufficient absorption or prefer an exact combination."
+        ],
+        "impact": "Determines discretion to sacrifice additional points.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-44": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          397,
+          210,
+          452
+        ],
+        "verbatim": "[14.44] Armor losses may be taken from any units with an Armor Protection Rating in the target hex, regardless of whether they were assigned to Anti-Armor or Close Assault. However, Armor units withheld from both types of combat are not affected by Anti-Armor Fire (see Case 13.28).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pool",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Take armor losses from protected units in the target hex assigned to either Anti-Armor or Close Assault.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Player fired upon"
+        ],
+        "timing": "After all Anti-Armor fire",
+        "preconditions": [
+          "Armor Protection Rating in target hex."
+        ],
+        "legal_choices": [
+          "Choose eligible losses across both assignments."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Under the §3.62 addendum disclose tank and self-propelled gun types and presence of armored recce-type units and/or halftracks actively participating in Assault in the hex. Withhold numbers, origins and which TOE points absorbed damage.",
+        "exceptions": [
+          "Exclude armor withheld from both combat types.",
+          "Retreat Before Assault exposure under §13.28."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-13-28",
+        "relation": "explicit",
+        "reason": "Retreated units cannot fire but can take losses."
+      },
+      {
+        "target": "rule-14-12",
+        "relation": "context",
+        "reason": "Retreat and return-fire scope."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-45": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          454,
+          210,
+          481
+        ],
+        "verbatim": "[14.45] Damage Points in excess of those necessary to destroy all armor units in a hex are ignored.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "excess",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Ignore damage beyond that needed to destroy all armor units in the hex.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Player fired upon"
+        ],
+        "timing": "Damage assessment",
+        "preconditions": [
+          "Damage exceeds that required to destroy all armor units in the hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Discard excess Damage Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-44",
+        "relation": "context",
+        "reason": "Withheld units are exempt."
+      },
+      {
+        "target": "rule-14-48",
+        "relation": "context",
+        "reason": "September cap may leave armor in the hex."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-46": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          484,
+          210,
+          530
+        ],
+        "verbatim": "[14.46] Destroyed Tanks are noted with Destroyed Tank Markers, which cannot move but may be retrieved during the Repair Segment. Players should record precisely what each Destroyed Tank marker represents (see Case 14.5).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "mark",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Note destroyed tanks with Destroyed Tank Markers. These markers cannot move.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "On destruction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Marker contents are secret under the §3.62 addendum.",
+        "exceptions": [
+          "See §14.53 for immediate capture movement and §14.54 for towing."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "retrieve",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Destroyed Tank Markers may be retrieved.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Repair Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Retrieve marked tanks."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Record precisely what each Destroyed Tank marker represents.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When marking destroyed tanks",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Keep marker contents secret.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-5",
+        "relation": "explicit",
+        "reason": "Capture and repair."
+      },
+      {
+        "target": "rule-14-53",
+        "relation": "context",
+        "reason": "Capture movement."
+      },
+      {
+        "target": "rule-14-54",
+        "relation": "context",
+        "reason": "Repair towing."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "repair",
+        "reading": "body",
+        "description": "§14.46 names the Repair Segment and §14.54 the Phasing Player’s Repair Phase.",
+        "alternatives": [
+          "Treat retrieval and towing as parts of the same repair window.",
+          "Distinguish retrieval timing from authorization to tow."
+        ],
+        "impact": "Determines when a marker may leave its hex.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-47": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          541,
+          210,
+          587
+        ],
+        "verbatim": "[14.47] Self-propelled guns may absorb anti-armor Damage Points at a rate equal to their Armor Protection Rating plus their Vulnerability Rating (modified if necessary if the point is engaging in anti-armor fire, etc.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "printed",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "In the printed case, self-propelled guns may absorb damage equal to Armor Protection Rating plus Vulnerability Rating.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Anti-Armor damage assessment",
+        "preconditions": [
+          "Self-propelled gun."
+        ],
+        "legal_choices": [
+          "Absorb damage using the printed sum."
+        ],
+        "costs": null,
+        "effects": [
+          "Modify the rating if necessary for participation in anti-armor fire or other applicable circumstances."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "September correction sep1979-031 rejects this calculation."
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-14",
+        "relation": "context",
+        "reason": "Automatic Vulnerability 2 for artillery used in this role."
+      },
+      {
+        "target": "rule-14-13",
+        "relation": "context",
+        "reason": "Back artillery exclusion."
+      },
+      {
+        "target": "rule-14-42",
+        "relation": "context",
+        "reason": "Ordinary armor absorption."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e, p. 1 col. 3, sep1979-031, box [399, 39, 573, 103] pt. [14.47] (important correction) This case is wrong; some over-zealous developer decided to start changing rules. SP guns use their Armor Protection Ratings the same as any other armored unit. However, if such SP Gun is barraging “Back,” it may not be used to absorb, nor is it affected by, Anti-Armor Fire."
+    ],
+    "issues": [
+      {
+        "id": "sp-guns",
+        "reading": "body",
+        "description": "September explicitly rejects the original absorption rule.",
+        "alternatives": [
+          "Printed §14.47 permits Armor Protection plus modified Vulnerability.",
+          "September sep1979-031 uses normal Armor Protection alone and bars both absorption and exposure when barraging Back."
+        ],
+        "impact": "Changes eligible losses and absorbed damage per self-propelled gun.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-48": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          599,
+          210,
+          672
+        ],
+        "verbatim": "[14.48] If the owning Player’s only TOE Strength Points in the hex (assaulting or defending against assault) that could be affected by anti-armor fire are halftracks (i.e., certain motorized axis leg infantry units), the halftracks double their Armor Protection Rating. Note that losses of halftracks involve not only the infantry TOE Strength Point but its transporting Truck Point(s) as well.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "double",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Double the halftracks’ Armor Protection Rating only when all of the owner’s potentially affected TOE Strength Points in the hex are halftracks.",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "When assaulting or defending against assault",
+        "preconditions": [
+          "Only exposed points in that hex are halftracks of the indicated motorized axis leg infantry."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use twice the Armor Protection Rating."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transport",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Halftrack losses include the infantry TOE Strength Point and its transporting Truck Point(s).",
+        "scope": "Assessing Anti-Armor Damage",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "On halftrack loss",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Lose infantry and associated transport together."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See separate September cap in sep1979-032."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-44",
+        "relation": "context",
+        "reason": "Eligible pool."
+      },
+      {
+        "target": "rule-14-45",
+        "relation": "context",
+        "reason": "Excess damage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e, p. 1 col. 3, sep1979-032, box [399, 106, 573, 143] pt. [14.48] (important addition) A maximum of two TOE points of “halftrack-motorized” units may be so lost in any given segment of Anti-Armor Fire, regardless of the situation."
+    ],
+    "issues": [
+      {
+        "id": "cap",
+        "reading": "body",
+        "description": "September adds a segment-wide maximum without specifying the aggregation group. The supplied case states no cap.",
+        "alternatives": [
+          "Apply the September two-TOE ceiling to the owner across all attacks in the segment.",
+          "Apply the two-TOE ceiling separately to each affected hex in that segment."
+        ],
+        "impact": "Changes multiple-hex losses and treatment of residual damage, including where other armor is present.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-5": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          685,
+          210,
+          704
+        ],
+        "verbatim": "[14.5] CAPTURING ENEMY DESTROYED TANKS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Groups capture and handling of destroyed enemy tanks.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-51": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          706,
+          210,
+          744
+        ],
+        "verbatim": "[14.51] Friendly Players may capture (and repair) Enemy Tank Units (only destroyed tanks may be captured; all other destroyed vehicles are removed immediately).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Capture and repair destroyed enemy tank units.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": [
+          "Friendly player"
+        ],
+        "timing": "On capture and subsequent repair",
+        "preconditions": [
+          "Destroyed enemy tank."
+        ],
+        "legal_choices": [
+          "Capture",
+          "Repair captured tanks"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Only destroyed tanks qualify under this case."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "remove",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove all other destroyed vehicles immediately.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": [
+          "Owning player"
+        ],
+        "timing": "Immediately on destruction",
+        "preconditions": [
+          "Destroyed vehicle other than a tank."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the vehicle."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-52",
+        "relation": "context",
+        "reason": "Capture decision."
+      },
+      {
+        "target": "rule-14-54",
+        "relation": "context",
+        "reason": "Repair handling."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-52": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          218,
+          20,
+          395,
+          74
+        ],
+        "verbatim": "[14.52] If an Enemy Player enters a hex containing a Destroyed Tank Marker, and there are no other Friendly combat units in that hex, the Enemy must decide immediately whether to permanently eliminate the Points or thenceforth consider them captured.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "choice",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The entering enemy must immediately choose the fate of the marked points.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": [
+          "Enemy player entering the hex"
+        ],
+        "timing": "Immediately on entry",
+        "preconditions": [
+          "Hex contains a Destroyed Tank Marker.",
+          "No other Friendly combat units are present in the hex."
+        ],
+        "legal_choices": [
+          "Permanently eliminate the points.",
+          "Consider the points captured from then on."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Marker contents are secret under the §3.62 addendum. No disclosure time on capture is specified here.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-53",
+        "relation": "context",
+        "reason": "Immediate movement after capture."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits disclosure of participating armor, origins, numbers, loss allocation and marker contents."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "disclosure",
+        "reading": "body",
+        "description": "Marker contents are secret and the choice is immediate. The transfer of information is unspecified.",
+        "alternatives": [
+          "Decide before seeing the contents and disclose captured points only after capture.",
+          "Disclose marker contents on entry before the decision."
+        ],
+        "impact": "Changes information available when choosing elimination or capture.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-53": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          218,
+          79,
+          395,
+          125
+        ],
+        "verbatim": "[14.53] Captured Destroyed Tanks may be moved three hexes in any direction by the capturing Player at the instant of capture. The three hexes may not include Enemy units or Enemy ZOC’s; nor may they include impassable terrain.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "move",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Move captured destroyed tanks three hexes in any direction at capture.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": [
+          "Capturing player"
+        ],
+        "timing": "At the instant of capture",
+        "preconditions": [
+          "Destroyed tanks just captured."
+        ],
+        "legal_choices": [
+          "Leave in place.",
+          "Move three hexes in any direction."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "No hex of the move may contain Enemy units, Enemy ZOCs or impassable terrain."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-46",
+        "relation": "context",
+        "reason": "General immobility."
+      },
+      {
+        "target": "rule-14-54",
+        "relation": "incoming",
+        "reason": "Explicit exception for capture movement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "distance",
+        "reading": "body",
+        "description": "The permission says “three hexes” without “up to”.",
+        "alternatives": [
+          "If moved, require exactly three legal hexes.",
+          "Permit shorter moves of one or two legal hexes as well."
+        ],
+        "impact": "Affects destinations and blocked paths.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-14-54": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          218,
+          127,
+          395,
+          173
+        ],
+        "verbatim": "[14.54] Except for 14.53, Destroyed Tanks are treated like any other unit marked for possible Repair. In the Phasing Player’s Repair Phase they may be towed to a Repair Facility for Maintenance.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "repair",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Treat destroyed tanks like other units marked for possible repair.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": null,
+        "timing": "Pending repair",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Immediate movement on capture under §14.53."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "tow",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Tow destroyed tanks to a Repair Facility for Maintenance.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Phasing Player’s Repair Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Tow to a Repair Facility."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-53",
+        "relation": "explicit",
+        "reason": "Immediate movement on capture."
+      },
+      {
+        "target": "rule-14-46",
+        "relation": "context",
+        "reason": "Retrieval during the Repair Segment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-55": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          218,
+          175,
+          395,
+          212
+        ],
+        "verbatim": "[14.55] Players should note that there is a subtle difference between capturing Destroyed Tanks and capturing Broken down Vehicles. Consult Section 21.5 for a discussion of this.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "distinguish",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Distinguish capturing destroyed tanks from capturing broken down vehicles. Consult §21.5.",
+        "scope": "Capturing Enemy Destroyed Tanks",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "When determining capture procedure",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-21-5",
+        "relation": "explicit",
+        "reason": "Separate treatment of broken down vehicles."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-14-6": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          218,
+          216,
+          395,
+          243
+        ],
+        "verbatim": "[14.6] ANTI-ARMOR COMBAT RESULTS TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "title",
+        "page": 98,
+        "column": 1,
+        "box_pt": [
+          75,
+          52,
+          364,
+          67
+        ],
+        "verbatim": "[14.6] ANTI-ARMOR FIRE COMBAT RESULTS TABLE",
+        "confidence": "high"
+      },
+      {
+        "id": "columns",
+        "page": 98,
+        "column": 1,
+        "box_pt": [
+          74,
+          72,
+          530,
+          98
+        ],
+        "verbatim": "Anti-Armor Points DICE 0* 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16+",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 98,
+        "column": 1,
+        "box_pt": [
+          76,
+          349,
+          299,
+          377
+        ],
+        "verbatim": "*Only if 1...4 Raw Anti-Armor Points (before any terrain effects). Nr = Number of Armor Protection Points that must be lost.",
+        "confidence": "high"
+      },
+      {
+        "id": "dice",
+        "page": 98,
+        "column": 1,
+        "box_pt": [
+          76,
+          378,
+          299,
+          409
+        ],
+        "verbatim": "Modifiers: Phasing Player decreases his dice roll by one row (an 11 or 12 is unaffected).",
+        "confidence": "high"
+      },
+      {
+        "id": "terrain",
+        "page": 98,
+        "column": 2,
+        "box_pt": [
+          302,
+          349,
+          526,
+          440
+        ],
+        "verbatim": "Terrain: Shift left one column if the non-Phasing Player’s units are in Level 1 Fortification, Rough or Heavy Vegetation. Shift left two columns if the non-Phasing Player’s units are in a Level two or three Fortification or Mountain hex. In addition, shift left one column if all of the attacking forces are attacking through a slope hexside, or Shift left two columns if all of the attacking forces are attacking through a ridge hexside, or the attacker only shifts two columns left if attacking down an escarpment hexside (his forces may not be harmed). A shift to less than zero is treated as zero Anti-Armor Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lookup",
+        "readings": [
+          "body",
+          "title",
+          "columns",
+          "key"
+        ],
+        "modality": "definition",
+        "normalized": "The p. 22 pointer leads to p. 98. Cross the DICE row with the Anti-Armor Points column from 0* through 16+. Numeric results denote Armor Protection Points that must be lost.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Resolving each attack",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "star",
+        "readings": [
+          "columns",
+          "key"
+        ],
+        "modality": "definition",
+        "normalized": "The 0* footnote specifies only 1 through 4 Raw Anti-Armor Points before terrain effects.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before terrain adjustment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "phasing",
+        "readings": [
+          "dice"
+        ],
+        "modality": "requirement",
+        "normalized": "Decrease the Phasing Player’s dice roll by one row.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "At CRT lookup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the preceding dice row."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "11 and 12 are unaffected."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "hex",
+        "readings": [
+          "terrain"
+        ],
+        "modality": "requirement",
+        "normalized": "Shift left according to terrain occupied by the non-Phasing Player’s units.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before firing",
+        "preconditions": [
+          "Non-Phasing units in qualifying terrain."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Shift 1 column left for Level 1 Fortification, Rough or Heavy Vegetation.",
+          "Shift 2 columns left for Level 2 or 3 Fortification or Mountain."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "side",
+        "readings": [
+          "terrain"
+        ],
+        "modality": "requirement",
+        "normalized": "In addition, shift left 1 column if all attacking forces attack through a slope hexside or 2 if all attack through a ridge hexside.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Before firing",
+        "preconditions": [
+          "All attacking forces satisfy the applicable crossing condition."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Check §14.34 crossing prohibitions."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "down",
+        "readings": [
+          "terrain"
+        ],
+        "modality": "requirement",
+        "normalized": "Only the attacker shifts 2 columns left when attacking down an escarpment. His forces may not be harmed.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Attacker"
+        ],
+        "timing": "Downward escarpment attack",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Shift 2 columns left.",
+          "Protect attacking forces."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§14.34 bars fire from or against points attacking down an escarpment without a Track."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "floor",
+        "readings": [
+          "terrain"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat a shift below zero as zero Anti-Armor Points.",
+        "scope": "Anti-Armor Combat Results Table",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "After terrain adjustment",
+        "preconditions": [
+          "Shift below zero."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use zero strength."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-41",
+        "relation": "context",
+        "reason": "Damage Points versus Armor Protection Points."
+      },
+      {
+        "target": "rule-14-35",
+        "relation": "context",
+        "reason": "Strength floor."
+      },
+      {
+        "target": "rule-14-34",
+        "relation": "context",
+        "reason": "Prohibited crossings."
+      },
+      {
+        "target": "rule-14-32",
+        "relation": "context",
+        "reason": "Defender terminology."
+      },
+      {
+        "target": "rule-14-33",
+        "relation": "context",
+        "reason": "Best terrain plus hexside."
+      },
+      {
+        "target": "rule-14-43",
+        "relation": "context",
+        "reason": "Example roll and absorption."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 98 chart adds FIRE to the p. 22 heading. Chart cells are separate S03 evidence. The chart labels strength in columns and DICE in rows."
+    ],
+    "issues": [
+      {
+        "id": "zero-column",
+        "reading": "key",
+        "description": "The 0* pre-terrain restriction and final terrain instruction can conflict.",
+        "alternatives": [
+          "Reserve 0* exclusively for 1 through 4 Raw points.",
+          "Also use 0* when terrain reduces greater strength to zero or below."
+        ],
+        "impact": "Determines the availability of zero-strength results.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "sides",
+        "reading": "terrain",
+        "description": "The chart specifies shifts across terrain that the rule can bar.",
+        "alternatives": [
+          "Apply §14.34 as an eligibility test before chart adjustments.",
+          "Use chart shifts and directional protection instead of the crossing prohibitions."
+        ],
+        "impact": "Affects both outgoing and return fire.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "addendum-14-0": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          218,
+          486,
+          395,
+          523
+        ],
+        "verbatim": "[14.0] (clarification) Anti-armor fire occurs within a hex occupied by the non-Phasing Player’s units. However, either Player may be the attacker and/or the defender.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "location",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Fire occurs within a hex occupied by non-Phasing units. Either player may be attacker, defender or both.",
+        "scope": "ANTI-ARMOR COMBAT",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Anti-Armor Step",
+        "preconditions": [
+          "Hex occupied by non-Phasing units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Combat location does not fix attacker or defender identity."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-0",
+        "relation": "context",
+        "reason": "Clarifies general procedure."
+      },
+      {
+        "target": "rule-14-12",
+        "relation": "context",
+        "reason": "Direction of fire."
+      },
+      {
+        "target": "rule-14-32",
+        "relation": "context",
+        "reason": "Distinguish defender from non-Phasing player."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "addendum-14-15": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          218,
+          526,
+          395,
+          571
+        ],
+        "verbatim": "[14.15] (addition) A parenthesized anti-armor rating may only be used if there are no units comprising TOE Strength Points possessing non-parenthesized anti-armor ratings. Note that replacement points do not affect this ability.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "parentheses",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not use a parenthesized anti-armor rating if any unit in the relevant group contains TOE Strength Points with non-parenthesized anti-armor ratings.",
+        "scope": "Which Units May Participate in Anti-Armor Combat",
+        "actor": [
+          "Each player"
+        ],
+        "timing": "Determining eligibility to fire",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Replacement points do not affect this ability."
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-11",
+        "relation": "context",
+        "reason": "Participation requirements."
+      },
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "General parenthesized-strength definition."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September scan p. 1 col. 1 §3.4 limits parenthesized strengths to units attacked alone in a hex or with only other parenthesized-strength units. The specific §14.15 addition refers to anti-armor ratings and replacement points."
+    ],
+    "issues": [
+      {
+        "id": "group",
+        "reading": "body",
+        "description": "The addition does not delimit “no units” or specify whether firing offensively qualifies under the September §3.4 clarification.",
+        "alternatives": [
+          "Test the whole occupied hex and require the unit to be attacked under September §3.4.",
+          "Test only participating units for the specific anti-armor action, without imposing a defensive-only condition."
+        ],
+        "impact": "Changes eligibility in mixed stacks, split attacks and outgoing fire.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "addendum-14-27": {
+    "author": "s10-anti-armor-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          218,
+          573,
+          395,
+          610
+        ],
+        "verbatim": "[14.27] (clarification) The Phasing Player may send TOE Strength Points from a unit into different hexes, regardless of whether all are engaging in anti-armor or all in close assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "destinations",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Send TOE Strength Points from a single unit into different hexes even when all engage in the same form of combat.",
+        "scope": "Restrictions on Anti-Armor Combat",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Force Assignment Step",
+        "preconditions": null,
+        "legal_choices": [
+          "Split Anti-Armor points among hexes.",
+          "Split Close Assault points among hexes."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Both players assign secretly under the Force Assignment steps of §§5.2, 33.0 and 48.0.",
+        "exceptions": [
+          "No individual TOE point may serve both forms in the same Segment under §14.26."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-26",
+        "relation": "context",
+        "reason": "Division by combat function."
+      },
+      {
+        "target": "rule-14-22",
+        "relation": "context",
+        "reason": "One attack per target hex."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Force Assignment precedes simultaneous Anti-Armor resolution and Close Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
