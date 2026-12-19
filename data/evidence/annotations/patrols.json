@@ -1,0 +1,2996 @@
+{
+  "rule-16-0": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "general",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          92,
+          392,
+          271
+        ],
+        "verbatim": "[16.0] PATROLS AND RECONNAISSANCE GENERAL RULE: Patrols may be conducted in order to determine the identification and strength of opposing units. In any Operations Stage in which no Anti-Armor or Close Assault combat has taken place a Phasing Player may “pull” men out of certain types of units to patrol in the Patrol Segment. To patrol, the Phasing Player announces how many Patrol Points are Reconnoitering a given hex. He consults the Patrol Survival Table, takes losses, if any, then refers to the Reconnaissance Table to see how effective his patrol has been. Depending on his success on the Reconnaissance Table, the non-Phasing Player must tell him information about a given number of units. No units actually move during patrol; patrolling is handled abstractly.",
+        "confidence": "high"
+      },
+      {
+        "id": "procedure",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          275,
+          392,
+          471
+        ],
+        "verbatim": "PROCEDURE: To patrol, the Phasing Player announces the number of Patrol Points he wishes to allocate to a given patrol, expends the necessary fuel and ammunition, and states which hex is being patrolled. He consults the Patrol Survival Table (16.6) and rolls one die to determine any Patrol casualties (unless no combat units are present in the hex; see Case 16.32). If Patrol Points remain (that is, if the patrol is not wiped out), the Phasing Player rolls one die and cross-references the result with the number of remaining Patrol Points on the Reconnaissance Table (16.7) to determine what (if any) information his patrol garners. The non-Phasing Player must now reveal information as required by the results of the die roll. Finally, the Phasing Player rolls one die and consults the Objective Loss Table (16.8) to determine if there are any non-Phasing unit casualties and, if so, they are extracted. CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "purpose",
+        "readings": [
+          "general"
+        ],
+        "modality": "permission",
+        "normalized": "Detach eligible personnel abstractly to learn opposing identity and strength.",
+        "scope": "PATROLS AND RECONNAISSANCE",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "No Anti-Armor or Close Assault combat has taken place in the Operations Stage."
+        ],
+        "legal_choices": [
+          "Patrol",
+          "Decline to patrol"
+        ],
+        "costs": null,
+        "effects": [
+          "No units move during patrol."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "announce",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Announce the allocated Patrol Point count, spend required fuel and ammunition and name the target hex.",
+        "scope": "PATROLS AND RECONNAISSANCE",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "At patrol declaration",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The opponent hears the count and objective.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "survival",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die on the Patrol Survival Table and apply casualties before reconnaissance.",
+        "scope": "PATROLS AND RECONNAISSANCE",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After declaration",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Skip the survival check if the objective has no combat units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "intelligence",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Cross-reference one die with surviving Patrol Points on the Reconnaissance Table.",
+        "scope": "PATROLS AND RECONNAISSANCE",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After survival",
+        "preconditions": [
+          "At least one Patrol Point remains."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine the number of units to report, possibly none."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "report",
+        "readings": [
+          "general",
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Reveal the information required by the reconnaissance result.",
+        "scope": "PATROLS AND RECONNAISSANCE",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Report to the Phasing Player.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "objective",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die on the Objective Loss Table and extract any non-Phasing casualties.",
+        "scope": "PATROLS AND RECONNAISSANCE",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Final patrol check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-6",
+        "relation": "explicit",
+        "reason": "Patrol casualties"
+      },
+      {
+        "target": "rule-16-32",
+        "relation": "explicit",
+        "reason": "No combat units"
+      },
+      {
+        "target": "rule-16-7",
+        "relation": "explicit",
+        "reason": "Information obtained"
+      },
+      {
+        "target": "rule-16-8",
+        "relation": "explicit",
+        "reason": "Objective casualties"
+      },
+      {
+        "target": "rule-16-34",
+        "relation": "context",
+        "reason": "The final check also applies after a wipeout."
+      },
+      {
+        "target": "rule-16-16",
+        "relation": "context",
+        "reason": "Local fuel and ammunition rates."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-1": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          475,
+          392,
+          489
+        ],
+        "verbatim": "[16.1] WHICH UNITS MAY PATROL",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the cases on Which Units May Patrol.",
+        "scope": "Which Units May Patrol",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-11": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          489,
+          392,
+          528
+        ],
+        "verbatim": "[16.11] Only Recce-type, Light Tank (Italian CV/33’s, British Mark VI Lights, or German Panzer I’s), or Motorized Infantry may supply Patrol Points for Reconnaissance.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligible",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Only Recce-type units, Motorized Infantry and the listed Light Tanks may furnish Patrol Points under the original text.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When selecting contributors",
+        "preconditions": null,
+        "legal_choices": [
+          "Recce-type",
+          "Italian CV/33",
+          "British Mark VI Light",
+          "German Panzer I",
+          "Motorized Infantry"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September 1979 print sep1979-042 adds Italian L/6 tanks, Commonwealth Stuarts and mechanized infantry of any side (or Panzergrenadiers)."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-33",
+        "relation": "context",
+        "reason": "Only an entirely Recce patrol earns the survival adjustment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print sep1979-042, p. 1 column 3, box_pt [399, 474, 574, 511], SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e. “[16.11] (addition) Add to your list of units which may be used for patrol: Italian L/6’s, Commonwealth Stuarts, and anyone’s mechanized infantry (or Panzergrenadiers).” The retyping locates this on p. 2 column 1.",
+      "At-press Counter Section Nr. 2 C, PDF p. 46 left column, changes the 5th and 23rd Desert Patrol symbols from motorized infantry to recon. Both types qualify here. The distinction matters for §16.33."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-12": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          528,
+          392,
+          621
+        ],
+        "verbatim": "[16.12] The Phasing Player subtracts — or rather detaches — TOE Strength Points from the unit/TOE types allowable (Case 16.11) and designates them as Patrol Points. Example: a Phasing Player detaches two Recce TOE Strength Points from a Recce battalion in Hex A and assigns them as Patrol Points to Reconnoiter Enemy-occupied Hex B. The Player notes on his TOE Log sheets the assignment and any resultant casualties.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "detach",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Designate detached eligible TOE Strength Points as Patrol Points.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When forming the patrol",
+        "preconditions": [
+          "The source type qualifies under §16.11."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The detached points constitute the patrol."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Two Recce TOE Strength Points from a Recce battalion in A patrol enemy-occupied B.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Example assignment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The player records assignment and any casualties on the TOE Log sheets."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-11",
+        "relation": "explicit",
+        "reason": "Permitted unit and TOE types."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-13": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          621,
+          392,
+          651
+        ],
+        "verbatim": "[16.13] No more than 2 TOE Strength Points may be assigned as Patrol Points from any one hex, regardless of the number of units in that hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "origin",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Assign at most 2 TOE Strength Points from one hex across all units there.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When allocating Patrol Points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Additional units in the hex do not raise the limit."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-21",
+        "relation": "context",
+        "reason": "The number of patrols is unrestricted."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "limit-period",
+        "reading": "body",
+        "description": "The hex maximum has no explicit reset interval despite unlimited patrols.",
+        "alternatives": [
+          "Apply the maximum separately to each patrol.",
+          "Aggregate assignments for the hex during the Patrol Segment."
+        ],
+        "proposed": null,
+        "impact": "Repeated patrols may exceed the aggregate hex limit.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-14": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          651,
+          392,
+          699
+        ],
+        "verbatim": "[16.14] The maximum number of Patrol Points that may be sent to an Enemy-occupied hex is 3, with Patrol Points from different hexes having the capability of combining forces for a Reconnaissance operation.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "combine",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Combine Patrol Points from different origins for one reconnaissance operation.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "The target is enemy-occupied."
+        ],
+        "legal_choices": [
+          "Combine contributions from multiple hexes."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "target",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Send at most 3 Patrol Points to one enemy-occupied hex.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When allocating Patrol Points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-21",
+        "relation": "context",
+        "reason": "The number of patrols is unrestricted."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "limit-period",
+        "reading": "body",
+        "description": "The hex maximum has no explicit reset interval despite unlimited patrols.",
+        "alternatives": [
+          "Apply the maximum separately to each patrol.",
+          "Aggregate assignments for the hex during the Patrol Segment."
+        ],
+        "proposed": null,
+        "impact": "Repeated patrols may exceed the aggregate hex limit.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-15": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          699,
+          392,
+          729
+        ],
+        "verbatim": "[16.15] No unit with a Cohesion Level of —8 or worse may assign TOE Strength Points to patrol duty.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cohesion",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not assign TOE Strength Points from a unit at Cohesion −8 or worse.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "At assignment",
+        "preconditions": [
+          "Cohesion is at or below −8."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-16": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 2,
+        "box_pt": [
+          218,
+          729,
+          392,
+          748
+        ],
+        "verbatim": "[16.16] For each Patrol Point sent out on Reconnaissance, the Phasing Player expends one Am-",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          23,
+          577,
+          60
+        ],
+        "verbatim": "munition Point and 2 Fuel Points. These supplies must be present in the hex the Patrol Points originate from, and they are expended regardless of the result of the patrol.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "consume",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Spend local supplies for each Patrol Point sent, irrespective of outcome.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "At dispatch",
+        "preconditions": [
+          "Supplies must be present in the contributing hex."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Ammunition",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "Patrol Point sent"
+          },
+          {
+            "resource": "Fuel",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "Patrol Point sent"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Abstract logistics §§32.2 and 32.25 exempt patrolling."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-32-2",
+        "relation": "context",
+        "reason": "The abstract logistics case waives patrol supply requirements."
+      },
+      {
+        "target": "rule-32-25",
+        "relation": "context",
+        "reason": "The abstract logistics case waives patrol supply requirements."
+      },
+      {
+        "target": "rule-16-0",
+        "relation": "context",
+        "reason": "Payment occurs during declaration."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-17": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          62,
+          577,
+          94
+        ],
+        "verbatim": "[16.17] No Patrols may originate from or be directed into any hex affected by a Rainstorm or Sandstorm.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "weather",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Neither originate nor target a patrol in an affected hex.",
+        "scope": "Which Units May Patrol",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "Rainstorm or Sandstorm affects either endpoint."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-2": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          94,
+          577,
+          116
+        ],
+        "verbatim": "[16.2] RESTRICTIONS ON PATROLLING",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the cases on Restrictions on Patrolling.",
+        "scope": "Restrictions on Patrolling",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-21": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          116,
+          577,
+          209
+        ],
+        "verbatim": "[16.21] In any Operations Stage that a Phasing Player does not engage in Anti-Armor Combat or Close Assault against any Enemy units, he may patrol. In addition, although a Player may patrol if he has used Artillery Barrage during a given Operations Stage, he may not Reconnoiter any hex which has undergone any type of Barrage or Air Bombardment. A Phasing Player may launch as many patrols as he wishes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stage",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Launch as many patrols as desired in an eligible Operations Stage.",
+        "scope": "Restrictions on Patrolling",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "The Phasing Player has engaged in neither Anti-Armor Combat nor Close Assault against enemy units."
+        ],
+        "legal_choices": [
+          "Choose the number of patrols."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Using Artillery Barrage alone does not bar patrols under this case."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "objective",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not reconnoiter a hex subjected to any Barrage or Air Bombardment.",
+        "scope": "Restrictions on Patrolling",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "The objective has undergone either form of attack."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land L requires no Assault by the Phasing Player."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Land/Air M uses the same no-Assault condition."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Logistics M requires no combat in the current Operations Stage."
+      },
+      {
+        "target": "rule-16-0",
+        "relation": "context",
+        "reason": "General wording concerns any such combat in the stage. This case specifies the Phasing Player."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "stage-test",
+        "reading": "body",
+        "description": "The schedules and detailed eligibility test differ.",
+        "alternatives": [
+          "Use §16.21, permitting Artillery Barrage elsewhere and excluding Anti-Armor Combat and Close Assault by the Phasing Player.",
+          "Apply the active schedule literally, including §48’s stage-wide no-combat condition."
+        ],
+        "proposed": null,
+        "impact": "Changes patrol availability after Barrage or other combat.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-22": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          209,
+          577,
+          287
+        ],
+        "verbatim": "[16.22] Patrol Points may reconnoiter any Enemy-occupied hex within five hexes of the hex the Patrol Points originate from. The five-hex path may not include any terrain impassable to the units in the patrol (see Case 16.11), nor may they pass through an Enemy-controlled or occupied hex other than a hex in the Zone of Control of the unit being reconnoitered.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "range",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Reconnoiter an enemy-occupied hex within five hexes of the contributing origin.",
+        "scope": "Restrictions on Patrolling",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "Enemy occupation and a route of at most five hexes."
+        ],
+        "legal_choices": [
+          "Select a qualifying objective."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "terrain",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exclude terrain impassable to the units in the patrol.",
+        "scope": "Restrictions on Patrolling",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When tracing the path",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "control",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not pass through enemy-controlled or enemy-occupied hexes.",
+        "scope": "Restrictions on Patrolling",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When tracing the path",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "A hex in the Zone of Control of the unit being reconnoitered is excepted."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-11",
+        "relation": "explicit",
+        "reason": "Unit types for terrain passability."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-3": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          287,
+          577,
+          300
+        ],
+        "verbatim": "[16.3] PATROL LOSSES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the cases on Patrol Losses.",
+        "scope": "Patrol Losses",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-31": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          300,
+          577,
+          338
+        ],
+        "verbatim": "[16.31] Both Players — the Patroller and the Patrollee — must check for any possible combat losses from Patrol action. However, each Player checks at a different time.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "checks",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Both sides check possible patrol combat losses at different times.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player",
+          "Non-Phasing Player"
+        ],
+        "timing": "Separate checks within the patrol",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-32",
+        "relation": "context",
+        "reason": "Patrol survival precedes reconnaissance."
+      },
+      {
+        "target": "rule-16-34",
+        "relation": "context",
+        "reason": "The Phasing Player rolls the objective check and the defender selects the loss."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-32": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          338,
+          577,
+          431
+        ],
+        "verbatim": "[16.32] The Phasing Player, after assigning his Patrol Points to Reconnoiter a specific hex, consults the Patrol Survival Table before reconnoitering, with one exception. The non-Phasing Player must inform him if there are no combat units in the hex which is being reconnoitered. If there are no combat units in that hex, the Phasing Player skips the Patrol Survival Table and suffers no losses. AA/Flak and Engineer units are not combat units for this purposes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "notice",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Disclose the absence of combat units in the designated hex.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "After assignment, before survival",
+        "preconditions": [
+          "No combat units present."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Notify the Phasing Player of that absence.",
+        "exceptions": [
+          "AA/Flak and Engineers do not count as combat units for this purpose."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "skip",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Skip the Patrol Survival Table and suffer no patrol losses.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before reconnaissance",
+        "preconditions": [
+          "No combat units present."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Patrol strength is unchanged."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "check",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Consult the Patrol Survival Table after assigning points to a specific hex.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before reconnaissance",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Skip when the objective has no combat units."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-33": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          431,
+          577,
+          532
+        ],
+        "verbatim": "[16.33] The Phasing Player now rolls one die and consults the Patrol Survival Table. If all his Patrol Points are from Recce units he subtracts one from the die roll. Any losses — in TOE Strength/Patrol Points eliminated or captured by the non-Phasing Player (including trucks) — are deducted immediately (Phasing Player’s choice as to unit type), Captured Points become Prisoner Points. If no Patrol Points survive, the Phasing Player goes no further; he gets no information.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die for Patrol Survival.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before reconnaissance",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§16.32 skips the roll without combat units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Subtract 1 from the survival die only for an all-Recce patrol.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "On the survival roll",
+        "preconditions": [
+          "Every Patrol Point comes from a Recce unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the adjusted roll."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "loss",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Deduct eliminated and captured TOE Strength or Patrol Points immediately, including trucks.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "On the survival result",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose the unit type to bear the loss."
+        ],
+        "costs": null,
+        "effects": [
+          "Captured points become Prisoner Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stop",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "The Phasing Player goes no further and gains no information if no points survive.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "No surviving Patrol Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "No reconnaissance report.",
+        "exceptions": [
+          "§16.34 expressly requires the objective loss check even then."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-34",
+        "relation": "context",
+        "reason": "The following case still requires an objective roll."
+      },
+      {
+        "target": "rule-16-6",
+        "relation": "context",
+        "reason": "Survival results and all-Recce modifier."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "At the start of the final sentence “If” runs directly into italic “no” in the scan. The reading follows the combined text in separating the words."
+    ],
+    "issues": [
+      {
+        "id": "stop-scope",
+        "reading": "body",
+        "description": "“goes no further” precedes an express post-elimination roll.",
+        "alternatives": [
+          "Stop only intelligence collection.",
+          "End the whole patrol procedure."
+        ],
+        "proposed": "Keep the objective roll under §16.34 and the §16.8 chart footnote.",
+        "impact": "Determines whether the objective can suffer losses after a wipeout.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-34": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          532,
+          577,
+          682
+        ],
+        "verbatim": "[16.34] After the Phasing Player has gotten his information, or after having had all his units eliminated (whichever comes first) the Phasing Player rolls another die to see whether he has inflicted any losses on the non-Phasing Player, regardless of the losses he (the Phasing Player) has taken. There is one exception to this: if the Phasing Player’s patrol is eliminated in entirety, the Captured result on the Objective Loss Table becomes an Eliminated. The choice of loss (in TOE Strength Points) is up to the non-Phasing Player, but it must come from a combat unit. If there are no combat units, the non-Phasing Player may eliminate either Truck Points, AA/Flak Points, Engineer Points, or HQ Points, in that order of priority.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll another die to check objective losses regardless of patrol casualties.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After obtaining information or losing the entire patrol, whichever comes first",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "conversion",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Convert an objective Captured result to Eliminated.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Patrol Segment",
+        "preconditions": [
+          "The patrol was entirely eliminated.",
+          "The objective result is Captured."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Eliminate instead of capturing the objective point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "choose",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Take the TOE Strength loss from a combat unit.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "On an objective loss",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose the combat unit losing strength."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "If no combat units are present use the stated priority."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "fallback",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "With no combat units, eliminate in priority order from Truck, AA/Flak, Engineer, then HQ Points.",
+        "scope": "Patrol Losses",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "On an objective loss",
+        "preconditions": [
+          "No combat units present."
+        ],
+        "legal_choices": [
+          "Use the listed priority for elimination."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-8",
+        "relation": "context",
+        "reason": "Objective die results and conversion."
+      },
+      {
+        "target": "rule-16-33",
+        "relation": "context",
+        "reason": "The survival procedure says to go no further after a wipeout."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "noncombat-capture",
+        "reading": "body",
+        "description": "The fallback says “eliminate” while the table distinguishes kills from captures.",
+        "alternatives": [
+          "Use the priority list for selecting a point and preserve the capture result.",
+          "Always eliminate the selected noncombat point."
+        ],
+        "proposed": null,
+        "impact": "Changes the fate of a point on a 5 with surviving patrollers.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-4": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 26,
+        "column": 3,
+        "box_pt": [
+          403,
+          682,
+          577,
+          748
+        ],
+        "verbatim": "[16.4] DUMMY TANK FORMATIONS Dummy Tank Formations consisted of mock-ups of Tanks, usually made from wood or canvas covered cars (the Germans used Volkswagons), designed to fool Enemy intelligence into thinking there were Tank Brigades in places where they weren’t.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "history",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Mock tanks made of wood or canvas-covered cars simulated Tank Brigades to deceive opposing intelligence.",
+        "scope": "Dummy Tank Formations",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-41": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          28,
+          209,
+          67
+        ],
+        "verbatim": "[16.41] Each Player may use Dummy Tank Formations. These are the equivalent of Tank battalions in size, but they are worth nothing in combat. Their CPA is zero.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "use",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Either player may use Dummy Tank Formations.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "During play",
+        "preconditions": null,
+        "legal_choices": [
+          "Use dummy armor."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§16.43 excludes Italian formations."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "value",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A dummy has Tank battalion size, no combat value and CPA 0.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "While in existence",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Tank battalion size",
+          "No combat value",
+          "CPA 0"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-43",
+        "relation": "context",
+        "reason": "Formation and quantity limits."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-42": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          67,
+          209,
+          131
+        ],
+        "verbatim": "[16.42] To bring a Dummy Tank battalion into play, a Player must expend 10 Stores, which must be present in the hex in which the Dummy is “placed.” Dummy Tank battalions are placed in the Construction Segment. There are no actual counters for Dummy Tanks.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "place",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Pay 10 Stores in the placement hex for each new Dummy Tank battalion.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "The Stores are in that hex."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "10",
+            "unit": "Store",
+            "per": "Dummy Tank battalion"
+          }
+        ],
+        "effects": [
+          "Place the dummy in the paying hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "counter",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Dummy Tanks have no physical counters.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "While in play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "No Dummy Tank counter represents the battalion.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-43": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          131,
+          209,
+          179
+        ],
+        "verbatim": "[16.43] No Player may ever have more than three Dummies in existence at any one time. No more than one Dummy may be in any one hex. No Italian formations may ever make use of Dummies, even when mixed with German formations.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "total",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Keep no more than three existing dummies per player.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "hex",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Allow at most one dummy per hex.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Italian formations cannot use dummies even when mixed with Germans.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "At all times",
+        "preconditions": [
+          "The formation is Italian."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-44": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          179,
+          209,
+          236
+        ],
+        "verbatim": "[16.44] Dummy Tank battalions may be assigned identifications actually used by other Tank battalions in play. Example: The Commonwealth Player may say Dummy Tank Battalion #1 is the 4th Royal Tank Regiment, even though the 4 RTR is in play elsewhere on the game-map.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "identity",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Assign a dummy the identity of another Tank battalion in play.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "When assigning identification",
+        "preconditions": null,
+        "legal_choices": [
+          "Duplicate an existing Tank battalion designation."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Dummy Tank Battalion #1 may be called the 4th Royal Tank Regiment while the real 4 RTR is elsewhere on the map.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When identifying a dummy",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-45": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          236,
+          209,
+          329
+        ],
+        "verbatim": "[16.45] Dummies really have only one function: to confuse Enemy intelligence. Thus they are worthless alone in a hex. Whenever a Player conducts Reconnaissance against an Enemy hex, the Enemy Player, if he has a Dummy Tank unit in that hex, may tell him that he has the “X” Tank battalion of any TOE Strength desired, when revealing information. The patrolling Player has no way of knowing that this is a dummy or not (until he attacks).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "purpose",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Dummies serve deception alone and are described as worthless alone in a hex.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "While in play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bluff",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Report the dummy as a Tank battalion of any desired TOE Strength.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": [
+          "A dummy is present in the reconnoitered hex."
+        ],
+        "legal_choices": [
+          "Choose the claimed battalion and TOE Strength."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "The patroller cannot tell the claim is a dummy until attacking.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-44",
+        "relation": "context",
+        "reason": "Identifications may duplicate real units."
+      },
+      {
+        "target": "rule-16-51",
+        "relation": "context",
+        "reason": "Compare ordinary TOE reporting tolerance."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-46": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          329,
+          209,
+          404
+        ],
+        "verbatim": "[16.46] If a formation with a Dummy Tank battalion undergoes any type of Close Assault, the Dummy Tank Battalion is eliminated. If a formation undergoes Anti-Armor fire and has no armor — or loses all its armor — the Dummy Tank Battalion is eliminated. Anti-Armor fire committed against Dummy Tanks may not be switched to Assault if the only “armor” is Dummy Tanks!",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "assault",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Any Close Assault on the formation eliminates its dummy.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "On Close Assault",
+        "preconditions": [
+          "The formation has a dummy."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the dummy."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fire",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Anti-Armor fire eliminates the dummy when the formation has no armor or loses all armor.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Either player"
+        ],
+        "timing": "On Anti-Armor fire",
+        "preconditions": [
+          "No real armor at the outset or none left after fire."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the dummy."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "switch",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not switch Anti-Armor fire committed against Dummy Tanks to Assault.",
+        "scope": "Dummy Tank Formations",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After committing Anti-Armor fire",
+        "preconditions": [
+          "Dummy Tanks are the only armor."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-47": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          404,
+          209,
+          473
+        ],
+        "verbatim": "[16.47] For the historians, The Household Cavalry Regiment, a Commonwealth Armored Car unit, was assigned to North Africa. However, it does not appear in the OA Sheets as it saw minimal action and was assigned mainly to handling the task of fitting out and overseeing the Commonwealth Dummy Tank Formations.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "history",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The Commonwealth Household Cavalry Regiment saw minimal action and mainly fitted out and supervised dummies. The note explains its omission from the OA Sheets.",
+        "scope": "Dummy Tank Formations",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-5": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          473,
+          209,
+          542
+        ],
+        "verbatim": "[16.5] RESULTS OF PATROLS The Reconnaissance Table (16.7) results are expressed in terms of the number of battalion-size units about which the non-Phasing Player must reveal information. Thus, if the Phasing Player has two Patrol Points and obtains a die roll of 4, he will be told about two of the Enemy’s units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "count",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Reveal information on the number of battalion-size units specified by the Reconnaissance Table.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The Phasing Player receives the required reports.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Two Patrol Points and a roll of 4 yield reports on two enemy units.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Two units reported."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-7",
+        "relation": "explicit",
+        "reason": "Reconnaissance Table."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-51": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          542,
+          209,
+          608
+        ],
+        "verbatim": "[16.51] The non-Phasing Player must reveal the following information about units: historical designation (e.g., I/8 Panzer Battalion), type of unit (mechanized infantry, armored cars, etc.), whether the unit is motorized or not, and the exact TOE Strength within two of the actual strength at the time of the Patrol.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "identity",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Report historical designation, unit type and whether motorized for each selected unit.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Disclose to the Phasing Player. Supply condition and attached truck details remain hidden under addendum §3.62.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "strength",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Report TOE Strength within 2 points of actual strength at patrol time.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": [
+          "Give a strength within the printed tolerance."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "The reported total need not identify component TOE types in the clarification example.",
+        "exceptions": [
+          "Dummy claims under §16.45 may use any strength."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing attributes remain hidden absent express permission."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Patrol reveals motorization but neither supply state nor attached truck details."
+      },
+      {
+        "target": "addendum-16-51",
+        "relation": "addendum",
+        "reason": "At-press clarification and mixed tank example."
+      },
+      {
+        "target": "rule-16-45",
+        "relation": "context",
+        "reason": "A dummy may be reported at any desired strength."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "incoming",
+        "reason": "A previously identified unit may be singled out for Barrage."
+      }
+    ],
+    "addenda": [
+      "addendum-3-61",
+      "addendum-3-62",
+      "addendum-16-51"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-52": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          608,
+          209,
+          665
+        ],
+        "verbatim": "[16.52] The non-Phasing Player may choose the units in a hex about which he will reveal the information listed in Case 16.51, if more of his units are in the hex than he is required to give information about (exceptions: see Case 16.53, 16.54, and 16.55).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "selection",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Choose which units to describe when more are present than the required count.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": [
+          "Units in the hex outnumber required reports."
+        ],
+        "legal_choices": [
+          "Choose units subject to §§16.53–16.55."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Battalion size preference",
+          "Restrictions by unit type",
+          "Patroller exclusions"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-51",
+        "relation": "explicit",
+        "reason": "Information required"
+      },
+      {
+        "target": "rule-16-53",
+        "relation": "explicit",
+        "reason": "Unit size"
+      },
+      {
+        "target": "rule-16-54",
+        "relation": "explicit",
+        "reason": "Unit type"
+      },
+      {
+        "target": "rule-16-55",
+        "relation": "explicit",
+        "reason": "Exclusions"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-53": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          665,
+          209,
+          695
+        ],
+        "verbatim": "[16.53] Information must be revealed about battalion-sized units, unless only smaller (or larger) units are present.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "size",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Report battalion-sized units.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Only smaller or larger units are present."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-54": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          695,
+          209,
+          734
+        ],
+        "verbatim": "[16.54] Information may not be revealed about HQ units or AA/Flak units unless there are no combat units in the hex. Information may be revealed about Engineer units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "restricted",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Withhold information on HQ and AA/Flak units while combat units are present.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "HQ and AA/Flak information is restricted.",
+        "exceptions": [
+          "No combat units in the hex."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "engineer",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Engineer units may be reported.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": [
+          "Select an Engineer unit for disclosure."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Engineer information may reach the patroller.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-32",
+        "relation": "context",
+        "reason": "The exclusion of Engineers and AA/Flak from combat status there expressly concerns survival."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-16-55": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 1,
+        "box_pt": [
+          34,
+          734,
+          209,
+          752
+        ],
+        "verbatim": "[16.55] The Phasing Player may specifically list units about which he does not wish to receive in-",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          221,
+          28,
+          395,
+          83
+        ],
+        "verbatim": "formation, and the non-Phasing Player may not choose such units to satisfy the requirements of Case 16.5. (Presumably, such units would be ones that the Phasing Player already had adequate information about, because of previous patrols or combats.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "exclude",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "permission",
+        "normalized": "Name units about which no information is wanted.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Before the opponent selects reports",
+        "preconditions": null,
+        "legal_choices": [
+          "List unwanted units."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Identify excluded units to the non-Phasing Player.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "respect",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not count listed units toward the required disclosures.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Non-Phasing Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": [
+          "The patroller listed those units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Excluded units cannot satisfy the quota."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rationale",
+        "readings": [
+          "continued"
+        ],
+        "modality": "commentary",
+        "normalized": "Prior intelligence from patrols or combat is a suggested motive for exclusions.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "When naming exclusions",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-5",
+        "relation": "explicit",
+        "reason": "Required disclosure count."
+      },
+      {
+        "target": "rule-16-53",
+        "relation": "context",
+        "reason": "Reports normally concern battalions."
+      },
+      {
+        "target": "rule-16-54",
+        "relation": "context",
+        "reason": "Type restrictions may further reduce the pool."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "shortfall",
+        "reading": "body",
+        "description": "No fallback is specified if exclusions leave fewer eligible units than required.",
+        "alternatives": [
+          "Report only remaining eligible units.",
+          "Limit exclusions to preserve enough eligible reports."
+        ],
+        "proposed": null,
+        "impact": "Changes permitted exclusions and the intelligence received.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-6": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          221,
+          112,
+          395,
+          135
+        ],
+        "verbatim": "[16.6] PATROL SURVIVAL TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 96,
+        "column": 2,
+        "box_pt": [
+          411,
+          570,
+          564,
+          732
+        ],
+        "verbatim": "[16.6] PATROL SURVIVAL TABLE TOE Strength Point of Patrolling Force DIE * Killed / Captured 0...3 0 / 0 4 0 / 1 5 1 / 0 6 1 / 1 *If all Patrolling TOE Strength Points are from Recce units, subtract one from the die roll.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Directs the reader to Charts and Tables for the Patrol Survival Table.",
+        "scope": "Patrol Survival Table",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shift",
+        "readings": [
+          "table"
+        ],
+        "modality": "requirement",
+        "normalized": "Subtract 1 from the survival roll for an all-Recce force.",
+        "scope": "Patrol Survival Table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Survival check",
+        "preconditions": [
+          "All patrolling TOE Strength Points are from Recce units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "results",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Read patrolling TOE Strength Points killed and captured by adjusted die.",
+        "scope": "Patrol Survival Table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Survival check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "0–3 kills 0 and captures 0.",
+          "4 kills 0 and captures 1.",
+          "5 kills 1 and captures 0.",
+          "6 kills 1 and captures 1."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-33",
+        "relation": "context",
+        "reason": "Immediate loss assignment and prisoners."
+      },
+      {
+        "target": "rule-16-32",
+        "relation": "context",
+        "reason": "Skip without combat units."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "excess-loss",
+        "reading": "table",
+        "description": "A roll of 6 calls for two losses even if only one point was sent.",
+        "alternatives": [
+          "Apply the kill first.",
+          "Apply the capture first."
+        ],
+        "proposed": null,
+        "impact": "Determines prisoner credit when the patrol cannot absorb both losses.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-7": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          221,
+          135,
+          395,
+          159
+        ],
+        "verbatim": "[16.7] RECONNAISSANCE TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 98,
+        "column": 2,
+        "box_pt": [
+          262,
+          507,
+          406,
+          744
+        ],
+        "verbatim": "[16.7] PATROL RECONNAISSANCE TABLE Net Patrol Points DIE 1 2 3 1 0 0 1 2 0 1 1 3 1 1 2 4 1 2 3 5 2 3 4 6 3 4 All # = Number of Battalion size-equivalent units in that hex about which the Patrolling Player receives Reconnaissance Information.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Directs the reader to Charts and Tables for the Reconnaissance Table.",
+        "scope": "Reconnaissance Table",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "count",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "For die rolls 1 through 6 in order, read the number of battalion size-equivalent units disclosed.",
+        "scope": "Reconnaissance Table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After patrol losses",
+        "preconditions": [
+          "At least one net Patrol Point."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "1 net point yields 0, 0, 1, 1, 2, 3.",
+          "2 net points yield 0, 1, 1, 2, 3, 4.",
+          "3 net points yield 1, 1, 2, 3, 4, All."
+        ],
+        "visibility": "The patroller receives intelligence on the indicated units in the target hex.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-5",
+        "relation": "context",
+        "reason": "Base result wording uses battalion-size units."
+      },
+      {
+        "target": "rule-16-53",
+        "relation": "context",
+        "reason": "Smaller or larger units may be present without battalions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 27 pointer says “RECONNAISSANCE TABLE” and the p. 98 chart says “PATROL RECONNAISSANCE TABLE”. Both carry number 16.7."
+    ],
+    "issues": [
+      {
+        "id": "equivalence",
+        "reading": "table",
+        "description": "The table counts battalion size-equivalents while §16.53 allows non-battalions without giving a conversion here.",
+        "alternatives": [
+          "Count individual eligible units in the absence of battalions.",
+          "Convert those units to battalion equivalents."
+        ],
+        "proposed": null,
+        "impact": "Affects the count of non-battalion reports.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-16-8": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          221,
+          159,
+          395,
+          178
+        ],
+        "verbatim": "[16.8] OBJECTIVE LOSS TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 98,
+        "column": 3,
+        "box_pt": [
+          429,
+          547,
+          584,
+          710
+        ],
+        "verbatim": "[16.8] OBJECTIVE LOSS TABLE Objective Losses in TOE Strength Points DIE Killed / Captured 1...4 0 / 0 5 0 / 1* 6 1 / 0 *Results are losses suffered by units in the hex under Reconnaissance by the Patrolling Force. If the Patrolling Force was completely eliminated, treat as 1 TOE Strength Point Killed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Directs the reader to Charts and Tables for the Objective Loss Table.",
+        "scope": "Objective Loss Table",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "loss",
+        "readings": [
+          "table"
+        ],
+        "modality": "consequence",
+        "normalized": "Read killed and captured TOE Strength Points for the objective hex.",
+        "scope": "Objective Loss Table",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "Objective loss check",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "1–4 kills 0 and captures 0.",
+          "5 kills 0 and captures 1.",
+          "6 kills 1 and captures 0."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "On 5 after complete patrol elimination kill 1 instead of capturing it."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-16-34",
+        "relation": "context",
+        "reason": "Objective loss selection and conversion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "addendum-16-51": {
+    "author": "s10-patrols-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          221,
+          613,
+          396,
+          676
+        ],
+        "verbatim": "[16.51] (clarification) Note that the Patrolling Player does not identify the types of TOE Strength Points comprising the unit. Example: A tank battalion comprising four Shermans, two Stuarts, and two Mark VI Lights (8 TOE Points) can be simply reported as a tank battalion of six points (8 ± 2 points).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The clarification names the Patrolling Player as the party who does not identify constituent TOE Strength Point types.",
+        "scope": "Results of Patrols",
+        "actor": [
+          "Patrolling Player"
+        ],
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The example omits component models and counts.",
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Four Shermans, two Stuarts and two Mark VI Lights total 8 TOE Points. A report of a six-point tank battalion is within 8 ± 2.",
+        "scope": "Results of Patrols",
+        "actor": null,
+        "timing": "When reporting reconnaissance results",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Only battalion type and a permitted total appear in the example.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Opposing attributes remain hidden absent express permission."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Patrol reveals motorization but neither supply state nor attached truck details."
+      },
+      {
+        "target": "rule-16-51",
+        "relation": "explicit",
+        "reason": "The base rule names the non-Phasing Player as reporter."
+      }
+    ],
+    "addenda": [
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "“Addendum” after the number in the combined block is editorial. The scan begins “[16.51] (clarification)”. It prints “Patrolling Player” despite the actor in §16.51."
+    ],
+    "issues": [
+      {
+        "id": "speaker",
+        "reading": "body",
+        "description": "The clarification names the Patrolling Player, but the original makes the non-Phasing Player report.",
+        "alternatives": [
+          "Read the named actor literally, leaving the defender’s component disclosure unstated here.",
+          "Read the example as allowing the non-Phasing reporter to withhold the TOE breakdown."
+        ],
+        "proposed": null,
+        "impact": "Determines who may omit component types without dispensing with the base reporting fields.",
+        "addenda": [
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
