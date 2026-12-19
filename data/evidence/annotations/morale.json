@@ -1,0 +1,4002 @@
+{
+  "rule-17-0": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          220,
+          201,
+          395,
+          391
+        ],
+        "verbatim": "[17.0] MORALE GENERAL RULE: The Morale Rule in CNA attempts to quantify a facet of combat that is so subjective that it virtually defies all such attempts. The result: subjective opinion plays an important part in what is otherwise a highly objective game. In any case, the Morale rules combine the elements of a Basic Morale Rating (representing initial training, fitness, enthusiasm, secondary command capability, etc.), which is a fixed number (with one exception; see Case 17.3), with the effects of constant campaigning and victory or defeat. The Cohesion Level of a unit is used to raise or lower the Morale Rating of a unit at the instant of Close Assault. This adjusted Morale Rating is then compared with that of the opposing Player to adjust the Assault Differential one way or the other. CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "design",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "The designers describe Morale as a subjective estimate of training, fitness, enthusiasm and secondary command ability affected by campaigning, victory and defeat.",
+        "scope": "Morale in Close Assault",
+        "actor": [
+          "Designers"
+        ],
+        "timing": "Design commentary",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "base",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Basic Morale is fixed apart from Training.",
+        "scope": "Morale in Close Assault",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Training under §17.3."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "adjust",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Cohesion can raise or lower the rating for this assault.",
+        "scope": "Morale in Close Assault",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Obtain an Adjusted Morale Rating."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "compare",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Compare the opposing adjusted ratings to modify the Assault Differential.",
+        "scope": "Morale in Close Assault",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "After both ratings are adjusted",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Shift the Assault Differential according to the comparison."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-3",
+        "relation": "explicit",
+        "reason": "Training can change the underlying rating."
+      },
+      {
+        "target": "rule-15-61",
+        "relation": "context",
+        "reason": "Subtract the defending rating from the attacking rating."
+      },
+      {
+        "target": "rule-15-62",
+        "relation": "context",
+        "reason": "Positive differences shift right and negative differences left by their magnitude."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-1": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          220,
+          395,
+          395,
+          490
+        ],
+        "verbatim": "[17.1] UNIT BASIC MORALE RATINGS Each unit in the game has a Basic Morale Rating, listed on its OA Sheet, which, with the exception of Training (Case 17.3), never changes (although it may be adjusted by Cohesion for individual assaults). The Morale Ratings run from +3 to —3. The Basic Morale Rating of a battalion (or brigade) is always that of its assigned Parent Formation, unless the unit has been attached to another force or has been out on its own.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "sheet",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Each unit has an OA Sheet Basic Morale Rating in the range −3 through +3.",
+        "scope": "Unit and Parent Formation ratings",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When identifying Basic Morale",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "persistence",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Training is the exception to permanence. Cohesion adjustments apply only to individual assaults.",
+        "scope": "Unit and Parent Formation ratings",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When identifying Basic Morale",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Training can change Basic Morale."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the assigned Parent Formation’s rating for a battalion or brigade.",
+        "scope": "Unit and Parent Formation ratings",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When identifying Basic Morale",
+        "preconditions": [
+          "The unit is a battalion or brigade."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Attachment to another force.",
+          "The unit has been out on its own."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-3",
+        "relation": "explicit",
+        "reason": "Training affects Basic Morale."
+      },
+      {
+        "target": "rule-19-0",
+        "relation": "context",
+        "reason": "Distinguish assignment and attachment when identifying the parent."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "exception-rating",
+        "reading": "body",
+        "description": "The exceptions remove the parent default without specifying the substitute rating here.",
+        "alternatives": [
+          "Use an applicable separate unit rating.",
+          "For an attachment use the receiving force’s rating."
+        ],
+        "proposed": null,
+        "impact": "Basic Morale can alter the column shift and surrender protection.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-17-2": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          220,
+          493,
+          395,
+          513
+        ],
+        "verbatim": "[17.2] ADJUSTMENTS TO BASIC MORALE RATINGS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This heading groups the assault adjustments to Basic Morale.",
+        "scope": "Adjustments to Basic Morale Ratings",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-61",
+        "relation": "incoming",
+        "reason": "Both sides first determine their adjusted ratings under §17.2."
+      },
+      {
+        "target": "rule-6-25",
+        "relation": "incoming",
+        "reason": "Positive or negative Cohesion may change Morale for a combat."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-21": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          220,
+          515,
+          395,
+          561
+        ],
+        "verbatim": "[17.21] Every time a unit is involved in a Close Assault (or Probe) its Basic Morale Rating may be adjusted by its Cohesion Level at the instant of Assault. The effect of Morale on Assault has been discussed in Case 15.6.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "instant",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Use Cohesion at the instant of Assault for any adjustment to Basic Morale.",
+        "scope": "Current Cohesion",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At each Close Assault or Probe",
+        "preconditions": [
+          "The unit participates in a Close Assault or Probe."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The adjustment applies to this engagement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-6",
+        "relation": "explicit",
+        "reason": "Morale affects the Close Assault Differential."
+      },
+      {
+        "target": "rule-6-22",
+        "relation": "context",
+        "reason": "The RNF example applies the Cohesion decrease before resolving the assault."
+      },
+      {
+        "target": "rule-17-22",
+        "relation": "context",
+        "reason": "Use the table to determine the effect."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-22": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 2,
+        "box_pt": [
+          220,
+          563,
+          395,
+          754
+        ],
+        "verbatim": "[17.22] In order to determine the effect of a unit’s Cohesion Level on its Basic Morale Rating, the Players use the Morale Modification Table (17.4). This is another table that uses a two-dice sequential read out (11-66), with the diceroll taking up the “center” of the Table. In this case, the Cohesion Level of the unit is on the left, comprising the rows of the Table, while the Morale Modifier — the number the Player is rolling for — is on the top of the Table, comprising the columns. Example: A unit has a Basic Morale Rating of +1. It goes into an Assault with a Cohesion Level of —4. The Player consults the Morale Modification Table and throws two dice, getting a 42. Locating the row for —4 Cohesion, the Player reads across until he finds the column in which a diceroll of 42 is located. That roll is in the —2 column, so the Morale Modifier is —2, and the Basic Morale is adjusted by that number (+1 —2 = —1). The unit’s Adjusted Morale Rating for that Assault is —1.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Read two dice sequentially as a result from 11 through 66.",
+        "scope": "Morale Modification Table lookup",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "lookup",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Follow the current Cohesion row from the left to the roll in the table body. Read the modifier above that column.",
+        "scope": "Morale Modification Table lookup",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Identify the applicable Morale result."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Basic +1 and Cohesion −4 with roll 42 give modifier −2. Adding −2 to +1 gives Adjusted Morale −1 for this assault.",
+        "scope": "Morale Modification Table lookup",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The −4 row places 42 in the 42…55 interval."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-4",
+        "relation": "explicit",
+        "reason": "The chart labels the row axis Disorganization Level and the output Morale Modifier."
+      },
+      {
+        "target": "rule-17-24",
+        "relation": "context",
+        "reason": "Use the extreme rows for values outside the printed range."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-23": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          29,
+          580,
+          93
+        ],
+        "verbatim": "[17.23] The maximum Adjusted Morale Rating a unit can ever have is +3, and the minimum — 3, regardless of what mathematical possibilities occur. Thus a unit with a +2 Basic Morale Rating that earns a + 4 modifier does not get an Adjusted Rating of +6, but just +3 (exception: see Case 17.28).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "bounds",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Limit Adjusted Morale to a minimum of −3 and a maximum of +3 regardless of the arithmetic.",
+        "scope": "Limits on Adjusted Morale",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "After applying the Morale Modifier",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§17.28 grants a further Rommel adjustment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Basic +2 with modifier +4 yields +3 after the cap, despite an arithmetic sum of +6.",
+        "scope": "Limits on Adjusted Morale",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "After applying the Morale Modifier",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-28",
+        "relation": "explicit",
+        "reason": "The printed exception points to Rommel. September print p. 1 col. 3 explicitly allows final +4."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-24": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          96,
+          580,
+          123
+        ],
+        "verbatim": "[17.24] All Cohesion Levels of —17 or worse use the “—17 et seq” row. All Cohesion Levels of +8 or higher use the “+8” row.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "low",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the “—17 et seq” row.",
+        "scope": "Cohesion outside table limits",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When selecting the Morale row",
+        "preconditions": [
+          "Cohesion is −17 or worse."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Select the bottom row."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "high",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the +8 row.",
+        "scope": "Cohesion outside table limits",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "When selecting the Morale row",
+        "preconditions": [
+          "Cohesion is +8 or higher."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Select the top row."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-4",
+        "relation": "context",
+        "reason": "Printed endpoints are +8+ and −17−."
+      },
+      {
+        "target": "rule-6-23",
+        "relation": "context",
+        "reason": "Cohesion itself can reach +10."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-25": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          126,
+          580,
+          207
+        ],
+        "verbatim": "[17.25] The farthest column on the right is the Surrender column. If a combination of Cohesion Level and diceroll places the Modifier in that column, the affected units immediately Surrender (and become Prisoners, see Section 28.0; Exception: Case 17.26). If both units, for some strange reason, get a Surrender Modifier, the Surrenders are ignored, no assault occurs, and both sides are Engaged.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "column",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The far-right column is Surrender.",
+        "scope": "Surrender column",
+        "actor": [
+          "Affected units"
+        ],
+        "timing": "On determining the Morale result",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "single",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Affected units immediately surrender and become prisoners.",
+        "scope": "Surrender column",
+        "actor": [
+          "Affected units"
+        ],
+        "timing": "On determining the Morale result",
+        "preconditions": [
+          "Cohesion and roll place the result in the Surrender column."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply prisoner treatment."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§17.26 protection.",
+          "Both units get a Surrender Modifier."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "both",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Ignore both Surrenders when both units get a Surrender Modifier.",
+        "scope": "Surrender column",
+        "actor": [
+          "Affected units"
+        ],
+        "timing": "On determining the Morale result",
+        "preconditions": [
+          "Both receive Surrender."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No assault occurs.",
+          "Both sides are Engaged."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-28-0",
+        "relation": "explicit",
+        "reason": "Surrender creates prisoners. Each infantry TOE Strength Point becomes one Prisoner Point."
+      },
+      {
+        "target": "rule-17-26",
+        "relation": "explicit",
+        "reason": "Qualified units substitute −4 unless either disqualifier applies."
+      },
+      {
+        "target": "rule-15-81",
+        "relation": "context",
+        "reason": "Engaged status affects leaving an Enemy ZOC and markers are removed at Stage end."
+      },
+      {
+        "target": "rule-15-88",
+        "relation": "incoming",
+        "reason": "An assaulted unit out of ammunition or at Cohesion −17 or worse automatically surrenders."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "both-protected",
+        "reading": "body",
+        "description": "The text does not order the bilateral test and the §17.26 substitution.",
+        "alternatives": [
+          "Test both printed Surrender results before substitution.",
+          "Test only results remaining after substitution."
+        ],
+        "proposed": null,
+        "impact": "A protected side could instead fight or take prisoners rather than become Engaged.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-17-26": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          210,
+          580,
+          332
+        ],
+        "verbatim": "[17.26] If a unit or a Formation with a Basic Morale (individual or combined) of + 1 or better is involved in a Morale Adjustment computation, such unit follows the Morale Adjustment Table normally with one exception: it ignores all Surrenders (treating them as a —4 adjustment). However, it does not ignore the “Surrender” if one of the following is in effect: a. The unit has a Cohesion Level of —11 or worse; or b. The Enemy unit(s) has at least 3 times the Strength (Enemy Raw Offensive Assault to Friendly Raw Defensive Strength).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "substitution",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Follow the normal table but treat Surrender as a −4 adjustment.",
+        "scope": "Basic Morale protection against Surrender",
+        "actor": [
+          "Unit or Formation"
+        ],
+        "timing": "During Morale Adjustment",
+        "preconditions": [
+          "Individual or combined Basic Morale is +1 or better.",
+          "The table yields Surrender."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Adjust Morale by −4."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Cohesion −11 or worse.",
+          "Enemy Raw Offensive Assault at least three times Friendly Raw Defensive Strength."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cohesion",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not ignore Surrender at Cohesion −11 or worse.",
+        "scope": "Basic Morale protection against Surrender",
+        "actor": [
+          "Unit or Formation"
+        ],
+        "timing": "During Morale Adjustment",
+        "preconditions": [
+          "The Cohesion threshold is met."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove protection independently of strength."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "strength",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not ignore Surrender when Enemy Raw Offensive Assault is at least three times Friendly Raw Defensive Strength.",
+        "scope": "Basic Morale protection against Surrender",
+        "actor": [
+          "Unit or Formation"
+        ],
+        "timing": "During Morale Adjustment",
+        "preconditions": [
+          "The raw strength threshold is met."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove protection independently of Cohesion."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-25",
+        "relation": "incoming",
+        "reason": "The Surrender column and bilateral exception refer here."
+      },
+      {
+        "target": "rule-17-23",
+        "relation": "context",
+        "reason": "Apply numeric limits to adjusted ratings."
+      },
+      {
+        "target": "rule-17-4",
+        "relation": "incoming",
+        "reason": "SURR legend cites this exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-27": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          334,
+          580,
+          379
+        ],
+        "verbatim": "[17.27] It is possible that a given Player has units of different Cohesion Levels in the same assault. The method of determining the applicable Cohesion Level is the Largest Unit Rule, discussed in Case 6.27.",
+        "confidence": "high"
+      },
+      {
+        "id": "counter",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          540,
+          372,
+          580,
+          412
+        ],
+        "verbatim": "XXXX 0 Rommel DAK",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "largest",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Determine applicable Cohesion by the Largest Unit Rule.",
+        "scope": "Different Cohesion Levels on one side",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "One Player has units with different Cohesion Levels in the same assault."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "figure",
+        "readings": [
+          "counter"
+        ],
+        "modality": "commentary",
+        "normalized": "The adjacent counter shows XXXX above a diagonally crossed rectangle with 0 to its left and Rommel over DAK below.",
+        "scope": "Different Cohesion Levels on one side",
+        "actor": [
+          "Rommel counter"
+        ],
+        "timing": "Illustration between §§17.27 and 17.28",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-27",
+        "relation": "explicit",
+        "reason": "Use Stacking Points for largest size. Average all tied largest counters’ Cohesion Levels. The example rounds (−4 −1 +3) ÷ 3 to nearest whole −1."
+      },
+      {
+        "target": "rule-15-63",
+        "relation": "context",
+        "reason": "Separate application of the largest-unit rule to differing Morale Ratings."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy appends the Rommel counter labels to §17.27. The scan separates the illustration from the Largest Unit Rule."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-28": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          413,
+          580,
+          468
+        ],
+        "verbatim": "[17.28] Axis units stacked with General Rommel at the instant of Assault have their Adjusted Morale Rating further adjusted by +1. Thus a unit with an Adjusted Morale Rating of 0 that is assaulting under the direct command of Rommel has an Adjusted Morale Rating of +1.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "bonus",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Increase the already adjusted rating by one.",
+        "scope": "Rommel and Adjusted Morale",
+        "actor": [
+          "Axis units"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Stacked with General Rommel at the instant of Assault."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Add +1 to Adjusted Morale."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "An assaulting unit under Rommel’s direct command goes from Adjusted Morale 0 to +1.",
+        "scope": "Rommel and Adjusted Morale",
+        "actor": [
+          "Axis units"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-23",
+        "relation": "incoming",
+        "reason": "The +3 ceiling expressly excepts this case."
+      },
+      {
+        "target": "rule-31-0",
+        "relation": "context",
+        "reason": "Item 3 gives all units in the stack +1 when Rommel shares a hex with a unit involved in combat during the Combat Phase."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 col. 3 [399,511,576,532], retyping locator sep1979-043: “[17.28] (clarification) This means that it is possible for a unit to have a final Morale of +4.” This is a later clarification of the exception, separate from the p. 27 example."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-3": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          472,
+          580,
+          661
+        ],
+        "verbatim": "[17.3] TRAINING Several of the Commonwealth units arrived in Egypt ill-prepared to fight a desert campaign. Therefore, their Morale Rating on arrival is lower than their assigned Basic Morale. In order to reach their assigned Basic Morale they must undergo Training. To forestall questions on the subject, only Commonwealth units must undergo training for a variety of reasons. Most German units had already undergone considerable combat before arriving in Africa, and, although they were no more desert-acclimated than any other forces, this previous experience counted for much, in the designers’ minds. As for the Italians, most of these units had served in Africa, had seen combat, or are of too low a designated morale to bother with training. Those Commonwealth units designated for Training are based on unit descriptions and fitness reports in the various sources.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "arrival",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Some Commonwealth units arrive below their assigned Basic Morale because they were ill-prepared for desert campaigning.",
+        "scope": "Training for Basic Morale",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "On arrival in Egypt",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "gate",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Only designated Commonwealth units need Training to attain assigned Basic Morale.",
+        "scope": "Training for Basic Morale",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "On arrival in Egypt",
+        "preconditions": [
+          "The unit is to reach its assigned rating."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Training permits permanent improvement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "selection",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Unit descriptions and fitness reports informed selection. The designers cite German combat experience and Italian service in Africa, combat experience or low assigned morale.",
+        "scope": "Training for Basic Morale",
+        "actor": [
+          "Designers"
+        ],
+        "timing": "Selection of units for Training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-36",
+        "relation": "context",
+        "reason": "Combat at the lower rating remains optional."
+      },
+      {
+        "target": "rule-20-43",
+        "relation": "incoming",
+        "reason": "Both sides train Replacement Points under a separate schedule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 col. 3 [399,533,576,570], retyping locator sep1979-044: “[17.3] (clarification) Yes, I know that the Axis has Training Centers. However, they are used only to train Replacement Points (Cf. Case 20.43), not actual units.” The at-press addenda on pp. 45–46 contain no direct §17 amendment."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-31": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          669,
+          580,
+          724
+        ],
+        "verbatim": "[17.31] Units that are in need of Training have, on their OA Sheets, two Basic Morale Ratings. The rating in parentheses is the Untrained Rating; the other Rating is the maximum level of Training and Experience that that unit may reach, through Training.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "untrained",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Two Basic Morale Ratings identify a unit needing Training. The parenthesized rating is Untrained.",
+        "scope": "Units needing Training",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When reading the OA Sheet",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The other rating is the maximum Training and Experience attainable through Training.",
+        "scope": "Units needing Training",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When reading the OA Sheet",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-34",
+        "relation": "context",
+        "reason": "The designated Basic Morale caps improvement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-32": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          405,
+          726,
+          580,
+          755
+        ],
+        "verbatim": "[17.32] A Commonwealth unit undergoes Training in any one of three areas: Cairo (any one of the city hexes); Helwan (1430); or Alexandria (any city",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          20,
+          171,
+          30
+        ],
+        "verbatim": "hex), or Amiriya, Abouqir or Deghelia.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "places",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "Use one of the listed Training locations.",
+        "scope": "Commonwealth Training areas",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "When locating Training",
+        "preconditions": null,
+        "legal_choices": [
+          "Any Cairo city hex.",
+          "Helwan (1430).",
+          "Any Alexandria city hex.",
+          "Amiriya, Abouqir or Deghelia."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-43",
+        "relation": "incoming",
+        "reason": "Commonwealth Replacement Points also use the locations in this case."
+      },
+      {
+        "target": "rule-17-37",
+        "relation": "context",
+        "reason": "Training Areas are marked on the maps."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The text calls these “three areas” and continues the Alexandria entry across pp. 27–28 with three further place names. No additional hex numbers are supplied here."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-33": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          32,
+          209,
+          77
+        ],
+        "verbatim": "[17.33] To undergo Training a unit may not expend any Capability Points during an Operations Stage. If, for any reason whatsoever, a unit expends CP’s during an Operations Stage, its Training has been interrupted.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "no-spending",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "The trainee may expend no Capability Points in a Training Stage.",
+        "scope": "Training and CP expenditure",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "interrupt",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Spending CPs for any reason interrupts Training.",
+        "scope": "Training and CP expenditure",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": [
+          "The trainee spends CPs during the Operations Stage."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Training is interrupted."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Training Segment records completions before beginnings and continuations. Reaction is excepted from the voluntary movement restriction."
+      },
+      {
+        "target": "rule-6-24",
+        "relation": "context",
+        "reason": "Training or instructing excludes the no-CP reorganization award. The printed reference there is 18.3."
+      },
+      {
+        "target": "rule-17-34",
+        "relation": "context",
+        "reason": "Improvement requires six Operations Stages of Training."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "credit",
+        "reading": "body",
+        "description": "Interruption is stated without a rule here for previously earned partial credit.",
+        "alternatives": [
+          "Retain completed Training Stages.",
+          "Restart the six-Stage count."
+        ],
+        "proposed": null,
+        "impact": "Changes the Stage when the next point is earned.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-17-34": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          80,
+          209,
+          125
+        ],
+        "verbatim": "[17.34] For every six Operations Stages that a unit undergoes Training, it raises its Untrained Basic Morale Rating one point. (Thus, a —1 would become a 0, a +1 a +2, etc.) It may never exceed its designated Basic Morale.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "increase",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Raise Untrained Basic Morale by one point per six Operations Stages of Training.",
+        "scope": "Basic Morale improvement",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "For every six Operations Stages of Training",
+        "preconditions": [
+          "Six Training Stages have accrued."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training",
+            "quantity": "6",
+            "unit": "Operations Stage",
+            "per": "one point of Basic Morale"
+          }
+        ],
+        "effects": [
+          "Increase Basic Morale by +1."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "examples",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A rating of −1 becomes 0 and +1 becomes +2.",
+        "scope": "Basic Morale improvement",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "For every six Operations Stages of Training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "maximum",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never exceed the designated Basic Morale.",
+        "scope": "Basic Morale improvement",
+        "actor": [
+          "Commonwealth unit designated for Training"
+        ],
+        "timing": "For every six Operations Stages of Training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-6",
+        "relation": "context",
+        "reason": "The Commonwealth Unit row gives six Stages per point."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Apply effects in the Training Completion Step."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-35": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          128,
+          209,
+          245
+        ],
+        "verbatim": "[17.35] In order for a unit to undergo Training, a combat battalion which has (or has reached) its designated Basic Morale must be present in the hex with the Training unit during each Operations Stage of Training. Infantry divisions or brigades may use an Infantry-type battalion; any unit with tanks must have a Tank battalion present to train. Such instruction battalions do not count against stacking limitations, and such battalions used for instructional purposes must be at least ⅓ of their assigned TOE Strength. Each instruction battalion may train as many units as may be stacked in that hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "presence",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A combat battalion already at its designated Basic Morale must share the trainee’s hex in every Training Stage.",
+        "scope": "Instruction for Commonwealth unit Training",
+        "actor": [
+          "Instruction battalion"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": [
+          "A unit is to train."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Infantry divisions or brigades may use an Infantry-type battalion.",
+        "scope": "Instruction for Commonwealth unit Training",
+        "actor": [
+          "Infantry division or brigade"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": null,
+        "legal_choices": [
+          "Use an Infantry-type instructor."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Any unit with tanks requires a Tank battalion."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A Tank battalion must be present to train any unit with tanks.",
+        "scope": "Instruction for Commonwealth unit Training",
+        "actor": [
+          "Instruction battalion"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": [
+          "The trainee has tanks."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "minimum",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "An instructor must have at least ⅓ of its assigned TOE Strength.",
+        "scope": "Instruction for Commonwealth unit Training",
+        "actor": [
+          "Instruction battalion"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exemption",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Instruction battalions do not count against stacking limits.",
+        "scope": "Instruction for Commonwealth unit Training",
+        "actor": [
+          "Instruction battalion"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": [
+          "The battalion is used for instruction."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capacity",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Each instructor may train as many units as can be stacked in its hex.",
+        "scope": "Instruction for Commonwealth unit Training",
+        "actor": [
+          "Instruction battalion"
+        ],
+        "timing": "During each Operations Stage of Training",
+        "preconditions": null,
+        "legal_choices": [
+          "Train up to the hex stacking limit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-0",
+        "relation": "context",
+        "reason": "Stacking governs the number of trainees."
+      },
+      {
+        "target": "rule-6-24",
+        "relation": "context",
+        "reason": "An instructor is excluded from the no-CP reorganization award."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-36": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          248,
+          209,
+          303
+        ],
+        "verbatim": "[17.36] Units are not required to undergo Training; they may enter combat with their lesser Morale Rating and then be pulled back at a later time for Training. However, only Training can permanently raise the Basic Morale Rating, regardless of the amount of combat encountered.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "choice",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A unit may fight at the lesser rating and withdraw later for Training.",
+        "scope": "Optional Training",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Before combat or later withdrawal for Training",
+        "preconditions": null,
+        "legal_choices": [
+          "Train before combat.",
+          "Fight at the lower rating and defer Training."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "permanent",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Combat experience alone can never permanently increase Basic Morale.",
+        "scope": "Optional Training",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "Before combat or later withdrawal for Training",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Only Training can permanently raise the rating."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-3",
+        "relation": "context",
+        "reason": "Training is necessary to reach the assigned rating."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-37": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          305,
+          209,
+          333
+        ],
+        "verbatim": "[17.37] Commonwealth And Axis (see Case 20.43) Training Areas are indicated on the game maps.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "map",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Maps indicate Commonwealth and Axis Training Areas.",
+        "scope": "Map designations",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "When locating Training Areas",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-43",
+        "relation": "explicit",
+        "reason": "Axis points train in Tripoli or any major city. Commonwealth points use §17.32."
+      },
+      {
+        "target": "rule-17-3",
+        "relation": "context",
+        "reason": "September print p. 1 col. 3 §17.3 restricts Axis centers to Replacement Points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-4": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          337,
+          209,
+          356
+        ],
+        "verbatim": "[17.4] THE MORALE MODIFICATION TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "header",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          53,
+          409,
+          95
+        ],
+        "verbatim": "[17.4] MORALE MODIFIER TABLE Disorganization Level Morale Modifier +4 +3 +2 +1 NO −1 −2 −3 −4 SURR",
+        "confidence": "high"
+      },
+      {
+        "id": "row-1",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          96,
+          409,
+          109
+        ],
+        "verbatim": "+8+ 11...26 31...46 51...65 66 – – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-2",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          109,
+          409,
+          122
+        ],
+        "verbatim": "+7 11...16 21...36 41...56 61...66 – – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-3",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          122,
+          409,
+          135
+        ],
+        "verbatim": "+6 11...12 13...25 26...36 41...66 – – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-4",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          135,
+          409,
+          148
+        ],
+        "verbatim": "+5 11 12...21 22...33 34...65 66 – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-5",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          148,
+          409,
+          161
+        ],
+        "verbatim": "+4 – 11...14 15...31 32...56 61...66 – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-6",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          161,
+          409,
+          174
+        ],
+        "verbatim": "+3 – 11...13 14...21 22...44 45...66 – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-7",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          174,
+          409,
+          187
+        ],
+        "verbatim": "+2 – – 11...12 13...36 41...66 – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-8",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          187,
+          409,
+          200
+        ],
+        "verbatim": "+1 – – – 11...26 31...66 – – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-9",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          200,
+          409,
+          213
+        ],
+        "verbatim": "0 – – – 11 12...65 66 – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-10",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          213,
+          409,
+          226
+        ],
+        "verbatim": "−1 – – – – 11...54 55...65 66 – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-11",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          226,
+          409,
+          239
+        ],
+        "verbatim": "−2 – – – – 11...46 51...56 61...66 – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-12",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          239,
+          409,
+          252
+        ],
+        "verbatim": "−3 – – – – 11...42 43...46 51...66 – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-13",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          252,
+          409,
+          265
+        ],
+        "verbatim": "−4 – – – – 11...33 34...41 42...55 61...66 – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-14",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          265,
+          409,
+          278
+        ],
+        "verbatim": "−5 – – – – 11...23 24...32 33...46 51...66 – –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-15",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          278,
+          409,
+          291
+        ],
+        "verbatim": "−6 – – – – 11...12 13...25 26...36 41...63 64...66 –",
+        "confidence": "high"
+      },
+      {
+        "id": "row-16",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          291,
+          409,
+          304
+        ],
+        "verbatim": "−7 – – – – 11 12...16 21...33 34...51 52...63 64...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-17",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          304,
+          409,
+          317
+        ],
+        "verbatim": "−8 – – – – – 11...13 14...31 32...44 45...61 62...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-18",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          317,
+          409,
+          330
+        ],
+        "verbatim": "−9 – – – – – 11 12...26 31...41 42...55 56...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-19",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          330,
+          409,
+          343
+        ],
+        "verbatim": "−10 – – – – – – 11...21 22...34 35...53 54...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-20",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          343,
+          409,
+          356
+        ],
+        "verbatim": "−11 – – – – – – 11...14 15...33 34...46 51...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-21",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          356,
+          409,
+          369
+        ],
+        "verbatim": "−12 – – – – – – 11 12...26 31...44 45...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-22",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          369,
+          409,
+          382
+        ],
+        "verbatim": "−13 – – – – – – 11 12...21 22...36 41...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-23",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          382,
+          409,
+          395
+        ],
+        "verbatim": "−14 – – – – – – – 11...16 21...33 34...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-24",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          395,
+          409,
+          408
+        ],
+        "verbatim": "−15 – – – – – – – 11 12...26 31...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-25",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          408,
+          409,
+          421
+        ],
+        "verbatim": "−16 – – – – – – – – 11...21 22...66",
+        "confidence": "high"
+      },
+      {
+        "id": "row-26",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          421,
+          409,
+          434
+        ],
+        "verbatim": "−17− – – – – – – – – – 11...66",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 100,
+        "column": 1,
+        "box_pt": [
+          10,
+          435,
+          410,
+          464
+        ],
+        "verbatim": "NO = No change to the unit’s Basic Morale. SURR = All of the units Surrender. (exception: See case 17.26). Number = Add (or subtract) that number to the unit’s Basic Morale for that combat. Note limitations on maximum and minimum adjusted Basic Morale.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "table",
+        "readings": [
+          "body",
+          "header"
+        ],
+        "modality": "definition",
+        "normalized": "The Charts and Tables reference leads to the Disorganization Level rows and ten Morale Modifier columns from +4 through SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-1",
+        "readings": [
+          "header",
+          "row-1"
+        ],
+        "modality": "definition",
+        "normalized": "Row +8+ maps sequential rolls to results as follows. 11–26 → +4, 31–46 → +3, 51–65 → +2, 66 → +1.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +8+."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-2",
+        "readings": [
+          "header",
+          "row-2"
+        ],
+        "modality": "definition",
+        "normalized": "Row +7 maps sequential rolls to results as follows. 11–16 → +4, 21–36 → +3, 41–56 → +2, 61–66 → +1.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +7."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-3",
+        "readings": [
+          "header",
+          "row-3"
+        ],
+        "modality": "definition",
+        "normalized": "Row +6 maps sequential rolls to results as follows. 11–12 → +4, 13–25 → +3, 26–36 → +2, 41–66 → +1.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +6."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-4",
+        "readings": [
+          "header",
+          "row-4"
+        ],
+        "modality": "definition",
+        "normalized": "Row +5 maps sequential rolls to results as follows. 11 → +4, 12–21 → +3, 22–33 → +2, 34–65 → +1, 66 → NO.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +5."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-5",
+        "readings": [
+          "header",
+          "row-5"
+        ],
+        "modality": "definition",
+        "normalized": "Row +4 maps sequential rolls to results as follows. 11–14 → +3, 15–31 → +2, 32–56 → +1, 61–66 → NO.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +4."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-6",
+        "readings": [
+          "header",
+          "row-6"
+        ],
+        "modality": "definition",
+        "normalized": "Row +3 maps sequential rolls to results as follows. 11–13 → +3, 14–21 → +2, 22–44 → +1, 45–66 → NO.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +3."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-7",
+        "readings": [
+          "header",
+          "row-7"
+        ],
+        "modality": "definition",
+        "normalized": "Row +2 maps sequential rolls to results as follows. 11–12 → +2, 13–36 → +1, 41–66 → NO.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +2."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-8",
+        "readings": [
+          "header",
+          "row-8"
+        ],
+        "modality": "definition",
+        "normalized": "Row +1 maps sequential rolls to results as follows. 11–26 → +1, 31–66 → NO.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row +1."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-9",
+        "readings": [
+          "header",
+          "row-9"
+        ],
+        "modality": "definition",
+        "normalized": "Row 0 maps sequential rolls to results as follows. 11 → +1, 12–65 → NO, 66 → −1.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-10",
+        "readings": [
+          "header",
+          "row-10"
+        ],
+        "modality": "definition",
+        "normalized": "Row −1 maps sequential rolls to results as follows. 11–54 → NO, 55–65 → −1, 66 → −2.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −1."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-11",
+        "readings": [
+          "header",
+          "row-11"
+        ],
+        "modality": "definition",
+        "normalized": "Row −2 maps sequential rolls to results as follows. 11–46 → NO, 51–56 → −1, 61–66 → −2.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −2."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-12",
+        "readings": [
+          "header",
+          "row-12"
+        ],
+        "modality": "definition",
+        "normalized": "Row −3 maps sequential rolls to results as follows. 11–42 → NO, 43–46 → −1, 51–66 → −2.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −3."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-13",
+        "readings": [
+          "header",
+          "row-13"
+        ],
+        "modality": "definition",
+        "normalized": "Row −4 maps sequential rolls to results as follows. 11–33 → NO, 34–41 → −1, 42–55 → −2, 61–66 → −3.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −4."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-14",
+        "readings": [
+          "header",
+          "row-14"
+        ],
+        "modality": "definition",
+        "normalized": "Row −5 maps sequential rolls to results as follows. 11–23 → NO, 24–32 → −1, 33–46 → −2, 51–66 → −3.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −5."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-15",
+        "readings": [
+          "header",
+          "row-15"
+        ],
+        "modality": "definition",
+        "normalized": "Row −6 maps sequential rolls to results as follows. 11–12 → NO, 13–25 → −1, 26–36 → −2, 41–63 → −3, 64–66 → −4.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −6."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-16",
+        "readings": [
+          "header",
+          "row-16"
+        ],
+        "modality": "definition",
+        "normalized": "Row −7 maps sequential rolls to results as follows. 11 → NO, 12–16 → −1, 21–33 → −2, 34–51 → −3, 52–63 → −4, 64–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −7."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-17",
+        "readings": [
+          "header",
+          "row-17"
+        ],
+        "modality": "definition",
+        "normalized": "Row −8 maps sequential rolls to results as follows. 11–13 → −1, 14–31 → −2, 32–44 → −3, 45–61 → −4, 62–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −8."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-18",
+        "readings": [
+          "header",
+          "row-18"
+        ],
+        "modality": "definition",
+        "normalized": "Row −9 maps sequential rolls to results as follows. 11 → −1, 12–26 → −2, 31–41 → −3, 42–55 → −4, 56–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −9."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-19",
+        "readings": [
+          "header",
+          "row-19"
+        ],
+        "modality": "definition",
+        "normalized": "Row −10 maps sequential rolls to results as follows. 11–21 → −2, 22–34 → −3, 35–53 → −4, 54–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −10."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-20",
+        "readings": [
+          "header",
+          "row-20"
+        ],
+        "modality": "definition",
+        "normalized": "Row −11 maps sequential rolls to results as follows. 11–14 → −2, 15–33 → −3, 34–46 → −4, 51–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −11."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-21",
+        "readings": [
+          "header",
+          "row-21"
+        ],
+        "modality": "definition",
+        "normalized": "Row −12 maps sequential rolls to results as follows. 11 → −2, 12–26 → −3, 31–44 → −4, 45–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −12."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-22",
+        "readings": [
+          "header",
+          "row-22"
+        ],
+        "modality": "definition",
+        "normalized": "Row −13 maps sequential rolls to results as follows. 11 → −2, 12–21 → −3, 22–36 → −4, 41–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −13."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-23",
+        "readings": [
+          "header",
+          "row-23"
+        ],
+        "modality": "definition",
+        "normalized": "Row −14 maps sequential rolls to results as follows. 11–16 → −3, 21–33 → −4, 34–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −14."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-24",
+        "readings": [
+          "header",
+          "row-24"
+        ],
+        "modality": "definition",
+        "normalized": "Row −15 maps sequential rolls to results as follows. 11 → −3, 12–26 → −4, 31–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −15."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-25",
+        "readings": [
+          "header",
+          "row-25"
+        ],
+        "modality": "definition",
+        "normalized": "Row −16 maps sequential rolls to results as follows. 11–21 → −4, 22–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −16."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-26",
+        "readings": [
+          "header",
+          "row-26"
+        ],
+        "modality": "definition",
+        "normalized": "Row −17− maps sequential rolls to results as follows. 11–66 → SURR.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Use row −17−."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "no",
+        "readings": [
+          "key"
+        ],
+        "modality": "consequence",
+        "normalized": "NO leaves Basic Morale unchanged.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Result is NO."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "surr",
+        "readings": [
+          "key"
+        ],
+        "modality": "consequence",
+        "normalized": "All affected units surrender.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Result is SURR."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §17.26."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "number",
+        "readings": [
+          "key"
+        ],
+        "modality": "consequence",
+        "normalized": "Add the signed number to Basic Morale for this combat subject to the adjusted limits.",
+        "scope": "Morale Modifier Table on PDF p. 100",
+        "actor": [
+          "Each Player"
+        ],
+        "timing": "At the instant of Close Assault",
+        "preconditions": [
+          "Result is numeric."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-26",
+        "relation": "explicit",
+        "reason": "The chart expressly excepts protected units from SURR."
+      },
+      {
+        "target": "rule-17-25",
+        "relation": "context",
+        "reason": "Both sides obtaining Surrender is treated separately."
+      },
+      {
+        "target": "rule-17-23",
+        "relation": "context",
+        "reason": "The ordinary adjusted limits are −3 and +3."
+      },
+      {
+        "target": "rule-17-22",
+        "relation": "incoming",
+        "reason": "The worked −4 row example selects −2 on 42."
+      },
+      {
+        "target": "rule-15-64",
+        "relation": "incoming",
+        "reason": "The example uses −4 with 43 for −2 and +2 with 63 for NO. Its final comparison changes Commonwealth +1 to +2 while reporting a difference of −1."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 28 heading prints THE MORALE MODIFICATION TABLE once. The reading copy drops THE and repeats TABLE. The chart itself says MORALE MODIFIER TABLE and labels the Cohesion axis Disorganization Level.",
+      "Among 36 sequential two-dice results per row, only 56 at −4 has no printed cell. The p. 27 example tests 42, outside the gap."
+    ],
+    "issues": [
+      {
+        "id": "missing-roll",
+        "reading": "row-13",
+        "description": "PDF p. 100, row −4 ends the −2 interval at 55 and starts −3 at 61. Sequential roll 56 has no printed result.",
+        "alternatives": [
+          "The −2 interval might have been intended to extend through 56.",
+          "The −3 interval might have been intended to start at 56."
+        ],
+        "proposed": null,
+        "impact": "At −4 Cohesion a roll of 56 cannot be assigned a modifier from this chart. Neither endpoint is changed.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-17-5": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          381,
+          209,
+          457
+        ],
+        "verbatim": "[17.5] VOLUNTARY SURRENDER OF UNITS A Player’s units may be captured thru lack of combat ability or be forced to surrender as a result of morale determination during a Close Assault, lack of ammunition of possessing 26 or more Disorganization Points. A player may voluntarily Surrender his units under certain conditions.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Lack of combat ability can lead to capture.",
+        "scope": "Voluntary and forced surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When considering capture or surrender",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "forced",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The introduction mentions Close Assault morale determination, lack of ammunition and 26 or more Disorganization Points in connection with forced surrender.",
+        "scope": "Voluntary and forced surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When considering capture or surrender",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "voluntary",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Player may voluntarily surrender units under the conditions below.",
+        "scope": "Voluntary and forced surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When considering capture or surrender",
+        "preconditions": null,
+        "legal_choices": [
+          "Declare voluntary surrender if eligible."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-26",
+        "relation": "context",
+        "reason": "Enemy combat movement adjacent triggers surrender at Cohesion −26 or worse."
+      },
+      {
+        "target": "rule-15-88",
+        "relation": "context",
+        "reason": "Assault at −17 or worse or without ammunition triggers automatic surrender. Compare the broad voluntary wording with §17.52."
+      },
+      {
+        "target": "rule-50-12",
+        "relation": "context",
+        "reason": "The original ammunition rule mentions an Enemy ZOC or fire. September separately corrects this trigger."
+      },
+      {
+        "target": "rule-17-25",
+        "relation": "context",
+        "reason": "The Surrender column is a separate Morale outcome."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan reads “lack of ammunition of possessing 26 or more Disorganization Points”. The second “of” is preserved.",
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 col. 3 §15.88 (sep1979-041) contrasts assault at −17 with enemy movement adjacent at −26. Page 2 col. 3 §50.12 (sep1979-100) requires an anti-armor or close assault for surrender without ammunition. Enemy ZOC or Barrage alone does not suffice."
+    ],
+    "issues": [
+      {
+        "id": "connective",
+        "reading": "body",
+        "description": "The printed “of possessing” does not clearly join the two conditions.",
+        "alternatives": [
+          "Read “of” as “or” introducing another circumstance.",
+          "Leave the relationship unspecified here and consult each operative trigger."
+        ],
+        "proposed": null,
+        "impact": "The introductory list alone cannot reliably determine when capture occurs.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-17-51": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          460,
+          209,
+          505
+        ],
+        "verbatim": "[17.51] A Player may voluntarily surrender units. The surrendered units are treated as though they were captured or involuntarily surrendered (e.i., create prisoners for the infantry and turn the tanks, guns, and aircraft into replacements).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "option",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Player may surrender units voluntarily.",
+        "scope": "Treatment of voluntarily surrendered units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At voluntary surrender",
+        "preconditions": null,
+        "legal_choices": [
+          "Offer surrender subject to the eligibility conditions."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "treatment",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the same treatment as capture or involuntary surrender.",
+        "scope": "Treatment of voluntarily surrendered units",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At voluntary surrender",
+        "preconditions": [
+          "Units voluntarily surrender."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Create prisoners for infantry.",
+          "Convert tanks, guns and aircraft to replacements."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-52",
+        "relation": "context",
+        "reason": "All three eligibility conditions must hold."
+      },
+      {
+        "target": "rule-28-0",
+        "relation": "context",
+        "reason": "One infantry TOE Strength Point becomes one Prisoner Point."
+      },
+      {
+        "target": "rule-15-86",
+        "relation": "context",
+        "reason": "Compare captured infantry and equipment after combat losses."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The parenthesis prints “e.i.,” before the treatment of infantry and equipment."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-52": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          508,
+          209,
+          589
+        ],
+        "verbatim": "[17.52] In order to voluntarily Surrender the following conditions must be met: A. The event is not occuring during Step “b” thru “f” of a Combat Segment. B. All of the units, Replacement Points, etc. in that hex at that instant are being surrendered. C. The surrendering units must be adjacent to an Enemy combat unit and be able to be moved directly into that unit’s hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "window",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Voluntary surrender is barred during Combat Segment Steps b through f inclusive.",
+        "scope": "Cumulative conditions for voluntary surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At the proposed instant of surrender",
+        "preconditions": [
+          "The event would occur during any of those steps."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "whole",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Include all units, Replacement Points and other contents of that hex present at that instant.",
+        "scope": "Cumulative conditions for voluntary surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At the proposed instant of surrender",
+        "preconditions": [
+          "Voluntary surrender is declared for the hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "adjacency",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "All surrendering units must be adjacent to an Enemy combat unit.",
+        "scope": "Cumulative conditions for voluntary surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At the proposed instant of surrender",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The surrendering units must be capable of moving directly into that same Enemy unit’s hex.",
+        "scope": "Cumulative conditions for voluntary surrender",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At the proposed instant of surrender",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land Steps b–f are Barrage, Retreat Before Assault, Force Assignment, Anti-Armor and Close Assault."
+      },
+      {
+        "target": "rule-17-54",
+        "relation": "context",
+        "reason": "The accepting unit must be able to spend 2 CPs."
+      },
+      {
+        "target": "rule-15-88",
+        "relation": "context",
+        "reason": "Compare the general statement that a Player may always voluntarily surrender."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "window",
+        "reading": "body",
+        "description": "§15.88 says “always” while §17.52A expressly excludes Steps b through f.",
+        "alternatives": [
+          "Apply the specific timing exclusion to the general option.",
+          "Read §15.88 as an independent combat permission."
+        ],
+        "proposed": null,
+        "impact": "Affects whether a side may surrender during those combat steps.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-17-53": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          592,
+          209,
+          611
+        ],
+        "verbatim": "[17.53] Units may be surrendered to an Enemy combat unit of any size or status (except 17.54).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "recipient",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "An Enemy combat unit of any size or status may receive the surrender.",
+        "scope": "Recipient eligibility",
+        "actor": [
+          "Surrendering units"
+        ],
+        "timing": "At voluntary surrender",
+        "preconditions": null,
+        "legal_choices": [
+          "Select an eligible Enemy combat unit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§17.54 requires the recipient to pay 2 CPs."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-54",
+        "relation": "explicit",
+        "reason": "Acceptance cost limits eligibility."
+      },
+      {
+        "target": "rule-17-52",
+        "relation": "context",
+        "reason": "Adjacency and direct entry also apply."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-54": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          613,
+          209,
+          649
+        ],
+        "verbatim": "[17.54] The enemy unit must accept the surrender, expending 2 CP’s to do so. If the Enemy unit cannot expend 2 CP’s the units may not voluntarily surrender.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "accept",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The Enemy unit must accept the surrender and expend two CPs.",
+        "scope": "Acceptance and Capability Points",
+        "actor": [
+          "Enemy combat unit"
+        ],
+        "timing": "On receiving voluntary surrender",
+        "preconditions": [
+          "The unit can pay the acceptance cost."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability Points",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "acceptance of surrender"
+          }
+        ],
+        "effects": [
+          "Accept the surrender."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "insufficient",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Units cannot voluntarily surrender if the Enemy unit cannot expend two CPs.",
+        "scope": "Acceptance and Capability Points",
+        "actor": [
+          "Surrendering units"
+        ],
+        "timing": "On receiving voluntary surrender",
+        "preconditions": [
+          "The receiving unit cannot pay."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-53",
+        "relation": "incoming",
+        "reason": "Any size or status is subject to this exception."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-55": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          652,
+          209,
+          724
+        ],
+        "verbatim": "[17.55] The owning Player may attempt to destroy part of the unit’s material at the instant of voluntary surrender. This may only occur after he has declared that units in a hex are being voluntarily surrendered. The Player may not attempt to destroy anything that may not be moved or may only be moved in his Phasing Truck Convoy or Repair Phase.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attempt",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The owner may attempt destruction of part of the unit’s material.",
+        "scope": "Destruction of material",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At voluntary surrender after declaring the hex",
+        "preconditions": [
+          "Voluntary surrender of the units in the hex has already been declared."
+        ],
+        "legal_choices": [
+          "Designate eligible material for attempted destruction.",
+          "Make no attempt."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "immobile",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exclude anything that may not be moved.",
+        "scope": "Destruction of material",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At voluntary surrender after declaring the hex",
+        "preconditions": [
+          "Material is immovable."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "restricted",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exclude anything movable only in the owner’s Phasing Truck Convoy or Repair Phase.",
+        "scope": "Destruction of material",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "At voluntary surrender after declaring the hex",
+        "preconditions": [
+          "Movement is confined to the stated phase or phases."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-56",
+        "relation": "context",
+        "reason": "Separate determinations govern the designated material."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-56": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          34,
+          727,
+          209,
+          746
+        ],
+        "verbatim": "[17.56] The Player may attempt to destroy any portion of his eligible material. Two determina-",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          20,
+          394,
+          120
+        ],
+        "verbatim": "tions are made, one for tanks and guns and one for trucks/Motorization Points. The Player determines how his attempt at destroying tanks and guns has fared by rolling one die, subtracting one from the die roll and then multiplying by 10% (e.g., a roll of 4 results in the destruction of 30% of all designated tank and gun TOE Strength Points). Trucks/Motorization Point destruction is determined in a similar manner except that the modified die roll is multiplied by 20%. Round fractions down.",
+        "confidence": "medium"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "selection",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The Player may designate any portion of eligible material.",
+        "scope": "Eligible material designated for destruction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When resolving attempted destruction at voluntary surrender",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose the portion subject to attempted destruction."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "groups",
+        "readings": [
+          "body",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Make two determinations, one for tanks and guns together and another for trucks/Motorization Points.",
+        "scope": "Eligible material designated for destruction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When resolving attempted destruction at voluntary surrender",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "weapons",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die, subtract one and multiply the result by 10%.",
+        "scope": "Eligible material designated for destruction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When resolving attempted destruction at voluntary surrender",
+        "preconditions": [
+          "Tanks or guns are designated."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Destroy that percentage of designated tank and gun TOE Strength Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "A roll of 4 gives (4 − 1) × 10% = 30% of all designated tank and gun TOE Strength Points.",
+        "scope": "Eligible material designated for destruction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When resolving attempted destruction at voluntary surrender",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vehicles",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "For trucks/Motorization Points use the same one-die subtraction with a multiplier of 20%.",
+        "scope": "Eligible material designated for destruction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When resolving attempted destruction at voluntary surrender",
+        "preconditions": [
+          "Trucks or Motorization Points are designated."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Destroy the resulting percentage of designated trucks/Motorization Points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "round",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Round fractions down.",
+        "scope": "Eligible material designated for destruction",
+        "actor": [
+          "Owning Player"
+        ],
+        "timing": "When resolving attempted destruction at voluntary surrender",
+        "preconditions": [
+          "A fractional result occurs."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-55",
+        "relation": "context",
+        "reason": "Declaration must precede the attempt. Movement restrictions exclude certain material."
+      },
+      {
+        "target": "rule-15-85",
+        "relation": "context",
+        "reason": "The upward rounding of captured percentages concerns combat losses, a distinct calculation."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 28 column break divides “determina-” and “tions”. The end of “Points.” after “trucks/Motorization” is faint and the punctuation is inferred."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-17-6": {
+    "author": "s10-morale-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 28,
+        "column": 2,
+        "box_pt": [
+          220,
+          121,
+          395,
+          140
+        ],
+        "verbatim": "[17.6] TRAINING CHART (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "chart",
+        "page": 100,
+        "column": 2,
+        "box_pt": [
+          432,
+          58,
+          575,
+          163
+        ],
+        "verbatim": "[17.6] TRAINING CHART Type of Replacement Point Number of OpStages Infantry (except Commando) 3 Tank or Recce 6 Gun 1 Commando 12 Commonwealth Unit 6",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 100,
+        "column": 2,
+        "box_pt": [
+          432,
+          177,
+          574,
+          259
+        ],
+        "verbatim": "# = Number of Operations Stages needed to train that type of Replacement Point or raise any type of an untrained Commonwealth unit’s Basic Morale one point. The Commando Replacement Point must be trained by its assigned unit. Note that the time required for training guns is more of an uncrating cost than training necessity.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "key",
+        "readings": [
+          "body",
+          "chart",
+          "key"
+        ],
+        "modality": "definition",
+        "normalized": "The chart measures Operations Stages per Replacement Point trained or per point of Basic Morale gained by an untrained Commonwealth unit.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Training Player"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 3 Operations Stages for one Infantry (except Commando) Replacement Point.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Infantry (except Commando) Replacement Point"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training",
+            "quantity": "3",
+            "unit": "Operations Stage",
+            "per": "one Infantry (except Commando) Replacement Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "armor",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 6 Operations Stages for one Tank or Recce Replacement Point.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Tank or Recce Replacement Point"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training",
+            "quantity": "6",
+            "unit": "Operations Stage",
+            "per": "one Tank or Recce Replacement Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 1 Operations Stage for one Gun Replacement Point.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Gun Replacement Point"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training",
+            "quantity": "1",
+            "unit": "Operations Stage",
+            "per": "one Gun Replacement Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "commando",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 12 Operations Stages for one Commando Replacement Point.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Commando Replacement Point"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training",
+            "quantity": "12",
+            "unit": "Operations Stage",
+            "per": "one Commando Replacement Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "unit",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 6 Operations Stages for one Basic Morale point for an untrained Commonwealth unit.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Commonwealth Unit"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training",
+            "quantity": "6",
+            "unit": "Operations Stage",
+            "per": "one Basic Morale point for an untrained Commonwealth unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assigned",
+        "readings": [
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "The assigned unit must train the Commando Replacement Point.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Assigned unit"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "uncrating",
+        "readings": [
+          "key"
+        ],
+        "modality": "commentary",
+        "normalized": "The gun duration primarily represents uncrating.",
+        "scope": "Training Chart on PDF p. 100",
+        "actor": [
+          "Training Player"
+        ],
+        "timing": "When determining required Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-34",
+        "relation": "context",
+        "reason": "Six Operations Stages raise Untrained Basic Morale by one within the designated limit."
+      },
+      {
+        "target": "rule-20-43",
+        "relation": "context",
+        "reason": "The separate Replacement schedule includes AC with Tank and Recce at six Stages and allows the arrival Stage to count. This chart names Tank or Recce and separately lists Commando."
+      },
+      {
+        "target": "rule-17-3",
+        "relation": "context",
+        "reason": "September §17.3 restricts Axis Training Centers to Replacement Points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
