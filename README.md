@@ -1,6 +1,8 @@
 # Campaign for North Africa archive
 
-Start with the [original 192-page scan](source/CampaignNorthAfrica.pdf), the [rulebook](docs/rules.md) or the [chart directory](docs/charts.md). The [counter and map comparisons](review.html) and [log sheet comparison](review-logs.html) show the source alongside the extracted assets. Both HTML files work offline.
+Use the [task router](docs/index.md) to locate a small set of records. Try `.venv/bin/python -m campaign.lookup rule 52.6` or `.venv/bin/python -m campaign.lookup hex B4534 --json`. For headless work see [engine boundaries](docs/engine.md), [source evidence](docs/evidence.md) and [review coverage](docs/evidence-index.md).
+
+Browse the [original 192-page scan](source/CampaignNorthAfrica.pdf), the [rulebook](docs/rules.md) or the [chart directory](docs/charts.md). The [counter and map comparisons](review.html) and [log sheet comparison](review-logs.html) show the source alongside the extracted assets. Both HTML files work offline.
 
 **Verification is in progress.** This repository preserves evidence and working transcriptions. The [work queue](docs/backlog.md) records review gates, dependencies and outstanding discrepancies. The [architecture plan](docs/architecture.md) describes the intended system. Gameplay, simulation and bot work remain on hold until the core rules and data have been independently verified.
 
@@ -14,7 +16,7 @@ Start with the [original 192-page scan](source/CampaignNorthAfrica.pdf), the [ru
 | 182–187 | 1,800 counter fronts and 200 supplied reverse faces | [Counter instructions](docs/counters.md) · [Inventory](data/counters/index.json) |
 | 188–192 | Five map sheets, scan tiles, hex geometry and terrain estimates | [Map conventions](docs/map.md) · [Atlas](data/map/atlas.json) · [SVG](assets/map/atlas.svg) |
 
-All page numbers refer to the PDF, starting at 1. [The manifest](data/chunks.json) records 21 contiguous working ranges. [Raw OCR](data/ocr/) preserves the first recognition pass for pages 1–181. The reading copies correct many headings and recombine prose. They can still misread digits, omit punctuation and join neighboring columns. Check chart cells, footnotes and addenda against the source before relying on a value. The map omits some printed features and resolves overlapping sheets with a documented convention. Counter labels and reconstructed art require visual review.
+All page numbers refer to the PDF, starting at 1. [The manifest](data/chunks.json) records 21 contiguous working ranges. [Raw OCR](data/ocr/) preserves the first recognition pass for pages 1–181. The reading copies correct many headings and recombine prose. They can still misread digits, omit punctuation and join neighboring columns. Check chart cells, footnotes and addenda against the source before relying on a value. The map omits some printed features and resolves overlapping sheets with a documented convention. Counter SVGs use scan-backed faces. Their semantic labels still need visual review. For graphics inspection see the [stitched overview](assets/mosaic/overview.webp), [join registration](docs/stitch.md), [log typography](docs/fonts.md) and [local asset timings](docs/asset-costs.md).
 
 ## Verify a checkout
 
@@ -39,16 +41,21 @@ pdf=source/CampaignNorthAfrica.pdf
 .venv/bin/python -m campaign.split "$pdf"
 .venv/bin/python -m campaign.rules
 .venv/bin/python -m campaign.charts
+.venv/bin/python -m campaign.evidence build
+.venv/bin/python -m campaign.evidence check
 .venv/bin/python -m campaign.tiles "$pdf"
 .venv/bin/python -m campaign.atlas "$pdf"
+.venv/bin/python -m campaign.hex_records
+.venv/bin/python -m campaign.stitch
 .venv/bin/python -m campaign.counters_archive "$pdf"
+.venv/bin/python -m campaign.counter_records
 .venv/bin/python -m campaign.log_build "$pdf"
 .venv/bin/python -m campaign.log_review
 .venv/bin/python -m campaign.compare
 .venv/bin/python -m campaign.verify
 ```
 
-The log tracing step uses the system `potrace` executable. To repeat recognition, install Tesseract 5 with English data. Use a separate destination to compare with the preserved OCR before replacing it. The cache ties each page checksum to the original scan digest. A different scan requires recalibrating the page ranges, image coordinates and transcriptions.
+Native log SVGs embed the licensed fonts supplied in `assets/fonts/`. To repeat recognition, install Tesseract 5 with English data. Use a separate destination to compare with the preserved OCR before replacing it. The cache ties each page checksum to the original scan digest. A different scan requires recalibrating the page ranges, image coordinates and transcriptions.
 
 ```sh
 .venv/bin/python -m campaign.ocr source/CampaignNorthAfrica.pdf --output build/ocr-check
@@ -56,4 +63,4 @@ diff -ru data/ocr build/ocr-check
 .venv/bin/python -m campaign.charts --ocr
 ```
 
-Recognition and tracing may differ across tool versions. Inspect the changes before accepting them. Keep source material and generated assets together for local review.
+Recognition and raster encoding may differ across tool versions. Inspect the changes before accepting them. Keep source material and generated assets together for local review.
