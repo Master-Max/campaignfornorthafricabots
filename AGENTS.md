@@ -6,4 +6,6 @@ Start with [the task router](docs/index.md) and the current gate in [the work qu
 
 The orchestrator assigns bounded implementation work to subagents, coordinates ownership and records acceptance. A separate reviewer checks the source independently. Assigned workers stay within their delegated scope. Preserve the original PDF, disagreements, source references and review status. Commit locally.
 
+Use Terra by default for high-volume manual inspection and labelling in every domain. Divide each batch into small, independent source packets. Use Luna for small, bounded checks. Reserve Astra at high reasoning effort for small method studies and difficult adjudication when needed. Follow the [review assignment guide](docs/review-assignments.md).
+
 Do not begin game execution, simulation, gameplay visualization or bots until the entire core rules and game data have been extracted and independently verified and the applicable gates have been accepted. Source comparisons, document tooling and archive integrity checks support that review.

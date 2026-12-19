@@ -2,7 +2,7 @@
 
 Check the **current gate** at the top of the [work queue](backlog.md). Pick one task ID and one row below. [Setup and rebuild instructions](../README.md) are separate from the domain guides. For headless work, start with [engine boundaries](engine.md) and [evidence](evidence.md). Reserve the [architecture plan](architecture.md) for decisions about proposed components and dependencies.
 
-For new review batches, follow the [assignment guide](review-assignments.md). The [sequence index](sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
+For new review batches, follow the [assignment guide](review-assignments.md). For S02, start with the [first bounded scan inventory](rule-review-01.md). The [sequence index](sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
 
 ## Read one item
 

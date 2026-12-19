@@ -1,6 +1,8 @@
 # Assigning source checks
 
-Use small independent tasks. Luna is the first choice for direct transcription and comparison. Give Terra a difficult crop or conflicting readings when another visual pass would help. Reserve broader reasoning for interpretation and cross-rule disputes. Cost or agreement between models never establishes correctness by itself.
+Use **Terra** by default for high-volume manual inspection, transcription, comparison and labelling across rules, charts, maps, counters and forms. Split the work into small, independent source packets using the table below. A packet from a larger batch stays with Terra even when it covers just one row or crop.
+
+Use **Luna** for small, bounded checks. Reserve **Astra** at high reasoning effort for small method studies and difficult adjudication when needed. Model agreement alone never establishes correctness. Every batch still needs a separate reader.
 
 ## Context to send
 
