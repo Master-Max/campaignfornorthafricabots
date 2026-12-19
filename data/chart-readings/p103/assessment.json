@@ -1,0 +1,238 @@
+{
+  "page": 103,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "crop_sha256": "4c708cea84beda76cf7300bf986e5ffe3a26bb7e1e3d1286c5efc382d170832c",
+  "readers": {
+    "a": "7cfaa6cd32dfd916c8891960cbf56ffe0f53da43f0c0e6571332e5cbc3ac8088",
+    "b": "6372cbaf3aa314362ccf22b5e85e0223bdec2180007c8d6e700438aa6fac8685"
+  },
+  "reader_commits": {
+    "a": "f7d429d6b826c3fcb9c35d1e6613b042d2f8a1c3",
+    "b": "13c9ca1379a3a426e32cf40a0f0f10467b0f1ba2"
+  },
+  "disposition": "Checked four titles, heading spans, 136 lookup positions in 30 rows and 15 note entries against chart sheet 8. Both captures agree on every body position. Preserve the two note-only raid targets, distinguish inline labels from column headings and join the first repair key paragraph. No play ruling.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "22.8",
+      "field": "notes",
+      "a": [
+        "notes/1",
+        "notes/2",
+        "notes/3",
+        "notes/4"
+      ],
+      "b": [
+        "notes/1",
+        "notes/2",
+        "notes/3"
+      ],
+      "scan": "b:notes/1-3",
+      "reason": "The truck results follow Tank Destroyer. on the same printed line. B keeps the first paragraph together. A splits it after the abbreviations. The AC/R paragraph and die modifications match in order."
+    },
+    {
+      "chart": "27.91",
+      "field": "columns",
+      "a": [
+        "Target",
+        "Die",
+        "Result"
+      ],
+      "b": [
+        "Target",
+        "Die",
+        "Result"
+      ],
+      "scan": [],
+      "reason": "Target and Die introduce lines within the seven blocks. Result is a lookup label. There is no printed heading row."
+    }
+  ],
+  "charts": {
+    "22.44": {
+      "shape": [
+        6,
+        6
+      ],
+      "group_spans": [
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "markers": {},
+      "unit": "R repairs one tank TOE Strength Point, J junks it and a dash permits a later retry",
+      "cases": [
+        "22.31",
+        "22.43",
+        "22.44",
+        "22.62",
+        "22.7"
+      ],
+      "finding": "Upper left. Field stands alone. Axis covers German, Italian and Commonwealth tanks. CW covers All Nationalities. Row 6,7 has a field dash and four J results. The +1 note says Minor Repair Facility, while §22.31 names Temporary and Major. The field note says Mobile Tank Recovery Squadron, while §22.7 names a Mobile Tank Repair Squad. No equivalence assumed.",
+      "note_markers": {
+        "Field:": [
+          "notes/2"
+        ],
+        "R =": [
+          "notes/3"
+        ],
+        "J =": [
+          "notes/3"
+        ],
+        "- =": [
+          "notes/3"
+        ]
+      }
+    },
+    "22.8": {
+      "shape": [
+        8,
+        6
+      ],
+      "group_spans": [
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "markers": {
+        "*": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ]
+        ]
+      },
+      "unit": "Truck Points, AC/R TOE Strength Points or percentage of vehicles repaired, rounded up",
+      "cases": [
+        "22.25",
+        "22.34",
+        "22.62",
+        "22.7",
+        "22.8"
+      ],
+      "finding": "Middle left. Keep 0, 0% and na distinct. The truck key distinguishes one Light or Medium point from a Heavy point or two lighter points. Only starred 10% becomes zero for a single TOE Strength Point. Major at 8 is unstarred. September 1979 p. 2, column 2 rejects the last two die modification sentences and refers to §22.34. Retain the original wording.",
+      "correction": "sep1979-054",
+      "note_markers": {
+        "Die Roll Modifications:": [
+          "notes/3"
+        ]
+      }
+    },
+    "29.7": {
+      "shape": [
+        1,
+        7
+      ],
+      "group_spans": [],
+      "markers": {
+        "*": [
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "unit": "Map sections affected by one location die roll",
+      "cases": [
+        "29.1",
+        "29.61",
+        "29.62",
+        "29.7"
+      ],
+      "finding": "Lower left. Die 3 gives D,E* and die 6 gives B,C,D. The Nile Delta exception and coastal limit concern sandstorms. Other sections have Normal Weather. The weather chart on PDF p. 101 cites 29.62, while §29.1 and this title use 29.7."
+    },
+    "27.91": {
+      "shape": [
+        15,
+        3
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Raid outcomes by target and die, with separate eligibility and CP costs",
+      "cases": [
+        "27.91",
+        "27.92"
+      ],
+      "finding": "Right. Five targets each cover die 1 through 6 once. Rows 8 and 9 have no printed die or outcome line. Rommel refers to another table. The guarded dump uses a two-dice sum against raw defense before the surviving raider proceeds to the next block. Seven target notes precede GENERAL NOTES. Stars on the airfield and airplane notes link to the combined 10 CP raid, airfield first. Keep the convoy conditions for all trucks and any trucks separate.",
+      "note_markers": {
+        "*": [
+          "notes/2",
+          "notes/3",
+          "notes/8"
+        ],
+        "GENERAL NOTES:": [
+          "notes/8"
+        ]
+      },
+      "target_rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          13,
+          15
+        ]
+      ]
+    }
+  },
+  "reading_sha256": "b01a5c38a70b14113aef7f382d226f46f74f711c9e33fc02e56dc4804ac28eaf"
+}

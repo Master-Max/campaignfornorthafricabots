@@ -1,0 +1,182 @@
+{
+  "page": 104,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "crop_sha256": "6b16b2a330f570999f648f9e8bfae3a0457e0370ae4b7cc6437ec4ad0d47b715",
+  "readers": {
+    "a": "484f4fb1d6aa3414c68929afa4999c21830de0296ff72df9f04f749804da6d86",
+    "b": "28aa52ac2be0ac487e43c95823f242c440a7834c885e048cdb024eb281d4b9d2"
+  },
+  "reader_commits": {
+    "a": "226e9c274ec57811b1563ed4e19d12e71ec4102b",
+    "b": "6b92787e8f7d28baf7dd895a93aa4c36c47a1a5b"
+  },
+  "disposition": "Checked chart sheet 9 rotated 90° clockwise, including the title, six headings, 108 positions in 18 rows, the key and three notes. Both readers retain the placement of the shared entries. Keep both Port alternatives together. The printed text is legible. Conflicts with the rules remain open.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "24.17",
+      "field": "notes",
+      "a": [
+        "notes/2"
+      ],
+      "b": [
+        "notes/2",
+        "notes/3",
+        "notes/4"
+      ],
+      "scan": "a:notes/2",
+      "reason": "The three markers follow a single printed Notes: label in one paragraph. B separates the clauses and omits that label. A preserves it and the printed order †, *, ‡."
+    },
+    {
+      "chart": "24.17",
+      "field": "uncertainties",
+      "a": [
+        "Air Field or / Air Landing Strip and Flying Boat Basin or / Flying Boat Alighting Area share cells across two printed situations; shared values are transcribed at their printed vertical position.",
+        "Salt Barsh appears printed in the first restriction."
+      ],
+      "b": [
+        "Air Field or / Air Landing Strip and Flying Boat Basin or / Flying Boat Alighting Area have shared cells spanning two printed situations; cells are transcribed at their printed vertical position.",
+        "Port a) Tobruk and b) Other labels straddle the unit and supplies columns; included with supplies alternatives."
+      ],
+      "scan": [],
+      "reason": "The first restriction prints Salt Barsh, unlike Salt Marsh in row 2. The two paired facilities each have one set of requirements. Keep their printed baselines. Tobruk and Other introduce the two supplies amounts within the same Port entry. These readings do not resolve rule precedence."
+    }
+  ],
+  "charts": {
+    "24.17": {
+      "shape": [
+        18,
+        6
+      ],
+      "group_spans": [],
+      "markers": {
+        "‡": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            16,
+            2
+          ]
+        ]
+      },
+      "unit": "Supplies in points and duration in Operations Stages, except the two supply dumps in Capability Points",
+      "cases": [
+        "24.11",
+        "24.13",
+        "24.17",
+        "24.21",
+        "24.72",
+        "24.73",
+        "24.74",
+        "24.76",
+        "24.83",
+        "24.84",
+        "24.9",
+        "55.22",
+        "55.23",
+        "55.24"
+      ],
+      "finding": "Preserve Build/Rebuilt for Road and Water Pipeline, 1 Stores for Railroad, superscript E on HQ and CHQ, and the two Road alternatives paired with restrictions a and b. NZRRC is not expanded in the printed key. The dagger limits construction in an enemy ZOC. The star requires 10 extra Water Points in Hot Weather except for Supply Dumps. The double dagger limits the marked work to one at a time. The last two durations are 3 and 2 CP’s.",
+      "header_markers": {
+        "*": [
+          4
+        ],
+        "†": [
+          6
+        ]
+      },
+      "note_markers": {
+        "Key:": [
+          "notes/1"
+        ],
+        "Notes:": [
+          "notes/2"
+        ]
+      },
+      "shared_cells": [
+        {
+          "rows": [
+            11,
+            12
+          ],
+          "columns": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "printed_row": 12
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "columns": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "printed_row": 14
+        }
+      ],
+      "port_alternatives": {
+        "field": "rows/16/4",
+        "finding": "Both lines share EBn or CHQᴱ, one stage and the five excluded ports. The labels start left of the supply amounts. Tobruk takes 50 Ammo + 25 Stores and Other takes 25 Ammo + 10 Stores for blocking one level, consistent with §§55.22–55.24."
+      },
+      "rule_conflicts": [
+        {
+          "case": "24.72",
+          "status": "unresolved",
+          "finding": "September item 057 includes engineer-capable HQ and Commonwealth SGSUs. Rows 10 and 13 list EBn or CSGSU only."
+        },
+        {
+          "case": "24.73",
+          "status": "unresolved",
+          "finding": "The rule includes rough terrain, omitted from the Airfield restriction shared by reference with the strip."
+        },
+        {
+          "case": "24.76",
+          "status": "unresolved",
+          "finding": "The chart pairs basin rebuilding with building an alighting area. The rule requires both flying boat facilities to be built from scratch if destroyed. Do not infer eligibility from the shared entry."
+        },
+        {
+          "case": "24.83",
+          "status": "unresolved",
+          "finding": "Row 7 prints 50 Fuel and one stage versus 150 Fuel and three Construction Segments. Both give 250 Stores."
+        },
+        {
+          "case": "24.84",
+          "status": "unresolved",
+          "finding": "Row 8 prints 10 Fuel versus 30 Fuel for the major-city rebuild in the rule. Both give 50 Stores."
+        },
+        {
+          "case": "24.9",
+          "status": "unresolved",
+          "finding": "Rows 17–18 give 10 Stores for a real dump and 2 CP’s for a fake. The rule gives 20 Stores in Logistics and 3 CP’s for a dummy. The chart also exempts supply dumps from the general §24.21 water cost."
+        }
+      ]
+    }
+  },
+  "reading_sha256": "efce7a224b66759b90e7e609152e34b7ba17d8ed9206570e31557f0afa11bbd6"
+}
