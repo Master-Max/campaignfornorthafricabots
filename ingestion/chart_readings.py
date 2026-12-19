@@ -5,6 +5,7 @@ import json
 import re
 from copy import deepcopy
 from pathlib import Path
+from unicodedata import normalize
 
 import pymupdf
 
@@ -29,6 +30,8 @@ PACKETS = {
                     "f1f8629f3363ebac74a577b605c419cec71c482f5bc512b4b978f0eeeb657ab2"),
     (101, "full"): (("19.5", "39.5", "29.61"),
                     "de9332eb34614f494caf155b36115757c7dfef02bfbabc9353ff01f07f5ec247"),
+    (102, "full"): (("20.3", "21.38", "22.15"),
+                    "c42e53c5658d0ef401f4f884443afd29ddb553f8734f4faf31547260f7078d93"),
     (106, "full"): (("40.4", "42.27", "49.19", "41.39", "45.4", "46.4", "45.5"),
                     "aa082b9f78c52255bf75bef4bad26f7358b0fe82684feef890ed97e2a7337101"),
 }
@@ -120,11 +123,19 @@ def check_notes(chart, spec):
     """Check body, header and result-key references without inventing new notes."""
     body, headers = spec["markers"], spec.get("header_markers", {})
     key = spec.get("note_markers", {})
+    labels = spec.get("marker_notes", {})
+    require(labels.keys() <= body.keys(), "unknown note marker")
     for marker in {"*", "†", "‡"} | body.keys() | headers.keys() | key.keys():
         cells = [[i, j] for i, row in enumerate(chart["rows"], 1)
                  for j, value in enumerate(row, 1) if marker in value]
         columns = [i for i, value in enumerate(chart["columns"], 1) if value and marker in value]
-        notes = [f"notes/{i}" for i, text in enumerate(chart["notes"], 1) if marker in text]
+        if marker in labels:
+            # Raised letters in the body are plain key labels. "f =" also occurs in "Inf =".
+            label = labels[marker]
+            require(label == normalize("NFKC", marker) + " =", "wrong note label")
+            notes = [text for text in chart["notes"] if text.startswith(label)]
+        else:
+            notes = [f"notes/{i}" for i, text in enumerate(chart["notes"], 1) if marker in text]
         require(cells == body.get(marker, []) and all(pair(p) for p in body.get(marker, [])),
                 f"marker locations for {marker}")
         require(columns == headers.get(marker, []), f"header marker locations for {marker}")
@@ -141,6 +152,21 @@ def check_notes(chart, spec):
 def layout(item, spec, left, right, out):
     """Check a recorded change and return the raw disagreement paths it consumes."""
     field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if (item["chart"], field) == ("20.3", "notes"):
+        require(left[field] == a and right[field] == b and len(a) == 10 and len(b) == 9
+                and spec["header_connector"] == {"text": "Requires", "between": [1, 2]}
+                and a[0] == "Requires" and a[1:-1] == b[:-1]
+                and "its ratings." in a[-1] and a[-1].replace("its ratings.", "its rating.") == b[-1]
+                and "Autoblinda 41’s" in a[-1]
+                and scan == a[1:-1] + [a[-1].replace("Autoblinda 41’s", "Autobelinda 41’s")],
+                "replacement key or header connector")
+        out[field] = scan[:]
+        return [f"notes/{i}" for i in range(1, len(a) + 1)]
+    if (item["chart"], field) == ("22.15", "notes/1"):
+        require(left["notes"] == [a] and right["notes"] == [b] and scan == a and a != b
+                and a.replace("Squadron. Only German", "Squadron; Only German") == b,
+                "vehicle repair punctuation")
+        return [field]
     if field == "title" or re.fullmatch(r"(columns|notes)/[1-9][0-9]*", field):
         require(dict(fields(left, spec)).get(field) == a == scan
                 and dict(fields(right, spec)).get(field) == b and a != b

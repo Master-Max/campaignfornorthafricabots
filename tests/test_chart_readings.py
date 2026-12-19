@@ -113,6 +113,7 @@ class AdditionalReadings(unittest.TestCase):
         cls.p99 = cr.load(99)
         cls.p100 = cr.load(100)
         cls.p101 = cr.load(101)
+        cls.p102 = cr.load(102)
         cls.p106 = cr.load(106)
         cls.lower = cr.load(97, panel="lower")
 
@@ -122,6 +123,7 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p99, (1, 25, 500, 4, 5, 5, 0)),
                                  (self.p100, (4, 39, 352, 4, 0, 2, 0)),
                                  (self.p101, (3, 67, 118, 7, 34, 12, 0)),
+                                 (self.p102, (3, 31, 120, 11, 11, 3, 0)),
                                  (self.p106, (7, 23, 171, 8, 5, 5, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
@@ -138,6 +140,8 @@ class AdditionalReadings(unittest.TestCase):
                                   ("17.6", 100, "full"), ("52.8", 100, "full"),
                                   ("40.8", 100, "full"), ("19.5", 101, "full"),
                                   ("39.5", 101, "full"), ("29.61", 101, "full"),
+                                  ("20.3", 102, "full"), ("21.38", 102, "full"),
+                                  ("22.15", 102, "full"),
                                   ("40.4", 106, "full"), ("42.27", 106, "full"),
                                   ("49.19", 106, "full"), ("41.39", 106, "full"),
                                   ("45.4", 106, "full"), ("46.4", 106, "full"),
@@ -518,6 +522,55 @@ class AdditionalReadings(unittest.TestCase):
         self.assertTrue(missions["notes"][3].endswith("Charts 4.6)"))
         self.assertIsNone(cr.report(*self.p101, "39.5", 19, 1)["heading"])
 
+    def test_replacement_key_and_repair_exceptions(self):
+        chart = cr.report(*self.p102, "20.3")
+        self.assertEqual(chart["header_connector"], {"text": "Requires", "between": [1, 2]})
+        self.assertEqual(chart["notes"][0], "Key:")
+        self.assertEqual([d["field"] for d in chart["reader_differences"]],
+                         [f"notes/{i}" for i in range(1, 11)])
+        for i, (mark, row) in enumerate(zip("ᵃᵇᶜᵈᵉᶠᵍ", (2, 3, 5, 6, 8, 10, 18)), 1):
+            self.assertEqual(chart["markers"][mark], [[row, 1]])
+            self.assertTrue(chart["rows"][row-1][0].endswith(mark))
+            self.assertTrue(chart["notes"][i].startswith(chart["marker_notes"][mark]))
+        self.assertIn("its ratings.", chart["notes"][-1])
+        self.assertIn("Autobelinda 41’s", chart["notes"][-1])
+        self.assertEqual(chart["rows"][9][1], "none")
+        self.assertIn("sixth Operations Stage", chart["notes"][6])
+        self.assertEqual(chart["rows"][-1], ["Squadron Ground Support Unit", "1 Inf & Supplies"])
+        self.assertEqual(chart["correction"], "sep1979-047")
+        # Removing the f key must fail even though the abbreviation Inf ends in f.
+        bad = copy.deepcopy(chart)
+        bad["notes"][6] = "Missing label"
+        with self.assertRaisesRegex(ValueError, "note marker"):
+            cr.check_notes(bad, chart)
+        repair = cr.report(*self.p102, "22.15")
+        self.assertEqual(repair["markers"], {"*": [[4, 3]]})
+        self.assertEqual(repair["rows"][0][-1], "None")
+        self.assertEqual(repair["rows"][3:], [["Field", "De", "Tank*", "2 Stores and 2 Fuel"],
+                                              ["Facility", "De", "Tank", "2 Stores and 2 Fuel"]])
+        self.assertIn("Squadron. Only German", repair["notes"][0])
+        self.assertIn("Squadron; Only German", repair["reader_differences"][0]["b"])
+        self.assertIn("repair may not be performed", repair["notes"][0])
+
+    def test_breakdown_all_bands(self):
+        chart = cr.report(*self.p102, "21.38")
+        self.assertEqual(chart["group_spans"], [[1, 9]])
+        self.assertEqual(chart["columns"][-2:], ["71+", "% Breakdown"])
+        self.assertEqual([r[-1] for r in chart["rows"]], ["0", "10", "25", "33", "50", "75"])
+        self.assertNotIn("group_heading", cr.report(*self.p102, "21.38", 1, 10))
+        self.assertEqual(chart["rule_conflict"]["status"], "unresolved")
+        dashes = [[i, j] for i, row in enumerate(chart["rows"], 1)
+                  for j, value in enumerate(row, 1) if value == "-"]
+        self.assertEqual(dashes, chart["coverage"]["dash_positions"])
+        pairs = [a + b for a in "123456" for b in "123456"]
+        for column in list(zip(*chart["rows"]))[:9]:
+            covered = []
+            for cell in column:
+                if cell != "-":
+                    ends = cell.split("...")
+                    covered.extend(pairs[pairs.index(ends[0]):pairs.index(ends[-1]) + 1])
+            self.assertEqual(covered, pairs)
+
     def test_fuel_chart_exact_positions(self):
         fuel = cr.report(*self.p106, "49.19")
         self.assertEqual(fuel["columns"], ["CP’s Expended in Movement", *"1234567"])
@@ -572,7 +625,7 @@ class AdditionalReadings(unittest.TestCase):
                 list(cr.fields(bad, kill))
 
     def test_scan_decisions_and_frozen_captures(self):
-        for meta, result in (self.p100, self.p101, self.p106):
+        for meta, result in (self.p100, self.p101, self.p102, self.p106):
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
                    for r in "ab"}
@@ -601,7 +654,7 @@ class AdditionalReadings(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "source").symlink_to(cr.ROOT / "source", target_is_directory=True)
-            for page in (100, 101, 106):
+            for page in (100, 101, 102, 106):
                 directory = Path(f"data/chart-readings/p{page}")
                 target = root / directory
                 shutil.copytree(cr.ROOT / directory, target)

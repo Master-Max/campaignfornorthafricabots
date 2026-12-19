@@ -1,0 +1,348 @@
+{
+  "page": 102,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "crop_sha256": "d7e13506594d5cd62c76c5be5ff997d23a5ddecd38c5364b5397e1bff56bf8cc",
+  "readers": {
+    "a": "82ecca846e274cb1ee123635eb4bbdae9a49797553d3ed4555f40591c82f4a24",
+    "b": "758cd043b0140bf3e79aed3bf1f3d98f7ece9a73b0597116e1e3ea1b595be690"
+  },
+  "reader_commits": {
+    "a": "5c3397185fc0f8e6195dc74014b0fe7dba243762",
+    "b": "f5f1ac3232f270eadbc5a9ec0d392471bf936fdd"
+  },
+  "disposition": "Read the supplied PDF clockwise before comparing both captures. Checked all three titles and header sets, 120 positions in 31 rows and 11 note blocks. The 11 raw differences are all note addresses. Restore the printed layout and ArmR spelling. Keep the September correction and rule conflicts separate from the printed values. No play ruling.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "20.3",
+      "field": "notes",
+      "a": [
+        "Requires",
+        "Key:",
+        "a = Specifically the Layforce or Special Air Service Brigade.",
+        "b = Specifically units of the Italian 185th Folgore or German Ramcke Brigade.",
+        "c = Whether or not it bears a motorized symbol.",
+        "d = All units except those of the Ramcke Brigade.",
+        "e = Including the Australian Pioneer unit.",
+        "f = Specifically the Commonwealth Player’s one South African Road Construction Battalion and two New Zealand Railroad Construction Battalions. If eliminated, the unit is returned to play as a reinforcement during the sixth Operations Stage after the Operations Stage in which the unit was eliminated.",
+        "g = Only applies if assigning anti-tank TOE Strength Points to headquarters of the 185th Folgore Division and/or the headquarters of the Ramcke Brigade.",
+        "Inf = Infantry. Gun = Artillery, anti-tank or anti-air, whatever its ratings. ArmR = Armored Reconnaissance/Armored Car. Italian ArmR replacement points are always treated as Autoblinda 41’s (ID Code ‘vv’), even if not able to upgrade the unit under the listed Upgrading Armored Car Effectiveness rules (Case 20.5). Lt Tank = Light Tank of the type specified in Case 20.5. This only applies if upgrading the unit. Lt At = Only Italian 47/32 or German 2.8cm or 28/20 Pak anti-tank guns."
+      ],
+      "b": [
+        "Key:",
+        "a = Specifically the Layforce or Special Air Service Brigade.",
+        "b = Specifically units of the Italian 185th Folgore or German Ramcke Brigade.",
+        "c = Whether or not it bears a motorized symbol.",
+        "d = All units except those of the Ramcke Brigade.",
+        "e = Including the Australian Pioneer unit.",
+        "f = Specifically the Commonwealth Player’s one South African Road Construction Battalion and two New Zealand Railroad Construction Battalions. If eliminated, the unit is returned to play as a reinforcement during the sixth Operations Stage after the Operations Stage in which the unit was eliminated.",
+        "g = Only applies if assigning anti-tank TOE Strength Points to headquarters of the 185th Folgore Division and/or the headquarters of the Ramcke Brigade.",
+        "Inf = Infantry. Gun = Artillery, anti-tank or anti-air, whatever its rating. ArmR = Armored Reconnaissance/Armored Car. Italian ArmR replacement points are always treated as Autoblinda 41’s (ID Code ‘vv’), even if not able to upgrade the unit under the listed Upgrading Armored Car Effectiveness rules (Case 20.5). Lt Tank = Light Tank of the type specified in Case 20.5. This only applies if upgrading the unit. Lt At = Only Italian 47/32 or German 2.8cm or 28/20 Pak anti-tank guns."
+      ],
+      "scan": [
+        "Key:",
+        "a = Specifically the Layforce or Special Air Service Brigade.",
+        "b = Specifically units of the Italian 185th Folgore or German Ramcke Brigade.",
+        "c = Whether or not it bears a motorized symbol.",
+        "d = All units except those of the Ramcke Brigade.",
+        "e = Including the Australian Pioneer unit.",
+        "f = Specifically the Commonwealth Player’s one South African Road Construction Battalion and two New Zealand Railroad Construction Battalions. If eliminated, the unit is returned to play as a reinforcement during the sixth Operations Stage after the Operations Stage in which the unit was eliminated.",
+        "g = Only applies if assigning anti-tank TOE Strength Points to headquarters of the 185th Folgore Division and/or the headquarters of the Ramcke Brigade.",
+        "Inf = Infantry. Gun = Artillery, anti-tank or anti-air, whatever its ratings. ArmR = Armored Reconnaissance/Armored Car. Italian ArmR replacement points are always treated as Autobelinda 41’s (ID Code ‘vv’), even if not able to upgrade the unit under the listed Upgrading Armored Car Effectiveness rules (Case 20.5). Lt Tank = Light Tank of the type specified in Case 20.5. This only applies if upgrading the unit. Lt At = Only Italian 47/32 or German 2.8cm or 28/20 Pak anti-tank guns."
+      ],
+      "reason": "A includes Requires as its first note, displacing every note address. The scan places that word between the headings, above the first shaded row. Key and a through g align after removing the connector. The Gun definition ends with ratings as in A. The enlarged ArmR line reads Autobelinda 41’s with an e after b, which both captures omit."
+    },
+    {
+      "chart": "21.38",
+      "field": "column_order",
+      "a": "% Breakdown",
+      "b": "% Breakdown",
+      "scan": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        1
+      ],
+      "reason": "Both captures move the italic percentage result to the left. In print it follows the nine point bands. Restore the heading and all six values together."
+    },
+    {
+      "chart": "22.15",
+      "field": "notes/1",
+      "a": "Supplies = Amount of that number of points of that type of supply. Facility = Major or Minor Repair Facility. Bd = Broken down vehicle. De = Destroyed tank (no other destroyed vehicle points may be repaired). AC = Armored Car. SPA = Self-propelled artillery. TD = Tank Destroyer. *Only destroyed Commonwealth tanks by a Tank Delivery Squadron. Only German tanks by the Mobile Tank Repair Squad. Note: If not indicated on the chart, the repair may not be performed.",
+      "b": "Supplies = Amount of that number of points of that type of supply. Facility = Major or Minor Repair Facility. Bd = Broken down vehicle. De = Destroyed tank (no other destroyed vehicle points may be repaired). AC = Armored Car. SPA = Self-propelled artillery. TD = Tank Destroyer. *Only destroyed Commonwealth tanks by a Tank Delivery Squadron; Only German tanks by the Mobile Tank Repair Squad. Note: If not indicated on the chart, the repair may not be performed.",
+      "scan": "Supplies = Amount of that number of points of that type of supply. Facility = Major or Minor Repair Facility. Bd = Broken down vehicle. De = Destroyed tank (no other destroyed vehicle points may be repaired). AC = Armored Car. SPA = Self-propelled artillery. TD = Tank Destroyer. *Only destroyed Commonwealth tanks by a Tank Delivery Squadron. Only German tanks by the Mobile Tank Repair Squad. Note: If not indicated on the chart, the repair may not be performed.",
+      "reason": "After Squadron the enlarged scan shows a baseline stop without the upper dot of a semicolon. Keep A’s period before Only German tanks and retain B’s alternative in the comparison."
+    }
+  ],
+  "charts": {
+    "20.3": {
+      "shape": [
+        20,
+        2
+      ],
+      "group_spans": [],
+      "header_connector": {
+        "text": "Requires",
+        "between": [
+          1,
+          2
+        ]
+      },
+      "markers": {
+        "ᵃ": [
+          [
+            2,
+            1
+          ]
+        ],
+        "ᵇ": [
+          [
+            3,
+            1
+          ]
+        ],
+        "ᶜ": [
+          [
+            5,
+            1
+          ]
+        ],
+        "ᵈ": [
+          [
+            6,
+            1
+          ]
+        ],
+        "ᵉ": [
+          [
+            8,
+            1
+          ]
+        ],
+        "ᶠ": [
+          [
+            10,
+            1
+          ]
+        ],
+        "ᵍ": [
+          [
+            18,
+            1
+          ]
+        ]
+      },
+      "marker_notes": {
+        "ᵃ": "a =",
+        "ᵇ": "b =",
+        "ᶜ": "c =",
+        "ᵈ": "d =",
+        "ᵉ": "e =",
+        "ᶠ": "f =",
+        "ᵍ": "g ="
+      },
+      "note_markers": {
+        "Key:": [
+          "notes/1"
+        ],
+        "Inf =": [
+          "notes/9"
+        ],
+        "Gun =": [
+          "notes/9"
+        ],
+        "ArmR =": [
+          "notes/9"
+        ],
+        "Lt Tank =": [
+          "notes/9"
+        ],
+        "Lt At =": [
+          "notes/9"
+        ]
+      },
+      "unit": "Replacement Points required for one replacement TOE Strength Point of the listed type",
+      "cases": [
+        "20.3",
+        "20.4",
+        "20.5",
+        "34.82"
+      ],
+      "finding": "Left. Requires joins the two headings. Rows 10, 11 and 16 wrap within their cells. The seven raised letters refer to the separate lower-case entries in the key. Row 10 prints none and note f specifies return during the sixth Operations Stage after elimination. Row 18 prints 1 Lt AT. The key uses Lt At and note g limits assignment to the two named headquarters. Keep the Italian ArmR code ‘vv’ and the upgrading conditions. No blank cells or duplicate rows.",
+      "correction": "sep1979-047",
+      "correction_scope": "September scan p. 1 right, §20.3, instructs readers to ignore the SGSU entry in row 20 and refers to §34.82. No Replacement Points are required. Retain the original 1 Inf & Supplies in the transcription."
+    },
+    "21.38": {
+      "shape": [
+        6,
+        10
+      ],
+      "group_spans": [
+        [
+          1,
+          9
+        ]
+      ],
+      "capture_group_spans": [
+        [
+          2,
+          10
+        ]
+      ],
+      "markers": {},
+      "note_markers": {
+        "% Breakdown =": [
+          "notes/1"
+        ],
+        "BAR (": [
+          "notes/1"
+        ],
+        "Hot Weather:": [
+          "notes/1"
+        ],
+        "Sandstorms:": [
+          "notes/1"
+        ]
+      },
+      "unit": "Percentage of that vehicle type breaking down by accumulated Breakdown Points and sequential two-die label",
+      "cases": [
+        "21.11",
+        "21.13",
+        "21.31",
+        "21.32",
+        "21.37",
+        "21.38"
+      ],
+      "finding": "Upper right. The group ends at 71+. The rightmost column prints 0, 10, 25, 33, 50 and 75. The note makes BAR and weather cumulative, with a one-column shift right for Hot Weather and a conditional one-column shift right for Sandstorms. It excludes motorcycles and artillery with inherent transport as examples. Compare the separate §21.11 HQ exemption on PDF p. 45.",
+      "coverage": {
+        "method": "Each of the nine bands covers the 36 sequential labels 11 through 66 once in order. The 54 positions comprise 35 ranges, seven single labels and 12 dashes. No blanks or duplicate rows.",
+        "positions": 324,
+        "exceptions": [],
+        "dash_positions": [
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      "rule_conflict": {
+        "case": "21.37",
+        "status": "unresolved",
+        "chart": "At least 50% of accumulated Breakdown Points acquired in map sections containing Sandstorms.",
+        "rule": "PDF p. 34, §21.37d measures at least 50% of movement in Capability Points expended on a map with Sandstorms."
+      }
+    },
+    "22.15": {
+      "shape": [
+        5,
+        4
+      ],
+      "group_spans": [],
+      "markers": {
+        "*": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "note_markers": {
+        "Supplies =": [
+          "notes/1"
+        ],
+        "Facility =": [
+          "notes/1"
+        ],
+        "Bd =": [
+          "notes/1"
+        ],
+        "De =": [
+          "notes/1"
+        ],
+        "AC =": [
+          "notes/1"
+        ],
+        "SPA =": [
+          "notes/1"
+        ],
+        "TD =": [
+          "notes/1"
+        ],
+        "Note:": [
+          "notes/1"
+        ]
+      },
+      "unit": "Points of each listed supply expended before the repair attempt",
+      "cases": [
+        "22.15",
+        "22.21",
+        "22.31",
+        "22.6",
+        "22.7"
+      ],
+      "finding": "Lower right. The five location, state and vehicle combinations are distinct. None in row 1 is a printed cost. The final note bars unlisted repairs. Rows 4 and 5 both print 2 Stores and 2 Fuel. Only Field, De, Tank* carries the restrictions for the Commonwealth Tank Delivery Squadron and German Mobile Tank Repair Squad. No blanks or dashes.",
+      "rule_conflict": {
+        "case": "22.31",
+        "status": "unresolved",
+        "chart": "Facility means Major or Minor Repair Facility.",
+        "rule": "PDF p. 35, §22.31 names Temporary and Major Facilities."
+      }
+    }
+  },
+  "reading_sha256": "aae1ab5f635c2c08d595c89e1d6243d718031a43ee63fa617c658d452f0e482f"
+}
