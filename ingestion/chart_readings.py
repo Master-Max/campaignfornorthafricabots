@@ -29,6 +29,8 @@ PACKETS = {
                     "f1f8629f3363ebac74a577b605c419cec71c482f5bc512b4b978f0eeeb657ab2"),
     (101, "full"): (("19.5", "39.5", "29.61"),
                     "de9332eb34614f494caf155b36115757c7dfef02bfbabc9353ff01f07f5ec247"),
+    (106, "full"): (("40.4", "42.27", "49.19", "41.39", "45.4", "46.4", "45.5"),
+                    "aa082b9f78c52255bf75bef4bad26f7358b0fe82684feef890ed97e2a7337101"),
 }
 
 
@@ -62,7 +64,10 @@ def fields(chart, spec):
     require(isinstance(chart["title"], str) and chart["title"].strip(), "missing title")
     yield "title", chart["title"]
     for name in ("columns", "notes", "uncertainties"):
-        require(strings(chart[name]) and all(s.strip() for s in chart[name]), f"invalid {name}")
+        require(strings(chart[name]), f"invalid {name}")
+        blanks = spec.get("blank_columns", []) if name == "columns" else []
+        require([i for i, s in enumerate(chart[name], 1) if not s.strip()] == blanks
+                and all(chart[name][i - 1] == "" for i in blanks), f"invalid {name}")
         for index, value in enumerate(chart[name], 1):
             yield f"{name}/{index}", value
     require(len(chart["columns"]) == width, "column count")
@@ -136,6 +141,12 @@ def check_notes(chart, spec):
 def layout(item, spec, left, right, out):
     """Check a recorded change and return the raw disagreement paths it consumes."""
     field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if field == "title" or re.fullmatch(r"(columns|notes)/[1-9][0-9]*", field):
+        require(dict(fields(left, spec)).get(field) == a == scan
+                and dict(fields(right, spec)).get(field) == b and a != b
+                and a.replace("Manuever", "Maneuver").replace("MANUEVER", "MANEUVER") == b,
+                "unexpected spelling difference")
+        return [field]
     if field == "column_order":
         require(left["columns"] == right["columns"] and left["columns"][0] == a == b
                 and scan == [*range(2, len(left["columns"]) + 1), 1], "column order")

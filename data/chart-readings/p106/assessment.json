@@ -1,0 +1,189 @@
+{
+  "page": 106,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "crop_sha256": "48f6fd2da9cdbf8b5a4dcb243e53fd0e7e910e2861241d05e989232ae8de148b",
+  "readers": {
+    "a": "c3042c3107c6beb9351ca6006cdea363253b7414a4582245eeca234790da7cba",
+    "b": "bef5dbed91f427e1724d683a47bddd170e0a5e246ec27b90328e7b7402cdbb9b"
+  },
+  "reader_commits": {
+    "a": "9bd6a111febcb952360344cf5c8751b9d29661dc",
+    "b": "4d338a9e9859c7be2b765c886575f0dbb0ad3e65"
+  },
+  "disposition": "Checked the upright original scan, seven titles and heading sets, 171 positions in 23 rows and eight notes. Five differing fields preserve the printed spelling in A. No body differences. The fuel conflict remains open and September corrects the flak chart.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "45.4",
+      "field": "title",
+      "a": "AIR-AIR COMBAT MANUEVER ADJUSTMENT CHART",
+      "b": "AIR-AIR COMBAT MANEUVER ADJUSTMENT CHART",
+      "scan": "AIR-AIR COMBAT MANUEVER ADJUSTMENT CHART",
+      "reason": "The scan prints U before E in MANUEVER."
+    },
+    {
+      "chart": "45.4",
+      "field": "columns/1",
+      "a": "Manuever Differential:",
+      "b": "Maneuver Differential:",
+      "scan": "Manuever Differential:",
+      "reason": "The scan prints Manuever here, with u before e."
+    },
+    {
+      "chart": "45.4",
+      "field": "notes/1",
+      "a": "Manuever Differential: The absolute difference between the Manuever Ratings of the two planes.",
+      "b": "Maneuver Differential: The absolute difference between the Maneuver Ratings of the two planes.",
+      "scan": "Manuever Differential: The absolute difference between the Manuever Ratings of the two planes.",
+      "reason": "The scan prints Manuever here, with u before e."
+    },
+    {
+      "chart": "45.4",
+      "field": "notes/2",
+      "a": "Adjustment: The amount added to (subtracted from) the TacAir Rating of the plane with the higher (lower) Manuever Rating in the Air-Air combat.",
+      "b": "Adjustment: The amount added to (subtracted from) the TacAir Rating of the plane with the higher (lower) Maneuver Rating in the Air-Air combat.",
+      "scan": "Adjustment: The amount added to (subtracted from) the TacAir Rating of the plane with the higher (lower) Manuever Rating in the Air-Air combat.",
+      "reason": "The scan prints Manuever here, with u before e."
+    },
+    {
+      "chart": "45.5",
+      "field": "notes/1",
+      "a": "Adj TacAir Diff: The result of subtracting the defender’s (modified) TacAir Rating from the total of the attacker’s (modified) TacAir Rating plus the Manuever Adjustment (which may be a negative number) for those two planes. Kill: A dice roll, read sequentially, equal to or less than that number results in the elimination of the defending plane. na = The defending plane may never be eliminated.",
+      "b": "Adj TacAir Diff: The result of subtracting the defender’s (modified) TacAir Rating from the total of the attacker’s (modified) TacAir Rating plus the Maneuver Adjustment (which may be a negative number) for those two planes. Kill: A dice roll, read sequentially, equal to or less than that number results in the elimination of the defending plane. na = The defending plane may never be eliminated.",
+      "scan": "Adj TacAir Diff: The result of subtracting the defender’s (modified) TacAir Rating from the total of the attacker’s (modified) TacAir Rating plus the Manuever Adjustment (which may be a negative number) for those two planes. Kill: A dice roll, read sequentially, equal to or less than that number results in the elimination of the defending plane. na = The defending plane may never be eliminated.",
+      "reason": "The scan prints Manuever here, with u before e."
+    }
+  ],
+  "charts": {
+    "40.4": {
+      "shape": [
+        1,
+        7
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Maximum successful die roll by distance in hexes",
+      "cases": [
+        "40.4"
+      ],
+      "finding": "Upper left. Distances 0...2 through 11...15 correspond to decreasing thresholds from 6 to 1."
+    },
+    "42.27": {
+      "shape": [
+        1,
+        11
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Battalion-equivalents revealed or All",
+      "cases": [
+        "42.27"
+      ],
+      "finding": "Left below Scramble. Add one per four planes completing the missions, ignoring fractions. All at 13+ reveals every unit regardless of size-equivalency."
+    },
+    "49.19": {
+      "shape": [
+        14,
+        8
+      ],
+      "group_spans": [
+        [
+          2,
+          8
+        ]
+      ],
+      "markers": {},
+      "unit": "Fuel Points consumed by each vehicle",
+      "cases": [
+        "49.13",
+        "49.19"
+      ],
+      "finding": "Upper right. The chart prints 49.19. The same number in the body on PDF p. 67 concerns use of fuel by either player. Compare §49.13 separately. September items 096 and 097 specify rate 1 for trucks and Recce/AC and limit the Note to land units. Neither settles partial groups.",
+      "note_markers": {
+        "#": [
+          "notes/1"
+        ]
+      },
+      "coverage": {
+        "positions": 98,
+        "method": "Every printed amount equals movement CP × rate / 5 exactly. Rows 1–4 retain one decimal place.",
+        "whole_groups": 70,
+        "partial_groups": 28
+      },
+      "rule_conflict": {
+        "case": "49.13",
+        "page": 67,
+        "status": "unresolved",
+        "finding": "The rule charges the full rate per five movement CP or fraction per TOE Strength Point. At 1 CP and rate 4 the chart prints 0.8 per vehicle. The rule example charges 12 Fuel Points for 12 CP at rate 4. There is no 12 CP row. No precedence or interpolation assumed."
+      }
+    },
+    "41.39": {
+      "shape": [
+        1,
+        8
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Maximum successful mining die roll",
+      "cases": [
+        "41.39"
+      ],
+      "finding": "Middle left. Use the average Bombload of the six planes. The first result is zero."
+    },
+    "45.4": {
+      "shape": [
+        1,
+        7
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "TacAir Rating adjustment by absolute rating difference",
+      "cases": [
+        "45.4"
+      ],
+      "finding": "Lower left. The title, heading and both notes print Manuever. The adjustment is added for the higher rating and subtracted for the lower."
+    },
+    "46.4": {
+      "shape": [
+        4,
+        2
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Column shifts in favor of the AA player",
+      "cases": [
+        "46.3",
+        "46.4"
+      ],
+      "finding": "Middle right. September 1979 print p. 2, column 3 (sep1979-095) calls this chart wrong and directs readers to the notes below 46.3 on PDF p. 108. Preserve the four original rows for comparison.",
+      "correction": "sep1979-095"
+    },
+    "45.5": {
+      "shape": [
+        1,
+        18
+      ],
+      "group_spans": [
+        [
+          2,
+          18
+        ]
+      ],
+      "markers": {},
+      "unit": "Maximum sequential dice roll for a kill or na",
+      "cases": [
+        "45.5"
+      ],
+      "finding": "Bottom. The stub above Kill: is blank. Preserve the negative bands in printed order and the plus signs. The single note continues across two columns. The na result excludes elimination.",
+      "blank_columns": [
+        1
+      ]
+    }
+  },
+  "reading_sha256": "7bc19ae3374f6cd63f648946a49bb8ee09a58e4619c6c53e4eaea14abda06ab1"
+}

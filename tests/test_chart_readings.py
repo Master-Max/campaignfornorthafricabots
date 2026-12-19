@@ -3,6 +3,7 @@ import json
 import shutil
 import tempfile
 import unittest
+from fractions import Fraction
 from pathlib import Path
 
 from campaign import chart_readings as cr
@@ -112,6 +113,7 @@ class AdditionalReadings(unittest.TestCase):
         cls.p99 = cr.load(99)
         cls.p100 = cr.load(100)
         cls.p101 = cr.load(101)
+        cls.p106 = cr.load(106)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
@@ -120,6 +122,7 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p99, (1, 25, 500, 4, 5, 5, 0)),
                                  (self.p100, (4, 39, 352, 4, 0, 2, 0)),
                                  (self.p101, (3, 67, 118, 7, 34, 12, 0)),
+                                 (self.p106, (7, 23, 171, 8, 5, 5, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -134,7 +137,11 @@ class AdditionalReadings(unittest.TestCase):
                                   ("15.79", 99, "full"), ("17.4", 100, "full"),
                                   ("17.6", 100, "full"), ("52.8", 100, "full"),
                                   ("40.8", 100, "full"), ("19.5", 101, "full"),
-                                  ("39.5", 101, "full"), ("29.61", 101, "full")):
+                                  ("39.5", 101, "full"), ("29.61", 101, "full"),
+                                  ("40.4", 106, "full"), ("42.27", 106, "full"),
+                                  ("49.19", 106, "full"), ("41.39", 106, "full"),
+                                  ("45.4", 106, "full"), ("46.4", 106, "full"),
+                                  ("45.5", 106, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -511,8 +518,61 @@ class AdditionalReadings(unittest.TestCase):
         self.assertTrue(missions["notes"][3].endswith("Charts 4.6)"))
         self.assertIsNone(cr.report(*self.p101, "39.5", 19, 1)["heading"])
 
+    def test_fuel_chart_exact_positions(self):
+        fuel = cr.report(*self.p106, "49.19")
+        self.assertEqual(fuel["columns"], ["CP’s Expended in Movement", *"1234567"])
+        self.assertEqual(fuel["group_spans"], [[2, 8]])
+        self.assertEqual([r[0] for r in fuel["rows"]],
+                         "1 2 3 4 5 10 15 20 25 30 35 40 45 50".split())
+        self.assertEqual(fuel["rule_conflict"]["case"], "49.13")
+        self.assertEqual(fuel["rule_conflict"]["status"], "unresolved")
+        whole = partial = 0
+        for i, row in enumerate(fuel["rows"], 1):
+            cp = int(row[0])
+            self.assertNotIn("group_heading", cr.report(*self.p106, "49.19", i, 1))
+            for rate in range(1, 8):
+                cell = cr.report(*self.p106, "49.19", i, rate + 1)
+                self.assertEqual(cell["group_heading"], "Vehicle’s Fuel Consumption Rate")
+                self.assertEqual(cell["heading"], str(rate))
+                self.assertRegex(cell["value"], r"^[0-9]+[.][0-9]$" if cp < 5 else r"^[0-9]+$")
+                amount = Fraction(cell["value"])
+                self.assertEqual(amount, Fraction(cp * rate, 5))
+                if cp % 5:
+                    partial += 1
+                    self.assertLess(amount, rate)
+                else:
+                    whole += 1
+                    self.assertEqual(amount, (cp // 5) * rate)
+        self.assertEqual((whole, partial), (70, 28))
+        self.assertEqual(fuel["coverage"]["positions"], whole + partial)
+
+    def test_air_panels_and_spelling(self):
+        for case, values in (("40.4", "Scramble 6 5 4 3 2 1"),
+                             ("42.27", "Reveal: 0 1 2 3 4 5 6 7 8 All"),
+                             ("45.4", "Adjustment: 0 1 2 3 4 5"),
+                             ("45.5", "Kill: na 11 12 13 14 15 16 22 24 26 32 34 36 43 46 53 56")):
+            self.assertEqual(cr.report(*self.p106, case, 1)["values"], values.split())
+        self.assertEqual(cr.report(*self.p106, "41.39", 1)["values"], ["Harbor Mined:", *"0123456"])
+        flak = cr.report(*self.p106, "46.4")
+        self.assertEqual(flak["correction"], "sep1979-095")
+        self.assertEqual(flak["rows"], [["1 to 23", "0"], ["24 to 47", "1"],
+                                        ["48 to 71", "2"], ["72 or more", "3"]])
+        kill = cr.report(*self.p106, "45.5", 1, 3)
+        self.assertEqual((kill["group_heading"], kill["heading"]), ("Adj TacAir Diff:", "-5...-12"))
+        self.assertEqual(kill["columns"][:5], ["", "-13 or less", "-5...-12", "-2...-4", "-1"])
+        self.assertEqual(kill["columns"][-1], "+12 or more")
+        self.assertEqual(kill["group_spans"], [[2, 18]])
+        for item in self.p106[0]["resolutions"]:
+            self.assertIn("manuever", item["scan"].lower())
+            self.assertIn("maneuver", item["b"].lower())
+        for first, second in ((" ", "-13 or less"), ("", ""), ("Kill:", "-13 or less")):
+            bad = copy.deepcopy(self.p106[1]["45.5"])
+            bad["columns"][:2] = [first, second]
+            with self.assertRaisesRegex(ValueError, "invalid columns"):
+                list(cr.fields(bad, kill))
+
     def test_scan_decisions_and_frozen_captures(self):
-        for meta, result in (self.p100, self.p101):
+        for meta, result in (self.p100, self.p101, self.p106):
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
                    for r in "ab"}
@@ -541,7 +601,7 @@ class AdditionalReadings(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "source").symlink_to(cr.ROOT / "source", target_is_directory=True)
-            for page in (100, 101):
+            for page in (100, 101, 106):
                 directory = Path(f"data/chart-readings/p{page}")
                 target = root / directory
                 shutil.copytree(cr.ROOT / directory, target)
