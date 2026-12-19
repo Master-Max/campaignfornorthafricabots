@@ -1,0 +1,29 @@
+{
+  "task": "S04",
+  "status": "incomplete; independent review and acceptance pending",
+  "source_revision": "c81865cb62854b1aa1c64d3451c49102ffb405af",
+  "source": "source/CampaignNorthAfrica.pdf",
+  "direct_print_checks": {
+    "page_7": "Section 4.1 says 01xx overlays 39xx of the preceding sheet; its diagram orders sheets A to E west to east.",
+    "page_72": "The note below chart 37.42 says corresponding numbers on adjacent sections are 33 hexes apart, giving D4102 versus C4102 and E4102 as examples.",
+    "printed_seam_ids_checked": [],
+    "printed_seam_ids_checked_count": 0,
+    "edge_crops": "Not completed; no edge address is claimed as read."
+  },
+  "existing_alias_inventory_not_source_verification": {
+    "source": "data/map/stitch.json",
+    "AB": 28,
+    "BC": 25,
+    "CD": 21,
+    "DE": 17,
+    "total": 91,
+    "pattern": "Odd first-pair rows: western xx34 to eastern xx01; canonical ID is eastern.",
+    "status": "Derived inventory only; extent, printable double coverage, clipping, and ownership require direct print checks."
+  },
+  "unresolved": [
+    "Directly read and enumerate both original edges of all four seams, including clipped and illegible marks.",
+    "Verify parity, actual spacing and double coverage against the original edge crops.",
+    "Resolve the conflict between the p7 01xx/39xx instruction and the p72 33-hex note using the original panels; do not assume either instruction has been adjudicated.",
+    "Distinguish printed overlay direction from the atlas canonical ownership convention."
+  ]
+}
