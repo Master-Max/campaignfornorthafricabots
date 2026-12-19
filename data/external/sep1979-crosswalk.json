@@ -1,0 +1,1872 @@
+{
+  "status": "assisted comparison only, independent review pending",
+  "print_source": {
+    "id": "spi-sep1979-scan",
+    "url": "https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf",
+    "sha256": "293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e"
+  },
+  "retyping_source": {
+    "id": "spi-sep1979",
+    "sha256": "5db539e1fac4aea3ef152370fb732f1938307fe4b2d47ad93eb605db0a09f0fb"
+  },
+  "index_sha256": "d8383dbbfb698f0c17fbf6dc92e3b320a5bcec773f6e5e36d1e8517105c70b11",
+  "columns": [
+    {
+      "page": 1,
+      "column": 1,
+      "clip_pt": [
+        27,
+        27,
+        209,
+        767
+      ],
+      "rgb_sha256": "86f1e4cae25fc8ee84032fc74699d72218d8ecac6d5d16bde3988c3f38c20bd2"
+    },
+    {
+      "page": 1,
+      "column": 2,
+      "clip_pt": [
+        212,
+        27,
+        397,
+        767
+      ],
+      "rgb_sha256": "28366de8acebb7170e193a82b607bb6bec1ed47f889df83a6ef29062bab31127"
+    },
+    {
+      "page": 1,
+      "column": 3,
+      "clip_pt": [
+        398,
+        27,
+        582,
+        767
+      ],
+      "rgb_sha256": "18749dfd76358c59766b4182abea60515c603d897e402737b77ceb39473ff7fa"
+    },
+    {
+      "page": 2,
+      "column": 1,
+      "clip_pt": [
+        18,
+        27,
+        199,
+        767
+      ],
+      "rgb_sha256": "186961c12f5900e9449b8420411a4c0dbc296118e248f7982ca9fed1a911731b"
+    },
+    {
+      "page": 2,
+      "column": 2,
+      "clip_pt": [
+        199,
+        27,
+        388,
+        767
+      ],
+      "rgb_sha256": "eaf8a45f98224bd1761ca1dafdd1c7f261dbf463d231bdd7ab611b17325b3f29"
+    },
+    {
+      "page": 2,
+      "column": 3,
+      "clip_pt": [
+        389,
+        27,
+        578,
+        767
+      ],
+      "rgb_sha256": "a4af4937c2d19562381a6b01e881f8e99a0d6cef2177654fe166484c5a6e4edc"
+    },
+    {
+      "page": 4,
+      "column": 1,
+      "clip_pt": [
+        18,
+        27,
+        199,
+        203
+      ],
+      "rgb_sha256": "1401097180d35b982534f0b9434c6597f80ebc428d8e2e6e5c210a2b7751120b"
+    },
+    {
+      "page": 4,
+      "column": 2,
+      "clip_pt": [
+        199,
+        27,
+        388,
+        203
+      ],
+      "rgb_sha256": "259f7785ae1788765a2b0de2fe828d867b372aa828c688c116f58499b409ab23"
+    },
+    {
+      "page": 4,
+      "column": 3,
+      "clip_pt": [
+        385,
+        27,
+        578,
+        203
+      ],
+      "rgb_sha256": "2193c0c864ba89c8cf427ea71ae70524a4a92e923668dc70bc68fca005dffa57"
+    }
+  ],
+  "outside_entries": [
+    {
+      "page": 1,
+      "column": 1,
+      "locator": "Title spanning columns 1–2",
+      "print": "ADDENDA, September 1979",
+      "retyping": "ERRATA, same date",
+      "index": "Outside entry count."
+    },
+    {
+      "page": 1,
+      "column": 1,
+      "locator": "A BRIEF NOTE before MAPS",
+      "print": "Encourages initiative in addressing errors.",
+      "retyping": "Also present.",
+      "index": "Excluded. MAPS introduces 001 and RULES introduces 002 onward."
+    },
+    {
+      "page": 1,
+      "column": 1,
+      "locator": "4.44b preamble before item 1",
+      "print": "All six items concern OA charts, reinforcement tables and other OB information.",
+      "retyping": "Same scope.",
+      "index": "Shared by 009–014."
+    },
+    {
+      "page": 3,
+      "locator": "Upper and lower formation tables",
+      "print": "61st Sirte and 62nd Marmarica",
+      "retyping": "Absent",
+      "index": "Referenced by 009. Cells and notes outside this comparison."
+    },
+    {
+      "page": 4,
+      "locator": "Formation table below three columns",
+      "print": "63rd Cirene",
+      "retyping": "Absent",
+      "index": "Referenced by 009. Cells and notes outside this comparison."
+    }
+  ],
+  "entries": [
+    {
+      "id": "sep1979-001",
+      "page": 1,
+      "column": 1,
+      "y_pt": 234,
+      "locator": "Map \"D\": Hexside 2228/2328",
+      "designation": "map",
+      "print_summary": "Escarpment at the named side.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-002",
+      "page": 1,
+      "column": 1,
+      "y_pt": 269,
+      "locator": "3.0",
+      "designation": "clarification",
+      "print_summary": "Air bombardment pinning, especially reserve status, points to 41.9.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      },
+      "note": "Index omits special mention of reserve status."
+    },
+    {
+      "id": "sep1979-003",
+      "page": 1,
+      "column": 1,
+      "y_pt": 317,
+      "locator": "3.36",
+      "designation": "clarification",
+      "print_summary": "Zero combat HQ distinguished from parenthesized HQ allowed to defend under 15.17.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      },
+      "note": "Index does not state permission to defend."
+    },
+    {
+      "id": "sep1979-004",
+      "page": 1,
+      "column": 1,
+      "y_pt": 355,
+      "locator": "3.4",
+      "designation": "clarification of definition of Units with Parenthesized Strengths",
+      "print_summary": "Attacked alone or with only other parenthesized strengths.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-005",
+      "page": 1,
+      "column": 1,
+      "y_pt": 403,
+      "locator": "4.3",
+      "designation": "note",
+      "print_summary": "No separate loose chart sheets.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-006",
+      "page": 1,
+      "column": 1,
+      "y_pt": 424,
+      "locator": "4.4b",
+      "designation": "addition",
+      "print_summary": "Z506 range 110.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      },
+      "note": "Both sources label this 4.4b. No expansion to a different case."
+    },
+    {
+      "id": "sep1979-007",
+      "page": 1,
+      "column": 1,
+      "y_pt": 435,
+      "locator": "4.43a)",
+      "designation": "important omission",
+      "print_summary": "28/2 42d RTR (1 Army) T: 4M. 64/2 WD 32nd Army Tank Bde (2) Tpt: 20/15. In 76/2 replace 2/68 reference with 64/2 WD.",
+      "retyping": {
+        "page": 1,
+        "column": 1
+      },
+      "difference": {
+        "print": "Tpt: 20/15",
+        "retyping": "Colon follows 20/15 in retyped table.",
+        "index": "Same values. Both PDFs include the closing parenthesis in 4.43a)."
+      }
+    },
+    {
+      "id": "sep1979-008",
+      "page": 1,
+      "column": 1,
+      "y_pt": 525,
+      "locator": "4.44a",
+      "designation": "important omission",
+      "print_summary": "Gladiator fuel rating 1.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-009",
+      "page": 1,
+      "column": 1,
+      "y_pt": 596,
+      "locator": "4.44b",
+      "designation": "important ommissions and corrections",
+      "print_summary": "Sirte, Cirene and Marmarica sheets on pp. 3–4. Dispensable if no scenario before February 1941.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "item": "1",
+      "difference": {
+        "print": "Explicit pointer to pages 3 and 4.",
+        "retyping": "See below, but the tables are absent.",
+        "index": "No page pointer or explicit conditional permission to ignore the divisions."
+      }
+    },
+    {
+      "id": "sep1979-010",
+      "page": 1,
+      "column": 1,
+      "y_pt": 661,
+      "locator": "4.44b",
+      "designation": "important ommissions and corrections",
+      "print_summary": "CW 1st Buffs and 1st Hampshires assigned to Matruh Garrison at campaign and Italian scenario start.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "item": "2"
+    },
+    {
+      "id": "sep1979-011",
+      "page": 1,
+      "column": 1,
+      "y_pt": 691,
+      "locator": "4.44b",
+      "designation": "important ommissions and corrections",
+      "print_summary": "French Motor Marine Company arrives D.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "item": "3"
+    },
+    {
+      "id": "sep1979-012",
+      "page": 1,
+      "column": 1,
+      "y_pt": 711,
+      "locator": "4.44b",
+      "designation": "important ommissions and corrections",
+      "print_summary": "CW air legend reconnaissance R replaces F.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "item": "4",
+      "note": "Both spell the replacement Reconaissance. R is clear."
+    },
+    {
+      "id": "sep1979-013",
+      "page": 1,
+      "column": 1,
+      "y_pt": 741,
+      "locator": "4.44b",
+      "designation": "important ommissions and corrections",
+      "print_summary": "Re.2000 characteristics likely included accidentally. Absence from scenarios and reinforcements tentative.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "item": "5",
+      "continues": {
+        "page": 1,
+        "column": 2,
+        "subject": "Scenario and reinforcement caveat"
+      },
+      "note": "Tentative wording applies to lack of appearances too."
+    },
+    {
+      "id": "sep1979-014",
+      "page": 1,
+      "column": 2,
+      "y_pt": 132,
+      "locator": "4.44b",
+      "designation": "important ommissions and corrections",
+      "print_summary": "German non-divisional 362 Artillery Battery x replaces anti-tank w.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "item": "6",
+      "note": "Index omits the non-divisional context and meaning of w."
+    },
+    {
+      "id": "sep1979-015",
+      "page": 1,
+      "column": 2,
+      "y_pt": 160,
+      "locator": "4.44c",
+      "designation": "correction",
+      "print_summary": "Bf.109E lacks D. Bf.110 fighter maneuver 32 at night only, otherwise 30.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-016",
+      "page": 1,
+      "column": 2,
+      "y_pt": 199,
+      "locator": "4.46",
+      "designation": "note",
+      "print_summary": "Long case, explanation deferred.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-017",
+      "page": 1,
+      "column": 2,
+      "y_pt": 230,
+      "locator": "4.47",
+      "designation": "Axis Booklet",
+      "print_summary": "A9 Cruiser protection omitted in Axis chart, CW gives 1. Standard BAR in 21.14.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "note": "21.14 concerns BAR, distinct from the missing protection rating."
+    },
+    {
+      "id": "sep1979-018",
+      "page": 1,
+      "column": 2,
+      "y_pt": 286,
+      "locator": "4.49",
+      "designation": "important ommission / important correction",
+      "print_summary": "CPA 7.62cm Pak(R) 15 and Marder 25. German PzIIIE 25 1 - 4 - 3 4/4 3 0.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-019",
+      "page": 1,
+      "column": 2,
+      "y_pt": 334,
+      "locator": "8.17",
+      "designation": "correction",
+      "print_summary": "Line 3 %150 replaces %50.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      },
+      "note": "Index moves percent signs after digits."
+    },
+    {
+      "id": "sep1979-020",
+      "page": 1,
+      "column": 2,
+      "y_pt": 354,
+      "locator": "8.23",
+      "designation": "correction",
+      "print_summary": "8.23 replaces 8.22.",
+      "retyping": {
+        "page": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-021",
+      "page": 1,
+      "column": 2,
+      "y_pt": 375,
+      "locator": "8.37",
+      "designation": "correction, Terrain Effects Chart / important correction",
+      "print_summary": "Footnote 4 Major City instead of Swamp. Footnote 8 governs tracks, half terrain cost instead of 1 CP.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-022",
+      "page": 1,
+      "column": 2,
+      "y_pt": 432,
+      "locator": "8.71",
+      "designation": "clarification",
+      "print_summary": "Axis rail use per late 54.4.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-023",
+      "page": 1,
+      "column": 2,
+      "y_pt": 470,
+      "locator": "8.73",
+      "designation": "additional rule",
+      "print_summary": "Rail movement precludes reorganization points that stage.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-024",
+      "page": 1,
+      "column": 2,
+      "y_pt": 500,
+      "locator": "8.86",
+      "designation": "important correction",
+      "print_summary": "Reinforcements may move on arrival stage.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-025",
+      "page": 1,
+      "column": 2,
+      "y_pt": 538,
+      "locator": "8.97",
+      "designation": "clarification",
+      "print_summary": "Second sentence permits detaching trucks with detached units.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      },
+      "note": "Second-sentence scope omitted from index."
+    },
+    {
+      "id": "sep1979-026",
+      "page": 1,
+      "column": 2,
+      "y_pt": 585,
+      "locator": "8.99",
+      "designation": "note",
+      "print_summary": "Marker guidance mostly advisory.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-027",
+      "page": 1,
+      "column": 2,
+      "y_pt": 625,
+      "locator": "9.16",
+      "designation": "correction",
+      "print_summary": "Third paragraph c replaces a.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-028",
+      "page": 1,
+      "column": 2,
+      "y_pt": 646,
+      "locator": "10.3",
+      "designation": "clarification",
+      "print_summary": "Non-phasing player excluded.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-029",
+      "page": 1,
+      "column": 2,
+      "y_pt": 666,
+      "locator": "11.32",
+      "designation": "correction",
+      "print_summary": "Line 3 multiplication sign replaces plus.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      },
+      "difference": {
+        "print": "×",
+        "retyping": "x",
+        "index": "Interprets as multiplication."
+      }
+    },
+    {
+      "id": "sep1979-030",
+      "page": 1,
+      "column": 2,
+      "y_pt": 687,
+      "locator": "12.44",
+      "designation": "important clarification",
+      "print_summary": "Artillery targets specific units, usually battalion equivalents. Pin affects target alone.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-031",
+      "page": 1,
+      "column": 3,
+      "y_pt": 40,
+      "locator": "14.47",
+      "designation": "important correction",
+      "print_summary": "SP guns use normal armor protection. Barraging Back prevents absorbing or suffering anti-armor fire.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      },
+      "difference": {
+        "print": "Protection",
+        "retyping": "Protetion",
+        "index": "Normalizes spelling."
+      }
+    },
+    {
+      "id": "sep1979-032",
+      "page": 1,
+      "column": 3,
+      "y_pt": 107,
+      "locator": "14.48",
+      "designation": "important addition",
+      "print_summary": "Halftrack-motorized losses capped at two TOE points per anti-armor segment.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-033",
+      "page": 1,
+      "column": 3,
+      "y_pt": 145,
+      "locator": "15.25, Example",
+      "designation": "correction",
+      "print_summary": "Line 3 withholds other 4 points.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-034",
+      "page": 1,
+      "column": 3,
+      "y_pt": 175,
+      "locator": "15.26",
+      "designation": "correction",
+      "print_summary": "Line 4 points to 11.32 and 11.35.",
+      "retyping": {
+        "page": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-035",
+      "page": 1,
+      "column": 3,
+      "y_pt": 195,
+      "locator": "15.27",
+      "designation": "correction",
+      "print_summary": "Also add same roll for retreats, surrenders, etc. Example 6+2=8.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-036",
+      "page": 1,
+      "column": 3,
+      "y_pt": 235,
+      "locator": "15.4",
+      "designation": "correction",
+      "print_summary": "Fourth line from end reduces close assault strength to one.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      },
+      "difference": {
+        "print": "line",
+        "retyping": "Iine",
+        "index": "Omits line position."
+      }
+    },
+    {
+      "id": "sep1979-037",
+      "page": 1,
+      "column": 3,
+      "y_pt": 265,
+      "locator": "15.53",
+      "designation": "correction",
+      "print_summary": "Move Brigade from Adjustment to Smaller Side.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-038",
+      "page": 1,
+      "column": 3,
+      "y_pt": 295,
+      "locator": "15.55",
+      "designation": "clarification",
+      "print_summary": "Designer uncertain, permits continuing.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-039",
+      "page": 1,
+      "column": 3,
+      "y_pt": 333,
+      "locator": "15.56",
+      "designation": "addition",
+      "print_summary": "Assaulted hex with every defender pinned, strength zero and shift two right for 15.51.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      },
+      "difference": {
+        "print": "strength if",
+        "retyping": "strength of",
+        "index": "Reads zero. Preserve condition that every defender in the assaulted hex is pinned."
+      }
+    },
+    {
+      "id": "sep1979-040",
+      "page": 1,
+      "column": 3,
+      "y_pt": 381,
+      "locator": "15.79",
+      "designation": "correction",
+      "print_summary": "Defender losses +4 differential, 10% row, roll 34–45.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-041",
+      "page": 1,
+      "column": 3,
+      "y_pt": 410,
+      "locator": "15.88",
+      "designation": "clarification",
+      "print_summary": "6.26 examples. At −17 assault triggers surrender but adjacency alone does not. At −26 adjacency does.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      },
+      "note": "Index turns the −26 example into a requirement. No boundary inferred here."
+    },
+    {
+      "id": "sep1979-042",
+      "page": 1,
+      "column": 3,
+      "y_pt": 475,
+      "locator": "16.11",
+      "designation": "addition",
+      "print_summary": "Patrol includes Italian L/6, CW Stuarts and any mechanized infantry including Panzergrenadiers.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      },
+      "note": "Any side, explicitly including Panzergrenadiers."
+    },
+    {
+      "id": "sep1979-043",
+      "page": 1,
+      "column": 3,
+      "y_pt": 515,
+      "locator": "17.28",
+      "designation": "clarification",
+      "print_summary": "Final morale can reach +4.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-044",
+      "page": 1,
+      "column": 3,
+      "y_pt": 535,
+      "locator": "17.3",
+      "designation": "clarification",
+      "print_summary": "Axis centers train replacement points only per 20.43.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-045",
+      "page": 1,
+      "column": 3,
+      "y_pt": 574,
+      "locator": "19.14, Example",
+      "designation": "clarification",
+      "print_summary": "Attached to NZ and assigned to 7th Armrd.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-046",
+      "page": 1,
+      "column": 3,
+      "y_pt": 603,
+      "locator": "19.5",
+      "designation": "important clarification",
+      "print_summary": "Extra attachments beyond 19.3 assignments subject to chart types and counts, recorded on TOE logs.",
+      "retyping": {
+        "page": 2,
+        "column": 1
+      },
+      "note": "Attachments additional even when assigned units are elsewhere."
+    },
+    {
+      "id": "sep1979-047",
+      "page": 1,
+      "column": 3,
+      "y_pt": 722,
+      "locator": "20.3",
+      "designation": "correction",
+      "print_summary": "Disregard SGSU chart entry. Available as desired under 34.82 without replacement points.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      },
+      "note": "As-desired timing absent in summary."
+    },
+    {
+      "id": "sep1979-048",
+      "page": 2,
+      "column": 1,
+      "y_pt": 36,
+      "locator": "20.62",
+      "designation": "correction",
+      "print_summary": "Axis example 300 tons replaces 350.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      },
+      "note": "Example specifically concerns Axis."
+    },
+    {
+      "id": "sep1979-049",
+      "page": 2,
+      "column": 1,
+      "y_pt": 66,
+      "locator": "20.66, Italian Production Chart",
+      "designation": "correction",
+      "print_summary": "Penultimate explanation line M 11/39 replaces 13/39.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-050",
+      "page": 2,
+      "column": 1,
+      "y_pt": 106,
+      "locator": "20.72",
+      "designation": "important correction",
+      "print_summary": "CW plans one month ahead. Use Month/Turn in which player plants arrivals.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      },
+      "note": "Both PDFs say plants. Index selects arrival month. Planning versus arrival timing left open."
+    },
+    {
+      "id": "sep1979-051",
+      "page": 2,
+      "column": 1,
+      "y_pt": 181,
+      "locator": "20.83",
+      "designation": "correction",
+      "print_summary": "Disregard 20.75 reference.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-052",
+      "page": 2,
+      "column": 1,
+      "y_pt": 193,
+      "locator": "21.12",
+      "designation": "correction",
+      "print_summary": "Italian M 13/40 BAR appears as italic 1R.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      },
+      "difference": {
+        "print": "1R (apparent)",
+        "retyping": "IR",
+        "index": "IR follows retyping."
+      },
+      "note": "First glyph resembles italic 1 in 4.43a) more than I. Verify independently.",
+      "uncertain_glyph": true
+    },
+    {
+      "id": "sep1979-053",
+      "page": 2,
+      "column": 1,
+      "y_pt": 223,
+      "locator": "22.34",
+      "designation": "correction",
+      "print_summary": "Disregard 22.35 reference.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-054",
+      "page": 2,
+      "column": 1,
+      "y_pt": 235,
+      "locator": "22.8",
+      "designation": "correction",
+      "print_summary": "Consult 22.34 for roll modifiers in place of last two explanatory sentences.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-055",
+      "page": 2,
+      "column": 1,
+      "y_pt": 274,
+      "locator": "23.11",
+      "designation": "correction and clarification",
+      "print_summary": "Engineer parenthesized strength requires no friendly combat unit stacked. Entry to friendly-occupied enemy-controlled hexes always allowed.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-056",
+      "page": 2,
+      "column": 1,
+      "y_pt": 323,
+      "locator": "24.15",
+      "designation": "clarification",
+      "print_summary": "24.12 excepted from final sentence.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-057",
+      "page": 2,
+      "column": 1,
+      "y_pt": 343,
+      "locator": "24.72",
+      "designation": "addition",
+      "print_summary": "CW SGSUs and HQs with Engineer capability may build airfields and basins.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      },
+      "note": "Keep modifier placement. Which units require Engineer capability remains open."
+    },
+    {
+      "id": "sep1979-058",
+      "page": 2,
+      "column": 1,
+      "y_pt": 373,
+      "locator": "25.15",
+      "designation": "correction",
+      "print_summary": "Reference 22.34.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-059",
+      "page": 2,
+      "column": 1,
+      "y_pt": 385,
+      "locator": "27.16",
+      "designation": "clarification",
+      "print_summary": "Returning LRDGs form under 27.13. July II becomes 55th, August II becomes 59th.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-060",
+      "page": 2,
+      "column": 1,
+      "y_pt": 441,
+      "locator": "27.36",
+      "designation": "clarification",
+      "print_summary": "Desert Raiders may react after any spotting attempt.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-061",
+      "page": 2,
+      "column": 1,
+      "y_pt": 462,
+      "locator": "27.88",
+      "designation": "correction",
+      "print_summary": "Reference 27.32.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-062",
+      "page": 2,
+      "column": 1,
+      "y_pt": 474,
+      "locator": "28.17",
+      "designation": "correction",
+      "print_summary": "Line 4 substitutes 5 for 1.",
+      "retyping": {
+        "page": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-063",
+      "page": 2,
+      "column": 1,
+      "y_pt": 495,
+      "locator": "29.1",
+      "designation": "clarification",
+      "print_summary": "Roman weeks, spring March III through June II.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      },
+      "note": "Conflicts with 29.61 in both PDFs."
+    },
+    {
+      "id": "sep1979-064",
+      "page": 2,
+      "column": 1,
+      "y_pt": 542,
+      "locator": "29.61",
+      "designation": "correction",
+      "print_summary": "Chart reversed. Cites 29.1 but gives spring March IV through June III.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      },
+      "note": "Conflicts with 29.1 in both PDFs."
+    },
+    {
+      "id": "sep1979-065",
+      "page": 2,
+      "column": 1,
+      "y_pt": 590,
+      "locator": "30.5",
+      "designation": "correction",
+      "print_summary": "First paragraph cites 56.0. Further corrections follow.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-066",
+      "page": 2,
+      "column": 1,
+      "y_pt": 629,
+      "locator": "30.55",
+      "designation": "clarification",
+      "print_summary": "Transfer after barrage or bombardment excepted from CP restriction.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-067",
+      "page": 2,
+      "column": 1,
+      "y_pt": 667,
+      "locator": "30.57",
+      "designation": "important correction",
+      "print_summary": "Ignore 30.59. Per inbound SP −10% stage tonnage, outbound exempt. Tobruk turn example 1700 less 170 gives 1530. Ports over 1 SP receiving ≥50% maximum supply tonnage lose ≥1/3 SP capacity. No supply effect at 1 SP.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      },
+      "continues": {
+        "page": 2,
+        "column": 2,
+        "subject": "SP reduction and one-SP exception"
+      },
+      "difference": {
+        "print": "an incoming capacity",
+        "retyping": "Air incoming capacity",
+        "index": "Repeats air qualifier absent in print."
+      },
+      "note": "Both PDFs use stage generally and turn in the example. Index omits Tobruk figures."
+    },
+    {
+      "id": "sep1979-068",
+      "page": 2,
+      "column": 2,
+      "y_pt": 59,
+      "locator": "30.58",
+      "designation": "correction",
+      "print_summary": "Line 2 cites 55.2.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-069",
+      "page": 2,
+      "column": 2,
+      "y_pt": 80,
+      "locator": "30.59",
+      "designation": "clarification",
+      "print_summary": "Chart relocated to 55.3.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-070",
+      "page": 2,
+      "column": 2,
+      "y_pt": 104,
+      "locator": "32.0",
+      "designation": "very important note",
+      "print_summary": "All abstract rules untested throughout game.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-071",
+      "page": 2,
+      "column": 2,
+      "y_pt": 188,
+      "locator": "34.72",
+      "designation": "clarification",
+      "print_summary": "SGSU indicates grounded aircraft location, distinct from aircraft.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-072",
+      "page": 2,
+      "column": 2,
+      "y_pt": 227,
+      "locator": "35.23",
+      "designation": "correction and clarification",
+      "print_summary": "British initial squadron capacity per chart 12/4 replaces rulebook 15/5.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-073",
+      "page": 2,
+      "column": 2,
+      "y_pt": 257,
+      "locator": "37.31",
+      "designation": "correction",
+      "print_summary": "Major city facilities immune to approaching adjacent enemy combat units. Any mission allowed despite adjacency.",
+      "retyping": {
+        "page": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-074",
+      "page": 2,
+      "column": 2,
+      "y_pt": 304,
+      "locator": "39.11",
+      "designation": "correction",
+      "print_summary": "See 37.31 addenda.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-075",
+      "page": 2,
+      "column": 2,
+      "y_pt": 316,
+      "locator": "40.15",
+      "designation": "correction",
+      "print_summary": "Final number 12 based on Bf109F TacAir 6.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-076",
+      "page": 2,
+      "column": 2,
+      "y_pt": 346,
+      "locator": "40.27",
+      "designation": "clarification",
+      "print_summary": "Repeated interception and air combat permitted in different hexes.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-077",
+      "page": 2,
+      "column": 2,
+      "y_pt": 394,
+      "locator": "40.93",
+      "designation": "correction",
+      "print_summary": "ZOC replaces 20C.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-078",
+      "page": 2,
+      "column": 2,
+      "y_pt": 406,
+      "locator": "40.94",
+      "designation": "clarification",
+      "print_summary": "Other day missions unaffected.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-079",
+      "page": 2,
+      "column": 2,
+      "y_pt": 427,
+      "locator": "41.31",
+      "designation": "clarification",
+      "print_summary": "Final sentence excludes fortification counters. Units in level 2 fortifications outside major cities may be bombed with column adjustment.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      },
+      "difference": {
+        "print": "IL (apparent)",
+        "retyping": "1L",
+        "index": "Repeats 1L. Print identifies units in fortifications as targets."
+      },
+      "note": "First glyph has serifs like capital I. Digit 1 possible. No adjustment inferred.",
+      "uncertain_glyph": true
+    },
+    {
+      "id": "sep1979-080",
+      "page": 2,
+      "column": 2,
+      "y_pt": 474,
+      "locator": "41.35",
+      "designation": "clarification",
+      "print_summary": "Round all figures up.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-081",
+      "page": 2,
+      "column": 2,
+      "y_pt": 495,
+      "locator": "41.46",
+      "designation": "correction",
+      "print_summary": "Replace both 41.96 references with 41.47.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-082",
+      "page": 2,
+      "column": 2,
+      "y_pt": 516,
+      "locator": "41.5",
+      "designation": "important correction",
+      "print_summary": "Barrage Points two per column, move 9 and 10 to next column, shift remainder right, end 21+ replacing 1+. Flak Destruction replaces Flak Suppression.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      },
+      "note": "Two numbers per column explicitly stated in both PDFs."
+    },
+    {
+      "id": "sep1979-083",
+      "page": 2,
+      "column": 2,
+      "y_pt": 590,
+      "locator": "41.65B",
+      "designation": "clarification",
+      "print_summary": "Recon planes alone exempt from attack. Attacked replaces attracted.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-084",
+      "page": 2,
+      "column": 2,
+      "y_pt": 620,
+      "locator": "41.65G",
+      "designation": "clarification",
+      "print_summary": "Axis convoy completion counts all shipments landed.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-085",
+      "page": 2,
+      "column": 2,
+      "y_pt": 650,
+      "locator": "41.67",
+      "designation": "clarification",
+      "print_summary": "Apply percentage separately to each cargo type, example 20%.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      },
+      "note": "Index omits 20% example."
+    },
+    {
+      "id": "sep1979-086",
+      "page": 2,
+      "column": 2,
+      "y_pt": 689,
+      "locator": "41.92",
+      "designation": "clarification",
+      "print_summary": "Voluntary combat at 41.91/4.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-087",
+      "page": 2,
+      "column": 2,
+      "y_pt": 709,
+      "locator": "42.46",
+      "designation": "clarification",
+      "print_summary": "No fuel airdrops.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-088",
+      "page": 2,
+      "column": 2,
+      "y_pt": 730,
+      "locator": "42.47",
+      "designation": "addition",
+      "print_summary": "Airdropped units already spent 5 CP.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-089",
+      "page": 2,
+      "column": 3,
+      "y_pt": 39,
+      "locator": "42.53",
+      "designation": "clarification",
+      "print_summary": "Chart in CW chart booklet.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-090",
+      "page": 2,
+      "column": 3,
+      "y_pt": 60,
+      "locator": "43.12",
+      "designation": "clarification",
+      "print_summary": "German bombers He 111, Ju88D and FW 220.",
+      "retyping": {
+        "page": 3,
+        "column": 1
+      },
+      "difference": {
+        "print": "Ju88D",
+        "retyping": "Ju8SD",
+        "index": "Follows Ju8SD. FW 220 appears in both."
+      }
+    },
+    {
+      "id": "sep1979-091",
+      "page": 2,
+      "column": 3,
+      "y_pt": 80,
+      "locator": "44.2",
+      "designation": "note",
+      "print_summary": "Additional planes based on percentage of in-play aircraft placed in Italy/Sicily.",
+      "retyping": {
+        "page": 3,
+        "column": 1,
+        "continues": {
+          "page": 3,
+          "column": 2
+        }
+      },
+      "difference": {
+        "print": "Italy/Sicily boxed",
+        "retyping": "Italy/Sicily boxes",
+        "index": "Uses boxes and adds Malta context."
+      },
+      "note": "Both specify actual planes in play as the basis."
+    },
+    {
+      "id": "sep1979-092",
+      "page": 2,
+      "column": 3,
+      "y_pt": 145,
+      "locator": "44.28, Example",
+      "designation": "clarification",
+      "print_summary": "Second two Malta Table Ju88A squadrons unavailable in regular play. Ignore their losses.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      },
+      "difference": {
+        "print": "from",
+        "retyping": "front",
+        "index": "Uses from."
+      }
+    },
+    {
+      "id": "sep1979-093",
+      "page": 2,
+      "column": 3,
+      "y_pt": 196,
+      "locator": "44.5",
+      "designation": "clarification",
+      "print_summary": "CW uses chart in Axis booklet.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-094",
+      "page": 2,
+      "column": 3,
+      "y_pt": 219,
+      "locator": "45.0",
+      "designation": "clarification to procedure",
+      "print_summary": "Omitted Figure B aircraft unnecessary. Ignore random pilot references below charts.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      },
+      "difference": {
+        "print": "to",
+        "retyping": "te",
+        "index": "Paraphrases without typo."
+      }
+    },
+    {
+      "id": "sep1979-095",
+      "page": 2,
+      "column": 3,
+      "y_pt": 269,
+      "locator": "46.4",
+      "designation": "correction",
+      "print_summary": "46.3 bottom notes supersede chart.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-096",
+      "page": 2,
+      "column": 3,
+      "y_pt": 293,
+      "locator": "49.1",
+      "designation": "addition",
+      "print_summary": "Trucks and Recce/AC fuel rate 1.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-097",
+      "page": 2,
+      "column": 3,
+      "y_pt": 317,
+      "locator": "49.13",
+      "designation": "clarification",
+      "print_summary": "Note limited to land units.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-098",
+      "page": 2,
+      "column": 3,
+      "y_pt": 338,
+      "locator": "49.14",
+      "designation": "clarification",
+      "print_summary": "Same-hex refueling permitted. Exceed capacity if necessary movement segment fuel spent.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      },
+      "difference": {
+        "print": "Although, necessary",
+        "retyping": "Allhough, necssary",
+        "index": "Meaning retained."
+      }
+    },
+    {
+      "id": "sep1979-099",
+      "page": 2,
+      "column": 3,
+      "y_pt": 402,
+      "locator": "49.4",
+      "designation": "addition",
+      "print_summary": "Fuel-less motorized infantry must dismount to close assault, defend normally at non-motorized CPA. Mechanized and tank/AC/recce without fuel cannot close or armor assault, defend normally. Fuel-less tank-type defenders give attacker two columns.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      },
+      "difference": {
+        "print": "strength",
+        "retyping": "strencth",
+        "index": "Paraphrases as normal defense."
+      }
+    },
+    {
+      "id": "sep1979-100",
+      "page": 2,
+      "column": 3,
+      "y_pt": 502,
+      "locator": "50.12",
+      "designation": "important correction",
+      "print_summary": "Without ammo surrender requires anti-armor or close assault. Enemy ZOC or barrage alone insufficient.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      },
+      "difference": {
+        "print": "or being barraged",
+        "retyping": "or barraged",
+        "index": "Same alternatives."
+      },
+      "note": "Both specify anti-armor or close assault."
+    },
+    {
+      "id": "sep1979-101",
+      "page": 2,
+      "column": 3,
+      "y_pt": 549,
+      "locator": "50.2",
+      "designation": "addition",
+      "print_summary": "Infantry expend one ammo point per TOE point used.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-102",
+      "page": 2,
+      "column": 3,
+      "y_pt": 569,
+      "locator": "52.13",
+      "designation": "important correction",
+      "print_summary": "Table prevails. Roll 1 depletes well. Major city or oasis draw up to carrying capacity.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      },
+      "difference": {
+        "print": "can carry",
+        "retyping": "call carry",
+        "index": "Uses carrying capacity."
+      },
+      "note": "Both favor the table over the case."
+    },
+    {
+      "id": "sep1979-103",
+      "page": 2,
+      "column": 3,
+      "y_pt": 607,
+      "locator": "54.17",
+      "designation": "correction",
+      "print_summary": "−1 gives 0%, +7 gives 100%.",
+      "retyping": {
+        "page": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "sep1979-104",
+      "page": 2,
+      "column": 3,
+      "y_pt": 628,
+      "locator": "55.11",
+      "designation": "correction",
+      "print_summary": "Chart 55.3 governs inbound and outbound shipping.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "difference": {
+        "print": "can ship",
+        "retyping": "want to ship",
+        "index": "Omits distinction."
+      }
+    },
+    {
+      "id": "sep1979-105",
+      "page": 2,
+      "column": 3,
+      "y_pt": 666,
+      "locator": "55.3",
+      "designation": "clarification",
+      "print_summary": "Axis shipping G exceeding port limits may overflow to Tripoli.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-106",
+      "page": 2,
+      "column": 3,
+      "y_pt": 722,
+      "locator": "56.25",
+      "designation": "clarification",
+      "print_summary": "Axis may allocate arrivals to any OpStage of turn unless already designated.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-107",
+      "page": 4,
+      "column": 1,
+      "y_pt": 37,
+      "locator": "56.29",
+      "designation": "addition",
+      "print_summary": "Optional monthly convoy rearrangement retains counts (A ×3, G ×2 examples). No letter above B twice running. All B until 1941 suggested for Italians.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "note": "Index omits examples and Italian suggestion. Do not elevate suggestion to constraint."
+    },
+    {
+      "id": "sep1979-108",
+      "page": 4,
+      "column": 1,
+      "y_pt": 152,
+      "locator": "56.31",
+      "designation": "addition",
+      "print_summary": "Axis coastal shipping four Tripoli-Tunis boxes per stage.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-109",
+      "page": 4,
+      "column": 1,
+      "y_pt": 173,
+      "locator": "59.2",
+      "designation": "correction",
+      "print_summary": "Cp Corps, TOE Table of Organization and Equipment, game usage loose.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "continues": {
+        "page": 4,
+        "column": 2,
+        "subject": "TOE expansion and qualification"
+      },
+      "note": "Both qualify literal expansion as loose in game usage."
+    },
+    {
+      "id": "sep1979-110",
+      "page": 4,
+      "column": 2,
+      "y_pt": 75,
+      "locator": "59.45",
+      "designation": "important note",
+      "print_summary": "Any truck loads. At scenario start available trucks can carry supplies beyond listed amounts.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "difference": {
+        "print": "important note, his available trucks",
+        "retyping": "important notes, his trucks",
+        "index": "Drops availability qualifier at scenario start."
+      }
+    },
+    {
+      "id": "sep1979-111",
+      "page": 4,
+      "column": 2,
+      "y_pt": 131,
+      "locator": "60.31",
+      "designation": "clarification",
+      "print_summary": "XXI Corps Artillery duplicated under Anywhere in Libya.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-112",
+      "page": 4,
+      "column": 2,
+      "y_pt": 151,
+      "locator": "60.32",
+      "designation": "correction",
+      "print_summary": "Italian aircraft replacement Z501, old label appears 2S01.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "difference": {
+        "print": "2S01 (apparent)",
+        "retyping": "2501",
+        "index": "Uses 2501. Replacement Z501 agrees."
+      },
+      "note": "Compare S-like second character with 5 in Z501 on same line. Check S versus 5.",
+      "uncertain_glyph": true
+    },
+    {
+      "id": "sep1979-113",
+      "page": 4,
+      "column": 2,
+      "y_pt": 172,
+      "locator": "60.45",
+      "designation": "important correction",
+      "print_summary": "Keep first paragraph only, disregard subsequent unit availability material.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "continues": {
+        "page": 4,
+        "column": 3,
+        "subject": "Availability text to disregard"
+      }
+    },
+    {
+      "id": "sep1979-114",
+      "page": 4,
+      "column": 3,
+      "y_pt": 57,
+      "locator": "61.38",
+      "designation": "correction",
+      "print_summary": "4RTR replaces ARTR.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      },
+      "note": "Stray mark by A. ARTR appears consistent with retyping.",
+      "uncertain_glyph": true
+    },
+    {
+      "id": "sep1979-115",
+      "page": 4,
+      "column": 3,
+      "y_pt": 78,
+      "locator": "61.41",
+      "designation": "addition",
+      "print_summary": "German Mobile Tank Recovery Squadron begins in Tripolitania.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-116",
+      "page": 4,
+      "column": 3,
+      "y_pt": 99,
+      "locator": "62.31 and 63.31",
+      "designation": "ommission",
+      "print_summary": "Three CW Tank Delivery Squadrons in Cairo.",
+      "retyping": {
+        "page": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "sep1979-117",
+      "page": 4,
+      "column": 3,
+      "y_pt": 120,
+      "locator": "62.33",
+      "designation": "correction",
+      "print_summary": "142 Blenheim IV F become Blenheim IV.",
+      "retyping": {
+        "page": 4,
+        "column": 1
+      }
+    },
+    {
+      "id": "sep1979-118",
+      "page": 4,
+      "column": 3,
+      "y_pt": 140,
+      "locator": "62.41 and 63.41",
+      "designation": "ommission",
+      "print_summary": "German Mobile Tank Recovery Squadron in Benghazi.",
+      "retyping": {
+        "page": 4,
+        "column": 2
+      },
+      "difference": {
+        "print": "Benghazi, ommission",
+        "retyping": "Beghazi, omission",
+        "index": "Beghazi as printed describes the retyping only."
+      }
+    },
+    {
+      "id": "sep1979-119",
+      "page": 4,
+      "column": 3,
+      "y_pt": 171,
+      "locator": "63.3",
+      "designation": "correction",
+      "print_summary": "Allies two airfields, Degheila only one SGSU.",
+      "retyping": {
+        "page": 4,
+        "column": 3
+      }
+    }
+  ]
+}
