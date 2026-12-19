@@ -130,7 +130,7 @@ The dependency columns use space-separated IDs or `-`. A gate ID reads its check
 | fleet | build | ports | fire | §30 Commonwealth fleet, deployment, support and withdrawal. | Act on available support once. |
 | malta | build | plans | axis missions fleet | §44 Malta air availability and convoy interdiction. | Act on resource assignment before convoy resolution. |
 | simplified | build | modes | ground | §32 abstract supply and air, §47 abstract logistics, §58 abstract air. | Act in each reduced mode without double-charging detailed effects. |
-| supply-plan | build* | calendar | land-clock | §32.41–47 supply availability, §56.4 and planning dates. First capture the missing tables on pp. 142, 177 and 179. Convoy losses and transport stay separate. | Choose a permitted arrival allocation from the planned count and observe what was received. |
+| supply-plan | review* | calendar | land-clock | §32.41–47 supply availability, §56.4 and planning dates. [Supply planning](../engine/src/supply_plan.rs) `6b7c04f` with [three tables](chart-readings.md) `f5b0500` and [independent date cases](../engine/fixtures/supply-plan.md) `fe300b8`. Convoy losses and transport stay separate. | Choose a permitted arrival allocation from the planned count and observe what was received. |
 | turn | build | ground modes | supply-turn malta | All modules, planning through recovery, three stages, turn rollover and next initiative. | Act through a week, compare uninterrupted and resumed results. |
 
 ## Scenarios, endings and sign-off
