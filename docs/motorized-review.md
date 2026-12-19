@@ -16,3 +16,10 @@ Six records (§8.9 and §§8.91–8.95, 16 clauses) passed. Four records coverin
 ## Returned for independent review · 2026-12-19
 
 Commit `ab035a8` preserves both rejected revisions and their digest-bound reviews. The revised §8.96 is **disputed** pending a ruling on control when attachment and assignment differ under at-press §3.1. The revised §8.98 is a **draft**. It separates phase timing from §8.18’s direct attachment and membership test for normal Movement Segments and makes convoy movement optional under §5.2 H. Both new reviews are null.
+
+## Independent recheck of `132aa72` · 2026-12-19
+
+`s09-motorized-return-independent-reader` checked both readings and 14 clauses against [p. 16, column 3](../source/CampaignNorthAfrica.pdf#page=16), the [at-press addenda](../source/CampaignNorthAfrica.pdf#page=45) and September print p. 1. September §§8.97 and 8.99 address detachment and markers. Neither settles these cases.
+
+- **§8.96 remains disputed.** The revision includes the §3.1 distinction and §3.62 secrecy. The [p. 5 definitions](../source/CampaignNorthAfrica.pdf#page=5) allow different parents, as the September §19.14 example confirms. The brigade example gives no priority rule for competing chains. The control issue and review remain open.
+- **§8.98 accepted.** [§5.2 G.1 and H](../source/CampaignNorthAfrica.pdf#page=12) allow unattached trucks to stay put. The revision confines [§8.18’s](../source/CampaignNorthAfrica.pdf#page=14) direct attachment and membership test to normal Movement Segments. The remaining seven clauses agree with print, including the split and [§19.44 comparison](../source/CampaignNorthAfrica.pdf#page=29).

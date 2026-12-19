@@ -1158,7 +1158,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-motorized-return-independent-reader",
+      "at": "2026-12-19T15:56:46-05:00",
+      "outcome": "accepted",
+      "notes": "Checked p. 16, column 3 and all nine clauses. §5.2 G.1 and H (p. 12) permit convoy movement separately from normal movement. §8.18 (p. 14) requires direct attachment to and membership in a combat unit or HQ for normal Movement Segments. Conditional Reaction, capture beyond CPA, the three grouping tests and the split example agree with print. Compare §19.44 (pp. 29–30). Neither the at-press addenda nor September print changes §8.98.",
+      "digest": "1e2f3c9af6a6edfea101dacf86f809671fc6a2696763d1ff1c127f8963aadc4a"
+    }
   },
   "rule-8-99": {
     "author": "movement-8-9-first-reader",
