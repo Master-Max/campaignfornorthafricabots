@@ -23,6 +23,7 @@ pub mod referee;
 pub mod reserve;
 pub mod roster;
 pub mod route;
+pub mod secrets;
 pub mod stacking;
 pub mod trucks;
 pub mod victory;
