@@ -43,7 +43,13 @@
       "At-press addenda on pp. 45–46 and the September 1979 print (grog.pdf, p. 1, MAPS and RULES) contain no direct replacement for §§4.0–4.26. The September rules run from §3.4 to §4.3 here. Related corrections are identified at the affected readings."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading and CASES label sit below §3.5 in p. 7 column 1. No operative clause or direct amendment in either addenda set.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "6193076d8f2ba374ba8f692c4a4a443b4f6ecfe55704b30ca295b4c852798343"
+    }
   },
   "rule-4-1": {
     "author": "s08-map-counter-source-reader",
@@ -244,7 +250,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The p. 7 drawing and text support A–E and 01xx over 39xx. The p. 72 note says 33 hexes. All four cited pairs on pp. 188–192 show xx34 and xx01 on the matching odd rows. Keep the setup conflict open for adjudication.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "4cb323ca46861d3cee1911fb5752ed6bd0722fb8e37db6da3a0a15ced826540b"
+    }
   },
   "rule-4-2": {
     "author": "s08-map-counter-source-reader",
@@ -334,7 +346,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The paragraph under the diagram recommends sorting by division and suggests a separate table. The clauses preserve both qualifications. Neither amendment set changes them.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "9d2ee7a814dbe215dd7ee31e192d035fddd61dd688f2ff751b000dab18a0783f"
+    }
   },
   "rule-4-21": {
     "author": "s08-map-counter-source-reader",
@@ -636,7 +654,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "All eight examples match the arrow labels. The 31 GaF stripe crosses the designation here and the stacking and type line on s02-r09-c01. Resolve the stripe convention and the §9.11 title versus number mismatch separately.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "8fb7e045aa45c72edf092193d8d0e3066df15901223d6be0f8cb075f0dc05da2"
+    }
   },
   "rule-4-22": {
     "author": "s08-map-counter-source-reader",
@@ -1096,7 +1120,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Correct the manifest issue from eight to seven printed families. Infantry continues across the page break. The 31 symbol rows and size and parent examples are supported. Keep the §3.21 scope and 288 SonIII game level open pending reconciliation with §§9.22 and 9.4.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "a75fc109008ad1a1f4fa78e427508125f0fd19304b061e19f8e5db1ee9c4140b"
+    }
   },
   "rule-4-23": {
     "author": "s08-map-counter-source-reader",
@@ -1512,7 +1542,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "All twelve examples match, including the two illustrated CW backs. Reconcile the sheet side label with p. 46 Counter Section 9A and retain the original wording. Empty back boxes alone cannot verify physical backs.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "53332f1085034e72b9f50537d0931a4f1ee76a475991b29425fff9c04b9569dd"
+    }
   },
   "rule-4-24": {
     "author": "s08-map-counter-source-reader",
@@ -2806,7 +2842,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "The 39 rows preserve both pipeline pairings, the two fortification variants and the uncaptioned tap and skull. Reconcile track versus pipeline and damaged versus destroyed with S06. Keep the well interpretation open. §52.16 supplies context only.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "8e6609d6574156d6fb52908bd5956f7fe2147de96ab043c5e51bc8b56463b9cb"
+    }
   },
   "rule-4-25": {
     "author": "s08-map-counter-source-reader",
@@ -2979,7 +3021,13 @@
       "The example and default share a printed line at “counter. Unless”. The five pieces on p. 184 are s05-r06-c20 and s05-r07-c14 through c17. The four subordinates show 1 Greek X. Do not infer attachment from the printed parent line alone. September p. 1 §§19.14 and 19.5 distinguish assignment from attachment and discuss extra attachments."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The three readings preserve the shared line, the conditional Greek example and the explicit exception to same-hex scenario-start attachment. The five cited pieces agree. The distinction in the §3.1 addendum and September §§19.14 and 19.5 is respected.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "c0fa597b380ca5956a1aa413dcfc58dde7086c2219235082ab130b49b37d605b"
+    }
   },
   "rule-4-26": {
     "author": "s08-map-counter-source-reader",
@@ -3038,6 +3086,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-map-counter-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The p. 9 definition keeps every displayed counter in the represented hex. The clause adds no stacking allowance or exception to deployment. Neither amendment set changes the definition.",
+      "at": "2026-12-19T21:04:41+00:00",
+      "digest": "d773d74b7f9ecf58cbd2c53c5abab51685ea7ff75d0a82fa494a8ee4f66bea3f"
+    }
   }
 }
