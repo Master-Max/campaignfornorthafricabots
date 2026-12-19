@@ -1,0 +1,591 @@
+//! §64.2–4 full campaign, September III 1940, GT 1 OpStage 1.
+//! Bounded land opening, not a complete order of battle or movement authority.
+//! Regenerate with python -m campaign.campaign_setup. See fixtures/setup.md.
+//! Only the trusted host owns Setup and binds the authenticated side.
+
+use crate::board::{CampaignBoard, Grid};
+use crate::calendar::CampaignDate;
+use crate::Side;
+use std::collections::BTreeSet;
+
+const LAND: &str = include_str!("../fixtures/setup.tsv");
+const TRUCKS: &str = include_str!("../fixtures/setup-trucks.tsv");
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Error {
+    InvalidFixture,
+    Duplicate,
+    /// Unknown, ambiguous and opposing front ids are indistinguishable.
+    Unknown,
+    NotCityChoice,
+    OutsideArea,
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Placement {
+    Hex(&'static str),
+    Box(&'static str),
+    /// Exact alternatives from §60.41 and the location register.
+    City(&'static str),
+    /// Requires further geography and stacking checks, §59.2.
+    Area(&'static str),
+    /// §60.31 B4827 vs p155 and location register A4827.
+    DisputedBenghazi,
+    /// Normal destination under §§20.14–15. No diversion or arrival adjudicated.
+    Deferred {
+        date: CampaignDate,
+        stage: u8,
+        default_entry: &'static str,
+    },
+}
+
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct Record {
+    pub name: &'static str,
+    pub side: Side,
+    /// Catalog color group, not necessarily the unit's nationality.
+    pub faction: &'static str,
+    pub label: Option<&'static str>,
+    /// Zero or multiple candidates leave the physical identity unresolved.
+    pub candidates: Vec<&'static str>,
+    pub arrives: &'static str,
+    pub placement: Placement,
+    /// OA membership, not an assertion of independent counter representation.
+    pub formation: Option<&'static str>,
+    /// Keyed by record name, even when the host's physical id is unresolved.
+    pub attached_to: Option<&'static str>,
+    pub toe: Option<&'static str>,
+    pub source: &'static str,
+}
+
+impl Record {
+    /// Even a sole matching front is provisional.
+    pub fn front(&self) -> Option<&'static str> {
+        match self.candidates.as_slice() {
+            [id] => Some(id),
+            _ => None,
+        }
+    }
+
+    pub fn in_training(&self) -> bool {
+        self.name == "6th Australian Division"
+    }
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct FirstLine {
+    pub side: Side,
+    pub location: Placement,
+    pub light: u16,
+    pub medium: u16,
+    pub heavy: u16,
+}
+
+pub struct Setup {
+    records: Vec<Record>,
+    trucks: Vec<FirstLine>,
+}
+
+pub struct Seat<'a> {
+    setup: &'a Setup,
+    side: Side,
+}
+
+fn optional(s: &'static str) -> Option<&'static str> {
+    (s != "-").then_some(s)
+}
+
+fn number(s: &str) -> Result<u16, Error> {
+    let n = s.parse::<u16>().map_err(|_| Error::InvalidFixture)?;
+    (n.to_string() == s)
+        .then_some(n)
+        .ok_or(Error::InvalidFixture)
+}
+
+fn location(side: Side, raw: &'static str, arrives: &str) -> Result<Placement, Error> {
+    use Placement::*;
+    if arrives != "D" {
+        let (stage, turn) = arrives.split_once('/').ok_or(Error::InvalidFixture)?;
+        let stage = number(stage)?;
+        let turn = u8::try_from(number(turn)?).map_err(|_| Error::InvalidFixture)?;
+        if raw != "-" || !(1..=3).contains(&stage) || (turn, stage) <= (1, 1) {
+            return Err(Error::InvalidFixture);
+        }
+        return Ok(Deferred {
+            date: CampaignDate::from_turn(turn).map_err(|_| Error::InvalidFixture)?,
+            stage: stage as u8,
+            default_entry: if side == Side::Axis {
+                "Tripoli"
+            } else {
+                "Cairo"
+            },
+        });
+    }
+    let check = |id: &str| {
+        CampaignBoard::atlas()
+            .resolve(id)
+            .is_ok_and(|cell| cell.grid == Grid::Mainland && cell.id == id)
+    };
+    match (side, raw) {
+        (Side::Axis, "Tripoli" | "Tripolitania") => Ok(Box(raw)),
+        (Side::Axis, "B4827?A4827") if check("B4827") && check("A4827") => Ok(DisputedBenghazi),
+        (Side::Axis, "Libya" | "A/B" | "C0716+3") | (Side::Commonwealth, "D/E") => Ok(Area(raw)),
+        (
+            Side::Commonwealth,
+            "E3613,E3714" | "E1730,E1829,E1830,E1930,E1931" | "E1730,E1829,E1830,E1930,E1931,E1430",
+        ) if raw.split(',').all(check) => Ok(City(raw)),
+        _ if check(raw) => Ok(Hex(raw)),
+        _ => Err(Error::InvalidFixture),
+    }
+}
+
+fn front_matches(id: &str, faction: &str) -> bool {
+    let [b's', s, t, b'-', b'r', r, u, b'-', b'c', c, v] = *id.as_bytes() else {
+        return false;
+    };
+    let pair = |a: u8, b: u8| {
+        if a.is_ascii_digit() && b.is_ascii_digit() {
+            (a - b'0') * 10 + b - b'0'
+        } else {
+            0
+        }
+    };
+    (1..=10).contains(&pair(r, u))
+        && (1..=20).contains(&pair(c, v))
+        && matches!(
+            (pair(s, t), faction),
+            (1 | 2, "Italian")
+                | (3, "Italian Blackshirt")
+                | (5, "New Zealand" | "Allied")
+                | (7 | 8, "British")
+                | (8, "Australian" | "Indian")
+        )
+}
+
+impl Setup {
+    pub fn opening() -> Result<Self, Error> {
+        Self::read(LAND, TRUCKS)
+    }
+
+    pub fn seat(&self, side: Side) -> Seat<'_> {
+        Seat { setup: self, side }
+    }
+
+    // The generated data are compiled in. Never parse a client-supplied roster.
+    fn read(land: &'static str, trucks: &'static str) -> Result<Self, Error> {
+        use Error::*;
+        let mut records = Vec::new();
+        let mut names = BTreeSet::new();
+        let mut ids = BTreeSet::new();
+        let mut lines = land.lines();
+        if lines.next() != Some("record\tside\tfaction\tlabel\tcandidates\tarrives\tlocation\tformation\tattached_to\ttoe\tsource") {
+            return Err(InvalidFixture);
+        }
+        for line in lines {
+            let fields: Vec<_> = line.split('\t').collect();
+            let [name, side, faction, label, raw, arrives, place, formation, host, toe, source] =
+                fields[..]
+            else {
+                return Err(InvalidFixture);
+            };
+            if fields.iter().any(|s| s.is_empty() || s.trim() != *s) || name == "-" || source == "-"
+            {
+                return Err(InvalidFixture);
+            }
+            let side = match (side, faction) {
+                ("Axis", "Italian" | "Italian Blackshirt") => Side::Axis,
+                (
+                    "Commonwealth",
+                    "British" | "Indian" | "Australian" | "New Zealand" | "Allied",
+                ) => Side::Commonwealth,
+                _ => return Err(InvalidFixture),
+            };
+            let candidates: Vec<_> = optional(raw)
+                .into_iter()
+                .flat_map(|s| s.split(','))
+                .collect();
+            if candidates.is_empty() != (label == "-")
+                || candidates.iter().any(|id| !front_matches(id, faction))
+                || candidates.windows(2).any(|pair| pair[0] >= pair[1])
+            {
+                return Err(InvalidFixture);
+            }
+            let record = Record {
+                name,
+                side,
+                faction,
+                label: optional(label),
+                candidates,
+                arrives,
+                placement: location(side, place, arrives)?,
+                formation: optional(formation),
+                attached_to: optional(host),
+                toe: optional(toe),
+                source,
+            };
+            if !names.insert(name) || record.front().is_some_and(|id| !ids.insert(id)) {
+                return Err(Duplicate);
+            }
+            records.push(record);
+        }
+        for r in &records {
+            if r.front().is_none() && r.candidates.iter().any(|id| ids.contains(id)) {
+                return Err(Duplicate);
+            }
+            if let Some(host) = r.attached_to {
+                if !matches!(r.placement, Placement::Hex(_))
+                    || !records.iter().any(|h| {
+                        h.name == host
+                            && h.side == r.side
+                            && h.placement == r.placement
+                            && h.attached_to.is_none()
+                    })
+                {
+                    return Err(InvalidFixture);
+                }
+            }
+        }
+        let mut pools = Vec::new();
+        let mut lines = trucks.lines();
+        if lines.next() != Some("side\tlocation\tlight\tmedium\theavy\tsource") {
+            return Err(InvalidFixture);
+        }
+        for line in lines {
+            let fields: Vec<_> = line.split('\t').collect();
+            let [side, raw, light, medium, heavy, source] = fields[..] else {
+                return Err(InvalidFixture);
+            };
+            let side = match (side, source) {
+                ("Axis", "60.31") => Side::Axis,
+                ("Commonwealth", "60.41") => Side::Commonwealth,
+                _ => return Err(InvalidFixture),
+            };
+            let location = location(side, raw, "D")?;
+            let pool = FirstLine {
+                side,
+                location,
+                light: number(light)?,
+                medium: number(medium)?,
+                heavy: number(heavy)?,
+            };
+            if (pool.light, pool.medium, pool.heavy) == (0, 0, 0)
+                || !records
+                    .iter()
+                    .any(|r| r.side == side && r.placement == location)
+                || pools
+                    .iter()
+                    .any(|p: &FirstLine| p.side == side && p.location == location)
+            {
+                return Err(InvalidFixture);
+            }
+            pools.push(pool);
+        }
+        if records.len() != 150 || pools.len() != 25 {
+            return Err(InvalidFixture);
+        }
+        Ok(Self {
+            records,
+            trucks: pools,
+        })
+    }
+}
+
+impl<'a> Seat<'a> {
+    pub fn owned(&self) -> impl Iterator<Item = &'a Record> {
+        let side = self.side;
+        self.setup.records.iter().filter(move |r| r.side == side)
+    }
+
+    pub fn first_line(&self) -> impl Iterator<Item = &'a FirstLine> {
+        let side = self.side;
+        self.setup.trucks.iter().filter(move |r| r.side == side)
+    }
+
+    pub fn find(&self, front: &str) -> Result<&'a Record, Error> {
+        self.owned()
+            .find(|r| r.front() == Some(front))
+            .ok_or(Error::Unknown)
+    }
+
+    /// §59.2 validate one owner's city selection. A proposal only, pending
+    /// stacking, formation and truck assignment. No area or movement authority.
+    pub fn choose_city(&self, front: &str, hex: &str) -> Result<&'static str, Error> {
+        let Placement::City(choices) = self.find(front)?.placement else {
+            return Err(Error::NotCityChoice);
+        };
+        choices
+            .split(',')
+            .find(|&id| id == hex)
+            .ok_or(Error::OutsideArea)
+    }
+}
+
+/// §60.7 opening construction and §60.6 first-turn initiative.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Opening {
+    pub date: CampaignDate,
+    pub stage: u8,
+    pub initiative: Side,
+    pub railhead: &'static str,
+    pub tobruk_efficiency: u8,
+    pub minefields: u16,
+    pub fortifications: u16,
+    pub non_rail_pipelines: u16,
+}
+
+impl Setup {
+    pub fn start(&self) -> Opening {
+        Opening {
+            date: CampaignDate::from_turn(1).expect("campaign opening"),
+            stage: 1,
+            initiative: Side::Axis,
+            railhead: "D3714",
+            tobruk_efficiency: 7,
+            minefields: 0,
+            fortifications: 0,
+            non_rail_pipelines: 0,
+        }
+    }
+}
+
+/// §§59.51–53, 60.34 and 60.44. Unallocated pools are never on-map stocks.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum SupplySite {
+    Fixed(Placement),
+    MobileDump(&'static str),
+    AirFacilities,
+    Unlimited(&'static str),
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Supply {
+    pub site: SupplySite,
+    /// Printed points in ammo, fuel, stores, water order. None means the
+    /// scenario provides no finite figure, including a dash or omitted water.
+    pub points: [Option<u16>; 4],
+}
+
+impl Seat<'_> {
+    pub fn supplies(&self) -> &'static [Supply] {
+        use Placement::{Box, DisputedBenghazi, Hex};
+        use SupplySite::*;
+        const fn pool(site: SupplySite, a: Option<u16>, f: u16, s: u16, w: Option<u16>) -> Supply {
+            Supply {
+                site,
+                points: [a, Some(f), Some(s), w],
+            }
+        }
+        const AXIS: &[Supply] = &[
+            pool(Fixed(Hex("C4807")), Some(200), 2000, 500, None),
+            pool(Fixed(Hex("C4321")), Some(100), 1000, 200, None),
+            pool(Fixed(DisputedBenghazi), Some(100), 250, 100, None),
+            pool(Fixed(Hex("B5925")), None, 250, 50, None),
+            pool(Fixed(Box("Tripoli")), Some(250), 5000, 250, None),
+            pool(MobileDump("Dump 1"), Some(1000), 1500, 1500, Some(200)),
+            pool(MobileDump("Dump 2"), Some(1000), 1500, 1000, Some(200)),
+            pool(Fixed(Hex("C0716")), Some(100), 50, 50, None),
+            pool(AirFacilities, Some(1200), 850, 100, Some(100)),
+        ];
+        const COMMONWEALTH: &[Supply] = &[
+            pool(Fixed(Hex("D3714")), Some(1000), 3000, 4000, None),
+            pool(Fixed(Hex("C4131")), Some(250), 500, 100, None),
+            pool(MobileDump("Dump I"), Some(500), 750, 500, None),
+            pool(AirFacilities, Some(200), 250, 50, None),
+            Supply {
+                site: Unlimited("Cairo"),
+                points: [None; 4],
+            },
+            Supply {
+                site: Unlimited("Alexandria"),
+                points: [None; 4],
+            },
+        ];
+        match self.side {
+            Side::Axis => AXIS,
+            Side::Commonwealth => COMMONWEALTH,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::calendar::{Month, Week};
+    use crate::roster::Roster;
+    use Side::*;
+
+    #[test]
+    fn opening_and_deferred_weeks_use_stage_before_turn() {
+        let setup = Setup::opening().unwrap();
+        let start = setup.start();
+        assert_eq!(start.date.date(), (1940, Month::September, Week::III));
+        assert_eq!((start.stage, start.initiative), (1, Axis));
+        assert_eq!((start.railhead, start.tobruk_efficiency), ("D3714", 7));
+        for (side, id, turn, stage, month, week, entry) in [
+            (
+                Axis,
+                "s01-r08-c10",
+                10,
+                3,
+                Month::November,
+                Week::IV,
+                "Tripoli",
+            ),
+            (
+                Commonwealth,
+                "s05-r07-c18",
+                1,
+                3,
+                Month::September,
+                Week::III,
+                "Cairo",
+            ),
+            (
+                Commonwealth,
+                "s08-r01-c04",
+                5,
+                1,
+                Month::October,
+                Week::III,
+                "Cairo",
+            ),
+            (
+                Commonwealth,
+                "s08-r08-c13",
+                11,
+                1,
+                Month::December,
+                Week::I,
+                "Cairo",
+            ),
+        ] {
+            let r = setup.seat(side).find(id).unwrap();
+            let date = CampaignDate::from_turn(turn).unwrap();
+            assert_eq!(date.date(), (1940, month, week));
+            assert_eq!(
+                r.placement,
+                Placement::Deferred {
+                    date,
+                    stage,
+                    default_entry: entry
+                }
+            );
+        }
+    }
+
+    #[test]
+    fn replay_preserves_roster_and_owner_boundaries() {
+        let setup = Setup::opening().unwrap();
+        let replay = Setup::opening().unwrap();
+        let roster = Roster::opening().unwrap();
+        for (side, total, singles, deferred, trucks) in
+            [(Axis, 97, 77, 14, 13), (Commonwealth, 53, 50, 12, 12)]
+        {
+            let seat = setup.seat(side);
+            assert!(seat.owned().eq(replay.seat(side).owned()));
+            assert_eq!(seat.owned().count(), total);
+            assert_eq!(
+                seat.owned().filter(|r| r.front().is_some()).count(),
+                singles
+            );
+            assert_eq!(
+                seat.owned()
+                    .filter(|r| matches!(r.placement, Placement::Deferred { .. }))
+                    .count(),
+                deferred
+            );
+            assert_eq!(seat.first_line().count(), trucks);
+            for id in seat.owned().flat_map(|r| &r.candidates) {
+                assert_eq!(setup.seat(side.other()).find(id), Err(Error::Unknown));
+            }
+            for prior in roster.seat(side).owned() {
+                let now = seat.find(prior.id).unwrap();
+                assert_eq!(
+                    (now.label, now.arrives, now.toe),
+                    (Some(prior.label), prior.arrives, prior.toe)
+                );
+                if let Some(id) = prior.hex {
+                    assert_eq!(now.placement, Placement::Hex(id));
+                }
+                if let Some(host) = prior.attached_to {
+                    assert_eq!(now.attached_to, Some(seat.find(host).unwrap().name));
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn finite_placement_choices_are_owner_scoped() {
+        let setup = Setup::opening().unwrap();
+        let cw = setup.seat(Commonwealth);
+        let axis = setup.seat(Axis);
+        let hq = "s05-r05-c11";
+        assert_eq!(cw.choose_city(hq, "E3714"), Ok("E3714"));
+        assert_eq!(cw.choose_city(hq, "E3613"), Ok("E3613"));
+        assert_eq!(cw.choose_city(hq, "E1430"), Err(Error::OutsideArea));
+        assert_eq!(axis.choose_city(hq, "E3613"), Err(Error::Unknown));
+        assert_eq!(axis.choose_city("bogus", "E3613"), Err(Error::Unknown));
+        assert_eq!(
+            cw.choose_city("s05-r07-c18", "E1730"),
+            Err(Error::NotCityChoice)
+        );
+        assert!(cw.find("s08-r07-c07").unwrap().in_training());
+        assert_eq!(cw.choose_city("s08-r07-c07", "E1430"), Ok("E1430"));
+        assert_eq!(axis.find("s01-r06-c15"), Err(Error::Unknown));
+        assert_eq!(cw.find("s07-r03-c06"), Err(Error::Unknown));
+        assert!(axis.owned().any(|r| r.name == "Benghazi Garrison"
+            && r.placement == Placement::DisputedBenghazi
+            && r.front().is_none()));
+        assert_eq!(
+            axis.find("s02-r03-c13").unwrap().placement,
+            Placement::Box("Tripolitania")
+        );
+        assert_eq!(
+            cw.find("s07-r04-c11").unwrap().attached_to,
+            Some("Matruh Garrison")
+        );
+        assert_eq!(axis.supplies().len(), 9);
+        assert_eq!(cw.supplies().len(), 6);
+        assert_eq!(
+            cw.supplies()[0].points,
+            [Some(1000), Some(3000), Some(4000), None]
+        );
+        assert_eq!(axis.supplies()[3].points, [None, Some(250), Some(50), None]);
+    }
+
+    #[test]
+    fn reject_malformed_or_inconsistent_evidence() {
+        for (before, after) in [
+            ("record\t", "wrong\t"),
+            ("s01-r08-c10", "s01-r00-c10"),
+            ("s01-r08-c10", "s01-r10-c04"),
+            ("s01-r08-c10", "s07-r04-c03"),
+            ("3/10\t-", "4/10\t-"),
+            ("3/10\t-", "3/112\t-"),
+            ("3/10\t-", "3/10\tC3918"),
+            ("3/1\t-", "1/1\t-"),
+            ("D\tC3918", "D\t-"),
+            ("D\tC3918", "D\tC9999"),
+            ("D\tC3918", "D\tC4120"),
+            ("D\tD3714", "D\tTripoli"),
+            ("E3613,E3714", "E3613,E3613"),
+            ("\tMatruh Garrison\t", "\t1 Essex\t"),
+        ] {
+            let data = LAND.replacen(before, after, 1);
+            assert_ne!(data, LAND);
+            assert!(
+                Setup::read(data.leak(), TRUCKS).is_err(),
+                "{before} -> {after}"
+            );
+        }
+        for data in [
+            TRUCKS.replacen("C4218", "C9999", 1),
+            TRUCKS.replacen("25", "-1", 1),
+            TRUCKS.replacen("C4218", "C4120", 1),
+            TRUCKS.replacen("60.31", "60.41", 1),
+        ] {
+            assert!(Setup::read(LAND, data.leak()).is_err());
+        }
+        assert!(Setup::read("", TRUCKS).is_err());
+    }
+}

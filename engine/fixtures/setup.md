@@ -1,0 +1,34 @@
+# September III 1940 opening
+
+The full §64.2–4 campaign begins on GT 1, OpStage 1 with Italian initiative through GT 1. This is a bounded opening for the full logistics rules. It excludes March 1941 and the §60.9 abstraction. No review or gate status changes.
+
+| Owner | Land records | One provisional front | Multiple fronts | Unexpanded group | Deferred (included) |
+|---|---:|---:|---:|---:|---:|
+| Axis | 97 | 77 | 16 | 4 | 14 |
+| Commonwealth | 53 | 50 | 3 | 0 | 12 |
+| Total | 150 | 127 | 19 | 4 | 26 |
+
+These counts measure the selected records, not all units in the campaign. Of 124 opening records, 78 have a fixed hex, 11 a box, 10 a city choice, 24 an area restriction and one a disputed location. Of the 127 provisional matches, 62 have a fixed hex, including attached units. No count establishes independent movement or stacking strength.
+
+## Reproduce
+
+Run from the repository root.
+
+```sh
+.venv/bin/python -m campaign.campaign_setup
+.venv/bin/python -m unittest tests.test_campaign_setup
+cargo test --manifest-path engine/Cargo.toml --locked --offline --lib setup::
+```
+
+The [generator](../../ingestion/campaign_setup.py) joins [scenario text](../../data/rules/scenarios.txt), [locations](../../data/locations.csv), [fronts](../../data/semantic/counters.jsonl), the [September tables](../../docs/september-formations.md), [p114](../../data/charts/text/114.txt) and selected OA readings. The tests check byte regeneration and all ten [prior candidates](roster.tsv). The trusted host constructs `Setup::opening()` and supplies only `setup.seat(authenticated_side)` to policy. `owned()` includes unresolved records. `find()` looks up a sole candidate, with identical errors for ambiguous, absent and opposing IDs. `choose_city()` validates an owner's proposed address only. It does not finalize deployment or bypass §59.2 stacking and organization checks.
+
+- [Land](setup.tsv) uses source names as logical keys. Physical IDs remain strings. Catalog faction denotes the counter group, including the Indian-colored Welch counter. The 2NZ Cv front retains its p46 §5A correction in the catalog. No mark or capability is assigned here. A dash for TOE means no supported value in this slice. Literal N is preserved.
+- D denotes initial availability. §4.45 uses OpStage/GT, the reverse of p114. Polish Brigade at 3/1 is deferred even though it arrives in the opening week. The 14 Sirte rows at 3/10 agree with [p145](../../data/charts/text/145.txt), GT 10 OpStage 3, November IV 1940. §§20.14–15 give Cairo and Tripoli as normal entries. No future Benghazi diversion, withdrawal or arrival execution is decided here.
+- [First-line trucks](setup-trucks.tsv) are 25 unassigned §59.42 pools. Axis totals in light, medium and heavy order are 55, 260 and 45, Commonwealth 30, 125 and 22. The [loader](../src/setup.rs) also gives each side its §60.34 or §60.44 supplies, including unplaced and air pools, and exposes §60.7 construction. Supply dashes and absent water figures are not inferred quantities.
+
+## Resolve before extending play
+
+1. Compare same-label pieces against guide parent, symbol and stripe evidence. Keep the nine September duplicate-label rows open, including the 102 Trn conflicts. Check both Libyan division HQs, both 203s, the two British 7s, 16 Brigade and the Saharan, Soluch and Giaribub groups. Expand the latter groups from pp154 and 157 before assigning their individual counters. [P160](../../data/charts/text/160.txt) denies a divisional HQ for 3 CCNN, so its seven constituent records appear instead.
+2. Expand the four remaining garrison groups from [p155](../../data/charts/text/155.txt) and [p156](../../data/charts/text/156.txt). Resolve B4827 in §60.31 versus A4827 in p155 and the register before placing Benghazi or its dump. Reconcile Aresca's “except XX” with [p149](../../data/charts/text/149.txt) before assigning additional tank battalions. The “Anywhere in Libya” line repeats XXI Cp and 4/1AR. One of each is retained pending comparison with p159 and September item 111, which mentions only XXI Cp.
+3. Check additional OA and reinforcement rows against both tracks. Current pages are extracted readings, including OCR. Formation membership is partial. The 7th Armored group at D3612 excludes the six named detachments under §60.41 and the later 7 Mtr redesignation. Matruh uses the p121 Selby HQ with its three attachments. Its movement restriction remains for downstream rules. The 6th Australian Division starts in training with the three listed exclusions deferred.
+4. Integrate area geography, stacking, regrouping, truck assignment, second/third lines, loaded supplies, mobile and dummy dump restrictions, repairs, broken vehicles and Autoblinda options. Air, fleet, shipping, convoy planning, subsequent schedules and victory require separate work. Preserve September items 109–113 and settle the fleet text before using it.
