@@ -74,7 +74,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Verified the defender, opposing phase, pre-attack timing, limited availability and separate CP sentence.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "901d7e993d6da1144f7a3f61ab1aa6023573b95f03a351a9e823e13619cb43cf"
+    }
   },
   "rule-8-51": {
     "author": "reaction-first-reader",
@@ -174,7 +180,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "changes_requested",
+      "notes": "The adjacency trigger names a Friendly combat unit. Resolve whether §8.53 and §8.98 allow an otherwise eligible noncombat unit alone to trigger Reaction.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "685cb13ae7ce71ba43490a3f28e71d9eef8a66cdef1cf8213ddce7b79a9019d6"
+    }
   },
   "rule-8-52": {
     "author": "reaction-first-reader",
@@ -260,7 +272,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Repeated Reaction within an Operations Stage costs movement CPs. The §8.24 payment waiver does not remove §8.53 eligibility restrictions.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "b909d812beb0b5803cc15f18eee81a1c0fef55b8023c0c74cb45a17cc170c319"
+    }
   },
   "rule-8-53": {
     "author": "reaction-first-reader",
@@ -571,7 +589,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "changes_requested",
+      "notes": "Verified all four exclusions and examples, including the printed “each units”. Resolve stacking scope, the missing announcement in the Recce example and which movement the trucks’ “retreat” denotes. The six-point test and announcement are conjunctive in (b).",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "b256c0f2fcd5cffaa75c073fb837ea6d76ed0a398de0feb67ad871ce8853c828"
+    }
   },
   "rule-8-54": {
     "author": "reaction-first-reader",
@@ -689,7 +713,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "changes_requested",
+      "notes": "Both size limits, Stacking Points, TOE and fallback guidance match. Resolve whether size also overrides an existing Zone of Control under §8.53(c).",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "9eeac90ab4db16bfc3356eaa529c7b704a1ef7c4e5d932daefba597b95acb6eb"
+    }
   },
   "rule-8-55": {
     "author": "reaction-first-reader",
@@ -770,7 +800,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Enemy Zone of Control entry is forbidden throughout Reaction. Ordinary movement constraints remain despite the absence of a separate distance cap.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "c2b9a216f22f364b5c60f06fc9c5b81a23e244c4abd82475acb99b6a2ac448b1"
+    }
   },
   "rule-8-56": {
     "author": "reaction-first-reader",
@@ -993,7 +1029,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "changes_requested",
+      "notes": "Verified the column continuation, brigade HQ condition, shell restriction, truck division and low-CPA restriction. Resolve unassigned detachment timing and who pays the CP under §§19.43–44.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "e182e04b6eb3c639d5ca6d465df1f409aff4f48982f450ac69e8d34982315256"
+    }
   },
   "rule-8-6": {
     "author": "reaction-first-reader",
@@ -1053,7 +1095,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Heading only. Both §13.22 and §15.81 point here for Break Off.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "badd61adfaedba9f2a55cb5207e0233d4854fb10f1e92ced35eab1a48220f646"
+    }
   },
   "rule-8-61": {
     "author": "reaction-first-reader",
@@ -1151,7 +1199,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "changes_requested",
+      "notes": "Print reads “beings”. The intended Segment start is supported by §§8.62 and 8.64, but §8.24 says Phase. Resolve which starts require the test.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "56b2c71b6edb37dbbc0da41d3f01ee4c1d8862c4e6fc77a6146330d0560eb57b"
+    }
   },
   "rule-8-62": {
     "author": "reaction-first-reader",
@@ -1217,7 +1271,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Verified the Segment-start Enemy Zone of Control test for Contact. This does not decide the separate §8.61 timing dispute.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "7e771315efc877dc45b6e8aaa22218a0cd52c2566e27cd84e3669718c9c9e959"
+    }
   },
   "rule-8-63": {
     "author": "reaction-first-reader",
@@ -1298,7 +1358,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Engaged results directly from Close Assault and does not require an Enemy Zone of Control.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "b69dfde1d3a154eb4c3ddd15207dff0fca036d74f35db0620079ffab2552135b"
+    }
   },
   "rule-8-64": {
     "author": "reaction-first-reader",
@@ -1443,7 +1509,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "changes_requested",
+      "notes": "Verified Movement Segment and Retreat Before Assault timing, Reaction exclusion and no additional attachment charge. Determine the unspecified First Line Truck detachment charge before acceptance.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "fd26acd50a1763d3fa4f763d3a58a3847e21250b6bb39e91cbcb879df3ed2308"
+    }
   },
   "rule-8-65": {
     "author": "reaction-first-reader",
@@ -1514,7 +1586,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Contact costs two CPs per unit Breaking Off before movement, subject to §8.64.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "121aa92a55ac1385928174a3de0676e76b4a541eda28c14451d2c65b90f236f4"
+    }
   },
   "rule-8-66": {
     "author": "reaction-first-reader",
@@ -1585,7 +1663,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Engaged costs four CPs per unit Breaking Off before movement, subject to §8.64.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "fd83d85306929629d45fc45a27647dca956f86f5df272c2927e1e411628025d3"
+    }
   },
   "rule-8-67": {
     "author": "reaction-first-reader",
@@ -1641,7 +1725,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Enemy status ends only once all relevant Friendly units have Broken Off under this provision.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "c37464117646e6ff2532e0f760c377b30f2ecb058360ceb06cc57e187f167b86"
+    }
   },
   "rule-8-68": {
     "author": "reaction-first-reader",
@@ -1724,6 +1814,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "The existing marker affects only combat units present at placement and excludes later arrivals.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "c91adf75ef0b03e0c1735a9c1073c3fb34f1fdfe314a4fbcdc3a77a25a1d6fa4"
+    }
   }
 }

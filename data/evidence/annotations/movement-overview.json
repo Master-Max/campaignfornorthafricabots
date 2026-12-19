@@ -258,7 +258,13 @@
       "The separate September 1979 print correction to §8.37 (p. 1, column 2, data/external/sep1979-crosswalk.json, sep1979-021) moves note 4 to Major City from Swamp and applies note 8 to tracks at half terrain cost instead of 1 CP. The retyping places the item in column 3. The correction concerns the cited chart, leaving this procedure unchanged."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Both the general rule and procedure match, including non-Phasing opportunities, contiguous paths, hex or hexside payment and separate Breakdown. The p. 45 HQ exception qualifies §21.11.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "c94e6ecdfb2ab5999080bcff7e482b80f1d99fbefcfc2eb9a747cda556b0448b"
+    }
   },
   "rule-8-1": {
     "author": "movement-overview-first-reader",
@@ -310,7 +316,13 @@
       "The reading copy uses title case. Raw OCR shows a period after the closing bracket where the scan has a small speck."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Heading only. §8.11 begins the operative cases.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "f4e641a5fd73d89fe8cbaf68524b4613b0c2137a92da2670eed6e9146afd803f"
+    }
   },
   "rule-8-2": {
     "author": "movement-overview-first-reader",
@@ -494,7 +506,13 @@
       "Separate September 1979 print corrections on p. 1, column 2 (data/external/sep1979-crosswalk.json) replace %50 with %150 in §8.17 (sep1979-019) and 8.22 with 8.23 in §8.23 (sep1979-020). The retyping index puts the percent signs after the numbers. Neither correction changes the overview."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Both introductory paragraphs are present. Exceeding CPA affects Cohesion and further movement remains conditional. The time-and-space explanation adds no timing rule.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "a42fc629cfa8708f05a774d9a767bc6239afd085fdeccd37138290b14fe643e8"
+    }
   },
   "rule-8-3": {
     "author": "movement-overview-first-reader",
@@ -551,7 +569,13 @@
       "The reading copy uses title case for the uppercase heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "Heading only. The terrain cases run from §8.31 through the §8.37 chart pointer.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "dee26561c2473cabc560a75e85f7ab1743c9b01fbb5701505bc873d42a833a73"
+    }
   },
   "rule-8-4": {
     "author": "movement-overview-first-reader",
@@ -608,7 +632,13 @@
       "Raw OCR encloses 8.4 in parentheses. The scan and reading copy use brackets. The reading copy uses title case for the uppercase heading."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "The unnumbered introduction describes map terrain and design problems without imposing movement costs.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "5a9baccc87a1019980c54b4e10dc4a9ccbf1db8f4740b3f849aeb4859167cf46"
+    }
   },
   "rule-8-49": {
     "author": "movement-overview-first-reader",
@@ -673,6 +703,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-independent-reaction-scan-reader",
+      "outcome": "accepted",
+      "notes": "The combat pointer names §15.3 especially and does not confine effects to that section.",
+      "at": "2026-12-19T20:51:16+00:00",
+      "digest": "5c37ed64f84e6c4251d8569438b486fec08135ed581846cff29964f78b5c8ca7"
+    }
   }
 }
