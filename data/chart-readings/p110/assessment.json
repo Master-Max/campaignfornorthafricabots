@@ -1,0 +1,180 @@
+{
+  "page": 110,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "ee2d5e41bcf0791572fe36056943215f2e7b27e6b4f871644947c3ed51b4cb70",
+  "readers": {
+    "a": "fc8bc5b302d0496f469c8c7c53aa673a9c7e8056cf6b18c39df95a306d0d9948",
+    "b": "cb5dccedb98f19930d83852734d172353502e451fcc98864ebe3387da81a39fa"
+  },
+  "reader_commits": {
+    "a": "26b9607371b2450bcfa7934fe7a434bb572affc8",
+    "b": "7bde0685de31230c3ba67001963315675ab0706b"
+  },
+  "disposition": "Checked chart sheet 15 against PDF p. 110. Both captures agree on all 80 positions in 25 rows and the wording of all ten notes. One lookup label and three marker spaces differ. Preserve the printed equivalents and port limits separately from the September shipping corrections.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "54.5",
+      "field": "columns/1",
+      "paths": [
+        "columns/1"
+      ],
+      "a": "Item or transport",
+      "b": "Item or method",
+      "scan": "Item or transport",
+      "reason": "The four left headings vary by row group. Keep A’s “Item or transport” as a lookup label only. Neither reader’s common label appears in print."
+    },
+    {
+      "chart": "55.3",
+      "field": "notes/4",
+      "paths": [
+        "notes/4"
+      ],
+      "a": "*May not be used by the Axis Player before Game-Turn 35, at which point he may roll for activation.",
+      "b": "* May not be used by the Axis Player before Game-Turn 35, at which point he may roll for activation.",
+      "scan": "*May not be used by the Axis Player before Game-Turn 35, at which point he may roll for activation.",
+      "reason": "The Bizerta star directly precedes May. Retain A’s spacing."
+    },
+    {
+      "chart": "55.3",
+      "field": "notes/5",
+      "paths": [
+        "notes/5"
+      ],
+      "a": "†Begins the campaign with an efficiency below the listed five due to the San Girogio partially blocking the harbor.",
+      "b": "† Begins the campaign with an efficiency below the listed five due to the San Girogio partially blocking the harbor.",
+      "scan": "†Begins the campaign with an efficiency below the listed five due to the San Girogio partially blocking the harbor.",
+      "reason": "The Tobruk dagger directly precedes Begins. Retain A’s spacing and the common printed spelling San Girogio."
+    },
+    {
+      "chart": "55.3",
+      "field": "notes/6",
+      "paths": [
+        "notes/6"
+      ],
+      "a": "‡Any one unit of zero Stacking Points may be shipped in.",
+      "b": "‡ Any one unit of zero Stacking Points may be shipped in.",
+      "scan": "‡Any one unit of zero Stacking Points may be shipped in.",
+      "reason": "The double dagger directly precedes Any. Both inbound 0‡ entries refer to this note."
+    }
+  ],
+  "charts": {
+    "54.5": {
+      "shape": [
+        15,
+        2
+      ],
+      "group_spans": [],
+      "row_group_spans": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "markers": {
+        "*": [
+          [
+            7,
+            2
+          ]
+        ],
+        "†": [
+          [
+            10,
+            2
+          ]
+        ],
+        "‡": [
+          [
+            12,
+            1
+          ]
+        ]
+      },
+      "unit": "Tons per supply point (rows 1–4), Replacement Point (5–7) or Truck/Motorization Point (8–11). Stacking Points per listed item for Railroad/Interport (12–15).",
+      "cases": [
+        "54.5",
+        "56.23",
+        "56.24"
+      ],
+      "finding": "Upper panel. Both common column names are lookup labels. The four row groups retain the printed headings. One point of Ammo, Fuel, Stores and Water weighs 4, 1/8, 1 and 1/6 tons respectively. Preserve both Axis Replacement Pool references, na (See below), n/a (see below) and P. The star limits air transport to infantry-class replacements. The dagger qualifies the Interport 50 and the double dagger on the row label qualifies rail transport only. Both restrict their respective entries to unattached or excess attached points."
+    },
+    "55.3": {
+      "shape": [
+        10,
+        5
+      ],
+      "group_spans": [],
+      "markers": {
+        "*": [
+          [
+            2,
+            1
+          ]
+        ],
+        "†": [
+          [
+            4,
+            1
+          ]
+        ],
+        "‡": [
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ]
+        ]
+      },
+      "unit": "Efficiency Level, separate inbound and outbound Stacking Points, and maximum combined supply tonnage per Operations Stage",
+      "cases": [
+        "30.57",
+        "30.59",
+        "55.11",
+        "55.13",
+        "55.14",
+        "55.15",
+        "55.16",
+        "55.17",
+        "55.25",
+        "55.3"
+      ],
+      "finding": "Lower panel. Stacking Points spans In and Out, expanded into columns 3 and 4 by both readers. Keep Bizerta’s activation roll, Tobruk’s listed 5 and the printed San Girogio spelling. PDF p. 75 §55.25 names San Giorgio and reduces starting efficiency by three levels. Bardia and Sollum each show 0‡ inbound, allowing one zero-Stacking-Point unit. Preserve na at Derna In and All others In and Out. The printed note assigns Axis Naval Convoy replacement unloading to the Stacking Point schedule.",
+      "rule_conflict": {
+        "case": "55.16",
+        "page": 74,
+        "status": "unresolved",
+        "path": "notes/1",
+        "finding": "Notes 1 and 2 measure capacity per Operations Stage. Section 55.16 applies capacity to receipts over a Game-Turn and calls for adjustments. The §30.57 correction uses stage in the rule and turn in the Tobruk example. No conversion is assumed."
+      }
+    }
+  },
+  "amendments": {
+    "sep1979-067": "September 1979 print p. 2, columns 1–2, §30.57 replaces the §30.59 reference and conflicts with §55.3 notes/3 on independent capacities. Each inbound Stacking Point reduces stage maximum tonnage by 10%. Outbound points have no effect. The example reduces Tobruk from 1,700 to 1,530. Ports with inbound capacity above one Stacking Point receiving at least half their maximum supply tonnage lose at least one third of Stacking Point capacity. Supplies have no such effect at a one-point maximum.",
+    "sep1979-069": "September 1979 print p. 2, column 2, §30.59 identifies §55.3 as the relocated port chart.",
+    "sep1979-104": "September 1979 print p. 2, column 3, §55.11 gives §55.3 priority over the major and minor port rule for what may ship in and out.",
+    "sep1979-105": "September 1979 print p. 2, column 3, §55.3 allows excess arrivals at Tripoli when Axis Shipping Capacity is G and ports cannot handle the arriving tonnage. The printed Tripoli maximum remains 15,000."
+  },
+  "reading_sha256": "ae58b2d6b97f936decce9610c83e7dd09af98588d672959b5c51729de63e442f"
+}
