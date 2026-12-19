@@ -3,10 +3,16 @@
 #![forbid(unsafe_code)]
 
 pub mod breakdown;
+pub mod clock;
+pub mod initiative;
 pub mod movement;
 pub mod protocol;
 pub mod referee;
 pub mod route;
+pub mod stacking;
+pub mod trucks;
+pub mod water;
+pub mod weather;
 
 /// A campaign side, independent of seat or initiative order.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
