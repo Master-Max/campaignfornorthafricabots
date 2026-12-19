@@ -1,0 +1,369 @@
+{
+  "reader": "b",
+  "page": 101,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "fac0c26f7fb59384dcabf526dce6f1c05d582bce32c3e3bf943da487f2f01b88",
+  "charts": {
+    "19.5": {
+      "title": "MAXIMUM ATTACHMENT CHART",
+      "groups": [
+        {
+          "label": "Allied",
+          "columns": [
+            "Unit Type",
+            "Maximum Attachment(s)"
+          ]
+        },
+        {
+          "label": "German",
+          "columns": [
+            "Unit Type",
+            "Maximum Attachment(s)"
+          ]
+        },
+        {
+          "label": "Italian",
+          "columns": [
+            "Unit Type",
+            "Maximum Attachment(s)"
+          ]
+        }
+      ],
+      "columns": [
+        "Unit Type",
+        "Maximum Attachment(s)"
+      ],
+      "rows": [
+        [
+          "Allied Unit Type",
+          "Maximum Attachment(s)"
+        ],
+        [
+          "Armor Division (GT-1-67)",
+          "2 units.\n1 Infantry; no Tank."
+        ],
+        [
+          "Armor Division (GT 68+)",
+          "3 units.\n1 Infantry and/or 1 Tank."
+        ],
+        [
+          "Infantry Division",
+          "2 units.\n1 Infantry; no Tank."
+        ],
+        [
+          "Tank Brigade (GT 1-67)",
+          "2 units.\n1 Infantry; no Tank."
+        ],
+        [
+          "Tank Brigade (GT 68+)",
+          "1 unit.\nNo Tank."
+        ],
+        [
+          "other Brigade",
+          "1 unit."
+        ],
+        [
+          "any Battalion",
+          "1 Company."
+        ],
+        [
+          "Matruh Garrison (GT 1-12)",
+          "6 units\nno tank, 1 gun class"
+        ],
+        [
+          "Selby Force (GT 13+)",
+          "5 units\nno tank, no recce, 3 infantry"
+        ],
+        [
+          "German Unit Type",
+          "Maximum Attachment(s)"
+        ],
+        [
+          "Armor Division",
+          "1 Brigade and 1 unit or 4 units.\nNo Tank."
+        ],
+        [
+          "Infantry Division",
+          "1 Brigade or 3 units.\nNo Tank."
+        ],
+        [
+          "Infantry or Armor Regiment",
+          "1 unit."
+        ],
+        [
+          "Battle Group",
+          "4 units."
+        ],
+        [
+          "Artillery Brigade HQ",
+          "1 Artillery unit."
+        ],
+        [
+          "any Battalion",
+          "1 Company."
+        ],
+        [
+          "Italian Unit Type",
+          "Maximum Attachment(s)"
+        ],
+        [
+          "Armor Division/Tank Group",
+          "2 units."
+        ],
+        [
+          "Infantry Division",
+          "2 units.\n1 Infantry or 1 Tank."
+        ],
+        [
+          "Brigade/Regiment",
+          "1 unit."
+        ],
+        [
+          "Battle Group",
+          "3 units."
+        ],
+        [
+          "any Battalion",
+          "No units."
+        ]
+      ],
+      "notes": [
+        "Unit = Refers to a counter which is at full strength, a Battalion—or Company-Equivalent. Tank = Specifically Bn-Eq units composed of tank TOE Strength Points. Infantry = All Infantry-type units with the exception of Machinegune and Heavy Weapons units (whether or not they are motorized).",
+        "Modifications: Any nation’s Division- and Brigade-equivalent units may attach two non-Shell company-Equivalent units at no cost to the maximum attachments. Note that three company-eq are equal to one Bn-eq unit and that the company-equivalents must comply with any restrictions as to the type of units which may be attached to that Division or Brigade."
+      ],
+      "uncertainties": [
+        "First Allied Armor Division game-turn label appears as GT-1-67.",
+        "Infantry definition appears to print Machinegune."
+      ]
+    },
+    "39.5": {
+      "title": "AIRCRAFT MISSION SUMMARY",
+      "groups": [
+        {
+          "label": "STRATEGIC MISSIONS",
+          "columns": [
+            "Mission"
+          ]
+        },
+        {
+          "label": "LAND SUPPORT MISSIONS",
+          "columns": [
+            "Mission"
+          ]
+        }
+      ],
+      "columns": [
+        "Mission"
+      ],
+      "rows": [
+        [
+          "STRATEGIC MISSIONS:"
+        ],
+        [
+          "Commonwealth"
+        ],
+        [
+          "Reconnaissance of Axis Naval Convoys (Case 42.5)"
+        ],
+        [
+          "Bombing Axis Naval Convoys (Case 41.6)"
+        ],
+        [
+          "Defensive CAP over Axis Naval Convoys (Case 41.63)"
+        ],
+        [
+          "Flak Suppression of Axis Naval Convoys (Case 41.63)"
+        ],
+        [
+          "CAP over Malta"
+        ],
+        [
+          "Axis"
+        ],
+        [
+          "Bombing Maltese air facilities (Case 44.2)"
+        ],
+        [
+          "CAP over Malta"
+        ],
+        [
+          "Flak suppression of Maltese air facilities (Case 44.2)"
+        ],
+        [
+          "Offensive CAP over Axis Naval Convoys (Case 41.63)"
+        ],
+        [
+          "LAND SUPPORT MISSIONS:"
+        ],
+        [
+          "Fighter"
+        ],
+        [
+          "Scramble* (Case 40.3)"
+        ],
+        [
+          "Combat Air Patrol* (CAP), Offensive/Defensive (Case 40.2)"
+        ],
+        [
+          "Strafing (Cases 40.5 and 40.6)"
+        ],
+        [
+          "1st Line (attached) Trucks"
+        ],
+        [
+          "Flak Suppression"
+        ],
+        [
+          "Grounded Aircraft"
+        ],
+        [
+          "Infantry-type units"
+        ],
+        [
+          "Ports†"
+        ],
+        [
+          "Tanks‡"
+        ],
+        [
+          "Trucks in Convoy (2nd-3rd Line)"
+        ],
+        [
+          "Water Pipeline"
+        ],
+        [
+          "Bombing (Section 41.0)"
+        ],
+        [
+          "Air facilities"
+        ],
+        [
+          "Fortifications/Major Cities*"
+        ],
+        [
+          "Flak Destruction"
+        ],
+        [
+          "Mining Harbors"
+        ],
+        [
+          "Personnel"
+        ],
+        [
+          "Ports*"
+        ],
+        [
+          "Railroad/Road*"
+        ],
+        [
+          "Commonwealth Ships"
+        ],
+        [
+          "Supply Dumps"
+        ],
+        [
+          "Non-Combat"
+        ],
+        [
+          "Airdrop (Case 42.4)"
+        ],
+        [
+          "Reconnaissance of land units (Case 42.2)"
+        ],
+        [
+          "Transfer (Case 42.1)"
+        ],
+        [
+          "Transport (Case 42.3)"
+        ]
+      ],
+      "notes": [
+        "*May be performed at Night.",
+        "†Performed on the Air Bombardment CRT.",
+        "‡Only Commonwealth Player owned (i.e., non-captured) Hurricane IID’s.",
+        "Note that certain planes may be assigned two Land Support Missions in the same OpStage (See Combined Missions, Case 39.2 and the Aircraft Characteristics Charts 4.6)"
+      ],
+      "uncertainties": []
+    },
+    "29.61": {
+      "title": "WEATHER TABLE",
+      "groups": [
+        {
+          "label": "Game-Turn",
+          "columns": [
+            "Game-Turn 1",
+            "Game-Turn 2",
+            "Game-Turn 3"
+          ]
+        },
+        {
+          "label": "Weather",
+          "columns": [
+            "Normal",
+            "Hot",
+            "Sand storm*",
+            "Rain storm*"
+          ]
+        }
+      ],
+      "columns": [
+        "Season",
+        "Game-Turn 1",
+        "Game-Turn 2",
+        "Game-Turn 3",
+        "Normal",
+        "Hot",
+        "Sand storm*",
+        "Rain storm*"
+      ],
+      "rows": [
+        [
+          "Spring",
+          "1...12",
+          "49...60",
+          "97...108",
+          "11...42",
+          "43...55",
+          "56...64",
+          "65...66"
+        ],
+        [
+          "Summer",
+          "13...24",
+          "61...72",
+          "109...110",
+          "11...23",
+          "24...55",
+          "56...66",
+          "-"
+        ],
+        [
+          "Fall",
+          "25...36",
+          "73...84",
+          "-",
+          "11...35",
+          "36...54",
+          "55...61",
+          "62...66"
+        ],
+        [
+          "Winter",
+          "37...48",
+          "85...96",
+          "-",
+          "11...52",
+          "-",
+          "-",
+          "53...66"
+        ]
+      ],
+      "notes": [
+        "*Proceed to Table 29.62, Foul Weather Location Table"
+      ],
+      "uncertainties": [
+        "Game-Turn subcolumns are unlabeled in print; numbered here to distinguish columns."
+      ]
+    }
+  }
+}
