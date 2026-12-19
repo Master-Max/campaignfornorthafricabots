@@ -1,7 +1,7 @@
 //! Campaign weeks, independent of the Operations Stage within each turn.
-//! §64.2 (p. 88) starts the full game at 1/1 and the shorter game at 3/26,
-//! both ending after 3/111. §§60.22–23 start at 1/1 too. The host owns
-//! stage progression and any earlier scenario end.
+//! §64.2 (p. 88) begins the full campaign at GT 1 stage 1 in September
+//! 1940 and ends it after GT 111 stage 3. The host owns stage progression
+//! and checks for automatic wins. Later dates are campaign checkpoints.
 //!
 //! Four weeks per game month follow the arrival schedules (pp. 143, 177),
 //! including GT 2 September IV and GT 23–26 March 1941. See

@@ -4,9 +4,7 @@ mod demo;
 
 use cna_engine::{
     calendar::{DateBasis, Month::*, Week::*},
-    victory::{
-        Arm, AxisUnit, Formation, Level, Origin, Start::*, UnitKind, Verdict, WithdrawalError,
-    },
+    victory::{Arm, AxisUnit, Formation, Level, Origin, UnitKind, Verdict, WithdrawalError},
     weather::{Reading::*, Season::*, SeasonBasis, Weather::*},
     Side::{Axis, Commonwealth},
 };
@@ -21,59 +19,59 @@ fn final_status(half_points: i128) -> Status {
 }
 
 #[test]
-fn starts_and_stops_use_campaign_dates_not_shorter_scenario_limits() {
-    for (start, first, date) in [
-        (ItalianOffensive, opening(1, 1), (1940, September, III)),
-        (DesertFox, opening(26, 3), (1941, March, IV)),
-    ] {
-        let mut marks = vec![Snapshot {
-            own: Unit { toe: 74, ..CAIRO },
-            ..first
-        }];
-        if start == ItalianOffensive {
-            marks.extend([closing(6, 3), closing(20, 3)]);
-        }
-        marks.extend([closing(111, 2), opening(111, 3), closing(111, 3)]);
-        let trace = run(start, None, &marks, &[5, 6, 3, 1, 1], decide);
-        assert_eq!(trace.steps.len(), marks.len());
-        let begin = &trace.steps[0];
-        assert_eq!(begin.view.date.date(), date);
-        assert_eq!(begin.view.date.basis(), DateBasis::Scenario);
-        assert_eq!(begin.view.stage, first.stage);
+fn september_opening_and_march_checkpoint_share_one_campaign() {
+    let weak = |turn, stage| Snapshot {
+        own: Unit { toe: 74, ..CAIRO },
+        ..opening(turn, stage)
+    };
+    let marks = [
+        weak(1, 1),
+        closing(6, 3),
+        closing(20, 3),
+        weak(26, 3),
+        closing(111, 2),
+        opening(111, 3),
+        closing(111, 3),
+    ];
+    let trace = run(None, &marks, &[5, 6, 3, 5, 6, 3, 1, 1], decide);
+    assert_eq!(trace.steps.len(), marks.len());
+    for (i, date) in [(0, (1940, September, III)), (3, (1941, March, IV))] {
+        let step = &trace.steps[i];
+        assert_eq!(step.view.date.date(), date);
+        assert_eq!(step.view.date.basis(), DateBasis::Scenario);
+        assert_eq!(step.view.stage, marks[i].stage);
         assert!(matches!(
-            begin.view.status,
+            step.view.status,
             Open {
                 local_e: Sandstorm,
                 ..
             }
         ));
-        match start {
-            ItalianOffensive => assert!(matches!(
-                begin.season,
-                SeasonBasis::Boundary {
-                    clarification: Fall,
-                    correction: Summer,
-                    correction_inferred: true,
-                    reading: None
-                }
-            )),
-            DesertFox => assert_eq!(begin.season, SeasonBasis::Agreed(Spring)),
-        }
-        let (end, prior) = trace.steps.split_last().unwrap();
-        assert!(prior.iter().all(|s| s.decision == Wait));
-        assert_eq!(prior[prior.len() - 2].view.status, Completed);
-        assert!(matches!(
-            prior.last().unwrap().view.status,
-            Open {
-                present: Some(CAIRO),
-                ..
-            }
-        ));
-        assert_eq!(end.view.date.basis(), DateBasis::Extrapolated);
-        assert_eq!(end.view.status, final_status(0));
-        assert_eq!(end.decision, Stop);
-        replay(&trace);
     }
+    assert!(matches!(
+        trace.steps[0].season,
+        SeasonBasis::Boundary {
+            clarification: Fall,
+            correction: Summer,
+            correction_inferred: true,
+            reading: None
+        }
+    ));
+    assert_eq!(trace.steps[3].season, SeasonBasis::Agreed(Spring));
+    let (end, prior) = trace.steps.split_last().unwrap();
+    assert!(prior.iter().all(|s| s.decision == Wait));
+    assert_eq!(prior[prior.len() - 2].view.status, Completed);
+    assert!(matches!(
+        prior.last().unwrap().view.status,
+        Open {
+            present: Some(CAIRO),
+            ..
+        }
+    ));
+    assert_eq!(end.view.date.basis(), DateBasis::Extrapolated);
+    assert_eq!(end.view.status, final_status(0));
+    assert_eq!(end.decision, Stop);
+    replay(&trace);
 }
 
 #[test]
@@ -85,7 +83,7 @@ fn weather_disagreement_stops_before_location_or_proposal() {
     ] {
         let marks = [opening(turn, 1), closing(turn, 1)];
         let dice = [pair[0], pair[1], 3];
-        let paused = run(ItalianOffensive, None, &marks, &dice, decide);
+        let paused = run(None, &marks, &dice, decide);
         assert_eq!(paused.steps.len(), 1);
         let step = &paused.steps[0];
         assert_eq!(step.draws, pair);
@@ -93,7 +91,7 @@ fn weather_disagreement_stops_before_location_or_proposal() {
         assert!(paused.ledger.records().is_empty());
         replay(&paused);
         for (reading, expected) in [(Clarification063, old), (Correction064, new)] {
-            let pinned = run(ItalianOffensive, Some(reading), &marks, &dice, decide);
+            let pinned = run(Some(reading), &marks, &dice, decide);
             assert_eq!(pinned.steps.len(), 2);
             assert_eq!(
                 pinned.steps[0].view.status,
@@ -147,7 +145,7 @@ fn facts_change_the_choice_and_host_rechecks_ineligible_orders() {
                 ..closing(111, 3)
             },
         ];
-        let practice = |policy: fn(View) -> Decision| run(DesertFox, None, &marks, &[1; 4], policy);
+        let practice = |policy: fn(View) -> Decision| run(None, &marks, &[1; 4], policy);
         let normal = practice(decide);
         assert_eq!(normal.steps[0].decision, Wait);
         assert_eq!(normal.steps[1].decision, Withdraw("01"));
@@ -175,7 +173,6 @@ fn facts_change_the_choice_and_host_rechecks_ineligible_orders() {
 fn weekly_credit_caps_and_return_history_survive_replay() {
     for (weeks, credit) in [(1, 1), (6, 6), (7, 6)] {
         let trace = run(
-            DesertFox,
             None,
             &[
                 opening(112 - weeks, 1),
@@ -215,7 +212,7 @@ fn weekly_credit_caps_and_return_history_survive_replay() {
             ..closing(111, 3)
         },
     ];
-    let trace = run(DesertFox, None, &marks, &[1; 6], decide);
+    let trace = run(None, &marks, &[1; 6], decide);
     assert_eq!(trace.steps[2].decision, Wait);
     assert_eq!(trace.steps[3].decision, Withdraw("01"));
     assert_eq!(trace.steps[3].response, Some(Ok(())));
@@ -251,7 +248,7 @@ fn first_automatic_result_preempts_the_window_and_later_score() {
         },
         closing(111, 3),
     ];
-    let stopped = run(DesertFox, None, &marks, &[], decide);
+    let stopped = run(None, &marks, &[], decide);
     assert_eq!(stopped.steps.len(), 2);
     assert_eq!(stopped.steps[0].view.status, Completed);
     let end = &stopped.steps[1];
@@ -265,13 +262,13 @@ fn first_automatic_result_preempts_the_window_and_later_score() {
 
     marks[1].axis = &[COMBAT];
     marks[2].weeks = Some(77);
-    let continued = run(DesertFox, None, &marks, &[1, 1], decide);
+    let continued = run(None, &marks, &[1, 1], decide);
     assert_eq!(continued.steps[1].response, Some(Ok(())));
     assert_eq!(continued.steps[2].view.status, final_status(6));
     replay(&continued);
 
     marks[2].axis = OUT;
-    let automatic = run(DesertFox, None, &marks, &[1, 1], decide);
+    let automatic = run(None, &marks, &[1, 1], decide);
     assert_eq!(automatic.steps[2].view.status, Automatic(Commonwealth));
     replay(&automatic);
 }
@@ -308,14 +305,13 @@ fn certified_capital_history_is_independent_of_route_and_seat_view() {
             axis,
             ..closing(20, 3)
         };
-        let trace = run(ItalianOffensive, None, &[mark], &[], decide);
+        let trace = run(None, &[mark], &[], decide);
         assert_eq!(trace.steps[0].view.status, expected);
         replay(&trace);
     }
     // Different host routes and private rolls, same authorized observation.
-    let a = run(ItalianOffensive, None, &[opening(20, 1)], &[1, 1], decide);
+    let a = run(None, &[opening(20, 1)], &[1, 1], decide);
     let b = run(
-        ItalianOffensive,
         None,
         &[Snapshot {
             axis: &[AT_LIMIT],
@@ -331,7 +327,6 @@ fn certified_capital_history_is_independent_of_route_and_seat_view() {
 #[test]
 fn absent_unit_cannot_be_resubmitted_and_conflicting_claims_pause() {
     let active = run(
-        DesertFox,
         None,
         &[
             opening(106, 1),
@@ -367,7 +362,7 @@ fn absent_unit_cannot_be_resubmitted_and_conflicting_claims_pause() {
         }],
         ..opening(35, 1)
     };
-    let paused = run(DesertFox, None, &[conflict, closing(111, 3)], &[], decide);
+    let paused = run(None, &[conflict, closing(111, 3)], &[], decide);
     assert_eq!(paused.steps.len(), 1);
     assert_eq!(paused.steps[0].view.status, DisputedVictory);
     assert_eq!(paused.steps[0].decision, Stop);

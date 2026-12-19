@@ -273,7 +273,7 @@ mod tests {
         clock::Work,
         engagement::{turn::Action, Action as Opening, Class, Engagement},
         initiative::{GermanCombat, Rommel},
-        victory::{self, AxisUnit, Checkpoint, Ledgers, Position, Start, UnitKind},
+        victory::{self, AxisUnit, Checkpoint, Ledgers, Position, UnitKind},
         Side::{Axis, Commonwealth},
     };
 
@@ -490,7 +490,6 @@ mod tests {
     fn no_new_clock_after_automatic_disputed_or_final_stop() {
         let final_result = victory::evaluate(
             Checkpoint {
-                start: Start::ItalianOffensive,
                 turn: 111,
                 stage: 3,
                 stage_completed: true,

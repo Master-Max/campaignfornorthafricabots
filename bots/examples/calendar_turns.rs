@@ -1,5 +1,5 @@
-//! Private §5.2/§64.2 calendar rehearsal. Each fixture has one independent
-//! Commonwealth A10 objective, not a deployment. Carry its one-stop referee
+//! Private calendar regression using the §5.2 component clock from GT 1
+//! through GT 111 (§64.2). Carry one illustrative Commonwealth A10 referee
 //! unchanged until it acts, then retain the receipt without refreshing it.
 //! As in land_turn, assume one eligible Axis follow-up in D at the opening.
 //! Other movement, combat, supply, convoy work etc. are scripted acknowledgments.
@@ -24,13 +24,6 @@ use cna_engine::{
 use std::rc::Rc;
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
-pub enum Start {
-    Italian(Option<Reading>),
-    DesertFox,
-    FinalWeeks,
-}
-
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct Schedule {
     pub date: CampaignDate,
     pub clock: LandClock,
@@ -44,32 +37,10 @@ pub enum Error {
 }
 
 impl Schedule {
-    fn open(start: Start) -> Self {
-        let mut clock = LandClock::default();
-        let turn = match start {
-            Start::Italian(_) => 1,
-            Start::DesertFox => {
-                // §64.2 starts at III of GT26. LandClock has no mid-turn
-                // constructor. Build a cursor only, discarding the prefix.
-                // No policies, dice, game effects or elapsed dates in setup.
-                clock.resolve_initiative(0, Axis).unwrap();
-                while clock.stage() != Some(Stage::Third) {
-                    let rev = clock.revision();
-                    match clock.required() {
-                        Required::Host(work) => clock.complete(rev, work),
-                        Required::ChooseOrder(side) => clock.decide(rev, side, Decision::First),
-                        Required::ChooseCycle(side) => clock.decide(rev, side, Decision::Finish),
-                        _ => unreachable!(),
-                    }
-                    .unwrap();
-                }
-                26
-            }
-            Start::FinalWeeks => 110,
-        };
+    fn open() -> Self {
         Self {
-            date: CampaignDate::from_turn(turn).unwrap(),
-            clock,
+            date: CampaignDate::from_turn(1).unwrap(),
+            clock: LandClock::default(),
         }
     }
 
@@ -101,19 +72,14 @@ pub enum Event {
 
 #[derive(Debug, Eq, PartialEq)]
 pub struct Trace {
-    pub start: Start,
+    pub reading: Option<Reading>,
     pub breakdown: [u8; 2],
     pub frames: Vec<(Schedule, Event)>,
 }
 
-// §§64.4, 60.6, 61.5. The normal contest implements full-campaign rules
-// only. Use that same §7 procedure after the short opening restriction
-// expires. Absent Rommel and German strength are supplied test facts, not
-// conclusions about historical deployments or §31.
-fn contest(start: Start, date: CampaignDate) -> Option<Initiative> {
-    if start == Start::DesertFox && date.turn() <= 27 {
-        return None; // Host supplies §61.5 Axis, no fabricated initiative roll.
-    }
+// §§64.4, 60.6. GT 1 is fixed, then every week uses §7. Absent
+// Rommel and German strength are supplied test facts throughout.
+fn contest(date: CampaignDate) -> Initiative {
     let facts = MapFacts {
         rommel: Rommel::Absent,
         on_map: if date.turn() < 26 {
@@ -123,7 +89,7 @@ fn contest(start: Start, date: CampaignDate) -> Option<Initiative> {
         },
         tripoli_tunisia_boxes: GermanCombat::None,
     };
-    Some(Initiative::begin(Scenario::FullCampaign, date.turn(), facts).unwrap())
+    Initiative::begin(Scenario::FullCampaign, date.turn(), facts).unwrap()
 }
 
 const GOAL: &str = "B1225";
@@ -187,7 +153,7 @@ impl Practice {
     fn command(
         &mut self,
         clock: &mut LandClock,
-        contest: &mut Option<Initiative>,
+        contest: &mut Initiative,
         seat: Side,
         recorded: Option<&Event>,
     ) -> Result<Event, Error> {
@@ -218,7 +184,7 @@ impl Practice {
         let mut next = *clock;
         next.decide(intent.expected_revision, seat, decision)
             .map_err(|_| Error::Replay)?;
-        if let (Some(contest), Prompt::Order { .. }) = (contest, view.prompt) {
+        if let Prompt::Order { .. } = view.prompt {
             let stage = match clock.stage().unwrap() {
                 Stage::First => 1,
                 Stage::Second => 2,
@@ -310,16 +276,16 @@ fn forecast(
     }
 }
 
-pub fn practice(start: Start) -> Result<Trace, Error> {
-    execute(start, [5, 4], None)
+pub fn practice(reading: Option<Reading>) -> Result<Trace, Error> {
+    execute(reading, [5, 4], None)
 }
 
 pub fn replay(trace: &Trace) -> Result<Trace, Error> {
-    execute(trace.start, trace.breakdown, Some(trace.frames.iter()))
+    execute(trace.reading, trace.breakdown, Some(trace.frames.iter()))
 }
 
 fn execute(
-    start: Start,
+    reading: Option<Reading>,
     breakdown: [u8; 2],
     mut tape: Option<std::slice::Iter<'_, (Schedule, Event)>>,
 ) -> Result<Trace, Error> {
@@ -334,24 +300,13 @@ fn execute(
         weather: None,
     };
     let mut trace = Trace {
-        start,
+        reading,
         breakdown,
         frames: Vec::new(),
     };
-    let mut at = Schedule::open(start);
-    let reading = if let Start::Italian(pin) = start {
-        pin
-    } else {
-        None
-    };
-    // Two complete turns plus the partial GT26 where applicable.
-    let last = match start {
-        Start::Italian(_) => 2,
-        Start::DesertFox => 28,
-        Start::FinalWeeks => 111,
-    };
+    let mut at = Schedule::open();
     loop {
-        let mut contest = contest(start, at.date);
+        let mut contest = contest(at.date);
         loop {
             let before = at;
             let rev = at.clock.revision();
@@ -367,9 +322,7 @@ fn execute(
             };
             let event = match at.clock.required() {
                 Required::DetermineInitiative => {
-                    let mut result = contest
-                        .as_ref()
-                        .map_or(initiative::Decision::Holder(Axis), Initiative::decision);
+                    let mut result = contest.decision();
                     let mut dice = None;
                     if result == initiative::Decision::NeedPair {
                         let pair = match recorded {
@@ -377,11 +330,7 @@ fn execute(
                             Some(Event::Initiative(Some(pair), _)) => *pair,
                             _ => return Err(Error::Replay),
                         };
-                        result = contest
-                            .as_mut()
-                            .unwrap()
-                            .roll(pair[0], pair[1])
-                            .map_err(|_| Error::Replay)?;
+                        result = contest.roll(pair[0], pair[1]).map_err(|_| Error::Replay)?;
                         dice = Some(pair);
                     }
                     if let initiative::Decision::Holder(holder) = result {
@@ -420,11 +369,8 @@ fn execute(
                 break;
             }
         }
-        let next = at.next()?;
-        if at.date.turn() == last {
-            break;
-        }
-        at = next.expect("fixture within calendar");
+        let Some(next) = at.next()? else { break };
+        at = next;
     }
     if tape.is_some_and(|mut rest| rest.next().is_some()) {
         return Err(Error::Replay);
@@ -434,17 +380,15 @@ fn execute(
 
 #[cfg(not(test))]
 fn main() {
-    println!("Private calendar practice. One A10 stop, assumed Axis follow-up, supplied initiative facts, scripted other work. Final weeks are independent.");
-    for start in [
-        Start::Italian(Some(Reading::Clarification063)),
-        Start::Italian(Some(Reading::Correction064)),
-        Start::DesertFox,
-        Start::FinalWeeks,
-    ] {
-        let trace = practice(start).unwrap();
+    println!("Private calendar regression from September 1940. One A10 stop, supplied initiative facts, scripted other work.");
+    for reading in [Reading::Clarification063, Reading::Correction064] {
+        let trace = practice(Some(reading)).unwrap();
         assert_eq!(replay(&trace).unwrap(), trace);
-        println!("{start:?} replay matched");
+        println!("{reading:?} replay matched");
         for (at, event) in trace.frames {
+            if !matches!(at.date.turn(), 1 | 2 | 26..=28 | 110 | 111) {
+                continue;
+            }
             match event {
                 Event::Weather(_, weather) => println!(
                     "  GT {} {:?} {:?} {:?} {:?}",

@@ -7,10 +7,19 @@ cargo run --locked --offline --example movement
 cargo run --locked --offline --example land_turn
 cargo run --locked --offline --example land_cycle
 cargo run --locked --offline --example assault_decision
+cargo run --locked --offline --example calendar_turns
+cargo run --locked --offline --example campaign_boundaries
 cargo test --locked --offline
 cargo fmt --check
 cargo clippy --locked --offline --all-targets -- -D warnings
 ```
+
+The §64 campaign begins in September 1940 at GT 1 stage 1.
+[calendar_turns](examples/calendar_turns.rs) replays the dates through GT 111
+with the existing Land component clock, scripted work and one A10 stop.
+[campaign_boundaries](examples/campaign_boundaries.rs) checks selected
+host-certified snapshots for automatic victory, withdrawals and final scores.
+Neither exercise simulates the combined §48 campaign.
 
 The [Land turn example](examples/land_turn.rs) prints a private host trace.
 Two seats make schedule choices. The Commonwealth A10 policy waits for

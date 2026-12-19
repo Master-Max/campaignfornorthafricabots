@@ -143,7 +143,6 @@ pub struct Step {
 
 #[derive(Debug, PartialEq)]
 pub struct Trace {
-    pub start: Start,
     pub reading: Option<Reading>,
     pub steps: Vec<Step>,
     pub ledger: WithdrawalLedger<'static>,
@@ -205,7 +204,6 @@ fn final_facts<'a>(ledger: &'a WithdrawalLedger<'static>) -> Ledgers<'a> {
 }
 
 pub fn run(
-    start: Start,
     reading: Option<Reading>,
     marks: &[Snapshot],
     dice: &[u8],
@@ -237,7 +235,6 @@ pub fn run(
             }
         }
         let at = Checkpoint {
-            start,
             turn: date.turn(),
             stage: s.stage,
             stage_completed: s.completed,
@@ -315,7 +312,6 @@ pub fn run(
         }
     }
     Trace {
-        start,
         reading,
         steps,
         ledger,
@@ -330,7 +326,7 @@ pub fn replay(trace: &Trace) -> Trace {
         .flat_map(|s| s.draws.iter().copied())
         .collect();
     let mut inputs = trace.steps.iter();
-    let result = run(trace.start, trace.reading, &marks, &dice, |view| {
+    let result = run(trace.reading, &marks, &dice, |view| {
         let step = inputs.next().unwrap();
         assert_eq!(step.view, view);
         step.decision
@@ -342,34 +338,29 @@ pub fn replay(trace: &Trace) -> Trace {
 #[cfg(not(test))]
 fn main() {
     println!("Independent campaign milestones, private host trace. No intervening play.");
-    for (start, first) in [
-        (Start::ItalianOffensive, opening(1, 1)),
-        (Start::DesertFox, opening(26, 3)),
-    ] {
-        let weak = Snapshot {
-            own: Unit { toe: 74, ..CAIRO },
-            ..first
-        };
-        let end = Snapshot {
-            weeks: Some(6),
-            ..closing(111, 3)
-        };
-        let trace = run(
-            start,
-            None,
-            &[weak, opening(106, 1), closing(111, 2), end],
-            &[5, 6, 3, 1, 1],
-            decide,
+    let first = opening(1, 1);
+    let weak = Snapshot {
+        own: Unit { toe: 74, ..CAIRO },
+        ..first
+    };
+    let end = Snapshot {
+        weeks: Some(6),
+        ..closing(111, 3)
+    };
+    let trace = run(
+        None,
+        &[weak, opening(106, 1), closing(111, 2), end],
+        &[5, 6, 3, 1, 1],
+        decide,
+    );
+    replay(&trace);
+    for step in trace.steps {
+        println!(
+            "{:?} stage {} {:?} {:?}",
+            step.view.date.date(),
+            step.view.stage,
+            step.view.status,
+            step.decision
         );
-        replay(&trace);
-        for step in trace.steps {
-            println!(
-                "{start:?} {:?} stage {} {:?} {:?}",
-                step.view.date.date(),
-                step.view.stage,
-                step.view.status,
-                step.decision
-            );
-        }
     }
 }

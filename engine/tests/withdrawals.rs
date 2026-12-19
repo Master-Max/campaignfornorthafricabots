@@ -21,7 +21,6 @@ const UNIT: Withdrawal = Withdrawal {
 fn finish(records: &[Withdrawal<'_>], mp: u32) -> Result<Outcome, Error> {
     evaluate(
         Checkpoint {
-            start: Start::ItalianOffensive,
             turn: 111,
             stage: 3,
             stage_completed: true,

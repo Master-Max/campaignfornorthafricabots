@@ -2,25 +2,18 @@
 //! evaluation. Call at each potential ending, including the opening of 35/1,
 //! and stop at the first ending. Never expose the underlying ledgers to seats.
 //!
-//! The host must join the selected §60/61 setup, stage history, map footprints,
+//! The host must join the §60 setup at GT 1, stage history, map footprints,
 //! combat classification, convoy paths, dump supply, actual consumption rates,
-//! adjusted production (§§64.53–54), and dated removal/return records. Missing
+//! production allocations and dated removal/return records. Missing
 //! evidence must stay pending. Empty slices mean certified absence.
 //! The pp. 45–46 addenda do not change §64.7. §20.63 changes scheduling,
 //! which does not by itself establish how many replacements were used.
 
-use crate::Side;
+use crate::{calendar::LAST_TURN, Side};
 use std::collections::BTreeMap;
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
-pub enum Start {
-    ItalianOffensive,
-    DesertFox,
-}
-
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct Checkpoint {
-    pub start: Start,
     pub turn: u8,
     pub stage: u8,
     pub stage_completed: bool,
@@ -450,18 +443,11 @@ pub fn evaluate(
     position: Position<'_>,
     final_ledgers: Option<Ledgers<'_>>,
 ) -> Result<Outcome, Error> {
-    let first = match at.start {
-        Start::ItalianOffensive => (1, 1),
-        Start::DesertFox => (26, 3),
-    };
-    if !(1..=3).contains(&at.stage) || (at.turn, at.stage) < first || at.turn > 111 {
+    if !(1..=3).contains(&at.stage) || !(1..=LAST_TURN).contains(&at.turn) {
         return Err(Error::InvalidCheckpoint);
     }
-    // Even a rolling full turn requires three completed stages since setup.
-    let elapsed =
-        3 * u16::from(at.turn - first.0) + u16::from(at.stage) + u16::from(at.stage_completed)
-            - u16::from(first.1);
-    if position.held_both_for_full_turn && elapsed < 3 {
+    // §64.71. The first possible full turn ends at completion of GT 1 stage 3.
+    if position.held_both_for_full_turn && at.turn == 1 && !(at.stage == 3 && at.stage_completed) {
         return Err(Error::ImpossibleDuration);
     }
     let mut occupants = position
@@ -483,7 +469,7 @@ pub fn evaluate(
         (true, true) => Ok(Outcome::SimultaneousClaims),
         (true, false) => Ok(Outcome::Automatic(Side::Axis)),
         (false, true) => Ok(Outcome::Automatic(Side::Commonwealth)),
-        (false, false) if (at.turn, at.stage, at.stage_completed) == (111, 3, true) => {
+        (false, false) if (at.turn, at.stage, at.stage_completed) == (LAST_TURN, 3, true) => {
             score(final_ledgers.ok_or(Error::MissingLedgers)?)
         }
         _ => Ok(Outcome::Continuing),
@@ -495,7 +481,6 @@ mod tests {
     use super::*;
     use Side::{Axis, Commonwealth};
     const END: Checkpoint = Checkpoint {
-        start: Start::ItalianOffensive,
         turn: 111,
         stage: 3,
         stage_completed: true,
@@ -539,60 +524,72 @@ mod tests {
 
     #[test]
     fn campaign_bounds_and_completion() {
-        for (start, turn, stage) in [(Start::ItalianOffensive, 1, 1), (Start::DesertFox, 26, 3)] {
-            let first = Checkpoint {
-                start,
-                turn,
-                stage,
-                stage_completed: false,
-            };
-            assert_eq!(evaluate(first, POSITION, None), Ok(Outcome::Continuing));
+        let first = Checkpoint {
+            turn: 1,
+            stage: 1,
+            stage_completed: false,
+        };
+        assert_eq!(evaluate(first, POSITION, None), Ok(Outcome::Continuing));
+        for bad in [
+            Checkpoint { turn: 0, ..first },
+            Checkpoint { stage: 0, ..first },
+            Checkpoint { stage: 4, ..first },
+            Checkpoint { turn: 112, ..first },
+        ] {
+            assert_eq!(evaluate(bad, POSITION, None), Err(Error::InvalidCheckpoint));
+        }
+        let held = Position {
+            held_both_for_full_turn: true,
+            ..POSITION
+        };
+        for (stage, stage_completed) in [(1, false), (1, true), (2, true), (3, false)] {
             assert_eq!(
                 evaluate(
-                    first,
-                    Position {
-                        held_both_for_full_turn: true,
-                        ..POSITION
+                    Checkpoint {
+                        stage,
+                        stage_completed,
+                        ..first
                     },
+                    held,
                     None
                 ),
                 Err(Error::ImpossibleDuration)
             );
-            for bad in [
-                Checkpoint {
-                    turn: turn - 1,
-                    ..first
-                },
-                Checkpoint {
-                    stage: stage - 1,
-                    ..first
-                },
-                Checkpoint { stage: 4, ..first },
-                Checkpoint { turn: 112, ..first },
-            ] {
-                assert_eq!(evaluate(bad, POSITION, None), Err(Error::InvalidCheckpoint));
-            }
-            let last = Checkpoint { start, ..END };
+        }
+        // A later checkpoint has the same September origin, including March IV.
+        for (turn, stage) in [(2, 1), (26, 2), (26, 3)] {
             assert_eq!(
                 evaluate(
                     Checkpoint {
-                        stage_completed: false,
-                        ..last
+                        turn,
+                        stage,
+                        ..first
                     },
-                    POSITION,
-                    Some(EMPTY)
+                    held,
+                    None
                 ),
-                Ok(Outcome::Continuing)
+                Ok(Outcome::Automatic(Axis))
             );
-            assert_eq!(evaluate(last, POSITION, None), Err(Error::MissingLedgers));
-            assert!(matches!(
-                evaluate(last, POSITION, Some(EMPTY)),
-                Ok(Outcome::Scored {
-                    verdict: Verdict::UndefinedRatio,
-                    ..
-                })
-            ));
         }
+        assert_eq!(
+            evaluate(
+                Checkpoint {
+                    stage_completed: false,
+                    ..END
+                },
+                POSITION,
+                Some(EMPTY)
+            ),
+            Ok(Outcome::Continuing)
+        );
+        assert_eq!(evaluate(END, POSITION, None), Err(Error::MissingLedgers));
+        assert!(matches!(
+            evaluate(END, POSITION, Some(EMPTY)),
+            Ok(Outcome::Scored {
+                verdict: Verdict::UndefinedRatio,
+                ..
+            })
+        ));
     }
 
     #[test]

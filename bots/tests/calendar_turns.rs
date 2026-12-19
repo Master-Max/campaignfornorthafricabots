@@ -1,4 +1,4 @@
-//! §§5.2, 29.1, 60.6, 61.5, 64.2–4. September 063 and 064 remain alternatives.
+//! §§5.2, 29.1, 60.6, 64.2–4. September 063 and 064 remain alternatives.
 #[path = "../examples/calendar_turns.rs"]
 mod demo;
 use cna_bots::{
@@ -7,12 +7,12 @@ use cna_bots::{
 };
 use cna_engine::{
     calendar::{CampaignDate, DateBasis, Month::*, Week::*},
-    clock::{LandClock, Required, Stage::*, Work},
+    clock::{LandClock, Stage::*, Work},
     initiative::Decision::Holder,
     weather::{Error as WeatherError, Reading::*, Season::*, Section, Weather::*},
     Side::{Axis, Commonwealth},
 };
-use demo::{practice, replay, Error, Event, Start::*, Trace};
+use demo::{practice, replay, Error, Event, Trace};
 
 fn checked(trace: Trace) -> Trace {
     assert_eq!(replay(&trace).unwrap(), trace);
@@ -29,84 +29,70 @@ fn checked(trace: Trace) -> Trace {
 }
 
 #[test]
-fn both_openings_complete_every_remaining_stage_with_the_right_holder() {
-    for (start, weeks) in [
-        (
-            Italian(Some(Clarification063)),
-            vec![
-                (1, (1940, September, III), Axis, Fall),
-                (2, (1940, September, IV), Commonwealth, Fall),
-            ],
-        ),
-        (
-            DesertFox,
-            vec![
-                (26, (1941, March, IV), Axis, Spring),
-                (27, (1941, April, I), Axis, Spring),
-                (28, (1941, April, II), Commonwealth, Spring),
-            ],
-        ),
-    ] {
-        let trace = checked(practice(start).unwrap());
-        let mut frames = trace.frames.iter().peekable();
-        for (turn, date, holder, season) in weeks {
-            let mut declarations = Vec::new();
-            let mut forecasts = Vec::new();
-            let mut completed = Vec::new();
-            let opening = frames.peek().unwrap().0.clock;
-            if turn == 26 {
-                assert_eq!(opening.required(), Required::ChooseOrder(Axis));
-                assert_eq!(opening.stage(), Some(Third));
-            } else {
-                assert_eq!(opening, LandClock::default());
-                let pair = if holder == Axis { None } else { Some([1, 6]) };
-                assert_eq!(
-                    frames.peek().unwrap().1,
-                    Event::Initiative(pair, Holder(holder))
-                );
-            }
-            loop {
-                let (at, event) = frames.next().unwrap();
-                assert_eq!((at.date.turn(), at.date.date()), (turn, date));
-                match event {
-                    Event::Commander(seat, view, _)
-                        if matches!(view.prompt, Prompt::Order { .. }) =>
-                    {
-                        assert_eq!(*seat, holder);
-                        declarations.push(at.clock.stage().unwrap());
-                    }
-                    Event::Weather(dice, result) => {
-                        assert_eq!(at.clock.initiative(), Some(holder));
-                        assert_eq!(result.season().resolved(), Ok(season));
-                        forecasts.push(at.clock.stage().unwrap());
-                        if turn == 26 {
-                            // 55 would have required a location on October I.
-                            assert_eq!(dice, &[5, 5]);
-                            assert_eq!(result.rolled(), Hot);
-                        }
-                    }
-                    Event::Acknowledge(Work::StageEnd) => completed.push(at.clock.stage().unwrap()),
-                    Event::End(_) => break,
-                    _ => {}
-                }
-            }
-            let expected = if turn == 26 {
-                vec![Third]
-            } else {
-                vec![First, Second, Third]
-            };
-            assert_eq!(declarations, expected);
-            assert_eq!(forecasts, expected);
-            assert_eq!(completed, expected);
+fn september_opening_replays_all_three_stages_of_every_week() {
+    let trace = checked(practice(Some(Clarification063)).unwrap());
+    let mut frames = trace.frames.iter().peekable();
+    for turn in 1..=111 {
+        let date = CampaignDate::from_turn(turn).unwrap();
+        let holder = if turn == 1 { Axis } else { Commonwealth };
+        let season = match turn {
+            1 | 2 => Fall,
+            26..=28 => Spring,
+            110 | 111 => Winter,
+            _ => date.season(Some(Clarification063)).resolved().unwrap(),
+        };
+        match turn {
+            1 => assert_eq!(date.date(), (1940, September, III)),
+            2 => assert_eq!(date.date(), (1940, September, IV)),
+            26 => assert_eq!(date.date(), (1941, March, IV)),
+            27 => assert_eq!(date.date(), (1941, April, I)),
+            28 => assert_eq!(date.date(), (1941, April, II)),
+            _ => {}
         }
-        assert!(frames.next().is_none());
+        assert_eq!(frames.peek().unwrap().0.clock, LandClock::default());
+        let pair = if turn == 1 { None } else { Some([1, 6]) };
+        assert_eq!(
+            frames.peek().unwrap().1,
+            Event::Initiative(pair, Holder(holder))
+        );
+        let mut declarations = Vec::new();
+        let mut forecasts = Vec::new();
+        let mut completed = Vec::new();
+        loop {
+            let (at, event) = frames.next().unwrap();
+            assert_eq!(at.date, date);
+            match event {
+                Event::Commander(seat, view, _) if matches!(view.prompt, Prompt::Order { .. }) => {
+                    assert_eq!(*seat, holder);
+                    declarations.push(at.clock.stage().unwrap());
+                }
+                Event::Weather(dice, result) => {
+                    assert_eq!(at.clock.initiative(), Some(holder));
+                    assert_eq!(result.season().resolved(), Ok(season));
+                    forecasts.push(at.clock.stage().unwrap());
+                    if turn == 26 && at.clock.stage() == Some(Third) {
+                        // 55 would have required a location on October I.
+                        assert_eq!(dice, &[5, 5]);
+                        assert_eq!(result.rolled(), Hot);
+                    }
+                }
+                Event::Acknowledge(Work::StageEnd) => completed.push(at.clock.stage().unwrap()),
+                Event::End(_) => break,
+                _ => {}
+            }
+        }
+        let expected = [First, Second, Third];
+        assert_eq!(declarations, expected);
+        assert_eq!(forecasts, expected);
+        assert_eq!(completed, expected);
     }
+    assert!(frames.next().is_none());
 }
 
 #[test]
 fn dispute_stops_before_location_or_changes_the_authorized_cycle_choice() {
     assert_eq!(
-        practice(Italian(None)),
+        practice(None),
         Err(Error::Weather(WeatherError::AmbiguousSeason))
     );
     for (pin, season, dice, local, choice) in [
@@ -125,7 +111,7 @@ fn dispute_stops_before_location_or_changes_the_authorized_cycle_choice() {
             Action::Repeat,
         ),
     ] {
-        let mut trace = checked(practice(Italian(Some(pin))).unwrap());
+        let mut trace = checked(practice(Some(pin)).unwrap());
         let (_, forecast) = trace
             .frames
             .iter_mut()
@@ -175,11 +161,8 @@ fn dispute_stops_before_location_or_changes_the_authorized_cycle_choice() {
 
 #[test]
 fn one_objective_waits_across_the_week_and_cannot_spend_twice() {
-    for (start, turn, stage) in [
-        (Italian(Some(Correction064)), 2, Second),
-        (DesertFox, 27, First),
-    ] {
-        let trace = practice(start).unwrap();
+    for reading in [Clarification063, Correction064] {
+        let trace = practice(Some(reading)).unwrap();
         let mut first_end = None;
         let mut stops = 0;
         for (at, event) in &trace.frames {
@@ -191,7 +174,7 @@ fn one_objective_waits_across_the_week_and_cannot_spend_twice() {
                 }
                 Event::Tank(weather, before, order, Some(stop)) => {
                     assert_eq!(Some(before), first_end);
-                    assert_eq!((at.date.turn(), at.clock.stage()), (turn, Some(stage)));
+                    assert_eq!((at.date.turn(), at.clock.stage()), (2, Some(Second)));
                     assert_eq!(*weather, Normal);
                     assert!(matches!(**order, Route::Move { .. }));
                     assert_eq!(stop.dice, trace.breakdown);
@@ -214,9 +197,12 @@ fn one_objective_waits_across_the_week_and_cannot_spend_twice() {
 
 #[test]
 fn winter_closes_after_the_extrapolated_week_without_turn_112() {
-    let trace = checked(practice(FinalWeeks).unwrap());
+    let trace = checked(practice(Some(Correction064)).unwrap());
     let mut count = 0;
     for (at, event) in &trace.frames {
+        if at.date.turn() < 110 {
+            continue;
+        }
         if let Event::Weather(dice, weather) = event {
             assert_eq!(weather.season().resolved(), Ok(Winter));
             if at.clock.stage() == Some(First) {
@@ -238,7 +224,7 @@ fn winter_closes_after_the_extrapolated_week_without_turn_112() {
 
 #[test]
 fn replay_binds_clock_revisions_to_dates_and_never_fills_missing_inputs() {
-    let mut trace = practice(DesertFox).unwrap();
+    let mut trace = practice(Some(Correction064)).unwrap();
     let last = trace.frames.pop().unwrap();
     assert_eq!(replay(&trace), Err(Error::Replay));
     trace.frames.push(last);
@@ -249,7 +235,7 @@ fn replay_binds_clock_revisions_to_dates_and_never_fills_missing_inputs() {
         .unwrap();
     row.0.date = CampaignDate::from_turn(28).unwrap();
     assert_eq!(replay(&trace), Err(Error::Replay));
-    let mut trace = practice(Italian(Some(Clarification063))).unwrap();
+    let mut trace = practice(Some(Clarification063)).unwrap();
     let index = trace
         .frames
         .iter()
@@ -257,6 +243,24 @@ fn replay_binds_clock_revisions_to_dates_and_never_fills_missing_inputs() {
         .unwrap();
     trace.frames.remove(index);
     assert_eq!(replay(&trace), Err(Error::Replay));
+}
+
+#[test]
+fn later_dates_require_the_complete_september_prefix_and_initiative_rolls() {
+    let mut trace = practice(Some(Clarification063)).unwrap();
+    let (_, event) = trace
+        .frames
+        .iter_mut()
+        .find(|(at, _)| at.date.turn() == 26)
+        .unwrap();
+    *event = Event::Initiative(None, Holder(Axis));
+    assert_eq!(replay(&trace), Err(Error::Replay));
+
+    let mut trace = practice(Some(Correction064)).unwrap();
+    for turn in [26, 110] {
+        trace.frames.retain(|(at, _)| at.date.turn() >= turn);
+        assert_eq!(replay(&trace), Err(Error::Replay));
+    }
 }
 
 #[test]
