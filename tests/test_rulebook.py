@@ -160,7 +160,15 @@ class CombinedRulebookTests(unittest.TestCase):
                 self.assertEqual([r['anchor'] for r in self.rows if matches(r, rule=key)],
                                  [first, second])
             span = self.by_id[second]['spans'][0]
+            self.assertEqual(span['join']['status'], 'confirmed')
+            self.assertIn('Original split report', span['join']['evidence'])
+            self.assertIn('Lead check', span['join']['evidence'])
+            self.assertIn(second, span['join']['evidence'])
             checks[first, span['page']] = span['join']
+        self.assertEqual(len(checks), 56)
+        for ext in ('md', 'txt'):
+            text = (OUTPUT / f'rulebook.{ext}').read_text()
+            self.assertEqual(text.count('Join confirmed'), len(checks))
         source = {}
         for path in (DATA / 'rule-corrections/joins').glob('*.json'):
             for i, row in enumerate(json.loads(path.read_text()), 1):

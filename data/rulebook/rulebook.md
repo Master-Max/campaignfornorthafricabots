@@ -4277,7 +4277,7 @@ The Axis Player has 3 Anti-Armor Points (5 TOE Points of PzIIISpec. with an Anti
 
 <a id="block-p026-l2409"></a>
 
-*Continuation of [the combat example on p. 25](#block-p025-l2387) · [Block split disputed](../../data/rule-corrections/joins/026-049.json)*
+*Continuation of [the combat example on p. 25](#block-p025-l2387) · [Join confirmed](../../data/rule-corrections/joins/026-049.json)*
 
 from Infantry (7 × 2 × 3 = 42) and 21 Raw from his tanks (7 × 3 = 21) for a total of 63 Raw Points, or 6 Actual. As he has 21 Infantry TOE Points and only 3 Tank TOE Points, he has no problems with Combined Arms effects on Assault.
 
@@ -17255,7 +17255,7 @@ CNA took a long time (as those who ordered the game two years ago will no doubt 
 
 <a id="block-p090-l77"></a>
 
-*Continuation of [the designer’s notes on p. 89](#block-p089-l31) · [Block split disputed](../../data/rule-corrections/joins/066-090.json)*
+*Continuation of [the designer’s notes on p. 89](#block-p089-l31) · [Join confirmed](../../data/rule-corrections/joins/066-090.json)*
 
 David Ryan and, especially, the incredible Richard Garzcynski, I can only say that they saved my proverbial rear-end more than once. But most of all, I would like to thank the game’s developer, Marty Goldberger. Marty stuck with this project through worse than I had to do. I may have designed it, but he had to make heads or tails of it...and he was the one who took all the grief when we screwed up. A remarkably dogged individual, Marty G. provided a sense of structure and parameter that was sorely needed. And finally, much gratitude goes to my wife Karen, who can now stop saying, “Africa?
 

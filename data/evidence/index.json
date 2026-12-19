@@ -2209,7 +2209,7 @@
       "number": "5.0",
       "title": "THE SEQUENCE OF PLAY (Land Game)",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 11,
@@ -2221,7 +2221,63 @@
         "markdown": "data/rules/land.md#rule-5-0",
         "ocr": "data/ocr/011.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s08-land-outline-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "heading",
+            "page": 11,
+            "column": 3,
+            "box_pt": [
+              397,
+              349,
+              572,
+              375
+            ],
+            "verbatim": "[5.0] THE SEQUENCE OF PLAY (Land Game)",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "land-sequence",
+            "readings": [
+              "heading"
+            ],
+            "modality": "definition",
+            "normalized": "Section 5 covers the Land Game sequence of play.",
+            "scope": "Land Game section heading",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-5-1",
+            "relation": "context",
+            "reason": "The first case defines the Game-Turn and Operations Stages."
+          },
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "The second case specifies the Land-only outline."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The heading occupies two lines in print. No separate rule text intervenes before §5.1. No direct §5.0 changes found in the at-press addenda (PDF pp. 45–46) or September 1979 print (pp. 1–4)."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-5-1",
@@ -2349,7 +2405,7 @@
       "number": "5.2",
       "title": "Land Game Game-Turn Sequence Outline",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 11,
@@ -2361,7 +2417,1904 @@
         "markdown": "data/rules/land.md#rule-5-2",
         "ocr": "data/ocr/011.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s08-land-outline-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "scope",
+            "page": 11,
+            "column": 3,
+            "box_pt": [
+              397,
+              543,
+              572,
+              584
+            ],
+            "verbatim": "[5.2] LAND GAME GAME-TURN SEQUENCE OUTLINE\nThis Sequence of Play applies when playing the Land Game without the Air and Logistics Games.",
+            "confidence": "high"
+          },
+          {
+            "id": "initiative",
+            "page": 11,
+            "column": 3,
+            "box_pt": [
+              397,
+              585,
+              572,
+              644
+            ],
+            "verbatim": "I. INITIATIVE DETERMINATION STAGE\nThe Players determine who will have the Initiative for the coming Game-Turn (Section 7.0). The Player going first within an Operations Stage (below) is known as Player “A”; the other as Player “B.”",
+            "confidence": "high"
+          },
+          {
+            "id": "schedule",
+            "page": 11,
+            "column": 3,
+            "box_pt": [
+              397,
+              662,
+              572,
+              767
+            ],
+            "verbatim": "II. NAVAL CONVOY STAGE\nA. Naval Convoy Schedule Phase\nThe Axis Player plans what specific cargoes the ships will carry and their routes. See Section 32.0 or Section 56.0. The Axis Player plans for the arrival of future Replacements from the Axis Replacement Points Pool. Likewise, the Commonwealth Player consults the Commonwealth Production Table and determines how many Replacement Points he will receive two turns hence and plans for their arrival.",
+            "confidence": "high"
+          },
+          {
+            "id": "shipping",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              32,
+              214,
+              87
+            ],
+            "verbatim": "B. Tactical Shipping Phase\nBoth Players plan the transport of cargo between African ports. Note: The Axis Coastal Ships are represented in the game by counters. Allied coastal shipping is not represented by counters and is limited only by the port capacities.",
+            "confidence": "high"
+          },
+          {
+            "id": "declaration",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              93,
+              214,
+              145
+            ],
+            "verbatim": "III. FIRST OPERATIONS STAGE\nA. Initiative Declaration Phase\nThe Player who gained the Initiative in Stage I now states whether he will be Player “A” or Player “B” for this particular Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "weather",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              147,
+              214,
+              169
+            ],
+            "verbatim": "B. Weather Determination Phase\nThe Player with Initiative rolls for Weather (29.0).",
+            "confidence": "high"
+          },
+          {
+            "id": "organization",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              171,
+              214,
+              246
+            ],
+            "verbatim": "C. Organization Phase\nThe following segments are undertaken in any order desired.\n1. Reorganization Segment: Attachment and/or assignment of Reinforcements, Replacements or any other non-assigned units including Trucks may be undertaken. Detachment of units may also be accomplished.",
+            "confidence": "high"
+          },
+          {
+            "id": "construction",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              247,
+              214,
+              337
+            ],
+            "verbatim": "2. Construction Segment:\na. Construction Completion Step: Any work scheduled for completion is finished, removing and adding any markers necessary. Units that have finished construction are free to move.\nb. Construction Initiation/Continuation Step: any units beginning or continuing work on projects are noted. They may not voluntarily move in the remainder of the Operations Stage (Exception: Reaction).",
+            "confidence": "high"
+          },
+          {
+            "id": "training",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              337,
+              214,
+              409
+            ],
+            "verbatim": "3. Training Segment:\na. Training Completion Step: Units and Replacement Points completing a level of Training are noted and the effects in Morale applied.\nb. Any units beginning or continuing Training are noted. They may not move voluntarily in the remainder of the Operations Stage (Exception: Reaction).",
+            "confidence": "high"
+          },
+          {
+            "id": "arrival",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              411,
+              214,
+              459
+            ],
+            "verbatim": "D. Naval Convoy Arrival Phase\nAll Reinforcements, Replacement Points and Ammo Points scheduled for Arrival (and actually arriving) appear in their designated Ports of Arrival or Entrance hexes.",
+            "confidence": "high"
+          },
+          {
+            "id": "fleet",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              462,
+              214,
+              518
+            ],
+            "verbatim": "E. Commonwealth Fleet Phase\n1. Fleet Assignment Segment: The Commonwealth Player assigns his ships to any sea or coastal hexes.\n2. Fleet Repair Segment: Any Repair work on ships is undertaken at this time.",
+            "confidence": "high"
+          },
+          {
+            "id": "reserve",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              521,
+              214,
+              560
+            ],
+            "verbatim": "F. Reserve Designation Phase\nPlayer “A” designates which of his units he is placing in Reserve Status, indicating such with a Reserve I marker (see Section 18.0).",
+            "confidence": "high"
+          },
+          {
+            "id": "cycle",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              563,
+              214,
+              629
+            ],
+            "verbatim": "G. The Movement and Combat Phase\nThe following four Segments comprise the Movement and Combat Phase. Player “A” may if he so wishes, repeat Segments 1 through 4 as many times as he desires within the restrictions of the Continual Movement Rules (8.2). Each repetition must include all four segments.",
+            "confidence": "high"
+          },
+          {
+            "id": "movement",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              630,
+              214,
+              674
+            ],
+            "verbatim": "1. Movement Segment: All units, except unattached Trucks and Tank Recovery Squadrons, not in Reserve and capable of being moved may be moved. Non-Phasing (Player “B”) units may React if permitted and Player “B” wishes to do so.",
+            "confidence": "high"
+          },
+          {
+            "id": "breakdown",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              675,
+              214,
+              710
+            ],
+            "verbatim": "2. Breakdown Determination Segment: All vehicles and motorized units of both sides check for Breakdown (2.10). Broken down vehicles are indicated by a marker.",
+            "confidence": "high"
+          },
+          {
+            "id": "combat",
+            "page": 12,
+            "column": 1,
+            "box_pt": [
+              39,
+              711,
+              214,
+              756
+            ],
+            "verbatim": "3. Combat Segment: (Combat is resolved as follows see Sections 11.0 through 15.0).\na. Position Determination Step: Both Players determine the “position” of all Gun-and Armor-class units.",
+            "confidence": "high"
+          },
+          {
+            "id": "barrage",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              32,
+              400,
+              50
+            ],
+            "verbatim": "b. Barrage Step: Both Players secretly plot and then execute any Barrages.",
+            "confidence": "high"
+          },
+          {
+            "id": "retreat",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              50,
+              400,
+              77
+            ],
+            "verbatim": "c. Retreat Before Assault Step: Player “B” may Retreat Before Assault any of his units permitted to do so.",
+            "confidence": "high"
+          },
+          {
+            "id": "assignment",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              77,
+              400,
+              131
+            ],
+            "verbatim": "d. Force Assignment Step: Both Players secretly assign TOE Strength Points to Anti-Armor or Close Assault. Player “A” determines which Assaults will be Probes (although he need not reveal this decision) and which TOE Strength Points will be withheld from Assault.",
+            "confidence": "high"
+          },
+          {
+            "id": "anti-armor",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              132,
+              400,
+              167
+            ],
+            "verbatim": "e. Anti-Armor Step: Both Players simultaneously resolve any Anti-Armor Fire, removing all casualties. Placement of Destroyed Tanks markers are made if necessary.",
+            "confidence": "high"
+          },
+          {
+            "id": "close",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              168,
+              400,
+              202
+            ],
+            "verbatim": "f. Close Assault Step: Close Assaults are resolved in any order that Player “A” desires. He announces which Assaults are actually Probes after each is resolved.",
+            "confidence": "high"
+          },
+          {
+            "id": "release",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              203,
+              400,
+              221
+            ],
+            "verbatim": "4. Reserve Release Segment: Player “A” may release any of his Reserves that he wishes.",
+            "confidence": "high"
+          },
+          {
+            "id": "trucks",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              224,
+              400,
+              254
+            ],
+            "verbatim": "H. Truck Convoy Movement Phase\nPlayer “A” may move his Second and Third Line Trucks (unattached) and any POW’s and Guards.",
+            "confidence": "high"
+          },
+          {
+            "id": "rail",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              257,
+              400,
+              296
+            ],
+            "verbatim": "J. Commonwealth Rail Movement Phase\nIf Player “A” is the Commonwealth Player he may utilize Rail Movement (8.7) for units and/or Supplies.",
+            "confidence": "high"
+          },
+          {
+            "id": "repair",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              299,
+              400,
+              356
+            ],
+            "verbatim": "K. Repair Phase\n1. Towing Segment: Player “A” may tow Broken down and Recovered vehicles.\n2. Maintenance Segment: Player “A” may attempt to Repair Broken down or destroyed vehicles which were not towed in this Phase.",
+            "confidence": "high"
+          },
+          {
+            "id": "patrol",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              359,
+              400,
+              392
+            ],
+            "verbatim": "L. Patrol Phase\nIf the Phasing Player has not engaged in Assault, he may use Patrols for reconnaissance purposes.",
+            "confidence": "high"
+          },
+          {
+            "id": "swap",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              401,
+              400,
+              428
+            ],
+            "verbatim": "At this point Player “B” undertakes Phases F through L, replacing any references to “A” with “B” and “B” with “A”.",
+            "confidence": "high"
+          },
+          {
+            "id": "second",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              431,
+              400,
+              462
+            ],
+            "verbatim": "IV. SECOND OPERATIONS STAGE\nBoth Players repeat all facets of the First Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "third",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              464,
+              400,
+              494
+            ],
+            "verbatim": "V. THIRD OPERATIONS STAGE\nBoth Players repeat all facets of the First Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "end",
+            "page": 12,
+            "column": 2,
+            "box_pt": [
+              225,
+              497,
+              400,
+              554
+            ],
+            "verbatim": "VI. END OF GAME-TURN\nYou have now completed one Game-Turn, a full week of the real campaign. Take a breather, have a beer and a sandwich, contact your loved ones to let them know you’re still alive, and return for another Game-Turn.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "applicability",
+            "readings": [
+              "scope"
+            ],
+            "modality": "definition",
+            "normalized": "This Game-Turn outline applies to Land alone.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": null,
+            "timing": null,
+            "preconditions": [
+              "Neither the Air Game nor the Logistics Game is in use."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "determine",
+            "readings": [
+              "initiative"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine Initiative for the coming Game-Turn under §7.0.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "I",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "roles",
+            "readings": [
+              "initiative"
+            ],
+            "modality": "definition",
+            "normalized": "The first player in the stage is A and the other is B.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "I, roles within each Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cargo",
+            "readings": [
+              "schedule"
+            ],
+            "modality": "requirement",
+            "normalized": "Plan the specific ship cargoes and their routes. The outline cites §32.0 or §56.0.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player"
+            ],
+            "timing": "II.A",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "axis-replacements",
+            "readings": [
+              "schedule"
+            ],
+            "modality": "requirement",
+            "normalized": "Plan future arrivals from the Axis Replacement Points Pool.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player"
+            ],
+            "timing": "II.A",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "production",
+            "readings": [
+              "schedule"
+            ],
+            "modality": "requirement",
+            "normalized": "Consult the Commonwealth Production Table to determine Replacement Points due two turns hence.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Commonwealth Player"
+            ],
+            "timing": "II.A",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "commonwealth-arrivals",
+            "readings": [
+              "schedule"
+            ],
+            "modality": "requirement",
+            "normalized": "Plan the arrival of those Commonwealth Replacement Points.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Commonwealth Player"
+            ],
+            "timing": "II.A after determining production",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "tactical-shipping",
+            "readings": [
+              "shipping"
+            ],
+            "modality": "requirement",
+            "normalized": "Plan cargo transport between African ports.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "II.B",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "coastal-ships",
+            "readings": [
+              "shipping"
+            ],
+            "modality": "definition",
+            "normalized": "Counters represent Axis Coastal Ships.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player"
+            ],
+            "timing": "II.B",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "coastal-capacity",
+            "readings": [
+              "shipping"
+            ],
+            "modality": "definition",
+            "normalized": "Allied coastal shipping has no counters and is limited only by port capacities.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Commonwealth Player"
+            ],
+            "timing": "II.B",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "declare",
+            "readings": [
+              "declaration"
+            ],
+            "modality": "requirement",
+            "normalized": "State the role chosen for this Operations Stage.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Initiative holder"
+            ],
+            "timing": "III.A",
+            "preconditions": [
+              "Won Initiative in I."
+            ],
+            "legal_choices": [
+              "Go first as A.",
+              "Go second as B."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": "Declared to the other player.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "weather",
+            "readings": [
+              "weather"
+            ],
+            "modality": "requirement",
+            "normalized": "Roll for Weather under §29.0 regardless of the role declared.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Initiative holder"
+            ],
+            "timing": "III.B",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "organization-order",
+            "readings": [
+              "organization"
+            ],
+            "modality": "requirement",
+            "normalized": "Undertake Reorganization, Construction and Training in any desired segment order.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C",
+            "preconditions": null,
+            "legal_choices": [
+              "Any order of C.1, C.2 and C.3."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "attach",
+            "readings": [
+              "organization"
+            ],
+            "modality": "permission",
+            "normalized": "Reorganize Reinforcements, Replacements or other non-assigned units including Trucks.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.1",
+            "preconditions": null,
+            "legal_choices": [
+              "Attach, assign or do both."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "detach",
+            "readings": [
+              "organization"
+            ],
+            "modality": "permission",
+            "normalized": "Detach units.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.1",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "finish-construction",
+            "readings": [
+              "construction"
+            ],
+            "modality": "requirement",
+            "normalized": "Finish scheduled work and remove or add the necessary markers.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.2.a",
+            "preconditions": [
+              "Completion is scheduled."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Units finishing construction are free to move."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "record-construction",
+            "readings": [
+              "construction"
+            ],
+            "modality": "requirement",
+            "normalized": "Note all units starting or continuing projects.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.2.b",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "construction-movement",
+            "readings": [
+              "construction"
+            ],
+            "modality": "prohibition",
+            "normalized": "Those units may not move voluntarily.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.2.b through the end of this Operations Stage",
+            "preconditions": [
+              "Unit starts or continues construction."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Reaction."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "finish-training",
+            "readings": [
+              "training"
+            ],
+            "modality": "requirement",
+            "normalized": "Note units and Replacement Points completing a level of Training and apply the Morale effects.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.3.a",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "record-training",
+            "readings": [
+              "training"
+            ],
+            "modality": "requirement",
+            "normalized": "Note units starting or continuing Training.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.3.b",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "training-movement",
+            "readings": [
+              "training"
+            ],
+            "modality": "prohibition",
+            "normalized": "Those units may not move voluntarily.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.C.3.b through the end of this Operations Stage",
+            "preconditions": [
+              "Unit starts or continues Training."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Reaction."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "arrivals",
+            "readings": [
+              "arrival"
+            ],
+            "modality": "consequence",
+            "normalized": "Reinforcements, Replacement Points and Ammo Points appear at their designated Ports of Arrival or Entrance hexes.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.D",
+            "preconditions": [
+              "Scheduled for arrival.",
+              "Actually arriving."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "assign-fleet",
+            "readings": [
+              "fleet"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign ships to hexes.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Commonwealth Player"
+            ],
+            "timing": "III.E.1",
+            "preconditions": null,
+            "legal_choices": [
+              "Any sea or coastal hexes."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "repair-fleet",
+            "readings": [
+              "fleet"
+            ],
+            "modality": "requirement",
+            "normalized": "Undertake any ship repair work at this time.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Commonwealth Player"
+            ],
+            "timing": "III.E.2",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "designate",
+            "readings": [
+              "reserve"
+            ],
+            "modality": "requirement",
+            "normalized": "Designate units entering Reserve Status under §18.0.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.F",
+            "preconditions": null,
+            "legal_choices": [
+              "Select own units for Reserve."
+            ],
+            "costs": null,
+            "effects": [
+              "Indicate Reserve Status with a Reserve I marker."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cycle-order",
+            "readings": [
+              "cycle"
+            ],
+            "modality": "requirement",
+            "normalized": "Conduct Movement, Breakdown Determination, Combat and Reserve Release in order, including all four segments on every repetition.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "repeat-cycle",
+            "readings": [
+              "cycle"
+            ],
+            "modality": "permission",
+            "normalized": "Repeat the entire sequence G.1–4 as often as desired.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G after segment 4",
+            "preconditions": [
+              "Observe the Continual Movement restrictions of §8.2."
+            ],
+            "legal_choices": [
+              "Repeat all four segments or proceed to H."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "move",
+            "readings": [
+              "movement"
+            ],
+            "modality": "permission",
+            "normalized": "Move eligible units.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G.1",
+            "preconditions": [
+              "Capable of moving.",
+              "Outside Reserve."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Unattached Trucks.",
+              "Tank Recovery Squadrons."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "react",
+            "readings": [
+              "movement"
+            ],
+            "modality": "permission",
+            "normalized": "The non-phasing player may React with permitted units.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player B"
+            ],
+            "timing": "III.G.1",
+            "preconditions": [
+              "Reaction is permitted."
+            ],
+            "legal_choices": [
+              "React or decline."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "check-breakdown",
+            "readings": [
+              "breakdown"
+            ],
+            "modality": "requirement",
+            "normalized": "Check all vehicles and motorized units of both sides for Breakdown. The printed citation is (2.10).",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.2",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Mark broken down vehicles."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "combat-order",
+            "readings": [
+              "combat"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve combat in steps a through f under §§11.0–15.0.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "position",
+            "readings": [
+              "combat"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine the position of all Gun- and Armor-class units.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3.a",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "plot",
+            "readings": [
+              "barrage"
+            ],
+            "modality": "requirement",
+            "normalized": "Plot any Barrages.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3.b before execution",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": "Secret plotting by both players.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "execute",
+            "readings": [
+              "barrage"
+            ],
+            "modality": "requirement",
+            "normalized": "Execute any plotted Barrages.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3.b after plotting",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "retreat",
+            "readings": [
+              "retreat"
+            ],
+            "modality": "permission",
+            "normalized": "Retreat any eligible units before Assault.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player B"
+            ],
+            "timing": "III.G.3.c",
+            "preconditions": [
+              "Units are permitted to Retreat Before Assault."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "assign-force",
+            "readings": [
+              "assignment"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign TOE Strength Points.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3.d",
+            "preconditions": null,
+            "legal_choices": [
+              "Anti-Armor.",
+              "Close Assault."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": "Both players assign secretly.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "choose-probes",
+            "readings": [
+              "assignment"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine which Assaults will be Probes.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G.3.d",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": "A need not reveal this decision here.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "withhold",
+            "readings": [
+              "assignment"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine which TOE Strength Points to withhold from Assault.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G.3.d",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "anti-armor",
+            "readings": [
+              "anti-armor"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve any Anti-Armor Fire simultaneously.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3.e",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Remove all casualties.",
+              "Place Destroyed Tanks markers if necessary."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "assault-order",
+            "readings": [
+              "close"
+            ],
+            "modality": "requirement",
+            "normalized": "Set the order in which Close Assaults are resolved.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G.3.f",
+            "preconditions": null,
+            "legal_choices": [
+              "Any order."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "resolve-assault",
+            "readings": [
+              "close"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve Close Assaults.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "III.G.3.f in A’s chosen order",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "announce-probes",
+            "readings": [
+              "close"
+            ],
+            "modality": "requirement",
+            "normalized": "Announce which Assaults are actually Probes.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G.3.f after each resolution",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": "Announce after each Assault.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "release",
+            "readings": [
+              "release"
+            ],
+            "modality": "permission",
+            "normalized": "Release any desired Reserves.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.G.4",
+            "preconditions": null,
+            "legal_choices": [
+              "Choose which, if any, to release."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "trucks",
+            "readings": [
+              "trucks"
+            ],
+            "modality": "permission",
+            "normalized": "Move unattached Second and Third Line Trucks and any POWs and Guards.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.H",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "rail",
+            "readings": [
+              "rail"
+            ],
+            "modality": "permission",
+            "normalized": "Use Rail Movement under §8.7.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.J after H",
+            "preconditions": [
+              "The phasing player is Commonwealth."
+            ],
+            "legal_choices": [
+              "Units, Supplies or both."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "tow",
+            "readings": [
+              "repair"
+            ],
+            "modality": "permission",
+            "normalized": "Tow Broken down and Recovered vehicles.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.K.1",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "maintenance",
+            "readings": [
+              "repair"
+            ],
+            "modality": "permission",
+            "normalized": "Attempt to Repair broken down or destroyed vehicles.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "III.K.2",
+            "preconditions": [
+              "Vehicle was not towed in this Repair Phase."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "patrol",
+            "readings": [
+              "patrol"
+            ],
+            "modality": "permission",
+            "normalized": "Use Patrols for reconnaissance.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Phasing Player"
+            ],
+            "timing": "III.L",
+            "preconditions": [
+              "The phasing player has not engaged in Assault."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "player-b",
+            "readings": [
+              "swap"
+            ],
+            "modality": "requirement",
+            "normalized": "B undertakes F, G, H, J, K and L in order. Exchange A and B in both directions throughout those phases, including choices and reactions.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Player B"
+            ],
+            "timing": "III after A completes L",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "B phases and A is non-phasing. The Commonwealth condition in J still applies."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "second",
+            "readings": [
+              "second"
+            ],
+            "modality": "requirement",
+            "normalized": "Repeat every facet of III, including a fresh role declaration, all phases and the B portion. The repeat starts at III.A.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "IV",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "third",
+            "readings": [
+              "third"
+            ],
+            "modality": "requirement",
+            "normalized": "Repeat every facet of III, including a fresh role declaration, all phases and the B portion. The repeat starts at III.A.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "V",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "end",
+            "readings": [
+              "end"
+            ],
+            "modality": "consequence",
+            "normalized": "Completing the third Operations Stage finishes one Game-Turn, representing a full campaign week.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "VI",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "aside",
+            "readings": [
+              "end"
+            ],
+            "modality": "commentary",
+            "normalized": "The invitation to take a break and return for another turn is table talk.",
+            "scope": "Land Game without Air or Logistics",
+            "actor": [
+              "Axis Player",
+              "Commonwealth Player"
+            ],
+            "timing": "VI after completion",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-0",
+            "relation": "explicit",
+            "reason": "I determines Initiative."
+          },
+          {
+            "target": "rule-32-0",
+            "relation": "explicit",
+            "reason": "II.A cites abstract supply and air for Axis cargoes and routes. September print p. 2 middle, §32.0, warns that abstract rules were untested."
+          },
+          {
+            "target": "rule-56-0",
+            "relation": "explicit",
+            "reason": "II.A also cites Axis naval convoys despite the Land-only scope."
+          },
+          {
+            "target": "rule-29-0",
+            "relation": "explicit",
+            "reason": "III.B Weather roll."
+          },
+          {
+            "target": "rule-18-0",
+            "relation": "explicit",
+            "reason": "III.F Reserve designation."
+          },
+          {
+            "target": "rule-8-2",
+            "relation": "explicit",
+            "reason": "III.G limits repetition by Continual Movement."
+          },
+          {
+            "target": "rule-11-0",
+            "relation": "explicit",
+            "reason": "III.G.3 cites §§11.0 through 15.0, including the combat system rules."
+          },
+          {
+            "target": "rule-12-0",
+            "relation": "explicit",
+            "reason": "III.G.3 cites §§11.0 through 15.0, including the Barrage rules."
+          },
+          {
+            "target": "rule-13-0",
+            "relation": "explicit",
+            "reason": "III.G.3 cites §§11.0 through 15.0, including the Retreat Before Assault rules."
+          },
+          {
+            "target": "rule-14-0",
+            "relation": "explicit",
+            "reason": "III.G.3 cites §§11.0 through 15.0, including the Anti-Armor rules."
+          },
+          {
+            "target": "rule-15-0",
+            "relation": "explicit",
+            "reason": "III.G.3 cites §§11.0 through 15.0, including the Close Assault rules."
+          },
+          {
+            "target": "rule-8-7",
+            "relation": "explicit",
+            "reason": "III.J Rail Movement."
+          },
+          {
+            "target": "rule-2-1",
+            "relation": "context",
+            "reason": "Module combinations distinguish the Land-only schedule."
+          },
+          {
+            "target": "rule-5-1",
+            "relation": "context",
+            "reason": "Defines turn and stage duration."
+          },
+          {
+            "target": "rule-33-0",
+            "relation": "context",
+            "reason": "Land/Air outline IV.D uses one month. Its breakdown citation is §21.0 and it repeats the phasing sequence for B."
+          },
+          {
+            "target": "rule-48-0",
+            "relation": "context",
+            "reason": "Logistics V.D uses two months. V.H names A as non-phasing, K cites §8.9, M uses no combat and no corresponding B repeat appears before VI."
+          },
+          {
+            "target": "rule-20-63",
+            "relation": "context",
+            "reason": "Axis replacement lead time and Arrival Phase example."
+          },
+          {
+            "target": "rule-20-72",
+            "relation": "context",
+            "reason": "Commonwealth production lead time and table month. September print p. 2 left, §20.72 (retyping index sep1979-050)."
+          },
+          {
+            "target": "rule-32-36",
+            "relation": "context",
+            "reason": "Limits Commonwealth supply transport by sea in the Arrival Phase."
+          },
+          {
+            "target": "rule-17-3",
+            "relation": "context",
+            "reason": "September print p. 1 right, §17.3, limits Axis Training Centers to Replacement Points. III.C.3 itself names units and points."
+          },
+          {
+            "target": "rule-18-13",
+            "relation": "context",
+            "reason": "On the first release segment, release or flip remaining Reserve I markers to II."
+          },
+          {
+            "target": "rule-21-0",
+            "relation": "context",
+            "reason": "Breakdown title matches G.2, whose literal 2.10 has no indexed target."
+          },
+          {
+            "target": "rule-21-11",
+            "relation": "context",
+            "reason": "Enumerates susceptible vehicle types."
+          },
+          {
+            "target": "rule-21-15",
+            "relation": "context",
+            "reason": "Tripoli/Tunisia box movement exception."
+          },
+          {
+            "target": "rule-21-24",
+            "relation": "context",
+            "reason": "Check when movement ceases."
+          },
+          {
+            "target": "rule-21-26",
+            "relation": "context",
+            "reason": "Further checks depend on crossing a Breakdown Table column."
+          },
+          {
+            "target": "rule-12-1",
+            "relation": "context",
+            "reason": "Artillery positions in the detailed procedure."
+          },
+          {
+            "target": "rule-8-71",
+            "relation": "context",
+            "reason": "Rail exclusivity qualified by September print p. 1 middle, §8.71."
+          },
+          {
+            "target": "rule-8-73",
+            "relation": "context",
+            "reason": "September print p. 1 middle, §8.73, bars reorganization points in the stage of rail travel."
+          },
+          {
+            "target": "rule-54-4",
+            "relation": "context",
+            "reason": "Conditional Axis rail use in Logistics."
+          },
+          {
+            "target": "rule-16-21",
+            "relation": "context",
+            "reason": "Detailed patrol limits distinguish Anti-Armor Combat, Close Assault and Barrage."
+          },
+          {
+            "target": "addendum-3-62",
+            "relation": "addendum",
+            "reason": "Information restrictions include concealed construction, vehicle marker contents, prisoners, trucks and replacement information."
+          },
+          {
+            "target": "addendum-12-0",
+            "relation": "addendum",
+            "reason": "Barrage Rating limits which units count as artillery."
+          },
+          {
+            "target": "addendum-14-0",
+            "relation": "addendum",
+            "reason": "Anti-armor location and attacker/defender roles."
+          },
+          {
+            "target": "addendum-14-27",
+            "relation": "addendum",
+            "reason": "Phasing player may send TOE Strength Points from one unit into different hexes even when all engage in the same form of assault."
+          },
+          {
+            "target": "addendum-16-51",
+            "relation": "addendum",
+            "reason": "Patrol reporting does not identify TOE point types."
+          },
+          {
+            "target": "addendum-20-63",
+            "relation": "addendum",
+            "reason": "Axis replacement scheduling example and lead time."
+          },
+          {
+            "target": "addendum-21-11",
+            "relation": "addendum",
+            "reason": "Headquarters TOE Strength Points exempt from Breakdown."
+          },
+          {
+            "target": "addendum-21-63",
+            "relation": "addendum",
+            "reason": "Partial towing requires an additional marker and control sheet adjustment."
+          },
+          {
+            "target": "addendum-21-67",
+            "relation": "addendum",
+            "reason": "Guidance on breakdown and destroyed tank marker proliferation."
+          }
+        ],
+        "addenda": [
+          "addendum-3-62",
+          "addendum-12-0",
+          "addendum-14-0",
+          "addendum-14-27",
+          "addendum-16-51",
+          "addendum-20-63",
+          "addendum-21-11",
+          "addendum-21-63",
+          "addendum-21-67"
+        ],
+        "discrepancies": [
+          "The reading copy changes the heading case, runs several phase titles into body text and splits C.2.b and C.3.b. The scan continues II after A across the page boundary and jumps from H to J.",
+          "Retained Reserve I, (2.10), Gun-and Armor-class, the two-way A/B exchange and both stage repetitions. A small low mark after “Players” in IV is treated as scan noise.",
+          "No direct §5.2 amendment found in the supplied PDF pp. 45–46 (p. 46 is counter material) or September 1979 printed addenda pp. 1–4 (grog.pdf). Related at-press cases and September changes are contextual. September page and column citations refer to print, not the retyping.",
+          "III.C and D use passive wording. Both sides are recorded for shared steps without implying simultaneity or a player priority. III.E.2 takes its actor from the Commonwealth Fleet heading.",
+          "September print checked against grog.pdf, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e. The §20.72 correction prints “plants his arrivals” where the retyping index summarizes the intended table month."
+        ],
+        "issues": [
+          {
+            "id": "convoy-scope",
+            "reading": "schedule",
+            "description": "II.A cites §32.0 or §56.0 while the applicability sentence excludes Logistics.",
+            "alternatives": [
+              "Use §32 alone in Land-only play and read §56 as a pointer for other configurations.",
+              "Apply §56 convoy details by specific reference even here."
+            ],
+            "proposed": null,
+            "impact": "Determines which cargo and routing constraints apply.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "axis-planning",
+            "reading": "schedule",
+            "description": "II.A gives no lead time. §20.63 and its at-press amendment use different phase examples.",
+            "alternatives": [
+              "§20.63 requires at least two turns and illustrates planning in an Arrival Phase.",
+              "PDF p. 45 middle to right, §20.63, requires at least two weeks for convoys to North Africa. Its first August Schedule Phase plans third-week arrivals before second-week tonnage determination. Arrival may occur in any Operations Stage."
+            ],
+            "proposed": null,
+            "impact": "Changes when the Axis commits replacements relative to known tonnage.",
+            "addenda": [
+              "addendum-20-63"
+            ],
+            "disposition": null
+          },
+          {
+            "id": "commonwealth-planning",
+            "reading": "schedule",
+            "description": "Lead time, phase and table date differ. September print p. 2 left corrects §20.72 without naming §5.2.",
+            "alternatives": [
+              "II.A Schedule Phase looks ahead two turns.",
+              "§20.72 says two months unless a scenario specifies otherwise, but its first July Schedule Phase example plans August and its table text says “one months in the future.”",
+              "September §20.72 specifies one month and the Month/Turn for which arrivals are planned. It calls the original table instruction opposite even though the local case already names the arrival month.",
+              "§33 IV.D and §48 V.D use the first Arrival Phase each month, respectively one and two months ahead. These are different configurations."
+            ],
+            "proposed": null,
+            "impact": "Changes the planning window and Production Table selection.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "coastal-limits",
+            "reading": "shipping",
+            "description": "II.B says only port capacities limit Allied coastal shipping. §32.36 sets additional restrictions.",
+            "alternatives": [
+              "Read II.B as a planning and representation rule, with §32.36 limiting actual supply transport at Arrival.",
+              "Read the capacity-only limit as controlling Land-only shipping, including supplies."
+            ],
+            "proposed": null,
+            "impact": "Affects port eligibility, the one-supply-unit limit per stage and substitution for combat transport.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "breakdown-reference",
+            "reading": "breakdown",
+            "description": "The scan prints (2.10). There is no matching indexed case.",
+            "alternatives": [
+              "Preserve an unresolved reference to 2.10.",
+              "Read §21.0 as the intended target by title and the parallel §33 segment."
+            ],
+            "proposed": null,
+            "impact": "Determines which detailed procedure the outline invokes.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "breakdown-coverage",
+            "reading": "breakdown",
+            "description": "G.2 says all vehicles and motorized units on both sides in every cycle. Detailed rules narrow eligibility and timing.",
+            "alternatives": [
+              "Apply a general check each cycle subject to explicit exemptions.",
+              "Treat G.2 as a checkpoint for eligible movers under §§21.11, 21.15 and 21.24–26, retaining cumulative points and requiring a higher column for a repeat check."
+            ],
+            "proposed": null,
+            "impact": "Changes which vehicles check and how often. The p. 45 §21.11 addition exempts headquarters TOE Strength Points.",
+            "addenda": [
+              "addendum-21-11"
+            ],
+            "disposition": null
+          },
+          {
+            "id": "position-scope",
+            "reading": "combat",
+            "description": "G.3.a names all Gun- and Armor-class units. §11.0 describes secret positioning of adjacent Gun-class units and §12.1 addresses artillery.",
+            "alternatives": [
+              "Determine positions for both classes as printed.",
+              "Limit Forward/Back declarations to the guns covered by the detailed procedure."
+            ],
+            "proposed": null,
+            "impact": "Changes which positions are recorded before Barrage.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "rail-access",
+            "reading": "rail",
+            "description": "III.J conditions rail movement on Commonwealth identity. September print p. 1 middle, §8.71, permits Axis use under §54.4.",
+            "alternatives": [
+              "Keep J Commonwealth-only when Logistics is absent.",
+              "Treat the September reference as importing conditional Axis use into the Land schedule."
+            ],
+            "proposed": null,
+            "impact": "Determines whether an Axis rail opportunity exists and when it occurs.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "patrol-test",
+            "reading": "patrol",
+            "description": "III.L uses Assault without specifying its extent. §16.21 and §48 use different tests.",
+            "alternatives": [
+              "Take Assault to mean Close Assault alone.",
+              "Apply §16.21 to exclude both Anti-Armor Combat and Close Assault during the stage, permitting Barrage but excluding barraged or air-bombarded target hexes.",
+              "§48 uses no combat in the current stage for Logistics. Its broader wording may be mode-specific."
+            ],
+            "proposed": null,
+            "impact": "Changes patrol eligibility after fire and eligible reconnaissance targets.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-6-0",
@@ -15089,11 +17042,11 @@
             "legal_choices": null,
             "costs": null,
             "effects": [
-              "Control follows the highest current parent."
+              "The printed rule gives control to the highest ranking Parent Formation by current attachment. The brigade example shows only one attachment chain."
             ],
             "visibility": null,
             "exceptions": null,
-            "confidence": "high"
+            "confidence": "medium"
           },
           {
             "id": "brigade",
@@ -15140,6 +17093,11 @@
         ],
         "cross_references": [
           {
+            "target": "addendum-3-1",
+            "relation": "addendum",
+            "reason": "The p. 45 clarification distinguishes counters attached to a Parent Unit from counters assigned to a Parent Formation."
+          },
+          {
             "target": "addendum-3-62",
             "relation": "addendum",
             "reason": "At-press information limits cover trucks and what a patrol reveals about motorization."
@@ -15151,19 +17109,30 @@
           }
         ],
         "addenda": [
+          "addendum-3-1",
           "addendum-3-62"
         ],
         "discrepancies": [
           "The scan reads “A Truck Point ... become the property of that brigade.”"
         ],
-        "issues": [],
-        "review": {
-          "reviewer": "s09-motorized-independent-scan-reviewer",
-          "at": "2026-12-19T15:50:59-05:00",
-          "outcome": "changes_requested",
-          "notes": "The text and brigade example agree, including “become”. Add the at-press §3.1 distinction between attached counters (Parent Unit) and assigned counters (Parent Formation). The control clause combines “Parent Formation” with current attachment. Record how to identify the controller if assignment and attachment differ, or leave that question open. §3.62 supports secrecy.",
-          "digest": "971943f23de30dbf15d840bfaed2d098f372cac8fe5dfc200275b08726e71068"
-        }
+        "issues": [
+          {
+            "id": "control",
+            "reading": "body",
+            "description": "§8.96 names a Parent Formation but tests current attachment. At-press §3.1 distinguishes assignment to a Parent Formation from attachment to a Parent Unit. Which controls when the chains differ?",
+            "alternatives": [
+              "Follow current attachment to the highest ranking Parent Unit.",
+              "Follow assignment to the highest ranking Parent Formation."
+            ],
+            "proposed": null,
+            "impact": "The two chains may give control of the same Truck Points to different parents.",
+            "addenda": [
+              "addendum-3-1"
+            ],
+            "disposition": null
+          }
+        ],
+        "review": null
       }
     },
     {
@@ -15354,7 +17323,7 @@
       "number": "8.98",
       "title": "Motorized Units/Trucks",
       "kind": "rule",
-      "status": "disputed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 16,
@@ -15391,14 +17360,15 @@
               "body"
             ],
             "modality": "requirement",
-            "normalized": "Attached trucks move with their units.",
+            "normalized": "When attached trucks move in the Movement and Combat Phase, they move with their units. In normal Movement Segments, only trucks directly attached to and part of a combat unit or HQ may move (§8.18).",
             "scope": "Movement of attached trucks and convoys",
             "actor": [
               "Attached trucks"
             ],
             "timing": "Owning Player’s Player-Turn, Movement and Combat Phase",
             "preconditions": [
-              "Trucks are attached to units."
+              "Trucks are attached to units.",
+              "For movement in a normal Movement Segment only, the trucks are directly attached to and part of a combat unit or HQ."
             ],
             "legal_choices": null,
             "costs": null,
@@ -15412,8 +17382,8 @@
             "readings": [
               "body"
             ],
-            "modality": "requirement",
-            "normalized": "Move unattached trucks in the Truck Convoy Phase.",
+            "modality": "permission",
+            "normalized": "The owning player may move unattached trucks in the Truck Convoy Phase. They may not move voluntarily in normal Movement Segments (§8.18).",
             "scope": "Movement of attached trucks and convoys",
             "actor": [
               "Unattached trucks"
@@ -15422,7 +17392,9 @@
             "preconditions": [
               "Trucks are unattached."
             ],
-            "legal_choices": null,
+            "legal_choices": [
+              "Move in the Truck Convoy Phase or remain in place."
+            ],
             "costs": null,
             "effects": null,
             "visibility": null,
@@ -15599,18 +17571,17 @@
             "target": "rule-8-18",
             "relation": "context",
             "reason": "Describes movement of truck convoys and trucks directly attached to combat units or HQs."
+          },
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "In the Land Game, G.1 excludes unattached trucks from the Movement Segment within the Movement and Combat Phase. H permits movement of unattached Second and Third Line Trucks in the Truck Convoy Movement Phase."
           }
         ],
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": {
-          "reviewer": "s09-motorized-independent-scan-reviewer",
-          "at": "2026-12-19T15:50:59-05:00",
-          "outcome": "changes_requested",
-          "notes": "The convoy CPA and capture conditions, conditional opposing turn, three grouping tests, 50/20/30 split and §19.44 comparison agree. Qualify attached movement against §8.18, which restricts normal Movement Segments to trucks directly attached to and part of a combat unit or HQ. Attachment alone is broader. Distinguish phase allocation from compulsory movement in convoy, since §5.2 H permits movement.",
-          "digest": "36577d085b316f650923208008d78b125b96aef08b711130bb02430246f4fc97"
-        }
+        "review": null
       }
     },
     {
@@ -42323,7 +44294,7 @@
       "number": "48.0",
       "title": "SEQUENCE OF PLAY (Logistics Game)",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "logistics",
         "page": 66,
@@ -42335,7 +44306,2805 @@
         "markdown": "data/rules/logistics.md#rule-48-0",
         "ocr": "data/ocr/066.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "s08-logistics-sequence-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "mode",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              37,
+              209,
+              125
+            ],
+            "verbatim": "[48.0] SEQUENCE OF PLAY (Logistics Game)\nCOMMENTARY:\nIt is possible to use the Logistics rules in concert with the Land Game and omit the Air Game rules.\nIf that is the desire of the players, they should ignore all part of the following Sequence marked “Air Game Only.”",
+            "confidence": "high"
+          },
+          {
+            "id": "outline",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              129,
+              209,
+              160
+            ],
+            "verbatim": "GENERAL RULE:\nPlay of the game should proceed in accordance with the following outline.",
+            "confidence": "high"
+          },
+          {
+            "id": "initiative",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              160,
+              209,
+              214
+            ],
+            "verbatim": "I. INITIATIVE DETERMINATION PHASE\nThe Players determine who will have the initiative for the coming Game Turn. (See 7.0) The Player going first within the Operations Stage (see below) is known as “Player A” and the other is “Player B.”",
+            "confidence": "high"
+          },
+          {
+            "id": "designation",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              214,
+              209,
+              265
+            ],
+            "verbatim": "II. STRATEGIC AIR PLANNING STAGE (Air Game Only)\nA. Designation Phase:\nThe Players assign their airplanes to fly Land Support or Strategic missions.",
+            "confidence": "high"
+          },
+          {
+            "id": "malta-support",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              265,
+              209,
+              304
+            ],
+            "verbatim": "B. Axis Malta Availability Determination Phase The Axis Player determines the amount of support he will receive from his abstracted N. African Theatre airforce for Raids on Malta.",
+            "confidence": "high"
+          },
+          {
+            "id": "strategic",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              304,
+              209,
+              361
+            ],
+            "verbatim": "C. Strategic Mission Assignment Phase Planes designated as flying Strategic missions are assigned. The Axis Player assigns his planes to Raids on Malta or naval convoy protection. The Commonwealth Player assigns his planes to naval missions or Bombing Reserve.",
+            "confidence": "high"
+          },
+          {
+            "id": "raid",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              361,
+              209,
+              418
+            ],
+            "verbatim": "D. Malta Raid Phase The Axis Player resolves flak suppression, anti-aircraft fire and bombing missions against Maltese air facilities (Note that Commonwealth warships stationed at Valetta may only be attacked by Land Support Missions.)",
+            "confidence": "high"
+          },
+          {
+            "id": "schedule",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              419,
+              209,
+              496
+            ],
+            "verbatim": "III. NAVAL CONVOY STAGE\nA. Naval Convoy Schedule Phase The Axis Player refers to the Axis Naval Convoy Level Chart and then to the Axis Convoy Capacity Table and rolls one die to determine the total tonnage available for the next Game-Turn. He then plans what specific cargoes the convoys will carry and their routes.",
+            "confidence": "high"
+          },
+          {
+            "id": "resolution",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              497,
+              209,
+              544
+            ],
+            "verbatim": "B. Convoy Resolution Phase (Segments 1 & 2: Air Game Only)\n1. Naval Convoy Reconaissance Segment: The Allied Player resolves Strategic Convoy Reconaissance missions.",
+            "confidence": "high"
+          },
+          {
+            "id": "lanes",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              544,
+              209,
+              598
+            ],
+            "verbatim": "2. Convoy Lane Assignment Segment: Axis convoy protection aircraft are assigned CAP missions in specific Convoy Lanes. Commonwealth Bombing Reserve aircraft are assigned CAP, Flak Suppression or Convoy Bombing missions in specific convoy lanes.",
+            "confidence": "high"
+          },
+          {
+            "id": "bombing",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              598,
+              209,
+              625
+            ],
+            "verbatim": "3. Convoy Bombing Segment: All air-to-air combat, Flak Suppression, anti-aircraft, and convoy bombing is carried out.",
+            "confidence": "high"
+          },
+          {
+            "id": "stores",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              630,
+              209,
+              687
+            ],
+            "verbatim": "IV. STORES EXPENDITURE STAGE\nBoth Players distribute and expend stores (Section 51.0) to eligible units requiring them. Units not receiving required stores are noted. Players also adjust fuel and water storage levels for any losses as a result of spillage or evaporation.",
+            "confidence": "high"
+          },
+          {
+            "id": "declaration",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              693,
+              209,
+              740
+            ],
+            "verbatim": "V. FIRST OPERATIONS STAGE\nA. Initiative Declaration Phase The Player who gained the initiative in Stage I now states whether he will be “Player A” or “Player B” for this particular Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "weather-start",
+            "page": 66,
+            "column": 1,
+            "box_pt": [
+              31,
+              744,
+              209,
+              764
+            ],
+            "verbatim": "B. Weather Determination Phase The player with initiative rolls for weather (Section",
+            "confidence": "high"
+          },
+          {
+            "id": "weather-end",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              37,
+              394,
+              66
+            ],
+            "verbatim": "29.0). All adjustments for unusual weather are made at this time, including any additional evaporation of fuel or water from hot weather.",
+            "confidence": "high"
+          },
+          {
+            "id": "organization",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              73,
+              394,
+              101
+            ],
+            "verbatim": "C. Organization Phase The following Segments are undertaken in any order desired.",
+            "confidence": "high"
+          },
+          {
+            "id": "water",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              101,
+              394,
+              119
+            ],
+            "verbatim": "1. Water Distribution Segment: Players distribute water to eligible units requiring such.",
+            "confidence": "high"
+          },
+          {
+            "id": "reorganization",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              119,
+              394,
+              164
+            ],
+            "verbatim": "2. Reorganization Segment: Attachment and/or assignment of reinforcement, replacements, or any other non-assigned units including trucks may be undertaken. Detachment of attached units may also be done.",
+            "confidence": "high"
+          },
+          {
+            "id": "attrition",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              164,
+              394,
+              191
+            ],
+            "verbatim": "3. Attrition Segment: Reductions of any units that have not been adequately supplied with water or stores is undertaken.",
+            "confidence": "high"
+          },
+          {
+            "id": "construction",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              191,
+              394,
+              245
+            ],
+            "verbatim": "4. Construction Segment:\na. Construction Completion Step: Any work scheduled for completion is finished, markers being removed or added as required. Units that have completed construction may be freely moved.",
+            "confidence": "high"
+          },
+          {
+            "id": "projects",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              245,
+              394,
+              292
+            ],
+            "verbatim": "b. Construction Initiation/Continuation Step:\nAny continuing or ensuing work on projects is noted. Any units involved in such work may not be moved (voluntarily) during the remainder of the current Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "training",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              300,
+              394,
+              336
+            ],
+            "verbatim": "5. Training Segment:\na. Training Completion Step: Units and replacement points completing a level of training are noted and the effects applied.",
+            "confidence": "high"
+          },
+          {
+            "id": "trainees",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              336,
+              394,
+              372
+            ],
+            "verbatim": "b. Training Initiation/Continuation Step: Any units beginning or continuing trainingare noted.\nThey may not be moved (voluntarily) in the remainder of the Operations stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "distribution",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              374,
+              394,
+              420
+            ],
+            "verbatim": "6. Supply Distribution Segment: Supplies in the same hex as land units may be redistributed at this time, subject to the maximum innate capacity of the unit(s) and the hex. Trucks may be loaded/unloaded.",
+            "confidence": "high"
+          },
+          {
+            "id": "shipping",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              423,
+              394,
+              479
+            ],
+            "verbatim": "7. Tactical Shipping Segment: Both players execute the transport of cargo between African poits. Note: Axis coastal ships are represented in the game by counters. Allied coastal shipping is not represented by counters, and is limited only by the port capacities.",
+            "confidence": "high"
+          },
+          {
+            "id": "arrival",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              482,
+              394,
+              546
+            ],
+            "verbatim": "D. Naval Convoy Arrival Phase: All reinforcements, Replacement Points, and supplies scheduled for arrival (and actually arriving) appear in their designated ports of arrival or entrance hexes. Check Reinforcement Tables and convoy rules. The Axis Player plans for the arrival of future Replacement from the Axis Replacement.",
+            "confidence": "high"
+          },
+          {
+            "id": "production",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              546,
+              394,
+              601
+            ],
+            "verbatim": "In his first Naval Convoy Arrival Phase of each month, the Commonwealth Player consults the Commonwealth Production System and determines how many Replacement Points he will receive two months hence and plans for their arrival.",
+            "confidence": "high"
+          },
+          {
+            "id": "fleet",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              604,
+              394,
+              641
+            ],
+            "verbatim": "E. Commonwealth Fleet Phase:\n1. Fleet Assignemts Segment: The Commonwealth Player assigns his ships to any sea or coastal hexes for bombardment purposes.",
+            "confidence": "high"
+          },
+          {
+            "id": "fleet-repair",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              641,
+              394,
+              659
+            ],
+            "verbatim": "2. Fleet Repair Segment: Any repair work on ships is undertaken at this time.",
+            "confidence": "high"
+          },
+          {
+            "id": "land-support",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              662,
+              394,
+              690
+            ],
+            "verbatim": "F. Land Support Air Phase (Air Game only):\nOnly those planes assigned to land support missions may be used in this Phase.",
+            "confidence": "high"
+          },
+          {
+            "id": "assignment",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              690,
+              394,
+              708
+            ],
+            "verbatim": "1. Mission Assignment Segment: All planes that are fueled may be assigned missions by the Player.",
+            "confidence": "high"
+          },
+          {
+            "id": "deployment",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              708,
+              394,
+              735
+            ],
+            "verbatim": "2. Mission Deployment Segment: Counters representing each type of plane assigned a mission are placed in their hex of assignment.",
+            "confidence": "high"
+          },
+          {
+            "id": "combat-start",
+            "page": 66,
+            "column": 2,
+            "box_pt": [
+              216,
+              735,
+              394,
+              763
+            ],
+            "verbatim": "3. Air-to-air Combat Resolution Segment: Combat between opposing aircraft, including any caused by scramble and interception, is resolved. Mis-",
+            "confidence": "high"
+          },
+          {
+            "id": "combat-end",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              400,
+              37,
+              579,
+              56
+            ],
+            "verbatim": "sion aborts may take place before combat resolution.",
+            "confidence": "high"
+          },
+          {
+            "id": "flak",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              400,
+              56,
+              579,
+              74
+            ],
+            "verbatim": "4. Flak Resolution Segment: Aircraft in the same hex as Enemy anti-aircraft units undergo flak fire.",
+            "confidence": "high"
+          },
+          {
+            "id": "completion",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              400,
+              74,
+              579,
+              110
+            ],
+            "verbatim": "5. Mission Completion Segment: All missions that can be completed (e.g., bombing, strafing, etc.) are completed. Aborts may take place here, too.",
+            "confidence": "high"
+          },
+          {
+            "id": "return",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              400,
+              110,
+              579,
+              146
+            ],
+            "verbatim": "6. Return to Base Segment: All surviving aircraft are returned to their base of origin (excepting those on transfer missions and some other rare exceptions).",
+            "confidence": "high"
+          },
+          {
+            "id": "tactical",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              400,
+              146,
+              579,
+              174
+            ],
+            "verbatim": "7. Tactical Maintenance Segment: Both Players may attempt to ready all planes eligible to fly land support missions.",
+            "confidence": "high"
+          },
+          {
+            "id": "marker",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              535,
+              209,
+              578,
+              249
+            ],
+            "verbatim": "Reserve\n1",
+            "confidence": "high"
+          },
+          {
+            "id": "reserve",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              254,
+              580,
+              290
+            ],
+            "verbatim": "G. Reserve Designation Phase:\nPlayer “A” designates which of his units he is placing in reserve status, indicating that with a reserve marker. (See Section 18.0.)",
+            "confidence": "high"
+          },
+          {
+            "id": "cycle",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              290,
+              580,
+              354
+            ],
+            "verbatim": "H. Movement And Combat Phase The following four Segments comprise the Movement and Combat Phase. Player “A” may, if he so wishes, repeat Segments 1 through 4 as many times as he desires within the restrictions of the continual movement rules (8.2). Each repetition must include all four segment.",
+            "confidence": "high"
+          },
+          {
+            "id": "movement",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              356,
+              580,
+              401
+            ],
+            "verbatim": "1. Movement Segment: All units, except trucks and tank recovery squadrons not in reserve and eligible to be moved may be moved. Non-Phasing Player (“A”) may move units in accordance with the reaction movement rules (Case 8.6).",
+            "confidence": "high"
+          },
+          {
+            "id": "breakdown",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              401,
+              580,
+              437
+            ],
+            "verbatim": "2. Breakdown Determination Segment: All vehicles and motorized units of both sides are checked for breakdown. Broken down vehicles are indicated with the appropriate marker.",
+            "confidence": "high"
+          },
+          {
+            "id": "position",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              437,
+              580,
+              473
+            ],
+            "verbatim": "3. Combat Segment:\na. Position Determintion Step: Both Players determine the “position” (front or back) of all gun and armor class units.",
+            "confidence": "high"
+          },
+          {
+            "id": "barrage",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              473,
+              580,
+              491
+            ],
+            "verbatim": "b. Barrage Step: Both Players secretly plot and then execute any barrages.",
+            "confidence": "high"
+          },
+          {
+            "id": "retreat",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              491,
+              580,
+              518
+            ],
+            "verbatim": "c. Retreat Before Assault Step: Player “B” may retreat before assault any of his units eligible to be so moved.",
+            "confidence": "high"
+          },
+          {
+            "id": "force",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              518,
+              580,
+              572
+            ],
+            "verbatim": "d. Force Assignment Step: Both Players secretly assign TOE Strength Points to anti-armor or close assault. Player “A” determines which assaults will be probes (although he need not reveal this decision) and which TOE Strength Points will be withheld from assault.",
+            "confidence": "high"
+          },
+          {
+            "id": "anti-armor",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              572,
+              580,
+              608
+            ],
+            "verbatim": "e. Anti-Armor Step: Both Players simultaneously resolve any anti-armor fire, extracting any casualties. Destroyed tank markers are deployed as required.",
+            "confidence": "high"
+          },
+          {
+            "id": "assault",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              608,
+              580,
+              644
+            ],
+            "verbatim": "f. Close Assault Step: Close assaults are resolved in any order determined by Player “A”. He announces which of them are actually probes, after each is resolved.",
+            "confidence": "high"
+          },
+          {
+            "id": "release",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              644,
+              580,
+              662
+            ],
+            "verbatim": "4. Reserve Release Segment: Player “A” may release any of his reserves that he wishes to.",
+            "confidence": "high"
+          },
+          {
+            "id": "trucks",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              662,
+              580,
+              689
+            ],
+            "verbatim": "J. Truck Convoy Movement Phase: Player “A” may move his Second and Third Line (unattached) Trucks, and any POW’s and Guards.",
+            "confidence": "high"
+          },
+          {
+            "id": "rail",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              689,
+              580,
+              725
+            ],
+            "verbatim": "K. Commonwealth Movement Phase: If Player “A” is the Commonwealth Player, he may utilize rail movement (Case 8.9) to move landunits or supplies. Otherwise this Phase is omitted.",
+            "confidence": "high"
+          },
+          {
+            "id": "towing",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              725,
+              580,
+              752
+            ],
+            "verbatim": "L. Repair Phase:\n1. Towing Segment: Player “A” may tow brokendown and recovered vehicles.",
+            "confidence": "high"
+          },
+          {
+            "id": "maintenance-start",
+            "page": 66,
+            "column": 3,
+            "box_pt": [
+              401,
+              752,
+              580,
+              762
+            ],
+            "verbatim": "2. Maintenance Segment: Player “A” may at-",
+            "confidence": "high"
+          },
+          {
+            "id": "maintenance-end",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              38,
+              210,
+              56
+            ],
+            "verbatim": "tempt to repair brokendown or destroyed vehicles which were not towed in this Phase.",
+            "confidence": "high"
+          },
+          {
+            "id": "patrol",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              56,
+              210,
+              84
+            ],
+            "verbatim": "M. Patrol Phase: If there has been no combat in the current Operations Stage, the Phasing Player may use patrols for reconnaissance purpose.",
+            "confidence": "high"
+          },
+          {
+            "id": "second",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              84,
+              210,
+              111
+            ],
+            "verbatim": "VI. Second Operations Stage:\nBoth Players repeat all facets of the First Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "third",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              111,
+              210,
+              129
+            ],
+            "verbatim": "VII. Third Operations Stage: Both players repeat all facets of the First Operations Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "recovery",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              129,
+              210,
+              174
+            ],
+            "verbatim": "VIII. Strategic Air Recovery Stage (Air Game Only)\nA. Return to Base Phase: All surviving planes from missions flown in Stage II are returned to their base of origin if possible.",
+            "confidence": "high"
+          },
+          {
+            "id": "strategic-maintenance",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              174,
+              210,
+              201
+            ],
+            "verbatim": "B. Aircraft Maintenance Phase: Both Players attempt to ready planes that have flown missions during the Strategic Air Stage.",
+            "confidence": "high"
+          },
+          {
+            "id": "end",
+            "page": 67,
+            "column": 1,
+            "box_pt": [
+              33,
+              202,
+              210,
+              257
+            ],
+            "verbatim": "IX. End of Game-Turn You have now completed one full game-turn, replete with airplanes fuel sandstorms and the lot!\nCongratulations. You may put in for a transfer, but before doing so, keep in mind that the Russian Front is the only other active theatre.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "air-option",
+            "readings": [
+              "mode"
+            ],
+            "modality": "permission",
+            "normalized": "Players may combine Land and Logistics without Air.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "Module selection",
+            "preconditions": null,
+            "legal_choices": [
+              "Include Air",
+              "Omit Air"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "omit-air",
+            "readings": [
+              "mode",
+              "designation",
+              "resolution",
+              "land-support",
+              "recovery"
+            ],
+            "modality": "guidance",
+            "normalized": "Ignore the portions marked Air Game Only, including II, III.B.1–2, V.F and VIII.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "Throughout the turn",
+            "preconditions": [
+              "Air omitted"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "III.B.3 has no such label."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "order",
+            "readings": [
+              "outline"
+            ],
+            "modality": "guidance",
+            "normalized": "Follow the printed outline in order, subject to its local ordering and repetition instructions.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "Each Game-Turn",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "initiative",
+            "readings": [
+              "initiative"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine initiative for the coming Game Turn under §7.0.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "I. Initiative Determination Phase",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "roles",
+            "readings": [
+              "initiative"
+            ],
+            "modality": "definition",
+            "normalized": "The first player in an Operations Stage is A and the other is B.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "I, defining roles for each Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "designation",
+            "readings": [
+              "designation"
+            ],
+            "modality": "requirement",
+            "normalized": "Designate aircraft for Land Support or Strategic missions.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "II.A Designation",
+            "preconditions": null,
+            "legal_choices": [
+              "Land Support",
+              "Strategic"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "malta-support",
+            "readings": [
+              "malta-support"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine support for Malta raids from the abstracted North African theatre airforce.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "II.B Axis Malta Availability Determination",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "axis-strategic",
+            "readings": [
+              "strategic"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign Axis strategic aircraft.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "II.C Strategic Mission Assignment",
+            "preconditions": [
+              "Designated Strategic"
+            ],
+            "legal_choices": [
+              "Raids on Malta",
+              "Naval convoy protection"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "commonwealth-strategic",
+            "readings": [
+              "strategic"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign Commonwealth strategic aircraft.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Commonwealth player"
+            ],
+            "timing": "II.C Strategic Mission Assignment",
+            "preconditions": [
+              "Designated Strategic"
+            ],
+            "legal_choices": [
+              "Naval missions",
+              "Bombing Reserve"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "raid",
+            "readings": [
+              "raid"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve flak suppression, anti-aircraft fire and bombing against Maltese air facilities.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "II.D Malta Raid",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Only Land Support missions may attack Commonwealth warships stationed at Valetta."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "tonnage",
+            "readings": [
+              "schedule"
+            ],
+            "modality": "requirement",
+            "normalized": "Consult the Axis Naval Convoy Level Chart and then the Axis Convoy Capacity Table. Roll one die.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "III.A Naval Convoy Schedule",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Determine total tonnage available next Game-Turn."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cargo",
+            "readings": [
+              "schedule"
+            ],
+            "modality": "requirement",
+            "normalized": "Plan the specific cargoes and routes of the convoys.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "III.A after determining tonnage",
+            "preconditions": null,
+            "legal_choices": [
+              "Cargoes and routes"
+            ],
+            "costs": null,
+            "effects": [
+              "Lane and port choices are binding under §56.25."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "recon",
+            "readings": [
+              "resolution"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve Strategic Convoy Reconaissance missions.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Allied player"
+            ],
+            "timing": "III.B.1 Naval Convoy Reconaissance",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "axis-lanes",
+            "readings": [
+              "resolution",
+              "lanes"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign convoy protection aircraft to CAP in specific Convoy Lanes.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "III.B.2 Convoy Lane Assignment",
+            "preconditions": null,
+            "legal_choices": [
+              "Convoy Lanes for CAP"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "commonwealth-lanes",
+            "readings": [
+              "resolution",
+              "lanes"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign Bombing Reserve aircraft to specific lanes and missions.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Commonwealth player"
+            ],
+            "timing": "III.B.2 Convoy Lane Assignment",
+            "preconditions": null,
+            "legal_choices": [
+              "CAP",
+              "Flak Suppression",
+              "Convoy Bombing"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "bombing",
+            "readings": [
+              "resolution",
+              "bombing"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve all air-to-air combat, Flak Suppression, anti-aircraft and convoy bombing.",
+            "scope": "Land and Logistics with Air. Application without Air is disputed.",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "III.B.3",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Only segments 1 and 2 are expressly Air Game Only."
+            ],
+            "confidence": "medium"
+          },
+          {
+            "id": "stores",
+            "readings": [
+              "stores"
+            ],
+            "modality": "requirement",
+            "normalized": "Distribute and expend stores under §51.0 for eligible units requiring them.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "IV. Stores Expenditure",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Record units missing required stores."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "losses",
+            "readings": [
+              "stores"
+            ],
+            "modality": "requirement",
+            "normalized": "Adjust stored fuel and water for losses from spillage or evaporation.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "IV. Stores Expenditure",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "declaration",
+            "readings": [
+              "declaration",
+              "initiative"
+            ],
+            "modality": "requirement",
+            "normalized": "State the role chosen for this Operations Stage.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Initiative holder"
+            ],
+            "timing": "V.A Initiative Declaration",
+            "preconditions": null,
+            "legal_choices": [
+              "Player A",
+              "Player B"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": "The choice is declared.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "weather",
+            "readings": [
+              "weather-start",
+              "weather-end"
+            ],
+            "modality": "requirement",
+            "normalized": "Roll for weather under §29.0.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Initiative holder"
+            ],
+            "timing": "V.B Weather Determination",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "weather-effects",
+            "readings": [
+              "weather-start",
+              "weather-end"
+            ],
+            "modality": "requirement",
+            "normalized": "Make all unusual weather adjustments immediately.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.B after the roll",
+            "preconditions": [
+              "Unusual weather"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Include additional hot-weather evaporation of fuel or water."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "organization",
+            "readings": [
+              "organization"
+            ],
+            "modality": "requirement",
+            "normalized": "Perform the seven segments in any desired order.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C Organization",
+            "preconditions": null,
+            "legal_choices": [
+              "Any ordering of segments 1–7"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "water",
+            "readings": [
+              "water"
+            ],
+            "modality": "requirement",
+            "normalized": "Distribute water to eligible units requiring it.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.1 Water Distribution",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "reorganization",
+            "readings": [
+              "reorganization"
+            ],
+            "modality": "permission",
+            "normalized": "Attach or assign reinforcements, replacements or other unassigned units including trucks, or detach attached units.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.2 Reorganization",
+            "preconditions": null,
+            "legal_choices": [
+              "Attach",
+              "Assign",
+              "Attach and assign",
+              "Detach attached units"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "attrition",
+            "readings": [
+              "attrition"
+            ],
+            "modality": "requirement",
+            "normalized": "Reduce inadequately supplied units.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.3 Attrition",
+            "preconditions": [
+              "Inadequate water or stores"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "construction",
+            "readings": [
+              "construction"
+            ],
+            "modality": "requirement",
+            "normalized": "Finish scheduled work and remove or add markers as required.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.4.a Construction Completion",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Units completing construction may move freely."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "projects",
+            "readings": [
+              "projects"
+            ],
+            "modality": "requirement",
+            "normalized": "Record continuing or ensuing project work.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.4.b Construction Initiation/Continuation",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "project-lock",
+            "readings": [
+              "projects"
+            ],
+            "modality": "prohibition",
+            "normalized": "Do not move participating units voluntarily.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.4.b through the rest of this Operations Stage",
+            "preconditions": [
+              "Unit starts or continues project work"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "training",
+            "readings": [
+              "training"
+            ],
+            "modality": "requirement",
+            "normalized": "Record units and replacement points completing a training level and apply the effects.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.5.a Training Completion",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "trainees",
+            "readings": [
+              "trainees"
+            ],
+            "modality": "requirement",
+            "normalized": "Record units starting or continuing training.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.5.b Training Initiation/Continuation",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "training-lock",
+            "readings": [
+              "trainees"
+            ],
+            "modality": "prohibition",
+            "normalized": "Do not move those units voluntarily.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.5.b through the rest of this Operations Stage",
+            "preconditions": [
+              "Unit begins or continues training"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "distribution",
+            "readings": [
+              "distribution"
+            ],
+            "modality": "permission",
+            "normalized": "Redistribute supplies within the maximum innate capacities of the units and hex.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.6 Supply Distribution",
+            "preconditions": [
+              "Supplies in the same hex as land units"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "loading",
+            "readings": [
+              "distribution"
+            ],
+            "modality": "permission",
+            "normalized": "Trucks may be loaded or unloaded.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.6 Supply Distribution",
+            "preconditions": null,
+            "legal_choices": [
+              "Load",
+              "Unload"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "shipping",
+            "readings": [
+              "shipping"
+            ],
+            "modality": "requirement",
+            "normalized": "Transport cargo between African ports. Axis coastal ships use counters.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.C.7 Tactical Shipping",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Allied coastal shipping uses no counters and is limited only by port capacities."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "arrival",
+            "readings": [
+              "arrival"
+            ],
+            "modality": "requirement",
+            "normalized": "Check Reinforcement Tables and convoy rules for reinforcements, Replacement Points and supplies.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.D Naval Convoy Arrival",
+            "preconditions": [
+              "Scheduled and actually arriving"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Appear at designated arrival ports or entrance hexes."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "axis-planning",
+            "readings": [
+              "arrival"
+            ],
+            "modality": "requirement",
+            "normalized": "Plan future replacement arrivals. The printed source description ends at “Axis Replacement.”",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Axis player"
+            ],
+            "timing": "V.D Naval Convoy Arrival",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "production",
+            "readings": [
+              "production"
+            ],
+            "modality": "requirement",
+            "normalized": "Consult the Commonwealth Production System, determine Replacement Points due two months hence and plan their arrival.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Commonwealth player"
+            ],
+            "timing": "V.D first Naval Convoy Arrival Phase of each month",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "fleet",
+            "readings": [
+              "fleet"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign ships to bombardment positions.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Commonwealth player"
+            ],
+            "timing": "V.E.1 Fleet Assignemts",
+            "preconditions": null,
+            "legal_choices": [
+              "Any sea or coastal hexes"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "fleet-repair",
+            "readings": [
+              "fleet-repair"
+            ],
+            "modality": "requirement",
+            "normalized": "Undertake any ship repairs now.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Commonwealth player"
+            ],
+            "timing": "V.E.2 Fleet Repair",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "land-support",
+            "readings": [
+              "land-support"
+            ],
+            "modality": "requirement",
+            "normalized": "Use only aircraft assigned to land support missions.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F Land Support Air",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "assignment",
+            "readings": [
+              "land-support",
+              "assignment"
+            ],
+            "modality": "permission",
+            "normalized": "Assign missions to fueled land support aircraft.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.1 Mission Assignment",
+            "preconditions": [
+              "Aircraft fueled and assigned to land support"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "deployment",
+            "readings": [
+              "deployment"
+            ],
+            "modality": "requirement",
+            "normalized": "Place counters for each assigned aircraft type in the assigned hex.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.2 Mission Deployment",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "early-abort",
+            "readings": [
+              "combat-start",
+              "combat-end"
+            ],
+            "modality": "permission",
+            "normalized": "Missions may abort before combat resolution.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.3 before combat resolution",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "combat",
+            "readings": [
+              "combat-start",
+              "combat-end"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve combat between opposing aircraft, including scramble and interception combat.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.3 Air-to-air Combat Resolution",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "flak",
+            "readings": [
+              "flak"
+            ],
+            "modality": "requirement",
+            "normalized": "Undergo flak fire.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Aircraft"
+            ],
+            "timing": "V.F.4 Flak Resolution",
+            "preconditions": [
+              "Enemy anti-aircraft units in the same hex"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "completion",
+            "readings": [
+              "completion"
+            ],
+            "modality": "requirement",
+            "normalized": "Complete all missions that can be completed, including bombing and strafing.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.5 Mission Completion",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Aborts are possible here too."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "late-abort",
+            "readings": [
+              "completion"
+            ],
+            "modality": "permission",
+            "normalized": "Missions may also abort at this step.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.5 Mission Completion",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "return",
+            "readings": [
+              "return"
+            ],
+            "modality": "requirement",
+            "normalized": "Return surviving aircraft to their base of origin.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.6 Return to Base",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Transfer missions",
+              "Other unspecified rare exceptions"
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "tactical",
+            "readings": [
+              "tactical"
+            ],
+            "modality": "permission",
+            "normalized": "Attempt to ready all planes eligible for land support missions.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.F.7 Tactical Maintenance",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "reserve",
+            "readings": [
+              "marker",
+              "reserve"
+            ],
+            "modality": "requirement",
+            "normalized": "Designate units for reserve status under §18.0.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.G Reserve Designation",
+            "preconditions": null,
+            "legal_choices": [
+              "Which units to place in reserve"
+            ],
+            "costs": null,
+            "effects": [
+              "Indicate reserve status with a reserve marker."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "cycle",
+            "readings": [
+              "cycle"
+            ],
+            "modality": "requirement",
+            "normalized": "Conduct segments 1–4 in sequence.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H Movement And Combat",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "repeat-cycle",
+            "readings": [
+              "cycle"
+            ],
+            "modality": "permission",
+            "normalized": "Repeat as often as desired within continual movement restrictions (§8.2).",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H after segment 4",
+            "preconditions": null,
+            "legal_choices": [
+              "Stop after a complete cycle",
+              "Repeat all four segments"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Every repetition must include all four segments."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "movement",
+            "readings": [
+              "movement"
+            ],
+            "modality": "permission",
+            "normalized": "Move eligible units outside reserve.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H.1 Movement",
+            "preconditions": [
+              "Unit eligible to move and not in reserve"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Trucks",
+              "Tank recovery squadrons"
+            ],
+            "confidence": "medium"
+          },
+          {
+            "id": "reaction",
+            "readings": [
+              "movement"
+            ],
+            "modality": "permission",
+            "normalized": "Move units under the reaction rules cited as Case 8.6.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Non-Phasing Player (“A” in print)"
+            ],
+            "timing": "V.H.1 Movement",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "breakdown",
+            "readings": [
+              "breakdown"
+            ],
+            "modality": "requirement",
+            "normalized": "Check all vehicles and motorized units on both sides for breakdown.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.2 Breakdown Determination",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Mark broken down vehicles with the appropriate marker."
+            ],
+            "visibility": "Marker contents are secret under the §3.62 addendum.",
+            "exceptions": [
+              "The §21.11 addendum exempts headquarters TOE Strength Points."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "position",
+            "readings": [
+              "position"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine position for every gun and armor class unit.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.3.a Position Determintion",
+            "preconditions": null,
+            "legal_choices": [
+              "Front",
+              "Back"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "plot",
+            "readings": [
+              "barrage"
+            ],
+            "modality": "requirement",
+            "normalized": "Plot any barrages.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.3.b Barrage, before execution",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": "Both players plot secretly.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "barrage",
+            "readings": [
+              "barrage"
+            ],
+            "modality": "requirement",
+            "normalized": "Execute the plotted barrages.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.3.b after plotting",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "retreat",
+            "readings": [
+              "retreat"
+            ],
+            "modality": "permission",
+            "normalized": "Retreat any eligible units before assault.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player B"
+            ],
+            "timing": "V.H.3.c Retreat Before Assault",
+            "preconditions": [
+              "Unit eligible to retreat"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "force",
+            "readings": [
+              "force"
+            ],
+            "modality": "requirement",
+            "normalized": "Assign TOE Strength Points to anti-armor or close assault.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.3.d Force Assignment",
+            "preconditions": null,
+            "legal_choices": [
+              "Anti-armor",
+              "Close assault"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": "Both players assign secretly.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "probes",
+            "readings": [
+              "force"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine which assaults will be probes.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H.3.d Force Assignment",
+            "preconditions": null,
+            "legal_choices": [
+              "Which assaults are probes"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": "The choice need not be revealed at assignment.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "withhold",
+            "readings": [
+              "force"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine which TOE Strength Points to withhold from assault.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H.3.d Force Assignment",
+            "preconditions": null,
+            "legal_choices": [
+              "Points to withhold"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "anti-armor",
+            "readings": [
+              "anti-armor"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve anti-armor fire simultaneously.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.3.e Anti-Armor, simultaneously",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Extract casualties.",
+              "Deploy destroyed tank markers as required."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "assault",
+            "readings": [
+              "assault"
+            ],
+            "modality": "requirement",
+            "normalized": "Determine the order in which close assaults are resolved.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H.3.f Close Assault",
+            "preconditions": null,
+            "legal_choices": [
+              "Any order"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "resolve-assault",
+            "readings": [
+              "assault"
+            ],
+            "modality": "requirement",
+            "normalized": "Resolve close assaults.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "V.H.3.f in the order chosen by A",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "announce",
+            "readings": [
+              "assault",
+              "force"
+            ],
+            "modality": "requirement",
+            "normalized": "Announce which assaults were probes.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H.3.f after each assault is resolved",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": "Reveal probe status after each resolution.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "release",
+            "readings": [
+              "release"
+            ],
+            "modality": "permission",
+            "normalized": "Release any desired reserves.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.H.4 Reserve Release",
+            "preconditions": null,
+            "legal_choices": [
+              "Which reserves to release"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "trucks",
+            "readings": [
+              "trucks"
+            ],
+            "modality": "permission",
+            "normalized": "Move Second and Third Line unattached trucks and any POWs and Guards.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.J Truck Convoy Movement",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": "The §3.62 addendum protects truck details and POW and Guard numbers and Axis nationalities.",
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "rail",
+            "readings": [
+              "rail"
+            ],
+            "modality": "permission",
+            "normalized": "Use rail movement, cited as Case 8.9, to move land units or supplies.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.K Commonwealth Movement",
+            "preconditions": [
+              "A is Commonwealth"
+            ],
+            "legal_choices": [
+              "Land units",
+              "Supplies"
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Otherwise omit this phase."
+            ],
+            "confidence": "medium"
+          },
+          {
+            "id": "towing",
+            "readings": [
+              "towing"
+            ],
+            "modality": "permission",
+            "normalized": "Tow broken down and recovered vehicles.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.L.1 Towing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "maintenance",
+            "readings": [
+              "maintenance-start",
+              "maintenance-end"
+            ],
+            "modality": "permission",
+            "normalized": "Attempt to repair broken down or destroyed vehicles.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Player A"
+            ],
+            "timing": "V.L.2 Maintenance",
+            "preconditions": [
+              "Vehicle was not towed in this phase"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "patrol",
+            "readings": [
+              "patrol"
+            ],
+            "modality": "permission",
+            "normalized": "Use patrols for reconnaissance.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Phasing player"
+            ],
+            "timing": "V.M Patrol",
+            "preconditions": [
+              "No combat in the current Operations Stage"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "second",
+            "readings": [
+              "second"
+            ],
+            "modality": "requirement",
+            "normalized": "Repeat all facets of the First Operations Stage, including a fresh role declaration.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "VI. Second Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "third",
+            "readings": [
+              "third"
+            ],
+            "modality": "requirement",
+            "normalized": "Repeat all facets of the First Operations Stage, including a fresh role declaration.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "VII. Third Operations Stage",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "recovery",
+            "readings": [
+              "recovery"
+            ],
+            "modality": "requirement",
+            "normalized": "Return all surviving planes from Stage II missions to their base of origin if possible.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "VIII.A Return to Base",
+            "preconditions": [
+              "Return possible"
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "strategic-maintenance",
+            "readings": [
+              "strategic-maintenance"
+            ],
+            "modality": "requirement",
+            "normalized": "Attempt to ready aircraft that flew missions during the Strategic Air Stage.",
+            "scope": "Land, Logistics and Air only",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "VIII.B Aircraft Maintenance",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "end",
+            "readings": [
+              "end"
+            ],
+            "modality": "consequence",
+            "normalized": "The full Game-Turn is complete.",
+            "scope": "Land and Logistics with or without Air",
+            "actor": [
+              "Both players"
+            ],
+            "timing": "IX. End of Game-Turn",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-7-0",
+            "relation": "explicit",
+            "reason": "I cites initiative determination."
+          },
+          {
+            "target": "rule-51-0",
+            "relation": "explicit",
+            "reason": "IV cites stores expenditure."
+          },
+          {
+            "target": "rule-29-0",
+            "relation": "explicit",
+            "reason": "V.B cites weather."
+          },
+          {
+            "target": "rule-18-0",
+            "relation": "explicit",
+            "reason": "V.G cites reserve designation."
+          },
+          {
+            "target": "rule-8-2",
+            "relation": "explicit",
+            "reason": "V.H cites continual movement restrictions on repetitions."
+          },
+          {
+            "target": "rule-8-6",
+            "relation": "explicit",
+            "reason": "V.H.1 prints Case 8.6 for reaction, indexed as Breaking Off."
+          },
+          {
+            "target": "rule-8-9",
+            "relation": "explicit",
+            "reason": "V.K prints Case 8.9 for rail, indexed as Motorized Units/Trucks."
+          },
+          {
+            "target": "rule-2-1",
+            "relation": "context",
+            "reason": "Module combinations using Logistics."
+          },
+          {
+            "target": "rule-5-2",
+            "relation": "context",
+            "reason": "Land schedule comparison for planning, reaction, rail, patrol and the B repeat."
+          },
+          {
+            "target": "rule-33-0",
+            "relation": "context",
+            "reason": "Air schedule comparison for convoy resolution, planning, reaction, rail and the B repeat."
+          },
+          {
+            "target": "rule-58-0",
+            "relation": "context",
+            "reason": "Abstract Air when omitting the Air Game."
+          },
+          {
+            "target": "rule-58-1",
+            "relation": "context",
+            "reason": "Without Air, attacks on Axis naval convoys use §32 procedures. Coastal and tactical shipping restrictions remain separate."
+          },
+          {
+            "target": "rule-56-21",
+            "relation": "context",
+            "reason": "III.A names the chart and table discussed here. The example separates next-turn convoys from two-turn replacement planning."
+          },
+          {
+            "target": "rule-56-25",
+            "relation": "context",
+            "reason": "III.A lane and port choices bind. September 1979 scan p. 2 right, §56.25 permits allocation to any Operations Stage of the arrival turn unless designated elsewhere."
+          },
+          {
+            "target": "rule-41-65",
+            "relation": "context",
+            "reason": "III.B convoy missions. September scan p. 2 middle, §41.65G treats shipments as landed on completion of Axis convoys. Compare V.D actual arrivals."
+          },
+          {
+            "target": "rule-20-63",
+            "relation": "context",
+            "reason": "V.D Axis replacement planning and Arrival Phase example."
+          },
+          {
+            "target": "rule-20-72",
+            "relation": "context",
+            "reason": "V.D Commonwealth planning. September scan p. 2 left corrects §20.72 to one month and the Production Tables for the intended arrival month or turn."
+          },
+          {
+            "target": "rule-8-5",
+            "relation": "context",
+            "reason": "Reaction by the non-phasing defender, unlike the subject indexed at §8.6."
+          },
+          {
+            "target": "rule-8-7",
+            "relation": "context",
+            "reason": "Rail movement, unlike the subject indexed at §8.9."
+          },
+          {
+            "target": "rule-8-71",
+            "relation": "context",
+            "reason": "September scan p. 1 middle confirms Axis rail use under §54.4."
+          },
+          {
+            "target": "rule-54-4",
+            "relation": "context",
+            "reason": "Conditional Axis use of the Commonwealth railroad."
+          },
+          {
+            "target": "rule-54-43",
+            "relation": "context",
+            "reason": "Places rail movement in the Convoy Stage. Compare V.K."
+          },
+          {
+            "target": "rule-8-86",
+            "relation": "context",
+            "reason": "September scan p. 1 middle permits such reinforcements to move in the stage of arrival. Compare V.D and V.H.1."
+          },
+          {
+            "target": "addendum-3-61",
+            "relation": "addendum",
+            "reason": "P. 45 restricts information about opposing counters to express disclosures."
+          },
+          {
+            "target": "addendum-3-62",
+            "relation": "addendum",
+            "reason": "P. 45 limits disclosures for combat, construction, markers, trucks, replacements, prisoners, guards, patrol and planes. A marker does not disclose its contents."
+          },
+          {
+            "target": "addendum-20-63",
+            "relation": "addendum",
+            "reason": "P. 45 requires at least two weeks for Axis naval replacements and gives a Schedule Phase example."
+          },
+          {
+            "target": "addendum-21-11",
+            "relation": "addendum",
+            "reason": "P. 45 exempts headquarters TOE Strength Points from breakdown."
+          },
+          {
+            "target": "addendum-21-63",
+            "relation": "addendum",
+            "reason": "P. 45 permits partial towing with an additional marker and control sheet update when only some are towed."
+          },
+          {
+            "target": "addendum-16-51",
+            "relation": "addendum",
+            "reason": "P. 45 limits patrol identification of TOE Strength Point types."
+          }
+        ],
+        "addenda": [
+          "addendum-3-61",
+          "addendum-3-62",
+          "addendum-20-63",
+          "addendum-21-11",
+          "addendum-21-63",
+          "addendum-16-51"
+        ],
+        "discrepancies": [
+          "The transcript runs III into II.D. The scan sets III as a separate heading. I is titled PHASE even though V.A calls it Stage I.",
+          "V.B continues at the top of column 2 with “29.0).” rather than the transcript comma. V.F.3 joins Mis-/sion across columns. The Reserve 1 figure precedes G.",
+          "Retain printed trainingare, poits, Assignemts, Determintion, landunits and “all four segment.” The phase sequence goes directly from H to J.",
+          "V.L.2 joins at-/tempt across PDF pp. 66–67 (printed 19–20). The IX transfer remark is editorial humor.",
+          "No direct §48 amendment found on supplied pp. 45–46 or in the September 1979 printed addenda, scan pp. 1–4. Related corrections are separate context, including §20.72 on scan p. 2 left."
+        ],
+        "issues": [
+          {
+            "id": "convoy-scope",
+            "reading": "resolution",
+            "description": "III.B marks only 1 and 2 Air Game Only. §58.1 supplies an abstract attack procedure without mapping it explicitly to III.B.3.",
+            "alternatives": [
+              "Use III.B.3 as the slot for abstract attacks without Air.",
+              "Treat the listed aircraft procedures as Air-specific and locate abstract attacks independently."
+            ],
+            "proposed": null,
+            "impact": "Determines timing and method of attacks without Air.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "convoy-arrivals",
+            "reading": "arrival",
+            "description": "September §41.65G treats shipments as landed when Axis convoys are completed. V.D places actual arrivals and September §56.25 permits distribution across Operations Stages.",
+            "alternatives": [
+              "Convoy completion resolves shipment survival, with physical availability at V.D.",
+              "Landing at convoy completion already confers availability."
+            ],
+            "proposed": null,
+            "impact": "Changes when shipments become available relative to stores expenditure and operations.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "axis-planning",
+            "reading": "arrival",
+            "description": "V.D ends with “from the Axis Replacement.” §20.63 gives an Arrival Phase example, while the p. 45 addendum uses a Schedule Phase example at least two weeks ahead.",
+            "alternatives": [
+              "Plan replacements in V.D and apply separate next-turn tonnage scheduling in III.A.",
+              "Use III.A for replacement scheduling as in the addendum example."
+            ],
+            "proposed": null,
+            "impact": "Changes when Axis replacements are committed.",
+            "addenda": [
+              "addendum-20-63"
+            ],
+            "disposition": null
+          },
+          {
+            "id": "planning-horizon",
+            "reading": "production",
+            "description": "V.D prints two months. §33 IV.D and September §20.72 give one month. §5.2 II.A uses two turns and the Schedule Phase.",
+            "alternatives": [
+              "Use the printed first monthly Arrival Phase and two months for Logistics.",
+              "Apply the September §20.72 one-month correction to Logistics planning as well."
+            ],
+            "proposed": null,
+            "impact": "Changes the planning horizon and production table period.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "movement-scope",
+            "reading": "movement",
+            "description": "No closing comma follows “tank recovery squadrons” before the reserve and eligibility qualifiers.",
+            "alternatives": [
+              "Exclude trucks and recovery squadrons, then require other units to be eligible and outside reserve.",
+              "Read the trailing qualifiers as modifying only the final exception."
+            ],
+            "proposed": null,
+            "impact": "Changes which units may move in V.H.1.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "reaction-player",
+            "reading": "movement",
+            "description": "V.H.1 names the Non-Phasing Player as A during A’s cycle. §§5.2 and 33 name B.",
+            "alternatives": [
+              "Follow the printed A label.",
+              "Follow the non-phasing role and read B as in the other schedules."
+            ],
+            "proposed": null,
+            "impact": "Changes which player may react.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "reaction-reference",
+            "reading": "movement",
+            "description": "V.H.1 cites §8.6 for reaction.",
+            "alternatives": [
+              "Follow the printed number to Breaking Off.",
+              "Follow the named procedure to §8.5 Reaction."
+            ],
+            "proposed": null,
+            "impact": "Changes the eligibility and procedure consulted.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "rail-reference",
+            "reading": "rail",
+            "description": "Commonwealth Movement cites §8.9. §§5.2 and 33 label the phase Commonwealth Rail Movement and cite §8.7.",
+            "alternatives": [
+              "Consult printed §8.9 on motorized units and trucks.",
+              "Consult §8.7 on rail movement."
+            ],
+            "proposed": null,
+            "impact": "Changes the movement rules consulted.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "rail-timing",
+            "reading": "rail",
+            "description": "V.K is omitted when A is Axis. September §8.71 confirms conditional Axis rail use under §54.4 and §54.43 names the Convoy Stage.",
+            "alternatives": [
+              "Treat Axis rail as separate from V.K in the Convoy Stage.",
+              "Read Convoy Stage as the operational truck convoy phase for qualifying Axis use."
+            ],
+            "proposed": null,
+            "impact": "Changes the timing of Axis rail transport.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "patrol-condition",
+            "reading": "patrol",
+            "description": "V.M tests for no combat in the current Operations Stage. §§5.2 and 33 instead test whether the phasing player assaulted.",
+            "alternatives": [
+              "Count all combat in the stage, including air combat.",
+              "Restrict the test to land combat in the stage."
+            ],
+            "proposed": null,
+            "impact": "Changes eligibility for patrols after air combat alone.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "second-player",
+            "reading": "patrol",
+            "description": "M leads directly to VI. No within-stage exchange is printed, unlike §§5.2 and 33. VI and VII repeat whole stages.",
+            "alternatives": [
+              "Follow M directly with the next stage.",
+              "Infer a B repetition of G–M with roles exchanged from the other schedules."
+            ],
+            "proposed": null,
+            "impact": "Determines whether B receives a separate sequence of phasing actions.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-49-0",
@@ -45639,7 +50408,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "movement-charts-independent-reader",
+          "outcome": "changes_requested",
+          "notes": "The panel and earlier terrain grid agree within their stated limits. Resolve nine uncertain positions, note 4 attachment, Salt Marsh routes and combat, rainstorm rail crossing and Track costs before acceptance. See docs/movement-charts-review.md.",
+          "at": "2026-12-19T15:55:46-05:00",
+          "digest": "4fe1028c54acf3cc8886940b83d00684e82d92b9ec2db6deef5f0c5a8db7cc0a"
+        }
       }
     },
     {
@@ -46397,7 +51172,13 @@
             "disposition": null
           }
         ],
-        "review": null
+        "review": {
+          "reviewer": "movement-charts-independent-reader",
+          "outcome": "changes_requested",
+          "notes": "All ten triples, four diagonal dashes, headings and key agree with print. Resolve CPA 21–24 applicability and Nofilia versus A2802 before acceptance. See docs/movement-charts-review.md.",
+          "at": "2026-12-19T15:55:46-05:00",
+          "digest": "2e55759d0639546c6523fa8451081f420ec00dd342b1e965bf9e60c99ee24d1e"
+        }
       }
     },
     {

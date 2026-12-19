@@ -211,12 +211,12 @@ def join_label(row, span, md=False):
     split = 'continuation_to' in row
     section = (f'the {SPLITS[row["kind"]]} on p. {row["spans"][0]["page"]}'
                if split else f'§{row["number"]}')
-    label = ('Block split ' if split else 'Join ') + check['status']
+    label = 'Join ' + check['status']
     if md:
         section = f'[{section}](#{row["anchor"]})'
         if 'source' in check:
             label = f'[{label}](../../{check["source"]})'
-    prefix = 'Continuation' if split or check['status'] == 'confirmed' else 'Possible continuation'
+    prefix = 'Continuation' if check['status'] == 'confirmed' else 'Possible continuation'
     description = f'{prefix} of {section} · {label}'
     return f'*{description}*' if md else f'[{description}]'
 
@@ -376,7 +376,7 @@ def main():
                         print(join_label(row, span))
                     if 'continuation_from' in row:
                         print(f'Continued from {row["continuation_from"]} · '
-                              f'block split {row["spans"][0]["join"]["status"]}')
+                              f'join {row["spans"][0]["join"]["status"]}')
                     if row.get('summary'):
                         print('Draft summary —', row['summary'])
                     print(row['text'])
@@ -403,11 +403,9 @@ def main():
         parser.error(f'Missing draft summaries for {indexed - summaries} indexed anchors.')
     print(f'{len(records)} blocks, {indexed} indexed, {summaries} draft summaries, '
           f'{supplements} supplements')
-    print('Rule joins — ' + ', '.join(f'{joins[k]} {k}' for k in ('confirmed', 'disputed', 'unchecked')))
-    for row in records:
-        if 'continuation_from' in row:
-            span = row['spans'][0]
-            print(f'Unnumbered block split on p. {span["page"]} — {span["join"]["status"]}')
+    unnumbered = Counter(r['spans'][0]['join']['status'] for r in records if 'continuation_from' in r)
+    for label, totals in [('Rule joins', joins), ('Unnumbered joins', unnumbered)]:
+        print(label + ' — ' + ', '.join(f'{n} {status}' for status, n in sorted(totals.items())))
     return 0
 
 

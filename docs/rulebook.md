@@ -26,9 +26,14 @@ Each JSON line contains the full `text` of one block, including its own heading 
 
 ## Page continuations
 
-The [scan checks](../data/rule-corrections/joins/) cover the 54 page openings associated with a numbered rule. A continuation span’s `join` records the reader’s status, evidence, source file and one-based entry. A confirmed join establishes only where the text continues. It does not verify wording, arithmetic, interpretation or the draft summary. Disputed and unchecked openings remain marked `candidate`. If a source check is absent, the builder records `unchecked`.
+The [scan checks](../data/rule-corrections/joins/) confirm 54 numbered rule continuations and two further joins in unnumbered material. A continuation span’s `join` records the reader’s status, evidence, source file and one-based entry. A confirmed join establishes only where the text continues. It does not verify wording, arithmetic, interpretation or the draft summary. Disputed and unchecked openings remain marked `candidate`. If a source check is absent, the builder records `unchecked`.
 
-Two other readings flag the separation of unnumbered material into blocks. The [combat example](../data/rulebook/rulebook.md#block-p025-l2387) continues on page 26 and the [designer’s notes](../data/rulebook/rulebook.md#block-p089-l31) on page 90. Each pair retains its original anchors, linked by `continuation_to` and `continuation_from`. Query either anchor to read both parts. The second block carries the reviewer’s disputed split finding in its first span, separate from the 54 rule joins.
+On 2026-12-19 the lead independently checked the end of each right column and the top of the next left column in the supplied scan. Both unnumbered passages continue across the page break.
+
+- The [combat example](../data/rulebook/rulebook.md#block-p025-l2387) runs from “42 Raw Points” on [p. 25](../source/CampaignNorthAfrica.pdf#page=25) to “from Infantry” on [p. 26](../source/CampaignNorthAfrica.pdf#page=26). The [join record](../data/rule-corrections/joins/026-049.json) retains the original split report from `8b14d9b`.
+- The [designer’s notes](../data/rulebook/rulebook.md#block-p089-l31) run from “my two OB researchers —” on [p. 89](../source/CampaignNorthAfrica.pdf#page=89) to “David Ryan and, especially” on [p. 90](../source/CampaignNorthAfrica.pdf#page=90). The [join record](../data/rule-corrections/joins/066-090.json) retains the original split report from `9b9ccbd`.
+
+Each pair keeps its original block anchors, linked by `continuation_to` and `continuation_from`. Query either anchor to read both parts. The second block carries the confirmed join and its history in its first span.
 
 ## Supplemental readings
 

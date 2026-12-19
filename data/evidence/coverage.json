@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "cd0f72a703903b8a9470b17da2cb55119e7d491d318996b62ecf43ddfe1c7e94",
+  "index_sha256": "363a1ce72b600c192e244d809c3cb49a8063bbfee6a11c3b6e1b4287154f216a",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
-    "indexed": 1665,
-    "draft": 0,
-    "disputed": 32,
+    "indexed": 1662,
+    "draft": 2,
+    "disputed": 33,
     "reviewed": 68
   },
   "kind": {
@@ -15,8 +15,8 @@
     "addendum": 21,
     "chart": 7
   },
-  "clauses": 418,
-  "open_issues": 64,
+  "clauses": 549,
+  "open_issues": 85,
   "sections": {
     "1": {
       "title": "INTRODUCTION",
@@ -110,16 +110,16 @@
       ],
       "total": 3,
       "status": {
-        "indexed": 2,
-        "draft": 0,
-        "disputed": 0,
+        "indexed": 0,
+        "draft": 1,
+        "disputed": 1,
         "reviewed": 1
       },
       "kind": {
         "rule": 3
       },
-      "clauses": 3,
-      "open_issues": 0
+      "clauses": 57,
+      "open_issues": 9
     },
     "6": {
       "title": "THE CAPABILITY POINT SYSTEM",
@@ -174,8 +174,8 @@
       "total": 82,
       "status": {
         "indexed": 0,
-        "draft": 0,
-        "disputed": 29,
+        "draft": 1,
+        "disputed": 28,
         "reviewed": 53
       },
       "kind": {
@@ -183,7 +183,7 @@
         "chart": 2
       },
       "clauses": 278,
-      "open_issues": 51
+      "open_issues": 52
     },
     "9": {
       "title": "STACKING",
@@ -998,16 +998,16 @@
       ],
       "total": 1,
       "status": {
-        "indexed": 1,
+        "indexed": 0,
         "draft": 0,
-        "disputed": 0,
+        "disputed": 1,
         "reviewed": 0
       },
       "kind": {
         "rule": 1
       },
-      "clauses": 0,
-      "open_issues": 0
+      "clauses": 77,
+      "open_issues": 11
     },
     "49": {
       "title": "FUEL",
@@ -1355,6 +1355,8 @@
     }
   },
   "pending_review": [
+    "rule-5-0",
+    "rule-5-2",
     "rule-7-2",
     "rule-8-17",
     "rule-8-18",
@@ -1384,6 +1386,7 @@
     "rule-8-98",
     "rule-8-99",
     "rule-33-0",
+    "rule-48-0",
     "rule-52-6",
     "chart-8-37",
     "chart-8-89"
