@@ -1,0 +1,138 @@
+{
+  "page": 172,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "0a87485fc669253af6424c6f2bdd4a42e833e313c3b5ad6c9eda38c95c4d8b7d",
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "readers": {
+    "a": "b6bc453cac5d95390d0fcf5eb0fa65b7f80ba5a588a3f68334f587c63e73e814",
+    "b": "88e363ecf34920deab1cdf7df37e3a2247649e1c7e8890bcf49935abc5a3d484"
+  },
+  "reader_commits": {
+    "a": "2ac0be6bb39eb3f5c3c00cc4a07aa593c426c284",
+    "b": "2b5760129234bb651cb19c611c71ccd21c365234"
+  },
+  "disposition": "Compared both frozen captures by field and checked the flagged cells, heading and key against the Axis scan. Both readers entered the same body positions. Restore the blank they flagged under Vul and the spelling above Off/Def.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.48",
+      "field": "columns/8",
+      "a": "Close Assault Off/Def",
+      "b": "Close Assault Off/Def",
+      "scan": "Close Assasult Off/Def",
+      "reason": "As on p. 138 the heading above Off/Def prints Assasult. The key spells Assault correctly."
+    },
+    {
+      "chart": "4.48",
+      "field": "rows/1/6",
+      "a": "–",
+      "b": "–",
+      "scan": "",
+      "reason": "CV 33(L3/35) has clear white space between Anti-Armor 0 and Armor Prtctn 1. Compare the visible Vul dash in the L 6/40 row immediately below."
+    },
+    {
+      "chart": "4.48",
+      "field": "notes/1",
+      "a": "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Vul = Vulnerability Rating, in points. Armor Protection = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings in points. Fuel Rate = In Points. BAR = Breakdown Adjustment Rating in number of column shifts to the right ('R') or none ('0') when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit from using this rating.",
+      "b": "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Vul = Vulnerability Rating, in points. Armor Protection = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings in points. Fuel Rate = In Points. BAR = Breakdown Adjustment Rating in number of column shifts to the right (‘R’) or none (‘0’) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit from using this rating.",
+      "scan": "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Vul = Vulnerability Rating, in points. Armor Protection = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings in points. Fuel Rate = In Points. BAR = Breakdown Adjustment Rating in number of column shifts to the right (‘R’) or none (‘0’) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit from using this rating.",
+      "reason": "The fourth line of the key uses single opening and closing quotation marks around R and 0."
+    },
+    {
+      "chart": "4.48",
+      "field": "notes/2",
+      "a": "*Semovente self-propelled 75/18 gun. These proved to be one of the best weapons the Italians had.",
+      "b": "*Semovente self-propelled 75/18 gun. These proved to the one of the best weapons the Italians had.",
+      "scan": "*Semovente self-propelled 75/18 gun. These proved to the one of the best weapons the Italians had.",
+      "reason": "The Semovente note continues at the left edge with “to the one”. Keep that wording."
+    },
+    {
+      "chart": "4.48",
+      "field": "uncertainties",
+      "a": [
+        "CV 33(L3/35) Vul cell appears blank; recorded as dash pending independent check."
+      ],
+      "b": [
+        "CV 33 vulnerability cell appears blank; recorded as dash uncertain."
+      ],
+      "scan": [],
+      "reason": "Both flags concern the blank at rows/1/6, checked against the dash below it."
+    }
+  ],
+  "charts": {
+    "4.48": {
+      "shape": [
+        21,
+        10
+      ],
+      "group_spans": [],
+      "row_group_spans": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          21
+        ]
+      ],
+      "markers": {
+        "*": [
+          [
+            8,
+            1
+          ]
+        ],
+        "**": [
+          [
+            9,
+            5
+          ]
+        ],
+        "***": [
+          [
+            13,
+            1
+          ]
+        ],
+        "****": [
+          [
+            18,
+            1
+          ]
+        ]
+      },
+      "unit": "Ratings per TOE Strength Point of the named weapon system. CPA in Capability Points, Fuel Rate in Fuel Points per five movement CP or fraction (§49.13), BAR in breakdown column shifts.",
+      "cases": [
+        "4.48"
+      ],
+      "finding": "Tank rows 1–5 and Semovente row 8 have individual BAR values. The dash means not applicable or zero. The key does not define a blank. The four-star transport note qualifies the 0+ anti-aircraft entries in rows 18 and 20, including the Tobruk exception. Its final sentence prints CAP.",
+      "rule_conflict": {
+        "case": "21.12",
+        "page": 33,
+        "status": "unresolved",
+        "path": "rows/4/10",
+        "finding": "M 13/40 prints 1R here and shifts one column in §21.26. The §21.12 example prints 2R. See rule-21-26/m13-rating."
+      }
+    }
+  },
+  "amendments": {
+    "sep1979-052": "September 1979 print p. 2, left column, §21.12 appears to give 1R for the Italian M 13/40. The crosswalk flags the first glyph as uncertain and the retyping reads IR. The chart itself prints 1R.",
+    "sep1979-096": "September 1979 print p. 2, right column, §49.1 assigns rate 1 to trucks and Recce/AC units. It does not change the tank rates.",
+    "sep1979-097": "September 1979 print p. 2, right column, §49.13 limits the note to land units."
+  },
+  "reading_sha256": "5dbebd547e5f1578b85cde69be33f7398be595bd81159fa5b560a1722ebbaeed"
+}

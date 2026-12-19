@@ -1,0 +1,235 @@
+{
+  "page": 173,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "fc5a6a84270fd2b38cd7508d2982cab25dd8c9ef8f01d86970b858abdb494dda",
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "readers": {
+    "a": "f43e4d0853a461b18d333b0ebe91fd655ae3514df80d65a7aa9162798a1f1ef8",
+    "b": "ea81bb070065f30090692f46fec1dc2d42777f986d377353901a8e503ba057ce"
+  },
+  "reader_commits": {
+    "a": "0b195fc961b5dcc017dd30db2830b0803a398683",
+    "b": "09920840bbdb55f4357f1dc4fc9b6d49e898d9b6"
+  },
+  "disposition": "Compared both frozen captures by field and checked the flagged cells, heading and key against the Axis scan. Both readers entered the same body positions. Preserve the anomalous printed positions. September corrections and the inferred alignment are separate from print.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.49",
+      "field": "notes/1",
+      "a": "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Anti-armor = Anti-armor Rating, in points. Vul = Vulnerability Rating, in points. Armor Prtctn = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings, in points. Fuel Rate = In points. BAR = Breakdown Adjustment Rating in number of column shifts to the Right (R) or none (0) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit from using this rating.",
+      "b": "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Anti-armor = Anti-armor Rating, in points. Vul = Vulnerability Rating, in points. Armor Prtctn = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings, in points. Fuel Rate = In points. BAR = Breakdown Adjustment Rating in number of column shifts to the Right (R) or none (0) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit from using this rating.",
+      "scan": "CPA = Capability Point Allowance. AA = Anti-air Rating, in points. Barrage = Barrage Rating, in points. Anti-armor = Anti-armor Rating, in points. Vul = Vulnerability Rating, in points. Armor Prtctn = Armor Protection Rating, in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings, in points. Fuel Rate = In points. BAR = Breakdown Adjustment Rating in number of column shifts to the Right (“R”) or none (“0”) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for this rating. Note that replacement points do not prevent the unit fromusing this rating.",
+      "reason": "The BAR key encloses R and 0 in double quotes. At the end of the line before the single-star note the words from and using run together."
+    },
+    {
+      "chart": "4.49",
+      "field": "notes/2",
+      "a": "* All German tanks possess a BAR of 1R until the beginning of the 1/31 Game-Turn.",
+      "b": "*All German tanks possess a BAR of 1R until the beginning of the 1/31 Game-Turn.",
+      "scan": "*All German tanks possess a BAR of 1R until thee beginning of the 1/31 Game-Turn.",
+      "reason": "The stars immediately precede the first word in the lower key. The first note prints “thee beginning”."
+    },
+    {
+      "chart": "4.49",
+      "field": "notes/3",
+      "a": "** The 7.5cm guns have an anti-armor rating of zero until the first Operations Stage in Jan of 1942 (Game-Turn 63).",
+      "b": "**The 7.5cm guns have an anti-armor rating of zero until the first Operations Stage in Jan of 1942 (Game-Turn 63).",
+      "scan": "**The 7.5cm guns have an anti-armor rating of zero until the first Operations Stage in Jan of 1942 (Game-Turn 63).",
+      "reason": "The stars immediately precede the first word in the lower key."
+    },
+    {
+      "chart": "4.49",
+      "field": "notes/4",
+      "a": "*** These are captured Russian anti-tank guns.",
+      "b": "***These are captured Russian anti-tank guns.",
+      "scan": "***These are captured Russian anti-tank guns.",
+      "reason": "The stars immediately precede the first word in the lower key."
+    },
+    {
+      "chart": "4.49",
+      "field": "notes/5",
+      "a": "**** The Pzjg is the German PzI tank chassis with the Czech 47mm gun mounting.",
+      "b": "****The Pzjg is the German PzI tank chassis with the Czech 47mm gun mounting.",
+      "scan": "****The Pzjg is the German PzI tank chassis with the Czech 47mm gun mounting.",
+      "reason": "The stars immediately precede the first word in the lower key."
+    },
+    {
+      "chart": "4.49",
+      "field": "uncertainties",
+      "a": [
+        "Pz III E values appear misaligned in the printed chart; preserved by printed column position.",
+        "7.62cm Pak(R) and Marder III rows have only eight visible values, shifted left relative to headings; empty final cell records the missing position.",
+        "5cm Pak 38 close assault entry appears as 1½1; mark between digits unclear."
+      ],
+      "b": [
+        "Pz III E values appear misaligned or malformed as printed; retained by column position.",
+        "7.62cm Pak(R) and Marder III rows start at CPA with a dash and have no printed BAR entry; retained by position.",
+        "5cm Pak 38 close assault cell appears as 1½1.",
+        "No artillery group heading is printed between tank and anti-tank rows."
+      ],
+      "scan": [],
+      "reason": "Row 3 prints 3, 4/4, 3, 4/4, 3 across Vul through BAR. Rows 24 and 26 each begin with a dash under CPA and end under Fuel Rate with BAR blank. In row 23 the raised 1 and lowered 2 between the two full-size ones form ½, unlike the plain slash in row 22. No artillery heading separates rows 8 and 9. Preserve these positions and glyphs without inferring combat values."
+    }
+  ],
+  "charts": {
+    "4.49": {
+      "shape": [
+        28,
+        10
+      ],
+      "group_spans": [],
+      "row_group_spans": [
+        [
+          1,
+          20
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          27,
+          28
+        ]
+      ],
+      "markers": {
+        "**": [
+          [
+            9,
+            5
+          ]
+        ],
+        "***": [
+          [
+            24,
+            1
+          ]
+        ],
+        "****": [
+          [
+            25,
+            1
+          ]
+        ]
+      },
+      "unit": "Ratings per TOE Strength Point of the named weapon system. CPA in Capability Points, Fuel Rate in Fuel Points per five movement CP or fraction (§49.13), BAR in breakdown column shifts.",
+      "cases": [
+        "4.49"
+      ],
+      "header_markers": {
+        "*": [
+          10
+        ]
+      },
+      "finding": "The Tank Weapon Systems heading runs through row 20 without an intervening artillery heading. Only rows 1–8 list tanks. The BAR* note gives all German tanks 1R until the beginning of the 1/31 Game-Turn. The dash means not applicable or zero. Do not use the unaligned print at rows 3, 24 and 26 as movement ratings.",
+      "rule_conflict": {
+        "case": "4.49",
+        "page": 173,
+        "status": "unresolved",
+        "path": "rows/23/8",
+        "finding": "The 5cm Pak 38 prints 1½1. The key expects Off/Def and item 018 gives no correction for this entry. No split into offensive and defensive ratings is established."
+      },
+      "amended_rows": [
+        {
+          "path": "rows/3",
+          "source": "sep1979-018",
+          "printed": [
+            "Pz III E",
+            "25",
+            "1",
+            "–",
+            "4",
+            "3",
+            "4/4",
+            "3",
+            "4/4",
+            "3"
+          ],
+          "amended": [
+            "Pz III E",
+            "25",
+            "1",
+            "–",
+            "4",
+            "–",
+            "3",
+            "4/4",
+            "3",
+            "0"
+          ],
+          "basis": "Full replacement ratings in item 018."
+        },
+        {
+          "path": "rows/24",
+          "source": "sep1979-018",
+          "printed": [
+            "7.62cm Pak(R)***",
+            "–",
+            "–",
+            "9",
+            "2",
+            "–",
+            "1/1",
+            "1",
+            "–",
+            ""
+          ],
+          "amended": [
+            "7.62cm Pak(R)***",
+            "15",
+            "–",
+            "–",
+            "9",
+            "2",
+            "–",
+            "1/1",
+            "1",
+            "–"
+          ],
+          "basis": "Item 018 supplies CPA only. Alignment of the eight remaining ratings is inferred by inserting CPA before the first dash."
+        },
+        {
+          "path": "rows/26",
+          "source": "sep1979-018",
+          "printed": [
+            "Marder III (SP)",
+            "–",
+            "–",
+            "9",
+            "2",
+            "2",
+            "3/2",
+            "2",
+            "0",
+            ""
+          ],
+          "amended": [
+            "Marder III (SP)",
+            "25",
+            "–",
+            "–",
+            "9",
+            "2",
+            "2",
+            "3/2",
+            "2",
+            "0"
+          ],
+          "basis": "Item 018 supplies CPA only. Alignment of the eight remaining ratings is inferred by inserting CPA before the first dash."
+        }
+      ]
+    }
+  },
+  "amendments": {
+    "sep1979-018": "September 1979 print p. 1, middle column, §4.49 replaces the Pz III E ratings and supplies missing CPA values of 15 for 7.62cm Pak(R) and 25 for Marder. See amended_rows for the distinct reconstruction.",
+    "sep1979-096": "September 1979 print p. 2, right column, §49.1 assigns rate 1 to trucks and Recce/AC units. It does not change the tank rates.",
+    "sep1979-097": "September 1979 print p. 2, right column, §49.13 limits the note to land units."
+  },
+  "reading_sha256": "69ecea9dc41de8dec54fc874d11af8b1a7a238addd2b495bf66071a8b84255e3"
+}

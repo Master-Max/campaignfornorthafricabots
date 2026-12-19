@@ -48,6 +48,10 @@ PACKETS = {
                     "0e3048490933b5ea26b3c35d084a92efa172bf7f8eb2e50eabe43759bc8f7044"),
     (138, "full"): (("4.47",),
                     "583eb530e740409566f8dda8e67923897734ff1176b064bb2b20d7684e4142dd"),
+    (172, "full"): (("4.48",),
+                    "1612fda4f266bf47d38a586361b19f471b36bf4a75e7f1e290de6d41b6a0766e"),
+    (173, "full"): (("4.49",),
+                    "91ac4d8a4c3f8fdf8c4f6143866f72d38bbb5c8cd15e830042f7f346630a5361"),
 }
 
 
@@ -211,17 +215,28 @@ def check_notes(chart, spec):
     key = spec.get("note_markers", {})
     labels = spec.get("marker_notes", {})
     require(labels.keys() <= body.keys(), "unknown note marker")
-    for marker in {"*", "†", "‡"} | body.keys() | headers.keys() | key.keys():
+    markers = {"*", "†", "‡"} | body.keys() | headers.keys() | key.keys()
+    # In the Axis keys, one to four adjacent stars denote distinct notes.
+    if "**" in body:
+        texts = chart["columns"] + chart["notes"] + [v for row in chart["rows"] for v in row]
+        markers.update(run for text in texts for run in re.findall(r"\*+", text))
+
+    def marked(marker, text):
+        if "**" in body and marker.startswith("*"):
+            return marker in re.findall(r"\*+", text)
+        return marker in text
+
+    for marker in markers:
         cells = [[i, j] for i, row in enumerate(chart["rows"], 1)
-                 for j, value in enumerate(row, 1) if marker in value]
-        columns = [i for i, value in enumerate(chart["columns"], 1) if value and marker in value]
+                 for j, value in enumerate(row, 1) if marked(marker, value)]
+        columns = [i for i, value in enumerate(chart["columns"], 1) if value and marked(marker, value)]
         if marker in labels:
             # Raised letters in the body are plain key labels. "f =" also occurs in "Inf =".
             label = labels[marker]
             require(label == normalize("NFKC", marker) + " =", "wrong note label")
             notes = [text for text in chart["notes"] if text.startswith(label)]
         else:
-            notes = [f"notes/{i}" for i, text in enumerate(chart["notes"], 1) if marker in text]
+            notes = [f"notes/{i}" for i, text in enumerate(chart["notes"], 1) if marked(marker, text)]
         require(cells == body.get(marker, []) and all(pair(p) for p in body.get(marker, [])),
                 f"marker locations for {marker}")
         require(columns == headers.get(marker, []), f"header marker locations for {marker}")
@@ -296,11 +311,31 @@ def layout(item, spec, left, right, out):
                 and a[0] == "*†‡"[index - 3] and b == a[0] + " " + a[1:],
                 "port marker spacing")
         return [field]
-    if (item["chart"], field) == ("4.47", "columns/8"):
+    if item["chart"] in ("4.47", "4.48") and field == "columns/8":
         require(left["columns"][7] == right["columns"][7] == a == b == "Close Assault Off/Def"
                 and scan == "Close Assasult Off/Def", "printed assault heading")
         out["columns"][7] = scan
         return []
+    if (item["chart"], field) == ("4.48", "rows/1/6"):
+        require(left["rows"][0][5] == right["rows"][0][5] == a == b == "–"
+                and scan == "", "CV 33 blank vulnerability")
+        out["rows"][0][5] = scan
+        return []
+    if item["chart"] in ("4.48", "4.49") and re.fullmatch(r"notes/[1-5]", field):
+        index = int(field[-1]) - 1
+        require(left["notes"][index] == a and right["notes"][index] == b, "Axis key text")
+        if item["chart"] == "4.48":
+            expected = (a.replace("'R'", "‘R’").replace("'0'", "‘0’") if index == 0
+                        else a.replace("proved to be one", "proved to the one"))
+            require(index < 2 and a != b and scan == b == expected, "Italian key")
+        elif index == 0:
+            require(a == b and scan == a.replace("(R)", "(“R”)").replace("(0)", "(“0”)")
+                    .replace("from using", "fromusing"), "German BAR key")
+        else:
+            require(a.startswith("*" * index + " ") and b == a[:index] + a[index + 1:]
+                    and scan == b.replace("the beginning", "thee beginning"), "German marker note")
+        out["notes"][index] = scan
+        return [field] if a != b else []
     if (item["chart"], field) == ("4.47", "notes/2"):
         require(left["notes"][1] == a and right["notes"][1] == b == scan
                 and a.startswith("* US tank.") and b == "*" + a[2:],

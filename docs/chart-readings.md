@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query 52 lookup IDs for 50 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96) and [p. 138](../source/CampaignNorthAfrica.pdf#page=138). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
+Query 54 lookup IDs for 52 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96), [p. 138](../source/CampaignNorthAfrica.pdf#page=138) and [pp. 172–173](../source/CampaignNorthAfrica.pdf#page=172). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -36,6 +36,9 @@ Query 52 lookup IDs for 50 chart titles on [PDF pp. 96–110](../source/Campaign
 .venv/bin/python -m campaign.chart_readings 55.3 4 5
 .venv/bin/python -m campaign.chart_readings --page 138
 .venv/bin/python -m campaign.chart_readings 4.47 14 10
+.venv/bin/python -m campaign.chart_readings 4.48 1 6
+.venv/bin/python -m campaign.chart_readings 4.49 23 8
+.venv/bin/python -m campaign.chart_readings 4.49 26
 .venv/bin/python -m campaign.chart_readings 49.19 1 5
 .venv/bin/python -m campaign.chart_readings 45.5 1 3
 .venv/bin/python -m campaign.chart_readings 17.4 13 8
@@ -76,7 +79,9 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [109](../data/chart-readings/p109/assessment.json) | 52.7, 54.12, 54.17, 54.2 | 11 | 93 | 17 | 5 |
 | [110](../data/chart-readings/p110/assessment.json) | 54.5, 55.3 | 25 | 80 | 10 | 4 |
 | [138](../data/chart-readings/p138/assessment.json) | 4.47 | 32 | 320 | 4 | 1 |
-| **Total** | **52** | **502** | **3453** | **113** | **216** |
+| [172](../data/chart-readings/p172/assessment.json) | 4.48 | 21 | 210 | 5 | 3 |
+| [173](../data/chart-readings/p173/assessment.json) | 4.49 | 28 | 280 | 6 | 8 |
+| **Total** | **54** | **551** | **3943** | **124** | **227** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -221,12 +226,30 @@ The [assessment](../data/chart-readings/p138/assessment.json) compares [reader A
 
 The query keeps the [Scorpion addendum](../data/rules/land.md#addendum-23-15) and September items in `amendments`. The A9 Cruiser has armor protection 1 in the Commonwealth printing. [September item 017](../data/external/sep1979-crosswalk.json) addresses the omission in the separate Axis printing.
 
+## Page 172
+
+The [Italian assessment](../data/chart-readings/p172/assessment.json) compares [reader A](../data/chart-readings/p172/a.json) and [reader B](../data/chart-readings/p172/b.json) with the [Axis printing of §4.48](../source/CampaignNorthAfrica.pdf#page=172). Both flagged the CV 33 vulnerability entry and typed a dash. The scan shows a blank at row 1, column 6. The L 6/40 directly below has a dash. The heading reads `Close Assasult Off/Def`. The key uses single quotation marks around R and 0. The Semovente note prints “proved to the one”.
+
+Columns 2, 9 and 10 give CPA, Fuel Rate and BAR. The M 13/40 row gives 20, 2 and 1R. Compare [§21.12](../data/rules/land.md#rule-21-12), [§21.26](../data/rules/land.md#rule-21-26) and [September item 052](../data/external/sep1979-crosswalk.json) under `rule-21-26/m13-rating`. The first glyph in the September correction remains uncertain. The four-star transport note qualifies the two 0+ anti-aircraft rows and includes an exception for Tobruk.
+
+## Page 173
+
+The [German assessment](../data/chart-readings/p173/assessment.json) compares [reader A](../data/chart-readings/p173/a.json) and [reader B](../data/chart-readings/p173/b.json) with the [Axis printing of §4.49](../source/CampaignNorthAfrica.pdf#page=173). Only rows 1–8 are tanks. No artillery heading interrupts the printed group before row 21. The single star on BAR gives German tanks 1R until the beginning of the 1/31 Game-Turn. Two, three and four stars each identify a separate note.
+
+Queries preserve every printed position. The 5cm Pak 38 prints `1½1` in row 23, column 8. Its Off/Def split remains unresolved. [September item 018](../data/external/sep1979-crosswalk.json) addresses three other rows, shown separately in `amended_rows`.
+
+| Row | Scan finding | September evidence |
+|---|---|---|
+| 3 · Pz III E | Fuel Rate reads 4/4 and BAR reads 3. | The full replacement gives CPA 25, Fuel Rate 3 and BAR 0 before the dated tank note applies. |
+| 24 · 7.62cm Pak(R) | The first dash falls under CPA and BAR is blank. | CPA is 15. Inserting it before the dash implies Fuel Rate 1 and a dash for BAR. |
+| 26 · Marder III | The first dash falls under CPA and BAR is blank. | CPA is 25. The same alignment implies Fuel Rate 2 and BAR 0. |
+
 ## Recheck a packet
 
 For a source audit, run `.venv/bin/python -m campaign.chart_readings --verify-source --page 110` with the supplied PDF and pinned PyMuPDF environment. This also verifies the original PDF and reproduces the crop hash. A successful audit reports `source_verified: true`. Python callers retain this strict default with `load(110)`. Use `load(110, verify_source=False)` to match an ordinary CLI query. The full test suite includes strict source checks.
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
 
-Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100–110 and 138 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
+Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100–110, 138, 172 and 173 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
 Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.

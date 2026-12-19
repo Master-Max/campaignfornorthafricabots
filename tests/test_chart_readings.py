@@ -255,6 +255,8 @@ class AdditionalReadings(unittest.TestCase):
         cls.p109 = cr.load(109)
         cls.p110 = cr.load(110)
         cls.p138 = cr.load(138)
+        cls.p172 = cr.load(172)
+        cls.p173 = cr.load(173)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
@@ -271,6 +273,8 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p109, (4, 11, 93, 17, 5, 5, 0)),
                                  (self.p110, (2, 25, 80, 10, 4, 4, 0)),
                                  (self.p138, (1, 32, 320, 4, 1, 2, 0)),
+                                 (self.p172, (1, 21, 210, 5, 3, 5, 0)),
+                                 (self.p173, (1, 28, 280, 6, 8, 6, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -299,7 +303,8 @@ class AdditionalReadings(unittest.TestCase):
                                   ("45.5", 106, "full"), ("52.7", 109, "full"),
                                   ("54.12", 109, "full"), ("54.17", 109, "full"),
                                   ("54.2", 109, "full"), ("54.5", 110, "full"),
-                                  ("55.3", 110, "full"), ("4.47", 138, "full")):
+                                  ("55.3", 110, "full"), ("4.47", 138, "full"),
+                                  ("4.48", 172, "full"), ("4.49", 173, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -959,9 +964,53 @@ class AdditionalReadings(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "row group span"):
             list(cr.fields(bad, chart))
 
+    def test_italian_weapon_ratings_and_blank(self):
+        cell = cr.report(*self.p172, "4.48", 1, 6)
+        self.assertEqual((cell["heading"], cell["value"], cell["row_group_heading"]),
+                         ("Vul", "", "Tank Weapon Systems"))
+        self.assertEqual(cell["values"][4:7], ["0", "", "1"])
+        self.assertEqual(cr.report(*self.p172, "4.48", 2, 6)["value"], "–")
+        chart = cr.report(*self.p172, "4.48")
+        self.assertEqual(chart["columns"][7], "Close Assasult Off/Def")
+        self.assertIn("proved to the one", chart["notes"][1])
+        self.assertEqual(chart["rows"][3][-2:], ["2", "1R"])
+        self.assertIn("sep1979-052", chart["amendments"])
+        self.assertEqual(chart["rule_conflict"]["status"], "unresolved")
+        self.assertEqual([chart["rows"][i][1] for i in (17, 19)], ["0+", "0+"])
+        self.assertEqual(chart["markers"], {"*": [[8, 1]], "**": [[9, 5]],
+                                            "***": [[13, 1]], "****": [[18, 1]]})
+        bad = copy.deepcopy(chart)
+        bad["rows"][8][4] = "2*"
+        with self.assertRaisesRegex(ValueError, "marker locations"):
+            cr.check_notes(bad, chart)
+
+    def test_german_print_and_september_alignment(self):
+        chart = cr.report(*self.p173, "4.49")
+        self.assertEqual(chart["header_markers"], {"*": [10]})
+        self.assertNotIn("*", chart["markers"])
+        self.assertIn("1R until thee beginning of the 1/31", chart["notes"][1])
+        self.assertEqual(chart["row_group_spans"], [[1, 20], [21, 26], [27, 28]])
+        pak = cr.report(*self.p173, "4.49", 23, 8)
+        self.assertEqual((pak["row_group_heading"], pak["heading"], pak["value"]),
+                         ("Anti-Tank (Gun) Weapon Systems", "Close Assault Off/Def", "1½1"))
+        self.assertEqual(pak["rule_conflict"]["path"], "rows/23/8")
+        self.assertEqual(pak["rule_conflict"]["status"], "unresolved")
+        self.assertEqual(chart["rows"][2][5:], ["3", "4/4", "3", "4/4", "3"])
+        self.assertIn("sep1979-018", chart["amendments"])
+        for item, row, expected in zip(chart["amended_rows"], (3, 24, 26), (
+                ["25", "1", "–", "4", "–", "3", "4/4", "3", "0"],
+                ["15", "–", "–", "9", "2", "–", "1/1", "1", "–"],
+                ["25", "–", "–", "9", "2", "2", "3/2", "2", "0"]), strict=True):
+            self.assertEqual(item["path"], f"rows/{row}")
+            self.assertEqual(item["printed"], chart["rows"][row - 1])
+            self.assertEqual(item["amended"], [item["printed"][0], *expected])
+            if row != 3:
+                self.assertEqual(item["printed"][1:], [*expected[1:], ""])
+                self.assertIn("inferred", item["basis"])
+
     def test_scan_decisions_and_frozen_captures(self):
         packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
-                   self.p109, self.p110, self.p138)
+                   self.p109, self.p110, self.p138, self.p172, self.p173)
         for meta, result in packets:
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
