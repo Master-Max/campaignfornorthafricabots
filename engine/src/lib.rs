@@ -5,7 +5,9 @@
 pub mod airfields;
 pub mod allowance;
 pub mod ammo;
+pub mod board;
 pub mod breakdown;
+pub mod calendar;
 pub mod clock;
 pub mod contact;
 pub mod fuel;
@@ -16,6 +18,7 @@ pub mod orders;
 pub mod ports;
 pub mod protocol;
 pub mod referee;
+pub mod roster;
 pub mod route;
 pub mod stacking;
 pub mod trucks;

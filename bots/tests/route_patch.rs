@@ -3,6 +3,7 @@ mod host;
 
 use cna_bots::{stop_status::StopStatus, Intent};
 use cna_engine::{
+    board::CampaignBoard,
     protocol::Reject,
     referee::{
         StopReferee,
@@ -11,6 +12,49 @@ use cna_engine::{
     route::Board,
 };
 use host::{setup, submit, CELLS, OWNER};
+
+#[test]
+fn public_graph_contains_only_reviewed_atlas_neighbors_in_cell_order() {
+    let (_, patch) = setup(A10Cruiser, "B1219", 30, 6, [5, 4]);
+    let atlas = CampaignBoard::atlas();
+    let board = Board::route_patch();
+    assert_eq!(patch.graph.keys().copied().collect::<Vec<_>>(), CELLS);
+    assert_eq!(patch.graph.values().map(Vec::len).sum::<usize>(), 88);
+    assert_eq!(atlas.adjacent("B1219", "B1218"), Ok(true));
+    assert!(!patch.graph["B1219"].contains(&"B1218"));
+    for (&from, edges) in &patch.graph {
+        assert!(edges.len() <= 6);
+        assert!(edges.windows(2).all(|pair| pair[0] < pair[1]));
+        for &to in edges {
+            assert_eq!(atlas.adjacent(from, to), Ok(true));
+            assert_eq!(board.edge_cost(from, to), Some(4));
+            assert!(patch.graph[to].contains(&from));
+        }
+    }
+}
+
+#[test]
+fn restricted_copy_does_not_change_the_next_seats_tie_break_or_prices() {
+    let (setup_a, mut first) = setup(A10Cruiser, "B1222", 30, 6, [5, 4]);
+    let view = StopReferee::new(setup_a).view(OWNER).unwrap().movement;
+    first.graph.remove("B1123");
+    first.totals.truncate(1);
+    assert_eq!(
+        first.plan(&view, "B1124"),
+        Intent::Move {
+            expected_revision: 0,
+            path: vec!["B1222", "B1223"]
+        }
+    );
+    let (_, second) = setup(A10Cruiser, "B1222", 30, 6, [6, 6]);
+    assert_eq!(
+        second.plan(&view, "B1124"),
+        Intent::Move {
+            expected_revision: 0,
+            path: vec!["B1222", "B1123", "B1124"]
+        }
+    );
+}
 
 // Independent p. 189 oracle: horizontal steps span two half-columns,
 // diagonal steps one. Both outer rows sit half a column west of row 12.

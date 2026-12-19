@@ -4,11 +4,13 @@ use cna_bots::{
     Cost, Intent, Observation,
 };
 use cna_engine::{
+    board::CampaignBoard,
     movement::quote,
     protocol::{Move, Reject, StopReceipt, View},
     referee::{Scenario, StopReferee, StopScenario, TankProfile},
     route::Board,
 };
+use std::sync::LazyLock;
 
 pub const OWNER: &str = "tank-owner";
 // PDF p. 189. Board supplies the crossings, including their direction and cost.
@@ -23,6 +25,54 @@ pub struct PublicPatch {
     pub totals: Vec<Cost>,
 }
 
+struct PatchCache {
+    board: Board,
+    graph: Graph<'static>,
+    prices: [Vec<Cost>; 3],
+}
+
+// Cache public geometry and whole-order quotes only. Each seat receives its
+// own mutable copy so local restrictions cannot affect another game.
+static PATCH: LazyLock<PatchCache> = LazyLock::new(|| {
+    let atlas = CampaignBoard::atlas();
+    let board = Board::route_patch();
+    let entry = board.edge_cost("B1119", "B1120").unwrap();
+    let mut graph = Graph::new();
+    for from in CELLS {
+        assert!(board.contains(from));
+        let mut neighbors = Vec::new();
+        for (_, cell) in atlas.neighbors(from).expect("known patch address") {
+            if CELLS.binary_search(&cell.id).is_err() {
+                continue;
+            }
+            // The atlas supplies candidates. Only the reviewed board prices a crossing.
+            if let Some(cost) = board.edge_cost(from, cell.id) {
+                assert_eq!(cost, entry, "expected uniform Clear crossings");
+                neighbors.push(cell.id);
+            }
+        }
+        neighbors.sort_unstable(); // Keep the original CELLS order for equal-length routes.
+        graph.insert(from, neighbors);
+    }
+    let entries = [entry; CELLS.len() - 1];
+    let prices = [2, 3, 7].map(|rate| {
+        (1..=entries.len())
+            .map(|n| {
+                let bill = quote(&entries[..n], rate, 1).unwrap();
+                Cost {
+                    half_cp: bill.half_cp,
+                    fuel: bill.fuel,
+                }
+            })
+            .collect()
+    });
+    PatchCache {
+        board,
+        graph,
+        prices,
+    }
+});
+
 pub fn setup(
     profile: TankProfile,
     origin: &str,
@@ -31,40 +81,20 @@ pub fn setup(
     dice: [u8; 2],
 ) -> (StopScenario, PublicPatch) {
     // §4.47 p. 138. The engine keeps its profile rates private.
-    let rate = match profile {
-        TankProfile::A10Cruiser => 2,
-        TankProfile::ValentineMkII => 3,
-        TankProfile::ChurchillII => 7,
+    let prices = match profile {
+        TankProfile::A10Cruiser => &PATCH.prices[0],
+        TankProfile::ValentineMkII => &PATCH.prices[1],
+        TankProfile::ChurchillII => &PATCH.prices[2],
         TankProfile::Synthetic => panic!("expected a Commonwealth profile"),
     };
-    let board = Board::route_patch();
-    let entry = board.edge_cost("B1119", "B1120").unwrap();
-    let mut graph = Graph::new();
-    for from in CELLS {
-        assert!(board.contains(from));
-        let mut neighbors = Vec::new();
-        for to in CELLS {
-            if let Some(cost) = board.edge_cost(from, to) {
-                assert_eq!(cost, entry, "expected uniform Clear crossings");
-                neighbors.push(to);
-            }
-        }
-        graph.insert(from, neighbors);
-    }
-    let entries = [entry; CELLS.len() - 1];
-    let totals = (1..=entries.len())
-        .map(|n| {
-            let bill = quote(&entries[..n], rate, 1).unwrap();
-            Cost {
-                half_cp: bill.half_cp,
-                fuel: bill.fuel,
-            }
-        })
-        .collect();
-    let scenario = Scenario::with_profile(board, OWNER, origin, half_cp, fuel, profile).unwrap();
+    let scenario =
+        Scenario::with_profile(PATCH.board.clone(), OWNER, origin, half_cp, fuel, profile).unwrap();
     (
         StopScenario::new(scenario, dice).unwrap(),
-        PublicPatch { graph, totals },
+        PublicPatch {
+            graph: PATCH.graph.clone(),
+            totals: prices.clone(),
+        },
     )
 }
 

@@ -6,6 +6,9 @@ use crate::protocol::{Move, Receipt, Reject, View, MAX_ID_BYTES, MAX_PATH_HEXES}
 use crate::protocol::{RepairEntry, StopReceipt, StopView, Tank};
 use crate::route::Board;
 
+#[path = "transit.rs"]
+pub mod transit;
+
 const STRENGTH: u32 = 1;
 
 /// Trusted setup and audit identity only. The §49.13 regression example
