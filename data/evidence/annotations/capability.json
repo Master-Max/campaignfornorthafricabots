@@ -1,0 +1,3531 @@
+{
+  "rule-6-0": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 2,
+        "box_pt": [
+          225,
+          578,
+          400,
+          756
+        ],
+        "verbatim": "[6.0] THE CAPABILITY POINT SYSTEM GENERAL RULE: CNA uses a Capability Point system to control all aspects of a given land unit’s abilities. A unit’s Capability Point Allowance (CPA) is a numerical representation of a unit’s ability to undertake any and all functions: movement (including retreats and advances), combat, loading, transporting, construction, etc. There is not a function in the game that will not cost a unit some of its CPA (with some minor exceptions). CPA thus regulates each and every aspect of play. Under certain circumstances units may exceed their CPA. To do so will affect a unit’s Cohesion, earning it Disorganization Points (which may affect Morale). Yet, the ability to exceed its CPA allows a unit to stretch itself to the limit, to perform feats it might",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          32,
+          586,
+          84
+        ],
+        "verbatim": "not ordinarily perform — at a price. Players should thus keep close track of each unit’s CP’s expended and its Cohesion Level on the Sheets provided. CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "allowance",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "CPA measures a land unit’s capacity for movement (including retreats and advances), combat, loading, transport, construction and other functions. These generally cost CP.",
+        "scope": "Land functions",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Minor exceptions apply."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "excess",
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "A unit may exceed its allowance in certain circumstances.",
+        "scope": "CPA overrun",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": [
+          "The applicable action and expenditure limits allow the excess."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Earn Disorganization Points and change Cohesion.",
+          "Morale may be affected."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "records",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "guidance",
+        "normalized": "Players should track CP spent and Cohesion Level separately for every unit on the supplied sheets.",
+        "scope": "Record keeping",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-14",
+        "reason": "Stage accounting and choice of sheet.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-21",
+        "reason": "DP rate for excess expenditure.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-8-17",
+        "reason": "Voluntary limit for non-motorized units in their own portion.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-8-98",
+        "reason": "Truck Convoy Phase prohibition and capture on forced excess.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-18-23",
+        "reason": "A released Reserve I unit cannot voluntarily exceed CPA.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-18-24",
+        "reason": "Reserve II release has a separate half-allowance restriction.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR gives (6.0) for [6.0]. The general rule continues from the foot of column 2 to the head of column 3.",
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, §8.17 [217,331,391,351] pt, replaces “%50” with “%150”. The supplied p. 14 reads 50% but gives 8 → 12 and 10 → 15. The corrected voluntary limit is 3/2 of base CPA in the unit’s own portion. Reaction and Retreat Before Assault in the other portion still count under §6.14."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-1": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          89,
+          586,
+          99
+        ],
+        "verbatim": "[6.1] HOW THE CPA SYSTEM WORKS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "commentary",
+        "normalized": "This heading groups the allowance and expenditure rules in §§6.11–6.17.",
+        "scope": "Section structure",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript uses title case for the all-capital heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-11": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          101,
+          586,
+          147
+        ],
+        "verbatim": "[6.11] Each unit has a Capability Point Allowance (CPA). The CPA for each unit is given on the OA Sheets. Certain Gun units have a CPA of “0;” these units are considered to have a CPA of 10 for all purposes other than movement.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "oa",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Each unit has a CPA listed on its OA Sheet.",
+        "scope": "Individual allowance",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "guns",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat certain Gun units listed at CPA 0 as CPA 10 for all purposes other than movement.",
+        "scope": "Zero-rated Guns",
+        "actor": [
+          "Gun unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Listed CPA is 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use CPA 10 for non-movement functions."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Movement retains the printed rating."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-4",
+        "reason": "Coastal Defense Guns use the narrower phrase “for combat purposes only”.",
+        "relation": "context"
+      },
+      {
+        "target": "addendum-3-4",
+        "reason": "At press, p. 45 distinguishes nominal (15), sited (0+) and immovable emplaced (0) coastal guns.",
+        "relation": "addendum"
+      }
+    ],
+    "addenda": [
+      "addendum-3-4"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "gun-scope",
+        "reading": "text",
+        "description": "§6.11 says “all purposes other than movement” for certain Guns. §3.4 gives Coastal Defense Guns 10 for combat only unless printed higher.",
+        "alternatives": [
+          "Include emplaced coastal guns in the non-movement allowance of 10.",
+          "Apply the narrower coastal rule to those guns and restrict the 10 to combat."
+        ],
+        "proposed": null,
+        "impact": "Changes available CP for noncombat work by zero-rated coastal guns.",
+        "addenda": [
+          "addendum-3-4"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-6-12": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          149,
+          586,
+          195
+        ],
+        "verbatim": "[6.12] Every function that a unit would need to perform costs that unit some portion of its CPA. The costs of each such function are listed on the Capability Point Cost Table, Section 6.3. Except where noted, everything a unit does costs CP’s.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "charges",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Charge CP for each function according to the §6.3 cost table unless an exception is stated.",
+        "scope": "Unit functions",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "When performing a function",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Express exceptions include zero-charge rows in the expenditure summary."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-3",
+        "reason": "Called the Capability Point Cost Table here.",
+        "relation": "explicit"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-13": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          197,
+          586,
+          261
+        ],
+        "verbatim": "[6.13] The CPA for a given unit refers to the number of Capability Poins that unit may use in a given Operations Stage without earning Disorganization Points (See 6.2). Thus, a Tank Battalion with a CPA of ‘25’ could use 25 CP’s in an Operations Stage without garnering any Disorganization Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "threshold",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "CPA is the number of CP a unit may spend in one Operations Stage without earning DP from excess expenditure.",
+        "scope": "Stage allowance",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Combat losses can independently cause DP under §6.21."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "A Tank Battalion rated 25 may use 25 CP in the Stage without earning expenditure DP.",
+        "scope": "Threshold example",
+        "actor": [
+          "Tank Battalion"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "0 DP from expenditure at the allowance."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-2",
+        "reason": "Cohesion discussion.",
+        "relation": "explicit"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan actually prints “Capability Poins”. The normalized clause uses CP."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-14": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          264,
+          586,
+          363
+        ],
+        "verbatim": "[6.14] The allotment of CP’s for an Operations Stage refers to both Players’ portions of that Operations Stage. Thus, if the Axis Player goes “last” in a given Operations Stage any CP’s used by his units in Retreating, Reacting, etc., during the Commonwealth portion of that Operations Stage are counted against those units’ CPA’s for that Operations Stage. As the Operations Stage progresses, Players should keep track of CP’s expended by units on either the TOE Sheet for that unit or on the Field Commander Control Sheet.",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          363,
+          586,
+          516
+        ],
+        "verbatim": "Example: At the beginning of the first Operations Stage of the September III, 1940 Game-Turn (Game-Turn 1), the First Royal Northumberland Fusiliers (a non-motorized Machinegun battalion at this point) has a CPA of eight. To start the game, the Italians move and attack the 1st RNF. They have no artillery and do not barrage. The Allied Player decides to Retreat Before Assault three hexes at a cost of six CP’s. The 1st RNF did not use any CP’s to defend, and the Italians did not expend any CP’s to Close Assault, as the Allied unit retreated before any could be expended. Thus when the Commonwealth Player begins his portion of that Operations Stage the 1st RNF battalion will have only two CP’s remaining before it exceeds its CPA and earns Disorganization Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "both",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Count CP against one unit allowance across both Players’ portions of the same Stage.",
+        "scope": "Stage accounting",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Axis units going last count Retreat and Reaction costs from the Commonwealth portion."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sheets",
+        "readings": [
+          "text"
+        ],
+        "modality": "guidance",
+        "normalized": "Keep a running record of each unit’s expenditure on either listed sheet.",
+        "scope": "Stage expenditure",
+        "actor": [
+          "Players"
+        ],
+        "timing": "As the Stage progresses",
+        "preconditions": null,
+        "legal_choices": [
+          "Unit TOE Sheet",
+          "Field Commander Control Sheet"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "retreat",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "The non-motorized 1st RNF begins at CPA 8. Italians attack without artillery or barrage. The Allied Player retreats three hexes before assault, spending 6 CP.",
+        "scope": "September III 1940, Game-Turn 1",
+        "actor": [
+          "1st RNF",
+          "Italian attackers"
+        ],
+        "timing": "First Operations Stage, before the Commonwealth portion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "6",
+            "unit": "CP",
+            "per": "three-hex Retreat Before Assault"
+          },
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "RNF defense in this example"
+          },
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Italian Close Assault in this example"
+          }
+        ],
+        "effects": [
+          "The retreat precedes defense and assault expenditure. The RNF has 2 CP left before DP when its own portion begins."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-13-21",
+        "reason": "Retreat Before Assault costs movement CP.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-13-22",
+        "reason": "Breaking Off may also cost CP. The example does not itemize the six.",
+        "relation": "context"
+      },
+      {
+        "target": "addendum-3-61",
+        "reason": "Opponent knowledge requires express authorization. Recording expenditure does not disclose it.",
+        "relation": "addendum"
+      }
+    ],
+    "addenda": [
+      "addendum-3-61"
+    ],
+    "discrepancies": [
+      "Raw OCR corrupts “last” and reads “Ist” for “1st”. A small mark follows “non-motorized” where OCR supplies a comma. The reading copy omits it."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-15": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          524,
+          586,
+          605
+        ],
+        "verbatim": "[6.15] The CPA of a “Parent Formation” (e.g., division, brigade, etc.) is that of the lowest CPA of the units comprising that parent formation, regardless of the CPA of any higher-CPA units. If the British 7th Armored Division was to move as an entity (consult the OA Sheet for the 7th Arm. Div) it would move with a CPA of ‘10’, or that of its lowest-CPA unit — the 1st KRRC (without trucks).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "minimum",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the lowest CPA among the units comprising the Parent Formation, regardless of higher allowances.",
+        "scope": "Formation allowance",
+        "actor": [
+          "Parent Formation"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The slowest constituent sets the formation CPA."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "seventh",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "When moving as one entity, the British 7th Armored Division uses CPA 10 from the 1st KRRC without trucks.",
+        "scope": "OA Sheet example",
+        "actor": [
+          "British 7th Armored Division"
+        ],
+        "timing": "Movement as an entity",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-32",
+        "reason": "HQ and Parent Unit allowance follows the slowest attached unit.",
+        "relation": "context"
+      },
+      {
+        "target": "addendum-3-1",
+        "reason": "At press, p. 45 distinguishes counters assigned to a Parent Formation from counters attached to a Parent Unit.",
+        "relation": "addendum"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "The transcript separates “7th Arm.” and “Div)” at a paragraph break. They form one OA reference in print."
+    ],
+    "issues": [
+      {
+        "id": "membership",
+        "reading": "text",
+        "description": "The phrase “units comprising” does not specify how to treat a unit assigned to one formation and attached elsewhere.",
+        "alternatives": [
+          "Use the assigned roster under the p. 45 Parent Formation terminology.",
+          "For movement as an entity use the units currently attached under §3.32."
+        ],
+        "proposed": null,
+        "impact": "The two parent groups can have different minimum allowances.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-6-16": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          608,
+          586,
+          672
+        ],
+        "verbatim": "[6.16] A unit does not have to use all of its CP’s in a single Operations Stage. However, CP’s not used in one Operations Stage do not carry over into the next Operations Stage (unlike Cohesion Levels, which do). They are not transferrable from one unit to another (although an infantry unit may assume the CPA of a truck if it is motorized; see 6.17).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "unused",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "A unit may leave CP unspent.",
+        "scope": "Expenditure",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": [
+          "Spend less than the allowance."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "boundary",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Unused CP cannot carry into the next Stage. Cohesion Levels do carry forward.",
+        "scope": "Stage boundary",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Between consecutive Operations Stages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retain Cohesion and discard unused CP."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transfer",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not transfer CP between units.",
+        "scope": "Unit accounts",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Motorized infantry can assume the truck’s allowance under §6.17."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-17",
+        "reason": "Truck allowance substitution.",
+        "relation": "explicit"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-17": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          409,
+          674,
+          586,
+          756
+        ],
+        "verbatim": "[6.17] Certain units may become “motorized” during the game: i.e., Infantry units (those units with a basic CPA of 10 or less) may use Truck units to transport them. Infantry units being thus transported by Truck units assume the CPA of the Truck unit carrying them. Thus, if the 1st RNF were to be motorized by Medium Trucks it would now have a CPA of ‘20’, instead of ‘8’. (See also Section 8.9). Anti-air units with listed CPAs of",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          38,
+          205,
+          66
+        ],
+        "verbatim": "0+ may be motorized by assigning one Medium or one Heavy Truck Point per TOE Strength Point of Artillery.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "motorize",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Infantry with basic CPA 10 or less may use Trucks for transport.",
+        "scope": "Infantry motorization",
+        "actor": [
+          "Infantry unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Basic CPA ≤ 10."
+        ],
+        "legal_choices": [
+          "Use Truck units for transport."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rating",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Transported infantry assumes the CPA of the carrying Truck unit.",
+        "scope": "Truck transport",
+        "actor": [
+          "Infantry unit"
+        ],
+        "timing": "While transported",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the carrier’s CPA."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rnf",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "Medium Trucks change the 1st RNF’s allowance from 8 to 20.",
+        "scope": "Motorization example",
+        "actor": [
+          "1st RNF"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-air",
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "An anti-air unit listed at 0+ may motorize by assigning one Medium or one Heavy Truck Point per TOE Strength Point of Artillery.",
+        "scope": "Anti-air transport",
+        "actor": [
+          "Anti-air unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Listed CPA is 0+."
+        ],
+        "legal_choices": [
+          "Medium",
+          "Heavy"
+        ],
+        "costs": [
+          {
+            "resource": "Medium or Heavy Truck",
+            "quantity": "1",
+            "unit": "Truck Point",
+            "per": "TOE Strength Point of Artillery"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-9",
+        "reason": "Motorized units and trucks.",
+        "relation": "explicit"
+      },
+      {
+        "target": "rule-8-92",
+        "reason": "Sufficient Truck Points, eligible guns and the Meharisti exception.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-8-94",
+        "reason": "Motorized rating retained during actions impossible in vehicles.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The sentence ending on p. 13 starts with “Anti-air units with listed CPAs of” on p. 12. The printed plus is part of 0+."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-2": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          70,
+          205,
+          183
+        ],
+        "verbatim": "[6.2] COHESION Cohesion represents a unit’s state of exhaustion and disintegration (Disorganization) or elation (Reorganization). A unit with a Cohesion Level of “0” is its normal self. A unit in Disorganization, with a minus Cohesion Level, has probably been exerting itself beyond the normal call of duty, while a unit with a plus Cohesion Level (Reorganization) has been winning battles. The Cohesion Level of a unit affects its Morale Level at the instant of combat, which in turn will affect its performance in that battle. (See Section 17.0).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "scale",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Zero is normal. Negative Cohesion represents exhaustion and disintegration (Disorganization), and positive Cohesion represents elation (Reorganization).",
+        "scope": "Unit condition",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Cohesion affects Morale at the instant of combat and thus performance in that battle.",
+        "scope": "Combat performance",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Instant of combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use current Cohesion for Morale."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-0",
+        "reason": "Morale and combat.",
+        "relation": "explicit"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print gives “0” where OCR suggests Q. The heading is in capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-21": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          185,
+          205,
+          285
+        ],
+        "verbatim": "[6.21] Whenever a unit exceeds its CPA within a given Operations Stage it earns Disorganization Points (DP’s). For each Capability Point that a unit uses over its CPA it earns one Disorganization Point. Thus, a unit with a CPA of ‘15’ that uses 18 CP’s in an Operations Stage earns three DP’s. [A unit may also earn DP’s as a result of combat.] If a unit (Parent Formation as well as all units in that formation) suffers losses of 30% or greater in any one Close Assault it earns three DP’s. (See also 15.29b).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "excess",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Earn one DP for each CP spent over CPA within the Stage.",
+        "scope": "Excess expenditure",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": [
+          "Cumulative CP spent exceeds CPA."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Disorganization",
+            "quantity": "1",
+            "unit": "DP",
+            "per": "CP over CPA"
+          }
+        ],
+        "effects": [
+          "Accrue one DP per excess CP."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "excess-example",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "At CPA 15, spending 18 CP earns 3 DP.",
+        "scope": "Expenditure example",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "3 DP for 3 excess CP."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "losses",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "The loss rule names the Parent Formation and all units in it. A loss of at least 30% in one Close Assault earns three DP.",
+        "scope": "Combat loss",
+        "actor": [
+          "Parent Formation",
+          "Constituent units"
+        ],
+        "timing": "One Close Assault",
+        "preconditions": [
+          "Losses ≥ 3/10 in that assault."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Disorganization",
+            "quantity": "3",
+            "unit": "DP",
+            "per": "qualifying Close Assault"
+          }
+        ],
+        "effects": [
+          "Earn 3 DP independently of expenditure."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-29",
+        "reason": "Print cites 15.29b. The first bullet gives all defenders in the hex three DP plus movement DP for no allocation and a three-hex retreat. The second cancels the assault for no attacking allocation.",
+        "relation": "explicit"
+      },
+      {
+        "target": "rule-15-87",
+        "reason": "This test uses losses from any units against committed TOE Strength Points for each Player. All involved units on a qualifying side gain 3 DP and both sides can qualify simultaneously.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-15-77",
+        "reason": "Combat Overrun affects defensive losses and their rounding. Exceeding CPA is a separate source of DP.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-3",
+        "reason": "Fractional charges can produce a fractional excess.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "loss-basis",
+        "reading": "text",
+        "description": "§6.21 names a unit and its formation. §15.87 instead tests the Player’s losses, including uncommitted losses, against committed TOE Strength Points.",
+        "alternatives": [
+          "Test the unit or group suffering at least 30% losses under §6.21.",
+          "Use one §15.87 test per Player and apply 3 DP to all involved units on each qualifying side."
+        ],
+        "proposed": null,
+        "impact": "Changes which units receive DP. The two descriptions do not establish a second cumulative award for the same losses.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "loss-citation",
+        "reading": "text",
+        "description": "The literal reference 15.29b has no lettered target in the indexed two-bullet case.",
+        "alternatives": [
+          "Read b as the second bullet, which ignores the assault.",
+          "Link the 30% analogy to the first bullet, which imposes 3 DP for no defending allocation."
+        ],
+        "proposed": null,
+        "impact": "The defender and attacker receive different consequences.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "fractional-excess",
+        "reading": "text",
+        "description": "The rule states one DP for each excess CP but does not specify how to handle a fractional excess.",
+        "alternatives": [
+          "Accrue DP proportionally to the exact excess.",
+          "Count only whole excess CP until the next whole point is reached."
+        ],
+        "proposed": null,
+        "impact": "A fractional cost can change the timing and size of a Cohesion reduction.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-6-22": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          287,
+          205,
+          451
+        ],
+        "verbatim": "[6.22] DP’s are used to decrease the Cohesion Level of a unit. Thus a unit with a Cohesion Level of —1 that earns three DP’s now has a Cohesion Level of — 4. DP’s accumulate from Segment to Segment; they may be negated only by certain actions on the part of the unit (See 6.23). Furthermore, DP’s are credited immediately — not at the end of an Operations Stage. Example: the 1st RNF, with a CPA of ‘8’ and a Cohesion Level of — 2 has expended five CP’s in a Movement Segment. It then assaults an Italian unit, expending the five CP’s necessary to do so. The 1st RNF has thus exceeded its CPA by two, earning 2 DP’s and reducing its Cohesion Level by that two to —4. The decrease in the Cohesion Level takes place before the Close Assault is resolved and the 1st RNF uses its new Cohesion Level of —4 in computing any changes to Morale.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "accrue",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply each DP immediately to lower Cohesion by one. DP accumulate from Segment to Segment and only specified unit actions may negate them.",
+        "scope": "DP accounting",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On earning DP",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reduce Cohesion immediately, without waiting for Stage end."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See §6.23 for RP."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "decrease",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "Three DP reduce Cohesion from −1 to −4.",
+        "scope": "Cohesion example",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "assault",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "The 1st RNF at CPA 8 and Cohesion −2 spends 5 CP moving and 5 CP assaulting an Italian unit. The 2 excess CP cost 2 DP.",
+        "scope": "RNF example",
+        "actor": [
+          "1st RNF"
+        ],
+        "timing": "Before resolving Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Movement Segment in this example"
+          },
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "assault in this example"
+          }
+        ],
+        "effects": [
+          "Use the new Cohesion of −4 for Morale in this assault."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-23",
+        "reason": "Immediate Reorganization Points.",
+        "relation": "explicit"
+      },
+      {
+        "target": "rule-6-26",
+        "reason": "A single action may cross the −26 threshold.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-3",
+        "reason": "The chart permits later reacquisition of some defense CP without stating how this affects immediate DP.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan gives “1st RNF” in each instance where OCR reads “Ist RNF”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-23": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          453,
+          205,
+          534
+        ],
+        "verbatim": "[6.23] A unit’s Cohesion Level may be increased by earning Reorganization Points (RP’s). Under no circumstances, however, may a units Cohesion Level ever go higher than plus ten (+10). RP’s earned are added to a unit’s Cohesion Level in such a way as to make it “better”. Thus a unit with a Cohesion Level of — 3 that earns five RP’s has a new Cohesion Level of +2. RP’s, like DP’s, are applied immediately.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "gain",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Add earned Reorganization Points to Cohesion immediately.",
+        "scope": "RP accounting",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On earning RP",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Increase Cohesion by one per RP up to the applicable limit."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Cohesion can never exceed +10.",
+        "scope": "All Cohesion increases",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "positive",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "Adding 5 RP to −3 gives +2.",
+        "scope": "RP example",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-24",
+        "reason": "Zero expenditure has the lower ceiling of 0.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print reads “a units Cohesion Level” without a possessive apostrophe."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-24": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          537,
+          205,
+          640
+        ],
+        "verbatim": "[6.24] RP’s are earned under the following circumstances: 1. For each Operations Stage in which a unit uses absolutely no CP’s (except for a unit undergoing Training or conducting Training; see 18.3) that unit earns five RP’s. However, no unit may ever increase his Cohesion Level above ‘0’ by this method. Thus, a unit with a Cohesion Level of —1 that uses no CP’s for an entire Stage would have a Cohesion Level of ‘0’ at the end of that Stage (not +4).",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          640,
+          205,
+          686
+        ],
+        "verbatim": "2. For each Close Assault in which a unit participates where the defending unit vacates its hex completely as a direct result of that Close Assault (not Reaction or Retreat Before Assault) that unit (victorious) earns three RP’s.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rest",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Earn five RP for a complete Operations Stage with absolutely no CP use. This method cannot raise Cohesion above zero.",
+        "scope": "Zero expenditure",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "End of each qualifying Operations Stage",
+        "preconditions": [
+          "No CP used in either portion of the Stage."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Earn 5 RP with a recovery ceiling of 0."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Undergoing Training",
+          "Conducting Training",
+          "September §8.73 bars RP for the Stage of railroad travel."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rest-example",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "At −1, a full Stage without CP use ends at 0 instead of +4.",
+        "scope": "Recovery example",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Stage end",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "victory",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "consequence",
+        "normalized": "Each victorious participating unit earns three RP per Close Assault that directly causes the defending unit to vacate its hex completely.",
+        "scope": "Victory",
+        "actor": [
+          "Victorious participating unit"
+        ],
+        "timing": "On each qualifying Close Assault",
+        "preconditions": [
+          "Participation in that assault",
+          "Complete evacuation directly caused by that assault"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Earn 3 RP immediately, subject to the general +10 ceiling."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Reaction",
+          "Retreat Before Assault",
+          "September §8.73 excludes all RP during the Stage of railroad travel."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-3",
+        "reason": "Training appears here. The printed 18.3 has no indexed target.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-17-33",
+        "reason": "Training requires no CP expenditure.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-8-73",
+        "reason": "September addition excludes railroad travelers for the entire Stage.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-3",
+        "reason": "Row 35 charges 0 CP for railroad or inter port troop transport.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-23",
+        "reason": "General immediate application and upper limit.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print gives “18.3” for Training. The indexed Training section is 17.3. Raw OCR gives “upit” and “fhree” for “unit” and “three”.",
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, §8.73 [217,468,392,498] pt (retyping index sep1979-023), adds that railroad travelers may earn no re-organization points that Stage. This is a later restriction on both awards, absent from supplied pp. 13 and 45–46."
+    ],
+    "issues": [
+      {
+        "id": "training-reference",
+        "reading": "text",
+        "description": "The printed Training citation points outside the indexed §18 cases.",
+        "alternatives": [
+          "Retain §18.3 as an unresolved locator.",
+          "Use §17.3 as the intended Training reference."
+        ],
+        "proposed": null,
+        "impact": "The exclusion names both trainers and trainees even though its locator fails.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-6-25": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          688,
+          205,
+          734
+        ],
+        "verbatim": "[6.25] A unit with a positive Cohesion Level (e.g., +3) may have its Basic Morale increased in a given Close Assault, while a unit with a negative Cohesion Level (e.g., —12) may have its Morale lowered for a given combat (see Case 17.2).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "positive",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Positive Cohesion, exemplified by +3, may increase Basic Morale for a particular Close Assault.",
+        "scope": "Positive Cohesion",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Close Assault",
+        "preconditions": [
+          "Cohesion > 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Possible Basic Morale increase for this assault."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "negative",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Negative Cohesion, exemplified by −12, may lower Morale for a particular combat.",
+        "scope": "Negative Cohesion",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Combat",
+        "preconditions": [
+          "Cohesion < 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Possible Morale decrease for this combat."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-2",
+        "reason": "Basic Morale adjustments.",
+        "relation": "explicit"
+      },
+      {
+        "target": "rule-17-21",
+        "reason": "Uses the level at assault, including a Probe.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-26": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 1,
+        "box_pt": [
+          28,
+          736,
+          205,
+          765
+        ],
+        "verbatim": "[6.26] A unit with a Cohesion Level of —26 (or worse) may not move, attack, or defend. If an enemy combat unit moves adjacent to it it Sur-",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          39,
+          391,
+          94
+        ],
+        "verbatim": "renders, regardless of the size of the enemy unit. Such “disorganized” units may, however, refuel, and they do consume Stores and Water. (Note, that a unit may get a level of worse than —26 if it performs a single action, such as an attack that would jump it past the — 26 level.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "incapacity",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "At Cohesion −26 or worse a unit may not move, attack or defend.",
+        "scope": "Severe Disorganization",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "While at or below −26",
+        "preconditions": [
+          "Cohesion ≤ −26."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "adjacent",
+        "readings": [
+          "text",
+          "continuation"
+        ],
+        "modality": "consequence",
+        "normalized": "The affected unit Surrenders when an enemy combat unit of any size moves adjacent.",
+        "scope": "Adjacency surrender",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On enemy movement into adjacency",
+        "preconditions": [
+          "Cohesion ≤ −26",
+          "An enemy combat unit moves adjacent."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Surrender regardless of enemy size."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "refuel",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "The disorganized unit may still refuel.",
+        "scope": "Severe Disorganization",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Cohesion ≤ −26."
+        ],
+        "legal_choices": [
+          "Refuel."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "consumption",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "The unit still consumes Stores and Water.",
+        "scope": "Severe Disorganization",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Cohesion ≤ −26."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Continue both consumptions."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "overshoot",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "consequence",
+        "normalized": "A single action such as an attack can take Cohesion below −26.",
+        "scope": "Threshold crossing",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On a single action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Retain the worse level."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-25",
+        "reason": "If both units receive Surrender Modifiers, ignore both results, cancel the assault and leave both sides Engaged. This concerns Morale rolls, not the adjacency trigger.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-17-26",
+        "reason": "The +1 or better Basic Morale exception to a Surrender Modifier fails at Cohesion −11 or worse or at enemy strength of at least three times friendly strength. It does not waive §6.26.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-15-88",
+        "reason": "Separate trigger on being assaulted at −17 or worse or out of Ammunition.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-10-14",
+        "reason": "No ZOC at −26 or worse.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-13-1",
+        "reason": "Retreat Before Assault forbidden at −26 or worse.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-8-21",
+        "reason": "Lists §6.26 as a continual movement restriction.",
+        "relation": "incoming"
+      },
+      {
+        "target": "rule-6-22",
+        "reason": "DP apply before assault resolution.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Column 1 ends “Sur-” and column 2 begins “renders”. OCR misreads minus signs as tildes.",
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 3, §15.88 [399,408,575,472] pt (retyping index sep1979-041), contrasts an assaulted −17 unit, which automatically surrenders, with that same unit when an enemy merely moves adjacent, which does not. A −26 unit surrenders in the latter example. The inclusive thresholds come from the respective base cases."
+    ],
+    "issues": [
+      {
+        "id": "crossing-action",
+        "reading": "text",
+        "description": "A single attack can carry a unit below −26, yet DP apply before resolution and the resulting unit may not attack or defend.",
+        "alternatives": [
+          "Complete the triggering action using the new Cohesion, then bar further actions.",
+          "Apply incapacity immediately before resolving the current attack or defense."
+        ],
+        "proposed": null,
+        "impact": "Changes whether a paid assault can finish.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-6-27": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          96,
+          391,
+          205
+        ],
+        "verbatim": "[6.27] If a Player has more than one unit (or individual combat counter) in a given Close Assault, and those individual units have different Cohesion Levels, then the Cohesion Level of the largest (in terms of type: division, brigade, etc.) unit prevails. (Use the Stacking Points to determine the “largest” unit.) When determining any adjustments to Morale through Cohesion Level, if there is more than one “largest unit”, then the Cohesion Levels of all “largest units” are added together and divided by the number of contributing counters.",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          207,
+          391,
+          272
+        ],
+        "verbatim": "Example: Three brigades are assaulting an enemy unit. The Cohesion Level of the Brigades is — 4, —1 and +3, respectively. The Player adds the three together (—4 + (—)1 + 3 = —2, and then divides by three (—2 ÷ 3 = —1, rounding to the nearest whole number). The Cohesion Level for that battle is thus — 1.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "largest",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "For one Player’s multiple units or individual combat counters with different Cohesion in a Close Assault, use the largest unit’s level. Determine size by Stacking Points.",
+        "scope": "Battle Cohesion",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Close Assault Morale adjustment",
+        "preconditions": [
+          "Multiple units or individual combat counters",
+          "Different Cohesion Levels"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the largest unit by Stacking Points."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Tied largest units contribute to a mean."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "tie",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Sum the levels of all tied largest units and divide by the number of contributing counters.",
+        "scope": "Tied largest units",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Close Assault Morale adjustment",
+        "preconditions": [
+          "More than one largest unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the tied counters’ mean for the battle."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigades",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "Three brigades at −4, −1 and +3 total −2. Dividing by three gives −2/3, rounded to the nearest whole number, −1.",
+        "scope": "Assault example",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Close Assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Battle Cohesion −1."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-29",
+        "reason": "Individual accounts remain separate.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-15-63",
+        "reason": "Uses the largest-unit rule for different Morale Ratings.",
+        "relation": "incoming"
+      },
+      {
+        "target": "rule-17-27",
+        "reason": "Uses this case for different Cohesion Levels.",
+        "relation": "incoming"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The example prints an unclosed first parenthesis and a division sign in “−2 ÷ 3”. Raw OCR substitutes a plus sign for division."
+    ],
+    "issues": [
+      {
+        "id": "rounding-tie",
+        "reading": "continuation",
+        "description": "The nearest-whole-number example does not show an exact half.",
+        "alternatives": [
+          "Round an exact half away from zero.",
+          "Round an exact half toward the higher signed integer."
+        ],
+        "proposed": null,
+        "impact": "For example, −1/2 could yield −1 or 0.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-6-28": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          278,
+          391,
+          399
+        ],
+        "verbatim": "[6.28] If a Parent Formation has many units within it that have different Cohesion Levels the largest unit within the Parent Formation prevails, as per Case 6.27. Example: An extreme example — and one not likely to occur — is one where a Parent Formation has three Brigades, all with different Cohesion Levels; in addition, one of the Brigades contains three battalions, each with a different Cohesion Level. The Cohesion Level for the latter Brigade would have to be determined before averaging the three Brigades to get the final Cohesion Level. Again, this will rarely — if ever — occur.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "formation",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the §6.27 largest-unit rule inside a Parent Formation with differing constituent levels.",
+        "scope": "Formation Cohesion",
+        "actor": [
+          "Parent Formation"
+        ],
+        "timing": "When determining combined Cohesion",
+        "preconditions": [
+          "Constituent units differ in Cohesion."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the largest constituent level or the mean for tied largest units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "nested",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "Of three brigades at different levels, one contains three battalions at different levels. Determine that brigade’s level first, then average the three brigades.",
+        "scope": "Nested formation example",
+        "actor": [
+          "Parent Formation"
+        ],
+        "timing": "Before the outer average",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-27",
+        "reason": "Largest unit and tied counters.",
+        "relation": "explicit"
+      },
+      {
+        "target": "rule-6-29",
+        "reason": "Individual levels retained.",
+        "relation": "context"
+      },
+      {
+        "target": "addendum-3-1",
+        "reason": "At-press distinction between assigned and attached counters.",
+        "relation": "addendum"
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-29": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          401,
+          391,
+          448
+        ],
+        "verbatim": "[6.29] Notwithstanding anything said in 6.27 or 6.28, each unit’s Cohesion Level is kept track of individually. As most units in a Parent Formation will have the same level at all times, this will not prove to be too big a problem.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "individual",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Track every unit’s Cohesion separately even when using a combined value under §§6.27–6.28.",
+        "scope": "Individual records",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Throughout play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Keep each unit’s own level."
+        ],
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "common",
+        "readings": [
+          "text"
+        ],
+        "modality": "commentary",
+        "normalized": "The author expects most units in a Parent Formation to share a level most of the time.",
+        "scope": "Bookkeeping expectation",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-27",
+        "reason": "Combined battle level.",
+        "relation": "explicit"
+      },
+      {
+        "target": "rule-6-28",
+        "reason": "Combined formation level.",
+        "relation": "explicit"
+      },
+      {
+        "target": "addendum-3-61",
+        "reason": "Opposing unit status is protected absent express disclosure.",
+        "relation": "addendum"
+      }
+    ],
+    "addenda": [
+      "addendum-3-61"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-6-3": {
+    "author": "capability-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 13,
+        "column": 2,
+        "box_pt": [
+          214,
+          449,
+          391,
+          478
+        ],
+        "verbatim": "[6.3] CAPABILITY POINT COST SUMMARY (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "title",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          121,
+          369,
+          165
+        ],
+        "verbatim": "[6.3] CAPABILITY POINT EXPENDITURE SUMMARY Action Capability Point Expenditure",
+        "confidence": "high"
+      },
+      {
+        "id": "organization",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          169,
+          369,
+          221
+        ],
+        "verbatim": "Detach a unit (Parent Formation and detaching unit) 1\nAttach an assigned unit (Parent Formation and attaching unit) 1\nAttach an unassigned unit (Parent Formation and attaching unit) 2\nAbsorb 2 TOE Replacement Strength Points (PF + absorbing unit) 1",
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          221,
+          369,
+          351
+        ],
+        "verbatim": "Enter a non-minefield hex TEC\nEnter a friendly minefield hex:\nAny unit with an Eng unit 0 + TEC\nNon-motorized unit, no Eng unit 1 + TEC\nMotorized unit, no Eng unit 4 + TEC\nEnter an enemy minefield hex:\nNon-motorized unit with an Eng unit 2 + TEC\nMotorized unit with an Eng unit 4 + TEC\nNon-motorized unit, no Eng unit 4 + TEC\nMotorized unit, no Eng unit CPA + TEC",
+        "confidence": "high"
+      },
+      {
+        "id": "contact",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          351,
+          369,
+          391
+        ],
+        "verbatim": "Break Contact 2\nDisengage 4\nBe placed in Reserve 0",
+        "confidence": "high"
+      },
+      {
+        "id": "phasing",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          391,
+          369,
+          443
+        ],
+        "verbatim": "Phasing unit:\nBarrage and/or an Assault other than a Probe 5\nUndergo a Barrage 3\nProbe 2",
+        "confidence": "high"
+      },
+      {
+        "id": "non-phasing",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          443,
+          369,
+          491
+        ],
+        "verbatim": "Non-Phasing unit:\nBarrage and/or undergo a Barrage and/or defend against an Assault other than a Probe 3*\nDefend against a Probe 2*",
+        "confidence": "high"
+      },
+      {
+        "id": "special",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          491,
+          369,
+          557
+        ],
+        "verbatim": "Patrol 0\nDesert Raider Raid 5\nAttempt to Poison a water source 1\nAttempt to sweeten a poisoned water source 5\nAttempt to blow a supply dump 1/3 CPA",
+        "confidence": "high"
+      },
+      {
+        "id": "logistics",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          557,
+          369,
+          641
+        ],
+        "verbatim": "Draw water, load/unload troops and/or supplies on trucks during an Organization Phase 0\nDraw Water other than during an Organization Phase 1\nLoad/Unload troops and/or supplies on trucks other than during an Organization Phase 2\nConstruct a Real or Dummy/Non-Dump Supply Dump 3/2\nConstruction/Demolition of items other than Supply Dumps 0",
+        "confidence": "high"
+      },
+      {
+        "id": "transport",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          641,
+          369,
+          719
+        ],
+        "verbatim": "Railroad or inter port transport of troops 0\nTransport of troops by air 0\nParadrop paratroops 0\nParadrop commandos 5\nCommando amphibious landing 5 or 10 + TEC\nReady airplanes 10",
+        "confidence": "high"
+      },
+      {
+        "id": "note",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          12,
+          720,
+          369,
+          766
+        ],
+        "verbatim": "TEC = Expenditure listed on the Terrain Effects Chart for the hex’s terrain type. CPA = The unit’s Capability Point Allowance. *If the final adjusted differential is −4 or worse, the defending units ‘reacquire’ two of the capability points they originally expended in order to defend if the units were not barraged nor engaged in barrage. Note that certain actions, while not requiring the expenditure of capability points, restrict a unit’s ability to expend Capability Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pointer",
+        "readings": [
+          "text"
+        ],
+        "modality": "commentary",
+        "normalized": "Consult the separate Charts and Tables for Capability Point costs.",
+        "scope": "Cost Summary",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "columns",
+        "readings": [
+          "title"
+        ],
+        "modality": "definition",
+        "normalized": "The panel pairs each action with its Capability Point Expenditure.",
+        "scope": "Expenditure Summary",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-1",
+        "readings": [
+          "organization"
+        ],
+        "modality": "requirement",
+        "normalized": "Detach a unit (Parent Formation and detaching unit) — 1 CP.",
+        "scope": "§6.3 row 1",
+        "actor": [
+          "Parent Formation and detaching unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "Detach a unit (Parent Formation and detaching unit)"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-2",
+        "readings": [
+          "organization"
+        ],
+        "modality": "requirement",
+        "normalized": "Attach an assigned unit (Parent Formation and attaching unit) — 1 CP.",
+        "scope": "§6.3 row 2",
+        "actor": [
+          "Parent Formation and attaching unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "Attach an assigned unit (Parent Formation and attaching unit)"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-3",
+        "readings": [
+          "organization"
+        ],
+        "modality": "requirement",
+        "normalized": "Attach an unassigned unit (Parent Formation and attaching unit) — 2 CP.",
+        "scope": "§6.3 row 3",
+        "actor": [
+          "Parent Formation and attaching unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Attach an unassigned unit (Parent Formation and attaching unit)"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-4",
+        "readings": [
+          "organization"
+        ],
+        "modality": "requirement",
+        "normalized": "Absorb 2 TOE Replacement Strength Points (PF + absorbing unit) — 1 CP.",
+        "scope": "§6.3 row 4",
+        "actor": [
+          "Parent Formation and absorbing unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "Absorb 2 TOE Replacement Strength Points (PF + absorbing unit)"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-5",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter a non-minefield hex — TEC.",
+        "scope": "§6.3 row 5",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter a non-minefield hex"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-7",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter a friendly minefield hex — Any unit with an Eng unit — 0 + TEC.",
+        "scope": "§6.3 row 7",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Enter a friendly minefield hex — Any unit with an Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter a friendly minefield hex — Any unit with an Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-8",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter a friendly minefield hex — Non-motorized unit, no Eng unit — 1 + TEC.",
+        "scope": "§6.3 row 8",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "Enter a friendly minefield hex — Non-motorized unit, no Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter a friendly minefield hex — Non-motorized unit, no Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-9",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter a friendly minefield hex — Motorized unit, no Eng unit — 4 + TEC.",
+        "scope": "§6.3 row 9",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "CP",
+            "per": "Enter a friendly minefield hex — Motorized unit, no Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter a friendly minefield hex — Motorized unit, no Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-11",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter an enemy minefield hex — Non-motorized unit with an Eng unit — 2 + TEC.",
+        "scope": "§6.3 row 11",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Enter an enemy minefield hex — Non-motorized unit with an Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter an enemy minefield hex — Non-motorized unit with an Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-12",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter an enemy minefield hex — Motorized unit with an Eng unit — 4 + TEC.",
+        "scope": "§6.3 row 12",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "CP",
+            "per": "Enter an enemy minefield hex — Motorized unit with an Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter an enemy minefield hex — Motorized unit with an Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-13",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter an enemy minefield hex — Non-motorized unit, no Eng unit — 4 + TEC.",
+        "scope": "§6.3 row 13",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "CP",
+            "per": "Enter an enemy minefield hex — Non-motorized unit, no Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter an enemy minefield hex — Non-motorized unit, no Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-14",
+        "readings": [
+          "entry"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter an enemy minefield hex — Motorized unit, no Eng unit — CPA + TEC.",
+        "scope": "§6.3 row 14",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CPA",
+            "per": "Enter an enemy minefield hex — Motorized unit, no Eng unit"
+          },
+          {
+            "resource": "Terrain expenditure",
+            "quantity": "1",
+            "unit": "TEC",
+            "per": "Enter an enemy minefield hex — Motorized unit, no Eng unit"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-15",
+        "readings": [
+          "contact"
+        ],
+        "modality": "requirement",
+        "normalized": "Break Contact — 2 CP.",
+        "scope": "§6.3 row 15",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Break Contact"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-16",
+        "readings": [
+          "contact"
+        ],
+        "modality": "requirement",
+        "normalized": "Disengage — 4 CP.",
+        "scope": "§6.3 row 16",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "CP",
+            "per": "Disengage"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-17",
+        "readings": [
+          "contact"
+        ],
+        "modality": "requirement",
+        "normalized": "Be placed in Reserve — 0 CP.",
+        "scope": "§6.3 row 17",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Be placed in Reserve"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-19",
+        "readings": [
+          "phasing"
+        ],
+        "modality": "requirement",
+        "normalized": "Barrage and/or an Assault other than a Probe — 5 CP.",
+        "scope": "§6.3 row 19",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Barrage and/or an Assault other than a Probe"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-20",
+        "readings": [
+          "phasing"
+        ],
+        "modality": "requirement",
+        "normalized": "Undergo a Barrage — 3 CP.",
+        "scope": "§6.3 row 20",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "Undergo a Barrage"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-21",
+        "readings": [
+          "phasing"
+        ],
+        "modality": "requirement",
+        "normalized": "Probe — 2 CP.",
+        "scope": "§6.3 row 21",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Probe"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-23",
+        "readings": [
+          "non-phasing"
+        ],
+        "modality": "requirement",
+        "normalized": "Barrage and/or undergo a Barrage and/or defend against an Assault other than a Probe — 3 CP.",
+        "scope": "§6.3 row 23",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "Barrage and/or undergo a Barrage and/or defend against an Assault other than a Probe"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Starred defense refund under the panel note."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "row-24",
+        "readings": [
+          "non-phasing"
+        ],
+        "modality": "requirement",
+        "normalized": "Defend against a Probe — 2 CP.",
+        "scope": "§6.3 row 24",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Defend against a Probe"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Starred defense refund under the panel note."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "row-25",
+        "readings": [
+          "special"
+        ],
+        "modality": "requirement",
+        "normalized": "Patrol — 0 CP.",
+        "scope": "§6.3 row 25",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Patrol"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-26",
+        "readings": [
+          "special"
+        ],
+        "modality": "requirement",
+        "normalized": "Desert Raider Raid — 5 CP.",
+        "scope": "§6.3 row 26",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Desert Raider Raid"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-27",
+        "readings": [
+          "special"
+        ],
+        "modality": "requirement",
+        "normalized": "Attempt to Poison a water source — 1 CP.",
+        "scope": "§6.3 row 27",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "Attempt to Poison a water source"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-28",
+        "readings": [
+          "special"
+        ],
+        "modality": "requirement",
+        "normalized": "Attempt to sweeten a poisoned water source — 5 CP.",
+        "scope": "§6.3 row 28",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Attempt to sweeten a poisoned water source"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-29",
+        "readings": [
+          "special"
+        ],
+        "modality": "requirement",
+        "normalized": "Attempt to blow a supply dump — 1/3 CPA.",
+        "scope": "§6.3 row 29",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1/3",
+            "unit": "CPA",
+            "per": "Attempt to blow a supply dump"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-30",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "requirement",
+        "normalized": "Draw water, load/unload troops and/or supplies on trucks during an Organization Phase — 0 CP.",
+        "scope": "§6.3 row 30",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Draw water, load/unload troops and/or supplies on trucks during an Organization Phase"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-31",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "requirement",
+        "normalized": "Draw Water other than during an Organization Phase — 1 CP.",
+        "scope": "§6.3 row 31",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "Draw Water other than during an Organization Phase"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-32",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "requirement",
+        "normalized": "Load/Unload troops and/or supplies on trucks other than during an Organization Phase — 2 CP.",
+        "scope": "§6.3 row 32",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Load/Unload troops and/or supplies on trucks other than during an Organization Phase"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-33",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "requirement",
+        "normalized": "Construct a Real or Dummy/Non-Dump Supply Dump — 3/2 CP.",
+        "scope": "§6.3 row 33",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3/2",
+            "unit": "CP",
+            "per": "Construct a Real or Dummy/Non-Dump Supply Dump"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-34",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "requirement",
+        "normalized": "Construction/Demolition of items other than Supply Dumps — 0 CP.",
+        "scope": "§6.3 row 34",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Construction/Demolition of items other than Supply Dumps"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-35",
+        "readings": [
+          "transport"
+        ],
+        "modality": "requirement",
+        "normalized": "Railroad or inter port transport of troops — 0 CP.",
+        "scope": "§6.3 row 35",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Railroad or inter port transport of troops"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September §8.73 excludes railroad RP even though the charge is zero."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "row-36",
+        "readings": [
+          "transport"
+        ],
+        "modality": "requirement",
+        "normalized": "Transport of troops by air — 0 CP.",
+        "scope": "§6.3 row 36",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Transport of troops by air"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-37",
+        "readings": [
+          "transport"
+        ],
+        "modality": "requirement",
+        "normalized": "Paradrop paratroops — 0 CP.",
+        "scope": "§6.3 row 37",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "Paradrop paratroops"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-38",
+        "readings": [
+          "transport"
+        ],
+        "modality": "requirement",
+        "normalized": "Paradrop commandos — 5 CP.",
+        "scope": "§6.3 row 38",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Paradrop commandos"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "row-39",
+        "readings": [
+          "transport"
+        ],
+        "modality": "requirement",
+        "normalized": "Commando amphibious landing is printed as “5 or 10 + TEC”. The panel does not group the alternatives.",
+        "scope": "§6.3 row 39",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "row-40",
+        "readings": [
+          "transport"
+        ],
+        "modality": "requirement",
+        "normalized": "Ready airplanes — 10 CP.",
+        "scope": "§6.3 row 40",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "On performing the listed action",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "10",
+            "unit": "CP",
+            "per": "Ready airplanes"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "symbols",
+        "readings": [
+          "note"
+        ],
+        "modality": "definition",
+        "normalized": "TEC is the Terrain Effects Chart expenditure for the hex’s terrain type. CPA is the unit’s allowance.",
+        "scope": "Panel notation",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "refund",
+        "readings": [
+          "non-phasing",
+          "note"
+        ],
+        "modality": "consequence",
+        "normalized": "For the two starred non-Phasing rows the panel returns two previously spent defense CP at a final adjusted differential of −4 or worse if both barrage exclusions hold.",
+        "scope": "Rows 23 and 24",
+        "actor": [
+          "Defending units"
+        ],
+        "timing": "After determining the final adjusted differential",
+        "preconditions": [
+          "Final adjusted differential ≤ −4",
+          "Units were not barraged.",
+          "Units did not engage in barrage."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "-2",
+            "unit": "CP",
+            "per": "qualifying defense"
+          }
+        ],
+        "effects": [
+          "Reacquire 2 of the original defense CP."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "restriction",
+        "readings": [
+          "note"
+        ],
+        "modality": "commentary",
+        "normalized": "Some actions costing zero CP still restrict a unit’s ability to spend CP.",
+        "scope": "Zero-charge actions",
+        "actor": [
+          "Unit"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-96",
+        "reason": "Probe defenders use no CP at a Final Adjusted Differential worse than −3. The case lacks the panel’s barrage exclusions and says nothing about a later refund.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-12",
+        "reason": "Directs readers here for action costs.",
+        "relation": "incoming"
+      },
+      {
+        "target": "rule-8-37",
+        "reason": "Terrain Effects Chart supplies TEC.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-11-24",
+        "reason": "Per Combat Segment caps of 3 non-Phasing and 5 Phasing CP.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-11-25",
+        "reason": "Combat costs apply to all units in the hex, including nonparticipants.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-11-26",
+        "reason": "Barrage in the probing hex can require 5 CP despite the Probe.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-11-27",
+        "reason": "Full non-Probe Close Assault at a final differential of minus four or worse costs one CP to defend.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-22",
+        "reason": "Immediate DP complicate a later refund.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-8-73",
+        "reason": "Rail restrictions including the September RP exclusion.",
+        "relation": "context"
+      },
+      {
+        "target": "rule-6-24",
+        "reason": "Zero expenditure and victory RP triggers.",
+        "relation": "context"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The p. 13 heading says COST SUMMARY, §6.12 says Cost Table and the p. 96 panel says EXPENDITURE SUMMARY. The 40 rows and note follow data/chart-readings/p096/a.json and assessment.json. Rows 6, 10, 18 and 22 are group headings with blank charges. The two stars refer to the same note.",
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, §8.37 [217,374,393,431] pt, affirms note 8 over the printed 1 CP for tracks and halves the terrain cost. It changes the linked TEC reading, not this panel’s text. The §8.73 addition at [217,468,392,498] excludes railroad RP despite row 35."
+    ],
+    "issues": [
+      {
+        "id": "defense",
+        "reading": "non-phasing",
+        "description": "The panel stars both 3 CP and 2 CP defenses and requires neither receiving nor conducting barrage. §11.27 states one CP for full non-Probe Close Assault and §15.96 states zero for Probe defense worse than −3. Neither repeats the barrage exclusions.",
+        "alternatives": [
+          "Apply the panel refund to both starred defenses when eligible, giving net 1 or 0 CP.",
+          "Apply the separate defense charges of 1 under §11.27 and 0 under §15.96, accounting separately for barrage."
+        ],
+        "proposed": null,
+        "impact": "Changes Probe expenditure and treatment of defenses involving barrage.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "refund-timing",
+        "reading": "note",
+        "description": "The note returns previously spent CP. §6.22 applies DP immediately and §11.27 states only the final cost.",
+        "alternatives": [
+          "Keep DP already earned and return CP only.",
+          "Recalculate excess and Cohesion using the net defense charge."
+        ],
+        "proposed": null,
+        "impact": "Can change Cohesion and whether a Stage qualifies as zero expenditure.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "landing",
+        "reading": "transport",
+        "description": "Row 39 omits grouping around the alternatives.",
+        "alternatives": [
+          "Read 5 or (10 + TEC).",
+          "Read (5 or 10) + TEC."
+        ],
+        "proposed": null,
+        "impact": "Determines whether the lower charge includes terrain.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
