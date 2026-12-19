@@ -1,0 +1,481 @@
+{
+  "side": "west",
+  "reader": "b",
+  "sheets": {
+    "DE": {
+      "sha256": "be0b8d90ffc0b2140e9cd2f2d9ae7ac34c0e47efea2e27b05bf5757dfdfb0c1a",
+      "readings": [
+        {
+          "ordinal": 1,
+          "address": "3334",
+          "note": ""
+        },
+        {
+          "ordinal": 2,
+          "address": "?134",
+          "note": "First digit obscured by intersecting lines."
+        },
+        {
+          "ordinal": 3,
+          "address": "2934",
+          "note": ""
+        },
+        {
+          "ordinal": 4,
+          "address": "2734",
+          "note": ""
+        },
+        {
+          "ordinal": 5,
+          "address": "2534",
+          "note": ""
+        },
+        {
+          "ordinal": 6,
+          "address": "2334",
+          "note": ""
+        },
+        {
+          "ordinal": 7,
+          "address": "2134",
+          "note": ""
+        },
+        {
+          "ordinal": 8,
+          "address": "1934",
+          "note": ""
+        },
+        {
+          "ordinal": 9,
+          "address": "1734",
+          "note": ""
+        },
+        {
+          "ordinal": 10,
+          "address": "1534",
+          "note": ""
+        },
+        {
+          "ordinal": 11,
+          "address": "1334",
+          "note": ""
+        },
+        {
+          "ordinal": 12,
+          "address": "1134",
+          "note": ""
+        },
+        {
+          "ordinal": 13,
+          "address": "0934",
+          "note": ""
+        },
+        {
+          "ordinal": 14,
+          "address": "07??",
+          "note": "Last two digits obscured by dashed line and texture."
+        },
+        {
+          "ordinal": 15,
+          "address": "0534",
+          "note": ""
+        },
+        {
+          "ordinal": 16,
+          "address": "0334",
+          "note": ""
+        },
+        {
+          "ordinal": 17,
+          "address": "0134",
+          "note": ""
+        }
+      ]
+    },
+    "CD": {
+      "sha256": "895554c1288ebf4f2a21825801e7a72775722786a7399a05c1023c04e112cbbc",
+      "readings": [
+        {
+          "ordinal": 1,
+          "address": "4134",
+          "note": ""
+        },
+        {
+          "ordinal": 2,
+          "address": "3934",
+          "note": ""
+        },
+        {
+          "ordinal": 3,
+          "address": "3734",
+          "note": ""
+        },
+        {
+          "ordinal": 4,
+          "address": "35?4",
+          "note": "Third digit obscured by dashed line."
+        },
+        {
+          "ordinal": 5,
+          "address": "3334",
+          "note": ""
+        },
+        {
+          "ordinal": 6,
+          "address": "3134",
+          "note": ""
+        },
+        {
+          "ordinal": 7,
+          "address": "2934",
+          "note": ""
+        },
+        {
+          "ordinal": 8,
+          "address": "2734",
+          "note": ""
+        },
+        {
+          "ordinal": 9,
+          "address": "2534",
+          "note": ""
+        },
+        {
+          "ordinal": 10,
+          "address": "2334",
+          "note": ""
+        },
+        {
+          "ordinal": 11,
+          "address": "2134",
+          "note": ""
+        },
+        {
+          "ordinal": 12,
+          "address": "1934",
+          "note": ""
+        },
+        {
+          "ordinal": 13,
+          "address": "1734",
+          "note": ""
+        },
+        {
+          "ordinal": 14,
+          "address": "1534",
+          "note": ""
+        },
+        {
+          "ordinal": 15,
+          "address": "1334",
+          "note": ""
+        },
+        {
+          "ordinal": 16,
+          "address": "1134",
+          "note": ""
+        },
+        {
+          "ordinal": 17,
+          "address": "0934",
+          "note": ""
+        },
+        {
+          "ordinal": 18,
+          "address": "0734",
+          "note": ""
+        },
+        {
+          "ordinal": 19,
+          "address": "053?",
+          "note": "Last digit obscured by dashed line."
+        },
+        {
+          "ordinal": 20,
+          "address": "0334",
+          "note": ""
+        },
+        {
+          "ordinal": 21,
+          "address": "013?",
+          "note": "Last digit obscured by dashed line."
+        }
+      ]
+    },
+    "BC": {
+      "sha256": "39a5fa20dba15082809466a22ba016371085e12c824b3768adb147de374efd23",
+      "readings": [
+        {
+          "ordinal": 1,
+          "address": "?934",
+          "note": "First digit obscured by parallel lines."
+        },
+        {
+          "ordinal": 2,
+          "address": "4734",
+          "note": ""
+        },
+        {
+          "ordinal": 3,
+          "address": "45?4",
+          "note": "Third digit obscured by dashed line."
+        },
+        {
+          "ordinal": 4,
+          "address": "4?34",
+          "note": "Second digit obscured by dashed line."
+        },
+        {
+          "ordinal": 5,
+          "address": "4134",
+          "note": ""
+        },
+        {
+          "ordinal": 6,
+          "address": "3934",
+          "note": ""
+        },
+        {
+          "ordinal": 7,
+          "address": "3734",
+          "note": ""
+        },
+        {
+          "ordinal": 8,
+          "address": "3534",
+          "note": ""
+        },
+        {
+          "ordinal": 9,
+          "address": "3334",
+          "note": ""
+        },
+        {
+          "ordinal": 10,
+          "address": "313?",
+          "note": "Last digit obscured by dashed line."
+        },
+        {
+          "ordinal": 11,
+          "address": "2934",
+          "note": ""
+        },
+        {
+          "ordinal": 12,
+          "address": "2734",
+          "note": ""
+        },
+        {
+          "ordinal": 13,
+          "address": "2534",
+          "note": ""
+        },
+        {
+          "ordinal": 14,
+          "address": "2334",
+          "note": ""
+        },
+        {
+          "ordinal": 15,
+          "address": "2134",
+          "note": ""
+        },
+        {
+          "ordinal": 16,
+          "address": "1934",
+          "note": ""
+        },
+        {
+          "ordinal": 17,
+          "address": "1734",
+          "note": ""
+        },
+        {
+          "ordinal": 18,
+          "address": "1534",
+          "note": ""
+        },
+        {
+          "ordinal": 19,
+          "address": "1334",
+          "note": ""
+        },
+        {
+          "ordinal": 20,
+          "address": "11?4",
+          "note": "Third digit obscured by dashed line."
+        },
+        {
+          "ordinal": 21,
+          "address": "0934",
+          "note": ""
+        },
+        {
+          "ordinal": 22,
+          "address": "0734",
+          "note": ""
+        },
+        {
+          "ordinal": 23,
+          "address": "0534",
+          "note": ""
+        },
+        {
+          "ordinal": 24,
+          "address": "0334",
+          "note": ""
+        },
+        {
+          "ordinal": 25,
+          "address": "0134",
+          "note": ""
+        }
+      ]
+    },
+    "AB": {
+      "sha256": "8b987404932eadd436e4184d15f5eebf5d2653c21e96aa79e65e9f31d516f3e",
+      "readings": [
+        {
+          "ordinal": 1,
+          "address": "??34",
+          "note": "First two digits obscured by road lines and terrain."
+        },
+        {
+          "ordinal": 2,
+          "address": "5334",
+          "note": ""
+        },
+        {
+          "ordinal": 3,
+          "address": "5134",
+          "note": ""
+        },
+        {
+          "ordinal": 4,
+          "address": null,
+          "note": "Address obscured by overlapping text, lines and terrain."
+        },
+        {
+          "ordinal": 5,
+          "address": "4734",
+          "note": ""
+        },
+        {
+          "ordinal": 6,
+          "address": "4534",
+          "note": ""
+        },
+        {
+          "ordinal": 7,
+          "address": "4334",
+          "note": ""
+        },
+        {
+          "ordinal": 8,
+          "address": "413?",
+          "note": "Last digit obscured by dashed line."
+        },
+        {
+          "ordinal": 9,
+          "address": "3??4",
+          "note": "Middle digits obscured by crossing dashed lines."
+        },
+        {
+          "ordinal": 10,
+          "address": "3734",
+          "note": ""
+        },
+        {
+          "ordinal": 11,
+          "address": "3534",
+          "note": ""
+        },
+        {
+          "ordinal": 12,
+          "address": "3334",
+          "note": ""
+        },
+        {
+          "ordinal": 13,
+          "address": "3134",
+          "note": ""
+        },
+        {
+          "ordinal": 14,
+          "address": "2934",
+          "note": ""
+        },
+        {
+          "ordinal": 15,
+          "address": "2734",
+          "note": ""
+        },
+        {
+          "ordinal": 16,
+          "address": "2534",
+          "note": ""
+        },
+        {
+          "ordinal": 17,
+          "address": "2334",
+          "note": ""
+        },
+        {
+          "ordinal": 18,
+          "address": "2???",
+          "note": "Last three digits obscured by terrain and dashed line."
+        },
+        {
+          "ordinal": 19,
+          "address": "1934",
+          "note": ""
+        },
+        {
+          "ordinal": 20,
+          "address": "1734",
+          "note": ""
+        },
+        {
+          "ordinal": 21,
+          "address": "15?4",
+          "note": "Third digit obscured by terrain and print."
+        },
+        {
+          "ordinal": 22,
+          "address": "1334",
+          "note": ""
+        },
+        {
+          "ordinal": 23,
+          "address": "1134",
+          "note": ""
+        },
+        {
+          "ordinal": 24,
+          "address": "0934",
+          "note": ""
+        },
+        {
+          "ordinal": 25,
+          "address": "0734",
+          "note": ""
+        },
+        {
+          "ordinal": 26,
+          "address": "0534",
+          "note": ""
+        },
+        {
+          "ordinal": 27,
+          "address": "0334",
+          "note": ""
+        },
+        {
+          "ordinal": 28,
+          "address": "0134",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
