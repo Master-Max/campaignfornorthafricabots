@@ -1,0 +1,4591 @@
+{
+  "rule-12-0": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "opening",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          697,
+          576,
+          759
+        ],
+        "verbatim": "[12.0] BARRAGE (Artillery Combat) GENERAL RULE: Barrage is the first “step” of the Combat Segment. Any combat or HQ unit with a Barrage",
+        "confidence": "high"
+      },
+      {
+        "id": "general",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          25,
+          211,
+          125
+        ],
+        "verbatim": "Rating (and enough ammunition) may Barrage enemy units in adjacent hexes. Each Player simply determines how many Actual Barrage Points he has, selects his targets, and fires his guns at the selected targets, subtracting ammunition as used. At the beginning of the Combat Segment, all Artillery units are placed in either of two positions: Forward or Back. The position of a gun unit dictates whether it may coordinate fire with other artillery units and whether it may split its fire to Barrage more than one target.",
+        "confidence": "high"
+      },
+      {
+        "id": "procedure",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          130,
+          211,
+          368
+        ],
+        "verbatim": "PROCEDURE: After all Targets have been designated and Barrage Points assigned to those Targets (see Case 12.23), Barrage is resolved. The effects of Barrage are simultaneous, in that all results are applied after all Barrages are completed, but each individual Target is barraged separately, in any order the Players desire. To resolve a Barrage, the Barraging Player states his Target (either by type or number, as explained in Case 12.24, or by specific unit I.D., if he has that information), states the number of Actual Barrage Points (see Case 11.32) directed at that Target and then consults the Barrage Results Table (12.6), selecting the appropriate portion depending on the type of unit being fired at (Gun, Armor, or Infantry). He then rolls two dice, combining the results such that the larger die’s result is stated first and the small die’s second (e.g., a “2”/“5” is considered a “25”). The result is cross referenced with the Target type and the Actual Barrage Points expended. The Player then repeats the process to determine whether any trucks in the hex are affected. Results are noted, and applied at the end of the Barrage Step. The firing Player also subtracts ammunition expended as his guns are fired.",
+        "confidence": "high"
+      },
+      {
+        "id": "holding",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          370,
+          211,
+          389
+        ],
+        "verbatim": "Note: “Holding-off” Barrages are resolved in the same fashion as normal Barrage (see Case 10.3).",
+        "confidence": "high"
+      },
+      {
+        "id": "formula",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          217,
+          682,
+          392,
+          727
+        ],
+        "verbatim": "[11.32] The formula for arriving at the Actual Strength of a unit is as follows: Combat Rating × TOE Strength used + 10 = Actual Strength Points. Players should round any decimals to the nearest whole number: 11.4 = 11, 11.5 = 12.",
+        "confidence": "high"
+      },
+      {
+        "id": "summary",
+        "page": 97,
+        "column": 1,
+        "box_pt": [
+          38,
+          280,
+          284,
+          358
+        ],
+        "verbatim": "Barrage: Raw Barrage Points = Sum of the various Ratings × the respective assigned TOE Strength Points Actual Barrage Points = Raw Points ÷ 10 Ability to combine to attack a single target is affected by whether the barraging unit is Forward or Back and/or Italian. Terrain may benefit the target.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligibility",
+        "readings": [
+          "opening",
+          "general"
+        ],
+        "modality": "permission",
+        "normalized": "Barrage opens combat. A combat or HQ unit may fire at adjacent enemy units.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "First step of the Combat Segment",
+        "preconditions": [
+          "Barrage Rating",
+          "Sufficient ammunition",
+          "Enemy in an adjacent hex"
+        ],
+        "legal_choices": [
+          "Select eligible targets and commit fire."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Facility targets under §12.5."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "position",
+        "readings": [
+          "general"
+        ],
+        "modality": "requirement",
+        "normalized": "Position each artillery unit before firing. Position governs coordination and splitting.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Start of the Combat Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Forward",
+          "Back"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Secret choices under §11.0.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "points",
+        "readings": [
+          "general",
+          "procedure",
+          "formula",
+          "summary"
+        ],
+        "modality": "definition",
+        "normalized": "For one coordinated attack, Raw = Σ(Barrage Rating × respective assigned TOE Strength). The p. 97 summary gives Actual = Raw ÷ 10. Round the total to nearest integer, with 1/2 rounded up (§§11.32–35).",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": [
+          "Only eligible contributions to this target."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "For example, 108 Raw gives 11 Actual (§11.35)."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§12.54 uses Raw directly.",
+          "The §11.32 operators conflict with the summary and September print."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "commit",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Finish all target designations and point allocations before resolving any target.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": null,
+        "legal_choices": [
+          "Assign Barrage Points to designated targets."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Plot privately (§§5.2 and 11.0). The exchange of firing hexes and target classes follows §12.23.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "declare",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Resolve each target separately in any order the Players choose. Announce the target and Actual Barrage Points, then use the appropriate §12.6 class.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After all allocations",
+        "preconditions": null,
+        "legal_choices": [
+          "Type or number under §12.24",
+          "Known specific unit ID"
+        ],
+        "costs": null,
+        "effects": [
+          "Select Gun, Armor or Infantry."
+        ],
+        "visibility": "Announce the selected target and Actual Points to the opponent.",
+        "exceptions": [
+          "Facility tables under §§12.53–54."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "roll",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll two dice and read the larger die as tens and smaller die as ones. Cross-reference the code with target class and Actual Points. The example gives 2/5 → 25.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "For each target",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Record the result pending simultaneous application."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "trucks",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Repeat the procedure to check trucks in the hex.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After the primary roll",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Record truck effects separately."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "No terrain benefit for trucks (§12.46 addendum). Abstract motorization excludes Truck results (§32.56)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ammunition",
+        "readings": [
+          "general",
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Subtract ammunition when each gun fires. Full Logistics uses the applicable consumption rate × TOE Strength Points fired (§§50.13–15).",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "As guns fire",
+        "preconditions": [
+          "Enough ammunition for the selected fire."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reduce available ammunition immediately."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§32.21 gives separate abstract costs.",
+          "Naval guns require no ammunition (§30.22)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "abstract-cost",
+        "readings": [
+          "general",
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Under abstract logistics §32.21 the Phasing rate doubles the non-Phasing rate.",
+        "scope": "Abstract logistics ammunition for Barrage (§32.21)",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "As guns fire",
+        "preconditions": [
+          "Abstract logistics applies."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Ammunition",
+            "quantity": "2",
+            "unit": "Ammo Points",
+            "per": "non-Phasing battalion-equivalent participating in Barrage"
+          },
+          {
+            "resource": "Ammunition",
+            "quantity": "4",
+            "unit": "Ammo Points",
+            "per": "Phasing battalion-equivalent participating in Barrage"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Commonwealth Fleet exemption in §32.2."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "combat-cost",
+        "readings": [
+          "opening",
+          "general"
+        ],
+        "modality": "requirement",
+        "normalized": "Under §11.25 the expenditure extends to all units in the hex, including nonparticipants. The Combat Segment caps in §11.24 prevent charging these costs for every separate shot.",
+        "scope": "Barrage participation under §§11.21–27",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Unit Barrages the enemy."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "non-Phasing firing unit under §11.21"
+          },
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Phasing firing unit under §11.22"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §§11.23–27 for receipt of fire, participation, limits and exceptions."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "apply",
+        "readings": [
+          "procedure"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply all recorded results simultaneously.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply losses and pins together."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Ammunition is deducted as fired."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "holding",
+        "readings": [
+          "holding"
+        ],
+        "modality": "requirement",
+        "normalized": "Resolve Holding-off fire like ordinary Barrage.",
+        "scope": "Barrage in the Combat Segment",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Barrage Step",
+        "preconditions": [
+          "Holding Off under §10.3."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September 1979 print p. 1 col. 2, §10.3 (y 645 pt), excludes the non-Phasing player from that case."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships are always identified."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Only expressly allowed enemy information is available."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map inspection, Patrol and truck information limits."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "explicit",
+        "reason": "Designation before resolution."
+      },
+      {
+        "target": "rule-12-24",
+        "relation": "explicit",
+        "reason": "Target labels."
+      },
+      {
+        "target": "rule-11-32",
+        "relation": "explicit",
+        "reason": "Actual Strength formula and rounding."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "explicit",
+        "reason": "Land results."
+      },
+      {
+        "target": "rule-10-3",
+        "relation": "explicit",
+        "reason": "Holding Off requirements."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Secret plotting in the Land schedule."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Secret positions, plot and simultaneous effects."
+      },
+      {
+        "target": "rule-11-21",
+        "relation": "context",
+        "reason": "Non-Phasing expenditure."
+      },
+      {
+        "target": "rule-11-22",
+        "relation": "context",
+        "reason": "Phasing expenditure."
+      },
+      {
+        "target": "rule-11-23",
+        "relation": "context",
+        "reason": "Receiving fire."
+      },
+      {
+        "target": "rule-11-24",
+        "relation": "context",
+        "reason": "Combat Segment caps."
+      },
+      {
+        "target": "rule-11-25",
+        "relation": "context",
+        "reason": "Participation and formation scope."
+      },
+      {
+        "target": "rule-11-26",
+        "relation": "context",
+        "reason": "Probe and Barrage."
+      },
+      {
+        "target": "rule-11-27",
+        "relation": "context",
+        "reason": "Defense exception."
+      },
+      {
+        "target": "rule-11-33",
+        "relation": "context",
+        "reason": "Below 1/2 Actual."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Total before division."
+      },
+      {
+        "target": "rule-11-35",
+        "relation": "context",
+        "reason": "Worked division example."
+      },
+      {
+        "target": "rule-11-36",
+        "relation": "context",
+        "reason": "Strength secrecy until attack."
+      },
+      {
+        "target": "rule-32-2",
+        "relation": "context",
+        "reason": "Abstract exemptions."
+      },
+      {
+        "target": "rule-32-21",
+        "relation": "context",
+        "reason": "Abstract rates."
+      },
+      {
+        "target": "rule-50-13",
+        "relation": "context",
+        "reason": "Function-specific rate."
+      },
+      {
+        "target": "rule-50-14",
+        "relation": "context",
+        "reason": "TOE basis."
+      },
+      {
+        "target": "rule-50-15",
+        "relation": "context",
+        "reason": "Immediate deduction."
+      },
+      {
+        "target": "rule-50-2",
+        "relation": "context",
+        "reason": "Consumption rates."
+      },
+      {
+        "target": "rule-30-22",
+        "relation": "context",
+        "reason": "Naval exception."
+      },
+      {
+        "target": "rule-12-42",
+        "relation": "context",
+        "reason": "Second sequential dice example."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Concurrent truck check."
+      },
+      {
+        "target": "rule-12-54",
+        "relation": "context",
+        "reason": "Raw facility exception."
+      },
+      {
+        "target": "rule-3-1",
+        "relation": "context",
+        "reason": "Sequential Dice Roll assigns the larger die to tens and the smaller to ones."
+      },
+      {
+        "target": "rule-15-73",
+        "relation": "context",
+        "reason": "p. 24 col. 2 [221,451,394,486], paragraph (a), explicitly gives 2 on the large die and 5 on the small as 25."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-23",
+      "addendum-12-46",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The p. 19 opening continues at the top of p. 20. The isolated mark before “the” in “resolved in the same fashion” looks like a scan speck."
+    ],
+    "issues": [
+      {
+        "id": "conversion",
+        "reading": "formula",
+        "description": "The referenced §11.32 prints + 10. September 1979 print (grog.pdf, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e) p. 1 col. 2 [219,665,390,683] pt says “The “+” in the third line should be a “×”.” The p. 97 §11.4 summary and §§11.34–35 divide.",
+        "alternatives": [
+          "Raw + 10 as printed in §11.32.",
+          "Raw × 10 per September §11.32.",
+          "Raw ÷ 10 per summary, aggregation rule and example."
+        ],
+        "proposed": null,
+        "impact": "Changes Actual Points, eligibility for Holding Off and results columns.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-23",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "dice-order",
+        "reading": "procedure",
+        "description": "“Larger” may be misread as the higher face value. §3.1 assigns digits by die and §15.73(a) expressly allows the large die to show 2 while the small shows 5.",
+        "alternatives": [
+          "Read the physically large die first, yielding 25 in this example.",
+          "Sort face values high first, yielding 52 and contradicting the example."
+        ],
+        "proposed": "Use die identity, as in §15.73(a), pending independent review.",
+        "impact": "Changes possible codes and probabilities for both attack and truck rolls.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-23",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-1": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          403,
+          211,
+          412
+        ],
+        "verbatim": "[12.1] ARTILLERY POSITIONS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Forward and Back positions are the subject of this subsection.",
+        "scope": "Artillery positions",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-11",
+        "relation": "context",
+        "reason": "First case under this heading."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The reading copy uses title case for the printed capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-11": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          416,
+          211,
+          462
+        ],
+        "verbatim": "[12.11] Artillery units, when they are involved in combat, must be placed either Forward or Back. The entire unit, regardless of its size (or whether, as in some artillery units, it has more than one type of gun) must be placed in the same position.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "whole-unit",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Place the entire unit in one position regardless of size or gun mix.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Start of the Combat Segment",
+        "preconditions": [
+          "Artillery involved in combat."
+        ],
+        "legal_choices": [
+          "Forward",
+          "Back"
+        ],
+        "costs": null,
+        "effects": [
+          "All guns in the unit share the choice."
+        ],
+        "visibility": "Secret under §11.0.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Position declaration procedure."
+      },
+      {
+        "target": "rule-3-22",
+        "relation": "context",
+        "reason": "Mixed artillery can constitute two targets while sharing a single position."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-12": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          464,
+          211,
+          527
+        ],
+        "verbatim": "[12.12] The position of an artillery unit may not be changed during a Combat Segment; it may be changed only at the beginning of a Combat Segment, when the Players must decide their gun positions.(See the Sequence of Play.) Positions of guns may be noted on the TOE Sheets or on any handy piece of paper.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "choose",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Choose gun positions at the start of the segment. Only then may positions change.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Start of the Combat Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Keep position",
+          "Change position"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Secret under §11.0.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "lock",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not change positions during the Combat Segment.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After initial positioning until segment end",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Position stays fixed throughout the segment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Players may write down positions.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Start of the Combat Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "TOE Sheets",
+          "Other paper"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Private position record under §11.0.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Printed Sequence of Play for this module. The case names the sequence without a number."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Printed Sequence of Play for this module. The case names the sequence without a number."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Printed Sequence of Play for this module. The case names the sequence without a number."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Secrecy of gun positions."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-13": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          530,
+          211,
+          575
+        ],
+        "verbatim": "[12.13] Artillery units in a Forward position may coordinate fire with other artillery units (in a Forward position) from the same or different hexes. i.e., they may combine its Barrage Strength with that of other units directed at a given target.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "coordinate",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Combine Barrage Strength from Forward units against a single target.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": [
+          "All participating units Forward",
+          "Same target"
+        ],
+        "legal_choices": [
+          "Same hex",
+          "Different hexes"
+        ],
+        "costs": null,
+        "effects": [
+          "One combined Barrage."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Italian coordination is limited by §12.14."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-14",
+        "relation": "context",
+        "reason": "Italian restriction."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Total Raw Points before conversion."
+      },
+      {
+        "target": "rule-12-32",
+        "relation": "context",
+        "reason": "Per-target limit by firing hex."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The period before “i.e.,” and the change from “they” to “its” are printed."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-14": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          578,
+          211,
+          604
+        ],
+        "verbatim": "[12.14] Italian units in a Forward position may co-ordinate Barrage fire only with units within the same hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "italian",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Italian Forward units may coordinate only with units in their own hex.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Italian artillery unit"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": [
+          "Forward position"
+        ],
+        "legal_choices": [
+          "Combine with eligible Forward units in the same hex."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-13",
+        "relation": "context",
+        "reason": "General coordination rule."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-15": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          608,
+          211,
+          653
+        ],
+        "verbatim": "[12.15] Artillery units in a Forward position may split their TOE Strength and attack more than one target, directing a portion of its TOE Strength against one unit and another portion against a different unit (target).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "split",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Divide TOE Strength among distinct targets.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": [
+          "Forward position"
+        ],
+        "legal_choices": [
+          "Assign separate portions of TOE Strength to different units."
+        ],
+        "costs": null,
+        "effects": [
+          "Calculate each attack from the TOE assigned to it."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-11-35",
+        "relation": "context",
+        "reason": "Worked division and split-fire example."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-16": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          656,
+          211,
+          711
+        ],
+        "verbatim": "[12.16] Artillery units in a Back position may not coordinate fire with any other artillery unit nor may they split fire. If a Heavy Weapons unit has Barrage capability and its guns are back, the entire unit is considered back and thus cannot participate in anti-armor or Close Assault combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "back",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A Back unit may neither coordinate with another artillery unit nor split its fire.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": [
+          "Back position"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Fire independently at no more than one target."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "heavy-weapons",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Back guns put the entire Heavy Weapons unit Back.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Heavy Weapons unit"
+        ],
+        "timing": "Throughout this Combat Segment",
+        "preconditions": [
+          "Barrage capability",
+          "Guns Back"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Cannot participate in anti-armor combat.",
+          "Cannot participate in Close Assault."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-14-13",
+        "relation": "incoming",
+        "reason": "Back artillery and Anti-Armor immunity."
+      },
+      {
+        "target": "rule-15-13",
+        "relation": "context",
+        "reason": "Back guns and Overrun."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 col. 3, §14.47 (y 41–102 pt), excludes SP guns barraging Back from absorbing or suffering Anti-Armor fire."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-17": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 20,
+        "column": 1,
+        "box_pt": [
+          34,
+          713,
+          211,
+          750
+        ],
+        "verbatim": "[12.17] All non-Phasing Players’ Guns in a Forward position are subject to losses from Close Assault, even if they do not participate in such an assault. See Section 15.8 for details on losses. All",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          25,
+          397,
+          62
+        ],
+        "verbatim": "non-Phasing (Forward or Back) are subject to Close Assault losses if the Close Assault by the Phasing Player is conducted in the Overrun Columns of the Close Assault CRT (see Case 15.84).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "forward-loss",
+        "readings": [
+          "start"
+        ],
+        "modality": "consequence",
+        "normalized": "Forward guns on the non-Phasing side are exposed to Close Assault losses even without participation.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Non-Phasing guns"
+        ],
+        "timing": "Close Assault",
+        "preconditions": [
+          "Forward position"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine losses under §15.8."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.84(b) excludes AA/Flak from its Vulnerability rule."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "overrun",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "consequence",
+        "normalized": "Exposure extends to Back as well as Forward guns when the Phasing assault uses the Overrun columns.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Non-Phasing guns"
+        ],
+        "timing": "Close Assault loss determination",
+        "preconditions": [
+          "Phasing Player uses Overrun columns."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply §15.84 Overrun loss provisions."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-15-8",
+        "relation": "explicit",
+        "reason": "Close Assault casualties."
+      },
+      {
+        "target": "rule-15-84",
+        "relation": "explicit",
+        "reason": "Guns, Overrun and AA/Flak qualification."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The sentence across columns reads “All non-Phasing (Forward or Back)” without a noun. The preceding sentence and §15.84 identify guns."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-18": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          65,
+          397,
+          164
+        ],
+        "verbatim": "[12.18] Artillery placed in a Forward position may participate in Anti-Tank or Close Assault in that same Combat Segment, providing they have the necessary Ratings and Ammunition. However, Artillery participating in an Offensive Close Assault has its Vulnerability rating reduced by 50% (½) rounded up. Thus a unit with a 7 Vulnerability Rating would have a 4 Vulnerability Rating if it chose to participate in Offensive Close Assault. Note: the higher a unit’s Vulnerability Rating, the less vulnerable it is.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "other-combat",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Forward artillery may also fight in Anti-Tank or Close Assault combat.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Same Combat Segment",
+        "preconditions": [
+          "Forward",
+          "Necessary Ratings",
+          "Necessary Ammunition"
+        ],
+        "legal_choices": [
+          "Anti-Tank",
+          "Close Assault"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vulnerability",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "For Offensive Close Assault halve the Vulnerability Rating and round up.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Offensive Close Assault",
+        "preconditions": [
+          "Artillery participating offensively."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Effective Vulnerability = ceiling(original Vulnerability × 1/2). A higher rating means less vulnerability."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "seven",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A rating of 7 becomes 4.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Offensive Close Assault",
+        "preconditions": [
+          "Original rating 7."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Round 7/2 upward to 4."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-15-13",
+        "relation": "incoming",
+        "reason": "Forward participation in assault."
+      },
+      {
+        "target": "rule-12-19",
+        "relation": "context",
+        "reason": "Separate Anti-Armor rating."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-19": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          167,
+          397,
+          194
+        ],
+        "verbatim": "[12.19] Artillery units used in an Anti-Armor (14.0) role assume an automatic Vulnerability Rating of ‘2’.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "automatic",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Artillery used in an Anti-Armor role automatically takes Vulnerability Rating 2.",
+        "scope": "Artillery positions",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "When used in Anti-Armor combat",
+        "preconditions": [
+          "Anti-Armor role."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Vulnerability = 2."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-14-0",
+        "relation": "explicit",
+        "reason": "Anti-Armor combat."
+      },
+      {
+        "target": "rule-14-14",
+        "relation": "context",
+        "reason": "Parallel statement of the automatic rating."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-2": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          199,
+          397,
+          209
+        ],
+        "verbatim": "[12.2] TARGET SELECTION",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers selection of individual targets.",
+        "scope": "Barrage target selection",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships are always identified."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Only expressly allowed enemy information is available."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map inspection, Patrol and truck information limits."
+      },
+      {
+        "target": "rule-12-21",
+        "relation": "context",
+        "reason": "First case under this heading."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-23",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The reading copy uses title case for the printed capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-21": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          209,
+          397,
+          254
+        ],
+        "verbatim": "[12.21] Target Selection involves the principle that a Parent Formation is comprised of one or more battalion- (or company-) sized units. Thus, the 90th Leichte Division (German) is composed of thirteen battalion-sized combat units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "components",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "A Parent Formation contains one or more battalion- or company-sized units. Count component targets individually.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "Target identification",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Distinguish components within a Parent Formation."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "leichte",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The German 90th Leichte Division contains thirteen battalion-sized combat units.",
+        "scope": "Barrage target selection",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Count individual battalions and companies."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-22": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          254,
+          397,
+          345
+        ],
+        "verbatim": "[12.22] For Barrage purposes, all (with the following exceptions) counters, whether attached or not, in a hex that bear a Stacking Point indicator are targets. This includes engineer units but excludes Trucks, SGSU’s, etc. The exception is all HQ’s without TOE Strength Points or with only points with parenthesized Close Assault Ratings. In addition, Dummy Tank formations (see Case 16.4) and Commonwealth warships may be considered targets.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ordinary",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Counters bearing a Stacking Point indicator in the hex are targets regardless of attachment. Engineers are included.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "Counting eligible targets",
+        "preconditions": [
+          "Counter bears a Stacking Point indicator."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Trucks and SGSUs are excluded.",
+          "Exclude HQs with no TOE Strength or only points with parenthesized Close Assault Ratings.",
+          "Additional targets need not satisfy the ordinary counter test."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "special",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Dummy Tank formations and Commonwealth warships may be targets.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Target selection",
+        "preconditions": null,
+        "legal_choices": [
+          "Dummy Tank formation",
+          "Commonwealth warship"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Warships are always historically identified under the §12.23 addition.",
+        "exceptions": [
+          "See §30.35 for ship attack restrictions."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships are always identified."
+      },
+      {
+        "target": "rule-16-4",
+        "relation": "explicit",
+        "reason": "Dummies without physical counters."
+      },
+      {
+        "target": "rule-3-22",
+        "relation": "context",
+        "reason": "Class definitions and mixed weapons."
+      },
+      {
+        "target": "rule-16-44",
+        "relation": "context",
+        "reason": "Dummy identifications may duplicate real ones."
+      },
+      {
+        "target": "rule-16-45",
+        "relation": "context",
+        "reason": "Patrol can be deceived."
+      },
+      {
+        "target": "rule-16-46",
+        "relation": "context",
+        "reason": "Elimination by Assault and Anti-Armor."
+      },
+      {
+        "target": "rule-30-14",
+        "relation": "context",
+        "reason": "No naval Stacking Points."
+      },
+      {
+        "target": "rule-30-35",
+        "relation": "context",
+        "reason": "Ship targets have a separate same-hex procedure."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Trucks are checked concurrently."
+      },
+      {
+        "target": "rule-16-41",
+        "relation": "context",
+        "reason": "Dummy strength and size."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-23"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "ship-procedure",
+        "reading": "body",
+        "description": "The target list admits warships. §30.35 addresses same-hex ships using eligible guns, Raw Points and the Air Bombardment Table. §12.6 has no ship class.",
+        "alternatives": [
+          "Apply the specialized naval procedure exclusively.",
+          "Permit ordinary adjacent Barrage as an additional attack requiring a class and damage rule."
+        ],
+        "proposed": null,
+        "impact": "Changes eligible firing hexes, weapons, strength conversion and ship losses.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-23"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "dummy-loss",
+        "reading": "body",
+        "description": "§3.22 classifies Dummy Tanks as Armor but §16.41 gives them no combat value and §16.46 describes elimination in other combat.",
+        "alternatives": [
+          "Resolve as Armor and retain only effects meaningful for a dummy.",
+          "Treat a damaging hit as eliminating or exposing the dummy."
+        ],
+        "proposed": null,
+        "impact": "Changes dummy survival, intelligence and subsequent target counts.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-23"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-23": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          345,
+          397,
+          462
+        ],
+        "verbatim": "[12.23] Barrage is directed at a specific target combat unit (as defined in 12.22). The Barraging Player states which hexes he wishes to Barrage from. The opposing Player then states how many targets (individual battalions/companies) are in each hex adjacent to a hex which is firing. He also states whether each Target is a Gun class, Armor Class, or Infantry Class unit—see Case 3.2. He does not have to state the strength, exact type or designation of any unit. However, if a Player knows that a specific unit is in a hex under Barrage (through Patrol or previous combat) he may designate that specific unit as a target.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "origin",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Identify firing hexes before the opponent reports targets.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Before target selection",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose the hexes from which to Barrage."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Announce firing origins to the opponent.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "report",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Report the number of individual battalion/company targets in each hex adjacent to any firing hex and give the class of each.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Opposing Player"
+        ],
+        "timing": "After firing hexes have been declared",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Report Gun, Armor or Infantry for each eligible target."
+        ],
+        "visibility": "Count and class are required. Strength, exact type and designation need not be given.",
+        "exceptions": [
+          "§3.22 counts mixed protected and unprotected artillery or anti-tank weapons as two targets."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "individual",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Direct each Barrage at a specific eligible combat unit.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After the target report",
+        "preconditions": [
+          "Eligible under §12.22."
+        ],
+        "legal_choices": [
+          "Select a reported target."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Normally select blind by class and temporary number.",
+        "exceptions": [
+          "§12.5 substitutes the designated facility."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "known",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A known unit may be named as the target.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Target designation",
+        "preconditions": [
+          "Know the specific unit is in that hex through Patrol or previous combat."
+        ],
+        "legal_choices": [
+          "Designate by identity."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Only known identity permits this departure from blind selection.",
+        "exceptions": [
+          "Commonwealth warships are always identified."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships are always identified."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Only expressly allowed enemy information is available."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map inspection, Patrol and truck information limits."
+      },
+      {
+        "target": "rule-12-22",
+        "relation": "explicit",
+        "reason": "Target eligibility."
+      },
+      {
+        "target": "rule-3-2",
+        "relation": "explicit",
+        "reason": "Unit classes."
+      },
+      {
+        "target": "rule-3-22",
+        "relation": "context",
+        "reason": "Detailed classes and split targets."
+      },
+      {
+        "target": "rule-12-24",
+        "relation": "context",
+        "reason": "Blind selection procedure."
+      },
+      {
+        "target": "rule-16-45",
+        "relation": "context",
+        "reason": "Patrol reports can include dummy identities."
+      },
+      {
+        "target": "rule-11-0",
+        "relation": "context",
+        "reason": "Selections are privately recorded."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-23",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-24": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          465,
+          397,
+          546
+        ],
+        "verbatim": "[12.24] Except as stated in the last sentence of 12.23 the Barraging Player fires “blind”, stating only that he is firing at a given type of unit as target. For purposes of resolving Barrage, Players should assign, for a Barrage Step, ID numbers to each type of unit. E.g., Infantry #1, Infantry #2, etc. Thus, the Barraging Player states he is directing “X” number of Actual Barrage Points against Target Infantry #2.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "blind",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Declare a target by type without naming its historical identity.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Barrage declaration",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Blind fire uses type and, where assigned, a temporary ID.",
+        "exceptions": [
+          "Known identity under §12.23, including always-identified Commonwealth warships."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "numbers",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Assign temporary ID numbers within each target type.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "For one Barrage Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Distinguish individual targets of the same type."
+        ],
+        "visibility": "Temporary IDs do not disclose historical designations.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Number Infantry #1 and #2 and announce X Actual Barrage Points against Infantry #2.",
+        "scope": "Barrage target selection",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Declaration",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Disclose points and numbered target.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships are always identified."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Only expressly allowed enemy information is available."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map inspection, Patrol and truck information limits."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "explicit",
+        "reason": "Known-unit exception."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "context",
+        "reason": "Disclosure on resolution."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-23",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-3": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          551,
+          397,
+          577
+        ],
+        "verbatim": "[12.3] EFFECTS OF TERRAIN AND OTHER RESTRICTIONS ON BARRAGE",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Terrain effects and restrictions on fire are the subject of this subsection.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "rule-12-31",
+        "relation": "context",
+        "reason": "First case under this heading."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [
+      "The reading copy uses title case for the printed capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-31": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          581,
+          397,
+          617
+        ],
+        "verbatim": "[12.31] Artillery units may Barrage Enemy targets in any adjacent hex, regardless of terrain. Artillery units may not Barrage non-occupied hexes (however, see Case 12.5).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "adjacency",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Barrage enemy targets in any adjacent hex regardless of terrain.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Target selection",
+        "preconditions": [
+          "Enemy target in adjacent hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Terrain may still modify resolution."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "unoccupied",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not Barrage an unoccupied hex.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Target selection",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§12.5 allows specific facilities as targets."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-5",
+        "relation": "explicit",
+        "reason": "Facility exception."
+      },
+      {
+        "target": "rule-12-35",
+        "relation": "context",
+        "reason": "No line-of-sight restriction."
+      },
+      {
+        "target": "rule-12-33",
+        "relation": "context",
+        "reason": "Terrain can aid the defender."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-32": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          620,
+          397,
+          665
+        ],
+        "verbatim": "[12.32] No target may be barraged more than once in a Combat Segment from each adjacent enemy occupied hex. Of course, Artillery units in a Forward position may combine Barrage strengths in one Barrage against a given Target.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "For each target and adjacent enemy-occupied firing hex, allow at most one Barrage from that hex per Combat Segment.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Throughout one Combat Segment",
+        "preconditions": [
+          "Same target and firing hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "A second firing unit there cannot make a separate attack against that target."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combine",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Forward units may contribute to one combined Barrage against that target.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Before resolving any Barrage",
+        "preconditions": [
+          "Eligible Forward units."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Resolve one attack."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Apply §12.14 to Italian coordination."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-13",
+        "relation": "context",
+        "reason": "Combination from same or different hexes."
+      },
+      {
+        "target": "rule-12-14",
+        "relation": "context",
+        "reason": "Italian restriction."
+      },
+      {
+        "target": "rule-12-16",
+        "relation": "context",
+        "reason": "Back units cannot combine."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-33": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "start",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          220,
+          668,
+          397,
+          750
+        ],
+        "verbatim": "[12.33] Certain terrain affects artillery fire in that if a Target unit is in that terrain the Column (Barrage Points) used to resolve Barrage for that unit is shifted a specific number of rows “left,”, benefitting the defender. Thus, if a towed artillery unit were being Barraged as a target in a Level Two Fortified position (Clear Terrain) by twelve Barrage Points (the 11-12 column on the Barrage CRT) the Barrage would be resolved on the 7-8 column,",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          24,
+          583,
+          42
+        ],
+        "verbatim": "because a Level Two Fortification benefits the defender two column shifts.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "shift",
+        "readings": [
+          "start"
+        ],
+        "modality": "consequence",
+        "normalized": "Move the Barrage Points column left by the benefit of the target terrain.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Before the target roll",
+        "preconditions": [
+          "Target occupies benefiting terrain."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the lower points band in favor of the defender."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Best benefit only (§12.34).",
+          "No truck shifts (p. 45)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "fortification",
+        "readings": [
+          "start",
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "Against towed artillery in Clear terrain with a Level Two Fortification, 12 points enter the 11–12 band.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Terrain adjustment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Shift two columns left through 9–10 to 7–8."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "rule-12-34",
+        "relation": "context",
+        "reason": "Noncumulative shifts and lower bound."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "context",
+        "reason": "Printed points bands."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [
+      "The text says “rows” and prints “left,” followed by another comma. The example and p. 97 use points columns."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-34": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          45,
+          583,
+          109
+        ],
+        "verbatim": "[12.34] Column shifts — and terrain benefits — are not cumulative. The defender gets the benefit of only the best defensive position or terrain. See the Terrain Effects Chart for all terrain benefits and column shifts. Remember, column shifts always benefit the defender. Shifts worse than 1-2 column mean the Barrage had no effect.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "best",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply only the best defensive terrain or position benefit shown on the Terrain Effects Chart. Never add shifts.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Before the target roll",
+        "preconditions": [
+          "Defensive benefits apply."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the greatest one leftward shift."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Trucks get no benefit under the §12.46 clarification."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "off-table",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A shift beyond the 1–2 column leaves no effect.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After shifting",
+        "preconditions": [
+          "Adjusted band below 1–2."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No Barrage effect on the shifted target."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "explicit",
+        "reason": "Terrain Effects Chart named in the text."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Separate truck check."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-35": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          112,
+          583,
+          139
+        ],
+        "verbatim": "[12.35] There are no Line of Sight restrictions in CNA regarding Artillery. Artillery units may Barrage any unit to which they are adjacent.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "sight",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "No line-of-sight test restricts artillery fire against an adjacent eligible unit.",
+        "scope": "Barrage eligibility and terrain",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Target selection",
+        "preconditions": [
+          "Adjacent eligible target."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Line of sight is unnecessary. Target information remains subject to §§12.23–24.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-31",
+        "relation": "context",
+        "reason": "Adjacency and occupancy."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Target disclosure."
+      },
+      {
+        "target": "rule-12-24",
+        "relation": "context",
+        "reason": "Blind designation."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-4": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          152,
+          583,
+          170
+        ],
+        "verbatim": "[12.4] EXPLANATION OF ARTILLERY BARRAGE RESULTS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This subsection covers interpretation of artillery results.",
+        "scope": "Artillery Barrage results",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "rule-12-41",
+        "relation": "context",
+        "reason": "First case under this heading."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [
+      "The reading copy uses title case for the printed capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-41": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          173,
+          583,
+          227
+        ],
+        "verbatim": "[12.41] The Artillery Barrage Table (12.6) is a CRT that covers artillery fire against personnel, Armor, Artillery and concurrent effects on Trucks. Regardless of the target (see Case 12.5) the Player will use the Artillery Barrage Table for his results.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "table",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the Artillery Barrage Table for personnel, Armor, Artillery and concurrent truck effects. The case says to use it regardless of target.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Barrage Step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The same sentence points to §12.5. §§12.53–54 specify another table for facilities."
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "explicit",
+        "reason": "Land combat results table."
+      },
+      {
+        "target": "rule-12-5",
+        "relation": "explicit",
+        "reason": "Facility reference in the general instruction."
+      },
+      {
+        "target": "rule-12-53",
+        "relation": "context",
+        "reason": "Air Bombardment Table for ordinary facilities."
+      },
+      {
+        "target": "rule-12-54",
+        "relation": "context",
+        "reason": "Bombload column for dumps and air facilities."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "facility-table",
+        "reading": "body",
+        "description": "The blanket instruction conflicts with the specific facility directions. The p. 97 chart expressly covers land units and has no facility rows.",
+        "alternatives": [
+          "Use §12.6 for all targets as written.",
+          "Limit §12.6 to land units and concurrent truck checks, using §41.5 for facility damage."
+        ],
+        "proposed": null,
+        "impact": "Determines which table and strength measure can resolve facility attacks.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-42": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          230,
+          583,
+          303
+        ],
+        "verbatim": "[12.42] The Artillery Barrage Table uses a two-dice sequential read-out; i.e., a ‘3’ and a ‘4’ are 34, reading the larget die first. These die rolls comprise the columns of the Table, while the total Barrage Points applied to the Target comprise the rows of the table. The “meat” of the table — the center portion — is the results, divided according to target type.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "sequential",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Read two dice as successive digits. The printed example takes 3 and 4 as 34.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Target and applicable truck rolls",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Obtain a two-digit lookup code."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "layout",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The prose calls rolls columns and points rows with results divided by target type. The physical layout differs.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Table lookup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Match points, dice and class to a result."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "context",
+        "reason": "Larger-first wording and 25 example."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "context",
+        "reason": "p. 97 points columns, result rows and dice intervals."
+      },
+      {
+        "target": "rule-3-1",
+        "relation": "context",
+        "reason": "Sequential Dice Roll assigns the larger die to tens and the smaller to ones."
+      },
+      {
+        "target": "rule-15-73",
+        "relation": "context",
+        "reason": "p. 24 col. 2 [221,451,394,486], paragraph (a), explicitly gives 2 on the large die and 5 on the small as 25."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The printed word is “larget”. The example reads 34."
+    ],
+    "issues": [
+      {
+        "id": "digit-order",
+        "reading": "body",
+        "description": "The misprint “larget” leaves the instruction unclear in isolation. §12.0, §3.1 and §15.73(a) distinguish the dice themselves. The p. 97 ranges accommodate all 36 ordered outcomes.",
+        "alternatives": [
+          "Large die 3, small die 4 gives 34.",
+          "Sorting by higher face value gives 43, inconsistent with the example."
+        ],
+        "proposed": "Read by die identity as in §15.73(a).",
+        "impact": "For 7–8 points against Armor, 34 has no effect and 43 pins.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "table-axes",
+        "reading": "body",
+        "description": "§12.42 reverses the axes compared with p. 97 and §12.43.",
+        "alternatives": [
+          "Treat rolls as columns and points as rows as described.",
+          "Use printed points columns and class/result rows containing dice ranges."
+        ],
+        "proposed": null,
+        "impact": "Changes lookup orientation and which axis terrain shifts affect.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-43": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          306,
+          583,
+          360
+        ],
+        "verbatim": "[12.43] The Player notes the number of Barrage Points being fired, adjusts the column left if necessary and rolls the two dice. He then cross-references those two numbers under the correct target type (personnel, tanks, or artillery) and obtains the result.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lookup",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Note points, shift left as applicable, roll two dice and look up the adjusted points and roll under the target class.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After assignment and before applying results",
+        "preconditions": [
+          "Personnel, tank or artillery target."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Record the class-specific result."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "An off-table shift gives no effect.",
+          "Trucks receive a separate unshifted roll."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "rule-12-34",
+        "relation": "context",
+        "reason": "Shift limits."
+      },
+      {
+        "target": "rule-12-42",
+        "relation": "context",
+        "reason": "Disputed die order and axes."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "context",
+        "reason": "Printed classes and results."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-44": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          363,
+          583,
+          444
+        ],
+        "verbatim": "[12.44] If a result of “P” is obtained, the entire target unit is “Pinned”. Pinned units may not move for the remainder of that Combat Segment, nor may they engage in Anti-Armor Fire or Close Assault. Pinned units are subject to casualties(see Case 15.12). Place a Pinned marker on all Pinned units; remove the marker at the end of the Combat Segment. “Pin” results from Barrage do not occur againstGun-class units or Artillery HQ units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pin",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A P result pins the entire targeted unit.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": [
+          "P result."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Pin only the targeted component, normally one battalion-equivalent."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Gun-class units",
+          "Artillery HQ units"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "restrictions",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A pinned unit may not move, fire Anti-Armor or engage in Close Assault.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Pinned target"
+        ],
+        "timing": "Rest of this Combat Segment",
+        "preconditions": [
+          "Barrage pin."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Cannot Retreat Before Assault.",
+          "Remains subject to casualties under §15.12."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "marker",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Place a Pinned marker on each pinned unit and remove it at segment end.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "On application through the end of this Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the marker at the end of this Combat Segment."
+        ],
+        "visibility": "A marker indicates the pin. No disclosure of hidden unit identity is specified.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-15-12",
+        "relation": "explicit",
+        "reason": "Defensive casualty inclusion despite nonparticipation."
+      },
+      {
+        "target": "rule-13-0",
+        "relation": "context",
+        "reason": "Retreat Before Assault restriction."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "context",
+        "reason": "Chart spells out Pinned and adds pins to numbered results."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Individual target identity."
+      },
+      {
+        "target": "rule-3-1",
+        "relation": "context",
+        "reason": "Glossary definition of Pinned."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The scan runs “casualties(see” and “againstGun-class” together. September 1979 print (grog.pdf, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e) p. 1 col. 2 [219,686,391,757], §12.44, limits “entire target unit” to the battalion-level equivalent fired at. Its British artillery example pins only the German infantry battalion, never the division or the whole hex."
+    ],
+    "issues": [
+      {
+        "id": "duration",
+        "reading": "body",
+        "description": "§3.1 describes voluntary movement and combat through the sub-Phase. §12.44 bars movement for the rest of the Combat Segment and removes its marker then.",
+        "alternatives": [
+          "Apply the Barrage-specific segment restriction and remove it with the marker.",
+          "Retain sub-Phase restrictions beyond marker removal under the glossary."
+        ],
+        "proposed": null,
+        "impact": "Changes whether the unit may act later in the same sub-Phase.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-45": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          446,
+          583,
+          483
+        ],
+        "verbatim": "[12.45] A number as a result (e.g., 1 or 2) indicates the number of TOE Strength Points are destroyed by the Barrage. Casualties are taken after all Barrages are completed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "destroy",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "A numeric result destroys that number of TOE Strength Points of the target.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": [
+          "Numeric result N."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "TOE Strength loss = N, e.g. 1 or 2."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "The §12.6 key additionally pins Infantry or Armor and specifies truck effects for carried Infantry."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "context",
+        "reason": "Class-specific numeric key."
+      },
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "Pin consequences and exclusions."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Carrying truck losses."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The printed text omits a linking word in “number of TOE Strength Points are destroyed”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-46": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          486,
+          583,
+          656
+        ],
+        "verbatim": "[12.46] Trucks may be affected by Artillery Fire. Every time a Player fires at a given target, be it Infantry, Armor or whatever, he must roll a second time to determine whether any Trucks attached to the Target unit and/or its parent unit (if any) are affected. Thus, if a Player has 10 Barrage Points firing at Infantry he rolls once for the effect on the target and if , and there are any Trucks in the same hex as the unit being barraged then the Barraging Player rolls again on the 10 point row under Trucks to see how many, if any Trucks were destroyed. The choice of Trucks to be removed is up to the Defender, but losses must be distributed as evenly as possible among types of trucks and types of cargo. Players should note that when barraging Infantry, if those TOE points are already in Trucks (motorized) those Trucks are also eliminated, in addition to any Trucks actually noted on the Artillery Barrage Table.",
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "page": 25,
+        "column": 3,
+        "box_pt": [
+          406,
+          320,
+          582,
+          392
+        ],
+        "verbatim": "The Axis Player throws again rolling a “6”. This results in two Truck Points destroyed although the infantry they are transporting is unharmed. The Commonwealth Barrage, on the “5,6” row results in No Effect when the Commonwealth Player rolls a 61. Note that no defending trucks are present so no second roll is necessary. Both Players now deduct any Ammunition expended.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "separate-roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll separately for truck damage each time a target is fired on, irrespective of its class.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After each primary attack",
+        "preconditions": [
+          "Check trucks attached to the target and/or its parent, if any."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the Truck section with unshifted points."
+        ],
+        "visibility": "The rule does not grant access to the enemy truck inventory.",
+        "exceptions": [
+          "No terrain benefits under the p. 45 clarification.",
+          "§32.56 excludes Barrage results against Trucks under abstract motorization."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ten-points",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "With 10 points against Infantry, roll for Infantry, then check trucks in the same hex using the 10-point entry.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "After Infantry roll",
+        "preconditions": [
+          "Trucks present in the hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The printed Truck band on p. 97 is 9,10."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allocate",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The Defender chooses removals and must distribute losses as evenly as possible across truck types and cargo types.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": [
+          "Truck losses incurred."
+        ],
+        "legal_choices": [
+          "Choose trucks subject to both distribution requirements."
+        ],
+        "costs": null,
+        "effects": [
+          "Remove selected trucks."
+        ],
+        "visibility": "The choice belongs to the defender. No inspection right is given.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "carriers",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Also eliminate the trucks carrying lost motorized Infantry TOE points.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": [
+          "Infantry TOE losses while carried in Trucks."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Add carrier losses to the independent Truck result."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "The p. 97 asterisk says one Truck Point. Its application to two losses is unresolved."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "worked-roll",
+        "readings": [
+          "example"
+        ],
+        "modality": "example",
+        "normalized": "The p. 25 example gives a second throw of 6 and two Truck Points lost with transported infantry unharmed. It skips the second throw on the other attack because no defending trucks are present.",
+        "scope": "Artillery Barrage results",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Worked combat example",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Both Players then deduct ammunition."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "Only expressly allowed enemy information is available."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map inspection, Patrol and truck information limits."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "context",
+        "reason": "Second roll for trucks in the hex."
+      },
+      {
+        "target": "rule-12-6",
+        "relation": "context",
+        "reason": "Truck bands and Infantry asterisk."
+      },
+      {
+        "target": "rule-12-22",
+        "relation": "context",
+        "reason": "Trucks excluded as direct targets."
+      },
+      {
+        "target": "rule-32-56",
+        "relation": "context",
+        "reason": "Abstract motorization exception."
+      },
+      {
+        "target": "rule-12-45",
+        "relation": "context",
+        "reason": "Numeric casualties."
+      },
+      {
+        "target": "rule-12-42",
+        "relation": "context",
+        "reason": "Sequential dice."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The broken phrase “and if , and” and the term “10 point row” are printed. On p. 97, 10 falls in the 9,10 column."
+    ],
+    "issues": [
+      {
+        "id": "truck-pool",
+        "reading": "body",
+        "description": "The opening limits exposure to attachments of the target or its parent. The example and §12.0 refer to trucks in the hex.",
+        "alternatives": [
+          "Count only attached target and parent trucks present in the hex.",
+          "Count all trucks in the hex including unrelated ones."
+        ],
+        "proposed": null,
+        "impact": "Changes the pool from which losses may be taken.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "roll-trigger",
+        "reading": "body",
+        "description": "“Every time” conflicts with the conditional example and p. 25 omission when no trucks defend. Truck information is restricted by the p. 45 intelligence addenda.",
+        "alternatives": [
+          "Roll for every attack without announcing presence.",
+          "Skip when no eligible trucks are present."
+        ],
+        "proposed": null,
+        "impact": "Changes roll count and whether the attacker can infer truck presence.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "truck-dice",
+        "reading": "example",
+        "description": "The p. 25 example gives a single 6 for two Truck Points. §12.0 repeats the two-dice procedure. At unshifted 9,10 the p. 97 two-loss interval is 64...66.",
+        "alternatives": [
+          "Use the sequential roll and treat the example as missing a digit.",
+          "Use a single die as illustrated, with no conversion supplied."
+        ],
+        "proposed": null,
+        "impact": "A single 6 cannot index the printed Truck results.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "carrier-count",
+        "reading": "body",
+        "description": "The text removes the trucks carrying the affected infantry. The p. 97 key specifies one Truck Point and says result 2 is as above except for two points.",
+        "alternatives": [
+          "One Truck Point per motorized Infantry loss.",
+          "One Truck Point per numeric result regardless of loss count.",
+          "Remove the actual carriers of the destroyed TOE points."
+        ],
+        "proposed": null,
+        "impact": "Determines additional losses, especially on a 2 and with partially occupied trucks.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "allocation",
+        "reading": "body",
+        "description": "No priority is stated when balancing cargo types and truck types gives incompatible distributions.",
+        "alternatives": [
+          "Optimize truck type balance first.",
+          "Optimize cargo balance first.",
+          "Allow defender choice among equally balanced compromises."
+        ],
+        "proposed": null,
+        "impact": "Changes which vehicles and cargo remain.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46",
+          "addendum-3-61",
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-5": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          661,
+          583,
+          670
+        ],
+        "verbatim": "[12.5] BARRAGE AGAINST FACILITIES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Attacks on facilities are the subject of this subsection.",
+        "scope": "Barrage against facilities",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-51",
+        "relation": "context",
+        "reason": "First case under this heading."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The reading copy uses title case for the printed capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-51": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          674,
+          583,
+          719
+        ],
+        "verbatim": "[12.51] Artillery may be used to Barrage facilities, rather than actual units, in an effort to reduce their effectiveness. Such Barrage may be directed against Major Cities, Fortifications, Roads, Railroads, Supply Dumps, and Air Facilities.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "targets",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Barrage a facility to reduce its effectiveness instead of attacking a unit.",
+        "scope": "Barrage against facilities",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Target selection",
+        "preconditions": null,
+        "legal_choices": [
+          "Major City",
+          "Fortification",
+          "Road",
+          "Railroad",
+          "Supply Dump",
+          "Air Facility"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Flying Boat Alighting Areas are immune under §36.4."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-36-4",
+        "relation": "context",
+        "reason": "Specific immunity to artillery."
+      },
+      {
+        "target": "rule-25-14",
+        "relation": "incoming",
+        "reason": "Reduction of fortifications."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-52": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          407,
+          722,
+          583,
+          749
+        ],
+        "verbatim": "[12.52] Barrage against Facilities follows all the rules of normal Barrage, with the exception that the Target designated is the specific facility.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "procedure",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Follow normal Barrage rules and designate the particular facility as target.",
+        "scope": "Barrage against facilities",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Designation and resolution",
+        "preconditions": [
+          "Eligible facility selected."
+        ],
+        "legal_choices": [
+          "Name the specific facility."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Declare the facility in place of a unit.",
+        "exceptions": [
+          "See §§12.53–54 for table and strength substitutions.",
+          "§12.31 points here for unoccupied hexes."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-12-31",
+        "relation": "context",
+        "reason": "Occupancy exception."
+      },
+      {
+        "target": "rule-12-53",
+        "relation": "context",
+        "reason": "Ordinary facilities."
+      },
+      {
+        "target": "rule-12-54",
+        "relation": "context",
+        "reason": "Dumps and Air Facilities."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Separate truck effect."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "facility-trucks",
+        "reading": "body",
+        "description": "Normal procedures are imported, but §12.46 refers to trucks attached to a target unit or its parent and §12.54 changes the strength scale.",
+        "alternatives": [
+          "No truck check without a target unit.",
+          "Check co-located trucks under §12.0 even for a facility target."
+        ],
+        "proposed": null,
+        "impact": "Determines collateral losses and whether an additional points conversion is needed.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-53": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          29,
+          210,
+          83
+        ],
+        "verbatim": "[12.53] In barrages directed against any Facility other than a Supply Dump or Air Facility the Players use Air Bombardment Table (41.5), with the exception that they refer to the Artillery Barrage Points column in determining the effect of the Barrage. See Case 41.3.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ordinary",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the Air Bombardment Table and its Artillery Barrage Points scale.",
+        "scope": "Barrage against facilities",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Facility resolution",
+        "preconditions": [
+          "Major City, Fortification, Road or Railroad."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine facility damage under §41.5."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Supply Dumps and Air Facilities follow §12.54."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-41-5",
+        "relation": "explicit",
+        "reason": "Table specified for facility attacks."
+      },
+      {
+        "target": "rule-41-3",
+        "relation": "explicit",
+        "reason": "Land Support Bombing procedures."
+      },
+      {
+        "target": "rule-12-54",
+        "relation": "context",
+        "reason": "Special Bombload lookup."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "September 1979 print (grog.pdf, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e) p. 2 col. 2 [208,515,382,586], §41.5, corrects the Barrage Points row. Move 9,10 out of the 7,8,9,10 column into the next column, shift subsequent numbers one column right and replace final 1+ with 21+. It also changes Flak Suppression to Flak Destruction. This is separate from the supplied p. 45 addenda."
+    ],
+    "issues": [
+      {
+        "id": "facility-bands",
+        "reading": "body",
+        "description": "September §41.5 changes the Barrage bands used here. It does not amend the land-unit chart on p. 97.",
+        "alternatives": [
+          "Read the original §41.5 row with 7 through 10 together.",
+          "Use September pairs through 19,20 then 21+."
+        ],
+        "proposed": null,
+        "impact": "Changes the column for facility attacks from 9 points onward.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-54": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          86,
+          210,
+          158
+        ],
+        "verbatim": "[12.54] In Barrages directed against Supply Dumps or Air Facilities the Player uses Air Bombardment Table (41.5); however, he uses his Raw Barrage Points (not Actual) to correspond to the Bombload column. Thus 78 Raw Barrage Points would use the 41-80 column. Remember, do not use Actual Strength Barrage Points; use Raw Strength.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "raw",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Use Raw Barrage Points directly on the §41.5 Bombload scale.",
+        "scope": "Barrage against facilities",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Facility resolution",
+        "preconditions": [
+          "Supply Dump or Air Facility."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Bombload lookup value = Raw Barrage Points, with no conversion to Actual."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Alighting Areas are immune (§36.4)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "78 Raw Barrage Points use the 41–80 Bombload band.",
+        "scope": "Barrage against facilities",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Bombload lookup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use 41–80."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-41-5",
+        "relation": "explicit",
+        "reason": "Bombload scale."
+      },
+      {
+        "target": "rule-11-31",
+        "relation": "incoming",
+        "reason": "Exception to Actual Points."
+      },
+      {
+        "target": "rule-36-4",
+        "relation": "context",
+        "reason": "Alighting Area immunity."
+      },
+      {
+        "target": "rule-12-53",
+        "relation": "context",
+        "reason": "September §41.5 corrects the adjacent Barrage Points scale, not the Bombload scale."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-12-55": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          162,
+          210,
+          179
+        ],
+        "verbatim": "[12.55] Off-Shore Bombardment may be used to Barrage facilities; see Case 30.12.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "offshore",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use Off-Shore Bombardment against facilities.",
+        "scope": "Barrage against facilities",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Eligible Barrage Step",
+        "preconditions": [
+          "Naval bombardment restrictions apply."
+        ],
+        "legal_choices": [
+          "Select an eligible facility."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§30.22 exempts ships from ammunition but §30.25 imposes port recovery."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "rule-30-12",
+        "relation": "explicit",
+        "reason": "Naval Gun Rating equals Actual Barrage Strength."
+      },
+      {
+        "target": "rule-30-21",
+        "relation": "context",
+        "reason": "Coastal hex and adjacent target limits."
+      },
+      {
+        "target": "rule-30-22",
+        "relation": "context",
+        "reason": "Actual strength, ammunition and distance."
+      },
+      {
+        "target": "rule-30-24",
+        "relation": "context",
+        "reason": "Once per ship per Operations Stage."
+      },
+      {
+        "target": "rule-30-25",
+        "relation": "context",
+        "reason": "Recovery after bombardment."
+      },
+      {
+        "target": "rule-12-54",
+        "relation": "context",
+        "reason": "Raw requirement for dumps and air targets."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "naval-raw",
+        "reading": "body",
+        "description": "§30.12 gives Actual Points for ships but §12.54 requires Raw for dumps and Air Facilities. No inverse formula is supplied here.",
+        "alternatives": [
+          "Convert naval Actual strength to a Raw equivalent before Bombload lookup.",
+          "Use the printed Gun Rating directly.",
+          "Leave these naval attacks unresolved without an explicit Raw value."
+        ],
+        "proposed": null,
+        "impact": "Determines the Bombload column available to naval fire.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-12-6": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 21,
+        "column": 1,
+        "box_pt": [
+          33,
+          185,
+          210,
+          206
+        ],
+        "verbatim": "[12.6] ARTILLERY BARRAGE TABLE (See Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "page": 97,
+        "column": 1,
+        "box_pt": [
+          84,
+          485,
+          411,
+          538
+        ],
+        "verbatim": "[12.6] BARRAGE AGAINST LAND UNITS COMBAT RESULTS TABLE Barrage Points 1,2 3,4 5,6 7,8 9,10 11,12 13,14 15,16 17+",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 97,
+        "column": 1,
+        "box_pt": [
+          89,
+          727,
+          421,
+          763
+        ],
+        "verbatim": "Pinned = The unit may not Retreat Before Assault, may not participate in Assault. 1 = Infantry* or Armor: Lose one TOE Strength Point and Pinned. Guns or Trucks: Lose one TOE Strength Point. 2 = As above, except lose two points. *If the Infantry is in Trucks, eliminate one Truck Point.",
+        "confidence": "high"
+      },
+      {
+        "id": "armor-example",
+        "page": 25,
+        "column": 3,
+        "box_pt": [
+          406,
+          257,
+          582,
+          321
+        ],
+        "verbatim": "The Axis Player Barrages, using the “7,8” column on the Barrage Table (adjusting from “9,10” because of the Rough Terrain). He needs a roll of 36 or lower to pin the Tank battalion and he throws a 25. The result is that his target, which turns out to be the battalion of Stuarts, is Pinned and may not participate in any further combat.",
+        "confidence": "high"
+      },
+      {
+        "id": "infantry-example",
+        "page": 25,
+        "column": 3,
+        "box_pt": [
+          406,
+          347,
+          582,
+          375
+        ],
+        "verbatim": "Commonwealth Barrage, on the “5,6” row results in No Effect when the Commonwealth Player rolls a 61.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "chart",
+        "readings": [
+          "body",
+          "table"
+        ],
+        "modality": "definition",
+        "normalized": "The p. 21 pointer leads to the p. 97 land-unit CRT. Its nine Barrage Points columns are 1–2, 3–4, 5–6, 7–8, 9–10, 11–12, 13–14, 15–16 and 17+.",
+        "scope": "Artillery Barrage Table",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Land Barrage lookup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Match the sequential code to the range within the appropriate target class and points column."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pin",
+        "readings": [
+          "key"
+        ],
+        "modality": "consequence",
+        "normalized": "A Pinned result bars Retreat Before Assault and participation in Assault.",
+        "scope": "Artillery Barrage Table",
+        "actor": [
+          "Pinned unit"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": [
+          "Pinned result."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply §12.44 restrictions."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "number",
+        "readings": [
+          "key"
+        ],
+        "modality": "consequence",
+        "normalized": "Result 1 removes one TOE Strength Point. Result 2 follows the same instructions with two points lost. Infantry and Armor are also pinned.",
+        "scope": "Artillery Barrage Table",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "After all Barrages, at the end of the Barrage Step",
+        "preconditions": [
+          "Numeric result."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Infantry or Armor suffer TOE loss and a pin.",
+          "Guns or Trucks suffer the indicated loss without a pin.",
+          "The Infantry asterisk calls for one Truck Point eliminated if carried."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See §12.46 for the additional truck roll and the open carrier count."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "armor",
+        "readings": [
+          "armor-example"
+        ],
+        "modality": "example",
+        "normalized": "The p. 25 example shifts 9–10 to 7–8 for Rough terrain and pins the Stuarts with 25 under a stated threshold of 36 or lower.",
+        "scope": "Artillery Barrage Table",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Example of combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Example excludes the tank battalion from further combat."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "infantry-example"
+        ],
+        "modality": "example",
+        "normalized": "The p. 25 example reports no effect at 5–6 points with roll 61.",
+        "scope": "Artillery Barrage Table",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Example of combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No effect in the example."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Section-wide definition of artillery units."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit."
+      },
+      {
+        "target": "rule-12-42",
+        "relation": "context",
+        "reason": "Dice interpretation and table orientation."
+      },
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "Pin effects."
+      },
+      {
+        "target": "rule-12-45",
+        "relation": "context",
+        "reason": "TOE loss timing."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Motorized Infantry and Truck results."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0",
+      "addendum-12-46"
+    ],
+    "discrepancies": [
+      "The reading copy uses title case for the printed capitals.",
+      "The p. 21 title differs from the p. 97 chart title. The latter labels columns by points and rows by target class and result. The complete cell comparison is in data/chart-readings/p097/lower-assessment.json."
+    ],
+    "issues": [
+      {
+        "id": "armor-example",
+        "reading": "armor-example",
+        "description": "The p. 25 example reverses the Armor 7,8 breakpoint on p. 97 [208,598,236,621].",
+        "alternatives": [
+          "Example pins at 36 or lower, including 25.",
+          "Chart has 11...36 No effect and 41...66 Pinned."
+        ],
+        "proposed": null,
+        "impact": "Determines whether the Stuarts can act after the example Barrage.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "infantry-example",
+        "reading": "infantry-example",
+        "description": "The p. 25 roll of 61 falls in the Infantry 5,6 Pinned range on p. 97 [169,540,197,576].",
+        "alternatives": [
+          "Example reports No Effect.",
+          "Chart gives 11...41 No effect, 42...65 Pinned and 66 a loss of 1."
+        ],
+        "proposed": null,
+        "impact": "Changes whether the defending infantry can participate.",
+        "addenda": [
+          "addendum-12-0",
+          "addendum-12-46"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "addendum-12-0": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          397,
+          396,
+          434
+        ],
+        "verbatim": "[12.0] (clarification) For the purposes of this Section, all references to artillery units apply to any unit comprised of TOE Strength Points with a Barrage Rating.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "scope",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Every §12 reference to artillery units extends to any unit comprised of TOE Strength Points with a Barrage Rating.",
+        "scope": "At-press clarification to §12",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Throughout §12",
+        "preconditions": [
+          "Barrage-rated TOE Strength Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the artillery provisions across unit labels."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-0",
+        "relation": "context",
+        "reason": "Clarifies the scope of all artillery references."
+      },
+      {
+        "target": "rule-11-11",
+        "relation": "context",
+        "reason": "Barrage Rating definition."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "“Addendum” is an editorial heading in the reading copy. The scan places the parenthetical label immediately after the case number."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-12-23": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          436,
+          396,
+          463
+        ],
+        "verbatim": "[12.23] (addition) Commonwealth warships are always considered to be historically identified targets.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "identified",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Always treat Commonwealth warships as historically identified targets.",
+        "scope": "At-press addition to §12.23",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Every target selection",
+        "preconditions": [
+          "Commonwealth warship."
+        ],
+        "legal_choices": [
+          "Designate by known identity."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Historical identification is automatic without prior Patrol or combat.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Identified-unit designation."
+      },
+      {
+        "target": "rule-12-22",
+        "relation": "context",
+        "reason": "Warship eligibility."
+      },
+      {
+        "target": "rule-12-24",
+        "relation": "context",
+        "reason": "Exception to blind fire."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "“Addendum” is an editorial heading in the reading copy. The scan places the parenthetical label immediately after the case number."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-12-46": {
+    "author": "s10-barrage-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          466,
+          396,
+          483
+        ],
+        "verbatim": "[12.46] (clarification) Trucks do not receive terrain benefits.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "unshifted",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not apply terrain benefits to Trucks.",
+        "scope": "At-press clarification to §12.46",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Truck damage determination",
+        "preconditions": [
+          "Barrage truck check."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the points band before defensive terrain shifts."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Truck check."
+      },
+      {
+        "target": "rule-12-34",
+        "relation": "context",
+        "reason": "Exception to defensive shifts."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "“Addendum” is an editorial heading in the reading copy. The scan places the parenthetical label immediately after the case number."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
