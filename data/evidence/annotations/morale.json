@@ -125,7 +125,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The p. 27 introduction separates permanent Basic Morale from the assault adjustment and subsequent comparison.",
+      "digest": "3a79f086c48d65fcc5140031e4b7639339db1ee3c17b4a037eb32f5a74f8c6ba"
+    }
   },
   "rule-17-1": {
     "author": "s10-morale-reader",
@@ -243,7 +249,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "changes_requested",
+      "notes": "The parent default and both exceptions match p. 27. Identify supporting authority for a substitute rating or record a ruling before resolving either exception.",
+      "digest": "0a0348cff3c1f90367d89b5065cca7a90cb8c938a8f2e752f55e6ef518f6b629"
+    }
   },
   "rule-17-2": {
     "author": "s10-morale-reader",
@@ -300,7 +312,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The heading groups the adjustments without introducing another procedure.",
+      "digest": "7a9bc9c09e86d8c028d6cb12c64bf0304b6fb2017c145b69f4bb684f02f1212e"
+    }
   },
   "rule-17-21": {
     "author": "s10-morale-reader",
@@ -366,7 +384,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The instant of Assault and inclusion of Probes are explicit on p. 27.",
+      "digest": "f40d967a79b9050f10ec6e23cf20cabf40b138c91e6ea742c888998426604940"
+    }
   },
   "rule-17-22": {
     "author": "s10-morale-reader",
@@ -467,7 +491,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The sequential lookup and example agree with p. 100. Roll 42 at −4 gives −2 and takes +1 to −1.",
+      "digest": "d5437ec1081826acb572ab619d861b3b12c3f215ac154cfa1ee9a8d3f0710308"
+    }
   },
   "rule-17-23": {
     "author": "s10-morale-reader",
@@ -541,7 +571,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The ±3 limits and capped +2 plus +4 example preserve the Rommel exception confirmed in September.",
+      "digest": "be9bc776add8184439fa27d47748c89f89ae380463f2bbbfff72e88d5c857bb7"
+    }
   },
   "rule-17-24": {
     "author": "s10-morale-reader",
@@ -626,7 +662,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "Both inclusive thresholds match the extreme chart rows despite the different labels.",
+      "digest": "f4e018ec0de880ec86e2d773948611207353e155ee2a1867f47f9d425a7258db"
+    }
   },
   "rule-17-25": {
     "author": "s10-morale-reader",
@@ -759,7 +801,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "changes_requested",
+      "notes": "The bilateral result cancels the assault and leaves both Engaged. Resolve whether to test for two Surrenders before or after §17.26 substitution.",
+      "digest": "0f49214f383f92803c90edc1976277b4ed3cc92a5b3c9c0f5ae25c55c496b697"
+    }
   },
   "rule-17-26": {
     "author": "s10-morale-reader",
@@ -877,7 +925,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The +1 Basic threshold, −4 substitution and independent −11 and threefold raw strength exceptions agree with p. 27.",
+      "digest": "1ed8093a2930bac2f25f85d670b2c101fda42aefa26fe6f90e62efc1411cc618"
+    }
   },
   "rule-17-27": {
     "author": "s10-morale-reader",
@@ -971,7 +1025,13 @@
       "The reading copy appends the Rommel counter labels to §17.27. The scan separates the illustration from the Largest Unit Rule."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The Largest Unit Rule governs mixed Cohesion. The separate counter illustration supplies no additional condition.",
+      "digest": "17a396f68761b2fc962ee61cd3b59eb2fe3a99ca96e7a56a1257562d0b6f7b98"
+    }
   },
   "rule-17-28": {
     "author": "s10-morale-reader",
@@ -1054,7 +1114,13 @@
       "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 col. 3 [399,511,576,532], retyping locator sep1979-043: “[17.28] (clarification) This means that it is possible for a unit to have a final Morale of +4.” This is a later clarification of the exception, separate from the p. 27 example."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "Stacking at the instant of Assault grants a further +1. September p. 1 confirms final +4 is possible.",
+      "digest": "ca198a9c2228ec0526d6caf2836a5e4d0c4426c84b86ba76702ca7d88225c54c"
+    }
   },
   "rule-17-3": {
     "author": "s10-morale-reader",
@@ -1157,7 +1223,13 @@
       "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 col. 3 [399,533,576,570], retyping locator sep1979-044: “[17.3] (clarification) Yes, I know that the Axis has Training Centers. However, they are used only to train Replacement Points (Cf. Case 20.43), not actual units.” The at-press addenda on pp. 45–46 contain no direct §17 amendment."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The passage explains selection and the condition for reaching assigned morale. September limits Axis centers to Replacement Points.",
+      "digest": "d1c3ecf5680b50426b3d1c1481fbc7f05bbb20e22030b1e506ccbabb519f3c60"
+    }
   },
   "rule-17-31": {
     "author": "s10-morale-reader",
@@ -1229,7 +1301,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "Parentheses identify the Untrained rating and the other OA value sets the ceiling.",
+      "digest": "fcb5e653ef201957162c6cd8a16935f7bdfe9fd100d80f02586a0d3e00d8e504"
+    }
   },
   "rule-17-32": {
     "author": "s10-morale-reader",
@@ -1307,7 +1385,13 @@
       "The text calls these “three areas” and continues the Alexandria entry across pp. 27–28 with three further place names. No additional hex numbers are supplied here."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The p. 28 continuation completes the Alexandria wording and names Amiriya, Abouqir and Deghelia. Helwan is 1430.",
+      "digest": "55217878474a91d539c3faf35b64c3d58dac4f032661fd301d7ee397b7e9c755"
+    }
   },
   "rule-17-33": {
     "author": "s10-morale-reader",
@@ -1407,7 +1491,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "changes_requested",
+      "notes": "Any CP expenditure interrupts Training. Determine the fate of earlier completed Stages before assigning partial credit.",
+      "digest": "480bc73292783939a6aeb04c1895837309eb640ea9b1b659653c80fc81217fe4"
+    }
   },
   "rule-17-34": {
     "author": "s10-morale-reader",
@@ -1515,7 +1605,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "Six Operations Stages per point and the designated ceiling agree with the examples and p. 100.",
+      "digest": "32f6342a6222f645bcc00283de2a90c32df628484958ad0b12beae0f442dde9b"
+    }
   },
   "rule-17-35": {
     "author": "s10-morale-reader",
@@ -1684,7 +1780,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The same-hex instructor, type, one-third TOE minimum, stacking exemption and trainee capacity match p. 28.",
+      "digest": "ea7f90a457ad1d38cbf1186f4be2faf89c5cdf4e55a570b14e35778bb9797fbf"
+    }
   },
   "rule-17-36": {
     "author": "s10-morale-reader",
@@ -1761,7 +1863,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "Combat can precede Training but cannot itself permanently improve Basic Morale.",
+      "digest": "6e92121d968bb6e66406487c38510e077505804f699a4663b1510ea42691fa01"
+    }
   },
   "rule-17-37": {
     "author": "s10-morale-reader",
@@ -1818,7 +1926,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The map reference includes both sides. The September clarification distinguishes Axis Replacement Point training.",
+      "digest": "1cd1f86777de079e745cb1c67d4c6d78e820b30d71eecf44b0ca8cee58c78dc0"
+    }
   },
   "rule-17-4": {
     "author": "s10-morale-reader",
@@ -2938,7 +3052,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "changes_requested",
+      "notes": "All 26 rows and the legend match p. 100. At −4 the intervals 42…55 and 61…66 omit 56. Retain the gap pending evidence or an explicit ruling.",
+      "digest": "0ce88b602bc12c526448aa9e0da590c51293eb93a23c45004317b50f45544f25"
+    }
   },
   "rule-17-5": {
     "author": "s10-morale-reader",
@@ -3064,7 +3184,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve the printed “of possessing”. Reconcile the separate triggers with September §§15.88 and 50.12 before treating this list as operative.",
+      "digest": "2b1adf7ceaa578fbc92e10f9b07d6383fd1c7bbc28922066e87fe9e66735a698"
+    }
   },
   "rule-17-51": {
     "author": "s10-morale-reader",
@@ -3155,7 +3281,13 @@
       "The parenthesis prints “e.i.,” before the treatment of infantry and equipment."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The unusual printed abbreviation and distinct infantry and equipment treatment are preserved.",
+      "digest": "47ae62075ff51c3a941e7e4637cdae955d803945a68951d0327f90dfe38039f5"
+    }
   },
   "rule-17-52": {
     "author": "s10-morale-reader",
@@ -3295,7 +3427,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "changes_requested",
+      "notes": "All three conditions match p. 28. Reconcile the Steps b through f exclusion with “always” in §15.88. September addresses automatic surrender only there.",
+      "digest": "7453cfcf77125c310357e2e7561a3af27846afffe32649b3f94983946f28ca8a"
+    }
   },
   "rule-17-53": {
     "author": "s10-morale-reader",
@@ -3356,7 +3494,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "Any size or status remains subject to §17.54 and the preceding eligibility conditions.",
+      "digest": "c34137cc667cb0d0bdf8f981fb26ba61fa62ef5df29feaf49caafbd9e4dade39"
+    }
   },
   "rule-17-54": {
     "author": "s10-morale-reader",
@@ -3441,7 +3585,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The receiving unit must pay 2 CPs. Inability to pay bars voluntary surrender.",
+      "digest": "1a6ece291adfb203810359a99f8b9dc6c670c743093522f1ff2c771f483af879"
+    }
   },
   "rule-17-55": {
     "author": "s10-morale-reader",
@@ -3542,7 +3692,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The attempt follows declaration and excludes both immobile and phase-restricted material.",
+      "digest": "191ccbdba3f703f96a88d88b0f5795cbb3c857075d54d44a9e88f0cf0a2be27a"
+    }
   },
   "rule-17-56": {
     "author": "s10-morale-reader",
@@ -3727,7 +3883,13 @@
       "The p. 28 column break divides “determina-” and “tions”. The end of “Points.” after “trucks/Motorization” is faint and the punctuation is inferred."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "The column join, two determinations, subtract-one calculation, 10% and 20% multipliers, example and downward rounding agree.",
+      "digest": "a63b712fe522ee9c2d0fb6abad364c1ebee9fdfc38569f2985b0eee9704dbe21"
+    }
   },
   "rule-17-6": {
     "author": "s10-morale-reader",
@@ -3997,6 +4159,12 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s10-morale-independent-reviewer",
+      "at": "2026-12-19T16:19:50-05:00",
+      "outcome": "accepted",
+      "notes": "All five durations agree with p. 100, including six Stages per Commonwealth morale point. The assigned-unit and gun notes are preserved.",
+      "digest": "02dd5ec39689ccaaa7a32e56998c224fdda3e8b9fbf3b04947cdfdd7feb08e7a"
+    }
   }
 }
