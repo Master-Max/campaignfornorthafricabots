@@ -3,7 +3,7 @@
 mod demo;
 
 use cna_engine::{
-    clock::{Required, Stage::*, Work::Organization},
+    logistics_clock::{Convoy, Input as Tick, Required, Stage::*, Work as Slot},
     works::{
         Error,
         Marker::{self, Halted, Minefield, UnderConstruction},
@@ -158,7 +158,14 @@ fn third_full_stage_counts_across_turn_reset_and_pause() {
         assert_eq!(tape.records.len(), 4 + usize::from(paused));
         for (i, r) in tape.records.iter().enumerate() {
             assert_eq!(r.segment, i as u32 + 1);
-            assert_eq!(r.clock.required(), Required::Host(Organization));
+            assert_eq!(
+                r.clock.required(),
+                Required::Host(if i == 0 {
+                    Slot::ConstructionStartOrContinue
+                } else {
+                    Slot::ConstructionCompletion
+                })
+            );
             assert_eq!(r.clock.stage(), Some([First, Second, Third][i % 3]));
             let busy = i < reports.len();
             let own = r.owner.own.unwrap();
@@ -265,4 +272,50 @@ fn rejected_inputs_preserve_stock_clock_commitment_and_future_progress() {
         );
     }
     reject(&mut host, 4, start, Error::WrongSegment);
+}
+
+#[test]
+fn detailed_debit_between_completion_and_continuation_with_full_turn_trace() {
+    use Slot::*;
+    let mut tape = play(
+        SITE,
+        &[(Defend, 1), (Screen, 2), (Screen, 4)],
+        &[Uninterrupted],
+    );
+    assert!(tape.replay());
+    let [_, _, start, finish] = tape.records.as_slice() else {
+        panic!()
+    };
+    assert_eq!(start.clock.stage(), Some(Third));
+    assert_eq!(
+        start.clock.required(),
+        Required::Host(ConstructionStartOrContinue)
+    );
+    assert_eq!(start.owner.own.unwrap().site.stock.ammo, 0);
+    assert_eq!(finish.clock.stage(), Some(First));
+    assert_eq!(
+        finish.clock.required(),
+        Required::Host(ConstructionCompletion)
+    );
+    assert_eq!(
+        finish.owner.own.unwrap().site.stock,
+        start.owner.own.unwrap().site.stock
+    );
+    let count = |slot| {
+        tape.ticks
+            .iter()
+            .filter(|&&t| t == Tick::Complete(slot))
+            .count()
+    };
+    assert_eq!(count(ConvoyResolution(Convoy::AttackThenStageArrivals)), 2);
+    assert_eq!(count(Stores), 2);
+    assert_eq!(count(Water), 4);
+    assert_eq!(count(ConstructionCompletion), 4);
+    assert_eq!(count(ConstructionStartOrContinue), 4);
+    assert_eq!(count(ConvoyArrival(Convoy::AttackThenStageArrivals)), 3);
+    assert_eq!(count(ReserveDesignation), 6);
+    assert_eq!(count(CommonwealthRail), 3);
+    assert_eq!(count(PatrolEligibilityAndPatrol), 6);
+    tape.ticks.remove(2);
+    assert!(!tape.replay());
 }

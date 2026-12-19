@@ -1,11 +1,16 @@
 //! Private one-site rehearsal of engine/fixtures/land-costs.md, §§24.1–4.
 //! Fixed friendly, uncontested virgin site and idle Commonwealth crew. Stock
 //! excludes upkeep. Terrain and weather are fixture facts, not atlas lookups.
-//! §5.2 III.C is the only construction window. Axis takes initiative and goes
-//! first each turn, both finish after one cycle, other work is acknowledged.
+//! §48 V.C.4 and VI–VII, detailed Logistics without Air. Axis goes
+//! first each stage. Fixture choices only: abstract convoy attack at III.B.3,
+//! availability at D, G–M for both sides, one cycle each. No other activity.
+//! Detailed stock is never charged under the Land-only §32.11 abstraction.
 //! The referee supplies elapsed crew reports, not movement or weather rolls.
 use cna_engine::{
-    clock::{Decision, LandClock, Required, Stage, Work as Slot},
+    logistics_clock::{
+        AfterPatrol, Convoy, Decision, Input as Tick, LogisticsClock, Required, Segment, Stage,
+        Work as Slot,
+    },
     works::{
         Error, Marker, Project, Role, Site, StageReport, Stock, Terrain, Weather, Work, Worker,
     },
@@ -87,7 +92,7 @@ pub enum Input {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Record {
-    pub clock: LandClock,
+    pub clock: LogisticsClock,
     pub segment: u32,
     pub input: Input,
     pub owner: View,
@@ -95,8 +100,9 @@ pub struct Record {
 }
 
 pub struct Host {
-    clock: LandClock,
+    clock: LogisticsClock,
     turn: u32,
+    ticks: Vec<Tick>,
     site: Setup,
     work: Option<Work<'static>>,
 }
@@ -104,34 +110,42 @@ pub struct Host {
 const ENGINEER: &str = "ECoy";
 const INFANTRY: &str = "InfBn";
 
+fn opening() -> LogisticsClock {
+    LogisticsClock::new(Convoy::AttackThenStageArrivals, AfterPatrol::ExchangeRoles)
+}
+
 impl Host {
     pub fn new(site: Setup) -> Self {
         let mut host = Self {
-            clock: LandClock::default(),
+            clock: opening(),
+            ticks: Vec::new(),
             turn: 0,
             site,
             work: None,
         };
-        host.seek_organization();
+        host.seek_construction();
         host
     }
 
-    fn seek_organization(&mut self) {
+    fn tick(&mut self, input: Tick) {
+        self.clock.apply(self.clock.revision(), input).unwrap();
+        self.ticks.push(input);
+    }
+
+    fn seek_construction(&mut self) {
         loop {
-            let rev = self.clock.revision();
             match self.clock.required() {
-                Required::Host(Slot::Organization) => break,
-                Required::DetermineInitiative => self.clock.resolve_initiative(rev, Axis).unwrap(),
-                Required::ChooseOrder(side) => {
-                    self.clock.decide(rev, side, Decision::First).unwrap()
-                }
-                Required::ChooseCycle(side) => {
-                    self.clock.decide(rev, side, Decision::Finish).unwrap()
-                }
-                Required::Host(slot) => self.clock.complete(rev, slot).unwrap(),
+                Required::Host(Slot::ConstructionCompletion) if self.work.is_some() => break,
+                Required::Host(Slot::ConstructionStartOrContinue) => break,
+                Required::DetermineInitiative => self.tick(Tick::Initiative(Axis)),
+                Required::ChooseOrder(side) => self.tick(Tick::Decide(side, Decision::First)),
+                Required::ChooseCycle(side) => self.tick(Tick::Decide(side, Decision::Finish)),
+                Required::ArrangeOrganization => self.tick(Tick::Arrange(Segment::PRINTED)),
+                // Explicitly record all other work, including C.4.a on a virgin site.
+                Required::Host(slot) => self.tick(Tick::Complete(slot)),
                 Required::TurnEnd => {
                     self.turn += 1;
-                    self.clock = LandClock::default();
+                    self.clock = opening();
                 }
             }
         }
@@ -206,7 +220,11 @@ impl Host {
     // keep elapsed reports host-only. Segment numbers span clock resets.
     pub fn apply(&mut self, segment: u32, input: Input) -> Result<Record, Error> {
         let clock = self.clock;
-        if clock.required() != Required::Host(Slot::Organization) || self.segment() != segment {
+        let slot = match input {
+            Input::Order(..) => Slot::ConstructionStartOrContinue,
+            Input::Elapsed(_) => Slot::ConstructionCompletion,
+        };
+        if clock.required() != Required::Host(slot) || self.segment() != segment {
             return Err(Error::WrongSegment);
         }
         match input {
@@ -230,11 +248,13 @@ impl Host {
             owner: self.view(Commonwealth),
             opponent: self.view(Axis),
         };
-        self.clock
-            .complete(clock.revision(), Slot::Organization)
-            .unwrap();
+        self.tick(Tick::Complete(slot));
+        if slot == Slot::ConstructionCompletion {
+            // Same crew continues if still working. Never start a second project.
+            self.tick(Tick::Complete(Slot::ConstructionStartOrContinue));
+        }
         if !self.finished() {
-            self.seek_organization();
+            self.seek_construction();
         }
         Ok(record)
     }
@@ -250,6 +270,7 @@ impl Host {
 pub struct Tape {
     pub setup: Setup,
     pub records: Vec<Record>,
+    pub ticks: Vec<Tick>,
 }
 
 impl Tape {
@@ -262,7 +283,7 @@ impl Tape {
                 return false;
             }
         }
-        host.finished()
+        host.finished() && host.ticks == self.ticks
     }
 }
 
@@ -286,7 +307,11 @@ pub fn play(setup: Setup, goals: &[(policy::Goal, u32)], reports: &[StageReport]
         }
         records.push(host.apply(host.segment(), Input::Elapsed(report)).unwrap());
     }
-    Tape { setup, records }
+    Tape {
+        setup,
+        records,
+        ticks: host.ticks,
+    }
 }
 
 #[cfg(not(test))]
