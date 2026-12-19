@@ -15,6 +15,7 @@ pub mod contact;
 pub mod diagnostics;
 pub mod equipment;
 pub mod fire;
+pub mod foot_assault;
 pub mod fuel;
 pub mod geography;
 pub mod halfaya;
