@@ -1,0 +1,460 @@
+{
+  "reader": "b",
+  "page": 108,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "33108b74b6424b5d6c0bce268cc019572ed8b50592f268cdfc5a90924e71efc7",
+  "charts": {
+    "41.5 key": {
+      "title": "Key to Air Bombardment and Secondary Barrage Targets Table",
+      "groups": [],
+      "columns": [],
+      "rows": [],
+      "notes": [
+        "a = Use only when attacking ships of the Commonwealth Fleet. Attacks consisting of Bomb and Torpedo Points are performed as two attacks. Attacks by planes armed with Torpedos against Ports or Axis Naval Convoys are carried out using the Bomb Points row (see Case 41.7).",
+        "b = Calculated in the same manner as for the Master Barrage Against Units CRT. Results: An Airlanding Strip receiving a result of 1 or greater is eliminated. Airfield: That number of Squadron Ground Support Units may no longer use the Airfield’s Readying Capacity. Ports: Reduce the Port by that number of Efficiency Levels. Supply Dump: Eliminate that percentage of all Supplies in that Dump. In addition, lose 1 Truck Point for each 10%, if possible, defender’s choice. Trucks: That number of Truck Points and their cargo destroyed. Flak Suppression: That number of TOE Strength Points eliminated. Combat Units: That number of Battalion-equivalents (and then Company-equivalents) Pinned (see Case 41.9). Commonwealth Fleet: That number of Damage Points. Axis Naval Convoys: That percentage of the Shipping that is eliminated. Fortification: Reduced one Level or not affected. Railroad: Destroyed or not affected. Road: Reduced to a Track or not affected. Modifications: If at least 50% of the planes attacking an Axis Naval Convoy are armed with Torpedos, increase the total Bomb Points by 25%. Subtract one from the results of Land Support Bombing against armor units."
+      ],
+      "uncertainties": []
+    },
+    "46.3": {
+      "title": "ANTI-AIRCRAFT COMBAT RESULTS TABLE",
+      "groups": [
+        {
+          "label": "Planes on other missions — No. Planes Destroyed",
+          "first_row": 1,
+          "last_row": 6
+        },
+        {
+          "label": "Planes on other missions — No. Planes Aborted",
+          "first_row": 7,
+          "last_row": 14
+        },
+        {
+          "label": "Planes on fighter missions — Nr. Planes Destroyed",
+          "first_row": 15,
+          "last_row": 18
+        }
+      ],
+      "columns": [
+        "1...4",
+        "5...8",
+        "9...12",
+        "13...16",
+        "17...20",
+        "21...24",
+        "25...28",
+        "29...32",
+        "33...36",
+        "37+",
+        "Result"
+      ],
+      "rows": [
+        [
+          "11...55",
+          "11...45",
+          "11...36",
+          "11...32",
+          "11...21",
+          "11...12",
+          "–",
+          "–",
+          "–",
+          "–",
+          "0"
+        ],
+        [
+          "56...66",
+          "46...65",
+          "41...62",
+          "33...56",
+          "22...55",
+          "13...53",
+          "11...45",
+          "11...36",
+          "11...32",
+          "11...24",
+          "1"
+        ],
+        [
+          "–",
+          "66",
+          "63...66",
+          "61...64",
+          "56...64",
+          "54...63",
+          "46...61",
+          "41...54",
+          "33...51",
+          "25...43",
+          "2"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "65...66",
+          "65...66",
+          "64...66",
+          "62...65",
+          "55...64",
+          "52...62",
+          "44...56",
+          "3"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "65...66",
+          "63...65",
+          "61...64",
+          "4"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "65...66",
+          "5"
+        ],
+        [
+          "11...53",
+          "11...42",
+          "11...31",
+          "11...22",
+          "11...13",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "0"
+        ],
+        [
+          "54...66",
+          "43...64",
+          "32...62",
+          "23...55",
+          "14...52",
+          "11...44",
+          "11...31",
+          "11...21",
+          "11...12",
+          "–",
+          "1"
+        ],
+        [
+          "–",
+          "65...66",
+          "63...66",
+          "56...64",
+          "53...62",
+          "45...55",
+          "32...52",
+          "22...43",
+          "13...34",
+          "11...26",
+          "2"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "65...66",
+          "63...65",
+          "56...63",
+          "53...62",
+          "44...55",
+          "35...51",
+          "31...43",
+          "3"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "64...66",
+          "63...66",
+          "56...65",
+          "52...63",
+          "44...54",
+          "4"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "64...65",
+          "55...62",
+          "5"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "63...65",
+          "6"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "7"
+        ],
+        [
+          "11...64",
+          "11...56",
+          "11...52",
+          "11...42",
+          "11...31",
+          "11...16",
+          "–",
+          "–",
+          "–",
+          "–",
+          "0"
+        ],
+        [
+          "65...66",
+          "61...66",
+          "53...66",
+          "43...66",
+          "32...65",
+          "21...62",
+          "11...56",
+          "11...46",
+          "11...34",
+          "11...16",
+          "1"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "66",
+          "63...66",
+          "61...66",
+          "51...64",
+          "35...62",
+          "21...56",
+          "2"
+        ],
+        [
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "65...66",
+          "63...66",
+          "61...66",
+          "3"
+        ]
+      ],
+      "notes": [
+        "Number of Flak Points",
+        "Each Target Group is attacked separately. Attacks against a Target Group comprised of Planes on Other Missions containing a multiple of twelve Bomber-Class or Transport-Class aircraft or any combination shift the Nr. of Flak Points one column to the right for each twelve aircraft exceeding twelve aircraft (i.e., 24 aircraft shift one column to the right)."
+      ],
+      "uncertainties": []
+    },
+    "50.2": {
+      "title": "AMMUNITION CONSUMPTION RATES TABLE",
+      "groups": [
+        {
+          "label": "Logistics Game Played",
+          "first_row": 1,
+          "last_row": 7
+        },
+        {
+          "label": "Logistics Game Abstracted",
+          "first_row": 8,
+          "last_row": 14
+        }
+      ],
+      "columns": [
+        "Action",
+        "Ammo"
+      ],
+      "rows": [
+        [
+          "Barrage",
+          "4"
+        ],
+        [
+          "Anti-armor",
+          "3"
+        ],
+        [
+          "Close Assault: Armor-class, Gun-class, MG-inf, HvyWpn-inf",
+          "2"
+        ],
+        [
+          "Anti-air at single target group",
+          "2"
+        ],
+        [
+          "Rearm any portion of a squadron’s planes’ tacair rating",
+          "1"
+        ],
+        [
+          "Rearm one plane with bombs, torpedoes, or mines",
+          "1"
+        ],
+        [
+          "Engage in air-to-air combat and/or strafe",
+          "TacAir Bombload"
+        ],
+        [
+          "Barrage: Phasing Battalion-Eq",
+          "4"
+        ],
+        [
+          "Barrage: non-Phasing Battalion-Eq",
+          "2"
+        ],
+        [
+          "Assault: Phasing Battalion-Eq",
+          "1"
+        ],
+        [
+          "Assault: non-Phasing Battalion-Eq",
+          "1"
+        ],
+        [
+          "Anti-air Fire: Gun-class unit at a single target group",
+          "1"
+        ],
+        [
+          "Rearm any portion of a non-fighter squadron’s tacair ratings and bombload",
+          "1"
+        ],
+        [
+          "Flight by a non-fighter plane",
+          "Bombload"
+        ]
+      ],
+      "notes": [
+        "Ammo = If the logistics game is being played, the number of Ammo Points that must be expended in order for one TOE Strength Point to perform the action. If the Logistics Game is being abstracted, the number of Ammo Points that must be expended for the unit to perform the action."
+      ],
+      "uncertainties": []
+    },
+    "58.5": {
+      "title": "ABSTRACT TRUCK LOSS CHART",
+      "groups": [],
+      "columns": [
+        "Year",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "July",
+        "Aug",
+        "Sept",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "rows": [
+        [
+          "1940",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "6/2",
+          "5/3",
+          "4/4"
+        ],
+        [
+          "1941",
+          "2/3",
+          "2/3",
+          "10/1",
+          "9/2",
+          "7/3",
+          "5/4",
+          "4/3",
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/5",
+          "3/4"
+        ],
+        [
+          "1942",
+          "2/4",
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "3/4",
+          "4/6",
+          "3/5"
+        ],
+        [
+          "1943",
+          "2/4",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–"
+        ]
+      ],
+      "notes": [
+        "Nr/ = Percentage of Commonwealth Motorization Points in N. Africa that are destroyed.",
+        "/Nr = Percentage of Axis Motorization Points in N. Africa (Tripoli/Tunis/etc are part of N. Africa) that are destroyed."
+      ],
+      "uncertainties": []
+    }
+  }
+}
