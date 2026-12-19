@@ -1,6 +1,7 @@
 //! Stateless policies for the single-order movement fixture.
 #![forbid(unsafe_code)]
 
+pub mod capacity;
 pub mod commander;
 pub mod movement;
 pub mod stop_status;
