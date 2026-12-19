@@ -1,0 +1,965 @@
+{
+  "rule-8-7": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          397,
+          496,
+          574,
+          516
+        ],
+        "verbatim": "[8.7] RAIL MOVEMENT OF LAND UNITS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "subject",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "§8.7 concerns Rail Movement of Land Units.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy uses title case for the all-capitals heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-71": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          397,
+          518,
+          574,
+          610
+        ],
+        "verbatim": "[8.71] There are two rail lines in the game. The Alexandria-Mersa Matruh line is an active railroad. It may be extended by construction (see Case 24.6) and may be used only by the Commonwealth Player, regardless of the strategic situation. The Soluch-Benghazi-Barce rail line is on the game-map solely for historical purposes; it may not be used for anything and has no effect whatsoever on terrain or movement. (It was used by the Italians in 1940, but not in any way as to affect the game.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lines",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Of the two rail lines, Alexandria-Mersa Matruh is active and Soluch-Benghazi-Barce is historical only.",
+        "scope": "Rail lines on the game-map",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "extension",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Extend the active line by construction under §24.6.",
+        "scope": "Rail lines on the game-map",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Railroad construction",
+        "preconditions": null,
+        "legal_choices": [
+          "Extend the Alexandria-Mersa Matruh line."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exclusive-use",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The printed case reserves use of the active line to the Commonwealth regardless of the strategic situation.",
+        "scope": "Rail lines on the game-map",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Any use of the active railroad",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The separate September clarification allows Axis use under §54.4."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "defunct-line",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Neither side may use the Soluch-Benghazi-Barce line for any purpose.",
+        "scope": "Rail lines on the game-map",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Ignore the line for terrain and movement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "historical-use",
+        "readings": [
+          "body"
+        ],
+        "modality": "commentary",
+        "normalized": "Italian use of the defunct line in 1940 had no effect on the game.",
+        "scope": "Rail lines on the game-map",
+        "actor": null,
+        "timing": "1940",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-6",
+        "relation": "explicit",
+        "reason": "Construction and repair of railroads, including the status of the defunct line."
+      },
+      {
+        "target": "rule-54-4",
+        "relation": "context",
+        "reason": "Conditional Axis use of the Commonwealth railroad requires control and imported rolling stock. The Barce line remains unusable."
+      },
+      {
+        "target": "rule-54-46",
+        "relation": "context",
+        "reason": "Extends Commonwealth rail rules to Axis use in the logistics rules."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, [217,430,392,467] pt, clarifies Axis access under §54.4 and attributes the contradiction to a late addition at press. Retyping index sep1979-022 locates this on p. 1, column 3."
+    ],
+    "issues": [
+      {
+        "id": "axis-access",
+        "reading": "body",
+        "description": "The absolute Commonwealth restriction conflicts with §54.4. September clarification sep1979-022 expressly recognizes §54.4.",
+        "alternatives": [
+          "Apply §8.71 alone and exclude the Axis.",
+          "Allow conditional Axis access under §54.4 where applicable, retaining the ban on the historical line."
+        ],
+        "proposed": null,
+        "impact": "Determines which side can operate the active railroad in each ruleset.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-72": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          397,
+          611,
+          574,
+          693
+        ],
+        "verbatim": "[8.72] The Commonwealth Player may use Rail Movement once per Operations Stage, in the Commonwealth Rail Movement Phase. He may transport units and/or supplies, and he may move one “stack” of these any distance along the rail line in each direction. Thus, a unit may be moved west from Alexandria to any rail hex along a finished rail line as far as (eventually) Tobruk, and supplies in Tobruk may be moved east to Matruh.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "frequency",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use Rail Movement once per Operations Stage.",
+        "scope": "Commonwealth rail frequency, traffic and distance",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Use or forgo Rail Movement."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§54.34 reserves one declared Operations Stage per calendar month for railroad water when using the logistics rules."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "traffic",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Move one stack any distance along the rail line in each direction.",
+        "scope": "Commonwealth rail frequency, traffic and distance",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Transport units and/or supplies.",
+          "Move west, east or in both directions."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§54.31–§54.33 restrict the composition of loads in the logistics rules."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "two-directions",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Send a unit west from Alexandria to any rail hex on the finished line, eventually as far as Tobruk, and supplies east from Tobruk to Matruh.",
+        "scope": "Commonwealth rail frequency, traffic and distance",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": [
+          "The railroad is complete over the distances used."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "The Land Game sequence assigns this phase to Commonwealth Player A."
+      },
+      {
+        "target": "rule-8-74",
+        "relation": "context",
+        "reason": "Restates the separate directional allowances."
+      },
+      {
+        "target": "rule-54-31",
+        "relation": "context",
+        "reason": "Bars simultaneous transport of personnel and supplies."
+      },
+      {
+        "target": "rule-54-32",
+        "relation": "context",
+        "reason": "Allows different cargoes in opposite directions."
+      },
+      {
+        "target": "rule-54-33",
+        "relation": "context",
+        "reason": "Limits supplies to one type at a time."
+      },
+      {
+        "target": "rule-54-34",
+        "relation": "context",
+        "reason": "Requires monthly suspension for water transport."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR renders “east to” as “eas/to” and uses paired single quotes around “stack”."
+    ],
+    "issues": [
+      {
+        "id": "mixed-load",
+        "reading": "body",
+        "description": "The phrase “units and/or supplies” does not say whether one stack can combine both. The example separates directions and §§54.31–54.32 distinguish simultaneous carriage from opposite directions.",
+        "alternatives": [
+          "Allow mixed stacks under the land case alone.",
+          "Read “and/or” across the two directions and separate personnel from supplies in each load."
+        ],
+        "proposed": null,
+        "impact": "Changes what can be carried in a single direction.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-73": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 15,
+        "column": 3,
+        "box_pt": [
+          397,
+          694,
+          574,
+          768
+        ],
+        "verbatim": "[8.73] To use Rail Movement a unit must start the Operations Stage on a rail hex, it may not have expended any CP’s for any other reason during that Operations Stage, and it may not be in an Enemy ZOC. The unit is then moved to the desired point along the line where it stops. It may not enter an Enemy ZOC or Enemy-occupied hex at any time while using Rail Movement.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "origin",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Begin the Operations Stage on a rail hex.",
+        "scope": "Unit eligibility and route",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Start of the Operations Stage",
+        "preconditions": [
+          "The unit is to travel by rail."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "prior-expenditure",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit that has spent CPs for any other reason during this Operations Stage cannot use Rail Movement.",
+        "scope": "Unit eligibility and route",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": [
+          "The unit has already spent CPs for another reason this stage."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "origin-control",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit may not be in an Enemy ZOC when taking Rail Movement.",
+        "scope": "Unit eligibility and route",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "When starting Rail Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "destination",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Move along the line and stop at the chosen point.",
+        "scope": "Unit eligibility and route",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Select a destination on the rail line."
+        ],
+        "costs": null,
+        "effects": [
+          "The unit stops there."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never enter an Enemy ZOC or Enemy-occupied hex while using Rail Movement.",
+        "scope": "Unit eligibility and route",
+        "actor": [
+          "Unit"
+        ],
+        "timing": "Throughout Rail Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-77",
+        "relation": "context",
+        "reason": "The pickup rule refers to any CP expenditure in the Operational Stage."
+      },
+      {
+        "target": "rule-8-11",
+        "relation": "context",
+        "reason": "The general rule says all movement expends CPs."
+      },
+      {
+        "target": "rule-6-24",
+        "relation": "context",
+        "reason": "Compare the RP awards for no CP expenditure and victorious Close Assault with the later rail exclusion."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR joins “on a” as “ona”.",
+      "September 1979 print (spi-sep1979-scan, SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1, column 2, [217,468,392,498] pt, adds that units travelling by railroad may earn no re-organization points in that Stage. Retyping index sep1979-023 is on p. 1, column 3."
+    ],
+    "issues": [
+      {
+        "id": "rail-reorganization",
+        "reading": "body",
+        "description": "The September additional rule (sep1979-023) excludes all RP earnings in the Stage of rail travel. The original §8.73 has no such exclusion.",
+        "alternatives": [
+          "Assess RP eligibility under the original §6.24 criteria.",
+          "Apply the September exclusion to every RP award in the Stage of rail travel."
+        ],
+        "proposed": null,
+        "impact": "Changes potential Cohesion recovery for rail travelers.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-74": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          33,
+          29,
+          212,
+          76
+        ],
+        "verbatim": "[8.74] The Commonwealth Player may use his railroad lines once in each direction. I.e., he may carry one unit (or stack) as far as he wishes in an easterly direction and another stack (or perhaps supplies) as far as he wishes in a westerly direction.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "directions",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Use the railroad once in each direction.",
+        "scope": "Directional use of the railroad",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": [
+          "Use one eastbound movement.",
+          "Use one westbound movement.",
+          "Use both."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "loads",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Carry one unit or stack as far east as desired and another stack or supplies as far west as desired.",
+        "scope": "Directional use of the railroad",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-72",
+        "relation": "context",
+        "reason": "Sets the Operations Stage and phase, with the converse example of westbound unit and eastbound supplies."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR opens the case label with a brace instead of a square bracket."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-75": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          33,
+          78,
+          212,
+          123
+        ],
+        "verbatim": "[8.75] The maximum number of Stacking Points that may be carried by Rail Movement is two. (Thus large Brigades must be broken down for Rail Movement). For supply maximums, see Section 49.3.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capacity",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Carry at most two Stacking Points by Rail Movement.",
+        "scope": "Rail load limits",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Rail capacity",
+            "quantity": "2",
+            "unit": "Stacking Points",
+            "per": "maximum carried by Rail Movement"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigades",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Break down large Brigades for Rail Movement.",
+        "scope": "Rail load limits",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Before carriage",
+        "preconditions": [
+          "A large Brigade is to travel by rail."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "supplies",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "The printed supply maximums reference is Section 49.3.",
+        "scope": "Rail load limits",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-49-3",
+        "relation": "explicit",
+        "reason": "Printed reference for supply maximums. The indexed section concerns evaporation and spillage."
+      },
+      {
+        "target": "rule-32-34",
+        "relation": "context",
+        "reason": "Land rules allow two real and/or dummy supply units as the total load in one direction for an Operation Stage."
+      },
+      {
+        "target": "rule-54-32",
+        "relation": "context",
+        "reason": "Logistics gives 1500 tons per Operations Stage in either direction."
+      },
+      {
+        "target": "rule-8-77",
+        "relation": "context",
+        "reason": "Stacking limits apply throughout pickups and drop-offs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR reads “49,3”. The scan prints “49.3”."
+    ],
+    "issues": [
+      {
+        "id": "supply-reference",
+        "reading": "body",
+        "description": "Printed §49.3 does not give rail supply maximums. §§32.34 and 54.32 give limits in different units.",
+        "alternatives": [
+          "Use the §32.34 supply-unit limit for Land Game loads.",
+          "Use the §54.32 tonnage limit when applying logistics."
+        ],
+        "proposed": null,
+        "impact": "The printed citation alone cannot identify the applicable supply limit or its unit.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-76": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          33,
+          125,
+          212,
+          171
+        ],
+        "verbatim": "[8.76] Rail hexes that have been destroyed by bombing, etc. may not be entered by Rail Movement until they are repaired. Likewise, the rail hexes not yet in existence (8.47) can not be used until they have been constructed (see Case 24.6).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "damage",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not enter a destroyed rail hex by Rail Movement until repaired.",
+        "scope": "Railroad availability",
+        "actor": [
+          "Rail user"
+        ],
+        "timing": "During Rail Movement",
+        "preconditions": [
+          "Bombing or another cause destroyed the rail hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "construction",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not use rail hexes that have yet to be constructed.",
+        "scope": "Railroad availability",
+        "actor": [
+          "Rail user"
+        ],
+        "timing": "Until construction is complete",
+        "preconditions": [
+          "The rail hex does not yet exist."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-47",
+        "relation": "explicit",
+        "reason": "Unconstructed railroads are ignored for all purposes."
+      },
+      {
+        "target": "rule-24-6",
+        "relation": "explicit",
+        "reason": "Building and repairing railroads."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-8-77": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          33,
+          173,
+          212,
+          220
+        ],
+        "verbatim": "[8.77] Units may be picked up and dropped off anywhere along a rail line, as long as the Stacking and directional restrictions are always observed and no unit using rail has expended CP’s in that Operational Stage.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stops",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Pick up and drop off units anywhere along the rail line.",
+        "scope": "Intermediate pickup and drop-off",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Commonwealth Rail Movement Phase",
+        "preconditions": [
+          "Observe the Stacking and directional limits at all times.",
+          "No unit using rail has expended CPs in that Operational Stage."
+        ],
+        "legal_choices": [
+          "Pick up units along the route.",
+          "Drop off units along the route."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-73",
+        "relation": "context",
+        "reason": "Stage-start rail location, prior CP expenditure for any other reason and Enemy ZOC restrictions."
+      },
+      {
+        "target": "rule-8-74",
+        "relation": "context",
+        "reason": "Once per direction."
+      },
+      {
+        "target": "rule-8-75",
+        "relation": "context",
+        "reason": "Two Stacking Points maximum."
+      },
+      {
+        "target": "rule-8-11",
+        "relation": "context",
+        "reason": "All movement expends CPs under the general rule."
+      },
+      {
+        "target": "rule-54-35",
+        "relation": "context",
+        "reason": "Separate logistics rule for unloading supplies and prohibiting further movement that Operations Stage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Raw OCR prefixes the label with a dash. A small speck precedes the bracket. The case prints “Operational Stage” where §8.73 uses “Operations Stage”."
+    ],
+    "issues": [
+      {
+        "id": "rail-cp",
+        "reading": "body",
+        "description": "§8.77 says no CPs expended, §8.73 qualifies expenditure with “for any other reason” and §8.11 says all movement expends CPs. No rail CP amount appears here.",
+        "alternatives": [
+          "Treat the restriction as a check before pickup, leaving the cost of rail travel unspecified.",
+          "Treat absence of CP expenditure as a continuing condition throughout rail movement, requiring an exception to the general movement rule."
+        ],
+        "proposed": null,
+        "impact": "Affects eligibility during intermediate stops and whether rail travel itself consumes CPs.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-8-78": {
+    "author": "rail-movement-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 16,
+        "column": 1,
+        "box_pt": [
+          33,
+          222,
+          212,
+          250
+        ],
+        "verbatim": "[8.78] No Rail hex west of any rail hex occupied by an Axis combat unit may be used by the Allied Player for Railroad Movement.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cutoff",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "The Allied Player may not use any Rail hex west of any rail hex occupied by an Axis combat unit.",
+        "scope": "Allied Railroad Movement west of Axis occupation",
+        "actor": [
+          "Allied Player"
+        ],
+        "timing": "During Railroad Movement",
+        "preconditions": [
+          "An Axis combat unit occupies a rail hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exclude all rail hexes west of that occupied hex from Allied Railroad Movement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-73",
+        "relation": "context",
+        "reason": "Separately prohibits entry into the occupied hex and Enemy ZOCs."
+      },
+      {
+        "target": "rule-54-41",
+        "relation": "context",
+        "reason": "Axis control for railroad use is distinct from current occupation by an Axis combat unit."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
