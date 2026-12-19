@@ -290,7 +290,7 @@
           "examples"
         ],
         "modality": "guidance",
-        "normalized": "Devise an overall plan, supervise its execution and resolve disagreements promptly.",
+        "normalized": "Devise an overall plan, supervise its execution and resolve disagreements decisively and forthrightly.",
         "scope": "Suggested playtest division of responsibilities per side.",
         "actor": [
           "Commander-in-Chief"
@@ -497,7 +497,7 @@
     "addenda": null,
     "discrepancies": [
       "A short mark appears before “the” in “in -the desert” on the scan. The reading copy joins it to “in”. The operative wording and the printed numbers 1, -10 and -26 agree with the scan.",
-      "The second paragraph ends with “disintegrated”, even though the earlier term is “Disorganized”. Both readings are retained."
+      "The final parenthesis uses “disintegrated”, even though the earlier term is “Disorganized”. Both readings are retained."
     ],
     "issues": [
       {

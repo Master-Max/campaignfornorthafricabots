@@ -24,3 +24,7 @@ Review digest `963c62f3f337e27387b0ce09b840c3c54a5939959c54c2d0d1c48af45d38a657`
 ## Addenda and limits
 
 [Page 45](../source/CampaignNorthAfrica.pdf#page=45) and [page 46](../source/CampaignNorthAfrica.pdf#page=46) contain no direct amendment to either case. Page 45, §§3.6–3.62, limits knowledge of opposing counters to expressly allowed information. The chief’s intelligence duties confer no additional access. The counter corrections do not settle either Pasta Point question. Related rules outside the cited regions remain unchecked. No evidence status, issue disposition or gate changed.
+
+## Follow-up revision
+
+The next revision restored “decisively and forthrightly” in `plan` and identified the final parenthesis without implying a paragraph break. The digests above identify the earlier reviewed text. Both current annotations still require independent acceptance. The two §52.6 questions remain open.
