@@ -12,7 +12,7 @@ Use [extracted documents](index.md#choose-evidence-first) for all agents, includ
 
 Assign a blind case designer in parallel with implementation. Verify the claim, arrange [fresh independent review](review-assignments.md#review-a-rust-mechanic), fix and recheck findings. After bounded acceptance, exercise a basic policy through an authorized seat. Check automatic effects through a downstream policy. Recheck joined state, conservation, atomic rejection, privacy and replay. Keep chart extraction moving alongside the engine and track disputed interpretations in the [ambiguity register](ambiguities.md).
 
-For scenario and interaction tests, use simple repeatable bots that respond to the current seat view. Vary the starting state, check the choices and replay the recorded decisions deterministically. Keep scripted moves for focused rule checks, prior regressions and negative cases. The [one-stop rehearsal](#one-stop-land-rehearsal) is the regression for the commander policy upgrade.
+For scenario and interaction tests, use simple repeatable bots that respond to the current seat view. Vary the starting state, check the choices and replay the recorded decisions deterministically. Keep scripted moves for focused rule checks, prior regressions and negative cases. Compare the [one-stop rehearsal](#one-stop-land-rehearsal) with the [seeded schedule and seat tests](#seat-and-schedule-replays).
 
 ### Where review stands
 
@@ -220,4 +220,24 @@ The initial public checkpoint `89413af` passed the full suite. The local policy 
 
 At clock revision 58 the Commonwealth A10 reaches B1225 in Normal weather after six Clear entries. It spends 12 CP and 6 Fuel Points, accumulates 24 BP and breaks on sequential roll 54. The schedule and stop replay match. Other phases use scripted acknowledgments. Repeat eligibility is assumed and a second move after the unit’s own stop remains untested.
 
-The commander upgrade will exercise decisions across varied starting states. The [supply policies](../bots/tests/supply.rs) at `99e8c3d` remain in review. Independent cases for [Land mechanics](../engine/fixtures/land-costs.md), [logistics and airfields](../engine/fixtures/logistics-costs.md) and [campaign boundaries](../engine/fixtures/campaign-boundaries.md) support the next verification work. No gate changed.
+### Seat and schedule replays
+
+2026-12-19 · The lead accepted [seat movement](../bots/tests/seat_move.rs) at `660e0a9` for one tank on the Clear patch. The seat chooses among visible goals. Destination stacking, authenticated orders, retry and recovery produce one effective stop. The owner sees numbered repair facts after a breakdown. Logging across windows, moving stacks and durable history remain open.
+
+The [seeded Land schedule](../bots/tests/land_turn.rs) at `29ab004` passed for a single movement stop with other work scripted. The paper trace remains a separate regression. These are bounded interactions. No complete playthrough or gate passed.
+
+### Campaign inputs and ending
+
+2026-12-19 · At `b76c66d` the lead accepted [atlas geometry](../engine/src/board.rs) `aa005ff` for identity and adjacency, the [calendar](../engine/src/calendar.rs) `7b16bce` for turns 1–111 with [alternative seasons and date caveats](../data/ambiguities/calendar.json), and the [owner roster](../engine/src/roster.rs) `a4ba504` for ten provisional opening records. Terrain permission, a seasonal ruling and complete setup remain open. [Campaign ending and scoring](../engine/src/victory.rs) passed for host-supplied facts including the [withdrawal correction](../engine/tests/withdrawals.rs) `2e0b6b8`. See the [independent boundary cases](../engine/fixtures/campaign-boundaries.md).
+
+### Land costs and repeated stops
+
+2026-12-19 · The lead accepted the [Land cases](../engine/fixtures/land-costs.md) for practice policies within four limits. Stage spending covers ordinary units and leaves fractional DP rounding open. Ordinary contact excludes post-assault contact without a ZOC. Assault or probe morale preserves the missing roll 56 at −4. Construction covers one new fort or mine project on undisputed terrain, excluding city rebuilds and simultaneous work.
+
+[Repeated stops](../engine/src/transit.rs) at `28aa216` remain provisional. A Valentine with 6 FP taking three Clear entries twice would need 12 FP billed separately or 9 FP accumulated. Both reject the second move. Strict mode reported `UnresolvedFuelSegments` instead of insufficient fuel. Recheck the correction at `087a7bc` against the 9 FP case, where the readings disagree, before a bot relies on the rejection reason. The [general fuel dispute](ambiguities.md) remains open.
+
+### Supply and capacity policies
+
+2026-12-19 · The lead accepted [fuel F1–F4 and ammunition A1, A2 and A4](../engine/fixtures/logistics-costs.md) for practice policies. Supply whole-point fuel bills externally. Ammunition surrender case A3 still needs combat and contact. [Isolated policies](../bots/tests/capacity.rs) at `d581f27` passed for one fixed-efficiency port interval and one land airfield readiness window. Neither has joined the campaign.
+
+[Water and truck policies](../bots/tests/supply.rs) at `af18478` passed except for replay from recorded decisions. The lead accepted the correction at `9ded68b` after independent recheck of all nine tests, including replay of recorded goals and private well draws without disclosure to the opposing seat. Same-stage reload and draw-to-dump integration remain open. No gate changed.
