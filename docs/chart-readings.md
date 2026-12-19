@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query 45 lookup IDs under 44 chart titles on [PDF pp. 96–106](../source/CampaignNorthAfrica.pdf#page=96), [p. 109](../source/CampaignNorthAfrica.pdf#page=109) and [p. 138](../source/CampaignNorthAfrica.pdf#page=138). The two refit panels on p. 105 have separate IDs. Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
+Query 47 lookup IDs under 46 chart titles on [PDF pp. 96–106](../source/CampaignNorthAfrica.pdf#page=96), [pp. 109–110](../source/CampaignNorthAfrica.pdf#page=109) and [p. 138](../source/CampaignNorthAfrica.pdf#page=138). The two refit panels on p. 105 have separate IDs. Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -25,6 +25,9 @@ Query 45 lookup IDs under 44 chart titles on [PDF pp. 96–106](../source/Campai
 .venv/bin/python -m campaign.chart_readings --page 109
 .venv/bin/python -m campaign.chart_readings 54.17 1 3
 .venv/bin/python -m campaign.chart_readings 54.2 1 5
+.venv/bin/python -m campaign.chart_readings --page 110
+.venv/bin/python -m campaign.chart_readings 54.5 12 2
+.venv/bin/python -m campaign.chart_readings 55.3 4 5
 .venv/bin/python -m campaign.chart_readings --page 138
 .venv/bin/python -m campaign.chart_readings 4.47 14 10
 .venv/bin/python -m campaign.chart_readings 49.19 1 5
@@ -63,8 +66,9 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [105](../data/chart-readings/p105/assessment.json) | 24.18, 35.23, 38.37 A, 38.37 B, 45.6 | 21 | 101 | 12 | 19 |
 | [106](../data/chart-readings/p106/assessment.json) | 40.4, 42.27, 49.19, 41.39, 45.4, 46.4, 45.5 | 23 | 171 | 8 | 5 |
 | [109](../data/chart-readings/p109/assessment.json) | 52.7, 54.12, 54.17, 54.2 | 11 | 93 | 17 | 5 |
+| [110](../data/chart-readings/p110/assessment.json) | 54.5, 55.3 | 25 | 80 | 10 | 4 |
 | [138](../data/chart-readings/p138/assessment.json) | 4.47 | 32 | 320 | 4 | 1 |
-| **Total** | **45** | **407** | **2687** | **98** | **99** |
+| **Total** | **47** | **432** | **2767** | **108** | **103** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -184,6 +188,13 @@ The [assessment](../data/chart-readings/p109/assessment.json) checks [reader A](
 - **54.17** prints 33 under both −1 and 7. The separate `amended_cells` entries give 0 and 100 respectively under [September item 103](../data/external/sep1979-crosswalk.json). The note reads “1/3 or the unit’s Basic CPA”. Compare the [continuation of §54.14](../data/rules/logistics-continued.md) on PDF p. 74.
 - **54.2** has two Inf columns. Column 2 is under CPA. Column 5 falls under MAXIMUM TRANSPORT CAPACITY and TOE Strength Points. Nested cells return both labels in `group_headings` and the inner label in `group_heading`. The double dagger on Light Truck BAR leads to a printed example totaling 18 BP. Its terms add up to 10. The query preserves both readings.
 
+## Page 110
+
+The [assessment](../data/chart-readings/p110/assessment.json) checks [reader A](../data/chart-readings/p110/a.json) and [reader B](../data/chart-readings/p110/b.json) against the [shipping charts](../source/CampaignNorthAfrica.pdf#page=110). Both agree at all 80 positions. One lookup label and three marker spaces differ.
+
+- **54.5** prints four sets of headings. Select a row to see that group’s headings. The common names appear in `lookup_columns`. Rows 1–11 use tonnage and rows 12–15 use Stacking Points. The dagger qualifies the Interport 50. The double dagger on the truck row qualifies rail transport only.
+- **55.3** distinguishes inbound and outbound Stacking Points. Bardia and Sollum both print `0‡` for inbound shipping. The chart lists Tobruk at level 5 and spells the ship’s name San Girogio. Compare [§55.25](../data/rules/logistics-continued.md#rule-55-25) for the initial reduction. [September items 067, 069, 104 and 105](../data/external/sep1979-crosswalk.json) appear under `amendments`. The interval conflict with [§55.16](../data/rules/logistics-continued.md#rule-55-16) remains open.
+
 ## Page 138
 
 The [assessment](../data/chart-readings/p138/assessment.json) compares [reader A](../data/chart-readings/p138/a.json) and [reader B](../data/chart-readings/p138/b.json) with the [Commonwealth chart](../source/CampaignNorthAfrica.pdf#page=138) for [§4.47](../data/rules/land.md#rule-4-47). A row query returns `row_group_heading` for tanks, artillery, anti-tank or anti-air. The printed heading reads `Close Assasult Off/Def` while the key spells Assault correctly. The asterisk appears on BAR and three US tank names. The US tank note concerns battalion size.
@@ -194,6 +205,6 @@ The query keeps the [Scorpion addendum](../data/rules/land.md#addendum-23-15) an
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
 
-The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100–106, 109 and 138 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
+The checker verifies the archive PDF, the 3× RGB crop, both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Pages 100–106, 109–110 and 138 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
 Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.

@@ -42,6 +42,8 @@ PACKETS = {
                     "aa082b9f78c52255bf75bef4bad26f7358b0fe82684feef890ed97e2a7337101"),
     (109, "full"): (("52.7", "54.12", "54.17", "54.2"),
                     "3eff0c3eec196300951393146b075b8a1d8db7fa64a0a7ac97849ee7b90a5f4d"),
+    (110, "full"): (("54.5", "55.3"),
+                    "0e3048490933b5ea26b3c35d084a92efa172bf7f8eb2e50eabe43759bc8f7044"),
     (138, "full"): (("4.47",),
                     "583eb530e740409566f8dda8e67923897734ff1176b064bb2b20d7684e4142dd"),
 }
@@ -217,6 +219,17 @@ def check_notes(chart, spec):
 def layout(item, spec, left, right, out):
     """Check a recorded change and return the raw disagreement paths it consumes."""
     field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if (item["chart"], field) == ("54.5", "columns/1"):
+        require(left["columns"] == [a, "Equivalent"] and right["columns"] == [b, "Equivalent"]
+                and a == scan == "Item or transport" and b == "Item or method",
+                "equivalent weights lookup label")
+        return [field]
+    if item["chart"] == "55.3" and field in ("notes/4", "notes/5", "notes/6"):
+        index = int(field[-1]) - 1
+        require(left["notes"][index] == a == scan and right["notes"][index] == b
+                and a[0] == "*†‡"[index - 3] and b == a[0] + " " + a[1:],
+                "port marker spacing")
+        return [field]
     if (item["chart"], field) == ("4.47", "columns/8"):
         require(left["columns"][7] == right["columns"][7] == a == b == "Close Assault Off/Def"
                 and scan == "Close Assasult Off/Def", "printed assault heading")
@@ -510,6 +523,8 @@ def report(meta, charts, case=None, row=None, column=None):
     require(case in charts, "unknown chart")
     chart = charts[case]
     result.update(chart, case=case, **meta["charts"][case])
+    if case == "54.5":
+        result["lookup_columns"], result["columns"] = chart["columns"], []
     if "amendments" in meta:
         result["amendments"] = meta["amendments"]
     result["source"] = {"pdf": "source/CampaignNorthAfrica.pdf", "sha256": DIGEST,
@@ -524,16 +539,19 @@ def report(meta, charts, case=None, row=None, column=None):
         for group, (first, last) in zip(chart["groups"], result.get("row_group_spans", [])):
             if first <= row <= last:
                 result["row_group_heading"] = group["label"]
+                if case == "54.5":
+                    heading = group["label"].split(" — ", 1)[1]
+                    result["columns"] = heading.split(": ")[-1].split(" / ")
     if column is not None:
         require(row is not None and 1 <= column <= len(result["values"]), "invalid row/column")
         result.update(column=column, value=result["values"][column - 1])
-        headings = chart["columns"]
+        headings = result["columns"]
         for start in result.get("header_rows", [12] if case == "15.79" else []):
             if row >= start:
                 headings = chart["rows"][start - 1]
         result["heading"] = headings[column - 1] if headings else None
-        if "lookup_columns" in chart:
-            result["lookup_heading"] = chart["lookup_columns"][column - 1]
+        if "lookup_columns" in result:
+            result["lookup_heading"] = result["lookup_columns"][column - 1]
         labels = [label for label, (first, last) in zip(chart["groups"], result["group_spans"])
                   if first <= column <= last]
         if labels:

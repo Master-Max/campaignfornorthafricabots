@@ -119,6 +119,7 @@ class AdditionalReadings(unittest.TestCase):
         cls.p105 = cr.load(105)
         cls.p106 = cr.load(106)
         cls.p109 = cr.load(109)
+        cls.p110 = cr.load(110)
         cls.p138 = cr.load(138)
         cls.lower = cr.load(97, panel="lower")
 
@@ -134,6 +135,7 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p105, (5, 21, 101, 12, 19, 11, 0)),
                                  (self.p106, (7, 23, 171, 8, 5, 5, 0)),
                                  (self.p109, (4, 11, 93, 17, 5, 5, 0)),
+                                 (self.p110, (2, 25, 80, 10, 4, 4, 0)),
                                  (self.p138, (1, 32, 320, 4, 1, 2, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
@@ -162,7 +164,8 @@ class AdditionalReadings(unittest.TestCase):
                                   ("45.4", 106, "full"), ("46.4", 106, "full"),
                                   ("45.5", 106, "full"), ("52.7", 109, "full"),
                                   ("54.12", 109, "full"), ("54.17", 109, "full"),
-                                  ("54.2", 109, "full"), ("4.47", 138, "full")):
+                                  ("54.2", 109, "full"), ("54.5", 110, "full"),
+                                  ("55.3", 110, "full"), ("4.47", 138, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -778,6 +781,27 @@ class AdditionalReadings(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "truck group spans"):
             list(cr.fields(raw, chart))
 
+    def test_shipping_equivalents_and_port_limits(self):
+        chart = cr.report(*self.p110, "54.5")
+        self.assertEqual(chart["columns"], [])
+        self.assertEqual(chart["lookup_columns"], ["Item or transport", "Equivalent"])
+        for row, left in ((1, "One Point Of"), (7, "One Replacement Point By"),
+                          (10, "Truck/Motorization Point by"), (12, "Railroad/Interport")):
+            cell = cr.report(*self.p110, "54.5", row, 1)
+            self.assertEqual((cell["heading"], cell["lookup_heading"]), (left, "Item or transport"))
+            self.assertEqual(cell["columns"][1], "Equivalent Tonnage" if row < 12
+                             else "Stacking Point Equivalent")
+        self.assertEqual([r[1] for r in chart["rows"][:4]], ["4", "1/8", "1", "1/6"])
+        self.assertEqual([r[1] for r in chart["rows"][8:11]], ["n/a (see below)", "50†", "P"])
+        self.assertEqual(chart["rows"][11], ["Truck/Motorization Point‡", "1/10"])
+        ports = cr.report(*self.p110, "55.3")
+        self.assertEqual(ports["columns"][2:4], ["Stacking Points In", "Stacking Points Out"])
+        self.assertEqual(ports["rows"][3], ["Tobruk†", "5", "1", "3", "1,700"])
+        self.assertEqual([r[2] for r in ports["rows"][-4:]], ["0‡", "0‡", "na", "na"])
+        self.assertEqual([s[:2] for s in ports["notes"][3:]], ["*M", "†B", "‡A"])
+        self.assertEqual(ports["rule_conflict"]["status"], "unresolved")
+        self.assertIn("1,530", ports["amendments"]["sep1979-067"])
+
     def test_commonwealth_weapon_groups(self):
         for first, last, name in ((1, 14, "Tank Weapon Systems"), (15, 26, "Artillery"),
                                   (27, 30, "Anti-tank"), (31, 32, "Anti-air")):
@@ -803,7 +827,7 @@ class AdditionalReadings(unittest.TestCase):
 
     def test_scan_decisions_and_frozen_captures(self):
         packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
-                   self.p109, self.p138)
+                   self.p109, self.p110, self.p138)
         for meta, result in packets:
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
