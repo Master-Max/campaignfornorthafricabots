@@ -1,0 +1,1361 @@
+{
+  "schema": 1,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "index_sha256": "389e682b680570a0aa19d3bf953748881c27abc0e592f77213ac644d83a826bc",
+  "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
+  "total": 1765,
+  "status": {
+    "indexed": 1763,
+    "draft": 1,
+    "disputed": 1,
+    "reviewed": 0
+  },
+  "kind": {
+    "rule": 1737,
+    "addendum": 21,
+    "chart": 7
+  },
+  "clauses": 13,
+  "open_issues": 2,
+  "sections": {
+    "1": {
+      "title": "INTRODUCTION",
+      "anchor": "rule-1-0",
+      "pages": [
+        4
+      ],
+      "total": 1,
+      "status": {
+        "indexed": 1,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "2": {
+      "title": "HOW TO PLAY THE GAME",
+      "anchor": "rule-2-0",
+      "pages": [
+        4
+      ],
+      "total": 5,
+      "status": {
+        "indexed": 4,
+        "draft": 1,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 5
+      },
+      "clauses": 9,
+      "open_issues": 0
+    },
+    "3": {
+      "title": "GLOSSARY AND UNIT DEFINITIONS",
+      "anchor": "rule-3-0",
+      "pages": [
+        5,
+        6,
+        7,
+        45
+      ],
+      "total": 20,
+      "status": {
+        "indexed": 20,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 15,
+        "addendum": 5
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "4": {
+      "title": "GAME EQUIPMENT",
+      "anchor": "rule-4-0",
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "total": 27,
+      "status": {
+        "indexed": 27,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 27
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "5": {
+      "title": "THE SEQUENCE OF PLAY (Land Game)",
+      "anchor": "rule-5-0",
+      "pages": [
+        11
+      ],
+      "total": 3,
+      "status": {
+        "indexed": 3,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 3
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "6": {
+      "title": "THE CAPABILITY POINT SYSTEM",
+      "anchor": "rule-6-0",
+      "pages": [
+        12,
+        13
+      ],
+      "total": 20,
+      "status": {
+        "indexed": 20,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 20
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "7": {
+      "title": "INITIATIVE",
+      "anchor": "rule-7-0",
+      "pages": [
+        13
+      ],
+      "total": 9,
+      "status": {
+        "indexed": 9,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 9
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "8": {
+      "title": "LAND MOVEMENT",
+      "anchor": "rule-8-0",
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        70,
+        71
+      ],
+      "total": 82,
+      "status": {
+        "indexed": 82,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 80,
+        "chart": 2
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "9": {
+      "title": "STACKING",
+      "anchor": "rule-9-0",
+      "pages": [
+        16,
+        17
+      ],
+      "total": 25,
+      "status": {
+        "indexed": 25,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 25
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "10": {
+      "title": "ZONES OF CONTROL",
+      "anchor": "rule-10-0",
+      "pages": [
+        17,
+        18
+      ],
+      "total": 25,
+      "status": {
+        "indexed": 25,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 25
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "11": {
+      "title": "THE COMBAT SYSTEM",
+      "anchor": "rule-11-0",
+      "pages": [
+        18,
+        19
+      ],
+      "total": 25,
+      "status": {
+        "indexed": 25,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 25
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "12": {
+      "title": "BARRAGE (Artillery Combat)",
+      "anchor": "rule-12-0",
+      "pages": [
+        19,
+        20,
+        21,
+        45
+      ],
+      "total": 39,
+      "status": {
+        "indexed": 39,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 36,
+        "addendum": 3
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "13": {
+      "title": "RETREAT BEFORE ASSAULT",
+      "anchor": "rule-13-0",
+      "pages": [
+        21
+      ],
+      "total": 11,
+      "status": {
+        "indexed": 11,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 11
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "14": {
+      "title": "ANTI-ARMOR COMBAT",
+      "anchor": "rule-14-0",
+      "pages": [
+        21,
+        22,
+        45
+      ],
+      "total": 38,
+      "status": {
+        "indexed": 38,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 35,
+        "addendum": 3
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "15": {
+      "title": "CLOSE ASSAULT",
+      "anchor": "rule-15-0",
+      "pages": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "total": 66,
+      "status": {
+        "indexed": 66,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 66
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "16": {
+      "title": "PATROLS AND RECONNAISSANCE",
+      "anchor": "rule-16-0",
+      "pages": [
+        26,
+        27,
+        45
+      ],
+      "total": 35,
+      "status": {
+        "indexed": 35,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 34,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "17": {
+      "title": "MORALE",
+      "anchor": "rule-17-0",
+      "pages": [
+        27,
+        28
+      ],
+      "total": 28,
+      "status": {
+        "indexed": 28,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 28
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "18": {
+      "title": "RESERVE STATUS",
+      "anchor": "rule-18-0",
+      "pages": [
+        28
+      ],
+      "total": 14,
+      "status": {
+        "indexed": 14,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 14
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "19": {
+      "title": "ORGANIZATION AND REORGANIZATION",
+      "anchor": "rule-19-0",
+      "pages": [
+        28,
+        29,
+        30,
+        31,
+        45
+      ],
+      "total": 59,
+      "status": {
+        "indexed": 59,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 58,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "20": {
+      "title": "REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS",
+      "anchor": "rule-20-0",
+      "pages": [
+        31,
+        32,
+        45
+      ],
+      "total": 54,
+      "status": {
+        "indexed": 54,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 53,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "21": {
+      "title": "BREAKDOWN",
+      "anchor": "rule-21-0",
+      "pages": [
+        32,
+        33,
+        34,
+        45
+      ],
+      "total": 49,
+      "status": {
+        "indexed": 49,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 46,
+        "addendum": 3
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "22": {
+      "title": "REPAIR",
+      "anchor": "rule-22-0",
+      "pages": [
+        34,
+        35
+      ],
+      "total": 39,
+      "status": {
+        "indexed": 39,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 39
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "23": {
+      "title": "ENGINEERS",
+      "anchor": "rule-23-0",
+      "pages": [
+        35,
+        36,
+        45
+      ],
+      "total": 14,
+      "status": {
+        "indexed": 14,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 13,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "24": {
+      "title": "CONSTRUCTION",
+      "anchor": "rule-24-0",
+      "pages": [
+        36,
+        37,
+        45
+      ],
+      "total": 68,
+      "status": {
+        "indexed": 68,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 67,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "25": {
+      "title": "FORTIFICATIONS",
+      "anchor": "rule-25-0",
+      "pages": [
+        38
+      ],
+      "total": 13,
+      "status": {
+        "indexed": 13,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 13
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "26": {
+      "title": "MINEFIELDS",
+      "anchor": "rule-26-0",
+      "pages": [
+        38
+      ],
+      "total": 14,
+      "status": {
+        "indexed": 14,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 14
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "27": {
+      "title": "DESERT RAIDERS & COMMANDOS",
+      "anchor": "rule-27-0",
+      "pages": [
+        38,
+        39,
+        40,
+        45
+      ],
+      "total": 62,
+      "status": {
+        "indexed": 62,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 61,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "28": {
+      "title": "PRISONERS",
+      "anchor": "rule-28-0",
+      "pages": [
+        40
+      ],
+      "total": 18,
+      "status": {
+        "indexed": 18,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 18
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "29": {
+      "title": "WEATHER",
+      "anchor": "rule-29-0",
+      "pages": [
+        41
+      ],
+      "total": 28,
+      "status": {
+        "indexed": 28,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 28
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "30": {
+      "title": "THE MEDITERRANEAN FLEET (Commonwealth)",
+      "anchor": "rule-30-0",
+      "pages": [
+        41,
+        42,
+        45
+      ],
+      "total": 45,
+      "status": {
+        "indexed": 45,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 44,
+        "addendum": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "31": {
+      "title": "ROMMEL",
+      "anchor": "rule-31-0",
+      "pages": [
+        42
+      ],
+      "total": 1,
+      "status": {
+        "indexed": 1,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "32": {
+      "title": "ABSTRACT LOGISTICS AND AIR RULES",
+      "anchor": "rule-32-0",
+      "pages": [
+        43,
+        44,
+        45
+      ],
+      "total": 61,
+      "status": {
+        "indexed": 61,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 61
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "33": {
+      "title": "SEQUENCE OF PLAY (Air Game)",
+      "anchor": "rule-33-0",
+      "pages": [
+        50
+      ],
+      "total": 1,
+      "status": {
+        "indexed": 1,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "34": {
+      "title": "THE AIRCRAFT",
+      "anchor": "rule-34-0",
+      "pages": [
+        51,
+        52
+      ],
+      "total": 45,
+      "status": {
+        "indexed": 45,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 45
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "35": {
+      "title": "SQUADRON GROUND SUPPORT UNITS",
+      "anchor": "rule-35-0",
+      "pages": [
+        52,
+        53
+      ],
+      "total": 20,
+      "status": {
+        "indexed": 20,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 20
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "36": {
+      "title": "AIR FACILITIES",
+      "anchor": "rule-36-0",
+      "pages": [
+        53,
+        54,
+        71
+      ],
+      "total": 15,
+      "status": {
+        "indexed": 15,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 14,
+        "chart": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "37": {
+      "title": "FLIGHT",
+      "anchor": "rule-37-0",
+      "pages": [
+        54,
+        71,
+        72
+      ],
+      "total": 23,
+      "status": {
+        "indexed": 23,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 21,
+        "chart": 2
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "38": {
+      "title": "AIRCRAFT MAINTENANCE",
+      "anchor": "rule-38-0",
+      "pages": [
+        54,
+        55
+      ],
+      "total": 27,
+      "status": {
+        "indexed": 27,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 27
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "39": {
+      "title": "MISSIONS",
+      "anchor": "rule-39-0",
+      "pages": [
+        55,
+        56
+      ],
+      "total": 27,
+      "status": {
+        "indexed": 27,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 27
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "40": {
+      "title": "FIGHTER COMBAT",
+      "anchor": "rule-40-0",
+      "pages": [
+        56,
+        57,
+        58
+      ],
+      "total": 52,
+      "status": {
+        "indexed": 52,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 52
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "41": {
+      "title": "BOMBING MISSIONS",
+      "anchor": "rule-41-0",
+      "pages": [
+        58,
+        59,
+        60
+      ],
+      "total": 60,
+      "status": {
+        "indexed": 60,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 60
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "42": {
+      "title": "NON-COMBAT MISSIONS",
+      "anchor": "rule-42-0",
+      "pages": [
+        60
+      ],
+      "total": 39,
+      "status": {
+        "indexed": 39,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 39
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "43": {
+      "title": "AXIS ITALIAN-AEGEAN AIR BASES",
+      "anchor": "rule-43-0",
+      "pages": [
+        60,
+        61
+      ],
+      "total": 12,
+      "status": {
+        "indexed": 12,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 12
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "44": {
+      "title": "MALTA",
+      "anchor": "rule-44-0",
+      "pages": [
+        61,
+        62
+      ],
+      "total": 25,
+      "status": {
+        "indexed": 25,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 25
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "45": {
+      "title": "AIR-TO-AIR COMBAT",
+      "anchor": "rule-45-0",
+      "pages": [
+        62,
+        63,
+        64
+      ],
+      "total": 34,
+      "status": {
+        "indexed": 34,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 34
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "46": {
+      "title": "ANTI-AIRCRAFT (Flak)",
+      "anchor": "rule-46-0",
+      "pages": [
+        64
+      ],
+      "total": 20,
+      "status": {
+        "indexed": 20,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 20
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "47": {
+      "title": "ABSTRACT LOGISTICS RULES",
+      "anchor": "rule-47-0",
+      "pages": [
+        64,
+        65
+      ],
+      "total": 33,
+      "status": {
+        "indexed": 33,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 33
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "48": {
+      "title": "SEQUENCE OF PLAY (Logistics Game)",
+      "anchor": "rule-48-0",
+      "pages": [
+        66
+      ],
+      "total": 1,
+      "status": {
+        "indexed": 1,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "49": {
+      "title": "FUEL",
+      "anchor": "rule-49-0",
+      "pages": [
+        67
+      ],
+      "total": 13,
+      "status": {
+        "indexed": 13,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 13
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "50": {
+      "title": "AMMUNITION",
+      "anchor": "rule-50-0",
+      "pages": [
+        67,
+        68
+      ],
+      "total": 10,
+      "status": {
+        "indexed": 10,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 10
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "51": {
+      "title": "STORES",
+      "anchor": "rule-51-0",
+      "pages": [
+        68
+      ],
+      "total": 13,
+      "status": {
+        "indexed": 13,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 13
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "52": {
+      "title": "WATER",
+      "anchor": "rule-52-0",
+      "pages": [
+        68,
+        69
+      ],
+      "total": 29,
+      "status": {
+        "indexed": 28,
+        "draft": 0,
+        "disputed": 1,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 29
+      },
+      "clauses": 4,
+      "open_issues": 2
+    },
+    "53": {
+      "title": "TRUCKS AND TRANSPORT",
+      "anchor": "rule-53-0",
+      "pages": [
+        69
+      ],
+      "total": 15,
+      "status": {
+        "indexed": 15,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 15
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "54": {
+      "title": "SUPPLY CO-ORDINATION",
+      "anchor": "rule-54-0",
+      "pages": [
+        69,
+        74
+      ],
+      "total": 24,
+      "status": {
+        "indexed": 24,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 24
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "55": {
+      "title": "PORTS AND SUPPLY",
+      "anchor": "rule-55-0",
+      "pages": [
+        74,
+        75
+      ],
+      "total": 20,
+      "status": {
+        "indexed": 20,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 20
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "56": {
+      "title": "THE AXIS NAVAL CONVOY SYSTEM",
+      "anchor": "rule-56-0",
+      "pages": [
+        71,
+        72,
+        75,
+        76
+      ],
+      "total": 28,
+      "status": {
+        "indexed": 28,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "chart": 2,
+        "rule": 26
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "57": {
+      "title": "THE COMMONWEALTH SUPPLY BASE",
+      "anchor": "rule-57-0",
+      "pages": [
+        76
+      ],
+      "total": 1,
+      "status": {
+        "indexed": 1,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "58": {
+      "title": "ABSTRACT AIR RULES",
+      "anchor": "rule-58-0",
+      "pages": [
+        76
+      ],
+      "total": 9,
+      "status": {
+        "indexed": 9,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 9
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "59": {
+      "title": "INTRODUCTION TO SCENARIOS",
+      "anchor": "rule-59-0",
+      "pages": [
+        76,
+        77
+      ],
+      "total": 30,
+      "status": {
+        "indexed": 30,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 30
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "60": {
+      "title": "SCENARIO GROUP I: The Italians",
+      "anchor": "rule-60-0",
+      "pages": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "total": 32,
+      "status": {
+        "indexed": 32,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 32
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "61": {
+      "title": "SCENARIO GROUP TWO: The Desert Fox",
+      "anchor": "rule-61-0",
+      "pages": [
+        80,
+        81,
+        82
+      ],
+      "total": 25,
+      "status": {
+        "indexed": 25,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 25
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "62": {
+      "title": "SCENARIO GROUP THREE: Operation Crusader",
+      "anchor": "rule-62-0",
+      "pages": [
+        82,
+        83,
+        84
+      ],
+      "total": 27,
+      "status": {
+        "indexed": 27,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 27
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "63": {
+      "title": "SCENARIO GROUP FOUR: El Alamein",
+      "anchor": "rule-63-0",
+      "pages": [
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "total": 38,
+      "status": {
+        "indexed": 38,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 38
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "64": {
+      "title": "SCENARIO GROUP FIVE: The Campaign for North Africa",
+      "anchor": "rule-64-0",
+      "pages": [
+        88,
+        89
+      ],
+      "total": 18,
+      "status": {
+        "indexed": 18,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 18
+      },
+      "clauses": 0,
+      "open_issues": 0
+    },
+    "65": {
+      "title": "IN CONCLUSION",
+      "anchor": "rule-65-0",
+      "pages": [
+        89
+      ],
+      "total": 1,
+      "status": {
+        "indexed": 1,
+        "draft": 0,
+        "disputed": 0,
+        "reviewed": 0
+      },
+      "kind": {
+        "rule": 1
+      },
+      "clauses": 0,
+      "open_issues": 0
+    }
+  },
+  "pending_review": [
+    "rule-2-3",
+    "rule-52-6"
+  ]
+}

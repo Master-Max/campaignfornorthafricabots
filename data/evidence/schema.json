@@ -1,0 +1,658 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cna:evidence:1",
+  "title": "CNA evidence inventory v1",
+  "$defs": {
+    "anchor": {
+      "type": "string",
+      "pattern": "^(rule|chart|addendum)-[0-9]+-[0-9]+[a-z]?$"
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "confidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "category": {
+          "$ref": "#/$defs/id"
+        },
+        "pdf": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "markdown": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "ocr": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "heading": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "printed_number": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "page",
+        "line",
+        "category",
+        "pdf",
+        "markdown",
+        "text",
+        "ocr",
+        "heading",
+        "printed_number"
+      ],
+      "additionalProperties": false
+    },
+    "reading": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "box_pt": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "verbatim": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "id",
+        "page",
+        "column",
+        "box_pt",
+        "verbatim",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "cost": {
+      "type": "object",
+      "properties": {
+        "resource": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "quantity": {
+          "type": "string",
+          "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "per": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "resource",
+        "quantity",
+        "unit",
+        "per"
+      ],
+      "additionalProperties": false
+    },
+    "clause": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "readings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "modality": {
+          "enum": [
+            "guidance",
+            "requirement",
+            "prohibition",
+            "permission",
+            "consequence",
+            "definition",
+            "example",
+            "commentary"
+          ]
+        },
+        "normalized": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "scope": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "actor": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timing": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "preconditions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "legal_choices": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "costs": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cost"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effects": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "visibility": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exceptions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "id",
+        "readings",
+        "modality",
+        "normalized",
+        "scope",
+        "actor",
+        "timing",
+        "preconditions",
+        "legal_choices",
+        "costs",
+        "effects",
+        "visibility",
+        "exceptions",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "target": {
+          "$ref": "#/$defs/anchor"
+        },
+        "relation": {
+          "enum": [
+            "explicit",
+            "context",
+            "incoming",
+            "addendum"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "target",
+        "relation",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "issue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "reading": {
+          "$ref": "#/$defs/id"
+        },
+        "description": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        },
+        "proposed": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "impact": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "addenda": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/anchor"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "disposition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "reading",
+        "description",
+        "alternatives",
+        "proposed",
+        "impact",
+        "addenda",
+        "disposition"
+      ],
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "reviewer": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "outcome": {
+          "enum": [
+            "accepted",
+            "changes_requested"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "digest": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "reviewer",
+        "at",
+        "outcome",
+        "notes",
+        "digest"
+      ],
+      "additionalProperties": false
+    },
+    "annotation": {
+      "type": "object",
+      "properties": {
+        "author": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "source_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "readings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reading"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "clauses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clause"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "cross_references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "addenda": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/anchor"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "discrepancies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "author",
+        "source_sha256",
+        "readings",
+        "clauses",
+        "cross_references",
+        "addenda",
+        "discrepancies",
+        "issues",
+        "review"
+      ],
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/anchor"
+        },
+        "number": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "kind": {
+          "enum": [
+            "rule",
+            "chart",
+            "addendum"
+          ]
+        },
+        "status": {
+          "enum": [
+            "indexed",
+            "draft",
+            "disputed",
+            "reviewed"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "annotation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/annotation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "number",
+        "title",
+        "kind",
+        "status",
+        "source",
+        "annotation"
+      ],
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "status": {
+            "const": "indexed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "annotation": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "annotation": {
+            "$ref": "#/$defs/annotation"
+          }
+        }
+      }
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "source_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "rules_index_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema",
+    "source_sha256",
+    "rules_index_sha256",
+    "records"
+  ],
+  "additionalProperties": false
+}

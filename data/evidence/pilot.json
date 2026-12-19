@@ -1,0 +1,532 @@
+{
+  "rule-2-3": {
+    "author": "first-reader-counters",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "opening",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          135,
+          590,
+          182
+        ],
+        "verbatim": "[2.3] HOW TO RUN A GAME OF CNA\nCNA is a logistically-oriented game, and its play requires not only a lot of attention to logistics, but, if you will, a logistically sound methodology.",
+        "confidence": "high"
+      },
+      {
+        "id": "team-size",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          182,
+          590,
+          253
+        ],
+        "verbatim": "Two years’ worth of playtesting experience has left us with the consensus that the optimum number of players for a game of CNA is between eight and ten — four to five per side. Fewer than four and there is too much work for somebody to do efficiently; more than five and it takes too long to reach a consensus whenever a decision requires everyone’s input.",
+        "confidence": "high"
+      },
+      {
+        "id": "coordination",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          254,
+          590,
+          318
+        ],
+        "verbatim": "How the Players divide the functions and responsibilities is critical. Playtesting proved conclusively that the team that communicated the best all the way up and down the line generally prevailed over a team of individuals technically proficient but poorly coordinated. Basically, here is the division of labor that became the norm in our playtesting:",
+        "confidence": "high"
+      },
+      {
+        "id": "chief",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          319,
+          590,
+          374
+        ],
+        "verbatim": "Commander-in-Chief: In charge of all intelligence gathering and cataloging and dissemination of all information about the Enemy. Includes responsibility for Raids on Rommel and other dirty tricks. Basic responsibility to make strategic decisions and settle any intra-team disputes.",
+        "confidence": "high"
+      },
+      {
+        "id": "logistics",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          375,
+          590,
+          448
+        ],
+        "verbatim": "Logistics Commander: In charge of all supplies. Responsible for getting required material from Italy/Britain to port in North Africa (easy for the Allied Logistics Commander) and hence to the Supply Dumps. Includes command of all Third Line Trucks, and some of the Second Line Trucks, as well as Naval Convoys (for the Axis Logistics Commander).",
+        "confidence": "high"
+      },
+      {
+        "id": "rear",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          450,
+          590,
+          505
+        ],
+        "verbatim": "Rear Area Commander: In charge of getting supplies and reinforcements to the front, and of rear area (i.e., immediately behind the front line troops) security, and the deployment of reserves. Also responsible for prisoners and any construction. In charge of some Second Line Trucks.",
+        "confidence": "high"
+      },
+      {
+        "id": "air",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          507,
+          590,
+          544
+        ],
+        "verbatim": "Air Commander: In charge of all planes and pilots, and responsible for planning and execution of all air missions. Also responsible for deployment of air bases.",
+        "confidence": "high"
+      },
+      {
+        "id": "front",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          546,
+          590,
+          584
+        ],
+        "verbatim": "Front-Line Commander: Responsible for executing all attacks or coordinating defensive efforts. Also in charge of troop movement in the front line.",
+        "confidence": "high"
+      },
+      {
+        "id": "examples",
+        "page": 4,
+        "column": 3,
+        "box_pt": [
+          410,
+          586,
+          590,
+          680
+        ],
+        "verbatim": "In order for a team to play well, everyone must take his task seriously and perform it competently. The Logistics Commander must plan to have Tank Replacements available when needed; the Rear Area Commander must warn the Air Commander of a Fuel shortage in time to avert disaster; the Commander-in-Chief must act decisively and forthrightly to resolve disputes among team members and devise and supervise the execution of a workable overall plan; et cetera.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "team-size",
+        "readings": [
+          "opening",
+          "team-size",
+          "coordination"
+        ],
+        "modality": "guidance",
+        "normalized": "The playtesters recommend eight to ten players, four to five per side. They report a workload problem below four and slower consensus above five.",
+        "scope": "Organizing a game of CNA",
+        "actor": [
+          "Players"
+        ],
+        "timing": "When dividing responsibilities",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "chief",
+        "readings": [
+          "chief"
+        ],
+        "modality": "guidance",
+        "normalized": "Gather, catalog and disseminate enemy intelligence. Oversee raids on Rommel, make strategic decisions and settle team disputes.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Commander-in-Chief"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "logistics",
+        "readings": [
+          "logistics"
+        ],
+        "modality": "guidance",
+        "normalized": "Arrange supply from Italy or Britain through North African ports to dumps. Command all Third Line Trucks and some Second Line Trucks. Axis duties include Naval Convoys.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "rear",
+        "readings": [
+          "rear"
+        ],
+        "modality": "guidance",
+        "normalized": "Deliver supplies and reinforcements to the front. Manage rear security, reserves, prisoners, construction and some Second Line Trucks.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Rear Area Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "air",
+        "readings": [
+          "air"
+        ],
+        "modality": "guidance",
+        "normalized": "Manage planes and pilots, plan and execute air missions and deploy air bases.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Air Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "front",
+        "readings": [
+          "front"
+        ],
+        "modality": "guidance",
+        "normalized": "Execute attacks or coordinate defense and direct front-line troop movement.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Front-Line Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacements",
+        "readings": [
+          "examples"
+        ],
+        "modality": "guidance",
+        "normalized": "Plan for timely tank replacement availability.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Logistics Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "warning",
+        "readings": [
+          "examples"
+        ],
+        "modality": "guidance",
+        "normalized": "Warn the Air Commander of a fuel shortage in time to avert disaster.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Rear Area Commander"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "plan",
+        "readings": [
+          "examples"
+        ],
+        "modality": "guidance",
+        "normalized": "Devise an overall plan, supervise its execution and resolve disagreements promptly.",
+        "scope": "Suggested playtest division of responsibilities per side.",
+        "actor": [
+          "Commander-in-Chief"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-1-0",
+        "relation": "context",
+        "reason": "The introduction also recommends staffing by side."
+      },
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Check limited intelligence before deriving information permissions."
+      },
+      {
+        "target": "rule-53-1",
+        "relation": "context",
+        "reason": "Truck tiers are described separately."
+      }
+    ],
+    "addenda": null,
+    "discrepancies": [
+      "The reading copy adds a hyphen to the dash between “ten” and “four” and a colon after “all intelligence”. Neither is present on the scan.",
+      "The copy splits paragraphs for the chief, logistics and rear roles. The scan continues each paragraph across those line endings.",
+      "A stray 7 after “competently.” in the reading copy is absent from the scan. The scan continues with the tank replacement example."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-52-6": {
+    "author": "first-reader-counters",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "pasta",
+        "page": 69,
+        "column": 1,
+        "box_pt": [
+          32,
+          68,
+          211,
+          187
+        ],
+        "verbatim": "[52.6] THE ITALIAN PASTA RULE\nOne of the biggest mistakes the Italians made during the entire Desert Campaign was to provide their troops with a diet which was composed, in large part, of spaghetti and macaroni. Aside from providing insufficient protein (this wasn’t Buitoni Brand), pasta has one serious drawback in -the desert: you need water to cook it! Therefore, each Italian battalion, when it receives its Stores, must receive an additional 1 Point of Water when Stores are distributed. Any battalion-sized unit that does not receive their Pasta Point (one Water point) may not voluntarily exceed their CPA that Turn.",
+        "confidence": "medium"
+      },
+      {
+        "id": "disorganization",
+        "page": 69,
+        "column": 1,
+        "box_pt": [
+          32,
+          187,
+          211,
+          252
+        ],
+        "verbatim": "Furthermore, Italian battalions not receiving their Pasta Point that have a Cohesion Level of -10 or worse immediately become Disorganized, as if they had reached -26. As soon as such units get their Pasta Point, they regain the original Cohesion Level (i.e., the level they had before they disintegrated).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "water",
+        "readings": [
+          "pasta"
+        ],
+        "modality": "requirement",
+        "normalized": "Provide an additional Water Point per Italian battalion receiving Stores.",
+        "scope": "Italian battalions",
+        "actor": [
+          "Supply distributor"
+        ],
+        "timing": "When Stores are distributed",
+        "preconditions": [
+          "The battalion receives Stores."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Water",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "Italian battalion receiving Stores"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cpa",
+        "readings": [
+          "pasta"
+        ],
+        "modality": "prohibition",
+        "normalized": "A battalion-sized unit missing its Pasta Point may not voluntarily exceed its CPA that Turn.",
+        "scope": "The source says “Any battalion-sized unit” after specifying Italian battalions. See scope issue.",
+        "actor": [
+          "Battalion-sized unit"
+        ],
+        "timing": "That Turn",
+        "preconditions": [
+          "The unit does not receive its Pasta Point."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Voluntarily exceeding CPA is prohibited."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "threshold",
+        "readings": [
+          "disorganization"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply Disorganized status immediately as if Cohesion had reached -26.",
+        "scope": "Italian battalions",
+        "actor": [
+          "Italian battalion"
+        ],
+        "timing": "Immediately on meeting both conditions",
+        "preconditions": [
+          "The battalion has not received its Pasta Point.",
+          "Cohesion Level is -10 or worse."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Disorganized as if at -26. Preserve the prior Cohesion Level for recovery."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recovery",
+        "readings": [
+          "disorganization"
+        ],
+        "modality": "consequence",
+        "normalized": "Restore the Cohesion Level held before the unit became disorganized for this reason.",
+        "scope": "Italian battalions affected by this clause",
+        "actor": [
+          "Italian battalion"
+        ],
+        "timing": "As soon as the Pasta Point arrives",
+        "preconditions": [
+          "The battalion was disorganized under this rule.",
+          "It receives its Pasta Point."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Restore the original Cohesion Level."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-52-41",
+        "relation": "incoming",
+        "reason": "The normal infantry water rate refers to §52.6."
+      },
+      {
+        "target": "rule-51-1",
+        "relation": "context",
+        "reason": "Check timing of Stores usage."
+      },
+      {
+        "target": "rule-52-5",
+        "relation": "context",
+        "reason": "Ordinary water shortage effects are separate."
+      },
+      {
+        "target": "rule-6-26",
+        "relation": "context",
+        "reason": "Check the general consequences of the -26 threshold."
+      },
+      {
+        "target": "rule-6-1",
+        "relation": "context",
+        "reason": "Check voluntary CPA expenditures."
+      }
+    ],
+    "addenda": null,
+    "discrepancies": [
+      "A short mark appears before “the” in “in -the desert” on the scan. The reading copy joins it to “in”. The operative wording and the printed numbers 1, -10 and -26 agree with the scan.",
+      "The second paragraph ends with “disintegrated”, even though the earlier term is “Disorganized”. Both readings are retained."
+    ],
+    "issues": [
+      {
+        "id": "scope",
+        "reading": "pasta",
+        "description": "“Any battalion-sized unit” follows a requirement explicitly addressed to Italian battalions. The wider sentence does not repeat the nationality.",
+        "alternatives": [
+          "Only Italian battalions can miss their assigned Pasta Point.",
+          "The CPA sentence could extend to additional battalion-sized units if they also have a Pasta Point obligation."
+        ],
+        "proposed": "Read the CPA restriction in the context of the preceding Italian requirement until the wider supply rules and addenda have been checked.",
+        "impact": "Changes which formations may voluntarily exceed their CPA. Do not assume that the restriction applies to all nationalities.",
+        "addenda": null,
+        "disposition": null
+      },
+      {
+        "id": "missing-stores",
+        "reading": "pasta",
+        "description": "The extra point is tied to receipt of Stores. The consequence for a battalion that receives no Stores at all needs comparison with the shortage rules.",
+        "alternatives": [
+          "A missed distribution of Stores also counts as missing the Pasta Point.",
+          "Pasta Point receipt is tested only when Stores are received."
+        ],
+        "proposed": null,
+        "impact": "Changes the set of units subject to the CPA and Cohesion restrictions.",
+        "addenda": null,
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
