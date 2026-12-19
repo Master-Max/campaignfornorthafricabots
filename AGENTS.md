@@ -14,4 +14,6 @@ Prioritize replayable integrations over starting more isolated builds. The lead 
 
 After bounded acceptance, build and test a basic deterministic practice bot through the same authorized seat interface as a player. For automatic effects, test what a downstream bot can observe. Keep host state and dice private. Check interactions and replay with integrated inputs before declaring a join complete. Record checked revisions and scope in the dependency table. The lead alone records acceptance and gate changes.
 
+Use simple, repeatable bots for scenario and interaction tests. Let each bot choose actions from its current authorized view and vary starting conditions to exercise different choices. Record decisions and host inputs for deterministic replay. Keep fixed moves for focused rule checks, regression examples and negative tests.
+
 Direct new structured extraction to charts and tables. Preserve existing rule annotations, history and source references. No per-rule prose JSON or annotation quota is required. G1 remains open. Gameplay visualization stays separate at G3. Require whole-game conformance, privacy and reliability before competitive bots.

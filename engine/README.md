@@ -1,11 +1,19 @@
-# Headless movement referee
+# Headless Rust engine
 
 Run the dependency-free Rust crate from the repository root.
 
 ```sh
 cargo run --manifest-path engine/Cargo.toml --locked --offline
 cargo test --manifest-path engine/Cargo.toml --locked --offline
+cargo run --manifest-path bots/Cargo.toml --locked --offline --example land_turn
 ```
+
+The first command runs the original movement fixture. The last runs a
+[private host rehearsal](../bots/examples/land_turn.rs) with practice bots,
+initiative, weather and one Commonwealth A10 stop. The host replays the
+recorded decisions and rolls. Other phases have scripted acknowledgments.
+See the [accepted scope](../docs/backlog.md#one-stop-land-rehearsal) and
+[current work queue](../docs/engine-work.md).
 
 **Single-order fixture accepted at `1fe09ad`.** The example starts with one eligible tank TOE strength point,
 a 15 CP basic allowance and 12 Fuel Points on board. One order moves from
@@ -61,7 +69,8 @@ different valid history requires separate trusted storage.
 The example isolates movement cost and onboard fuel. It assumes empty terrain
 and no enemy control. Required vehicle breakdown checks (§§8.11 and 21),
 weather, stacking, combat, further segments and complete scenarios remain
-outside its scope. There is no transport, durable store, UI or bot.
+outside this movement-only example. The [practice bots](../bots/README.md)
+use the headless seat interfaces.
 See [engine boundaries](engine.md) and the [architecture plan](architecture.md)
 for the wider design. G1 remains open.
 
@@ -89,11 +98,9 @@ and [ambiguity register](../docs/ambiguities.md#breakdown-at-a-stop).
 
 Mixed units, storms, allocation, placement and recovery are outside this scope.
 
-## Next transition
+## First-stop referee
 
-[Referee integration](src/referee.rs) is in progress and awaits separate review.
-Compare the [independent movement and stop cases](fixtures/movement-stop.md).
-Six Clear entries add 24 BP for the eligible non-HQ tank. Preserve accumulated
-points and checks [within the current Operations Stage](../source/CampaignNorthAfrica.pdf#page=33)
-and reset them at stage end. Verify strength and balances, rejection without a
-draw and replay with recorded dice under the [review procedure](../docs/review-assignments.md#review-a-rust-mechanic).
+The [stop referee](src/referee.rs) settles the [first movement stop](fixtures/movement-stop.md)
+and records a numbered marker on breakdown. The [owner record tests](tests/stop_record.rs)
+distinguish usable CP from unspent CP. The Land rehearsal covers one stop only.
+Repeated stops and general campaign play remain outside that acceptance.

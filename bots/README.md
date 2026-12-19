@@ -1,13 +1,23 @@
-# Single-move practice bot
+# Headless practice bots
 
 Run from this directory with the adjacent engine checkout.
 
 ```sh
 cargo run --locked --offline --example movement
+cargo run --locked --offline --example land_turn
 cargo test --locked --offline
 cargo fmt --check
 cargo clippy --locked --offline --all-targets -- -D warnings
 ```
+
+The [Land turn example](examples/land_turn.rs) prints a private host trace.
+Two seats make schedule choices. The Commonwealth A10 policy waits for
+Normal weather on sheet B, then makes one stop. The host checks replay
+against recorded decisions and rolls. Other work is scripted and repeat
+eligibility is assumed. See the [one-stop decision](../docs/backlog.md#one-stop-land-rehearsal)
+and [current work queue](../docs/engine-work.md).
+
+## Single-move example
 
 [The policy](src/movement.rs) takes the longest affordable prefix toward a goal
 on a known line. It abstains for a closed segment, an unknown endpoint, an
@@ -73,6 +83,7 @@ row `vehicles.01` gets `.location` (B1225), `.type` (Tank) and `.state`
 (Broken down). Leave `.count` blank because the fixture supplies TOE strength
 points and the sheet asks for individual vehicles. This is a partial mapping
 for [§21.42](../source/CampaignNorthAfrica.pdf#page=34). The printed sheet has
-no marker-number column. Row 01 identifies a row only. The host neither
-assigns a marker nor exports audit fields, notes or other seat information.
+no marker-number column. The referee assigns a numbered marker on breakdown
+and stores its ID in the private repair entry. The [paper export](examples/support/stop.rs)
+uses row 01 of a fresh sheet and omits the marker ID, audit fields and notes.
 See the [form review](../data/logs/reviews/vehicles.md) for limits on its use.

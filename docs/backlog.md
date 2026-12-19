@@ -12,6 +12,8 @@ Use [extracted documents](index.md#choose-evidence-first) for all agents, includ
 
 Assign a blind case designer in parallel with implementation. Verify the claim, arrange [fresh independent review](review-assignments.md#review-a-rust-mechanic), fix and recheck findings. After bounded acceptance, exercise a basic policy through an authorized seat. Check automatic effects through a downstream policy. Recheck joined state, conservation, atomic rejection, privacy and replay. Keep chart extraction moving alongside the engine and track disputed interpretations in the [ambiguity register](ambiguities.md).
 
+For scenario and interaction tests, use simple repeatable bots that respond to the current seat view. Vary the starting state, check the choices and replay the recorded decisions deterministically. Keep scripted moves for focused rule checks, prior regressions and negative cases. The [one-stop rehearsal](#one-stop-land-rehearsal) is the regression for the commander policy upgrade.
+
 ### Where review stands
 
 **S02 text extraction is complete.** Read the 90-page [combined rulebook](rulebook.md) in [Markdown](../data/rulebook/rulebook.md), [TXT](../data/rulebook/rulebook.txt) or [JSONL](../data/rulebook/blocks.jsonl). The [brief reports](../data/rule-briefs/reviews/) cover summaries. The [formal evidence counts](../data/evidence/coverage.json) and [section breakdown](evidence-index.md) describe the existing annotations. They do not measure implementation readiness. The number of printed blocks remains unknown.
@@ -205,3 +207,17 @@ Earlier practice policies exercise individually accepted behavior. G5 covers for
 2026-12-19 · The lead accepted [post-entry water draws](../engine/src/water.rs) at `f6e9f04` and [same-hex single-commodity truck transfers](../engine/src/trucks.rs) at `3ebb041` in isolation. Same-stage reload and a combined draw-to-dump transaction remain unverified.
 
 The ten [module exports](../engine/src/lib.rs) at `13c43d3` and allowance correction at `a858ee1` make the calculations available for testing. Wiring alone grants no acceptance. No gate changed.
+
+### Stacking and seat orders
+
+2026-12-19 · The lead accepted [friendly stacking](../engine/src/stacking.rs) at `f0c9921` after the brigade and battle-group shell correction. Each counts as one Stacking Point. This covers a supplied friendly occupancy snapshot. Route occupancy over time remains separate. The lead also accepted [authenticated single-stop requests](../engine/src/orders.rs) at `89413af` for retry handling, recovery and owner access to the numbered repair entry. The host supplies authentication and retains the trusted checkpoint. Durable storage remains open.
+
+The initial public checkpoint `89413af` passed the full suite. The local policy and integration work below followed that checkpoint and has its own verification scope.
+
+### One-stop Land rehearsal
+
+2026-12-19 · Independent checks passed for the [Land turn example](../bots/examples/land_turn.rs) and its [interaction and replay tests](../bots/tests/land_turn.rs) at `1b670f7`, with the [schedule choices](#patch-and-schedule-policies) at `095a93e` and [owner mobility observation](../bots/tests/stop.rs) at `deb8c01`. The lead accepted the Land clock, initiative, weather, sheet B patch, tank profile, stop and breakdown together **only for this one-stop rehearsal**.
+
+At clock revision 58 the Commonwealth A10 reaches B1225 in Normal weather after six Clear entries. It spends 12 CP and 6 Fuel Points, accumulates 24 BP and breaks on sequential roll 54. The schedule and stop replay match. Other phases use scripted acknowledgments. Repeat eligibility is assumed and a second move after the unit’s own stop remains untested.
+
+The commander upgrade will exercise decisions across varied starting states. The [supply policies](../bots/tests/supply.rs) at `99e8c3d` remain in review. Independent cases for [Land mechanics](../engine/fixtures/land-costs.md), [logistics and airfields](../engine/fixtures/logistics-costs.md) and [campaign boundaries](../engine/fixtures/campaign-boundaries.md) support the next verification work. No gate changed.
