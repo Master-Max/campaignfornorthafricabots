@@ -1,0 +1,151 @@
+{
+  "side": "west",
+  "reader": "c",
+  "sheets": {
+    "AB": {
+      "sha256": "8b987404932eadd436e4184cd15f5eebf5d2653c21e96aa79e65e9f31d516f3e",
+      "readings": [
+        {
+          "ordinal": 1,
+          "address": "??34",
+          "note": "First two digits obscured by overprinted lines and map detail."
+        },
+        {
+          "ordinal": 2,
+          "address": "5334",
+          "note": ""
+        },
+        {
+          "ordinal": 3,
+          "address": "5134",
+          "note": ""
+        },
+        {
+          "ordinal": 4,
+          "address": null,
+          "note": "Number obscured by overprinted lines and map detail."
+        },
+        {
+          "ordinal": 5,
+          "address": "4734",
+          "note": ""
+        },
+        {
+          "ordinal": 6,
+          "address": "4534",
+          "note": ""
+        },
+        {
+          "ordinal": 7,
+          "address": "4334",
+          "note": ""
+        },
+        {
+          "ordinal": 8,
+          "address": "413?",
+          "note": "Last digit obscured by dashed line."
+        },
+        {
+          "ordinal": 9,
+          "address": "3?34",
+          "note": "Second digit obscured by intersecting lines."
+        },
+        {
+          "ordinal": 10,
+          "address": "3734",
+          "note": ""
+        },
+        {
+          "ordinal": 11,
+          "address": "3534",
+          "note": ""
+        },
+        {
+          "ordinal": 12,
+          "address": "3334",
+          "note": ""
+        },
+        {
+          "ordinal": 13,
+          "address": "3134",
+          "note": ""
+        },
+        {
+          "ordinal": 14,
+          "address": "2934",
+          "note": ""
+        },
+        {
+          "ordinal": 15,
+          "address": "2734",
+          "note": ""
+        },
+        {
+          "ordinal": 16,
+          "address": "2534",
+          "note": ""
+        },
+        {
+          "ordinal": 17,
+          "address": "2334",
+          "note": ""
+        },
+        {
+          "ordinal": 18,
+          "address": "2???",
+          "note": "Last three digits obscured by terrain and line."
+        },
+        {
+          "ordinal": 19,
+          "address": "1934",
+          "note": ""
+        },
+        {
+          "ordinal": 20,
+          "address": "1734",
+          "note": ""
+        },
+        {
+          "ordinal": 21,
+          "address": "1534",
+          "note": "Terrain markings overlap the digits."
+        },
+        {
+          "ordinal": 22,
+          "address": "1334",
+          "note": ""
+        },
+        {
+          "ordinal": 23,
+          "address": "1134",
+          "note": ""
+        },
+        {
+          "ordinal": 24,
+          "address": "0934",
+          "note": ""
+        },
+        {
+          "ordinal": 25,
+          "address": "0734",
+          "note": ""
+        },
+        {
+          "ordinal": 26,
+          "address": "0534",
+          "note": ""
+        },
+        {
+          "ordinal": 27,
+          "address": "0334",
+          "note": ""
+        },
+        {
+          "ordinal": 28,
+          "address": "0134",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
