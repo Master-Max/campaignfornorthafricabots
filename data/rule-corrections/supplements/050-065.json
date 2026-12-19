@@ -1,0 +1,247 @@
+[
+  {
+    "page": 50,
+    "line": 5,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “THE AIR GAME”."
+  },
+  {
+    "page": 50,
+    "line": 11,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[33.0] SEQUENCE OF PLAY: Air Game”."
+  },
+  {
+    "page": 50,
+    "line": 25,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “II. STRATEGIC AIR PLANNING STAGE”."
+  },
+  {
+    "page": 50,
+    "line": 71,
+    "position": "after",
+    "kind": "figure",
+    "text": "A square counter shows a truck facing right above 34."
+  },
+  {
+    "page": 50,
+    "line": 77,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “E. Commonwealth Fleet Phase”."
+  },
+  {
+    "page": 51,
+    "line": 143,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “V. SECOND OPERATIONS STAGE”."
+  },
+  {
+    "page": 51,
+    "line": 151,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “VII. STRATEGIC AIR RECOVERY STAGE”."
+  },
+  {
+    "page": 51,
+    "line": 157,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “VIII. END OF GAME-TURN”."
+  },
+  {
+    "page": 51,
+    "line": 217,
+    "position": "after",
+    "kind": "figure",
+    "text": "The four square fighter counters form one row. Each shows a plane pointing up beneath its label. The Monoplane and Biplane silhouettes are smaller than the first two."
+  },
+  {
+    "page": 51,
+    "line": 241,
+    "position": "after",
+    "kind": "figure",
+    "text": "Three square counters in a row show two broad-winged bombers and a smaller dive bomber, all pointing up beneath their labels."
+  },
+  {
+    "page": 51,
+    "line": 271,
+    "position": "after",
+    "kind": "figure",
+    "text": "Two square counters side by side show flying boats pointing up beneath their labels."
+  },
+  {
+    "page": 51,
+    "line": 273,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[34.4] FLYING-BOATS (SEAPLANES)”."
+  },
+  {
+    "page": 51,
+    "line": 277,
+    "position": "after",
+    "kind": "figure",
+    "text": "The square TRANSPRT counter shows a plane pointing up with broad, swept wings."
+  },
+  {
+    "page": 52,
+    "line": 297,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[34.6] AIRCRAFT CHARACTERISTICS CHARTS”."
+  },
+  {
+    "page": 52,
+    "line": 323,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[34.8] AIRFORCE REINFORCEMENTS AND WITHDRAWLS”."
+  },
+  {
+    "page": 53,
+    "line": 536,
+    "position": "after",
+    "kind": "figure",
+    "text": "The airfield counter shows three intersecting runways forming a triangle, with 6 at upper right and EE below."
+  },
+  {
+    "page": 53,
+    "line": 538,
+    "position": "before",
+    "kind": "heading",
+    "text": "CASES:"
+  },
+  {
+    "page": 53,
+    "line": 576,
+    "position": "after",
+    "kind": "figure",
+    "text": "The strip counter shows a diagonal runway crossing the left end of a horizontal runway, with 1 at upper right and H below."
+  },
+  {
+    "page": 54,
+    "line": 582,
+    "position": "after",
+    "kind": "figure",
+    "text": "The basin counter shows an anchor to the left of three runways forming a triangle, 3 at upper right and II below at left."
+  },
+  {
+    "page": 54,
+    "line": 594,
+    "position": "after",
+    "kind": "figure",
+    "text": "The alighting area counter shows an anchor above two crossing runways at left, 1 at upper right and T below."
+  },
+  {
+    "page": 54,
+    "line": 716,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[38.1] READYING AIRCRAFT”."
+  },
+  {
+    "page": 55,
+    "line": 776,
+    "position": "after",
+    "kind": "figure",
+    "text": "The three lines are centered on a single square counter."
+  },
+  {
+    "page": 56,
+    "line": 950,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[39.4] NIGHT MISSION”."
+  },
+  {
+    "page": 56,
+    "line": 968,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[39.5] AIR MISSION SUMMARY”."
+  },
+  {
+    "page": 57,
+    "line": 1162,
+    "position": "after",
+    "kind": "figure",
+    "text": "An unlabelled square contains three open circles side by side in a horizontal band across its center."
+  },
+  {
+    "page": 59,
+    "line": 1392,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[41.5] AIR BOMBARDMENT TABLES”."
+  },
+  {
+    "page": 59,
+    "line": 1404,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[41.6] STRATEGIC PHASE BOMBING MISSIONS: AXIS NAVAL CONVOYS”."
+  },
+  {
+    "page": 61,
+    "line": 1782,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[44.1] THE MALTESE AIR BASES”."
+  },
+  {
+    "page": 62,
+    "line": 1920,
+    "position": "after",
+    "kind": "figure",
+    "text": "In Figures A and B the Pilot, TacAir and Maneuver headings slant upward to the right over their respective columns."
+  },
+  {
+    "page": 62,
+    "line": 1949,
+    "position": "after",
+    "kind": "print-note",
+    "text": "Figure B prints only rows A–E and J–L. Figure C also shows F, G, H, I and M."
+  },
+  {
+    "page": 62,
+    "line": 1963,
+    "position": "after",
+    "kind": "figure",
+    "text": "A horizontal rule separates Player A’s numbers from Player B’s letters. Read down each column for a match-up. The extra planes are A under D in column 1, C and F under E in column 2, and M under K in column 7."
+  },
+  {
+    "page": 64,
+    "line": 2125,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed heading reads “[46.0] ANTI-AIRCRAFT FIRE (FLAK)”."
+  },
+  {
+    "page": 64,
+    "line": 2129,
+    "position": "after",
+    "kind": "figure",
+    "text": "Both square counters show III above a boxed triangle, 1 to its left and a dash below the unit name. The triangle is shaded on 74 HAA at left and open on 52 LAA at right."
+  },
+  {
+    "page": 65,
+    "line": 2301,
+    "position": "after",
+    "kind": "print-note",
+    "text": "The printed case number appears as “[47:4]”."
+  },
+  {
+    "page": 65,
+    "line": 2375,
+    "position": "before",
+    "kind": "heading",
+    "text": "LOGISTICS GAME"
+  }
+]
