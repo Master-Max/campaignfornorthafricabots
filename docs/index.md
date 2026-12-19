@@ -2,17 +2,23 @@
 
 Check the **current gate** at the top of the [work queue](backlog.md). Pick one task ID and one row below. See [checkout](../README.md#verify-a-checkout), [rebuild order](../ingestion/README.md#rebuild-the-archive) or [source lineage](../ingestion/sources.md) as needed. For headless work, start with [engine boundaries](../engine/engine.md) and [evidence](evidence.md). Reserve the [architecture plan](../engine/architecture.md) for decisions about proposed components and dependencies.
 
-For new review batches, follow the [assignment guide](review-assignments.md). For S02, start with the [first bounded scan inventory](rule-review-01.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
+## Read the combined rulebook
+
+Open [Markdown](../data/rulebook/rulebook.md), search [TXT](../data/rulebook/rulebook.txt) or process [JSONL](../data/rulebook/blocks.jsonl). Run `.venv/bin/python -m campaign.rulebook --rule 12.0` for the full case and its addendum. The [rulebook guide](rulebook.md) explains page spans, sections and unnumbered blocks.
+
+For S02 reconciliation, compare the [page notes](../data/rule-corrections/notes/), [continuation checks](../data/rule-corrections/joins/), [supplements](../data/rule-corrections/supplements/) and [brief reviews](../data/rule-briefs/reviews/) with the scan. Check [formal evidence status](evidence-index.md) separately and use [review impact](review-impact.md) to trace changed citations.
+
+For new review batches, follow the [assignment guide](review-assignments.md). The [sequence index](../game/sequence.md) distinguishes the four module combinations and three printed schedules. It records unresolved timing and phase differences for S08.
 
 ## Choose a review packet
 
 | Task | Read first | Compare after independent capture |
 |---|---|---|
-| S02 rule coverage | [Scan regions and blind crops](scan-inventory.md) | [Text spans](rule-inventory.md), [foundations review](foundations-review.md), [critic](critic.md), [evidence counts](evidence-index.md) |
+| S02 rule coverage | [Scan regions and blind crops](scan-inventory.md) | [Text spans](rule-inventory.md), [first scan packet](rule-review-01.md), [§§1–2 and 7](initiative-sources.md), [§8 continual movement](continual-movement-review.md) and [terrain costs](terrain-movement-review.md) |
 | S03 charts | [Chart directory](charts.md) | [Terrain cells on p. 70](terrain-review.md), [movement clauses](terrain-movement-review.md) and [upper panels on p. 97](chart-readings.md) |
 | S06 pieces or S07 forms | [Pieces](../visualization/counters.md) or [forms](../visualization/logs.md) | [September formation tables](september-formations.md), [source comparisons](../visualization/README.md) and [amendments](../ingestion/sources.md) |
 | S04–S05 map | [Blind packet protocol](../visualization/map-benchmark.md) | [p02 recheck](map-recheck.md), [external differences](living-map.md) and [coverage](../visualization/map-review.md) |
-| Later corrections | [Registry](../ingestion/external-sources.md) | [September scan locators](../ingestion/source-followup.md), [retyping index](../ingestion/september-1979.md) and each local target |
+| Later corrections | [Registry](../ingestion/external-sources.md) | [September scan comparison](september-scan.md), [locators](../ingestion/source-followup.md), [retyping index](../ingestion/september-1979.md) and each local target |
 
 These are coordinator references. Give blind readers only the relevant source packet.
 

@@ -1,5 +1,11 @@
 # Campaign for North Africa rulebook
 
+Read PDF pages 1–90 in [combined Markdown](../data/rulebook/rulebook.md) or [plain text](../data/rulebook/rulebook.txt). The [JSONL records](../data/rulebook/blocks.jsonl) give full text, source spans and draft summaries for all 1,765 indexed anchors, alongside unnumbered material. See the [query and record guide](../docs/rulebook.md).
+
+For example, `.venv/bin/python -m campaign.rulebook --rule rule-54-14` follows §54.14 from page 69 to 74 across the reference sheets. The [54 confirmed joins](../data/rule-corrections/joins/) establish where numbered cases continue. The combat example and designer’s notes each retain two linked blocks. Inspect [supplements](../data/rule-corrections/supplements/) separately from the original block text. The [brief reviews](../data/rule-briefs/reviews/) cover summaries. Check [clause status](../docs/evidence-index.md) and [page notes](../data/rule-corrections/notes/) before relying on a reading.
+
+## Split reading copies
+
 Find a case in the [numbered index](../data/rules/index.json), or search the text files for a bracketed number such as `[52.6]`. Every page heading in the reading copies links to the [supplied scan](../source/CampaignNorthAfrica.pdf). Page numbers count from the start of that PDF, including covers.
 
 | PDF pages | Reading copy | Plain text | Contents |
@@ -29,7 +35,7 @@ The reading copies use reflowed English OCR. They normalize case markers, repair
 
 Use the [scan regions](../docs/scan-inventory.md) to trace text across columns. For individual §8.37 cells the [p. 70 evidence packet](../docs/terrain-review.md) supersedes the terrain CSV. The original [§8.46](../data/rules/land.md#rule-8-46) gives 1 CP per hex along tracks. The [September correction](../ingestion/source-followup.md#locate-the-119-indexed-items) to §8.37 halves terrain cost. The [movement review](../docs/terrain-movement-review.md) preserves both readings and leaves the choice open.
 
-For §§7.2 and 9.4 use the [upper chart panels on p. 97](../docs/chart-readings.md). For §60.31 compare [p. 78](../source/CampaignNorthAfrica.pdf#page=78) with the [September formation tables](../docs/september-formations.md). Keep initial attachments distinct from parent formations.
+For the five unresolved §7.2 questions see the [initiative and scenario comparison](../docs/initiative-sources.md). For §§7.2 and 9.4 use the [upper chart panels on p. 97](../docs/chart-readings.md). For §60.31 compare [p. 78](../source/CampaignNorthAfrica.pdf#page=78) with the [September formation tables](../docs/september-formations.md). Keep initial attachments distinct from parent formations.
 
 - [Page 7](../source/CampaignNorthAfrica.pdf#page=7) prints “01xx hexrow” over “39xx hexrow”. These labels disagree with the xx01–xx34 numbering visible on the map. Rule 4.1 retains the printed instructions. Check the map sheets before using a coordinate transform.
 - [Page 45](../source/CampaignNorthAfrica.pdf#page=45) prints [§27.52](../data/rules/land.md#addendum-27-52) for the [water pipeline raid](../data/rules/land.md#rule-27-52) clarification. The [raw OCR](../data/ocr/045.txt#L203) misreads the number as 27.32. The old Markdown bookmark still opens the clarification. [§27.32](../data/rules/land.md#rule-27-32) covers hidden movement.
@@ -38,7 +44,7 @@ For §§7.2 and 9.4 use the [upper chart panels on p. 97](../docs/chart-readings
 
 ## Rebuild
 
-Run `.venv/bin/python -m campaign.rules` from the repository root. It reads the [preserved OCR](../data/ocr/) and the manual input files mentioned above. Each raw UTF-8 file corresponds to one PDF page. A form feed separates separately recognized columns. These files preserve the initial Tesseract output, including failures on rotated charts. To compare a fresh recognition pass, install Tesseract 5 with English trained data and run the following commands.
+Follow the [archive rebuild order](../ingestion/README.md#rebuild-the-archive) for the combined book. For the split copies alone, run `.venv/bin/python -m campaign.rules` from the repository root. It reads the [preserved OCR](../data/ocr/) and the manual input files mentioned above. Each raw UTF-8 file corresponds to one PDF page. A form feed separates separately recognized columns. These files preserve the initial Tesseract output, including failures on rotated charts. To compare a fresh recognition pass, install Tesseract 5 with English trained data and run the following commands.
 
 ```sh
 .venv/bin/python -m campaign.ocr source/CampaignNorthAfrica.pdf --output build/ocr-check

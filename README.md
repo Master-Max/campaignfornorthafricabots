@@ -4,12 +4,14 @@
 
 This repository preserves a [192-page scan](source/CampaignNorthAfrica.pdf) and the evidence used to transcribe its rules, charts, forms, counters and maps. **G0 archive integrity was accepted. G1 verification remains open.** Gameplay, simulation, gameplay visualization and bots are on hold. See the [work queue and decisions](docs/backlog.md).
 
+**Read the combined rulebook** in [Markdown](data/rulebook/rulebook.md), [plain text](data/rulebook/rulebook.txt) or [JSON Lines](data/rulebook/blocks.jsonl). The initial S02 extraction covers PDF pages 1–90 and all 65 sections. All 1,765 indexed anchors have full text and draft summaries. The [11 brief reviews](data/rule-briefs/reviews/) cover all summaries. Scan reconciliation and [formal clause review](data/evidence/coverage.json) continue. See the [rulebook guide](docs/rulebook.md) for queries and source spans.
+
 Start at the [task router](docs/index.md) for one case, cell, piece or field. The [extraction workflow](ingestion/README.md) traces inputs to outputs, and the [source register](ingestion/sources.md) distinguishes print, later corrections and outside comparisons.
 
 | Area | Start here |
 |---|---|
 | [Ingestion](ingestion/README.md) | Extract scans, rebuild indexes and verify the archive |
-| [Game](game/README.md) | Read the [rulebook](game/rules.md), [chart directory](docs/charts.md), map and paper records |
+| [Game](game/README.md) | Read the [split reading copies](game/rules.md), [chart directory](docs/charts.md), map and paper records |
 | [Visualization](visualization/README.md) | Compare [pieces and joins](visualization/review.html), [maps](visualization/map-review.html) or [forms](visualization/review-logs.html) offline |
 | [Engine](engine/README.md) | Review the proposed architecture and prerequisites. Planning only. |
 
