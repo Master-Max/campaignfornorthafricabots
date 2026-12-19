@@ -1,0 +1,3659 @@
+{
+  "rule-20-0": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          29,
+          320,
+          208,
+          523
+        ],
+        "verbatim": "[20.0] REINFORCEMENTS, REPLACEMENTS AND COMMONWEALTH WITHDRAWALS\nGENERAL RULE:\nBoth sides receive Reinforcements and Replacements. Reinforcements are entire units; Replacements are TOE Strength Points of particular Classes. Both Players receive Reinforcements according to the schedule listed on the Reinforcement Track. In addition, the Commonwealth Player receives Replacements according to Commonwealth Production, and the Axis Player receives Replacements more or less at his whim out of the Axis Replacement Pool.\nImportant: Any Replacement die rolls may be kept secret from the other Players (including other members of your own team).\nCASES:",
+        "confidence": "high"
+      },
+      {
+        "id": "intelligence",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          278,
+          397,
+          298
+        ],
+        "verbatim": "Trucks & Replacement Points. The numbers, types, etc., are secret.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "sources",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "Both players receive whole units on the Reinforcement Track schedule and replacements as TOE Strength Points of particular classes.",
+        "scope": "Reinforcements and replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Scheduled arrivals",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Commonwealth replacements come through Commonwealth Production.",
+          "The Axis Player selects from the Axis Replacement Pool."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "The Tiger Convoy tank points count as reinforcements under §20.14."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "rolls",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "The rolling player may conceal any replacement die roll.",
+        "scope": "Replacement rolls",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "When rolling for replacements",
+        "preconditions": null,
+        "legal_choices": [
+          "Keep the roll secret."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "May withhold from all other players, including teammates.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "intelligence",
+        "readings": [
+          "intelligence"
+        ],
+        "modality": "requirement",
+        "normalized": "Keep truck and replacement point numbers and types secret.",
+        "scope": "At-press limited intelligence addition",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Opposing players do not receive numbers or types.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Opposing-player information differs from the optional secrecy of rolls."
+      },
+      {
+        "target": "rule-20-14",
+        "relation": "context",
+        "reason": "Tiger Convoy exception to the whole-unit description."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The reading retains the printed heading capitals.",
+      "The transcript adds a comma after REPLACEMENTS. Print has none."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-1": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          29,
+          525,
+          208,
+          535
+        ],
+        "verbatim": "[20.1] REINFORCEMENTS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "This case covers reinforcements.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading retains the printed heading capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-11": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          29,
+          537,
+          208,
+          592
+        ],
+        "verbatim": "[20.11] Reinforcements are new, whole units that arrive as specified by the Reinforcement Track.\nThus, in the September 3/2, Operations Stage, the Commonwealth Player receives the 6th New Zealand Brigade (and its three battalions) as well as the 6th NZ Field Artillery Regiment.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "arrival",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "New whole units arrive as the Reinforcement Track specifies.",
+        "scope": "Reinforcements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Track entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "september",
+        "readings": [
+          "case"
+        ],
+        "modality": "example",
+        "normalized": "The September 3/2 entry gives the Commonwealth the 6th New Zealand Brigade with its three battalions and the 6th NZ Field Artillery Regiment.",
+        "scope": "Illustrated reinforcement entry",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "September 3/2 (Operations Stage 3 of Game-Turn 2)",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Receive both formations, including the three brigade battalions."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-45",
+        "relation": "context",
+        "reason": "OA arrival notation places the Operations Stage first."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-12": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          29,
+          594,
+          208,
+          676
+        ],
+        "verbatim": "[20.12] Reinforcements enter the game at the beginning of the Naval Convoy Arrival Phase of the Operations Stage. There is no Capability Point cost for debarking; arriving units may be moved in the first Operations Stage of arrival. (The arrival dates have been adjusted to account for the logistical problems of debarkation, etc.) Units do not pay a Capability Point cost for the first hex they are placed in.",
+        "confidence": "high"
+      },
+      {
+        "id": "boxes",
+        "page": 16,
+        "column": 2,
+        "box_pt": [
+          221,
+          104,
+          397,
+          133
+        ],
+        "verbatim": "[8.86] Reinforcements and replacements arriving in Tunis or Tripoli may not be moved from that box during the Operations Stage of their arrival.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "entry",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Enter reinforcements at the start of the Naval Convoy Arrival Phase. Arrival dates already allow for debarkation.",
+        "scope": "Arriving reinforcements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Beginning of the Operations Stage’s Naval Convoy Arrival Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "debarkation"
+          },
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "first hex of placement"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "movement",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Arriving units may move in their first Operations Stage.",
+        "scope": "Reinforcements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Operations Stage of arrival",
+        "preconditions": null,
+        "legal_choices": [
+          "Move in that Stage."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "box-restriction",
+        "readings": [
+          "boxes"
+        ],
+        "modality": "prohibition",
+        "normalized": "The original box rule bars moving reinforcements and replacements out of their arrival box during that Stage.",
+        "scope": "Printed §8.86, Tunis or Tripoli",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Operations Stage of arrival",
+        "preconditions": [
+          "Arrival in Tunis or Tripoli."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-8-86",
+        "relation": "context",
+        "reason": "The printed Tunis and Tripoli restriction conflicts with arrival-stage movement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 1 middle, §8.86 (sep1979-024), reverses the restriction and allows movement in the Stage of arrival. No change to the two free entry costs is stated."
+    ],
+    "issues": [
+      {
+        "id": "arrival-movement",
+        "reading": "case",
+        "description": "Printed §8.86 bars leaving the Tunis or Tripoli box in the arrival Stage. September §8.86 reverses that restriction.",
+        "alternatives": [
+          "Apply the original box exception.",
+          "Allow arrival-stage movement under §20.12 and September §8.86."
+        ],
+        "impact": "Determines when arrivals can leave those boxes.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-20-13": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          29,
+          678,
+          208,
+          707
+        ],
+        "verbatim": "[20.13] Reinforcements are treated as any other units as soon as they have arrived, and they may perform any and all game functions normally.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "functions",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Arrived reinforcements immediately have ordinary unit status and may perform all normal game functions.",
+        "scope": "Reinforcements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "As soon as they arrive",
+        "preconditions": null,
+        "legal_choices": [
+          "Perform any normally available unit function."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-14": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 1,
+        "box_pt": [
+          29,
+          716,
+          208,
+          753
+        ],
+        "verbatim": "[20.14] Commonwealth reinforcements, unless noted below, arrive at Cairo. Layforce Commando unit (Game-Turn 19) and the Tiger Convoy (Game-Turn 32) of Tank Replacement Points",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          26,
+          394,
+          64
+        ],
+        "verbatim": "(which are reinforcements) arrive in Alexandria.\nReturning withdrawn units arrive at Cairo or Alexandria at the Commonwealth Player’s option (subject to stacking restrictions).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cairo",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Receive Commonwealth reinforcements at Cairo by default.",
+        "scope": "Commonwealth arrivals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Layforce Commando",
+          "Tiger Convoy tank points",
+          "Returning withdrawn units"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "alexandria",
+        "readings": [
+          "case",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Receive Layforce Commando on Game-Turn 19 and the Tiger Convoy of Tank Replacement Points on Game-Turn 32 in Alexandria.",
+        "scope": "Named reinforcements",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Game-Turns 19 and 32 respectively",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The Tiger Convoy points count as reinforcements."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "return",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "Choose a permitted return city for withdrawn units.",
+        "scope": "Returning withdrawn units",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On return",
+        "preconditions": [
+          "Stacking restrictions are met."
+        ],
+        "legal_choices": [
+          "Cairo",
+          "Alexandria"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-15": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          67,
+          394,
+          194
+        ],
+        "verbatim": "[20.15] All Axis reinforcements arrive in Tripoli, However, if there are no Commonwealth land combat units west of Mersa Matruh (inclusive) then the Asis Player may divert forces to Benghazi. The Axis Player may bring in one battalion-equivalent combat unit or two company-equivalent combat units and up to ten Truck (or Motorization) Points assigned to arrive with that unit (or its parent unit). The Axis Player may not divert units to Benghazi if this will exceed stacking restrictions or if Benghazi has worse than a Level three efficiency at that point in time. This use of Benghazi does affect its port capacity for that Operations Stage (see Case 55.1).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "tripoli",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Receive Axis reinforcements at Tripoli unless diverted.",
+        "scope": "Axis arrivals",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Permitted diversion to Benghazi."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "divert",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Divert one battalion-equivalent or two company-equivalent combat units to Benghazi, with up to ten accompanying Truck or Motorization Points.",
+        "scope": "Axis diversion",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At arrival in that Operations Stage",
+        "preconditions": [
+          "No Commonwealth land combat unit at or west of Mersa Matruh.",
+          "The diversion fits stacking limits.",
+          "Benghazi efficiency is Level three or better.",
+          "Any accompanying points are assigned to arrive with the unit or its parent."
+        ],
+        "legal_choices": [
+          "One battalion-equivalent combat unit",
+          "Two company-equivalent combat units"
+        ],
+        "costs": null,
+        "effects": [
+          "Use affects Benghazi port capacity for that Operations Stage."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-55-1",
+        "relation": "explicit",
+        "reason": "Port capacity and use at Benghazi."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print reads “Tripoli, However,” and “Asis Player”. The surrounding sentences identify the Axis Player."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-2": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          200,
+          394,
+          322
+        ],
+        "verbatim": "[20.2] REPLACEMENT POINTS\nReplacement Points are designated by Class as follows: Infantry Points, Gun Points, Tank Points, and Recce Points. Replacement Points usually enter the game for Axis Replacement Points only — at the option of the Axis Player from the Axis Replacement Points Pool (see Case 20.6), or — for the Commonwealth Player only — in accordance with the Commonwealth Production System (see Case 20.7). All Replacement Points, regardless of the method in which they enter the game, are covered by the same restrictions as listed in this Case.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "classes",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "The four classes are Infantry, Gun, Tank and Recce. All entry methods carry the same case restrictions.",
+        "scope": "All Replacement Points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "The Axis Player usually chooses points from the Axis Replacement Points Pool.",
+        "scope": "Axis replacements",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Select pool points subject to the pool restrictions."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "commonwealth",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "Commonwealth Production is the usual source of Commonwealth replacements.",
+        "scope": "Commonwealth replacements",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-6",
+        "relation": "explicit",
+        "reason": "Axis pool entry procedure."
+      },
+      {
+        "target": "rule-20-7",
+        "relation": "explicit",
+        "reason": "Commonwealth Production entry procedure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading retains the printed heading capitals.",
+      "An isolated mark beside “or” in the pool sentence is treated as scan noise."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-21": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          328,
+          394,
+          455
+        ],
+        "verbatim": "[20.21] All Replacement Points “arrive” in the Naval Convoy Arrival Phase of an Operations Stage. Replacement Points mandated by the Reinforcement Track arrive in a particular Stage of a particular Game-Turn as designated. Replacement Points from the Axis Replacement Points Pool arrive in a particular Stage as determined by the Axis Player; however, he must plan such arrivals two full Game-Turns in advance (see Case 20.6).\nReplacement Points from Commonwealth Production also arrive in particular Stages as determined by the Commonwealth Player; these must be determined four Game-Turns in advance (see Case 20.7).",
+        "confidence": "high"
+      },
+      {
+        "id": "at-press",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          728,
+          396,
+          758
+        ],
+        "verbatim": "[20.63] The Axis Player is required to schedule at least two weeks in advance, those Replacement Points (from his Axis Replacement Pool) he is sen-",
+        "confidence": "high"
+      },
+      {
+        "id": "at-press-end",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          405,
+          30,
+          582,
+          131
+        ],
+        "verbatim": "ding to NorthAfrica via the Axis naval convoys. Replacement Points may be scheduled to arrive during any OpStage of a Game-Turn, as per the naval convoy rules. For example, Replacement Points arriving during the third week of August, 1941 must be scheduled for Axis naval convoys in the first week of August’s Naval Convoy Schedule Phase. (Players should note that the maximum tonnage that the Axis naval convoys of the third week of August is determined during the second week of August!)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "phase",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Receive all Replacement Points during the Naval Convoy Arrival Phase of an Operations Stage.",
+        "scope": "All sources",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Naval Convoy Arrival Phase",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Track-mandated arrivals use the designated Game-Turn and Stage."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "The Axis Player chooses the Stage for pool arrivals two full Game-Turns in advance.",
+        "scope": "Axis Replacement Points Pool",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Two full Game-Turns before arrival",
+        "preconditions": null,
+        "legal_choices": [
+          "Designate the arrival Stage."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "production",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "The Commonwealth Player determines the arrival Stages of production points four Game-Turns ahead.",
+        "scope": "Commonwealth Production",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Four Game-Turns before arrival",
+        "preconditions": null,
+        "legal_choices": [
+          "Designate arrival Stages."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "at-press-scheduling",
+        "readings": [
+          "at-press",
+          "at-press-end"
+        ],
+        "modality": "requirement",
+        "normalized": "Schedule Axis pool points sent to North Africa by naval convoy at least two weeks ahead.",
+        "scope": "At-press §20.63",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At least two weeks before arrival",
+        "preconditions": [
+          "Shipment by Axis naval convoy."
+        ],
+        "legal_choices": [
+          "Any Operations Stage allowed by naval convoy rules."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "august",
+        "readings": [
+          "at-press-end"
+        ],
+        "modality": "example",
+        "normalized": "Schedule third-week August 1941 points in the first week’s Naval Convoy Schedule Phase. Maximum tonnage is determined in the second week.",
+        "scope": "At-press convoy example",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "August 1941, weeks one through three",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-6",
+        "relation": "explicit",
+        "reason": "Axis planning procedure."
+      },
+      {
+        "target": "rule-20-7",
+        "relation": "explicit",
+        "reason": "Commonwealth planning procedure."
+      },
+      {
+        "target": "rule-20-63",
+        "relation": "context",
+        "reason": "Axis timing and example."
+      },
+      {
+        "target": "addendum-20-63",
+        "relation": "addendum",
+        "reason": "At press, schedule Axis pool shipments at least two weeks ahead in the Naval Convoy Schedule Phase."
+      },
+      {
+        "target": "rule-20-72",
+        "relation": "context",
+        "reason": "Production horizon and table month."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land schedule says two turns hence."
+      }
+    ],
+    "addenda": [
+      "addendum-20-63"
+    ],
+    "discrepancies": [
+      "September 1979 scan p. 2 left, §20.72 (sep1979-050), changes the horizon to one month and says “Month/Turn in which the CW Player plants his arrivals.” The indexed summary selects arrival month. Planning month versus arrival month remains open independently of the lead time.",
+      "The at-press reading crosses columns at “sen-” / “ding”. The heading and example belong to the §20.63 addendum."
+    ],
+    "issues": [
+      {
+        "id": "production-horizon",
+        "reading": "case",
+        "description": "The arrival-stage declaration and production schedules use different lead times.",
+        "alternatives": [
+          "Determine Stages four Game-Turns ahead here.",
+          "Compare §5.2’s two turns and §20.72’s two months, corrected to one month in September, as potentially distinct planning steps."
+        ],
+        "impact": "Affects when the Commonwealth commits to arrival Stages.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": [
+          "addendum-20-63"
+        ]
+      }
+    ],
+    "review": null
+  },
+  "rule-20-22": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          457,
+          394,
+          504
+        ],
+        "verbatim": "[20.22] Commonwealth Replacement Points may be—rarely—listed on the Reinforcement Track. They are designated by type (e.g., the Commonwealth Player will receive “27 points of Matildes,” not merely “27 points of tanks”).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "track",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "Rare Commonwealth track replacements specify equipment type.",
+        "scope": "Reinforcement Track",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When listed on the track",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "matildes",
+        "readings": [
+          "case"
+        ],
+        "modality": "example",
+        "normalized": "The example specifies 27 points of Matildes, excluding a generic allocation of 27 tank points.",
+        "scope": "Illustrative type",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The printed example spells the type “Matildes”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-23": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          506,
+          394,
+          551
+        ],
+        "verbatim": "[20.23] Replacement Points that are available in the Axis Replacement Pool are designated by type only. He is limited as to how many points of each type may be brought in during any one turn. See the Axis Replacement Pool.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limits",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Observe the Axis Replacement Pool per-type maximum each turn. Available points are designated by type only.",
+        "scope": "Axis pool",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Each turn",
+        "preconditions": [
+          "Type available in the pool."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-66",
+        "relation": "explicit",
+        "reason": "Axis Replacement Pool Table."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-24": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          554,
+          394,
+          591
+        ],
+        "verbatim": "[20.24] Similarly, Replacement Points available according to the Commonwealth Production System are designated by type and limited as to availability.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limits",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Observe the Commonwealth Production System availability limit for each designated type.",
+        "scope": "Commonwealth Production",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When obtaining production points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-7",
+        "relation": "context",
+        "reason": "Production procedure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-3": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          594,
+          394,
+          624
+        ],
+        "verbatim": "[20.3] REPLACEMENT POINT CONVERSION CHART\n(see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "chart",
+        "page": 102,
+        "column": 1,
+        "box_pt": [
+          31,
+          484,
+          397,
+          778
+        ],
+        "verbatim": "[20.3] REPLACEMENT POINT CONVERSION CHART\nOne Replacement TOE Strength Point of    Requires    Replacement Points\nAny Headquarters Unit    2 Inf\nCommandoᵃ    3 Inf\nParatroop Infantryᵇ    2 Inf\nItalian Bersaglieri Infantry    2 Inf\nMachinegunᶜ    2 Inf\nHeavy Weaponsᵈ    1 Inf & any 1 Gun\nAny other Infantry    1 Inf\nEngineer Battalionᵉ    2 Inf\nEngineer Company    1 Inf\nRoad Construction or Railroad Constructionᶠ    none\nMotorcycle Reconnaissance, Camel Cavalry or Reconniassance    2 Inf\nArmored Reconnaissance    1 ArmR or 1 Lt Tank\nArmored Car    2 ArmR or 1 Lt Tank\nTank    1 Tank\nArtillery    1 Artillery\nAirdropable Artillery    1 Italian ParaArt or 1 German 7.5cm Lt Gun\nAnti-tank    1 Anti-tank\nAirdropable Anti-tankᵍ    1 Lt AT\nAnti-air    1 Anti-air\nSquadron Ground Support Unit    1 Inf & Supplies",
+        "confidence": "high"
+      },
+      {
+        "id": "key",
+        "page": 102,
+        "column": 1,
+        "box_pt": [
+          422,
+          452,
+          564,
+          778
+        ],
+        "verbatim": "Key:\na = Specifically the Layforce or Special Air Service Brigade. b = Specifically units of the Italian 185th Folgore or German Ramcke Brigade. c = Whether or not it bears a motorized symbol. d = All units except those of the Ramcke Brigade. e = Including the Australian Pioneer unit. f = Specifically the Commonwealth Player’s one South African Road Construction Battalion and two New Zealand Railroad Construction Battalions. If eliminated, the unit is returned to play as a reinforcement during the sixth Operations Stage after the Operations Stage in which the unit was eliminated. g = Only applies if assigning anti-tank TOE Strength Points to headquarters of the 185th Folgore Division and/or the headquarters of the Ramcke Brigade. Inf = Infantry. Gun = Artillery, anti-tank or anti-air, whatever its ratings. ArmR = Armored Reconnaissance/Armored Car. Italian ArmR replacement points are always treated as Autobelinda 41’s (ID Code ‘vv’), even if not able to upgrade the unit under the listed Upgrading Armored Car Effectiveness rules (Case 20.5). Lt Tank = Light Tank of the type specified in Case 20.5. This only applies if upgrading the unit. Lt At = Only Italian 47/32 or German 2.8cm or 28/20 Pak anti-tank guns.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "basis",
+        "readings": [
+          "case",
+          "chart"
+        ],
+        "modality": "definition",
+        "normalized": "The chart specifies inputs for one replacement TOE Strength Point of the listed kind.",
+        "scope": "Printed conversion schedule",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "hq",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 Infantry Replacement Points for one headquarters TOE Strength Point.",
+        "scope": "headquarters",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one headquarters TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one headquarters TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "commando",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 3 Infantry Replacement Points for one commando TOE Strength Point.",
+        "scope": "commando",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "Layforce or Special Air Service Brigade."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "3",
+            "unit": "Replacement Point",
+            "per": "one commando TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one commando TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "para",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 Infantry Replacement Points for one paratroop infantry TOE Strength Point.",
+        "scope": "paratroop infantry",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "Italian 185th Folgore or German Ramcke Brigade."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one paratroop infantry TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one paratroop infantry TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bersaglieri",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 Infantry Replacement Points for one Italian Bersaglieri infantry TOE Strength Point.",
+        "scope": "Italian Bersaglieri infantry",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one Italian Bersaglieri infantry TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one Italian Bersaglieri infantry TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "machinegun",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 Infantry Replacement Points for one machinegun TOE Strength Point.",
+        "scope": "machinegun",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "With or without the motorized symbol."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one machinegun TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one machinegun TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Infantry Replacement Point for one other infantry TOE Strength Point.",
+        "scope": "other infantry",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one other infantry TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one other infantry TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "engineer-battalion",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 Infantry Replacement Points for one engineer battalion TOE Strength Point.",
+        "scope": "engineer battalion",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "Includes the Australian Pioneer unit."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one engineer battalion TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one engineer battalion TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "engineer-company",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Infantry Replacement Point for one engineer company TOE Strength Point.",
+        "scope": "engineer company",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one engineer company TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one engineer company TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "motorcycle",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 Infantry Replacement Points for one motorcycle reconnaissance, camel cavalry or reconnaissance TOE Strength Point.",
+        "scope": "motorcycle reconnaissance, camel cavalry or reconnaissance",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one motorcycle reconnaissance, camel cavalry or reconnaissance TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one motorcycle reconnaissance, camel cavalry or reconnaissance TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "heavy",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Combine one Infantry and any one Gun point for one Heavy Weapons TOE Strength Point.",
+        "scope": "Heavy Weapons",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": [
+          "Artillery",
+          "Anti-tank",
+          "Anti-air"
+        ],
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one Heavy Weapons TOE Strength Point"
+          },
+          {
+            "resource": "Gun of any rating",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one Heavy Weapons TOE Strength Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Ramcke Brigade units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "construction",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "consequence",
+        "normalized": "The construction row requires no points. Return the eliminated battalion as a reinforcement in the sixth subsequent Operations Stage.",
+        "scope": "One South African Road Construction and two New Zealand Railroad Construction Battalions",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Sixth Operations Stage after the elimination Stage",
+        "preconditions": [
+          "The specified battalion was eliminated."
+        ],
+        "legal_choices": null,
+        "costs": [],
+        "effects": [
+          "Return as a reinforcement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 ArmR Replacement Point for one armored reconnaissance TOE Strength Point.",
+        "scope": "armored reconnaissance",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": [
+          "Use the ArmR option."
+        ],
+        "costs": [
+          {
+            "resource": "ArmR",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one armored reconnaissance TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one armored reconnaissance TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce-light",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Light Tank Replacement Point for one armored reconnaissance TOE Strength Point.",
+        "scope": "armored reconnaissance",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "Only for an upgrade under §20.5 using the specified type."
+        ],
+        "legal_choices": [
+          "Use the light tank alternative."
+        ],
+        "costs": [
+          {
+            "resource": "Light Tank",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one armored reconnaissance TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one armored reconnaissance TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "car",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 2 ArmR Replacement Points for one armored car TOE Strength Point.",
+        "scope": "armored car",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": [
+          "Use the ArmR option."
+        ],
+        "costs": [
+          {
+            "resource": "ArmR",
+            "quantity": "2",
+            "unit": "Replacement Point",
+            "per": "one armored car TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one armored car TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "car-light",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Light Tank Replacement Point for one armored car TOE Strength Point.",
+        "scope": "armored car",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "Only for an upgrade under §20.5 using the specified type."
+        ],
+        "legal_choices": [
+          "Use the light tank alternative."
+        ],
+        "costs": [
+          {
+            "resource": "Light Tank",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one armored car TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one armored car TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-armr",
+        "readings": [
+          "key"
+        ],
+        "modality": "definition",
+        "normalized": "Treat Italian ArmR points as Autobelinda 41’s, ID Code vv, even where the unit cannot upgrade.",
+        "scope": "Italian armored reconnaissance or armored car replacement points",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Tank Replacement Point for one Tank TOE Strength Point.",
+        "scope": "Tank",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Tank",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one Tank TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one Tank TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Artillery Replacement Point for one Artillery TOE Strength Point.",
+        "scope": "Artillery",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Artillery",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one Artillery TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one Artillery TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-tank",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Anti-tank Replacement Point for one Anti-tank TOE Strength Point.",
+        "scope": "Anti-tank",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Anti-tank",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one Anti-tank TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one Anti-tank TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-air",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Anti-air Replacement Point for one Anti-air TOE Strength Point.",
+        "scope": "Anti-air",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Anti-air",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one Anti-air TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one Anti-air TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian-para",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Italian ParaArt Replacement Point for one airdroppable artillery TOE Strength Point.",
+        "scope": "airdroppable artillery",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": [
+          "Use the Italian ParaArt option."
+        ],
+        "costs": [
+          {
+            "resource": "Italian ParaArt",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one airdroppable artillery TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one airdroppable artillery TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german-para",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 German 7.5cm Lt Gun Replacement Point for one airdroppable artillery TOE Strength Point.",
+        "scope": "airdroppable artillery",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": [
+          "Use the German 7.5cm Lt Gun option."
+        ],
+        "costs": [
+          {
+            "resource": "German 7.5cm Lt Gun",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one airdroppable artillery TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one airdroppable artillery TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "light-at",
+        "readings": [
+          "chart",
+          "key"
+        ],
+        "modality": "requirement",
+        "normalized": "Use 1 Lt AT Replacement Point for one airdroppable anti-tank TOE Strength Point.",
+        "scope": "airdroppable anti-tank",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": [
+          "Assigning anti-tank TOE Strength Points to 185th Folgore Division headquarters and/or Ramcke Brigade headquarters."
+        ],
+        "legal_choices": [
+          "Italian 47/32",
+          "German 2.8cm",
+          "German 28/20 Pak"
+        ],
+        "costs": [
+          {
+            "resource": "Lt AT",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one airdroppable anti-tank TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Replace one airdroppable anti-tank TOE Strength Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sgsu",
+        "readings": [
+          "chart"
+        ],
+        "modality": "requirement",
+        "normalized": "The original Squadron Ground Support Unit row combines one Infantry point with supplies of unspecified quantity.",
+        "scope": "Printed SGSU row",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry",
+            "quantity": "1",
+            "unit": "Replacement Point",
+            "per": "one SGSU TOE Strength Point"
+          }
+        ],
+        "effects": [
+          "Supplies are also required in this printing."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-5",
+        "relation": "explicit",
+        "reason": "Light tank option and Italian ArmR key."
+      },
+      {
+        "target": "rule-34-82",
+        "relation": "context",
+        "reason": "September correction points here for SGSU entry."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading retains the printed heading capitals.",
+      "The chart is sideways on PDF p. 102. Boxes use the displayed page coordinates. Rows retain “Airdropable”, “Reconniassance” and “Autobelinda”. Superscripts link to the key.",
+      "September 1979 scan p. 1 right, §20.3 (sep1979-047) reads “The last item on this chart is the SGSU. Ignore that reference; SGSU’s come in as desired, as per 34.82. They do not require any Replacement Points.”"
+    ],
+    "issues": [
+      {
+        "id": "sgsu-cost",
+        "reading": "chart",
+        "description": "September §20.3 directs readers to ignore the last row.",
+        "alternatives": [
+          "Original chart requires 1 Inf and supplies.",
+          "September directs entry as desired under §34.82 without Replacement Points."
+        ],
+        "impact": "Determines SGSU entry and consumption. The correction does not quantify supplies.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-20-4": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          627,
+          394,
+          679
+        ],
+        "verbatim": "[20.4] HOW REPLACEMENT POINTS ARE USED\nINF\nREPL\nB",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "counter",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "The section on use of Replacement Points illustrates an infantry replacement counter marked B.",
+        "scope": "Heading and counter illustration",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading retains the printed heading capitals.",
+      "The sample counter has three lines, with B beneath REPL."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-41": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 2,
+        "box_pt": [
+          216,
+          681,
+          394,
+          754
+        ],
+        "verbatim": "[20.41] Trained Replacement Points may be assigned to (and absorbed by) a unit any place on the game-map (even in an Enemy Zone of Control). However, the Replacement Point and the receiving unit must be in the same hex. This means that “Mohammed usually goes to the Mountain,” rather than the latter. Points must be assigned for eventual delivery to specific units immediately",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          26,
+          580,
+          56
+        ],
+        "verbatim": "upon arrival. Should the designated unit be eliminated, or withdrawn, such points must be reassigned immediately.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "designate",
+        "readings": [
+          "case",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Designate specific eventual recipients immediately on arrival.",
+        "scope": "All arriving points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Immediately upon arrival",
+        "preconditions": null,
+        "legal_choices": [
+          "Select the unit for eventual delivery."
+        ],
+        "costs": null,
+        "effects": [
+          "Points have a delivery destination."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "redirect",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Immediately reassign points whose designated unit is eliminated or withdrawn.",
+        "scope": "Undelivered points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Immediately on loss or withdrawal",
+        "preconditions": [
+          "The designated unit is eliminated or withdrawn."
+        ],
+        "legal_choices": [
+          "Select a new recipient."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transfer",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Trained points may be assigned to and absorbed by a unit anywhere on the map, including an Enemy Zone of Control.",
+        "scope": "Physical transfer",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "When delivering trained points",
+        "preconditions": [
+          "Point is trained.",
+          "Point and recipient occupy the same hex."
+        ],
+        "legal_choices": [
+          "Transfer to the co-located unit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-49",
+        "relation": "context",
+        "reason": "Absorption segment."
+      },
+      {
+        "target": "rule-20-42",
+        "relation": "context",
+        "reason": "Voluntary entry into enemy control remains restricted."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "assignment",
+        "reading": "case",
+        "description": "The same case requires immediate designation and co-location for assignment and absorption.",
+        "alternatives": [
+          "Distinguish a destination order from physical assignment on delivery.",
+          "Apply the same-hex condition even to the immediate assignment."
+        ],
+        "impact": "Changes which recipients may be designated on arrival.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-20-42": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          58,
+          580,
+          218
+        ],
+        "verbatim": "[20.42] Counters are provided to represent the Replacement Points. Replacement Point counters have all the characteristics of an actual unit, with several major exceptions:\na. They may never voluntarily enter an Enemy Zone of Control unless the hex is occupied by a Friendly unit;\nb. They may never be used in any type of combat other than defending against Close Assault, regardless of the strategic or tactical situation;\nc. They all have a Basic Morale of – 3 (in their unabsorbed state);\nd. They may never exceed their Capability Point Allowance (which is that of the unit they are being assigned to); if they ever exceed their CPA — for any reason — they are considered to have a Cohesion Level of – 26.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "counter",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "Replacement Point counters have actual unit characteristics subject to the listed exceptions.",
+        "scope": "Unabsorbed counters",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Enemy control",
+          "Combat",
+          "Basic Morale",
+          "Capability Point Allowance and excess"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "zoc",
+        "readings": [
+          "case"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not voluntarily enter an Enemy Zone of Control in a hex lacking a Friendly unit.",
+        "scope": "Replacement counters",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Voluntary entry",
+        "preconditions": [
+          "Destination in an Enemy Zone of Control."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "A Friendly unit occupies the hex."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "readings": [
+          "case"
+        ],
+        "modality": "prohibition",
+        "normalized": "No strategic or tactical situation allows combat use beyond defense against Close Assault.",
+        "scope": "Replacement counters",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Defending against Close Assault."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "Unabsorbed points have Basic Morale −3.",
+        "scope": "Replacement Points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "While unabsorbed",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Basic Morale is −3."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "allowance",
+        "readings": [
+          "case"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never exceed the Capability Point Allowance of the unit receiving the points.",
+        "scope": "Replacement counters",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "While assigned for delivery",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the designated unit’s CPA."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "excess",
+        "readings": [
+          "case"
+        ],
+        "modality": "consequence",
+        "normalized": "Any excess, whatever its cause, yields Cohesion Level −26.",
+        "scope": "Replacement counters",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On exceeding CPA",
+        "preconditions": [
+          "CPA exceeded for any reason."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Treat Cohesion as −26."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The short horizontal strokes before 3 and 26 denote negative levels."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-43": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          237,
+          580,
+          456
+        ],
+        "verbatim": "[20.43] Replacement Points (both Axis and Commonwealth) are required to undergo Training. They must train for a specific number of Operations Stages, which may include the Stage of arrival. Players should consult the rules on Training (17.3) for particulars, as the same rules that apply to Training Reinforcements apply to Replacements. Axis points train in Tripoli or any major city. Commonwealth units train in those locations listed in Case 17.32. When in doubt as to unit size, five Replacement Points equals one battalion. The schedule for Replacement Training is as follows:\nType of Replacement Point    OpStages of Training\nGun Replacement    One (Actually, not Training; more uncrating)\nInfantry Replacement    Three\nTank, AC, Recce Replacement    Six\nNote: This has nothing to do with Commonwealth training for Morale.",
+        "confidence": "high"
+      },
+      {
+        "id": "sites",
+        "page": 27,
+        "column": 3,
+        "box_pt": [
+          404,
+          726,
+          580,
+          758
+        ],
+        "verbatim": "[17.32] A Commonwealth unit undergoes Training in any one of three areas: Cairo (any one of the city hexes); Helwan (1430); or Alexandria (any city",
+        "confidence": "high"
+      },
+      {
+        "id": "sites-end",
+        "page": 28,
+        "column": 1,
+        "box_pt": [
+          33,
+          19,
+          201,
+          31
+        ],
+        "verbatim": "hex), or Amiriya, Abouqir or Deghelia.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "training",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Both sides train points under the reinforcement training rules. This schedule is separate from Commonwealth Morale training.",
+        "scope": "Replacement Points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Training period, potentially including the arrival Stage",
+        "preconditions": null,
+        "legal_choices": [
+          "Count the Stage of arrival toward training."
+        ],
+        "costs": null,
+        "effects": [
+          "For uncertain unit size, five points equal one battalion."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Train Axis points at Tripoli or any major city.",
+        "scope": "Axis points",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "During training",
+        "preconditions": null,
+        "legal_choices": [
+          "Tripoli",
+          "Any major city"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "commonwealth",
+        "readings": [
+          "case",
+          "sites",
+          "sites-end"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the Commonwealth training locations listed in §17.32.",
+        "scope": "Commonwealth points",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "During training",
+        "preconditions": null,
+        "legal_choices": [
+          "Any Cairo city hex",
+          "Helwan (1430)",
+          "Any Alexandria city hex",
+          "Amiriya",
+          "Abouqir",
+          "Deghelia"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 1 Operations Stage for Gun points. The gun entry represents uncrating.",
+        "scope": "Gun replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Training, including the arrival Stage if counted",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training time",
+            "quantity": "1",
+            "unit": "Operations Stage",
+            "per": "training period for Gun replacements"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 3 Operations Stages for Infantry points.",
+        "scope": "Infantry replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Training, including the arrival Stage if counted",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training time",
+            "quantity": "3",
+            "unit": "Operations Stage",
+            "per": "training period for Infantry replacements"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vehicles",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow 6 Operations Stages for Tank, AC or Recce points.",
+        "scope": "Tank, AC or Recce replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Training, including the arrival Stage if counted",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Training time",
+            "quantity": "6",
+            "unit": "Operations Stage",
+            "per": "training period for Tank, AC or Recce replacements"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-17-3",
+        "relation": "explicit",
+        "reason": "Reinforcement training rules apply."
+      },
+      {
+        "target": "rule-17-32",
+        "relation": "explicit",
+        "reason": "Commonwealth sites."
+      },
+      {
+        "target": "rule-20-77",
+        "relation": "context",
+        "reason": "Infantry points scheduled for Commonwealth upgrades need no training."
+      },
+      {
+        "target": "rule-17-37",
+        "relation": "incoming",
+        "reason": "Training areas marked on the maps."
+      },
+      {
+        "target": "rule-20-76",
+        "relation": "incoming",
+        "reason": "Training required for planned Commonwealth replacements."
+      },
+      {
+        "target": "rule-17-36",
+        "relation": "context",
+        "reason": "Optional Morale training contrasts with the compulsory replacement schedule."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Paired the two printed columns by row. The transcript uses editorial separators.",
+      "September 1979 scan p. 1 right, §17.3 (sep1979-044), limits Axis Training Centers to Replacement Points and excludes actual units. It cites §20.43 without changing the durations. No rounding rule for groups under five is stated."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-44": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          459,
+          580,
+          524
+        ],
+        "verbatim": "[20.44] In essence, within the parameters of Case 20.42, Trained Infantry Replacement Points are usually trucked (if available) to the Front Line after undergoing Training, where they are transferred to the unit of assignation. Trained Tank, Gun and Recce Replacement Points may move on their own, use Railroads (Commonwealth), etc.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "infantry",
+        "readings": [
+          "case"
+        ],
+        "modality": "guidance",
+        "normalized": "Usually truck trained Infantry points to the Front Line when trucks are available, then transfer them to their designated unit.",
+        "scope": "Infantry replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "After training",
+        "preconditions": [
+          "Trucks available for usual transport."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Deliver to the assigned unit."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Trained Tank, Gun and Recce points may move on their own. Commonwealth points may also use railroads.",
+        "scope": "Tank, Gun and Recce replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "After training",
+        "preconditions": [
+          "Observe §20.42."
+        ],
+        "legal_choices": [
+          "Self-movement",
+          "Railroad for Commonwealth points"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-42",
+        "relation": "explicit",
+        "reason": "Counter restrictions."
+      },
+      {
+        "target": "rule-20-46",
+        "relation": "context",
+        "reason": "Movement phase for front-bound points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-45": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          526,
+          580,
+          589
+        ],
+        "verbatim": "[20.45] Like other normal units, Replacement Points require Stores and Fuel (if vehicles) when moving. Remember, five Replacement Points is the equivalent of a battalion for all purposes. They can be assigned ammunition, but this is pretty much a waste of supplies, given the maxims of Case 20.42.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stores",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Moving points require Stores. Vehicles also require Fuel.",
+        "scope": "Moving replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "When moving",
+        "preconditions": [
+          "Fuel requirement applies to vehicles."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "size",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "Five Replacement Points equal one battalion for all purposes.",
+        "scope": "Replacement Points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the five-to-one battalion equivalence."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ammo",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Ammunition may be assigned, though the text discourages it given combat restrictions.",
+        "scope": "Replacement Points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Assign ammunition."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-42",
+        "relation": "explicit",
+        "reason": "Limited combat use."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "No supply quantities or rounding of partial battalion equivalents are printed here."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-46": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          591,
+          580,
+          628
+        ],
+        "verbatim": "[20.46] Replacement Points moving toward the Front for purposes of assignment are considered Truck Convoys and move only in the Truck Convoy Movement Phase.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "convoys",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat points moving toward the Front for assignment as Truck Convoys and move them only in the Truck Convoy Movement Phase.",
+        "scope": "Front-bound replacements",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Truck Convoy Movement Phase only",
+        "preconditions": [
+          "Moving toward the Front for assignment."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Truck Convoy classification."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-44",
+        "relation": "context",
+        "reason": "Available modes of transport."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-47": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          630,
+          580,
+          667
+        ],
+        "verbatim": "[20.47] Players should use the Replacement Point Availability and Assignment Sheets for keeping track of what is happening with their Replacement Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "records",
+        "readings": [
+          "case"
+        ],
+        "modality": "guidance",
+        "normalized": "Players should track their points on the Replacement Point Availability and Assignment Sheets.",
+        "scope": "Replacement records",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "While tracking availability and assignments",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-48": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          670,
+          580,
+          716
+        ],
+        "verbatim": "[20.48] The cost in Capability Points to attach Replacement Points to units is listed on the Capability Point Cost Summary (6.3) Replacement Point units are considered as Assigned units for this purpose.",
+        "confidence": "high"
+      },
+      {
+        "id": "attachment",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          15,
+          183,
+          366,
+          195
+        ],
+        "verbatim": "Attach an assigned unit (Parent Formation and attaching unit)    1",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "assigned",
+        "readings": [
+          "case"
+        ],
+        "modality": "definition",
+        "normalized": "For attachment cost purposes treat the Replacement Point unit as assigned.",
+        "scope": "Replacement Point unit",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On attachment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "charge",
+        "readings": [
+          "case",
+          "attachment"
+        ],
+        "modality": "requirement",
+        "normalized": "The assigned-unit attachment row lists one Capability Point for the Parent Formation and attaching unit.",
+        "scope": "Assigned attachment",
+        "actor": [
+          "Parent Formation",
+          "Attaching Replacement Point unit"
+        ],
+        "timing": "On attachment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "assigned attachment for each named participant"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-3",
+        "relation": "explicit",
+        "reason": "Assigned-unit attachment row, PDF p. 96."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-49": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 31,
+        "column": 3,
+        "box_pt": [
+          401,
+          718,
+          580,
+          755
+        ],
+        "verbatim": "[20.49] Replacement Points may be absorbed only during the Reorganization Segment. They then acquire the assigned unit’s cohesion, breakdown and other levels.",
+        "confidence": "high"
+      },
+      {
+        "id": "absorb",
+        "page": 96,
+        "column": 1,
+        "box_pt": [
+          15,
+          208,
+          366,
+          221
+        ],
+        "verbatim": "Absorb 2 TOE Replacement Strength Points (PF + absorbing unit)    1",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "absorption",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Absorb points only during the Reorganization Segment.",
+        "scope": "Replacement Points",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Reorganization Segment only",
+        "preconditions": null,
+        "legal_choices": [
+          "Absorb eligible points."
+        ],
+        "costs": null,
+        "effects": [
+          "Points acquire the assigned unit’s cohesion, breakdown and other levels."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "charge",
+        "readings": [
+          "absorb"
+        ],
+        "modality": "requirement",
+        "normalized": "The absorption row lists one Capability Point per two TOE Replacement Strength Points for PF and the absorbing unit.",
+        "scope": "Absorption cost",
+        "actor": [
+          "Parent Formation",
+          "Absorbing unit"
+        ],
+        "timing": "On absorption",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "two TOE Replacement Strength Points for each named participant"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-6-3",
+        "relation": "context",
+        "reason": "Separate absorption row, PDF p. 96."
+      },
+      {
+        "target": "rule-20-41",
+        "relation": "context",
+        "reason": "Training and co-location."
+      },
+      {
+        "target": "rule-20-48",
+        "relation": "context",
+        "reason": "Attachment has a separate charge."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "odd-point",
+        "reading": "absorb",
+        "description": "The chart prices two points without specifying how to charge an odd remainder.",
+        "alternatives": [
+          "Prorate one point as half a Capability Point.",
+          "Charge for a started pair."
+        ],
+        "impact": "An odd quantity may change expenditure for both participants. Neither rounding rule is stated here.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-20-5": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          29,
+          20,
+          208,
+          115
+        ],
+        "verbatim": "[20.5] UPGRADING ARMORED CAR EFFECTIVENESS\nAt the beginning of the campaign, most Armored Car and Reconnaissance (Recce) units were “light” in nature, using lightly armored cars, carriers, and AP trucks mostly equipped with anti-personnel weapons. As the war progressed, this equipment was often upgraded with the addition of light tanks and better-armed cars and carriers.\nThis rule reflects that increase in effectiveness.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "background",
+        "readings": [
+          "case"
+        ],
+        "modality": "commentary",
+        "normalized": "Most early armored car and reconnaissance units used light vehicles with mainly anti-personnel weapons. Later additions of light tanks and better-armed cars and carriers explain the effectiveness upgrade.",
+        "scope": "Historical rationale for armored car and Recce upgrades",
+        "actor": null,
+        "timing": "From the beginning of the campaign as the war progressed",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "The reading retains the printed heading capitals."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-51": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          29,
+          119,
+          208,
+          247
+        ],
+        "verbatim": "[20.51] All armored reconnaissance and armored car (i.e., Italian ID Code “ww,” German ID Code “gg” and Commonwealth ID Code “hh” thru “tt” inclusive) units that arrive/deploy with an Anti-armor Rating of zero (even those also possessing an Offensive Close Assault Rating of “3” — see Case 20.54) may be increased in effectiveness with the following exception. None of the Commonwealth Player’s Recce units assigned to Infantry Divisions (for this purpose, the 18th Brigade of the 7th Australian Division is considered a division) may be upgraded (i.e., the 51st Recce Regiment of the 51st Highland division could not be upgraded).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "eligibility",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Armored reconnaissance and armored car units arriving or deploying with zero Anti-armor may upgrade, even if Offensive Close Assault is already 3.",
+        "scope": "Italian ww, German gg and Commonwealth hh through tt inclusive",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Eligibility determined at arrival or deployment",
+        "preconditions": [
+          "Listed national ID Code.",
+          "Anti-armor Rating at arrival or deployment is 0."
+        ],
+        "legal_choices": [
+          "Upgrade an eligible unit."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Commonwealth Recce assigned to an Infantry Division."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "exclusion",
+        "readings": [
+          "case"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not upgrade Commonwealth Recce assigned to Infantry Divisions. Count the 18th Brigade of the 7th Australian Division as a division for this purpose.",
+        "scope": "Commonwealth Recce",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When selecting a unit to upgrade",
+        "preconditions": [
+          "Assigned to an Infantry Division."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "case"
+        ],
+        "modality": "example",
+        "normalized": "The 51st Recce Regiment of the 51st Highland division cannot upgrade.",
+        "scope": "Illustration of divisional exclusion",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-54",
+        "relation": "explicit",
+        "reason": "Resulting ratings."
+      },
+      {
+        "target": "rule-20-55",
+        "relation": "context",
+        "reason": "Earliest upgrade date."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "At-press counter corrections on p. 46 distinguish the 2nd New Zealand Cavalry’s Armored Recon symbol (section 5 A) and attachment versus assignment of the 13th DCL Armored Car Regiment (section 8 A). Neither supplies a revised eligibility list."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-52": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          29,
+          251,
+          208,
+          333
+        ],
+        "verbatim": "[20.52] To upgrade an Armored Recce or A/C unit, the Player simply adds one TOE Strength Point of certain types of tanks (as listed in 20.53) to the Recce or A/C units, remembering that the unit may never exceed its stated TOE maximum.\nThus, he may add the TOE to replace a lost TOE Point, or he may simply add the Tank TOE in and not increase the TOE Strength Points, if the Recce or A/C unit is already at maximum level.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "input",
+        "readings": [
+          "case"
+        ],
+        "modality": "requirement",
+        "normalized": "Add one TOE Strength Point of a qualifying tank type without exceeding stated TOE maximum.",
+        "scope": "Armored Recce or A/C unit",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": [
+          "Qualifying type under §20.53."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Qualifying tank",
+            "quantity": "1",
+            "unit": "TOE Strength Point",
+            "per": "unit upgraded"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§20.53 also lists Italian armored recce/armored car Replacement Points."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "lost",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Use the added point to replace a loss.",
+        "scope": "Understrength Recce or A/C unit",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": [
+          "A TOE Point was lost."
+        ],
+        "legal_choices": [
+          "Replace a lost point."
+        ],
+        "costs": null,
+        "effects": [
+          "Increase current TOE Strength by one within maximum."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "maximum",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Add the tank TOE at full strength without increasing TOE Strength Points.",
+        "scope": "Full-strength Recce or A/C unit",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": [
+          "Unit already at stated TOE maximum."
+        ],
+        "legal_choices": [
+          "Upgrade at maximum strength."
+        ],
+        "costs": null,
+        "effects": [
+          "Current TOE Strength stays unchanged."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-53",
+        "relation": "explicit",
+        "reason": "Permitted national types."
+      },
+      {
+        "target": "rule-20-3",
+        "relation": "context",
+        "reason": "Light tank conversion option."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-53": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          29,
+          334,
+          208,
+          389
+        ],
+        "verbatim": "[20.53] Commonwealth Players may use Stuarts to upgrade their Recce/AC units. German units may be upgraded by adding Pz II TOE points.\nItalian units may be upgraded by adding M/11 or L6/40 Tank Points, or armored recce/armored car Replacement Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stuart",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Use Stuart for the Commonwealth upgrade.",
+        "scope": "Commonwealth Recce or A/C units",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": null,
+        "legal_choices": [
+          "Stuart"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "panzer",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Use Pz II for the German upgrade.",
+        "scope": "German Recce or A/C units",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": null,
+        "legal_choices": [
+          "Pz II"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "italian",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Use M/11 or L6/40 for the Italian upgrade.",
+        "scope": "Italian Recce or A/C units",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": null,
+        "legal_choices": [
+          "M/11",
+          "L6/40"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "armr",
+        "readings": [
+          "case"
+        ],
+        "modality": "permission",
+        "normalized": "Italian units may alternatively upgrade with armored recce/armored car Replacement Points.",
+        "scope": "Italian Recce or A/C units",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "On upgrade",
+        "preconditions": null,
+        "legal_choices": [
+          "Use armored recce/armored car Replacement Points."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-52",
+        "relation": "context",
+        "reason": "One tank TOE input and strength ceiling."
+      },
+      {
+        "target": "rule-20-3",
+        "relation": "context",
+        "reason": "ArmR conversion quantities, Italian vv treatment and light tank restriction."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "armr-quantity",
+        "reading": "case",
+        "description": "The Italian alternative names Replacement Points without specifying a number. §20.52 describes one tank TOE point.",
+        "alternatives": [
+          "Apply the chart’s one ArmR for armored reconnaissance or two ArmR for armored car per replacement TOE.",
+          "Read the alternative as a separate upgrade input whose quantity is unspecified."
+        ],
+        "impact": "Changes how many Italian ArmR points an upgrade consumes.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-20-54": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          29,
+          390,
+          208,
+          426
+        ],
+        "verbatim": "[20.54] An “upgraded” Recce or A/C unit’s TOE Strength Point has an Anti-Armor Rating of 1, instead of zero, and an Offensive Close Assault Rating of 3, instead of 2.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ratings",
+        "readings": [
+          "case"
+        ],
+        "modality": "consequence",
+        "normalized": "The upgraded unit’s TOE Strength Point has Anti-Armor 1 instead of 0 and Offensive Close Assault 3 instead of 2.",
+        "scope": "Upgraded Recce or A/C TOE Strength Point",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Upon upgrade",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Anti-Armor becomes 1.",
+          "Offensive Close Assault becomes 3."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "An eligible unit already at Offensive Close Assault 3 needs no increase to that rating."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-51",
+        "relation": "incoming",
+        "reason": "Units already rated 3 are expressly eligible."
+      },
+      {
+        "target": "rule-20-52",
+        "relation": "context",
+        "reason": "One point is added even at the strength ceiling."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "rating-scope",
+        "reading": "case",
+        "description": "The text describes an upgraded unit’s TOE Strength Point in the singular.",
+        "alternatives": [
+          "Apply the new ratings to each TOE Strength Point in the upgraded unit.",
+          "Apply them only to the added or substituted point."
+        ],
+        "impact": "Determines the number of points using the new combat ratings.",
+        "proposed": null,
+        "disposition": null,
+        "addenda": []
+      }
+    ],
+    "review": null
+  },
+  "rule-20-55": {
+    "author": "s11-replacements-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "case",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          29,
+          427,
+          208,
+          445
+        ],
+        "verbatim": "[20.55] No units may be upgraded until1/39, at the earliest.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "earliest",
+        "readings": [
+          "case"
+        ],
+        "modality": "prohibition",
+        "normalized": "No unit may receive this upgrade before 1/39, read in Operations Stage/Game-Turn order as Stage 1 of Game-Turn 39.",
+        "scope": "Armored car and armored reconnaissance upgrades",
+        "actor": [
+          "Axis Player",
+          "Commonwealth Player"
+        ],
+        "timing": "Before 1/39",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "1/39 is the earliest eligible date."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-45",
+        "relation": "context",
+        "reason": "The Arrives column gives Operations Stage/Game-Turn order."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The date is printed “until1/39” without a space. No calendar conversion is supplied here."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
