@@ -18,6 +18,8 @@
 //! orders to this game and authenticate the Commonwealth owner externally.
 //! Record host inputs, decisions and receipts for replay before advancing.
 
+pub mod arrivals;
+
 use crate::{
     calendar::{CampaignDate, Month},
     Side,
