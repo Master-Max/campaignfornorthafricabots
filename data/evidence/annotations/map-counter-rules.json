@@ -1,0 +1,3043 @@
+{
+  "rule-4-0": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          638,
+          174,
+          667
+        ],
+        "verbatim": "[4.0] GAME EQUIPMENT\nCASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cases",
+        "readings": [
+          "heading"
+        ],
+        "modality": "commentary",
+        "normalized": "Introduces the equipment cases. The heading and CASES label supply no separate procedure.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [
+      "At-press addenda on pp. 45–46 and the September 1979 print (grog.pdf, p. 1, MAPS and RULES) contain no direct replacement for §§4.0–4.26. The September rules run from §3.4 to §4.3 here. Related corrections are identified at the affected readings."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-1": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "space",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          671,
+          201,
+          731
+        ],
+        "verbatim": "[4.1] THE GAME-MAPS\nThe game-map takes up a great deal of space (it is almost ten feet in length), and it is virtually impossible to play any scenario without all the maps. This is because of the logistical nature of the game and the emphasis on supply lines and transport.",
+        "confidence": "high"
+      },
+      {
+        "id": "storage",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          730,
+          201,
+          758
+        ],
+        "verbatim": "Players will also find that they will be using areas of the game-map for dropping counters, piling markers, etc. True, there are areas of the maps",
+        "confidence": "high"
+      },
+      {
+        "id": "crowding",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          215,
+          30,
+          389,
+          113
+        ],
+        "verbatim": "that will remain virtually untouched by combat units. Simply remember what’s in play, and what is just being used. Playtesting of CNA, which usually took anywhere from six to 12 Players at any given time, revealed, among other things, that most action took place in one section of the game-maps. It can get pretty crowded in that area at times, so try to keep your displays and other information out of harm’s way.",
+        "confidence": "high"
+      },
+      {
+        "id": "join",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          398,
+          31,
+          573,
+          114
+        ],
+        "verbatim": "For those Players experiencing difficulties, the five Map Sections are labeled A through E and are laid long side by long side from west to east respectively (see diagram). The Map Sections should be laid so that the 01xx hexrow of a Map Section overlays the 39xx hexrow of the Map Section whose letter immediately preceeds it in the alphabet (that is, Map Section E partially overlays Map Section D which partially overlays Map Section C, etc.).",
+        "confidence": "high"
+      },
+      {
+        "id": "diagram",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          214,
+          119,
+          574,
+          234
+        ],
+        "verbatim": "A B C D E",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "space",
+        "readings": [
+          "space"
+        ],
+        "modality": "commentary",
+        "normalized": "The almost ten-foot map is practically indispensable in full for any scenario because logistics depend on transport and supply lines.",
+        "scope": "Scenario map footprint",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "storage",
+        "readings": [
+          "storage",
+          "crowding"
+        ],
+        "modality": "guidance",
+        "normalized": "Distinguish pieces in play from those set aside even on parts of the map rarely visited by combat units.",
+        "scope": "Counters and markers stored on unused map areas",
+        "actor": [
+          "Players"
+        ],
+        "timing": "During play",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "displays",
+        "readings": [
+          "crowding"
+        ],
+        "modality": "guidance",
+        "normalized": "Keep displays and information clear of crowded areas. Tests with six to 12 players generally concentrated action in one section.",
+        "scope": "Congestion",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "order",
+        "readings": [
+          "join",
+          "diagram"
+        ],
+        "modality": "guidance",
+        "normalized": "Lay long edges together west to east in order A, B, C, D, E. The drawing spans columns 2–3 and shows a dashed line just east of the solid A/B boundary.",
+        "scope": "Five map sections",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Map setup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "overlap",
+        "readings": [
+          "join",
+          "diagram"
+        ],
+        "modality": "guidance",
+        "normalized": "Print calls for the later sheet’s 01xx hexrow over the preceding sheet’s 39xx, with E partly over D and D partly over C.",
+        "scope": "Each consecutive pair of sections",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Map setup",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-37-42",
+        "relation": "context",
+        "reason": "The p. 72 distance note gives 33 hexes between like numbers on adjacent sections, including D4102 to C4102 or E4102."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy adds a map caption. Only letters appear in the diagram. Retain the printed “preceeds”, 01xx and 39xx. September p. 1 MAPS changes D2228/2328 relief only."
+    ],
+    "issues": [
+      {
+        "id": "seams",
+        "reading": "join",
+        "description": "The printed row instruction conflicts with the numbered grid on pp. 188–192 and the p. 72 distance note. The diagram labels sections but gives no numbers.",
+        "alternatives": [
+          "Overlay 01xx on 39xx literally.",
+          "Use the printed 33-column pitch. Odd rows repeat xx34/xx01 (A1934/B1901, B4934/C4901, C2134/D2101, D3334/E3301). Even rows place xx33 beside xx01."
+        ],
+        "proposed": "Keep the atlas geometry as a provisional comparison and retain the literal rule pending adjudication.",
+        "impact": "Changes hex identity, adjacency, supply and distances across every join.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-2": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "sorting",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          213,
+          251,
+          387,
+          356
+        ],
+        "verbatim": "[4.2] THE COUNTERS\nThere are actually few counters in play at any one given time. However, each division on the game-map is comprised of a large number of lesser-sized units. These battalions and brigades might be brought into use at any given time, so the players should sort their counters into divisions, and organize their divisions so that they know where the individual units of that division are. It may even be wise to have a separate table for placement of such units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "availability",
+        "readings": [
+          "sorting"
+        ],
+        "modality": "commentary",
+        "normalized": "Few counters may be in play at once, but a division contains numerous smaller units and its battalions and brigades can be needed at any time.",
+        "scope": "Divisional components",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sort",
+        "readings": [
+          "sorting"
+        ],
+        "modality": "guidance",
+        "normalized": "Sort counters by division and organize each division so individual units can be found.",
+        "scope": "Locating subordinate counters",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "readings": [
+          "sorting"
+        ],
+        "modality": "guidance",
+        "normalized": "Consider keeping a separate table for these pieces.",
+        "scope": "Placement of subordinate counters",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-25",
+        "relation": "context",
+        "reason": "The deployment rule explains when attached counters stay off the map."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-21": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "hq",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          209,
+          357,
+          389,
+          457
+        ],
+        "verbatim": "[4.21] Sample Units\nHEADQUARTERS UNIT\nEngineering Capability\nGarrison Indicator\nHQ Indicator and Stacking Point Value\nOrganization Size\nUnit Type\nDesignation\nParent Formation (Garrison Location)\nEG III (2) 31 GaF Tobruk",
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          209,
+          468,
+          373,
+          540
+        ],
+        "verbatim": "COMBAT UNIT\nOrganization Size\nStacking Point Value\nParent Formation\nUnit Type\nDesignation\nII 1 III/1LbM Maletti",
+        "confidence": "high"
+      },
+      {
+        "id": "shipping",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          213,
+          567,
+          384,
+          653
+        ],
+        "verbatim": "AXIS COASTAL SHIPPING UNIT\nNaval Transport Capacity\nDesignation\n1000 ton B",
+        "confidence": "high"
+      },
+      {
+        "id": "warship",
+        "page": 7,
+        "column": 2,
+        "box_pt": [
+          213,
+          666,
+          385,
+          752
+        ],
+        "verbatim": "COMMONWEALTH WARSHIP\nWarship Type\nBarrage/Anti-air Strength\nDesignation\nBB 6/12 QnElizabeth",
+        "confidence": "high"
+      },
+      {
+        "id": "sgsu",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          399,
+          258,
+          573,
+          343
+        ],
+        "verbatim": "SQUADRON GROUND SUPPORT UNIT\nDesignation\nCapability Point Allowance\nSGSU 2nd 20",
+        "confidence": "high"
+      },
+      {
+        "id": "facility",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          398,
+          359,
+          565,
+          434
+        ],
+        "verbatim": "AIR FACILITY MARKER\nFacility Type\nCapacity Level (Squadrons)\nDesignation\n6 A",
+        "confidence": "high"
+      },
+      {
+        "id": "fort",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          398,
+          459,
+          544,
+          545
+        ],
+        "verbatim": "FORTIFICATION MARKER\n1\nLevel of Fortification",
+        "confidence": "high"
+      },
+      {
+        "id": "plane",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          398,
+          559,
+          561,
+          633
+        ],
+        "verbatim": "AIRPLANE CLASS MARKER\nBOMBER\n(Sub-) Class of Airplane",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "hq",
+        "readings": [
+          "hq"
+        ],
+        "modality": "example",
+        "normalized": "E indicates engineering capability, G garrison, III organization size, and (2) HQ status and stacking value. The crossed rectangle gives type, 31 GaF is the designation on the shaded band and italic Tobruk occupies the parent line as the garrison location.",
+        "scope": "Headquarters unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combat",
+        "readings": [
+          "combat"
+        ],
+        "modality": "example",
+        "normalized": "II is organization size, 1 the stacking value and the crossed rectangle with wheels the unit type. III/1LbM designates the unit and Maletti its parent.",
+        "scope": "Combat unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shipping",
+        "readings": [
+          "shipping"
+        ],
+        "modality": "example",
+        "normalized": "B identifies the vessel and 1000 ton gives its naval transport capacity.",
+        "scope": "Axis coastal shipping",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "warship",
+        "readings": [
+          "warship"
+        ],
+        "modality": "example",
+        "normalized": "QnElizabeth is the designation, BB the type, 6 the barrage strength and 12 the anti-air strength.",
+        "scope": "Commonwealth warship",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sgsu",
+        "readings": [
+          "sgsu"
+        ],
+        "modality": "example",
+        "normalized": "The illustrated SGSU has designation 2nd and a Capability Point Allowance of 20.",
+        "scope": "Squadron ground support unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "facility",
+        "readings": [
+          "facility"
+        ],
+        "modality": "example",
+        "normalized": "The runway symbol gives facility type, 6 is capacity in squadrons and A is its designation.",
+        "scope": "Air facility",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fort",
+        "readings": [
+          "fort"
+        ],
+        "modality": "example",
+        "normalized": "The figure beneath the ring with spokes denotes fortification level 1.",
+        "scope": "Fortification",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "plane",
+        "readings": [
+          "plane"
+        ],
+        "modality": "example",
+        "normalized": "BOMBER above the silhouette identifies the airplane class or subclass.",
+        "scope": "Airplane class",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-22",
+        "relation": "context",
+        "reason": "Provides the type, size and parent keys."
+      },
+      {
+        "target": "rule-9-11",
+        "relation": "incoming",
+        "reason": "Names Sample Units but prints 4.22 as its locator."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The text transcription paraphrases arrows and faces. The p. 7 HQ band crosses the designation, whereas on p. 182 s02-r09-c01 the stripe crosses (2) and the symbol. The counter retains EG, III, 31 GaF and italic Tobruk. At-press Counter Addenda pp. 45–46 list missing or erroneous stripes, including 30 GaF, not a change to 31 GaF.",
+      "The 2nd SGSU with 20 is visible on p. 183 s03-r10-c09 despite the shortened archive label SGSU 2. September p. 2 §34.72 distinguishes the location of grounded planes from the planes themselves."
+    ],
+    "issues": [
+      {
+        "id": "stripe",
+        "reading": "hq",
+        "description": "The HQ sample and corresponding physical piece place the identifying stripe on different lines.",
+        "alternatives": [
+          "Treat the designation band as a fixed part of the sample layout.",
+          "Recognize the physical stripe across the stacking and type line as the same HQ cue."
+        ],
+        "proposed": "Preserve both layouts and check individual stripe exceptions against Counter Addenda.",
+        "impact": "A position-specific reader could miss HQ status or misidentify the designation.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "locator",
+        "reading": "hq",
+        "description": "§9.11 directs readers to Sample Units, 4.22.",
+        "alternatives": [
+          "Follow the printed number to Unit Type Symbols.",
+          "Follow the title to §4.21 and the stacking arrows."
+        ],
+        "proposed": "Use §4.21 for the arrows while retaining the incoming citation.",
+        "impact": "Determines which figure supports stacking-field identification.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-22": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "infantry",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          396,
+          684,
+          491,
+          758
+        ],
+        "verbatim": "[4.22] Unit Type Symbols\nInfantry-Type\nMechanized Infantry\nMotorized Infantry\nMotorcycle Infantry",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          22,
+          155,
+          220
+        ],
+        "verbatim": "Motorized Machinegun\nMotorized Heavy Weapons\nMotorized Marines\nInfantry\nCommandos\nMotorized Mountain Infantry\nAirborne Infantry\nMachinegun\nHeavy Weapons\nMarines",
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          227,
+          161,
+          253
+        ],
+        "verbatim": "Tank-Type\nTank",
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          256,
+          161,
+          355
+        ],
+        "verbatim": "Recce-Type\nC Camel Recon\nRecon\nMotorcycle Recon\nArmored Recon\nArmored Car",
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          360,
+          161,
+          441
+        ],
+        "verbatim": "Artillery-Type\nArtillery\nAirborne Artillery\nSelf-propelled Artillery\nCoast Defense Artillery",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-tank",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          449,
+          161,
+          514
+        ],
+        "verbatim": "Anti-tank-Type\nAnti-tank\nTank Destroyer\nAnti-tank/Anti-aircraft",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-air",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          521,
+          161,
+          583
+        ],
+        "verbatim": "Anti-air-Type\nAnti-air\nHeavy Anti-air",
+        "confidence": "high"
+      },
+      {
+        "id": "engineer",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          592,
+          161,
+          654
+        ],
+        "verbatim": "Engineer-Type\nEngineer\nRR Railroad Engineer\nRoad Construction",
+        "confidence": "high"
+      },
+      {
+        "id": "size",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          40,
+          655,
+          215,
+          674
+        ],
+        "verbatim": "Organization Size. I = Coy, Bty; II = Bn; III = Regt; X = Bde; XX = Div; BG = Battlegroup.",
+        "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          40,
+          675,
+          216,
+          748
+        ],
+        "verbatim": "Parent Formation Line. Italics indicate garrison; “-” indicates independent (no Parent Formation); “*” indicates that Parent Formation did not see service in North Africa; Maletti (e.g.) indicates Parent Formation; Tul/LTC (e.g.) indicates brigade/division Level Parent Formation; 288 SonIII (e.g.) indicates independent brigade-level Parent Formation.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "infantry",
+        "readings": [
+          "infantry",
+          "continued"
+        ],
+        "modality": "definition",
+        "normalized": "The first three crossed rectangles distinguish mechanized (oval), motorized (outer wheels) and motorcycle (paired central wheels) infantry. Continue with motorized machinegun, heavy weapons and marines, ordinary infantry, commandos, motorized mountain infantry, airborne infantry, machinegun, heavy weapons and marines. The page break does not start a new family. On p. 8 a vertical arrow marks machinegun, a dark left bar heavy weapons and an anchor marines, each shown with and without motorization wheels. The plain cross denotes infantry, upper arrowheads commandos, a lower triangle with wheels motorized mountain infantry and paired lower arcs airborne infantry.",
+        "scope": "Infantry-Type symbols in printed order",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "tank"
+        ],
+        "modality": "definition",
+        "normalized": "The horizontal oval alone inside the frame identifies a tank.",
+        "scope": "Tank-Type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "recce"
+        ],
+        "modality": "definition",
+        "normalized": "A rising diagonal with C denotes camel recon, alone recon, with paired wheels motorcycle recon and across an oval armored recon. An oval over wheels denotes an armored car.",
+        "scope": "Recce-Type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "definition",
+        "normalized": "Read the dot alone as artillery, with two lower arcs as airborne, in an oval as self-propelled and within a diamond as coast defense.",
+        "scope": "Artillery-Type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-tank",
+        "readings": [
+          "anti-tank"
+        ],
+        "modality": "definition",
+        "normalized": "The three frames distinguish anti-tank (peak and dot), tank destroyer (oval added) and combined anti-tank/anti-aircraft (horizontal bar added).",
+        "scope": "Anti-tank-Type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-air",
+        "readings": [
+          "anti-air"
+        ],
+        "modality": "definition",
+        "normalized": "The peaked outline with a horizontal bar denotes anti-air. The filled top distinguishes heavy anti-air.",
+        "scope": "Anti-air-Type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "engineer",
+        "readings": [
+          "engineer"
+        ],
+        "modality": "definition",
+        "normalized": "The comb-like sign denotes engineer, RR railroad engineer and the crossed tools road construction.",
+        "scope": "Engineer-Type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "size",
+        "readings": [
+          "size"
+        ],
+        "modality": "definition",
+        "normalized": "I means company or battery, II battalion, III regiment, X brigade, XX division and BG battlegroup.",
+        "scope": "Printed organization marks",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "garrison",
+        "readings": [
+          "parent"
+        ],
+        "modality": "definition",
+        "normalized": "Italics denote a garrison.",
+        "scope": "Parent Formation line",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "independent",
+        "readings": [
+          "parent"
+        ],
+        "modality": "definition",
+        "normalized": "A dash means independent with no Parent Formation.",
+        "scope": "Parent Formation line",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "absent",
+        "readings": [
+          "parent"
+        ],
+        "modality": "definition",
+        "normalized": "An asterisk means the Parent Formation did not serve in North Africa.",
+        "scope": "Parent Formation line",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "named",
+        "readings": [
+          "parent"
+        ],
+        "modality": "example",
+        "normalized": "Maletti illustrates a named Parent Formation.",
+        "scope": "Parent Formation line",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "levels",
+        "readings": [
+          "parent"
+        ],
+        "modality": "example",
+        "normalized": "Tul/LTC illustrates the brigade/division parent hierarchy.",
+        "scope": "Parent Formation line",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "brigade",
+        "readings": [
+          "parent"
+        ],
+        "modality": "example",
+        "normalized": "288 SonIII illustrates an independent brigade-level Parent Formation.",
+        "scope": "Parent Formation line",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-21",
+        "relation": "incoming",
+        "reason": "Calls 4.22 the Counter Manifest and lists additional types, excluding dummy tank formations from physical representation."
+      },
+      {
+        "target": "rule-4-23",
+        "relation": "context",
+        "reason": "Trucks, SGSUs and tank delivery/recovery appear in the adjacent summary."
+      },
+      {
+        "target": "rule-9-22",
+        "relation": "context",
+        "reason": "Directs readers to stacking value and §9.4 for game organization level."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "Distinguishes Parent Formation (assignment) from Parent Unit (attachment)."
+      },
+      {
+        "target": "addendum-3-4",
+        "relation": "addendum",
+        "reason": "Names alone do not identify the operational category of coast defense guns."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1",
+      "addendum-3-4"
+    ],
+    "discrepancies": [
+      "The text copy lists captions but omits symbol geometry. Counter Addenda pp. 45–46 §§1–8 correct individual type, stripe, size, stacking, engineering and parent indicators. Section 8A specifically replaces 18 In X with a dash for the attached but unassigned 13th DCL Armored Car Regiment. September p. 1 §4.44b concerns OA and related entries, not a replacement key."
+    ],
+    "issues": [
+      {
+        "id": "level",
+        "reading": "parent",
+        "description": "The key gives III = Regt yet describes 288 SonIII as brigade-level. On p. 183 s04-r08-c01 the HQ itself shows III above (2), 288 Son and a dash.",
+        "alternatives": [
+          "Use III as the printed regimental size.",
+          "Read brigade-level as game equivalence and III as the regimental designation of that parent."
+        ],
+        "proposed": "Keep printed size separate from game level pending the §9.22 stacking cross-check.",
+        "impact": "Affects hierarchy matching and classification of independent parents.",
+        "addenda": [
+          "addendum-3-1",
+          "addendum-3-4"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "manifest",
+        "reading": "infantry",
+        "description": "§3.21 points to 4.22 for every represented type. This figure has eight families and no separate HQ, truck, recovery or SGSU family.",
+        "alternatives": [
+          "Treat 4.22 alone as the complete manifest.",
+          "Read the symbol key alongside the separate examples and counter summary."
+        ],
+        "proposed": "Preserve the locator and use §§4.21 and 4.23 for the additional pictured types.",
+        "impact": "An exhaustive interpretation would omit physical counter classes.",
+        "addenda": [
+          "addendum-3-1",
+          "addendum-3-4"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-23": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "convoy",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          22,
+          402,
+          98
+        ],
+        "verbatim": "[4.23] Counter Summary\nFront\nBack\n1\nTrucks in Convoy\n(unattached, 2nd/3rd line)",
+        "confidence": "high"
+      },
+      {
+        "id": "german",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          98,
+          402,
+          144
+        ],
+        "verbatim": "SGSU\n8/III\nJG 53\n25\nGerman Squadron Ground Support Unit",
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          144,
+          402,
+          189
+        ],
+        "verbatim": "SGSU\n127RAF\n25\nCommonwealth/Italian Squadron Ground Support Unit",
+        "confidence": "high"
+      },
+      {
+        "id": "delivery",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          189,
+          402,
+          234
+        ],
+        "verbatim": "TNKDEL\nA\nTank Delivery (CW)/Tank Recovery (Gm) Squadron",
+        "confidence": "high"
+      },
+      {
+        "id": "pow",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          234,
+          402,
+          279
+        ],
+        "verbatim": "POW\n1\nAxis POW’s\nCW POW’s\nPOW\n1",
+        "confidence": "high"
+      },
+      {
+        "id": "guards",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          279,
+          402,
+          325
+        ],
+        "verbatim": "PRISON GUARD\n1\nAxis Prisoner Guards\nCW Prisoner Guards\nPRISON GUARD\n1",
+        "confidence": "high"
+      },
+      {
+        "id": "raider",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          325,
+          402,
+          370
+        ],
+        "verbatim": "LRDG 1\nDesert Raider",
+        "confidence": "high"
+      },
+      {
+        "id": "warship",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          370,
+          402,
+          414
+        ],
+        "verbatim": "CA 4/8\nYork\nCommonwealth Warship",
+        "confidence": "high"
+      },
+      {
+        "id": "coastal",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          414,
+          402,
+          460
+        ],
+        "verbatim": "1000 ton\nA\nAxis Coastal Shipping",
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          460,
+          402,
+          505
+        ],
+        "verbatim": "INF REPL\nA\nInfantry Replacement Points",
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          505,
+          402,
+          551
+        ],
+        "verbatim": "GUN REPL\nC\nGun Replacement Points",
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          551,
+          402,
+          595
+        ],
+        "verbatim": "D\nTank Replacement Points",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "convoy",
+        "readings": [
+          "convoy"
+        ],
+        "modality": "example",
+        "normalized": "The truck marked 1 depicts unattached second- or third-line trucks in convoy. The back box is empty in the figure.",
+        "scope": "Counter Summary — convoy",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "german",
+        "readings": [
+          "german"
+        ],
+        "modality": "example",
+        "normalized": "The German SGSU identifies 8/III, JG 53 and shows 25. The back box is empty in the figure.",
+        "scope": "Counter Summary — German SGSU",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "other"
+        ],
+        "modality": "example",
+        "normalized": "The shared Commonwealth/Italian SGSU format is illustrated by 127RAF with 25. The back box is empty in the figure.",
+        "scope": "Counter Summary — Commonwealth/Italian SGSU",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "delivery",
+        "readings": [
+          "delivery"
+        ],
+        "modality": "example",
+        "normalized": "TNKDEL A illustrates Commonwealth tank delivery. The caption also identifies the German tank recovery squadron role. The back box is empty in the figure.",
+        "scope": "Counter Summary — tank delivery and recovery",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pow",
+        "readings": [
+          "pow"
+        ],
+        "modality": "example",
+        "normalized": "POW 1 pairs an Axis front with a Commonwealth reverse.",
+        "scope": "Counter Summary — POWs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "guards",
+        "readings": [
+          "guards"
+        ],
+        "modality": "example",
+        "normalized": "Prison guard 1 pairs an Axis front with a Commonwealth reverse.",
+        "scope": "Counter Summary — guards",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "raider",
+        "readings": [
+          "raider"
+        ],
+        "modality": "example",
+        "normalized": "LRDG 1 identifies a desert raider. The back box is empty in the figure.",
+        "scope": "Counter Summary — raider",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "warship",
+        "readings": [
+          "warship"
+        ],
+        "modality": "example",
+        "normalized": "The Commonwealth ship York shows CA and 4/8. The back box is empty in the figure.",
+        "scope": "Counter Summary — warship",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "coastal",
+        "readings": [
+          "coastal"
+        ],
+        "modality": "example",
+        "normalized": "Axis coastal shipping A shows 1000 ton. The back box is empty in the figure.",
+        "scope": "Counter Summary — coastal shipping",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "readings": [
+          "infantry"
+        ],
+        "modality": "example",
+        "normalized": "INF REPL A denotes infantry replacement points. The back box is empty in the figure.",
+        "scope": "Counter Summary — infantry replacements",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "readings": [
+          "gun"
+        ],
+        "modality": "example",
+        "normalized": "GUN REPL C denotes gun replacement points. The back box is empty in the figure.",
+        "scope": "Counter Summary — gun replacements",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "tank"
+        ],
+        "modality": "example",
+        "normalized": "A tank silhouette over D denotes tank replacement points. The back box is empty in the figure.",
+        "scope": "Counter Summary — tank replacements",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Limits information on prisoners, guards, trucks and replacements. Labels alone do not disclose contents."
+      },
+      {
+        "target": "rule-4-21",
+        "relation": "context",
+        "reason": "Sample arrows explain the vessel and SGSU fields."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The transcript supplies parentheses and slashes for layout. Only POW and guard rows show printed reverse faces. Sections 1–8 lack reverse scans, so empty drawings cannot independently verify their backs. September p. 1 §20.3 excludes SGSUs from replacement costs and p. 2 §34.72 explains their location function."
+    ],
+    "issues": [
+      {
+        "id": "side",
+        "reading": "pow",
+        "description": "The POW and guard rows use CW. Counter Addenda p. 46 §9A corrects the sheet label “Allies” to “Commonwealth” for both faces of these classes, camps and minefields.",
+        "alternatives": [
+          "Retain Allies as the sheet grouping.",
+          "Read the counterpart as Commonwealth per the caption and correction."
+        ],
+        "proposed": "Keep the printed grouping as provenance and use the corrected side for the summary.",
+        "impact": "Affects side labels and front/back matching for POW and guard counters.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-24": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "turn",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          225,
+          600,
+          404,
+          657
+        ],
+        "verbatim": "[4.24] Informational Marker Summary\nGame-Turn\nGame-Turn",
+        "confidence": "high"
+      },
+      {
+        "id": "stage",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          225,
+          657,
+          404,
+          703
+        ],
+        "verbatim": "Op Stage\nOperations Stage",
+        "confidence": "high"
+      },
+      {
+        "id": "initiative",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          225,
+          703,
+          404,
+          748
+        ],
+        "verbatim": "Initiative\nInitiative",
+        "confidence": "high"
+      },
+      {
+        "id": "weather",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          11,
+          592,
+          64
+        ],
+        "verbatim": "Front\nBack\nRain Storm\nSAND STORM",
+        "confidence": "high"
+      },
+      {
+        "id": "construction",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          64,
+          592,
+          110
+        ],
+        "verbatim": "Construction Underway",
+        "confidence": "high"
+      },
+      {
+        "id": "dump",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          110,
+          592,
+          156
+        ],
+        "verbatim": "1\nSupply Dump",
+        "confidence": "high"
+      },
+      {
+        "id": "airfield",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          156,
+          592,
+          202
+        ],
+        "verbatim": "6\nL\nAirfield",
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          202,
+          592,
+          247
+        ],
+        "verbatim": "1\nA\nAir Landing Strip",
+        "confidence": "high"
+      },
+      {
+        "id": "basin",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          247,
+          592,
+          293
+        ],
+        "verbatim": "3\nGG\nFlying Boat Basin",
+        "confidence": "high"
+      },
+      {
+        "id": "alighting",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          293,
+          592,
+          338
+        ],
+        "verbatim": "1\nS\nFlying Boat Alighting Area",
+        "confidence": "high"
+      },
+      {
+        "id": "temporary",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          338,
+          592,
+          383
+        ],
+        "verbatim": "Temp Repair Facility\nTemporary Repair Facility",
+        "confidence": "high"
+      },
+      {
+        "id": "real",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          383,
+          592,
+          428
+        ],
+        "verbatim": "Minefield\n(status unknown)\nReal Minefield",
+        "confidence": "high"
+      },
+      {
+        "id": "dummy",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          428,
+          592,
+          473
+        ],
+        "verbatim": "Minefield\n(status unknown)\nDummy Minefield",
+        "confidence": "high"
+      },
+      {
+        "id": "zero",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          473,
+          592,
+          518
+        ],
+        "verbatim": "1\nFortification Level 1\nFortification Level 0\n0",
+        "confidence": "high"
+      },
+      {
+        "id": "two",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          518,
+          592,
+          564
+        ],
+        "verbatim": "1\nFortification Level 1\nFortification Level 2\n2",
+        "confidence": "high"
+      },
+      {
+        "id": "pinned",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          564,
+          592,
+          610
+        ],
+        "verbatim": "PINNED\nPinned\nRoad Ends\nRoad Ends",
+        "confidence": "high"
+      },
+      {
+        "id": "road",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          610,
+          592,
+          656
+        ],
+        "verbatim": "Construction Underway\nDestroyed Road",
+        "confidence": "high"
+      },
+      {
+        "id": "railhead",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          656,
+          592,
+          702
+        ],
+        "verbatim": "Railhead",
+        "confidence": "high"
+      },
+      {
+        "id": "harbor",
+        "page": 8,
+        "column": 3,
+        "box_pt": [
+          406,
+          702,
+          592,
+          746
+        ],
+        "verbatim": "BLOCKED HARBOR\nBlocked Harbor\nDestroyed Railroad",
+        "confidence": "high"
+      },
+      {
+        "id": "repair",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          25,
+          212,
+          79
+        ],
+        "verbatim": "Front\nBack\nRepair Facility Damagd\nRepair Facility Damaged\nDestroyed Road",
+        "confidence": "high"
+      },
+      {
+        "id": "monoplane",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          79,
+          212,
+          124
+        ],
+        "verbatim": "FIGHTER\nMonoplane\nItalian Fighter\n(single-wing)",
+        "confidence": "high"
+      },
+      {
+        "id": "fighter",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          124,
+          212,
+          169
+        ],
+        "verbatim": "FIGHTER\nCW/German Fighter",
+        "confidence": "high"
+      },
+      {
+        "id": "biplane",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          169,
+          212,
+          215
+        ],
+        "verbatim": "FIGHTER\nBiplane\nItalian Fighter\n(biplane)",
+        "confidence": "high"
+      },
+      {
+        "id": "bomber",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          215,
+          212,
+          261
+        ],
+        "verbatim": "BOMBER\nBomber",
+        "confidence": "high"
+      },
+      {
+        "id": "flying-boat",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          261,
+          212,
+          307
+        ],
+        "verbatim": "FLYING BOAT\nFlying Boat",
+        "confidence": "high"
+      },
+      {
+        "id": "dive",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          307,
+          212,
+          352
+        ],
+        "verbatim": "DIVE\nBomber\nDive Bomber",
+        "confidence": "high"
+      },
+      {
+        "id": "transport",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          352,
+          212,
+          397
+        ],
+        "verbatim": "TRANSPORT\nTransport",
+        "confidence": "high"
+      },
+      {
+        "id": "mined",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          397,
+          212,
+          443
+        ],
+        "verbatim": "Mined Harbor",
+        "confidence": "high"
+      },
+      {
+        "id": "camp",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          443,
+          212,
+          488
+        ],
+        "verbatim": "PRISON CAMP\n3\nAxis POW Camp\nCW POW Camp\nPRISON CAMP\n3",
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          488,
+          212,
+          533
+        ],
+        "verbatim": "A\nDestroyed Tank",
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          533,
+          212,
+          578
+        ],
+        "verbatim": "1\nBroken Down Vehicle",
+        "confidence": "high"
+      },
+      {
+        "id": "abandoned",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          578,
+          212,
+          624
+        ],
+        "verbatim": "A\nAbandoned Vehicle",
+        "confidence": "high"
+      },
+      {
+        "id": "short",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          624,
+          212,
+          670
+        ],
+        "verbatim": "Short of Stores/Water\nShort of Stores and/or Water",
+        "confidence": "high"
+      },
+      {
+        "id": "off-road",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          670,
+          212,
+          716
+        ],
+        "verbatim": "Destroyed Pipeline\nOff Road/Track\nOff Road",
+        "confidence": "high"
+      },
+      {
+        "id": "impact",
+        "page": 9,
+        "column": 1,
+        "box_pt": [
+          29,
+          716,
+          212,
+          761
+        ],
+        "verbatim": "Air Bombardment/Artillery Barrage Impact",
+        "confidence": "high"
+      },
+      {
+        "id": "training",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          219,
+          25,
+          399,
+          79
+        ],
+        "verbatim": "Front\nBack\nDestroyed Pipeline\nIn Training\nIn Training",
+        "confidence": "high"
+      },
+      {
+        "id": "reserve",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          219,
+          79,
+          399,
+          125
+        ],
+        "verbatim": "Reserve 1\nReserve 1\nReserve 2\nReserve 2",
+        "confidence": "high"
+      },
+      {
+        "id": "well",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          219,
+          125,
+          399,
+          170
+        ],
+        "verbatim": "Town/Village Well\nDepl\nDepleted",
+        "confidence": "high"
+      },
+      {
+        "id": "engaged",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          219,
+          170,
+          399,
+          214
+        ],
+        "verbatim": "Eng\nEngaged\nIn Contact\nContact",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "turn",
+        "readings": [
+          "turn"
+        ],
+        "modality": "example",
+        "normalized": "Game-Turn marks the turn. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — turn",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stage",
+        "readings": [
+          "stage"
+        ],
+        "modality": "example",
+        "normalized": "Op Stage identifies the Operations Stage. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — stage",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "initiative",
+        "readings": [
+          "initiative"
+        ],
+        "modality": "example",
+        "normalized": "Initiative identifies the initiative marker. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — initiative",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "weather",
+        "readings": [
+          "weather"
+        ],
+        "modality": "example",
+        "normalized": "The rain-cloud front pairs with Sand Storm.",
+        "scope": "Informational Marker Summary — weather",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "construction",
+        "readings": [
+          "construction"
+        ],
+        "modality": "example",
+        "normalized": "Crossed tools denote construction underway. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — construction",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dump",
+        "readings": [
+          "dump"
+        ],
+        "modality": "example",
+        "normalized": "A half-filled circle and 1 identify a supply dump. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — dump",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "airfield",
+        "readings": [
+          "airfield"
+        ],
+        "modality": "example",
+        "normalized": "Airfield L shows 6. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — airfield",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "readings": [
+          "strip"
+        ],
+        "modality": "example",
+        "normalized": "Air landing strip A shows 1. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — strip",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "basin",
+        "readings": [
+          "basin"
+        ],
+        "modality": "example",
+        "normalized": "An anchor beside the airfield symbol marks flying boat basin GG with 3. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — basin",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "alighting",
+        "readings": [
+          "alighting"
+        ],
+        "modality": "example",
+        "normalized": "An anchor beside the strip symbol marks flying boat alighting area S with 1. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — alighting",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "temporary",
+        "readings": [
+          "temporary"
+        ],
+        "modality": "example",
+        "normalized": "Temp Repair Facility identifies the temporary facility. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — temporary repair facility",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "real",
+        "readings": [
+          "real"
+        ],
+        "modality": "example",
+        "normalized": "The unknown-status dashed ring with central disk pairs with a solid ring and disk for a real minefield.",
+        "scope": "Informational Marker Summary — real minefield",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dummy",
+        "readings": [
+          "dummy"
+        ],
+        "modality": "example",
+        "normalized": "The same unknown-status front pairs with a deliberately blank reverse captioned Dummy Minefield.",
+        "scope": "Informational Marker Summary — dummy minefield",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "zero",
+        "readings": [
+          "zero"
+        ],
+        "modality": "example",
+        "normalized": "One level 1 fortification has level 0 on the reverse.",
+        "scope": "Informational Marker Summary — fortification levels 1 and 0",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "two",
+        "readings": [
+          "two"
+        ],
+        "modality": "example",
+        "normalized": "Another level 1 fortification has level 2 on the reverse.",
+        "scope": "Informational Marker Summary — fortification levels 1 and 2",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pinned",
+        "readings": [
+          "pinned"
+        ],
+        "modality": "example",
+        "normalized": "Pinned pairs with Road Ends and a right-pointing flag.",
+        "scope": "Informational Marker Summary — pinned",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "road",
+        "readings": [
+          "road"
+        ],
+        "modality": "example",
+        "normalized": "A second crossed-tools example pairs construction underway with a destroyed road.",
+        "scope": "Informational Marker Summary — construction and destroyed road",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "railhead",
+        "readings": [
+          "railhead"
+        ],
+        "modality": "example",
+        "normalized": "The terminal rail symbol denotes a railhead. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — railhead",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "harbor",
+        "readings": [
+          "harbor"
+        ],
+        "modality": "example",
+        "normalized": "Blocked Harbor pairs with destroyed railroad.",
+        "scope": "Informational Marker Summary — blocked harbor and destroyed railroad",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "repair",
+        "readings": [
+          "repair"
+        ],
+        "modality": "example",
+        "normalized": "Repair Facility Damagd denotes a damaged repair facility and pairs with destroyed road.",
+        "scope": "Informational Marker Summary — repair",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "monoplane",
+        "readings": [
+          "monoplane"
+        ],
+        "modality": "example",
+        "normalized": "FIGHTER Monoplane marks an Italian single-wing fighter. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — monoplane",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fighter",
+        "readings": [
+          "fighter"
+        ],
+        "modality": "example",
+        "normalized": "The unqualified FIGHTER is the Commonwealth/German fighter. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — fighter",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "biplane",
+        "readings": [
+          "biplane"
+        ],
+        "modality": "example",
+        "normalized": "FIGHTER Biplane marks an Italian biplane fighter. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — biplane",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bomber",
+        "readings": [
+          "bomber"
+        ],
+        "modality": "example",
+        "normalized": "BOMBER marks the bomber class. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — bomber",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "flying-boat",
+        "readings": [
+          "flying-boat"
+        ],
+        "modality": "example",
+        "normalized": "FLYING BOAT marks the flying boat class. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — flying boat",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dive",
+        "readings": [
+          "dive"
+        ],
+        "modality": "example",
+        "normalized": "DIVE Bomber identifies a dive bomber. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — dive",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transport",
+        "readings": [
+          "transport"
+        ],
+        "modality": "example",
+        "normalized": "TRANSPORT identifies a transport plane. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — transport",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mined",
+        "readings": [
+          "mined"
+        ],
+        "modality": "example",
+        "normalized": "The spiked floating mine denotes a mined harbor. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — mined",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "camp",
+        "readings": [
+          "camp"
+        ],
+        "modality": "example",
+        "normalized": "Prison camp 3 pairs an Axis POW camp with a Commonwealth POW camp.",
+        "scope": "Informational Marker Summary — camp",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "tank",
+        "readings": [
+          "tank"
+        ],
+        "modality": "example",
+        "normalized": "The wrecked tank marked A denotes a destroyed tank. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — destroyed tank",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "breakdown"
+        ],
+        "modality": "example",
+        "normalized": "The vehicle with raised hood and 1 denotes a broken down vehicle. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — breakdown",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "abandoned",
+        "readings": [
+          "abandoned"
+        ],
+        "modality": "example",
+        "normalized": "The front-view vehicle with open door and A denotes an abandoned vehicle. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — abandoned",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "short",
+        "readings": [
+          "short"
+        ],
+        "modality": "example",
+        "normalized": "The shortage marker covers stores, water or both. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — supply shortage",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "off-road",
+        "readings": [
+          "off-road"
+        ],
+        "modality": "example",
+        "normalized": "Destroyed pipeline pairs with Off Road, captioned Off Road/Track.",
+        "scope": "Informational Marker Summary — destroyed pipeline and Off Road/Track",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "impact",
+        "readings": [
+          "impact"
+        ],
+        "modality": "example",
+        "normalized": "The crosshair denotes air bombardment or artillery barrage impact. The illustrated back is empty.",
+        "scope": "Informational Marker Summary — impact",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "training",
+        "readings": [
+          "training"
+        ],
+        "modality": "example",
+        "normalized": "A second destroyed pipeline pairs with In Training.",
+        "scope": "Informational Marker Summary — destroyed pipeline and In Training",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "reserve",
+        "readings": [
+          "reserve"
+        ],
+        "modality": "example",
+        "normalized": "Reserve 1 pairs with Reserve 2.",
+        "scope": "Informational Marker Summary — reserve",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "well",
+        "readings": [
+          "well"
+        ],
+        "modality": "example",
+        "normalized": "The depleted town/village well shows a tap and Depl. Its uncaptioned reverse shows a tap above a skull and crossbones.",
+        "scope": "Informational Marker Summary — town/village well",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "engaged",
+        "readings": [
+          "engaged"
+        ],
+        "modality": "example",
+        "normalized": "Eng means Engaged and pairs with Contact meaning In Contact.",
+        "scope": "Informational Marker Summary — engaged",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-21",
+        "relation": "context",
+        "reason": "The air facility example identifies the number as capacity in squadrons."
+      },
+      {
+        "target": "rule-52-14",
+        "relation": "context",
+        "reason": "Distinguishes recording depletion from placing the revealed marker."
+      },
+      {
+        "target": "rule-52-16",
+        "relation": "context",
+        "reason": "Provides context for poisoning without naming the illustrated reverse here."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Marker contents, POW camp information and construction details have separate secrecy rules."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The transcript compresses front/back columns and omits the uncaptioned well reverse. Retain Damagd on the face. Blank back drawings alone do not establish physical reverses for sections 1–8. On pp. 186–187 s09-r06-c11 has an actual blank dummy reverse. Counter Addenda p. 46 §9A substitutes Commonwealth for Allies on minefields, POWs, guards and camps.",
+      "September p. 1 §8.99 treats its marker advice as suggestions. September p. 2 §41.31 addresses fortification bombing. Neither changes the pairings. These drawings identify faces without prescribing when to flip a piece."
+    ],
+    "issues": [
+      {
+        "id": "pipeline",
+        "reading": "off-road",
+        "description": "Both destroyed pipeline fronts have the same circles and break as s09-r06-c12 and s09-r06-c16 on p. 186. The archive labels them Damaged track. Their p. 187 reverses match Off Road and In Training respectively.",
+        "alternatives": [
+          "Use the archive’s track label.",
+          "Read the printed captions on both rows as destroyed pipeline."
+        ],
+        "proposed": "Prefer the explicit captions for this legend and flag the S06 labels separately.",
+        "impact": "Changes the infrastructure class associated with both reverse variants.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "well-back",
+        "reading": "well",
+        "description": "The opposite face of Depl (e.g. s09-r02-c11, p. 187) has no printed caption in the summary.",
+        "alternatives": [
+          "Leave the tap and skull unnamed.",
+          "Interpret it as a poisoned well by context from §52.16."
+        ],
+        "proposed": "Retain the pictogram without assigning a rule effect pending independent confirmation.",
+        "impact": "Determines whether the reverse can be assigned a specific well state.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "damage",
+        "reading": "harbor",
+        "description": "The legend calls the rail and road breaks Destroyed Railroad and Destroyed Road. Archive labels for s09-r03-c16, s09-r04-c11 and s09-r04-c19 read Damaged railway or Damaged road.",
+        "alternatives": [
+          "Treat damaged as a descriptive archive label for destroyed artwork.",
+          "Distinguish damage from destruction until the repair rules and pieces are reconciled."
+        ],
+        "proposed": "Use the printed captions here without inferring repair effects.",
+        "impact": "May change the state attributed to the three reverse types.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-4-25": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "attached",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          218,
+          218,
+          393,
+          251
+        ],
+        "verbatim": "[4.25] Counter Deployment\nA unit attached to another unit is not represented by a counter on the game map.",
+        "confidence": "high"
+      },
+      {
+        "id": "greek",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          218,
+          252,
+          393,
+          343
+        ],
+        "verbatim": "For example: The First Greek Infantry Brigade Group is comprised of the 1st Greek Brigade HQ counter, the 1st Greek Field Artillery Regiment counter and the 1st Greek Infantry, 2nd Greek Infantry and 3rd Greek Infantry Battalions counters. If the three infantry battalions and the artillery regiment were attached to the headquarters unit, the entire brigade would be represented on the game map by the headquarters counter.",
+        "confidence": "high"
+      },
+      {
+        "id": "default",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          218,
+          334,
+          393,
+          380
+        ],
+        "verbatim": "Unless specifically stated, all assigned units beginning a scenario in the same hex as their parent unit are attached to that parent unit. The counters representing said units are therefore not deployed on the game-map.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attached",
+        "readings": [
+          "attached"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not represent an attached unit by its own counter on the game map.",
+        "scope": "Separate deployment of an attached unit",
+        "actor": [
+          "Players"
+        ],
+        "timing": "While attached",
+        "preconditions": [
+          "The unit is attached to another unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The attached unit has no separate map counter."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "greek",
+        "readings": [
+          "greek"
+        ],
+        "modality": "example",
+        "normalized": "The five counters are the 1st Greek Brigade HQ, 1st Greek Field Artillery Regiment and 1st, 2nd and 3rd Greek Infantry Battalions.",
+        "scope": "First Greek Infantry Brigade Group",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "The artillery regiment and all three infantry battalions are attached to brigade HQ."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Only the HQ counter represents the entire brigade on the map."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "default",
+        "readings": [
+          "default"
+        ],
+        "modality": "requirement",
+        "normalized": "An assigned unit starting in its parent’s hex begins attached to that parent unless specifically stated otherwise.",
+        "scope": "Initial attachment of assigned units",
+        "actor": null,
+        "timing": "Scenario start",
+        "preconditions": [
+          "The unit is assigned to the parent.",
+          "Both start in the same hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Attach the unit to that parent."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "A specific statement overrides the default."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "deployment",
+        "readings": [
+          "default",
+          "attached"
+        ],
+        "modality": "consequence",
+        "normalized": "Omit the subordinate counters from map deployment.",
+        "scope": "Counters of units attached by default",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Scenario setup",
+        "preconditions": [
+          "The scenario-start attachment default applies."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The attached units are represented through their parent."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "The correction distinguishes Parent Unit for attachments and Parent Formation for assignments. The passage prints parent unit in both contexts."
+      },
+      {
+        "target": "rule-19-11",
+        "relation": "context",
+        "reason": "Defines assignment as organizational membership."
+      },
+      {
+        "target": "rule-19-12",
+        "relation": "context",
+        "reason": "Defines attachment through the representing parent counter."
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "The assigning and attaching parents can differ outside this default."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [
+      "The example and default share a printed line at “counter. Unless”. The five pieces on p. 184 are s05-r06-c20 and s05-r07-c14 through c17. The four subordinates show 1 Greek X. Do not infer attachment from the printed parent line alone. September p. 1 §§19.14 and 19.5 distinguish assignment from attachment and discuss extra attachments."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-4-26": {
+    "author": "s08-map-counter-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "boxes",
+        "page": 9,
+        "column": 2,
+        "box_pt": [
+          217,
+          381,
+          392,
+          449
+        ],
+        "verbatim": "[4.26] Holding Boxes\nCertain hexes on the game-map “attract” a large number of counters. These hexes are represented by Holding Boxes which are nothing more than large spaces for deploying all of the counters which are actually located in the hex the Holding Box is representing.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "boxes",
+        "readings": [
+          "boxes"
+        ],
+        "modality": "definition",
+        "normalized": "A Holding Box provides extra display space for all counters actually located in the particular hex it represents.",
+        "scope": "Holding Boxes for crowded hexes",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "The hex has a corresponding Holding Box."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Counters displayed there retain their location in the represented hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-25",
+        "relation": "context",
+        "reason": "Separate deployment still depends on attachment."
+      },
+      {
+        "target": "rule-9-1",
+        "relation": "context",
+        "reason": "Stacking is measured in the represented hex. The display definition grants no new limit."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
