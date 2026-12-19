@@ -225,6 +225,7 @@ fn main() {
     ] {
         let setup = Setup::practice();
         let mut game = LandCycle::new(setup.clone()).unwrap();
+        let mut attempts = 0;
         println!("\n{name}");
         // Show only locations, through the seats' own observations. Use
         // the same dispatcher for the first offer and for later decisions.
@@ -234,10 +235,12 @@ fn main() {
                 println!("  {:?}  {side:?} at {}", view.stage, view.tank.movement.hex);
             }
             step(&mut game, bots).expect("bot proposal rejected");
+            attempts += 1;
         }
         if let Some(defender) = game.reaction_actor() {
             let observer = defender.other();
             step(&mut game, bots).expect("Reaction rejected");
+            attempts += 1;
             let counters = game
                 .view(observer)
                 .map(|v| v.enemy_hexes)
@@ -250,8 +253,11 @@ fn main() {
                 println!("  First approach answered. {defender:?} counters at {a} and {b}.");
             }
         }
-        let end = run(&mut game, bots).expect("bot proposal rejected");
-        let replay = LandCycle::replay(setup, game.audit()).unwrap();
+        while step(&mut game, bots).expect("bot proposal rejected") {
+            attempts += 1;
+        }
+        let end = game.boundary().expect("turn end or unsupported work");
+        let replay = LandCycle::replay_complete(setup, game.audit(), attempts).unwrap();
         assert_eq!(replay.boundary(), Some(end));
         match end {
             Boundary::TurnEnd => println!("  All three stages completed."),

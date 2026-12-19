@@ -72,7 +72,9 @@ impl Setup {
                 ammo: 40,
                 fuel: 60,
             }),
-            dice: vec![[1, 1]; 6],
+            // Seven Clear entries reach up to 28 BP. Each of the three
+            // stages can therefore require checks in three different bands.
+            dice: vec![[1, 1]; 9],
         };
         Self {
             axis: unit("B1219", "B1221"),
@@ -539,7 +541,16 @@ impl LandCycle {
         Ok(None)
     }
 
-    /// Re-run recorded commands, including failed attempts, against an
+    /// Verify the whole recording against a separately retained host count,
+    /// including rejected attempts that do not advance the clock.
+    pub fn replay_complete(setup: Setup, audit: &Audit, attempts: usize) -> Result<Self, usize> {
+        if audit.attempts.len() != attempts {
+            return Err(audit.attempts.len().min(attempts) + 1);
+        }
+        Self::replay(setup, audit)
+    }
+
+    /// Recover any valid prefix, including failed attempts, against an
     /// independently retained setup. Zero means the opening differed.
     pub fn replay(setup: Setup, audit: &Audit) -> Result<Self, usize> {
         if setup != audit.setup {

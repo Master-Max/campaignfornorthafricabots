@@ -49,6 +49,54 @@ fn first(s: Setup) -> LandCycle {
     game
 }
 
+#[test]
+fn practice_covers_repeated_checks_and_complete_replay_requires_the_last_attempt() {
+    let setup = Setup::practice();
+    let mut g = LandCycle::new(setup.clone()).unwrap();
+    for stage in 1..=3 {
+        act(&mut g, Axis, Order(Choice::First));
+        if stage == 1 {
+            act(
+                &mut g,
+                Axis,
+                path(&["B1219", "B1220", "B1221", "B1222", "B1223"]),
+            );
+            act(&mut g, Axis, Repeat);
+            act(&mut g, Axis, path(&["B1223", "B1222", "B1223"]));
+        } else {
+            act(&mut g, Axis, path(&["B1223", "B1124"]));
+            act(&mut g, Axis, Repeat);
+            act(&mut g, Axis, path(&["B1124", "B1223", "B1124"]));
+            act(&mut g, Axis, Repeat);
+            act(&mut g, Axis, path(&["B1124", "B1223", "B1124", "B1223"]));
+        }
+        act(&mut g, Axis, Finish);
+        act(&mut g, Commonwealth, Pass);
+        act(&mut g, Commonwealth, Finish);
+    }
+    assert_eq!(g.boundary(), Some(Boundary::TurnEnd));
+    assert_eq!(
+        g.audit()
+            .attempts
+            .iter()
+            .filter_map(|a| a.stop?.dice)
+            .count(),
+        8
+    );
+    assert_eq!(g.submit(Axis, 0, Pass), Err(Reject::WrongSeat));
+    let count = g.audit().attempts.len();
+    LandCycle::replay_complete(setup.clone(), g.audit(), count).unwrap();
+    let mut tape = g.audit().clone();
+    for _ in 0..2 {
+        tape.attempts.pop();
+        assert!(LandCycle::replay(setup.clone(), &tape).is_ok());
+        assert_eq!(
+            LandCycle::replay_complete(setup.clone(), &tape, count).err(),
+            Some(tape.attempts.len() + 1)
+        );
+    }
+}
+
 fn reject(g: &mut LandCycle, actor: Side, action: Action, want: Reject) {
     let before = g.view(actor).unwrap();
     assert_eq!(g.submit(actor, before.revision, action), Err(want));
