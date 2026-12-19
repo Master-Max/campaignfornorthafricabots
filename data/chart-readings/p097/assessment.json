@@ -1,0 +1,28 @@
+{
+  "page": 97,
+  "clip": [18, 10, 608, 248],
+  "crop_sha256": "43699c78d13ce5e95bd3342e3153692ce26f4f5e3f613c3debc50b28c0749000",
+  "readers": {
+    "a": "310805c9c70ac1e6b24994bc37ad01ad29c4c7890b1e804a4032555fe886a0be",
+    "b": "4be11027c80feaa1621101b380a7feb92f2a6cad0ca25607ea3c7ef010f68168"
+  },
+  "disposition": "Both readings match the top panels at 3× with line wraps joined. Group extent and marker coordinates checked against print separately. No interpretation adopted.",
+  "charts": {
+    "7.2": {
+      "shape": [6, 3],
+      "group_spans": [],
+      "markers": {"*": [[4, 2], [5, 2], [6, 2]]},
+      "unit": "Initiative Rating",
+      "cases": ["7.13", "7.14", "7.15", "7.2"],
+      "finding": "Left. The three Commonwealth ranges end at turns 42, 90 and 111. All three Axis situations carry the holding-box exclusion. Preserve the Axis conditions alongside the date wording in 7.13."
+    },
+    "9.4": {
+      "shape": [7, 3],
+      "group_spans": [[1, 2]],
+      "markers": {"*": [[2, 1]], "†": [[6, 3]]},
+      "unit": "Stacking Point Value",
+      "cases": ["9.22", "9.25", "9.26", "9.27", "9.28", "9.29", "9.33", "9.4"],
+      "finding": "Right. Unit Equivalent covers Full and Shell. Four Shell dashes differ from the Company row’s printed zero in column 3. Only the convoy rate carries the road/track dagger. Preserve the wrapped Shell wording without supplying punctuation."
+    }
+  }
+}
