@@ -1243,7 +1243,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-recheck",
+      "outcome": "changes_requested",
+      "notes": "The revised crops include the ends of D, G and Brigade. Either sheet may track CP across both portions of the stage. Detachment reserves the place. Independence on recreation requires the spot to have been taken. Resolve the incomplete §19.62 eligibility language and locate the Barrage entry separately from Breakdown Points before acceptance.",
+      "at": "2026-12-19T16:09:27-05:00",
+      "digest": "3efc19db4bb2274b7f4482b7e4281b34647d004ed06459aab506133049d92abf"
+    }
   },
   "rule-4-53": {
     "author": "s07-record-keeping-first-reader",
@@ -1553,7 +1559,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-recheck",
+      "outcome": "changes_requested",
+      "notes": "Partial towing, guard ratios and convoy timing agree with the amendments. A strategic lane identifies ports, but the form still lacks an explicit way to track location and transit across strategic and tactical shipping. Establish the mapping before treating the row as a complete transport record.",
+      "at": "2026-12-19T16:09:27-05:00",
+      "digest": "8d031c8ca77779f87778a86882f8ed8becd96c74f612c4e8b8c6a8696ace1fe3"
+    }
   },
   "rule-4-54": {
     "author": "s07-record-keeping-first-reader",
@@ -1779,7 +1791,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-recheck",
+      "outcome": "changes_requested",
+      "notes": "Berths, operating limits and corrected initial British capacity are distinct. Per-plane shorthand does not identify every contributing squadron in the Base of Origin grid. Establish the mission-to-squadron convention before acceptance.",
+      "at": "2026-12-19T16:09:27-05:00",
+      "digest": "b4e640c9b6a76bb3b47bc0a0b43239230251ab30cc5804cab867881a0b6ccab7"
+    }
   },
   "rule-4-55": {
     "author": "s07-record-keeping-first-reader",
@@ -2092,7 +2110,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-recheck",
+      "outcome": "changes_requested",
+      "notes": "Weekly Stores, dump revelation and truck record roles agree with print. The summary has needs and current availability. Establish whether it represents General Supply Net and where incoming amounts are recorded. No cited rule gives one copy precedence.",
+      "at": "2026-12-19T16:09:27-05:00",
+      "digest": "1639fd41511d06c6f2083cdbaba9a7f10c98fea2cdef9e416576e3ec8c8cebbd"
+    }
   },
   "rule-4-6": {
     "author": "s07-record-keeping-first-reader",
@@ -2295,6 +2319,12 @@
       "No direct inventory revision found in pp. 45–46 or September print pp. 1–4. September p. 1 §4.3 says there are no loose paper sheets for charts. It does not remove the listed log sheet."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s07-independent-record-keeping-recheck",
+      "outcome": "accepted",
+      "notes": "The revised p. 11 crop includes “one state to the other.” The unnumbered Land Game introduction is scoped separately from inventory and replacement instructions. September §4.3 concerns loose charts.",
+      "at": "2026-12-19T16:09:27-05:00",
+      "digest": "b06101d9f818d546a12a5c85b2edbd6af500d6a306add1704cc58eab08be13eb"
+    }
   }
 }

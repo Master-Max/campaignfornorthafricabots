@@ -33,3 +33,9 @@ I rechecked the four revised p. 11 crops against the scan and separated the Land
 - **§4.52** now distinguishes temporary detachment, substitution, reassignment and additional attachments. The §19.62 fragment leaves recreation eligibility open. Independence depends on the spot having been taken. Breakdown remains distinct from the unmatched Barrage space.
 - **§§4.53–4.54** now distinguish strategic ports from tactical transit, scheduling from losses and landing, and SGSU berths from operating limits. §39.12 permits per-plane shorthand. No grid convention identifies all contributing squadrons, so the proposed link stays separate.
 - **§4.55** retains General Supply Net separately from the p. 180 Forces Supply Summary. The contents list adds “Sheet” to that panel title. I found no incoming column or rule giving one copy precedence.
+
+## Independent recheck · 2026-12-19
+
+I checked only the changes from `f2bbf58` to `2d0c076` against the original rules, forms, at-press addenda and September print. The four p. 11 crops end with “some other unit.”, “every Operations Stage.”, “necessary.” and “one state to the other.” I accepted §4.6 with the Land Game introduction separated. The accepted §§4.5 and 4.51 are unchanged.
+
+§§4.52–4.55 remain disputed. Temporary detachment reserves the place. A recreated unit becomes independent if its spot has been taken. Recreation eligibility, the Barrage field, shipping location and transit, mission contributors and the General Supply Net correspondence including incoming quantities remain open. The revised field roles establish no priority among copies. This review accepts no gate.
