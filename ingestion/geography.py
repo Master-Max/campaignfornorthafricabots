@@ -150,6 +150,18 @@ def check_transport(chart, addenda):
         raise ValueError("recheck §8.37 village or amended track costs")
 
 
+def amended_escarpment(cells, addenda):
+    """September 001 adds the side, without specifying the high endpoint."""
+    matches = [row for row in addenda["entries"] if row["id"] == "sep1979-001"]
+    a, b = "D2228", "D2328"
+    if (len(matches) != 1 or matches[0]["locator"] != 'Map "D": Hexside 2228/2328'
+            or matches[0]["designation"] != "map"
+            or matches[0]["print_summary"] != "Escarpment at the named side."
+            or b not in cells[a]["neighbors"].values() or a not in cells[b]["neighbors"].values()):
+        raise ValueError("recheck September 001 escarpment")
+    return a, b, "escarpment", "amended", "data/external/sep1979-crosswalk.json:sep1979-001"
+
+
 def feature(row, layer, ref, cells, addresses):
     """Validate both canonical endpoints and the printed identifiers, including aliases."""
     a, b = row["hex"], row["to"]
@@ -193,7 +205,8 @@ def render(root=ROOT):
                    for k, v in expected.items())):
         raise ValueError("recheck Clear costs against chart 8.37")
 
-    check_transport(chart, read(data / "external/sep1979-crosswalk.json"))
+    addenda = read(data / "external/sep1979-crosswalk.json")
+    check_transport(chart, addenda)
     interiors, crossings = halfaya(root, cells, digest)
     terrain = [("id", "fill", "method", "western_conflict", "checked", "place", "place_flags")]
     for k, h in sorted(cells.items()):
@@ -223,6 +236,10 @@ def render(root=ROOT):
                 raise ValueError(f"duplicate or conflicting reading at {ref}")
             prior[kind] = status
             marks.append(item)
+    amendment = amended_escarpment(cells, addenda)
+    if amendment[:2] in seen:
+        raise ValueError("reconcile new D2228/D2328 readings with September 001")
+    marks.append(amendment)
     sources = ",".join(f"data/map/route-readings/{r}.json" for r in "ab")
     marks.extend((a, b, "unmarked", "checked", sources) for a, b in sides)
     for k, interior in interiors.items():

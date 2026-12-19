@@ -39,6 +39,8 @@ pub struct Mark {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Features<'a> {
+    /// A later correction, distinct from both scan marks and paired assessments.
+    Amended(Amendment),
     Unknown,
     Provisional(&'a [Mark]),
     Assessed(&'a Assessment),
@@ -115,7 +117,16 @@ const CLEAR: EntryCost = EntryCost {
     half_bp: 8,
 };
 
+/// September 1979, p. 1 col. 1. No elevation direction supplied.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct Amendment {
+    pub kind: &'static str,
+    pub high_side: Option<&'static str>,
+    pub source: &'static str,
+}
+
 enum Side {
+    Amended(Amendment),
     CheckedAbsent,
     Marks(Vec<Mark>),
     Assessed(Assessment),
@@ -154,6 +165,7 @@ impl Geography {
         }
         Ok(match self.sides.get(&pair(a, b)) {
             None => Features::Unknown,
+            Some(Side::Amended(item)) => Features::Amended(*item),
             Some(Side::CheckedAbsent) => Features::CheckedAbsent,
             Some(Side::Marks(marks)) => Features::Provisional(marks),
             Some(Side::Assessed(reading)) => Features::Assessed(reading),
@@ -166,7 +178,7 @@ impl Geography {
         Ok(match self.side(from, to)? {
             Features::CheckedAbsent => Some(CLEAR),
             Features::Assessed(reading) => reading.cost,
-            Features::Unknown | Features::Provisional(_) => None,
+            Features::Unknown | Features::Provisional(_) | Features::Amended(_) => None,
         })
     }
 
@@ -214,6 +226,17 @@ impl Geography {
             if b != "-" {
                 assert!(board.adjacent(a, b).unwrap());
                 assert!(hexes.contains_key(a) && hexes.contains_key(b));
+                if status == "amended" {
+                    assert_eq!((a, b, kind), ("D2228", "D2328", "escarpment"));
+                    assert_eq!(source, "data/external/sep1979-crosswalk.json:sep1979-001");
+                    let item = Amendment {
+                        kind,
+                        high_side: None,
+                        source,
+                    };
+                    assert!(sides.insert(pair(a, b), Side::Amended(item)).is_none());
+                    continue;
+                }
                 if status == "checked" {
                     assert_eq!(kind, "unmarked");
                     assert_eq!(hexes[a].fill, Fill::CheckedClear);
@@ -245,7 +268,7 @@ impl Geography {
                     .or_insert_with(|| Side::Marks(Vec::new()))
                 {
                     Side::Marks(marks) => marks.push(mark),
-                    Side::CheckedAbsent | Side::Assessed(_) => {
+                    Side::CheckedAbsent | Side::Assessed(_) | Side::Amended(_) => {
                         panic!("conflicting crossing at {source}")
                     }
                 }
@@ -329,7 +352,7 @@ mod tests {
     #[test]
     fn every_alias_and_shared_side_round_trips_with_the_same_evidence() {
         let map = Geography::atlas();
-        let (mut aliases, mut fills, mut sides) = (0, [0; 4], [0; 6]);
+        let (mut aliases, mut fills, mut sides) = (0, [0; 4], [0; 7]);
         for (&id, hex) in &map.hexes {
             if let Some((west, _)) = hex.cell.alias {
                 aliases += 1;
@@ -370,13 +393,36 @@ mod tests {
                         }
                         Features::Provisional(_) => 4,
                         Features::Assessed(_) => 5,
+                        Features::Amended(_) => 6,
                     }] += 1;
                 }
             }
         }
         assert_eq!(aliases, 91);
         assert_eq!(fills, [6952, 83, 2, 42]);
-        assert_eq!(sides, [16460, 65, 4079, 77, 24, 35]);
+        assert_eq!(sides, [16459, 65, 4079, 77, 24, 35, 1]);
+    }
+
+    #[test]
+    fn september_escarpment_has_no_inferred_high_side_or_price() {
+        let map = Geography::atlas();
+        for (from, to) in [("D2228", "D2328"), ("D2328", "D2228")] {
+            assert_eq!(
+                map.side(from, to),
+                Ok(Features::Amended(Amendment {
+                    kind: "escarpment",
+                    high_side: None,
+                    source: "data/external/sep1979-crosswalk.json:sep1979-001",
+                }))
+            );
+            assert_eq!(map.motorized_cost(from, to), Ok(None));
+        }
+        // The adjacent map candidate remains independent of the amendment.
+        let Features::Provisional(prior) = map.side("D2227", "D2328").unwrap() else {
+            panic!("lost the separate printed-map candidate");
+        };
+        assert_eq!(prior[0].status, Status::Candidate);
+        assert_eq!(prior[0].kind, "escarpment");
     }
 
     #[test]

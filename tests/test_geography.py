@@ -4,7 +4,7 @@ from collections import Counter
 import json
 import unittest
 
-from campaign.geography import (ROOT, check_transport, checked_patch, compare_halfaya,
+from campaign.geography import (ROOT, amended_escarpment, check_transport, checked_patch, compare_halfaya,
                                 feature, read, render)
 
 
@@ -26,18 +26,31 @@ class GeographyTests(unittest.TestCase):
         for raw in rows:
             a, b, kind, status, source = raw.split("\t")
             statuses[status] += 1
-            if status == "checked":
+            if status == "amended":
+                self.assertEqual((a, b, kind, source), (
+                    "D2228", "D2328", "escarpment", "data/external/sep1979-crosswalk.json:sep1979-001"))
+            elif status == "checked":
                 self.assertEqual(kind, "unmarked")
                 self.assertIn(b, self.cells[a]["neighbors"].values())
             else:
                 sources[source.split(":")[0]] += 1
-        self.assertEqual(statuses, dict(observed=301, candidate=4339, disputed=1, checked=65))
+        self.assertEqual(statuses, dict(observed=301, candidate=4339, disputed=1, checked=65, amended=1))
         expected = read(ROOT / "data/features/coverage.json")["input_records"]
         self.assertEqual(expected.pop("data/features/observations/luna-nile.jsonl"), 37)
         self.assertEqual(sources, expected)
         self.assertEqual(len(self.addresses), 7170)
         self.assertEqual(len(result["geography-boxes.tsv"].splitlines()), 20)
         self.assertEqual(len(result["geography-cells.tsv"].splitlines()), 7080)
+
+    def test_september_escarpment_requires_the_exact_side_and_reciprocal_geometry(self):
+        row = read(ROOT / "data/external/sep1979-crosswalk.json")["entries"][0]
+        for entries in ([], [row, row], [row | {"locator": "D2227/D2328"}],
+                        [row | {"print_summary": "High side D2228."}]):
+            with self.assertRaises(ValueError):
+                amended_escarpment(self.cells, {"entries": entries})
+        for endpoint in ("D2228", "D2328"):
+            with self.assertRaises(ValueError):
+                amended_escarpment(self.cells | {endpoint: {"neighbors": {}}}, {"entries": [row]})
 
     def test_halfaya_matches_both_frozen_packets_and_all_internal_sides(self):
         expected = read(self.maps / "halfaya-readings/assessment.json")

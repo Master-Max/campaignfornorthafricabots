@@ -37,7 +37,12 @@ visual observations and the E3714 port is disputed.
 | Observations only | 77 |
 | Observations and candidates | 24 |
 | Candidates only | 4,079 |
-| Unknown | 16,460 |
+| September amendment only | 1 |
+| Unknown | 16,459 |
+
+[September 001](../../data/external/sep1979-crosswalk.json) adds the
+D2228–D2328 escarpment. Its high side is unknown. Neither direction has a
+price. The adjacent D2227–D2328 map candidate remains separate.
 
 Each provisional mark links to its JSONL line for scan addresses, notes and
 any ink direction. The [feature inventory](../../data/features/coverage.json)
