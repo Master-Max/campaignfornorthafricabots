@@ -2571,7 +2571,7 @@
       {
         "target": "rule-20-72",
         "relation": "context",
-        "reason": "V.D Commonwealth planning. September scan p. 2 left corrects §20.72 to one month and the Production Tables for the intended arrival month or turn."
+        "reason": "V.D Commonwealth planning. Printed §20.72 (PDF p. 32, middle) specifies two months unless a scenario says otherwise and uses the desired arrival month’s Production Table. September p. 2 left changes the lead to one month and explicitly reverses table selection to the Month/Turn when the Commonwealth player makes the plan."
       },
       {
         "target": "rule-8-5",
@@ -2694,13 +2694,26 @@
       {
         "id": "planning-horizon",
         "reading": "production",
-        "description": "V.D prints two months. §33 IV.D and September §20.72 give one month. §5.2 II.A uses two turns and the Schedule Phase.",
+        "description": "§48 V.D gives two months at the first monthly Arrival Phase. §33 IV.D gives one month at Arrival and §5.2 II.A gives two turns at Schedule. Printed §20.72 says two months unless a scenario specifies otherwise, yet its first July 1942 Schedule Phase example plans for August 1942. September p. 2 left corrects §20.72 to one month without naming §48.",
         "alternatives": [
           "Use the printed first monthly Arrival Phase and two months for Logistics.",
           "Apply the September §20.72 one-month correction to Logistics planning as well."
         ],
         "proposed": null,
-        "impact": "Changes the planning horizon and production table period.",
+        "impact": "Changes how far ahead the Commonwealth player commits to Replacement Point arrivals.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "production-table-date",
+        "reading": "production",
+        "description": "V.D does not identify the table period. Printed §20.72 selects the desired arrival month. September p. 2 left calls that instruction wrong and emphasizes “plans” in “the Month/Turn in which the CW Player plans his arrivals.”",
+        "alternatives": [
+          "Use the desired arrival month’s Production Table as printed in §20.72 (August in the example).",
+          "Use the planning Month/Turn’s Production Table as corrected in September (July in the example)."
+        ],
+        "proposed": null,
+        "impact": "The table period can change the number of Replacement Points even with the same lead time.",
         "addenda": [],
         "disposition": null
       },
@@ -2796,12 +2809,6 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-logistics-sequence-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "Correct the §20.72 context link. September p. 2 left reverses the printed arrival-month table instruction and emphasizes when the player plans. Separate table date from lead time and retain all 11 open disputes. See docs/logistics-sequence-review.md.",
-      "at": "2026-12-19T20:57:09+00:00",
-      "digest": "c96fa18a8ef06ea6d23f8f6d714702ca35118448e2a7b9da110155451d9b3ebe"
-    }
+    "review": null
   }
 }
