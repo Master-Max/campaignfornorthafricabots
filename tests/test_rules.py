@@ -110,6 +110,21 @@ class RulebookTests(unittest.TestCase):
                 sample = f'{page}\n{prefix}{phrase}'
                 self.assertEqual(list(blocks(page, sample))[-1][-1], [phrase])
 
+    def test_pipeline_addendum_has_only_a_markdown_alias(self):
+        self.assertIn('[27.32] (clarification) This includes pipeline in',
+                      Path('data/ocr/045.txt').read_text().split('\n')[202])
+        matches = [(r['anchor'], r['page']) for r in self.entries
+                   if r['number'] in {'27.32', '27.52'}]
+        self.assertEqual(matches, [('rule-27-32', 38), ('rule-27-52', 39),
+                                   ('addendum-27-52', 45)])
+        land = (ROOT / 'land.txt').read_text().splitlines()
+        self.assertEqual(land[5368], '[27.52] Addendum')
+        self.assertIn('pipeline in railroad hexes', land[5370])
+        md = (ROOT / 'land.md').read_text()
+        self.assertEqual(md.count('id="addendum-27-32"'), 1)
+        self.assertIn('<a id="addendum-27-52"></a><a id="addendum-27-32"></a>'
+                      '\n\n**[27.52] Addendum**', md)
+
     def test_source_exceptions(self):
         land = (ROOT / 'land.txt').read_text()
         self.assertIn('01xx hexrow of a Map Section overlays the 39xx hexrow', land)

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "e7e0f0d4d787c430beed25d6c0521c876024af0235def71cf90b95e29102a0e3",
+  "index_sha256": "f7923365e06ed495858a73265cc60e45e5bb595ec2fdacaf96a8001d839776d0",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {

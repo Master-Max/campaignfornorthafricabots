@@ -10,7 +10,7 @@
   "rule-27-2": "Form and operate the Axis Sonderkommando Almasy as an LRDG, with only one in play at a time. Only German Armored Recce or Armored Car units may supply its strength.",
   "rule-27-3": "Track raiders secretly between appearances on the map. Apply Recce movement, special supply requirements and an absolute 50 CP limit.",
   "rule-27-31": "Each desert raider has a physical counter, though most of its movement stays hidden.",
-  "rule-27-32": "Place the counter on the map at formation, then privately record every move and position off map. Apply normal Recce vehicle movement. The pipeline addendum indexed here is printed as §27.52 on p. 45.",
+  "rule-27-32": "Place the counter on the map at formation, then privately record every move and position off map. Apply normal Recce vehicle movement.",
   "rule-27-33": "Keep the raider hidden until it raids or is spotted. Place its counter in the hex where that event occurs.",
   "rule-27-34": "Raiders exert no zone of control and may move through enemy zones without stopping, risking detection. Entering an enemy-occupied hex constitutes a raid. The printed spotting reference says §27.6, while spotting appears in §27.4.",
   "rule-27-35": "Each Game-Turn draw and expend 1 Ammunition and 2 Fuel Points at a friendly dump. Wait if unavailable and never travel without the fuel. Draw water from a dump, oasis or bir by turn end or lose the raider. Stage 1 to next turn’s Stage 3 can span five stages.",
@@ -24,7 +24,7 @@
   "rule-27-44": "A moving enemy unit entering the raider’s hex may decline pursuit or pay 1 CP to try spotting. Each phasing unit gets only one attempt per Operations Stage.",
   "rule-27-5": "Choose the raid procedure by target. Pipelines, airfields, grounded aircraft, dumps and unescorted convoys each have distinct defenses and damage results.",
   "rule-27-51": "Most raids harass targets behind enemy lines and cause limited damage. The raid on Rommel in §27.6 is the exception.",
-  "rule-27-52": "During Movement, enter a pipeline hex free of enemy combat units, announce and reveal the raider and spend 5 CP. On 1–4 destroy the pipe, on 5–6 leave it intact. Try once per raider per stage and movement may continue. The p. 45 clarification includes railroad hexes.",
+  "rule-27-52": "During Movement, enter a water pipeline hex free of enemy combat units, announce the raid, place the raider on the map and spend 5 CP. Roll one die. On 1–4 destroy the pipe, on 5–6 leave it intact. The rule allows only one such attempt in an Operations Stage. Movement may continue after the raid. The p. 45 clarification includes railroad hexes.",
   "rule-27-53": "Reveal the raider and pay 5 CP once per airfield per turn. A 1–2 lowers capacity one level, 3–6 does nothing and the raider suffers no casualties. Exclude landing strips, major cities and enemy combat units, disregarding squadron ground support. May combine with §27.54.",
   "rule-27-54": "Reveal and spend 5 CP at an airfield or strip outside major cities without enemy combat units. On 1–2 the raider picks at least 10% of grounded planes to destroy. On 3–6 none are lost and a 6 eliminates the raider. Flying boats and their facilities are immune. Pay both costs if also attacking the field.",
   "rule-27-55": "Outside major cities reveal and pay 5 CP at a dump. Against guards, two dice must exceed raw defensive assault strength or the raider dies. The §27.91 chart also allows equality. If unguarded or successful, roll one die. A 1–2 destroys 10% of supplies, 3–6 fails and a guarded 6 kills the raider.",
@@ -78,5 +78,5 @@
   "rule-28-25": "Escapees have no combat values and cannot be attacked. An enemy unit entering a hex occupied only by escapees automatically recaptures them.",
   "rule-28-26": "The designers call for common sense in handling escapes and discourage treating evasion as a separate game.",
   "rule-28-3": "Repair captured equipment before using it against its former owner’s units. Prisoners cannot be used this way.",
-  "addendum-27-32": "The p. 45 clarification is printed as §27.52, although the transcription and index say §27.32. Raiders may destroy a pipeline in a railroad hex without damaging the railroad."
+  "addendum-27-52": "The §27.52 pipeline raid may target a pipeline in a railroad hex. The raid may not harm the railroad itself."
 }

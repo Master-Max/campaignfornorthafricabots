@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "rules_index_sha256": "ff90ece7e9564298de26eb797ae2ea553c229b180b1f534b601a4d1e0b5241c6",
+  "rules_index_sha256": "7b4ee986590371f01df5471bf5b784f77a6aa51ddc684efae968e087c009cf5b",
   "records": [
     {
       "id": "rule-1-0",
@@ -25707,20 +25707,20 @@
       "annotation": null
     },
     {
-      "id": "addendum-27-32",
-      "number": "27.32",
-      "title": "How Desert Raiders Are Used",
+      "id": "addendum-27-52",
+      "number": "27.52",
+      "title": "Raids",
       "kind": "addendum",
       "status": "indexed",
       "source": {
         "category": "land",
         "page": 45,
         "line": 5369,
-        "heading": "[27.32] Addendum",
+        "heading": "[27.52] Addendum",
         "printed_number": null,
         "pdf": "source/CampaignNorthAfrica.pdf#page=45",
         "text": "data/rules/land.txt",
-        "markdown": "data/rules/land.md#addendum-27-32",
+        "markdown": "data/rules/land.md#addendum-27-52",
         "ocr": "data/ocr/045.txt"
       },
       "annotation": null

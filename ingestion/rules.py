@@ -16,6 +16,7 @@ FIXES = {
     29: {'419.14': '19.14', '49.24': '19.24'}, 32: {'26.64': '20.64'},
     34: {'24.43': '21.43'}, 41: {'28.46': '29.46'},
     42: {'36.34': '30.34', '36.56': '30.56', '36.57': '30.57'},
+    45: {'27.32': '27.52'},  # Pipeline clarification, right column, OCR line 203.
     75: {'53.24': '55.24', '35.3': '55.3', '86.12': '56.12',
          '86.14': '56.14', '36.24': '56.24', '86.27': '56.27', '86.32': '56.32'},
     76: {'89.11': '59.11'}, 78: {'69.36': '60.36'}, 87: {'63.31': '63.81'},
@@ -359,7 +360,11 @@ def build(cache=Path('data/ocr'), corrections=Path('data/rule-corrections')):
                     index.append(rec)
                     txt.extend([label, ''])
                     level = '###' if number.endswith('.0') else '####'
-                    md.extend([f'<a id="{anchor}"></a>', '',
+                    link = f'<a id="{anchor}"></a>'
+                    if anchor == 'addendum-27-52':
+                        # Keep pre-correction bookmarks without indexing a second addendum.
+                        link += '<a id="addendum-27-32"></a>'
+                    md.extend([link, '',
                                f'{level} {label}' if primary or kind == 'chart' else f'**{label}**', ''])
                 for p in paragraphs:
                     if p.startswith('    ') and len(txt) > 1 and txt[-2].startswith('    '):

@@ -1217,7 +1217,7 @@
 {"page":45,"text":5357,"kind":"addendum","number":"21.67","anchor":"addendum-21-67","section":"21","end":5359,"ocr":177,"column":3}
 {"page":45,"text":5361,"kind":"addendum","number":"23.15","anchor":"addendum-23-15","section":"23","end":5363,"note":[5363],"ocr":181,"column":3}
 {"page":45,"text":5365,"kind":"addendum","number":"24.79","anchor":"addendum-24-79","section":"24","end":5367,"ocr":194,"column":3}
-{"page":45,"text":5369,"kind":"addendum","number":"27.32","anchor":"addendum-27-32","section":"27","end":5371,"ocr":203,"column":3}
+{"page":45,"text":5369,"kind":"addendum","number":"27.52","anchor":"addendum-27-52","section":"27","end":5371,"ocr":203,"column":3,"raw_number":"27.32"}
 {"page":45,"text":5373,"kind":"addendum","number":"30.36","anchor":"addendum-30-36","section":"30","end":5375,"ocr":207,"column":3}
 {"page":45,"text":5377,"kind":"counter-addenda","section":null,"end":5391,"counter":[5379]}
 {"page":46,"text":5395,"kind":"counter-addenda","section":null,"end":5441,"counter":[5395,5405,5409,5419,5423,5425,5433,5439],"note":[5397]}

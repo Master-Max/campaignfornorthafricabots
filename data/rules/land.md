@@ -7356,9 +7356,9 @@ Replacement Points may be scheduled to arrive during any OpStage of a Game-Turn,
 
 (addition) A maximum of one flying boat facility and one non-flying boat facility may be built in any hex. Air landing strips and flying boat alighting areas may be upgraded to airfield and flying boat basin status respectively. However, the facility may not be used while the upgrading is underway and no benefit in reduction of construction is applied.
 
-<a id="addendum-27-32"></a>
+<a id="addendum-27-52"></a><a id="addendum-27-32"></a>
 
-**[27.32] Addendum**
+**[27.52] Addendum**
 
 (clarification) This includes pipeline in railroad hexes (although the railroad itself may not be harmed by a raid).
 
