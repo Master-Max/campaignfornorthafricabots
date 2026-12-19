@@ -1,6 +1,6 @@
 # Evidence by section
 
-1765 indexed items · 34 independently reviewed · 42 open issues in the annotated subset.
+1765 indexed items · 68 independently reviewed · 64 open issues in the annotated subset.
 
 Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states, headings and source anchors. Use `show rule-52-6` for one full record. [Status guide](evidence.md) · [Coverage](../data/evidence/coverage.json)
 
@@ -13,7 +13,7 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [5 · THE SEQUENCE OF PLAY (Land Game)](../data/rules/land.md#rule-5-0) | [11](../source/CampaignNorthAfrica.pdf#page=11) | 3 | 0 | 0 | 1 |
 | [6 · THE CAPABILITY POINT SYSTEM](../data/rules/land.md#rule-6-0) | [12](../source/CampaignNorthAfrica.pdf#page=12) | 20 | 0 | 0 | 0 |
 | [7 · INITIATIVE](../data/rules/land.md#rule-7-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 9 | 0 | 1 | 8 |
-| [8 · LAND MOVEMENT](../data/rules/land.md#rule-8-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 82 | 36 | 25 | 19 |
+| [8 · LAND MOVEMENT](../data/rules/land.md#rule-8-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 82 | 0 | 29 | 53 |
 | [9 · STACKING](../data/rules/land.md#rule-9-0) | [16](../source/CampaignNorthAfrica.pdf#page=16) | 25 | 0 | 0 | 0 |
 | [10 · ZONES OF CONTROL](../data/rules/land.md#rule-10-0) | [17](../source/CampaignNorthAfrica.pdf#page=17) | 25 | 0 | 0 | 0 |
 | [11 · THE COMBAT SYSTEM](../data/rules/land.md#rule-11-0) | [18](../source/CampaignNorthAfrica.pdf#page=18) | 25 | 0 | 0 | 0 |
@@ -38,7 +38,7 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [30 · THE MEDITERRANEAN FLEET (Commonwealth)](../data/rules/land.md#rule-30-0) | [41](../source/CampaignNorthAfrica.pdf#page=41) | 45 | 0 | 0 | 0 |
 | [31 · ROMMEL](../data/rules/land.md#rule-31-0) | [42](../source/CampaignNorthAfrica.pdf#page=42) | 1 | 0 | 0 | 0 |
 | [32 · ABSTRACT LOGISTICS AND AIR RULES](../data/rules/land.md#rule-32-0) | [43](../source/CampaignNorthAfrica.pdf#page=43) | 61 | 0 | 0 | 0 |
-| [33 · SEQUENCE OF PLAY (Air Game)](../data/rules/air.md#rule-33-0) | [50](../source/CampaignNorthAfrica.pdf#page=50) | 1 | 0 | 0 | 0 |
+| [33 · SEQUENCE OF PLAY (Air Game)](../data/rules/air.md#rule-33-0) | [50](../source/CampaignNorthAfrica.pdf#page=50) | 1 | 0 | 1 | 0 |
 | [34 · THE AIRCRAFT](../data/rules/air.md#rule-34-0) | [51](../source/CampaignNorthAfrica.pdf#page=51) | 45 | 0 | 0 | 0 |
 | [35 · SQUADRON GROUND SUPPORT UNITS](../data/rules/air.md#rule-35-0) | [52](../source/CampaignNorthAfrica.pdf#page=52) | 20 | 0 | 0 | 0 |
 | [36 · AIR FACILITIES](../data/rules/air.md#rule-36-0) | [53](../source/CampaignNorthAfrica.pdf#page=53) | 15 | 0 | 0 | 0 |
