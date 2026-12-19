@@ -21,6 +21,8 @@ PACKETS = {
                     "89e24ecc7242c17c16741a35f647ac4e24495ea8e422e4451aaca89817757cf0"),
     (97, "lower"): (("11.4", "12.6"),
                     "94a5f339cb44842b1cb0e0427e763487e8ea2ba9ffc17cb9cae5d504f7e999bd"),
+    (98, "full"): (("14.6", "15.89", "27.93", "16.7", "16.8"),
+                   "70992b1f691b65ef76e5fa8622f7b140136b12ee0311a04cc1a454c4da93052e"),
 }
 
 
@@ -53,17 +55,27 @@ def fields(chart, spec):
     height, width = spec["shape"]
     require(isinstance(chart["title"], str) and chart["title"].strip(), "missing title")
     yield "title", chart["title"]
-    for name in ("groups", "columns", "notes", "uncertainties"):
+    for name in ("columns", "notes", "uncertainties"):
         require(strings(chart[name]) and all(s.strip() for s in chart[name]), f"invalid {name}")
         for index, value in enumerate(chart[name], 1):
             yield f"{name}/{index}", value
     require(len(chart["columns"]) == width, "column count")
     spans = spec["group_spans"]
-    require(isinstance(spans, list) and len(spans) == len(chart["groups"]), "group count")
+    groups = chart["groups"]
+    require(isinstance(groups, list) and isinstance(spans, list)
+            and len(spans) == len(groups), "group count")
     end = 0
-    for span in spans:
+    for index, (group, span) in enumerate(zip(groups, spans), 1):
         require(pair(span) and end < span[0] <= span[1] <= width, "invalid group span")
         end = span[1]
+        label = group
+        if isinstance(group, dict):
+            require(group.keys() == {"label", "columns"}
+                    and group["columns"] == chart["columns"][span[0] - 1:end],
+                    "group columns differ from span")
+            label = group["label"]
+        require(isinstance(label, str) and label.strip(), "invalid group label")
+        yield f"groups/{index}", group
     rows = chart["rows"]
     require(isinstance(rows, list) and len(rows) == height, "row count")
     for i, row in enumerate(rows, 1):
@@ -73,7 +85,7 @@ def fields(chart, spec):
 
 
 def compare(specs, a, b):
-    """Retain both strings for every differing address, including missing notes."""
+    """Retain both raw values for every differing address, including missing notes."""
     require(all(isinstance(c, dict) and c.keys() == specs.keys() for c in (a, b)),
             "chart identifiers differ from packet")
     differences = []
@@ -119,7 +131,16 @@ def reconcile(meta, charts, differences):
         require((case, field) not in resolved and item["reason"].strip(), "invalid resolution")
         resolved.add((case, field))
         left, right = (charts[r][case] for r in "ab")
-        if case in ("6.3", "15.53") and field == "notes":
+        if field.startswith("groups/"):
+            require((case, field) in remaining, "stale group resolution")
+            index = int(field.split("/")[1]) - 1
+            group = left["groups"][index]
+            require(isinstance(group, dict) and group == item["a"]
+                    and group["label"] == right["groups"][index] == item["b"] == item["scan"],
+                    "group label or captured columns differ")
+            result[case]["groups"][index] = group["label"]
+            remaining.remove((case, field))
+        elif case in ("6.3", "15.53") and field == "notes":
             # Only note boundaries may differ. Even a one-character change is material.
             count = 3 if case == "6.3" else 4
             paths = [f"notes/{i}" for i in range(1, count + 1)]
@@ -153,6 +174,8 @@ def reconcile(meta, charts, differences):
             raise ValueError(f"unrecognized resolution {case} {field}")
     require(not remaining, "unaccounted disagreements " + json.dumps(differences, ensure_ascii=False))
     expected = {"6.3", "15.53", "11.4", "12.6"} & result.keys()
+    expected.update(case for case, chart in charts["a"].items()
+                    if any(isinstance(group, dict) for group in chart["groups"]))
     require({case for case, _ in resolved} == expected, "missing scan resolution")
     return result
 
@@ -160,11 +183,14 @@ def reconcile(meta, charts, differences):
 def load(page=None, root=ROOT, *, case=None, panel=None):
     """Keep the upper p. 97 default. A case selects its own packet unless constrained."""
     require(page is None or type(page) is int, "invalid page")
+    if case is None:
+        if page is None:
+            page = 96 if panel == "full" else 97
+        if page == 97 and panel is None:
+            panel = "upper"
     choices = [key for key, (ids, _) in PACKETS.items()
                if (case is None or case in ids) and (page is None or page == key[0])
                and (panel is None or panel == key[1])]
-    if case is None and panel is None:
-        choices = [(96, "full")] if page == 96 else [k for k in choices if k[1] == "upper"]
     require(len(choices) == 1, "unknown chart or incompatible page/panel")
     page, panel = choices[0]
     ids, digest = PACKETS[page, panel]

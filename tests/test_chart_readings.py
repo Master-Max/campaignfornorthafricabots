@@ -108,10 +108,12 @@ class AdditionalReadings(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.full = cr.load(96)
+        cls.p98 = cr.load(98)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
         for packet, expected in ((self.full, (3, 52, 112, 3, 7, 2, 0)),
+                                 (self.p98, (5, 29, 368, 7, 3, 3, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -120,7 +122,9 @@ class AdditionalReadings(unittest.TestCase):
         for case, page, panel in (("6.3", 96, "full"), ("15.53", 96, "full"),
                                   ("16.6", 96, "full"), ("7.2", 97, "upper"),
                                   ("9.4", 97, "upper"), ("11.4", 97, "lower"),
-                                  ("12.6", 97, "lower")):
+                                  ("12.6", 97, "lower"), ("14.6", 98, "full"),
+                                  ("15.89", 98, "full"), ("27.93", 98, "full"),
+                                  ("16.7", 98, "full"), ("16.8", 98, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -128,9 +132,73 @@ class AdditionalReadings(unittest.TestCase):
                 self.assertEqual(set(result["readers"]), {"a", "b"})
                 self.assertTrue((cr.ROOT / result["assessment"]).is_file())
         for args in (dict(page=97, case="6.3"), dict(panel="upper", case="12.6"),
-                     dict(page=96, panel="lower"), dict(case="6.30"), dict(page=98)):
+                     dict(page=96, panel="lower"), dict(case="6.30"), dict(page=99),
+                     dict(page=98, panel="upper"), dict(page=97, case="16.8")):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(**args)
+
+    def test_p98_dice_units_and_markers(self):
+        self.assertEqual(cr.load(panel="full")[0]["page"], 96)
+        anti = cr.report(*self.p98, "14.6")
+        self.assertEqual(anti["columns"], ["DICE", "0*", *map(str, range(1, 16)), "16+"])
+        self.assertEqual([r[0] for r in anti["rows"]],
+                         [f"{a}{b},{a}{b+1}" for a in "123456" for b in (1, 3, 5)])
+        self.assertEqual(sum(r.count("-") for r in anti["rows"]), 20)
+        self.assertEqual(anti["rows"][-1][-1], "32")
+        self.assertEqual(anti["header_markers"], {"*": [2]})
+        self.assertEqual(anti["note_markers"], {"Nr": ["notes/1"]})
+        self.assertIn("1...4 Raw Anti-Armor Points", anti["notes"][0])
+        self.assertIn("Armor Protection Points", anti["unit"])
+        self.assertIn("11 or 12 is unaffected", anti["notes"][1])
+        self.assertTrue(anti["notes"][2].endswith("treated as zero Anti-Armor Points."))
+        for case, row in (("15.89", ["% Prisoners", "10", "25", "33", "50", "50", "75"]),
+                          ("27.93", ["% Planes:", "0", "10", "25", "25", "33", "50"])):
+            result = cr.report(*self.p98, case)
+            self.assertEqual(result["columns"], ["DIE", *"123456"])
+            self.assertEqual(result["rows"], [row])
+            self.assertEqual(result["markers"], {"%": [[1, 1]]})
+        patrol = cr.report(*self.p98, "16.7")
+        self.assertEqual(patrol["note_markers"], {"#": ["notes/1"]})
+        self.assertEqual([r[0] for r in patrol["rows"]], list("123456"))
+        self.assertEqual(patrol["rows"][-1], ["6", "3", "4", "All"])
+        loss = cr.report(*self.p98, "16.8", 2, 2)
+        self.assertEqual((loss["heading"], loss["value"]), ("Killed / Captured", "0 / 1*"))
+        self.assertEqual(loss["markers"], {"*": [[2, 2]]})
+        self.assertEqual(self.p98[1]["16.8"]["rows"],
+                         [["1...4", "0 / 0"], ["5", "0 / 1*"], ["6", "1 / 0"]])
+        self.assertIn("1 TOE Strength Point Killed", loss["notes"][0])
+
+    def test_p98_group_resolutions(self):
+        meta, result = self.p98
+        folder = cr.ROOT / "data/chart-readings/p098"
+        raw = {r: json.loads((folder / f"{r}.json").read_bytes())["charts"] for r in "ab"}
+        self.assertEqual(result, raw["b"])
+        for case, end in (("14.6", 18), ("16.7", 4), ("16.8", 2)):
+            chart = cr.report(*self.p98, case)
+            self.assertEqual(chart["group_spans"], [[2, end]])
+            diff, = chart["reader_differences"]
+            self.assertEqual(diff["field"], "groups/1")
+            self.assertEqual(diff["a"], {"label": diff["b"], "columns": chart["columns"][1:]})
+            self.assertEqual(chart["groups"], [chart["resolutions"][0]["scan"]])
+        for reader, field, change, error in (
+                ("a", "groups", lambda g: g[0]["columns"].reverse(), "group columns"),
+                ("a", "groups", lambda g: g[0].update(extra=True), "group columns"),
+                ("a", "groups", lambda g: g[0].update(label="Points"), "group label"),
+                ("b", "groups", lambda g: g.clear(), "group count"),
+                ("b", "groups", lambda g: g.append("Points"), "group count"),
+                ("b", "groups", lambda g: g.__setitem__(0, "Points"), "group label"),
+                ("b", "rows", lambda rows: rows[0].__setitem__(1, "0"), "unaccounted.*rows/1/2"),
+                ("b", "notes", lambda notes: notes.pop(), "unaccounted.*notes/3")):
+            charts = copy.deepcopy(raw)
+            change(charts[reader]["14.6"][field])
+            with self.subTest(error=error), self.assertRaisesRegex(ValueError, error):
+                cr.reconcile(meta, charts, cr.compare(meta["charts"], **charts))
+        bad = copy.deepcopy(meta)
+        bad["resolutions"][0]["scan"] = "Points"
+        with self.assertRaisesRegex(ValueError, "group label"):
+            cr.reconcile(bad, raw, meta["reader_differences"])
+        with self.assertRaisesRegex(ValueError, "stale group"):
+            cr.reconcile(meta, raw, [])
 
     def test_full_page_notes_body_and_header_markers(self):
         cp = cr.report(*self.full, "6.3")

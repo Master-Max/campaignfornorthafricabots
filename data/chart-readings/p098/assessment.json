@@ -1,0 +1,76 @@
+{
+  "page": 98,
+  "clip": [0, 0, 612, 792],
+  "crop_sha256": "3338d2d77676552c8e98a853f2f4c9876b95de95c059c809e68952c724a808d5",
+  "readers": {
+    "a": "338d43b5bfcd806d2c64003a17ec7613d841966df20eb9b3209dd89269bd79f9",
+    "b": "82ebd4276d195dedf2090307668d94d9a210940c715ba6088ef906c38baf979e"
+  },
+  "disposition": "Inspected the original PDF before comparing A and B. Checked five titles, headings, all 368 positions in 29 rows and seven note blocks. Only three group encodings differ. Retain the printed labels with separate one-based spans. Print comparison only.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "14.6", "field": "groups/1",
+      "a": {"label": "Anti-Armor Points", "columns": ["0*", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16+"]},
+      "b": "Anti-Armor Points", "scan": "Anti-Armor Points",
+      "reason": "The centered heading covers 0* through 16+ only. A repeats those headings in the group. B records the same label alone."
+    },
+    {
+      "chart": "16.7", "field": "groups/1",
+      "a": {"label": "Net Patrol Points", "columns": ["1", "2", "3"]},
+      "b": "Net Patrol Points", "scan": "Net Patrol Points",
+      "reason": "The two-line heading covers 1 through 3. A lists these columns under B’s label. DIE stands outside the group."
+    },
+    {
+      "chart": "16.8", "field": "groups/1",
+      "a": {"label": "Objective Losses in TOE Strength Points", "columns": ["Killed / Captured"]},
+      "b": "Objective Losses in TOE Strength Points", "scan": "Objective Losses in TOE Strength Points",
+      "reason": "The heading sits over the single paired result column. A includes that column under the label recorded by B. DIE is separate."
+    }
+  ],
+  "charts": {
+    "14.6": {
+      "shape": [18, 18],
+      "group_spans": [[2, 18]],
+      "markers": {},
+      "header_markers": {"*": [2]},
+      "note_markers": {"Nr": ["notes/1"]},
+      "unit": "Armor Protection Points that must be lost",
+      "cases": ["14.41", "14.6"],
+      "finding": "Top. DICE pairs from 11,12 to 65,66 cover all 36 sequential labels once. The 306 results include 20 dashes. The 0* header refers to 1...4 Raw Anti-Armor Points before terrain effects. Nr defines the result. Keep the Phasing Player row modifier and terrain shifts separate. The final terrain sentence treats shifts below zero as zero. §14.41 calls results Damage Points."
+    },
+    "15.89": {
+      "shape": [1, 7],
+      "group_spans": [],
+      "markers": {"%": [[1, 1]]},
+      "unit": "Percentage of Infantry, Armor and Gun casualties taken prisoner",
+      "cases": ["15.89"],
+      "finding": "Lower left, above the raid table. DIE headings 1 through 6 give 10, 25, 33, 50, 50, 75. The row label % Prisoners has no colon. The note identifies the opposing Player."
+    },
+    "27.93": {
+      "shape": [1, 7],
+      "group_spans": [],
+      "markers": {"%": [[1, 1]]},
+      "unit": "Percentage of planes on the ground in that hex destroyed",
+      "cases": ["27.93"],
+      "finding": "Bottom left. DIE headings 1 through 6 give 0, 10, 25, 25, 33, 50. The row label % Planes: has a colon. The key reads % Planes without it."
+    },
+    "16.7": {
+      "shape": [6, 4],
+      "group_spans": [[2, 4]],
+      "markers": {},
+      "note_markers": {"#": ["notes/1"]},
+      "unit": "Battalion size-equivalent units about which reconnaissance information is received",
+      "cases": ["16.5", "16.7"],
+      "finding": "Lower center. DIE runs from 1 to 6 under the separate stub. The # in the key defines the count. Preserve the three zeroes and the literal All at die 6, Net Patrol Points 3."
+    },
+    "16.8": {
+      "shape": [3, 2],
+      "group_spans": [[2, 2]],
+      "markers": {"*": [[2, 2]]},
+      "unit": "TOE Strength Points Killed / Captured",
+      "cases": ["16.8"],
+      "finding": "Lower right. DIE reads 1...4, 5, 6. Killed precedes Captured. Only 0 / 1* at die 5 carries the asterisk. The note names the units under reconnaissance and prints the completely eliminated Patrolling Force condition with 1 TOE Strength Point Killed."
+    }
+  }
+}

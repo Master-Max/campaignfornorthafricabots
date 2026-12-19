@@ -1,11 +1,13 @@
 # Rectangular charts · S03
 
-Query seven charts across [PDF p. 96](../source/CampaignNorthAfrica.pdf#page=96) and [PDF p. 97](../source/CampaignNorthAfrica.pdf#page=97). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
+Query twelve charts on [PDF pp. 96–98](../source/CampaignNorthAfrica.pdf#page=96). Run from the repository root with the supplied scan and the pinned PyMuPDF environment. Commands work offline and leave the reader files untouched.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
 .venv/bin/python -m campaign.chart_readings --page 97
 .venv/bin/python -m campaign.chart_readings --page 97 --panel lower
+.venv/bin/python -m campaign.chart_readings --page 98
+.venv/bin/python -m campaign.chart_readings 16.8 2 2
 .venv/bin/python -m campaign.chart_readings 6.3 23 2
 .venv/bin/python -m campaign.chart_readings 15.53 5
 .venv/bin/python -m campaign.chart_readings 16.6 1 1
@@ -16,16 +18,17 @@ Query seven charts across [PDF p. 96](../source/CampaignNorthAfrica.pdf#page=96)
 .venv/bin/python -m unittest tests.test_chart_readings
 ```
 
-An exact chart ID selects its packet. Optionally supply a one-based body row, then a column. The result retains the whole row, chart context, notes, source crop, reader digests and applicable assessment findings. With no ID, the default and `--page 97` both summarize the upper panels. Use `--panel lower` for the other p. 97 packet. Inconsistent selectors fail.
+An exact chart ID selects its packet. Optionally supply a one-based body row, then a column. The result retains the whole row, chart context, notes, source crop, reader digests and applicable assessment findings. With no ID, the default and `--page 97` both summarize the upper panels. Use `--panel lower` for the other p. 97 packet. Use `--page 98` for the second full page. Alone, `--panel full` still selects p. 96. Inconsistent selectors fail.
 
 | Scan packet | Charts | Rows | Body positions | Note blocks | Different reader fields |
 |---|---|---:|---:|---:|---:|
 | [96](../data/chart-readings/p096/assessment.json) | 6.3, 15.53, 16.6 | 52 | 112 | 3 | 7 |
 | [97 upper](../data/chart-readings/p097/assessment.json) | 7.2, 9.4 | 13 | 39 | 3 | 0 |
 | [97 lower](../data/chart-readings/p097/lower-assessment.json) | 11.4, 12.6 | 16 | 149 | 1 | 0 |
-| **Total** | **7** | **81** | **300** | **7** | **7** |
+| [98](../data/chart-readings/p098/assessment.json) | 14.6, 15.89, 27.93, 16.7, 16.8 | 29 | 368 | 7 | 3 |
+| **Total** | **12** | **110** | **668** | **14** | **10** |
 
-Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both strings in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
+Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
 ## Page 96
 
@@ -49,6 +52,15 @@ The [scan assessment](../data/chart-readings/p097/lower-assessment.json) records
 
 - **11.4** has three prose sections. The lookup labels `Type` and `Text` appear in `lookup_columns` only. The scan shows no printed column headings, so `columns` is empty and individual cells return `heading: null` alongside `lookup_heading`. The calculations print × and ÷ 10. Compare [§11.32](../data/rules/land.md#rule-11-32) separately.
 - **12.6** has nine numbered columns followed by Target Class and Result. Only the 85 ranges in rows 1–13, columns 1–9 change from two dots in the captures to three dots in the output. The 31 dashes and lone `66` at row 3, column 3 stay literal. The Infantry asterisk occurs in the result key. The four class labels occupy rows 2, 6, 9 and 12. Blank class cells stay blank. Tests verify the printed intervals cover each of the 36 sequential two-die labels once per class and column, including the consecutive transitions `16` to `21` and `56` to `61`. This is a check of printed coverage only. Compare [the barrage clarification](../data/rules/land.md#addendum-12-0) separately.
+
+## Page 98
+
+[Reader A](../data/chart-readings/p098/a.json) included the covered columns with each group label. [Reader B](../data/chart-readings/p098/b.json) recorded labels alone. The [assessment](../data/chart-readings/p098/assessment.json) checks the three groups against [the scan](../source/CampaignNorthAfrica.pdf#page=98). Lookup returns labels and separate spans. Every repeated column must match the span in order.
+
+- **14.6** pairs all 36 sequential dice labels. The header `0*` refers to `1...4` raw points before terrain effects. The `Nr` key says Armor Protection Points. [§14.41](../data/rules/land.md#rule-14-41) calls results Damage Points. Preserve both descriptions.
+- **15.89** and **27.93** run from die 1 to 6 across the page. The percentage rows read `% Prisoners` and `% Planes:` respectively.
+- **16.7** uses `#` in the count key and prints `All` at die 6 under 3 Net Patrol Points. Compare the [information clarification](../data/rules/land.md#addendum-16-51) separately.
+- **16.8** prints `1...4`, `5`, `6` down the stub. Only the paired Killed / Captured result `0 / 1*` carries the note about complete elimination of the Patrolling Force.
 
 ## Recheck a packet
 
