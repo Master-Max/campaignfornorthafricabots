@@ -23,7 +23,7 @@ mod chart;
 
 use crate::{
     ammo::{self, Fire, Ledger, Mode, Source, Stock, Toe},
-    secrets::{self, Announcement, Stack, Target, Unit},
+    secrets::{self, Announcement, Class, Stack, Target, Unit},
     Side,
 };
 
@@ -34,7 +34,13 @@ pub enum Cover {
     Clear,
     Rough,
     Mountain,
-    Fortified { rough: bool, level: Level },
+    /// Constructed, outside a Major City, on Clear or Rough terrain.
+    Fortified {
+        rough: bool,
+        level: Level,
+    },
+    /// Current fortification level, including a city reduced to Level One.
+    MajorCity(Level),
     LevelThreeCity,
 }
 
@@ -45,11 +51,14 @@ pub enum Level {
 }
 
 impl Cover {
-    fn left(self) -> u8 {
+    fn left(self, class: Class) -> u8 {
         match self {
             Self::Clear => 0,
-            Self::Rough => 1,
-            Self::Mountain | Self::LevelThreeCity => 2,
+            Self::Rough | Self::MajorCity(Level::One) => 1,
+            Self::Mountain | Self::MajorCity(Level::Two) | Self::LevelThreeCity => 2,
+            // §8.37 note 12 applies to the three fortification barrage
+            // cells only. Armor still benefits from the surrounding terrain.
+            Self::Fortified { rough, .. } if class == Class::Armor => u8::from(rough),
             Self::Fortified { rough, level } => u8::from(rough).max(match level {
                 Level::One => 1,
                 Level::Two => 2,

@@ -118,6 +118,41 @@ fn printed_runs_cover_every_ordered_pair_in_all_land_unit_columns() {
 }
 
 #[test]
+fn armor_keeps_rough_benefits_but_noncity_forts_give_it_no_barrage_shift() {
+    // §8.37 note 12. At 11–12 Armor pins from 23, at 9–10 from
+    // 32 and at 7–8 from 41. Only the fort benefit depends on city status.
+    for level in [Level::One, Level::Two] {
+        let clear = Cover::Fortified {
+            rough: false,
+            level,
+        };
+        let rough = Cover::Fortified { rough: true, level };
+        let open = cell(Armor, 11, clear, [2, 3]);
+        assert_eq!((open.column, open.pinned), (Some(11), true));
+        let shielded = cell(Armor, 11, rough, [2, 3]);
+        assert_eq!((shielded.column, shielded.pinned), (Some(9), false));
+        assert!(cell(Armor, 11, rough, [3, 2]).pinned);
+    }
+}
+
+#[test]
+fn armor_receives_city_fortification_shift_and_level_three_pin_immunity() {
+    let level_one = Cover::MajorCity(Level::One);
+    let level_two = Cover::MajorCity(Level::Two);
+    for (cover, lower, roll, pinned) in [
+        (level_one, 9, [2, 3], false),
+        (level_one, 9, [3, 2], true),
+        (level_two, 7, [2, 3], false),
+        (level_two, 7, [3, 2], false),
+        (level_two, 7, [4, 1], true),
+        (Cover::LevelThreeCity, 7, [4, 1], false),
+    ] {
+        let shot = cell(Armor, 11, cover, roll);
+        assert_eq!((shot.column, shot.pinned), (Some(lower), pinned));
+    }
+}
+
+#[test]
 fn best_defense_only_off_table_and_level_three_immunity() {
     use Cover::*;
     // §12.33, twelve points vs a fortified gun shifts to 7–8. Rough

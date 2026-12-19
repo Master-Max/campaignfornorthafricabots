@@ -47,7 +47,7 @@ pub(super) fn shot(announcement: Announcement, cover: Cover, dice: [u8; 2]) -> S
     // secrets::Referee requires positive Actual Points. Cap at the final
     // printed column before moving left by whole columns (§§12.33–34).
     let base = ((announcement.actual_points - 1) / 2).min(8) as u8;
-    let index = base.checked_sub(cover.left());
+    let index = base.checked_sub(cover.left(announcement.target.class));
     let mut shot = Shot {
         announcement,
         column: index.map(|i| 2 * i + 1),
