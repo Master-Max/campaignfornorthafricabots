@@ -403,7 +403,7 @@
           27,
           39,
           204,
-          96
+          103
         ],
         "verbatim": "organization structure. (See Section on Unit Organization, 19.0). The method of filling out the boxes in this section is identical to that of Maneuver and Division Assets below. Any unit going i this section is attached to the counter the Log Sheet represents, although it may be assigned to some other unit.",
         "confidence": "high"
@@ -414,7 +414,7 @@
         "column": 1,
         "box_pt": [
           27,
-          96,
+          103,
           204,
           139
         ],
@@ -468,7 +468,7 @@
           27,
           450,
           204,
-          539
+          541
         ],
         "verbatim": "Brigade TOE Log Sheet: This is used for counters representing Brigade-Eq and smaller units. The formation’s organization limits can be found by using the Formation Organization Chart and the Formation Attachment Chart. It is useful to put these limits in the Notes Section. As this is a multipurpose form, the boxes in the Maneuver Elements and Augmentation sections are unadorned and can be divided in any manner necessary.",
         "confidence": "high"
@@ -533,9 +533,11 @@
         "actor": [
           "Players in charge of frontline fighting combat units"
         ],
-        "timing": "Operations Stage",
+        "timing": "One Operations Stage, including both Players’ portions (§6.14)",
         "preconditions": null,
-        "legal_choices": null,
+        "legal_choices": [
+          "Track expenditure on the unit’s TOE Sheet or the Field Commander Control Sheet (§6.14)."
+        ],
         "costs": null,
         "effects": null,
         "visibility": null,
@@ -658,7 +660,7 @@
         "legal_choices": null,
         "costs": null,
         "effects": null,
-        "visibility": "Recording strengths does not authorize disclosure to opponents.",
+        "visibility": "§11.36 reveals strengths only upon attack. At-press §§3.6–3.62 normally disclose land combat totals without identifying contributing units. Specific exceptions govern further disclosure.",
         "exceptions": null,
         "confidence": "high"
       },
@@ -668,7 +670,7 @@
           "identity"
         ],
         "modality": "guidance",
-        "normalized": "In A at the top, enter historical name, Basic Morale and other useful information such as assigned Parent Unit if any, Garrison location and engineering capability.",
+        "normalized": "Enter the historical name, Basic Morale and useful details such as Garrison location and engineering capability. A says “assigned Parent Unit”. Under at-press §3.1 distinguish the assigned Parent Formation from the Parent Unit to which the counter is attached.",
         "scope": "Frontline combat records",
         "actor": [
           "Players in charge of frontline fighting combat units"
@@ -1133,7 +1135,7 @@
       {
         "target": "addendum-19-62",
         "relation": "addendum",
-        "reason": "An eliminated unit of maximum TOE Limit one or two loses its assigned spot. Recreation after that spot is filled produces an independent unit."
+        "reason": "The addition opens with a fragment about eliminated units of maximum TOE Limit one or two. If the assigned spot has been taken by recreation time, the recreated unit is independent. The fragment establishes neither automatic vacancy nor general permission to rebuild."
       },
       {
         "target": "rule-4-51",
@@ -1148,7 +1150,7 @@
       {
         "target": "rule-19-5",
         "relation": "context",
-        "reason": "Excess attachments and chart limits."
+        "reason": "§4.52 calls the second chart “Formation Attachment Chart”. §19.5 heads it “Maximum Attachment Chart” and covers standard and nonstandard organizations by size and type."
       },
       {
         "target": "rule-6-14",
@@ -1158,12 +1160,37 @@
       {
         "target": "rule-11-36",
         "relation": "context",
-        "reason": "Strength totals and secrecy until attack."
+        "reason": "Running Raw and Actual totals on TOE sheets are recommended. Strengths stay secret until attack, subject to the at-press limits on identifying contributors."
       },
       {
         "target": "rule-21-21",
         "relation": "context",
         "reason": "Breakdown accumulation is distinct from Barrage."
+      },
+      {
+        "target": "rule-19-3",
+        "relation": "explicit",
+        "reason": "Formation Organization Chart gives normal assignment limits by type. Singular organizations follow their OA restrictions."
+      },
+      {
+        "target": "rule-19-45",
+        "relation": "context",
+        "reason": "A substitute may be attached within the missing unit’s organizational limits when assignments fall short. The text specifies absence from the game or reassignment and the example uses elimination."
+      },
+      {
+        "target": "rule-19-62",
+        "relation": "context",
+        "reason": "Complete elimination through attrition or combat, as distinct from breakdown, bars rebuilding under the body text. A surviving HQ cadre may receive new battalions up to OA limits after losing all assigned battalions."
+      },
+      {
+        "target": "rule-19-66",
+        "relation": "context",
+        "reason": "After elimination or reassignment of an assigned battalion, a previously unassigned battalion may take its place by assignment. Temporary detachment leaves the space occupied."
+      },
+      {
+        "target": "rule-51-12",
+        "relation": "context",
+        "reason": "Prisoner Stores take priority each Operations Stage at one Stores Point per five Prisoner Points. If none are in the hex, the nearest dump may supply them regardless of distance."
       }
     ],
     "addenda": [
@@ -1177,7 +1204,8 @@
       "The scan retains the mark before Commonwealth, “Any unit going i this section” across the p. 10–11 Augmentation continuation and “other Player’s”. The C paragraph is continuous. Printed order is A, E, F, D, G, C, B.",
       "data/logs/reviews/field-commander.md, p. 181 panel 103. Fifteen rows print Breakdown Points. Six bottom spaces have no captions. Front Line and Other Stores are approximate, with no printed Total on the left or estimate formula.",
       "data/logs/reviews/land-units.md, p. 181 panel 110 and p. 180 panels 001 and 000. Brigade lacks identity and morale boxes and captions for element/support areas and total/empty row positions. Infantry equations include totals, and the two bottom truck cells share a caption without individual meanings. Armored Division is a shorter title than the rule’s coverage. Division forms combine or subdivide information differently. The catalog reserves prefix is inferred.",
-      "At-press §3.1 distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite the wording of A. See also p. 46 Counter Section Nr. 8 A for attachment without assignment. §19.62 concerns elimination, distinct from temporary detachment. September print p. 1 §§19.14 example and 19.5 distinguish assignment from excess attachments. The chart governs the number and types of extra attachments, tracked on TOE sheets in addition to normal assignments even when those units are elsewhere. See also the attached tank examples on pp. 3–4."
+      "At-press §3.1 distinguishes attachment to a Parent Unit from assignment to a Parent Formation despite the wording of A. See also p. 46 Counter Section Nr. 8 A for attachment without assignment. §19.62 concerns elimination, distinct from temporary detachment. September print p. 1 §§19.14 example and 19.5 distinguish assignment from excess attachments. The chart governs the number and types of extra attachments, tracked on TOE sheets in addition to normal assignments even when those units are elsewhere. See also the attached tank examples on pp. 3–4.",
+      "The collective weekly Stores estimate differs from G’s example of Water per Operations Stage and the separate prisoner Stores rule (§51.12). September pp. 3–4 note a places LXII(L) and LXIII(L) in Libyan Tank Command while initially attached to Marmarica and Cirene respectively."
     ],
     "issues": [
       {
@@ -1198,15 +1226,24 @@
           "addendum-19-62"
         ],
         "disposition": null
+      },
+      {
+        "id": "recreation",
+        "reading": "maneuver",
+        "description": "At-press §19.62 lacks a predicate for the eliminated units it names. The next sentence contemplates recreation despite the body restriction.",
+        "alternatives": [
+          "The fragment may introduce a narrow exception for maximum TOE Limit one or two.",
+          "The conditional sentence may govern status only when recreation is independently authorized."
+        ],
+        "proposed": "Retain the conditional independence rule and leave recreation eligibility unresolved. Keep temporary detachment separate.",
+        "impact": "Rebuilding eligibility affects whether a unit returns and which formation may count it.",
+        "addenda": [
+          "addendum-19-62"
+        ],
+        "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s07-independent-record-keeping-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "Extend the p. 11 augmentation crop through “some other unit.” Correct the §19.62 addendum reference, which assumes unconditional loss of an assigned spot. Link the named charts and distinguish §§19.45 and 19.66 from detachment. Resolve the Barrage versus Breakdown mapping separately. See docs/record-keeping-review.md.",
-      "at": "2026-12-19T16:02:53-05:00",
-      "digest": "065bd8ae2e6eb64210498e9c9514ab071e2ed447028ebb9679cf8f222e9186df"
-    }
+    "review": null
   },
   "rule-4-53": {
     "author": "s07-record-keeping-first-reader",
@@ -1321,7 +1358,9 @@
         "preconditions": null,
         "legal_choices": null,
         "costs": null,
-        "effects": null,
+        "effects": [
+          "When only some broken vehicles in a hex are towed, adjust the sheet and place an additional marker at the new location (at-press §21.63). Neither action discloses marker contents."
+        ],
         "visibility": "At-press §3.62 keeps marker contents secret from opponents.",
         "exceptions": null,
         "confidence": "high"
@@ -1396,7 +1435,7 @@
       {
         "target": "addendum-20-63",
         "relation": "addendum",
-        "reason": "Axis replacement scheduling and convoy tonnage timing affect plans."
+        "reason": "Axis Replacement Pool points sent by convoy must be scheduled at least two weeks ahead. The example determines maximum convoy tonnage in the preceding week."
       },
       {
         "target": "rule-4-51",
@@ -1411,12 +1450,72 @@
       {
         "target": "rule-28-17",
         "relation": "context",
-        "reason": "Moving guard ratio subject to September correction."
+        "reason": "One Guard Point per detention camp. September p. 2 changes the moving ratio from one Guard Point per one Prisoner Point to one per five."
       },
       {
         "target": "rule-56-25",
         "relation": "context",
-        "reason": "Arrival scheduling differs from the convoy plan."
+        "reason": "Original allocation fixes lanes and destinations. September p. 2 §56.25 permits allocation of arriving Axis tonnage to any Operations Stage within that turn unless already designated elsewhere."
+      },
+      {
+        "target": "rule-28-22",
+        "relation": "context",
+        "reason": "Each Guard Point represents one infantry TOE Strength Point. The unit of origin allows return of unused guards but the heading alone does not specify infantry type."
+      },
+      {
+        "target": "rule-28-15",
+        "relation": "context",
+        "reason": "Prisoner Stores are charged per five Prisoner Points in a hex each Operations Stage, ahead of other allocations."
+      },
+      {
+        "target": "rule-51-12",
+        "relation": "context",
+        "reason": "Specifies nearest-dump deduction if the hex has no Stores."
+      },
+      {
+        "target": "rule-56-11",
+        "relation": "context",
+        "reason": "Strategic lanes are identified by origin and destination ports and are absent from the map."
+      },
+      {
+        "target": "rule-56-15",
+        "relation": "context",
+        "reason": "The selected lane is fixed. Capture of the destination by the Commonwealth cancels the convoy before sailing."
+      },
+      {
+        "target": "rule-56-16",
+        "relation": "context",
+        "reason": "Cargo and lane go on a “Convoy Control Sheet”. The lane identifies the arrival port. Correspondence to panel 101 is plausible but the title differs."
+      },
+      {
+        "target": "rule-41-65",
+        "relation": "context",
+        "reason": "September p. 2 §41.65G considers shipments landed when the Axis convoys are completed."
+      },
+      {
+        "target": "rule-41-67",
+        "relation": "context",
+        "reason": "September p. 2 applies the percentage loss to each listed cargo type. The body rounds fractions up."
+      },
+      {
+        "target": "rule-56-28",
+        "relation": "context",
+        "reason": "Immediate unloading on arrival is qualified by “if possible”. Preserve the distinction between planned cargo, survivors, deemed landing and actual unloading."
+      },
+      {
+        "target": "rule-56-31",
+        "relation": "context",
+        "reason": "Axis coastal ship counters move by sea hex. September p. 4 adds four Tripoli–Tunis boxes per Stage."
+      },
+      {
+        "target": "rule-30-52",
+        "relation": "context",
+        "reason": "Commonwealth port transfers occur in the Truck Convoy Movement Phase, limited to one operation per port per Operations Stage."
+      },
+      {
+        "target": "rule-30-55",
+        "relation": "context",
+        "reason": "For Commonwealth transfers track start port and landing port separately. September p. 2 gives a bombardment exception to the prior CP restriction."
       }
     ],
     "addenda": [
@@ -1429,19 +1528,19 @@
     ],
     "discrepancies": [
       "data/logs/reviews/vehicles.md, p. 181 panel 111. Vehicle Location, Vehicle Type, Nr. of Vehicles and State occupy 21 rows. The upper line is unlabeled. At-press §21.63 expressly requires a control sheet adjustment on partial towing.",
-      "data/logs/reviews/convoy-pow.md, p. 181 panels 101 and 100. NAVAL LOG CONVOY SHEET reverses the rule’s word order. Its 24 rows group Game Turn and Op Stage under Arrives and Infantry and Other under Replacement Points. Lane does not expressly identify location or destination. Planned, surviving and unloaded cargo may differ. POW rows distinguish camps and moving markers, separate guard and prisoner points and CP expenditure, and identify guard origin. Guard infantry type has no separate heading.",
-      "At-press p. 46 Counter Section Nr. 9 corrects Allies to Commonwealth on Minefield, POW, Guard and POW Camp counters. September p. 2 §28.17 changes line four from 1 to 5, relevant to the moving guard denominator flagged in convoy-pow.md. §56.25 permits allocation of arriving Axis tonnage to any stage unless otherwise designated. September p. 4 §§56.29 and 56.31 address optional scheduling and coastal shipping. These changes do not prescribe sheet fields."
+      "data/logs/reviews/convoy-pow.md, p. 181 panels 101 and 100. NAVAL LOG CONVOY SHEET reverses the word order of Naval Convoy Log Sheet in §4.53 and the p. 180 contents. Its 24 rows group Game Turn and Op Stage under Arrives and Infantry and Other under Replacement Points. Lane does not expressly identify location or destination. Planned, surviving and unloaded cargo may differ. POW rows distinguish camps and moving markers, separate guard and prisoner points and CP expenditure, and identify guard origin. Guard infantry type has no separate heading.",
+      "At-press p. 46 Counter Section Nr. 9 corrects Allies to Commonwealth on Minefield, POW, Guard and POW Camp counters. September p. 4 §56.29 offers optional rearrangement of monthly convoy levels subject to frequency and succession limits. It gives no new log columns."
     ],
     "issues": [
       {
         "id": "shipping-position",
         "reading": "naval",
-        "description": "The prose calls for location and destination tracking without corresponding column labels.",
+        "description": "Panel 101 has Lane and Arrives but no express location, destination or transit headings. A strategic lane identifies its ports without recording current position or progress.",
         "alternatives": [
-          "Lane and arrival data may suffice for some strategic routes.",
-          "Separate tracking may be needed, particularly for tactical shipping."
+          "Use a lane lookup for strategic destinations and supplement the row for transit status and location.",
+          "Maintain a separate transport record linked to the row for each applicable shipping mode."
         ],
-        "proposed": "Preserve the printed headings and leave the mapping open.",
+        "proposed": "Keep strategic lane, destination port, transit status and arrival distinct. For tactical transfers preserve current location, intended port and progress by ship hex or box for Axis coastal movement and by port and transfer stage for Commonwealth troops. No printed cell convention is established.",
         "impact": "A lane entry cannot safely stand for every ship’s location and destination.",
         "addenda": [
           "addendum-3-6",
@@ -1454,13 +1553,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s07-independent-record-keeping-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "The roles and marker secrecy agree with print. Distinguish the September p. 2 §56.25 arrival clarification from the original lane and port allocation rule. Keep naval position and destination unresolved pending a tactical shipping comparison. See docs/record-keeping-review.md.",
-      "at": "2026-12-19T16:02:53-05:00",
-      "digest": "a053829a396bf14649f5bfb9f26b1d1f5aabf3d506f5012bc23cea74939a4dfe"
-    }
+    "review": null
   },
   "rule-4-54": {
     "author": "s07-record-keeping-first-reader",
@@ -1544,7 +1637,9 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Operating capacity may be lower than six (§36.14). Off-map SGSU limits can be higher (§36.5)."
+        ],
         "confidence": "high"
       },
       {
@@ -1617,12 +1712,42 @@
       {
         "target": "rule-35-23",
         "relation": "context",
-        "reason": "Squadron capacities require comparison with the September correction."
+        "reason": "September p. 2 corrects initial British capacity from 15 ready and 5 reserve to 12 ready and 4 reserve. The later Commonwealth line remains 18 and 6."
       },
       {
         "target": "rule-36-14",
         "relation": "context",
-        "reason": "Operating capacity and SGSU berthing differ."
+        "reason": "Reduced operating capacity can leave some of six SGSUs unable to function. Zero capacity destroys the ordinary airfield."
+      },
+      {
+        "target": "rule-34-72",
+        "relation": "context",
+        "reason": "September p. 2 clarifies that the SGSU shows where grounded planes are. Aircraft types and numbers remain on the Squadron Composition Sheet."
+      },
+      {
+        "target": "rule-35-0",
+        "relation": "context",
+        "reason": "Each squadron has an SGSU and a Squadron Composition Sheet. The latter title differs from panel 112, which holds multiple squadron blocks."
+      },
+      {
+        "target": "rule-35-24",
+        "relation": "context",
+        "reason": "Fighter and fighter-bomber pilots belong to squadrons and receive particular planes when flying."
+      },
+      {
+        "target": "rule-36-5",
+        "relation": "context",
+        "reason": "Off-map facilities may exceed the usual SGSU limit up to the listed field limit and cannot be destroyed by bombing."
+      },
+      {
+        "target": "rule-39-12",
+        "relation": "context",
+        "reason": "Player-chosen mission shorthand goes beside the plane on the Squadron Composition Sheet for an Operations Stage or Strategic Air Phase. This does not prescribe Base of Origin grid entries."
+      },
+      {
+        "target": "rule-39-16",
+        "relation": "context",
+        "reason": "Several squadrons may contribute to a mission and one squadron may supply several missions, without splitting it between strategic and land support missions."
       }
     ],
     "addenda": [
@@ -1632,7 +1757,8 @@
     ],
     "discrepancies": [
       "data/logs/reviews/air.md, p. 181 panels 112 and 102. Three upper squadron blocks have 24 aircraft rows each and three lower blocks have 18 each. Pilot, Fuel, Ready, Ammo and Mission entries do not establish permanent pilot assignment or an aircraft limit. September print p. 2 §34.72 distinguishes SGSU location from planes themselves and §35.23 corrects British initial capacity to 12/4 from 15/5.",
-      "AIR MISSION CONTROL SHEET differs from Air Mission Log Sheet. The Target Hex strip is unruled, despite 25 catalog subdivisions. Mission Type and a 25 by 25 Base of Origin grid do not specify a squadron key or cell contents."
+      "AIR MISSION CONTROL SHEET differs from Air Mission Log Sheet. The Target Hex strip is unruled, despite 25 catalog subdivisions. Mission Type and a 25 by 25 Base of Origin grid do not specify a squadron key or cell contents.",
+      "The cover on p. 180 lists Squadron Ground Support Unit Sheet and Air Mission Log Sheet. Panel 112 has per-plane Mission lines consistent with §39.12, but the Composition Sheet title and one-sheet-per-squadron wording leave exact form correspondence open."
     ],
     "issues": [
       {
@@ -1643,7 +1769,7 @@
           "The grid could encode contributing squadrons in its cells.",
           "Squadron details could be coordinated through another record."
         ],
-        "proposed": "Keep both terms and leave cell conventions unresolved.",
+        "proposed": "Retain a separate link from each mission and target hex in its assigned Operations Stage/Game-Turn to each contributing squadron and its plane entries. Preserve Base of Origin independently until a grid convention is documented.",
         "impact": "Base and squadron identity cannot be assumed interchangeable.",
         "addenda": [
           "addendum-3-6",
@@ -1653,13 +1779,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s07-independent-record-keeping-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "Assignment timing and air intelligence conditions agree with print. Preserve the distinction between six berths and operating capacity. Resolve the missing squadron key in the Base of Origin grid before equating those identifiers. See docs/record-keeping-review.md.",
-      "at": "2026-12-19T16:02:53-05:00",
-      "digest": "eceacd9028f7e46e987fa39fcc540a08304b1c1931bcc4b7700151c0651de76b"
-    }
+    "review": null
   },
   "rule-4-55": {
     "author": "s07-record-keeping-first-reader",
@@ -1788,7 +1908,7 @@
         "legal_choices": null,
         "costs": null,
         "effects": null,
-        "visibility": null,
+        "visibility": "§54.12 reveals an empty dummy only on enemy entry, bombing or strafing of its hex and removes it upon revelation.",
         "exceptions": null,
         "confidence": "high"
       },
@@ -1909,22 +2029,37 @@
       {
         "target": "rule-53-12",
         "relation": "context",
-        "reason": "Second-line truck records and movement timing."
+        "reason": "Counter-represented second-line trucks use Truck and Major End Items sheets and move in the Truck Convoy Movement Segment."
       },
       {
         "target": "rule-54-12",
         "relation": "context",
-        "reason": "Dummy dump disclosure depends on enemy entry or bombing or strafing."
+        "reason": "Dummy dumps hold no supplies. Reveal only on enemy entry into the hex or enemy bombing or strafing of it, then remove the dummy counter."
       },
       {
         "target": "rule-49-0",
         "relation": "context",
-        "reason": "Fuel tracking also involves TOE records."
+        "reason": "Available fuel must be tracked. Dump and unit TOE sheets may record it. Fuel in truck convoys goes on the Truck Convoy Sheet. Changes should be recorded immediately, including losses and arrivals."
       },
       {
         "target": "rule-50-0",
         "relation": "context",
         "reason": "Ammunition tracking uses TOE Strength Points."
+      },
+      {
+        "target": "rule-53-11",
+        "relation": "context",
+        "reason": "Attached first-line trucks and their loads belong on the parent TOE without counters. Detachment in Organization changes them to counter representation and ends first-line status."
+      },
+      {
+        "target": "rule-53-13",
+        "relation": "context",
+        "reason": "Third-line trucks follow second-line rules under another name. Their usual port-to-dump role permits direct transport to combat units."
+      },
+      {
+        "target": "rule-51-12",
+        "relation": "context",
+        "reason": "Prisoner Stores are a separate per-Operations-Stage charge with priority over other allocations."
       }
     ],
     "addenda": [
@@ -1935,7 +2070,8 @@
     "discrepancies": [
       "data/logs/reviews/vehicles.md, p. 180 panel 010. Truck and Major End Items Control Sheet uses singular Truck. Eleven rows each have three cargo lines. “Trucks with” headings do not directly express supply quantities. The printed capacity key is separate and “na” is not zero. Returned items lack individual dedicated columns.",
       "data/logs/reviews/supplies.md, pp. 180–181 panels 011 and 113. Supply Dump Control Sheet uses singular Dump as in §4.54. Twelve rows include a dump number despite its lack of effect. Seven requisition rows include “Empty” Trucks and Replacement Points. Requests establish neither dispatch nor receipt. Duplicated quantities have no precedence rule here.",
-      "Forces Supply Summary separates needs from seven rows of availability by dump or trucks. Its per-Opstage heading includes explicitly weekly Stores. September print p. 4 §59.45 concerns initial truck loading beyond listed supply, without changing the form descriptions."
+      "Forces Supply Summary separates needs from seven rows of availability by dump or trucks. Its per-Opstage heading includes explicitly weekly Stores. September print p. 4 §59.45 concerns initial truck loading beyond listed supply, without changing the form descriptions.",
+      "The p. 180 contents list “Forces Supply Summary Sheet” and panel 011 is headed “FORCES SUPPLY SUMMARY”. Neither names General Supply Net. Needed per Opstage excepts weekly Stores. Currently Available by dump or trucks supplies no explicit inbound quantity or forecast horizon. The Truck Convoy Sheet of §49.0 may correspond to panel 010, but no precedence among TOE, dump and convoy records follows from §§49.0 and 53.11–53.13 or September p. 4 §59.45."
     ],
     "issues": [
       {
@@ -1946,7 +2082,7 @@
           "The summary may be the intended aid under a different title.",
           "The described net record may require a distinct or supplemental aid."
         ],
-        "proposed": "Keep both titles and avoid assigning a printed field to incoming supply without further evidence.",
+        "proposed": "Retain separate records for the described net forecast and the printed summary. Keep incoming quantities distinct from current availability and expected use pending evidence of a field or title equivalence.",
         "impact": "Equating the titles could merge available, incoming and expected quantities.",
         "addenda": [
           "addendum-3-6",
@@ -1956,13 +2092,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s07-independent-record-keeping-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "Form distribution, usual users and suggested separation of dumps agree with print. Resolve the unmatched General Supply Net title and incoming quantity before treating Forces Supply Summary as an equivalent record. See docs/record-keeping-review.md.",
-      "at": "2026-12-19T16:02:53-05:00",
-      "digest": "50996e938346e1ae22451b937f756d8e1f6e96b2754c2692de51eaeea31aa836"
-    }
+    "review": null
   },
   "rule-4-6": {
     "author": "s07-record-keeping-first-reader",
@@ -2002,7 +2132,7 @@
           397,
           143,
           576,
-          305
+          327
         ],
         "verbatim": "THE LAND GAME\nIn the Land Game, the Players deal with the fine distinctions of terrain and local and variable weather encountered by the actual combatants. The interlocking and detailed movement and combat systems permit the Players to recreate real time and space “continuous” movement and combat. The organization and equipment rules create voluminous options, allowing the Players to deploy and maneuver company level and larger forces with equal ease while at the same time differentiating between raw, poorly motivated, or badly armed units and veteran, well motivated, well equipped forces as well as changes in the same unit from one state to the other.",
         "confidence": "high"
@@ -2138,7 +2268,7 @@
         ],
         "modality": "commentary",
         "normalized": "The separate Land Game introduction describes terrain and local weather, continuous movement and combat, company-level and larger forces, differences in experience, motivation and equipment and changes in unit condition.",
-        "scope": "Physical game inventory and replacement instructions",
+        "scope": "Unnumbered introduction to The Land Game following §4.6",
         "actor": [
           "Land Game Players"
         ],
@@ -2165,12 +2295,6 @@
       "No direct inventory revision found in pp. 45–46 or September print pp. 1–4. September p. 1 §4.3 says there are no loose paper sheets for charts. It does not remove the listed log sheet."
     ],
     "issues": [],
-    "review": {
-      "reviewer": "s07-independent-record-keeping-scan-reviewer",
-      "outcome": "changes_requested",
-      "notes": "Inventory quantities and historical replacement conditions agree with print. Extend introduction on p. 11 through the final two lines and give the land clause a scope separate from parts and replacement. See docs/record-keeping-review.md.",
-      "at": "2026-12-19T16:02:53-05:00",
-      "digest": "9dd3336b3fb0e51f8e09ce350fb44fdf2826eccda09c7f2cfa5ae23e43cc8962"
-    }
+    "review": null
   }
 }

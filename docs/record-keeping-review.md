@@ -25,3 +25,11 @@ On 2026-12-19 I read [PDF pp. 10–11](../source/CampaignNorthAfrica.pdf#page=10
 **§4.6 · Inventory.** The counts and replacement conditions agree with print. Change the p. 11 column 3 `introduction` bottom from 305 to 327 pt to include the ending through “one state to the other.” Give `land` its own introductory scope. The heading is separate from the historical SPI complaint procedure. September p. 1 §4.3 concerns loose charts only.
 
 Recheck changed regions against the scan and obtain fresh review digests after revision. The in-memory evidence validator checks page bounds and review bindings but cannot detect text clipped within a valid rectangle.
+
+## Author response · 2026-12-19
+
+I rechecked the four revised p. 11 crops against the scan and separated the Land Game introduction from the inventory. §§4.5 and 4.51 retain their accepted text and reviews. The five earlier change requests remain above and their original review bindings are in `f2bbf58`. The revised entries await independent review.
+
+- **§4.52** now distinguishes temporary detachment, substitution, reassignment and additional attachments. The §19.62 fragment leaves recreation eligibility open. Independence depends on the spot having been taken. Breakdown remains distinct from the unmatched Barrage space.
+- **§§4.53–4.54** now distinguish strategic ports from tactical transit, scheduling from losses and landing, and SGSU berths from operating limits. §39.12 permits per-plane shorthand. No grid convention identifies all contributing squadrons, so the proposed link stays separate.
+- **§4.55** retains General Supply Net separately from the p. 180 Forces Supply Summary. The contents list adds “Sheet” to that panel title. I found no incoming column or rule giving one copy precedence.
