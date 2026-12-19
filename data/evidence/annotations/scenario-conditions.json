@@ -49,7 +49,13 @@
       "The scan uses capitals for the heading. The reading copy uses title case."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Column 1 heading introduces initial truck strengths. The three classes follow in §59.41.",
+      "digest": "a4ce6ac278dcaef5535667793c5f1232e03dbbc867d67a1859c24fdfc914c471"
+    }
   },
   "rule-59-41": {
     "author": "scenario-conditions-source-reader",
@@ -111,7 +117,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Both second–third line pools remain distinct from first line and from each other.",
+      "digest": "76faae3f4a1ed497b4de2b55f050075ad1aa3a4c37509eaea3c159ca8cb1cece"
+    }
   },
   "rule-59-42": {
     "author": "scenario-conditions-source-reader",
@@ -210,7 +222,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "The mandatory assignment stays in the listed hex. The owner chooses how to divide trucks there. This leaves subsequent control under §8.96 open.",
+      "digest": "23fc5a1ffbaaf8d092c3826d5c957562b136febe8c1075bd32aa4d3743a4c321"
+    }
   },
   "rule-59-43": {
     "author": "scenario-conditions-source-reader",
@@ -267,7 +285,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "The placement requirement applies to the air-facility convoy allocation. §§59.61 and 59.63 B cover omission when Air is abstracted.",
+      "digest": "a6911ec3222187c0efa82a0e8b75c626c20164f268674385f21ec4a3129d20cc"
+    }
   },
   "rule-59-44": {
     "author": "scenario-conditions-source-reader",
@@ -347,7 +371,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "All three location alternatives and the Axis off-map exception survive. Distribution discretion stays within the placement rule.",
+      "digest": "54771225faa526acb23c78cbe253f56fe4735aa82c182634e45b860fca825d07"
+    }
   },
   "rule-59-45": {
     "author": "scenario-conditions-source-reader",
@@ -527,7 +557,13 @@
       "The scan uses capitals for the heading. The reading copy uses title case."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Column 2 confirms the initial supply heading. The nearby boxed symbol and 12 are separate artwork.",
+      "digest": "89ecbb0ae5fb91a0a4768fb0ea9172f4fb7540dfc849033aac813ca89dba1c45"
+    }
   },
   "rule-59-51": {
     "author": "scenario-conditions-source-reader",
@@ -579,7 +615,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Both location and amount belong to the scenario listing.",
+      "digest": "8daf21e7eba863e95562434b98bcafeef52fd2acf61709515ecb15c44422991d"
+    }
   },
   "rule-59-52": {
     "author": "scenario-conditions-source-reader",
@@ -792,7 +834,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Non-active means dummy. The same-hex prohibition targets these dumps specifically.",
+      "digest": "fa2b8d6cb58a56d4629f53aa7d13c4996b3a042a307a24cf6c685467d7288019"
+    }
   },
   "rule-59-54": {
     "author": "scenario-conditions-source-reader",
@@ -840,7 +888,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "All scenarios start Axis coastal shipping empty. Compare the Tripoli start in §60.35.",
+      "digest": "091da644e1ca871fccdd4c482a696a9180c599ba731a420f5d3780b3a8411a2a"
+    }
   },
   "rule-59-6": {
     "author": "scenario-conditions-source-reader",
@@ -912,7 +966,13 @@
       "The scan uses capitals for the heading. The reading copy uses title case."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "The heading covers both abstractions. Scenario-specific adjustments supplement this section.",
+      "digest": "8e3aa4af5916ee2483f29063530cd7979394f728d8f1fbc20cfc794e7f88bcaa"
+    }
   },
   "rule-59-61": {
     "author": "scenario-conditions-source-reader",
@@ -993,7 +1053,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Only Air is abstracted. Both trucks and supplies at or for air facilities drop out of setup, followed by §58.0.",
+      "digest": "a719ace84d1644a77978fd9179948d7cf05f122e44211be45028d9d7f756fc75"
+    }
   },
   "rule-59-62": {
     "author": "scenario-conditions-source-reader",
@@ -1064,7 +1130,13 @@
       "The scan and reading copy join “Gameis”. Read as “Game is” in the condition."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "The joined print reads Gameis. Either Air choice with abstract Logistics uses both substitute categories.",
+      "digest": "29ccf2ca8a7ad0bd190c9afcdde34c8d727adfb511860b73ff0147fdcd635c55"
+    }
   },
   "rule-59-63": {
     "author": "scenario-conditions-source-reader",
@@ -1297,7 +1369,13 @@
       "Part B prints “atair” as in the reading copy. The normalization reads “at air”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Page 78 C4507 confirms 10 Light, 25 Medium and 10 Heavy for 4 CCNN. Only Medium and Heavy yield the printed 35. The scenario override, separate convoy calculation and Air exclusion are preserved.",
+      "digest": "35f6d11fa5eaf254d3d393b0fb70ab2e5a3604fc8cd04b35a7078a77f1b6a48d"
+    }
   },
   "rule-59-64": {
     "author": "scenario-conditions-source-reader",
@@ -1370,7 +1448,13 @@
       "September print spi-sep1979-scan, p. 1 column 2, sep1979-025 clarifies the dropped line in §8.97. Trucks may accompany detached units. It does not address the special §59.66 B restriction."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "After the start, Land attachment rules still apply. The express §59.66 B exception lasts while carrying the initial load. September §8.97 does not remove it.",
+      "digest": "88cdea89465d795ae271ec835e3dbbbe2ee0b7013fea773488a31bbe4d73bafa"
+    }
   },
   "rule-59-65": {
     "author": "scenario-conditions-source-reader",
@@ -1590,7 +1674,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-conditions-independent-scan-reviewer",
+      "at": "2026-12-19T16:02:56-05:00",
+      "outcome": "accepted",
+      "notes": "Columns 2–3 join at “and contents”. Depot eligibility, unavoidable initial excess without penalty, ban on additions, return to normal limits and carrier exclusion all agree.",
+      "digest": "ba9e643086be445bf48f5df8b6ddb6777a6c8704bbe0f1d2b3e4b3d382575ed7"
+    }
   },
   "rule-59-66": {
     "author": "scenario-conditions-source-reader",
