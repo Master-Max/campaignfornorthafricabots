@@ -26,5 +26,53 @@ Scope follows the [single-order fixture](../engine/README.md) accepted at
 at 2 CP each (§8.37), unique ordered hexes and one eligible rate-4 tank strength
 point. The engine quotes each distance independently using provisional §49.13
 whole-path rounding and onboard fuel only. The example spends 12 CP and 12 Fuel
-Points, leaving 3 CP and no fuel. No breakdown, other units, refueling, further
-segments, general routing or competitive play are covered.
+Points, leaving 3 CP and no fuel. The movement-only example excludes breakdown, other units, refueling, further
+segments, general routing and competitive play.
+
+## First stop and breakdown
+
+Run `cargo run --locked --offline --example stop` from this directory.
+The [host](examples/stop.rs) runs the same synthetic order twice with different
+private scripts. The [adapter](examples/support/stop.rs) passes only the same
+movement observation, public prices, line and goal to the policy. The referee
+settles the stop after six Clear entries (24 BP). Under [the first-stop
+assumptions](../engine/fixtures/movement-stop.md), §21.35 ignores a 10% result
+for one tank TOE point and rounds a 25% loss up to one broken point. Both
+orders reach B1225 and close the segment. The remaining 3 CP confer no further
+move. The [tests](tests/stop.rs) check owner results, abstention, rejection
+before and after commitment, and replay. Dice and history stay with the host.
+This assumes a non-HQ tank, neutral BAR, normal weather and no §21.41 enemy
+exception. No printed tank model, towing, repairs or second stop is simulated.
+
+### Optional private paper record
+
+Run this Bash example from the repository root in the owner's private session.
+It creates a fresh sheet in a private temporary directory. The log CLI provides
+no seat isolation. Keep the file and review output private.
+
+```bash
+(
+  set -eu
+  umask 077
+  work=$(mktemp -d)
+  sheet="$work/repair.json"
+  ~/.cargo/bin/cargo run --manifest-path bots/Cargo.toml --locked --offline \
+    --quiet --example stop -- --owner-paper > "$work/fields"
+  args=()
+  while IFS= read -r field; do args+=(--set "$field"); done < "$work/fields"
+  .venv/bin/python -m campaign.logs new vehicle-repair "$sheet"
+  .venv/bin/python -m campaign.logs append "$sheet" --actor tank-owner "${args[@]}"
+  .venv/bin/python -m campaign.logs review "$sheet"
+  echo "$sheet"
+)
+```
+
+Only a committed breakdown produces fields from the owner's view. On the
+[Vehicle Repair Control Sheet](../source/CampaignNorthAfrica.pdf#page=181),
+row `vehicles.01` gets `.location` (B1225), `.type` (Tank) and `.state`
+(Broken down). Leave `.count` blank because the fixture supplies TOE strength
+points and the sheet asks for individual vehicles. This is a partial mapping
+for [§21.42](../source/CampaignNorthAfrica.pdf#page=34). The printed sheet has
+no marker-number column. Row 01 identifies a row only. The host neither
+assigns a marker nor exports audit fields, notes or other seat information.
+See the [form review](../data/logs/reviews/vehicles.md) for limits on its use.
