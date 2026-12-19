@@ -4,6 +4,7 @@
 pub mod commander;
 pub mod movement;
 pub mod stop_status;
+pub mod supply;
 
 #[derive(Debug, Clone, Copy)]
 pub struct Observation<'a> {
