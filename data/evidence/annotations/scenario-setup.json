@@ -146,7 +146,13 @@
       "The transcript moves SCENARIOS to the file opening and splits the paragraph after “Africa buffs:”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Four commentary regions preserve the operational scale, scenario suggestions and both time estimates. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "a04265de746da53c25f1c9b088d4f9cdff0c94f8627f4c574b9c4bf6fbbaf320"
+    }
   },
   "rule-59-1": {
     "author": "scenario-setup-source-reader",
@@ -201,7 +207,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading introduces organization and group contents. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "01067afc4dea130d6d969aa001c6d18acdf0e4ccc54c9cd2127cf08675554496"
+    }
   },
   "rule-59-11": {
     "author": "scenario-setup-source-reader",
@@ -251,7 +263,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The first four groups and fifth campaign group are distinguished correctly. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "b4883be6a4a0f8a46a4aef24216aaa3114152d0397156c655a40bc7fa0b98c8e"
+    }
   },
   "rule-59-12": {
     "author": "scenario-setup-source-reader",
@@ -306,7 +324,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "All eight entries apply to the first four groups, including the three omission options. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "1355b41eba3567de0b9f54743e58316e8ed2ce0222911ea6856f3ee45fba3399"
+    }
   },
   "rule-59-2": {
     "author": "scenario-setup-source-reader",
@@ -930,7 +954,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Retain the printed key and separate September correction. Resolve post-detachment limits and the scope of free setup reorganization against §§19.4–19.44 and the September §19.5 clarification. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "341633ea60651e0ee89abfc47ce742b17c2c7c0439c193c2e30767fcf9fbd739"
+    }
   },
   "rule-59-3": {
     "author": "scenario-setup-source-reader",
@@ -980,7 +1010,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The heading correctly introduces the initial air cases. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "aeaa75966e6662908cf20e615bd292dfc2122f6966dbc0819004323ddde44f55"
+    }
   },
   "rule-59-31": {
     "author": "scenario-setup-source-reader",
@@ -1048,7 +1084,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The aircraft, personnel, facilities and support lists preserve the geographical split. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "a7832c81dd058b37eee4488037d8f6a6212ff721c0bc964b9cb6b566c6d99e93"
+    }
   },
   "rule-59-32": {
     "author": "scenario-setup-source-reader",
@@ -1144,7 +1186,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Ready planes are included in the total. Starting fuel and arms cost no supplies even for unrefitted planes. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "e16f046662c54007a049ff2714dd4fcbf48b6dcc8bdf2510da10ebd636570afb"
+    }
   },
   "rule-59-33": {
     "author": "scenario-setup-source-reader",
@@ -1215,7 +1263,13 @@
       "The referenced composition rules include §35.23. September 1979 correction and clarification sep1979-072 (grog.pdf p. 2, column 2) favors the chart book’s initial British capacity of 12 ready and 4 reserve over the rulebook’s 15 and 5. The retyping places this on p. 2, column 3."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Section 35.2 governs allocation. The September §35.23 correction addresses initial British capacity only. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "76519dc5ee5c39e04adbf3112bd7439c828c1427d0c2141e83fab2e9fff9b40d"
+    }
   },
   "rule-59-34": {
     "author": "scenario-setup-source-reader",
@@ -1288,7 +1342,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "changes_requested",
+      "notes": "Reconcile pilot choice with §35.24 mission-time allocation for fighter and fighter-bomber pilots. September §45.0 does not settle this. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "bbb77baa00c007cb4aae86451fff7f90ec6737d4a993f7f52290628615fc10ba"
+    }
   },
   "rule-59-35": {
     "author": "scenario-setup-source-reader",
@@ -1377,7 +1437,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Ownership and facility readying limits both constrain initial placement. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "c990193d9b8b21dd09b0c167af95c910ba14cb98df70f2319ec96ec01d5c18eb"
+    }
   },
   "rule-59-36": {
     "author": "scenario-setup-source-reader",
@@ -1436,6 +1502,12 @@
       "The scan and transcript print “onplanes” without a space. The normalized clause reads “on planes”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "scenario-setup-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "The printed onplanes is preserved and the maintenance ban covers the first OpStage. See docs/scenario-setup-review.md.",
+      "at": "2026-12-19T21:03:29+00:00",
+      "digest": "caf276f9664f56c2128aa6cad531b7009b9b427da9a7f2d022b7f23118923050"
+    }
   }
 }
