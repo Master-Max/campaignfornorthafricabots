@@ -6,10 +6,44 @@ use crate::protocol::{Move, Receipt, Reject, View, MAX_ID_BYTES, MAX_PATH_HEXES}
 use crate::protocol::{StopReceipt, StopView, Tank};
 use crate::route::Board;
 
-const BASIC_CPA: u32 = 15;
-const RATE: u32 = 4;
 const STRENGTH: u32 = 1;
-const CAPACITY: u32 = BASIC_CPA / 5 * RATE; // §49.14, exact for this tank.
+
+/// Trusted setup and audit identity only. The §49.13 regression example
+/// supplies a rate, but does not identify a tank model.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum TankProfile {
+    Synthetic,
+    A10Cruiser,
+    ValentineMkII,
+    ChurchillII,
+}
+
+impl TankProfile {
+    // §4.47, PDF p. 138, rows 2, 13 and 4, columns 2, 9 and 10.
+    // September §§4.47, 21.12 and 49.1 leave these cells unchanged.
+    // All three models and the synthetic fixture share this basic CPA.
+    const BASIC_CPA: u32 = 15;
+
+    fn rate(self) -> u32 {
+        match self {
+            Self::Synthetic => 4,
+            Self::A10Cruiser => 2,
+            Self::ValentineMkII => 3,
+            Self::ChurchillII => 7,
+        }
+    }
+
+    fn capacity(self) -> u32 {
+        Self::BASIC_CPA / 5 * self.rate() // §49.14, exact for all four
+    }
+
+    fn bar(self) -> Vehicle {
+        match self {
+            Self::A10Cruiser => Vehicle::TankRightOne,
+            Self::Synthetic | Self::ValentineMkII | Self::ChurchillII => Vehicle::TankNeutral,
+        }
+    }
+}
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum SetupError {
@@ -30,9 +64,11 @@ pub struct Scenario {
     board: Board,
     owner: String,
     initial: View,
+    profile: TankProfile,
 }
 
 impl Scenario {
+    /// Original synthetic rate-4 regression fixture.
     pub fn new(
         board: Board,
         owner: &str,
@@ -40,20 +76,39 @@ impl Scenario {
         available_half_cp: u32,
         onboard_fuel: u32,
     ) -> Result<Self, SetupError> {
+        Self::with_profile(
+            board,
+            owner,
+            origin,
+            available_half_cp,
+            onboard_fuel,
+            TankProfile::Synthetic,
+        )
+    }
+
+    pub fn with_profile(
+        board: Board,
+        owner: &str,
+        origin: &str,
+        available_half_cp: u32,
+        onboard_fuel: u32,
+        profile: TankProfile,
+    ) -> Result<Self, SetupError> {
         if !valid_id(owner) {
             return Err(SetupError::InvalidOwner);
         }
         if !valid_id(origin) || !board.contains(origin) {
             return Err(SetupError::InvalidOrigin);
         }
-        if available_half_cp > BASIC_CPA * 2 {
+        if available_half_cp > TankProfile::BASIC_CPA * 2 {
             return Err(SetupError::BudgetAboveBasicCpa);
         }
-        if onboard_fuel > CAPACITY {
+        if onboard_fuel > profile.capacity() {
             return Err(SetupError::TankOverfilled);
         }
         Ok(Self {
             board,
+            profile,
             owner: owner.to_owned(),
             initial: View {
                 revision: 0,
@@ -70,8 +125,8 @@ impl Scenario {
             Board::example(),
             owner,
             Board::example_path()[0],
-            BASIC_CPA * 2,
-            CAPACITY,
+            TankProfile::BASIC_CPA * 2,
+            TankProfile::Synthetic.capacity(),
         )
     }
 }
@@ -121,7 +176,8 @@ impl Scenario {
         }
 
         // §§49.13–16. Quote once for the entire path against starting fuel.
-        let cost = movement::quote(&costs, RATE, STRENGTH).map_err(|_| Reject::InvalidCost)?;
+        let cost = movement::quote(&costs, self.profile.rate(), STRENGTH)
+            .map_err(|_| Reject::InvalidCost)?;
         let remaining_half_cp = before
             .remaining_half_cp
             .checked_sub(cost.half_cp)
@@ -257,7 +313,7 @@ impl Record {
 }
 
 /// Trusted fixture for one eligible non-HQ tank (§21.11, p. 45 addendum).
-/// Normal weather, neutral BAR, no prior movement or checks this stage.
+/// Normal weather, profile BAR, no prior movement or checks this stage.
 #[derive(Clone)]
 pub struct StopScenario {
     movement: Scenario,
@@ -276,6 +332,7 @@ impl StopScenario {
 /// Host-only evidence. Keep the scripted pair independently for replay.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct StopRecord {
+    pub profile: TankProfile,
     pub movement: Record,
     pub dice: [u8; 2],
     pub column: u8,
@@ -332,7 +389,8 @@ impl StopReferee {
                 .prepare(self.current(), authenticated_seat, order)?;
         // §§21.23–27. Even the shortest legal route earns 4 BP, so this
         // first stop always rolls once. Never roll on an intermediate entry.
-        let stop = Stage::new(Vehicle::TankNeutral, Weather::Normal, STRENGTH)
+        let profile = self.setup.movement.profile;
+        let stop = Stage::new(profile.bar(), Weather::Normal, STRENGTH)
             .and_then(|stage| stage.stop(half_bp))
             .map_err(|_| Reject::InvalidCost)?;
         let column = stop.roll_column().ok_or(Reject::InvalidCost)?;
@@ -348,6 +406,7 @@ impl StopReferee {
             tank,
         };
         self.committed = Some(StopRecord {
+            profile,
             movement,
             dice,
             column,
