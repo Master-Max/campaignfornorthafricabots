@@ -1,0 +1,639 @@
+{
+  "reader": "a",
+  "page": 190,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "cells": [
+    {
+      "slot": "C3718",
+      "printed": "3718",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3719",
+      "printed": "3719",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3720",
+      "printed": "3720",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3721",
+      "printed": "3721",
+      "terrain": "Clear",
+      "features": [
+        "village_bir"
+      ],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3722",
+      "printed": "3722",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3818",
+      "printed": "3818",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3819",
+      "printed": "3819",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3820",
+      "printed": "3820",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3821",
+      "printed": "3821",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3822",
+      "printed": "????",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": [
+        "No legible number against the west escarpment. The unfinished road runs near the north corner."
+      ]
+    },
+    {
+      "slot": "C3918",
+      "printed": "3918",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3919",
+      "printed": "3919",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3920",
+      "printed": "3920",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3921",
+      "printed": "3921",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C3922",
+      "printed": "????",
+      "terrain": "Coast",
+      "features": [],
+      "uncertainties": [
+        "No legible number next to the escarpment and Halfaya Pass lettering. Shoreline cuts the northeast of the hex."
+      ]
+    },
+    {
+      "slot": "C4018",
+      "printed": "4018",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4019",
+      "printed": "4019",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4020",
+      "printed": "?020",
+      "terrain": "Clear",
+      "features": [
+        "village_bir"
+      ],
+      "uncertainties": [
+        "Fort Capuzzo track and rail cross the first digit, consistent with 4020."
+      ]
+    },
+    {
+      "slot": "C4021",
+      "printed": "4?21",
+      "terrain": "Coast",
+      "features": [
+        "village_bir"
+      ],
+      "uncertainties": [
+        "Road and slope obscure the digits at the west edge, probable 4021. The anchor is across the side in C4022."
+      ]
+    },
+    {
+      "slot": "C4022",
+      "printed": "4022",
+      "terrain": "Sea",
+      "features": [
+        "port"
+      ],
+      "uncertainties": [
+        "Port ring and anchor overlap the faint digits. The blue water surrounds the anchor."
+      ]
+    },
+    {
+      "slot": "C4118",
+      "printed": "4118",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4119",
+      "printed": "4119",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4120",
+      "printed": "4120",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "slot": "C4121",
+      "printed": "????",
+      "terrain": "Clear",
+      "features": [],
+      "uncertainties": [
+        "No legible number against the western escarpment. Ochre on the northwest rim appears to be slope splash, not a rough fill."
+      ]
+    },
+    {
+      "slot": "C4122",
+      "printed": "4122",
+      "terrain": "Coast",
+      "features": [
+        "village_bir"
+      ],
+      "uncertainties": [
+        "Village dot and track touch the leading digit."
+      ]
+    }
+  ],
+  "sides": [
+    {
+      "a": "C3718",
+      "b": "C3719",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3718",
+      "b": "C3818",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3719",
+      "b": "C3720",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3719",
+      "b": "C3818",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3719",
+      "b": "C3819",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3720",
+      "b": "C3721",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3720",
+      "b": "C3819",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3720",
+      "b": "C3820",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3721",
+      "b": "C3722",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3721",
+      "b": "C3820",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3721",
+      "b": "C3821",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3722",
+      "b": "C3821",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": [
+        "Black track cuts very near the C3822 corner beside the escarpment tip. Blue dashed rail crosses separately farther west."
+      ]
+    },
+    {
+      "a": "C3722",
+      "b": "C3822",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3722"
+    },
+    {
+      "a": "C3818",
+      "b": "C3819",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3818",
+      "b": "C3918",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3818",
+      "b": "C3919",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3819",
+      "b": "C3820",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3819",
+      "b": "C3919",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3819",
+      "b": "C3920",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3820",
+      "b": "C3821",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3820",
+      "b": "C3920",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3820",
+      "b": "C3921",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3821",
+      "b": "C3822",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3821"
+    },
+    {
+      "a": "C3821",
+      "b": "C3921",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": [
+        "Black track cuts this side just west of the C3922 vertex. Blue dashed rail crosses farther west. Proximity to the slope tip makes the track position less certain."
+      ]
+    },
+    {
+      "a": "C3821",
+      "b": "C3922",
+      "features": [
+        "track",
+        "slope"
+      ],
+      "uncertainties": [
+        "Single black dash crosses ochre slope toward the H of Halfaya. The label obscures the track end and any connection to the unfinished road within C3922."
+      ],
+      "high_side": "C3821"
+    },
+    {
+      "a": "C3822",
+      "b": "C3922",
+      "features": [],
+      "uncertainties": [
+        "Paired dashes of unfinished road approach the east vertex beneath Halfaya lettering and resume just inside C3822. Exact crossing obscured by text and grid junction."
+      ]
+    },
+    {
+      "a": "C3918",
+      "b": "C3919",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3918",
+      "b": "C4018",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3919",
+      "b": "C3920",
+      "features": [
+        "track"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3919",
+      "b": "C4018",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3919",
+      "b": "C4019",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C3920",
+      "b": "C3921",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C3920",
+      "b": "C4019",
+      "features": [],
+      "uncertainties": [
+        "Track follows the C3920 side of this diagonal to the C4020 junction. Overlap at the junction leaves entry into C4019 unresolved."
+      ]
+    },
+    {
+      "a": "C3920",
+      "b": "C4020",
+      "features": [],
+      "uncertainties": [
+        "Probable track to Fort Capuzzo. A dash meets the C4019 vertex under the final o of Capuzzo. The crossing of this short diagonal cannot be separated confidently from the vertex."
+      ]
+    },
+    {
+      "a": "C3921",
+      "b": "C3922",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3921"
+    },
+    {
+      "a": "C3921",
+      "b": "C4020",
+      "features": [
+        "track",
+        "unfinished_railroad",
+        "border"
+      ],
+      "uncertainties": [
+        "Blue border blocks overlap the black track and blue unfinished rail at separate points. The border classification follows the continuous line of blue squares along the grid, faint in the p188 key."
+      ]
+    },
+    {
+      "a": "C3921",
+      "b": "C4021",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C3921"
+    },
+    {
+      "a": "C3922",
+      "b": "C4021",
+      "features": [
+        "unfinished_road"
+      ],
+      "uncertainties": [
+        "Double road stubs near Sollum give way to paired dashes across the shared side close to the shoreline. The precise changeover within C4021 is unclear."
+      ]
+    },
+    {
+      "a": "C3922",
+      "b": "C4022",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4018",
+      "b": "C4019",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4018",
+      "b": "C4118",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4018",
+      "b": "C4119",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4019",
+      "b": "C4020",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4019",
+      "b": "C4119",
+      "features": [
+        "track",
+        "unfinished_railroad"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4019",
+      "b": "C4120",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4020",
+      "b": "C4021",
+      "features": [
+        "road",
+        "border",
+        "slope"
+      ],
+      "uncertainties": [
+        "Ochre splash east of the blue border is crossed by the double road. Dark ink at the south tip merges with the next escarpment."
+      ],
+      "high_side": "C4020"
+    },
+    {
+      "a": "C4020",
+      "b": "C4120",
+      "features": [
+        "road"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4020",
+      "b": "C4121",
+      "features": [
+        "track",
+        "escarpment"
+      ],
+      "uncertainties": [
+        "Black splash on the C4121 side is interrupted at the track. The track alignment is visible on both sides, but the print does not establish an exemption from the escarpment."
+      ],
+      "high_side": "C4020"
+    },
+    {
+      "a": "C4021",
+      "b": "C4022",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4021",
+      "b": "C4121",
+      "features": [
+        "border"
+      ],
+      "uncertainties": []
+    },
+    {
+      "a": "C4021",
+      "b": "C4122",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4022",
+      "b": "C4122",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4118",
+      "b": "C4119",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4119",
+      "b": "C4120",
+      "features": [],
+      "uncertainties": []
+    },
+    {
+      "a": "C4120",
+      "b": "C4121",
+      "features": [
+        "escarpment"
+      ],
+      "uncertainties": [],
+      "high_side": "C4120"
+    },
+    {
+      "a": "C4121",
+      "b": "C4122",
+      "features": [
+        "track",
+        "border"
+      ],
+      "uncertainties": []
+    }
+  ]
+}
