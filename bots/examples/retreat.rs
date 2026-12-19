@@ -1,14 +1,18 @@
 //! One independent foot battalion, §5.2 III.G.3b–d (either player's portion).
-//! Earlier slots are certified fixture inputs. One approved §12.6 announcement,
-//! Clear, no forts, trucks, screens, external control or other shots. Assume
-//! ammunition-eligible enemy projectors and an existing §8.64 marker. No
-//! detailed logistics, opposing marker updates (§8.67), force allocation,
-//! actual assault or compulsory retreat.
+//! Earlier slots, fire eligibility, supply and other units' CP are certified
+//! host inputs. Two approved shots in a phasing Holding Off barrage on Clear.
+//! Only the surviving battalion's ledger continues. No forts, trucks, outside
+//! control, opposing marker updates (§8.67), assignment or compulsory retreat.
+//! Assume an existing §8.64 marker, ammunition and no previous combat charge.
+//! §6.3 p.96 lists undergoing barrage generally. §11.21(c) specifically
+//! names Holding Off. This case satisfies both, leaving other incoming fire
+//! unresolved. Withdrawal within basic CPA is a policy choice (§13.23).
 //! All records except retreat::View and the ordinary order/reply are private.
 
 use cna_engine::{
     allowance::Allowance,
     clock::{Decision, LandClock, Required, Work},
+    contact::{self, Access, Attack, Control, Defender, Edge, Source},
     fire::{self, Cover, Shot},
     retreat::{Choice, Combat, Enemy, Marker, Mobility, Proposal, Retreat, Stack, Unit, View},
     secrets::{Announcement, Class, Target},
@@ -84,6 +88,7 @@ use policy::{Goal, Order};
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Setup {
     pub phasing: Side,
+    pub basic_cp: u16,
     pub engaged: bool,
     pub dice: [u8; 2],
 }
@@ -92,6 +97,7 @@ pub struct Host {
     pub clock: LandClock,
     pub game: Retreat,
     pub shot: Shot,
+    pub second_shot: Shot,
     pub survivors: u8,
 }
 
@@ -118,14 +124,54 @@ impl Setup {
             },
             actual_points: 5,
         };
+        let second = Announcement {
+            target: Target {
+                number: "2",
+                ..announcement.target
+            },
+            actual_points: 13,
+            ..announcement
+        };
+        // §§9.26–28, 10.11–15. Before fire, B1221 has two non-shell
+        // battalions (8/8 and 2/4 TOE, defensive rating 1). Together they
+        // control B1220, which contains unpinned infantry and Forward guns.
+        let source = |raw_defense| Source::Combat {
+            stacking: 1,
+            raw_defense,
+            cohesion: 0,
+            access: Access::Enterable,
+        };
+        let control = contact::project(Edge::Ordinary, &[source(8), source(2)]).ok()?;
+        // §§10.31–34, September 028. The phasing side designated Holding
+        // Off before these two distinct targets were resolved (§§12.15, 12.24).
+        let attack = Attack::HoldingOff {
+            actual_points: u64::from(announcement.actual_points) + u64::from(second.actual_points),
+        };
+        if control != Control::Controlled
+            || !contact::satisfies(attack, &[Defender::NonGunBattalion; 2]).ok()?
+        {
+            return None;
+        }
+        // §§11.21(c), 11.24–25. Charge once, even on a miss. No assault
+        // adjustment or refund (§11.27, p.96 *). Carry this ledger into §13.
+        let allowance = Allowance::new(1, self.basic_cp, 0)
+            .ok()?
+            .spend_barrage(false)
+            .ok()?;
         let shot = fire::lookup(announcement, Cover::Clear, self.dice).ok()?;
+        // Frozen simultaneous shot, p.97 Infantry 13–14, 66. Both remaining
+        // TOE lost. No friendly screen survives at the retreat origin.
+        let second_shot = fire::lookup(second, Cover::Clear, [6, 6]).ok()?;
+        if second_shot.lost != 2 {
+            return None;
+        }
         // §§12.44–45 and September 030. Only the target loses TOE and
         // carries the pin. Five points can never destroy this 8-TOE unit.
         let survivors = 8 - shot.lost;
         let unit = Unit {
             id: "foot-1".into(),
             hex: announcement.target.hex.into(),
-            allowance: Allowance::new(1, 8, 0).unwrap(),
+            allowance,
             marker: if self.engaged {
                 Marker::Engaged
             } else {
@@ -137,21 +183,30 @@ impl Setup {
         let enemy = Stack {
             hex: "B1220".into(),
             friendly: 0,
+            // Two infantry battalions and the Forward gun battalion.
             enemies: vec![
                 Enemy {
                     raw_defense: 5,
-                    cohesion: 0
-                };
-                2
+                    cohesion: 0,
+                },
+                Enemy {
+                    raw_defense: 5,
+                    cohesion: 0,
+                },
+                Enemy {
+                    raw_defense: 0,
+                    cohesion: 0,
+                },
             ],
         };
         clock.complete(clock.revision(), Work::Barrage).unwrap();
         // One owner-local request in each independent rehearsal.
-        let game = Retreat::open(&clock, self.phasing.other(), 1, unit, vec![enemy]).unwrap();
+        let game = Retreat::open(&clock, self.phasing.other(), 1, unit, vec![enemy]).ok()?;
         Some(Host {
             clock,
             game,
             shot,
+            second_shot,
             survivors,
         })
     }
@@ -161,6 +216,7 @@ impl Setup {
 pub struct Record {
     pub setup: Setup,
     pub shot: Shot,
+    pub second_shot: Shot,
     pub survivors: u8,
     pub before: View,
     pub orders: Vec<Order>,
@@ -174,6 +230,7 @@ fn run(setup: Setup, mut next: impl FnMut(&View, bool) -> Option<Order>) -> Opti
         mut clock,
         mut game,
         shot,
+        second_shot,
         survivors,
     } = setup.open()?;
     let actor = setup.phasing.other();
@@ -206,6 +263,7 @@ fn run(setup: Setup, mut next: impl FnMut(&View, bool) -> Option<Order>) -> Opti
     Some(Record {
         setup,
         shot,
+        second_shot,
         survivors,
         before,
         orders,
@@ -230,18 +288,21 @@ pub fn replay(record: &Record) -> Option<Record> {
 #[cfg(not(test))]
 fn main() {
     for phasing in [Side::Axis, Side::Commonwealth] {
-        for (goal, engaged, dice) in [
-            (Goal::Hold, false, [4, 1]),
-            (Goal::Reach("B1224"), false, [4, 1]),
-            (Goal::Reach("B1224"), true, [4, 1]),
-            (Goal::Reach("B1223"), true, [4, 1]),
-            (Goal::Reach("B1121"), false, [4, 1]),
-            (Goal::Reach("B1224"), false, [4, 2]),
-            (Goal::Reach("B1224"), false, [6, 6]),
+        for (goal, basic_cp, engaged, dice) in [
+            (Goal::Hold, 8, false, [4, 1]),
+            (Goal::Reach("B1224"), 8, false, [4, 1]),
+            (Goal::Reach("B1224"), 8, true, [4, 1]),
+            (Goal::Reach("B1123"), 8, true, [4, 1]),
+            (Goal::Reach("B1222"), 8, false, [4, 1]),
+            (Goal::Reach("B1222"), 10, true, [4, 1]),
+            (Goal::Reach("B1121"), 8, false, [4, 1]),
+            (Goal::Reach("B1224"), 8, false, [4, 2]),
+            (Goal::Reach("B1224"), 8, false, [6, 6]),
         ] {
             let record = play(
                 Setup {
                     phasing,
+                    basic_cp,
                     engaged,
                     dice,
                 },
@@ -249,7 +310,7 @@ fn main() {
             )
             .unwrap();
             assert_eq!(replay(&record).as_ref(), Some(&record));
-            println!("{phasing:?} phasing, {goal:?}, {:?}, {} TOE, pinned {}. {:?} end at {} for {} CP. Replay matched.",
+            println!("{phasing:?} phasing, CPA {basic_cp}, {goal:?}, {:?}, {} TOE, pinned {}. {:?} end at {} for {} CP including barrage. Replay matched.",
                 record.before.marker, record.survivors, record.before.pinned, record.orders, record.after.hex,
                 record.after.allowance.spent_half_cp()/2);
         }

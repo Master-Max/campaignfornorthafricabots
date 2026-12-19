@@ -3,6 +3,7 @@
 mod demo;
 
 use cna_engine::{
+    allowance::Allowance,
     clock::{Required, Stage, Work},
     retreat::{Choice, Combat, Decision, Marker, Proposal, Reject},
     Side::{self, Axis, Commonwealth},
@@ -16,6 +17,7 @@ use demo::{
 fn contact(phasing: Side) -> Setup {
     Setup {
         phasing,
+        basic_cp: 8,
         engaged: false,
         dice: [4, 1],
     }
@@ -36,16 +38,18 @@ fn both_portions_charge_break_off_and_apply_combat_limits_only_at_destination() 
         assert!(host.game.view(&host.clock, phasing).is_none());
         assert_eq!(host.game.combat_at("B1221"), None);
 
-        let moved = play(setup, Reach("B1224")).unwrap();
+        let moved = play(setup, Reach("B1222")).unwrap();
         assert_eq!(
             moved.before,
             host.game.view(&host.clock, phasing.other()).unwrap()
         );
-        assert_eq!(moved.orders, [Withdraw(vec!["B1222", "B1223", "B1224"])]);
+        assert_eq!(moved.orders, [Withdraw(vec!["B1222"])]);
         assert_eq!(moved.after.decision, Some(Decision::Retreated));
-        assert_eq!(moved.after.hex, "B1224");
+        assert_eq!(moved.after.hex, "B1222");
         assert_eq!(moved.after.marker, Marker::None);
-        assert_eq!(moved.after.allowance.spent_half_cp(), 16);
+        // 3 barrage + 2 break-off + 2 Clear entry.
+        assert_eq!(moved.before.allowance.spent_half_cp(), 6);
+        assert_eq!(moved.after.allowance.spent_half_cp(), 14);
         assert_eq!((moved.after.onboard, moved.after.mobile), (None, None));
         assert_eq!(
             moved.assignment.required(),
@@ -67,28 +71,79 @@ fn both_portions_charge_break_off_and_apply_combat_limits_only_at_destination() 
 }
 
 #[test]
-fn engagement_changes_affordability_and_the_public_stagger_matters() {
-    let setup = Setup {
-        engaged: true,
-        ..contact(Axis)
-    };
-    let far = play(setup, Reach("B1224")).unwrap();
-    assert_eq!(far.orders, [Stay]);
-    assert_eq!(far.after.marker, Marker::Engaged);
-    assert_eq!(far.after.allowance.spent_half_cp(), 0);
-    assert_eq!(far.combat, None);
+fn holding_off_debit_changes_both_former_exact_budget_routes_even_on_41() {
+    for phasing in [Axis, Commonwealth] {
+        for (engaged, goal, path) in [
+            (false, Reach("B1224"), vec!["B1222", "B1223", "B1224"]),
+            (true, Reach("B1123"), vec!["B1222", "B1123"]),
+        ] {
+            let setup = Setup {
+                engaged,
+                ..contact(phasing)
+            };
+            let record = play(setup, goal).unwrap();
+            assert_eq!(record.shot.dice, [4, 1]);
+            assert_eq!((record.shot.lost, record.shot.pinned), (0, false));
+            assert_eq!(record.second_shot.announcement.target.number, "2");
+            assert_eq!(record.second_shot.announcement.firing_side, phasing);
+            assert_eq!(record.second_shot.column, Some(13));
+            assert_eq!(record.second_shot.lost, 2);
+            assert_eq!(record.before.allowance.remaining_half_cp(), 10);
+            assert_eq!(record.after.allowance.spent_half_cp(), 6);
+            assert_eq!(record.after.hex, "B1221");
+            assert_eq!(
+                record.after.marker,
+                if engaged {
+                    Marker::Engaged
+                } else {
+                    Marker::Contact
+                }
+            );
+            assert_eq!(record.orders, [Stay]);
+            assert_eq!(record.combat, None);
+            assert_eq!(replay(&record).as_ref(), Some(&record));
 
-    let near = play(setup, Reach("B1123")).unwrap();
-    assert_eq!(near.before, far.before);
-    assert_eq!(near.orders, [Withdraw(vec!["B1222", "B1123"])]);
-    assert_eq!(near.after.hex, "B1123");
-    assert_eq!(near.after.allowance.spent_half_cp(), 16);
-    assert_eq!(near.after.marker, Marker::None);
-    assert_eq!(replay(&near), Some(near));
+            // Negative control. Resetting the seat's allowance would make
+            // the policy choose an eight-CP move. Replay rejects that ledger.
+            let mut reset = record.clone();
+            reset.before.allowance = Allowance::new(1, 8, 0).unwrap();
+            assert_eq!(
+                demo::policy::choose(&reset.before, goal, false),
+                Withdraw(path)
+            );
+            assert!(replay(&reset).is_none());
+        }
+    }
 }
 
 #[test]
-fn prior_barrage_uses_ordered_dice_and_only_the_pin_reaches_the_retreat_policy() {
+fn more_basic_cp_allows_an_engaged_escape_with_the_same_charge() {
+    for phasing in [Axis, Commonwealth] {
+        let setup = Setup {
+            engaged: true,
+            ..contact(phasing)
+        };
+        let short = play(setup, Reach("B1222")).unwrap();
+        assert_eq!(short.orders, [Stay]);
+        let escape = play(
+            Setup {
+                basic_cp: 10,
+                ..setup
+            },
+            Reach("B1222"),
+        )
+        .unwrap();
+        assert_eq!(escape.orders, [Withdraw(vec!["B1222"])]);
+        assert_eq!(escape.after.hex, "B1222");
+        assert_eq!(escape.after.marker, Marker::None);
+        // 3 barrage + 4 break-off + 2 Clear entry.
+        assert_eq!(escape.after.allowance.spent_half_cp(), 18);
+        assert_eq!(replay(&escape), Some(escape));
+    }
+}
+
+#[test]
+fn ordered_barrage_dice_change_the_pin_but_hide_losses_from_the_policy() {
     let trial = |dice| {
         play(
             Setup {
@@ -103,12 +158,13 @@ fn prior_barrage_uses_ordered_dice_and_only_the_pin_reaches_the_retreat_policy()
     let pin = trial([4, 2]);
     let loss = trial([6, 6]);
     assert_eq!(miss.orders, [Withdraw(vec!["B1222"])]);
-    assert_eq!(miss.after.allowance.spent_half_cp(), 8);
+    assert_eq!(miss.after.allowance.spent_half_cp(), 14);
     assert_eq!(pin.survivors, 8);
     assert_eq!(loss.survivors, 7);
     assert_eq!(pin.before, loss.before);
     for record in [pin, loss] {
         assert!(record.before.pinned && record.after.pinned);
+        assert_eq!(record.after.allowance.spent_half_cp(), 6);
         assert_eq!(record.orders, [Stay]);
         assert_eq!(record.after.hex, "B1221");
         assert_eq!(record.after.decision, Some(Decision::Stayed));
@@ -182,12 +238,15 @@ fn rejection_is_opaque_atomic_and_never_orders_a_forced_retreat() {
 #[test]
 fn replay_consumes_exact_orders_even_after_switching_to_hold() {
     let setup = contact(Axis);
-    let mut record = play(setup, Reach("B1224")).unwrap();
+    let mut record = play(setup, Reach("B1222")).unwrap();
     let changed = play(setup, Hold).unwrap();
     assert_eq!(changed.before, record.before);
     assert_eq!(changed.orders, [Stay]);
     assert_ne!(changed.after, record.after);
     assert_eq!(replay(&record).as_ref(), Some(&record));
+    let mut changed_shot = record.clone();
+    changed_shot.second_shot.dice = [1, 1];
+    assert!(replay(&changed_shot).is_none());
     record.orders.push(Stay);
     assert!(replay(&record).is_none());
     record.orders.pop();
