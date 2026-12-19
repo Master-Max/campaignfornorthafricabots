@@ -1,0 +1,2812 @@
+{
+  "rule-25-0": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          31,
+          208,
+          148
+        ],
+        "verbatim": "[25.0] FORTIFICATIONS GENERAL RULE: All major cities in the game are considered fortifications. In addition, Players may construct fortifications (see Case 24.4). Fortifications are available in levels, reflective of the depth and strength of the fortifications. Most fortifications and cities have two possible levels, but Cairo and Alexandria have three possible levels. Fortifications give defensive benefits to units in that hex. CASES:",
+        "confidence": "high"
+      },
+      {
+        "id": "work",
+        "page": 36,
+        "column": 3,
+        "box_pt": [
+          401,
+          323,
+          577,
+          469
+        ],
+        "verbatim": "[24.42] In order to construct one Level of fortification, a Player needs one unit (of any size) with Engineering capability plus one Infantry battalion with three or more TOE Strength Points. These units must spend three complete Construction Segments in the hex under Construction (indicated by an Under Construction marker) without expending any Capability Points. At the beginning of the fourth Construction Segment, the Fortification Level is complete, and a Fortification Level counter (with the correct level indicated) is placed in the hex. [24.43] In addition to Case 24.42, the Player must have present at the beginning of Construction 30 Stores Points. These Stores are then expended and Construction begins.",
+        "confidence": "high"
+      },
+      {
+        "id": "site",
+        "page": 36,
+        "column": 3,
+        "box_pt": [
+          401,
+          472,
+          577,
+          615
+        ],
+        "verbatim": "[24.44] Construction of new fortifications may take place in any hex except mountain, salt marsh, desert, major city, and delta. Fortifications may not be build from scratch in an Enemy Zone of Control. [24.45] Fortification Levels — as well as Levels of major cities — that have been destroyed by air bombardment or artillery barrage may be rebuilt, using the same guidelines as in Cases 24.42 and 24.43. The major difference is that the rebuilding (or repairing) of fortifications may take place in an Enemy Zone of Control. [24.46] No other construction — of any type — may take place in a hex which is undergoing fortification construction.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cities",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Treat every major city as a fortification.",
+        "scope": "Fortifications §25.0",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Units in the hex receive defensive benefits."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "levels",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Levels measure depth and strength. Most cities and fortifications have two possible levels.",
+        "scope": "Fortifications §25.0",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Cairo and Alexandria have three."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "build",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Players may construct fortifications under §24.4.",
+        "scope": "Fortifications §25.0",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction",
+        "preconditions": null,
+        "legal_choices": [
+          "Construct",
+          "Decline construction"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "crew",
+        "readings": [
+          "work"
+        ],
+        "modality": "requirement",
+        "normalized": "Commit one engineering-capable unit of any size and one Infantry battalion with at least three TOE Strength Points.",
+        "scope": "Fortifications §25.0",
+        "actor": [
+          "Constructing Player"
+        ],
+        "timing": "At start of construction",
+        "preconditions": [
+          "Both units are in the hex."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "30",
+            "unit": "Point",
+            "per": "level begun"
+          }
+        ],
+        "effects": [
+          "Place an Under Construction marker."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "finish",
+        "readings": [
+          "work"
+        ],
+        "modality": "requirement",
+        "normalized": "Keep both units in the hex for three complete Construction Segments without spending Capability Points.",
+        "scope": "Fortifications §25.0",
+        "actor": [
+          "Construction units"
+        ],
+        "timing": "Beginning of the fourth Construction Segment",
+        "preconditions": [
+          "Three complete segments count."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Complete one level and place its counter."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "readings": [
+          "site"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exclude mountain, salt marsh, desert, major city, delta and Enemy Zones of Control from new construction.",
+        "scope": "Fortifications §25.0",
+        "actor": [
+          "Player"
+        ],
+        "timing": "When selecting a new site",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No concurrent construction of any type in the hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "restore",
+        "readings": [
+          "work",
+          "site"
+        ],
+        "modality": "permission",
+        "normalized": "Rebuild a level destroyed by air bombardment or artillery barrage under the same crew, time and Stores rules.",
+        "scope": "Fortifications §25.0",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Reconstruction",
+        "preconditions": [
+          "Fortification or major city lost a level."
+        ],
+        "legal_choices": [
+          "Rebuild",
+          "Leave reduced"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Rebuilding is allowed in an Enemy Zone of Control."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-4",
+        "relation": "explicit",
+        "reason": "Construction procedure."
+      },
+      {
+        "target": "rule-24-12",
+        "relation": "context",
+        "reason": "CP expenditure halts work."
+      },
+      {
+        "target": "rule-24-14",
+        "relation": "context",
+        "reason": "Normal supplies remain due."
+      },
+      {
+        "target": "rule-24-2",
+        "relation": "context",
+        "reason": "Weather, water and pin restrictions."
+      },
+      {
+        "target": "rule-24-48",
+        "relation": "context",
+        "reason": "Build one level at a time and observe city ceilings."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map stacks may be examined but counter contents and the item under construction are secret."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-1": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          153,
+          208,
+          164
+        ],
+        "verbatim": "[25.1] FORTIFICATION LEVELS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the classification, reduction and restoration of fortification levels.",
+        "scope": "Fortifications §25.1",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-11": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          165,
+          208,
+          193
+        ],
+        "verbatim": "[25.11] Each level of Fortification gives an increasing defensive benefit to units in that hex (see T.E.C., Case 8.37).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "defense",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Each higher level increases the defensive benefit for units in the hex.",
+        "scope": "Fortifications §25.11",
+        "actor": [
+          "Defending units"
+        ],
+        "timing": "Combat",
+        "preconditions": [
+          "Occupy the fortified hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "explicit",
+        "reason": "Combat adjustments by level."
+      },
+      {
+        "target": "rule-25-22",
+        "relation": "context",
+        "reason": "The chart repeats some shifts across levels."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-12": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          195,
+          208,
+          232
+        ],
+        "verbatim": "[25.12] Each major city on the game-map is a Level 2 fortification. Cairo and Alexandria are Level 3 fortifications. Villages are not fortifications.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "cities",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Major cities are Level 2 fortifications.",
+        "scope": "Fortifications §25.12",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Cairo and Alexandria are Level 3."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "villages",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "A village has no inherent fortification status.",
+        "scope": "Fortifications §25.12",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "Note 4 gives the city levels. September sep1979-021 (scan p. 1, middle) relocates its marker from Swamp to Major City."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-13": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          235,
+          208,
+          281
+        ],
+        "verbatim": "[25.13] Constructed fortifications are either Level 1 or Level 2. Fortifications can never be constructed higher than Level 2, except in Cario or Alexandria. (Fortification counters have two sides, representing each level.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not construct above Level 2.",
+        "scope": "Fortifications §25.13",
+        "actor": [
+          "Constructing Player"
+        ],
+        "timing": "Construction",
+        "preconditions": null,
+        "legal_choices": [
+          "Level 1",
+          "Level 2"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The print names “Cario” and Alexandria."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "counter",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "The two sides of a fortification counter represent levels.",
+        "scope": "Fortifications §25.13",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The displayed side indicates the level.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-48",
+        "relation": "context",
+        "reason": "Original major city ceilings and one-level increments."
+      },
+      {
+        "target": "rule-25-12",
+        "relation": "context",
+        "reason": "City names and levels."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan and transcript both say “Cario”. §§25.12 and 24.48 spell the city Cairo."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-14": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          283,
+          208,
+          328
+        ],
+        "verbatim": "[25.14] Fortifications may be reduced in Level strength by air bombardment (see Case 39.37) or artillery barrage (Case 12.5). No other type of combat affects fortifications. Reduced fortifications may be rebuilt.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "damage",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Only air bombardment and artillery barrage can reduce a fortification level.",
+        "scope": "Fortifications §25.14",
+        "actor": [
+          "Attacking forces"
+        ],
+        "timing": "Combat resolution",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Other combat leaves the fortification intact."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "restore",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "A reduced fortification may be rebuilt.",
+        "scope": "Fortifications §25.14",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Reconstruction",
+        "preconditions": [
+          "Level reduced."
+        ],
+        "legal_choices": [
+          "Rebuild",
+          "Leave reduced"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-39-37",
+        "relation": "explicit",
+        "reason": "Printed air bombardment reference."
+      },
+      {
+        "target": "rule-12-5",
+        "relation": "explicit",
+        "reason": "Artillery barrage."
+      },
+      {
+        "target": "rule-41-37",
+        "relation": "context",
+        "reason": "Bombing major cities and fortifications."
+      },
+      {
+        "target": "rule-24-45",
+        "relation": "context",
+        "reason": "Reconstruction procedure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "air-reference",
+        "reading": "text",
+        "description": "§39.37 defines a fighter screen.",
+        "alternatives": [
+          "Retain the printed §39.37 as an unresolved locator.",
+          "Consult §41.37 for bombing fortifications."
+        ],
+        "proposed": null,
+        "impact": "Identifies the applicable bombing procedure and loss limit.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-25-15": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          331,
+          208,
+          357
+        ],
+        "verbatim": "[25.15] Reduced Fortification Levels may affect the rate of repair of a repair facility (see Case 22.35).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "repair",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "A reduction in fortification level can change the facility’s repair rate.",
+        "scope": "Fortifications §25.15",
+        "actor": [
+          "Repair facility"
+        ],
+        "timing": "Repair resolution",
+        "preconditions": [
+          "Fortification level reduced."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-22-35",
+        "relation": "explicit",
+        "reason": "Printed reference covers supply expenditure."
+      },
+      {
+        "target": "rule-22-34",
+        "relation": "context",
+        "reason": "September correction identifies the repair roll modifiers."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September scan p. 2, left column, sep1979-058 reads “[25.15] (correction) Reference should be to 22.34.” The base scan reads 22.35. Items 053 and 054 also direct repair modifiers away from 22.35 and the table explanation."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-16": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          360,
+          208,
+          415
+        ],
+        "verbatim": "[25.16] Major cities and fortifications may be reduced to a Fortification Level of zero. (Note: The “zero” level has no effect in the Land Game, except to mean that the fortification can be more easily rebuilt. However, see the Strafing Table, Case 40.8).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "floor",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Major cities and fortifications can fall to Level 0.",
+        "scope": "Fortifications §25.16",
+        "actor": [
+          "Major city or fortification"
+        ],
+        "timing": "After level loss",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Level 0 has no other Land Game effect."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "The position is easier to rebuild. The note separately points to strafing."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-40-8",
+        "relation": "explicit",
+        "reason": "Strafing Table."
+      },
+      {
+        "target": "rule-24-45",
+        "relation": "context",
+        "reason": "Rebuilding in an Enemy Zone of Control."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-2": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          425,
+          208,
+          436
+        ],
+        "verbatim": "[25.2] EFFECTS OF FORTIFICATIONS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces the movement and combat effects of fortifications.",
+        "scope": "Fortifications §25.2",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-21": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          438,
+          208,
+          457
+        ],
+        "verbatim": "[25.21] Fortifications have no effect on movement or breakdown for any units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "movement",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Fortification status changes neither movement nor breakdown.",
+        "scope": "Fortifications §25.21",
+        "actor": [
+          "All units"
+        ],
+        "timing": "Movement and breakdown",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Underlying terrain still applies."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "All three level rows retain terrain costs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-22": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          459,
+          208,
+          487
+        ],
+        "verbatim": "[25.22] The effects on various combat types for a unit defending in a fortified hex are summarized on the Terrain Effects Chart, Case 8.37.",
+        "confidence": "high"
+      },
+      {
+        "id": "levels",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          121,
+          423,
+          516,
+          476
+        ],
+        "verbatim": "Fortifications Level One Same as terrain in hex L1¹² L1 L2 – Level Two Same as terrain in hex L2¹² L2 L3 – Level Three Same as terrain in hex L2¹² L2 L4 –",
+        "confidence": "high"
+      },
+      {
+        "id": "armor",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          121,
+          699,
+          480,
+          708
+        ],
+        "verbatim": "12. Armor targets receive the defensive benefit only if the hex is a Major City hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "chart",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Use the Terrain Effects Chart to identify combat effects for defenders in fortified hexes.",
+        "scope": "Fortifications §25.22",
+        "actor": [
+          "Defending unit"
+        ],
+        "timing": "Combat",
+        "preconditions": [
+          "Defender occupies a fortified hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "level-1",
+        "readings": [
+          "levels",
+          "armor"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift left for the defender by the listed number of columns.",
+        "scope": "Fortifications §25.22",
+        "actor": [
+          "Defending unit"
+        ],
+        "timing": "Barrage, Anti-Armor or Close Assault",
+        "preconditions": [
+          "Level 1 fortification."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Barrage L1",
+          "Anti-Armor L1",
+          "Close Assault L2"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Barrage note 12 limits armor benefit to Major City hexes."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "level-2",
+        "readings": [
+          "levels",
+          "armor"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift left for the defender by the listed number of columns.",
+        "scope": "Fortifications §25.22",
+        "actor": [
+          "Defending unit"
+        ],
+        "timing": "Barrage, Anti-Armor or Close Assault",
+        "preconditions": [
+          "Level 2 fortification."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Barrage L2",
+          "Anti-Armor L2",
+          "Close Assault L3"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Barrage note 12 limits armor benefit to Major City hexes."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "level-3",
+        "readings": [
+          "levels",
+          "armor"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift left for the defender by the listed number of columns.",
+        "scope": "Fortifications §25.22",
+        "actor": [
+          "Defending unit"
+        ],
+        "timing": "Barrage, Anti-Armor or Close Assault",
+        "preconditions": [
+          "Level 3 fortification."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Barrage L2",
+          "Anti-Armor L2",
+          "Close Assault L4"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Barrage note 12 limits armor benefit to Major City hexes."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "explicit",
+        "reason": "Fortification rows and armor restriction in note 12."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-25-23": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          489,
+          208,
+          561
+        ],
+        "verbatim": "[25.23] Air bombardment and strafing of land units (combat or otherwise), trucks, flak and supply dumps in fortifications is treated the same as artillery barrage in terms of column adjustments, with one exception: air bombardment does not affect any of the above items while in a Level 3 City. That city must be reduced to Level 2 for air bombardment to have any effect.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "columns",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Use artillery barrage column adjustments for air bombardment and strafing.",
+        "scope": "Fortifications §25.23",
+        "actor": [
+          "Attacking Player"
+        ],
+        "timing": "Air attack resolution",
+        "preconditions": [
+          "Fortified target is a combat or noncombat land unit, truck, flak or supply dump."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Air bombardment has no effect on those targets in a Level 3 city."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "threshold",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Reduce the city to Level 2 before air bombardment can affect those targets.",
+        "scope": "Fortifications §25.23",
+        "actor": [
+          "Attacking Player"
+        ],
+        "timing": "Before effective air bombardment",
+        "preconditions": [
+          "Level 3 city."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The stated immunity concerns bombardment only."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-25-22",
+        "relation": "context",
+        "reason": "Barrage adjustments."
+      },
+      {
+        "target": "rule-41-31",
+        "relation": "context",
+        "reason": "Personnel bombing requires city Level 1 or lower."
+      },
+      {
+        "target": "rule-41-32",
+        "relation": "context",
+        "reason": "Truck bombing requires city Level 0."
+      },
+      {
+        "target": "rule-41-37",
+        "relation": "context",
+        "reason": "Separate attack on the fortification itself."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September sep1979-079 (scan p. 2, middle, §41.31) excludes fortification counters from the final sentence and allows bombing units in non-city Level 2 fortifications. The adjustment looks like IL or 1L in print, retyped 1L."
+    ],
+    "issues": [
+      {
+        "id": "threshold",
+        "reading": "text",
+        "description": "The Level 2 prerequisite overlaps tighter target limits in §§41.31–32.",
+        "alternatives": [
+          "Level 2 ends blanket immunity but target-specific limits still apply.",
+          "Apply the Level 2 threshold uniformly to listed targets."
+        ],
+        "proposed": null,
+        "impact": "Determines which occupants can be bombed after city reduction.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-25-24": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          564,
+          208,
+          583
+        ],
+        "verbatim": "[25.24] All units in Level 3 cities ignore all pinned results from any type of combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pins",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Ignore every pinned result from any combat type.",
+        "scope": "Fortifications §25.24",
+        "actor": [
+          "All units"
+        ],
+        "timing": "Combat results",
+        "preconditions": [
+          "Unit is in a Level 3 city."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The unit does not become pinned from that result."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-0": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 1,
+        "box_pt": [
+          31,
+          635,
+          208,
+          756
+        ],
+        "verbatim": "[26.0] MINEFIELDS GENERAL RULE: In no place did the mine receive more notoriety than in the Libyan/Egyptian desert. Used sparingly in the early part of the war, minefields became a standard defensive feature by 1942. By El Alamein, they were ubiquitous. Minefields were more of a hindrance than a danger, at least on an operational level. (On tactical level it’s a different question.) Therefore, in CNA minefields are obstacles; they rarely cause casualties. Units pay increased Capability Point costs to enter minefields.",
+        "confidence": "high"
+      },
+      {
+        "id": "cases",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          220,
+          34,
+          258,
+          45
+        ],
+        "verbatim": "CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "history",
+        "readings": [
+          "text"
+        ],
+        "modality": "commentary",
+        "normalized": "The desert campaign account describes increasingly common obstacles and rare operational casualties.",
+        "scope": "Minefields §26.0",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "entry",
+        "readings": [
+          "text",
+          "cases"
+        ],
+        "modality": "consequence",
+        "normalized": "Minefields increase the Capability Point cost of entry.",
+        "scope": "Minefields §26.0",
+        "actor": [
+          "Moving units"
+        ],
+        "timing": "On entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-37",
+        "relation": "incoming",
+        "reason": "Directs readers to §26.0 for effects."
+      },
+      {
+        "target": "rule-24-3",
+        "relation": "context",
+        "reason": "Construction of both types."
+      },
+      {
+        "target": "rule-26-24",
+        "relation": "context",
+        "reason": "Engineer exceptions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-1": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          47,
+          393,
+          56
+        ],
+        "verbatim": "[26.1] TYPES OF MINEFIELDS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces minefield types, ownership, disclosure and removal.",
+        "scope": "Minefields §26.1",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-11": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          59,
+          393,
+          95
+        ],
+        "verbatim": "[26.11] There are two types of minefields: dummy and real. All minefield counters have the same front side; the reverse side of the counter reveals whether it is real or dummy.",
+        "confidence": "high"
+      },
+      {
+        "id": "lay",
+        "page": 36,
+        "column": 2,
+        "box_pt": [
+          216,
+          558,
+          392,
+          737
+        ],
+        "verbatim": "[24.31] Minefields may be constructed by any Engineering unit (or Commonwealth HQ Engineers). Engineers may construct regular minefields and/or dummy minefields. The minefield counters indicate whether the minefield is real or dummy on the reverse sides of the counter. [24.32] A minefield requires one full Operations Stage to construct (lay), regardless of whether it is a dummy or an actual minefield. Thus, a minefield started at the beginning of one Operations Stage will be completed by the beginning of the Construction Segment of the next Operations Stage. [24.33] In order to lay a regular minefield the Player must have an Engineering unit, 15 Store Points and 15 Ammunition Points in the hex. The supplies are expended at the start of construction. To indicate a minefield under construction, place an Under Construction marker in the hex.",
+        "confidence": "high"
+      },
+      {
+        "id": "dummy",
+        "page": 36,
+        "column": 2,
+        "box_pt": [
+          216,
+          738,
+          392,
+          759
+        ],
+        "verbatim": "[24.34] A dummy minefield is constructed in the same way as a regular minefield, except that the",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 36,
+        "column": 3,
+        "box_pt": [
+          401,
+          32,
+          577,
+          52
+        ],
+        "verbatim": "Player expends no Ammunition Points and only three Stores Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "sites",
+        "page": 36,
+        "column": 3,
+        "box_pt": [
+          401,
+          54,
+          578,
+          121
+        ],
+        "verbatim": "[24.35] Minefields may be constructed in clear, sand/gravel, or rough hexes. Only one Minefield (real or dummy) may be constructed in any one hex. Minefields may not be constructed in major cities. [24.36] Minefields may not be constructed in Enemy-controlled hexes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "counter",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Minefields are real or dummy.",
+        "scope": "Minefields §26.11",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "All fronts look alike. The reverse identifies the type.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "type",
+        "readings": [
+          "lay"
+        ],
+        "modality": "permission",
+        "normalized": "Choose a regular or dummy field.",
+        "scope": "Minefields §26.11",
+        "actor": [
+          "Engineering unit or Commonwealth HQ Engineers"
+        ],
+        "timing": "Start of construction",
+        "preconditions": null,
+        "legal_choices": [
+          "Regular",
+          "Dummy"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Place an Under Construction marker. The reverse of the minefield counter carries its type.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "site",
+        "readings": [
+          "sites"
+        ],
+        "modality": "prohibition",
+        "normalized": "Allow only clear, sand/gravel or rough hexes. Exclude major cities and Enemy-controlled hexes.",
+        "scope": "Minefields §26.11",
+        "actor": [
+          "Constructing Player"
+        ],
+        "timing": "Site selection",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "At most one field of either type per hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "regular",
+        "readings": [
+          "lay"
+        ],
+        "modality": "requirement",
+        "normalized": "Have the Engineering unit and supplies in the hex and spend the supplies there.",
+        "scope": "Minefields §26.11",
+        "actor": [
+          "Constructing Player"
+        ],
+        "timing": "Start of construction",
+        "preconditions": [
+          "Regular field selected."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "15",
+            "unit": "Point",
+            "per": "regular field"
+          },
+          {
+            "resource": "Ammunition",
+            "quantity": "15",
+            "unit": "Point",
+            "per": "regular field"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dummy",
+        "readings": [
+          "lay",
+          "dummy",
+          "continued"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the regular procedure with reduced supplies.",
+        "scope": "Minefields §26.11",
+        "actor": [
+          "Constructing Player"
+        ],
+        "timing": "Start of construction",
+        "preconditions": [
+          "Dummy selected."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "3",
+            "unit": "Point",
+            "per": "dummy field"
+          },
+          {
+            "resource": "Ammunition",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "dummy field"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "duration",
+        "readings": [
+          "lay"
+        ],
+        "modality": "requirement",
+        "normalized": "Allow one full Operations Stage for either type.",
+        "scope": "Minefields §26.11",
+        "actor": [
+          "Construction units"
+        ],
+        "timing": "From the start of an Operations Stage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Complete by the beginning of the next Operations Stage’s Construction Segment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-26-15",
+        "relation": "context",
+        "reason": "Reveal on Enemy entry."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map stacks may be examined but counter contents and the item under construction are secret."
+      },
+      {
+        "target": "rule-24-3",
+        "relation": "context",
+        "reason": "Construction choices, time, supplies and siting."
+      },
+      {
+        "target": "rule-24-12",
+        "relation": "context",
+        "reason": "CP expenditure interrupts construction."
+      },
+      {
+        "target": "rule-24-2",
+        "relation": "context",
+        "reason": "Adverse construction conditions."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "At-press Counter Addenda p. 46, right column, Counter Section Nr. 9 A changes the Minefield counter label from “Allies” to “Commonwealth”. This unnumbered label correction does not identify the concealed type."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-12": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          98,
+          393,
+          134
+        ],
+        "verbatim": "[26.12] In moving units there is also a difference between Friendly minefields — paths through which are known (hopefully) — and Enemy minefields.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "side",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Classify a field as Friendly or Enemy relative to the mover, separately from real or dummy status.",
+        "scope": "Minefields §26.12",
+        "actor": [
+          "Moving units"
+        ],
+        "timing": "Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The text assumes Friendly paths are known, with a qualification. It gives no inspection right.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-26-21",
+        "relation": "context",
+        "reason": "Entry rates by side."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-13": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          172,
+          393,
+          254
+        ],
+        "verbatim": "[26.13] Real minefields may be removed by having an Engineer unit — or a unit with Engineer capability — spend one full Operations Stage in the hex (i.e., the Engineer must start the Operations Stage in the hex with the minefield). If it expends no Capability Points on movement and remains in the hex at the end of the Stage, the minefield is removed. This applies to both Friendly and Enemy minefields.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "clear",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "An Engineer or unit with Engineer capability may clear a real field of either side.",
+        "scope": "Minefields §26.13",
+        "actor": [
+          "Engineer or engineer-capable unit"
+        ],
+        "timing": "One full Operations Stage",
+        "preconditions": [
+          "Start the Stage in the minefield hex."
+        ],
+        "legal_choices": [
+          "Undertake clearance",
+          "Leave the field in place"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "remove",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Remove the real minefield after the qualifying stay.",
+        "scope": "Minefields §26.13",
+        "actor": [
+          "Clearing unit"
+        ],
+        "timing": "End of the Operations Stage",
+        "preconditions": [
+          "Spent the full Stage in the hex.",
+          "Spent no Capability Points on movement.",
+          "Still in the hex at Stage end."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the Friendly or Enemy field."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Commonwealth Scorpion battalions have anti-minefield capability only and retain engineer status with at least six Scorpion TOE Strength Points."
+      },
+      {
+        "target": "rule-23-22",
+        "relation": "context",
+        "reason": "Enemy clearance bars any CP expenditure."
+      },
+      {
+        "target": "rule-24-38",
+        "relation": "context",
+        "reason": "Full-stage presence in either side’s real field."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "expenditure",
+        "reading": "text",
+        "description": "The three clearance formulations differ.",
+        "alternatives": [
+          "§26.13 bars movement expenditure only.",
+          "§23.22 bars all expenditure for Enemy clearance.",
+          "§24.38 states full-stage presence alone."
+        ],
+        "proposed": null,
+        "impact": "Determines whether other CP expenditure prevents removal.",
+        "addenda": [
+          "addendum-23-15"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-26-14": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          256,
+          393,
+          293
+        ],
+        "verbatim": "[26.14] Dummy Minefields are removed at the end of any Movement Segment in which an Enemy unit expends the Capability Points to move into that hex (see Case 26.23).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "remove",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Remove the dummy at the end of the qualifying Movement Segment.",
+        "scope": "Minefields §26.14",
+        "actor": [
+          "Enemy entering unit"
+        ],
+        "timing": "Movement Segment end",
+        "preconditions": [
+          "Enemy unit paid the Capability Points to enter that hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the dummy marker."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-26-23",
+        "relation": "explicit",
+        "reason": "Later entrants and Phase wording."
+      },
+      {
+        "target": "rule-24-38",
+        "relation": "context",
+        "reason": "Removal upon revelation."
+      },
+      {
+        "target": "rule-26-15",
+        "relation": "context",
+        "reason": "Immediate flip on Enemy entry."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "removal",
+        "reading": "text",
+        "description": "The three removal boundaries differ.",
+        "alternatives": [
+          "Remove upon disclosure under §24.38.",
+          "Wait until Movement Segment end under §26.14.",
+          "Wait until Movement Phase end under §26.23."
+        ],
+        "proposed": null,
+        "impact": "Determines which subsequent entrants pay the surcharge.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-26-15": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          295,
+          393,
+          323
+        ],
+        "verbatim": "[26.15] A Friendly minefield is flipped over to reveal its type (real or dummy) immediately upon being entered by an Enemy unit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "flip",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Flip the Friendly counter as soon as an Enemy unit enters.",
+        "scope": "Minefields §26.15",
+        "actor": [
+          "Friendly minefield owner"
+        ],
+        "timing": "Immediately on Enemy entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Expose the reverse."
+        ],
+        "visibility": "The entering side learns whether the field is real or dummy.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Map stacks may be examined but counter contents and the item under construction are secret."
+      },
+      {
+        "target": "rule-26-14",
+        "relation": "context",
+        "reason": "Removal timing is distinct from disclosure."
+      },
+      {
+        "target": "rule-26-23",
+        "relation": "context",
+        "reason": "Dummy entry costs."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-2": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          332,
+          393,
+          343
+        ],
+        "verbatim": "[26.2] EFFECTS OF MINEFIELDS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Introduces minefield entry costs, vehicle losses and combat adjustments.",
+        "scope": "Minefields §26.2",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-21": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          345,
+          393,
+          409
+        ],
+        "verbatim": "[26.21] The movement costs to enter a minefield are in the Terrain Effects Chart, 8.37. It should be pointed out that a motorized unit or vehicle entering an Enemy minefield expends Capability Points proportional to its given Capability Point Allowance. Thus, an artillery unit would expend 15 Capability Points to enter an Enemy minefield.",
+        "confidence": "high"
+      },
+      {
+        "id": "rows",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          121,
+          476,
+          516,
+          504
+        ],
+        "verbatim": "Friendly Minefield¹³ +1 +4 0 – L1 L1 – Enemy Minefield¹³ +4 + CPA +2 – – – –",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rate",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Use terrain chart entry rates. Enemy entry by a motorized unit or vehicle is proportional to its own CPA.",
+        "scope": "Minefields §26.21",
+        "actor": [
+          "Moving unit or vehicle"
+        ],
+        "timing": "On entering a minefield",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "See §26.24 for engineer rates."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "The artillery example charges 15 Capability Points.",
+        "scope": "Minefields §26.21",
+        "actor": [
+          "Artillery unit"
+        ],
+        "timing": "Enemy minefield entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "15",
+            "unit": "Point",
+            "per": "example entry"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "friendly-non-motorized",
+        "readings": [
+          "rows"
+        ],
+        "modality": "requirement",
+        "normalized": "Add the minefield surcharge to the terrain cost.",
+        "scope": "Minefields §26.21",
+        "actor": [
+          "Non-motorized unit"
+        ],
+        "timing": "Entry",
+        "preconditions": [
+          "Friendly minefield."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "entry"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Engineer reductions under §26.24."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "friendly-motorized",
+        "readings": [
+          "rows"
+        ],
+        "modality": "requirement",
+        "normalized": "Add the minefield surcharge to the terrain cost.",
+        "scope": "Minefields §26.21",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "Entry",
+        "preconditions": [
+          "Friendly minefield."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "Point",
+            "per": "entry"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Engineer reductions under §26.24."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "friendly-breakdown",
+        "readings": [
+          "rows"
+        ],
+        "modality": "definition",
+        "normalized": "The Breakdown Value column shows 0 for a Friendly minefield.",
+        "scope": "Minefields §26.21",
+        "actor": null,
+        "timing": "Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "enemy-non-motorized",
+        "readings": [
+          "rows"
+        ],
+        "modality": "requirement",
+        "normalized": "Add the minefield surcharge to the terrain cost.",
+        "scope": "Minefields §26.21",
+        "actor": [
+          "Non-motorized unit"
+        ],
+        "timing": "Entry",
+        "preconditions": [
+          "Enemy minefield."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "Point",
+            "per": "entry"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Engineer reductions under §26.24."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "enemy-motorized",
+        "readings": [
+          "rows"
+        ],
+        "modality": "requirement",
+        "normalized": "Add the minefield surcharge to the terrain cost.",
+        "scope": "Minefields §26.21",
+        "actor": [
+          "Motorized unit"
+        ],
+        "timing": "Entry",
+        "preconditions": [
+          "Enemy minefield."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "full CPA",
+            "per": "entry"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Engineer reductions under §26.24."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "enemy-breakdown",
+        "readings": [
+          "rows"
+        ],
+        "modality": "definition",
+        "normalized": "The Breakdown Value column shows +2 for a Enemy minefield.",
+        "scope": "Minefields §26.21",
+        "actor": null,
+        "timing": "Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "explicit",
+        "reason": "Friendly and Enemy movement and breakdown columns."
+      },
+      {
+        "target": "rule-26-22",
+        "relation": "context",
+        "reason": "Add underlying terrain."
+      },
+      {
+        "target": "rule-26-24",
+        "relation": "context",
+        "reason": "Reduced costs."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-22": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          411,
+          393,
+          439
+        ],
+        "verbatim": "[26.22] All movement costs are in addition to the terrain in the hex. Note: Units without Engineers will expend points far over their CPA.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "terrain",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Add all minefield movement costs to the underlying terrain charge.",
+        "scope": "Minefields §26.22",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "Entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The note warns that units without Engineers will spend far beyond CPA."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-26-21",
+        "relation": "context",
+        "reason": "Proportional surcharge."
+      },
+      {
+        "target": "rule-26-24",
+        "relation": "context",
+        "reason": "Engineer exceptions."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-26-23": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          441,
+          393,
+          522
+        ],
+        "verbatim": "[26.23] The costs to enter a dummy minefield are the same as those for a real minefield. The only difference is that once a unit enters an Enemy dummy minefield, that minefield is revealed. However, it is not removed until the end of that Movement Phase of the Operations Stage. Thus, any units that move into that dummy minefield in that Phase of Movement still pay the cost to enter a minefield.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "equal",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Charge the same entry cost for dummy and real fields.",
+        "scope": "Minefields §26.23",
+        "actor": [
+          "Moving unit"
+        ],
+        "timing": "On entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Entering an Enemy dummy discloses it."
+        ],
+        "visibility": "The entering side learns the field is dummy.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "later",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Continue charging every later entrant until the stated removal boundary.",
+        "scope": "Minefields §26.23",
+        "actor": [
+          "Subsequent moving units"
+        ],
+        "timing": "Same Movement Phase of the Operations Stage",
+        "preconditions": [
+          "Enemy dummy has been revealed."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove at the end of that Movement Phase."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-26-14",
+        "relation": "incoming",
+        "reason": "Uses Movement Segment."
+      },
+      {
+        "target": "rule-24-38",
+        "relation": "context",
+        "reason": "Removal upon revelation."
+      },
+      {
+        "target": "rule-26-15",
+        "relation": "context",
+        "reason": "Immediate flip on Enemy entry."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "removal",
+        "reading": "text",
+        "description": "The three removal boundaries differ.",
+        "alternatives": [
+          "Remove upon disclosure under §24.38.",
+          "Wait until Movement Segment end under §26.14.",
+          "Wait until Movement Phase end under §26.23."
+        ],
+        "proposed": null,
+        "impact": "Determines which subsequent entrants pay the surcharge.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-26-24": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          525,
+          393,
+          597
+        ],
+        "verbatim": "[26.24] Engineer units and combat units stacked with an Engineer battalion or Commonwealth HQs with Engineering capacity pay only four additional Capability Points to enter an Enemy minefield, rather than their listed cost. Engineer units and combat units stacked with an Engineer battalion pay no extra cost to enter a Friendly minefield.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "enemy",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Replace the listed minefield charge with four additional Capability Points.",
+        "scope": "Minefields §26.24",
+        "actor": [
+          "Engineer unit",
+          "Combat unit stacked with an Engineer battalion or a Commonwealth HQ with Engineering capacity"
+        ],
+        "timing": "On Enemy minefield entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "4",
+            "unit": "Point",
+            "per": "entry in addition to terrain"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "friendly",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Waive the minefield surcharge.",
+        "scope": "Minefields §26.24",
+        "actor": [
+          "Engineer unit",
+          "Combat unit stacked with an Engineer battalion"
+        ],
+        "timing": "On Friendly minefield entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "Point",
+            "per": "entry in addition to terrain"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The Friendly sentence omits the Commonwealth HQ alternative."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Commonwealth Scorpion battalions have anti-minefield capability only and retain engineer status with at least six Scorpion TOE Strength Points."
+      },
+      {
+        "target": "rule-23-21",
+        "relation": "context",
+        "reason": "Different rates and stacking conditions."
+      },
+      {
+        "target": "chart-8-37",
+        "relation": "context",
+        "reason": "Note 13 refers to engineer reductions."
+      },
+      {
+        "target": "rule-26-22",
+        "relation": "context",
+        "reason": "Terrain remains payable."
+      },
+      {
+        "target": "rule-23-14",
+        "relation": "context",
+        "reason": "Letter E identifies engineering-capable HQs."
+      },
+      {
+        "target": "rule-23-11",
+        "relation": "context",
+        "reason": "Entry into Enemy control is distinct from entry into an Enemy minefield. September sep1979-055 (scan p. 2, left) permits Engineers to enter Friendly-occupied Enemy-controlled hexes."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [
+      "At-press Counter Section Nr. 8 B (p. 46, right) removes the Engineering Capability indicator from the 9th Australian Division HQ."
+    ],
+    "issues": [
+      {
+        "id": "rates",
+        "reading": "text",
+        "description": "§23.21 and §26.24 differ in both cost and eligibility.",
+        "alternatives": [
+          "Apply four additional CP to the stated Engineers and qualifying combat stacks.",
+          "Apply six CP motorized or three non-motorized to a unit stacked with any Engineer or engineer-capable HQ under §23.21."
+        ],
+        "proposed": null,
+        "impact": "Changes eligible escorts, eligible movers and the entry charge.",
+        "addenda": [
+          "addendum-23-15"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-26-25": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          600,
+          393,
+          699
+        ],
+        "verbatim": "[26.25] Whenever a vehicle (tank, truck, etc.) enters an Enemy minefield not accompanied by an Engineer battalion, or Commonwealth HQs with Engineering capacity, there is a possibility that the minefield will destroy some of the vehicles. The moving Player rolls one die for each battalion-sized (or less) combat unit and/or for all 2nd and 3rd line trucks. If the Player rolls a 5 or 6, the mines have destroyed one TOE Strength Point of tanks or motorized infantry, or one unattached Truck Point.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "risk",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Check for vehicle destruction whenever an unescorted vehicle enters an Enemy minefield.",
+        "scope": "Minefields §26.25",
+        "actor": [
+          "Moving Player"
+        ],
+        "timing": "Each vehicle entry",
+        "preconditions": [
+          "Vehicle such as tank or truck enters an Enemy field."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Accompanied by an Engineer battalion.",
+          "Accompanied by a Commonwealth HQ with Engineering capacity."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "roll",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll one die per battalion-sized or smaller combat unit and/or one for all second- and third-line trucks.",
+        "scope": "Minefields §26.25",
+        "actor": [
+          "Moving Player"
+        ],
+        "timing": "On qualifying vehicle entry",
+        "preconditions": [
+          "No qualifying escort."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "loss",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "A roll of 5 or 6 destroys one applicable point.",
+        "scope": "Minefields §26.25",
+        "actor": [
+          "Moving Player"
+        ],
+        "timing": "After each roll",
+        "preconditions": [
+          "Die shows 5 or 6."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Lose one TOE Strength Point of tanks or motorized infantry, or one unattached Truck Point."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-23-15",
+        "relation": "addendum",
+        "reason": "Commonwealth Scorpion battalions have anti-minefield capability only and retain engineer status with at least six Scorpion TOE Strength Points."
+      },
+      {
+        "target": "rule-26-23",
+        "relation": "context",
+        "reason": "Dummy parity expressly covers costs."
+      },
+      {
+        "target": "rule-26-15",
+        "relation": "context",
+        "reason": "Entry reveals type."
+      }
+    ],
+    "addenda": [
+      "addendum-23-15"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "dummy-loss",
+        "reading": "text",
+        "description": "The trigger says Enemy minefield without naming the type.",
+        "alternatives": [
+          "Check only real mines because dummies are obstacles without explosives.",
+          "Check every Enemy field still present under the general entry wording."
+        ],
+        "proposed": null,
+        "impact": "Determines exposure on revelation and later dummy entries.",
+        "addenda": [
+          "addendum-23-15"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "vehicles",
+        "reading": "text",
+        "description": "The trigger covers vehicles generally but the loss list names only some classes.",
+        "alternatives": [
+          "Restrict losses to the listed classes.",
+          "Roll for all qualifying vehicle units and leave other loss allocations unresolved."
+        ],
+        "proposed": null,
+        "impact": "Affects guns, attached trucks and other unlisted vehicles.",
+        "addenda": [
+          "addendum-23-15"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-26-26": {
+    "author": "s11-fortifications-mines-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 38,
+        "column": 2,
+        "box_pt": [
+          217,
+          702,
+          393,
+          757
+        ],
+        "verbatim": "[26.26] On any anti-tank or close assault combat in which the attacking units are in an Enemy minefield or in which there is a Close Assault against an Enemy unit in an Enemy Minefield, the defending Player adjusts all columns one in his favor. This does not apply to artillery bombardment.",
+        "confidence": "high"
+      },
+      {
+        "id": "rows",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          121,
+          476,
+          516,
+          504
+        ],
+        "verbatim": "Friendly Minefield¹³ +1 +4 0 – L1 L1 – Enemy Minefield¹³ +4 + CPA +2 – – – –",
+        "confidence": "high"
+      },
+      {
+        "id": "note",
+        "page": 70,
+        "column": 1,
+        "box_pt": [
+          121,
+          708,
+          525,
+          735
+        ],
+        "verbatim": "13. Engineer units reduce cost to enter (Case 26.2). If assaulting forces are in an Enemy minefield, the non-Phasing forces receive L1 shifts for Anti-Armor and Close Assault if not already receiving them for occupying a Friendly minefield.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attacker",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Shift all columns one in the defending Player’s favor.",
+        "scope": "Minefields §26.26",
+        "actor": [
+          "Defending Player"
+        ],
+        "timing": "Anti-tank or close assault combat",
+        "preconditions": [
+          "Attacking units are in an Enemy minefield."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "One favorable column shift."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "No artillery bombardment adjustment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "target",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Apply the same defensive shift for Close Assault against an Enemy unit in an Enemy Minefield.",
+        "scope": "Minefields §26.26",
+        "actor": [
+          "Defending Player"
+        ],
+        "timing": "Close Assault",
+        "preconditions": [
+          "The Enemy target occupies an Enemy Minefield as described from the attacker’s perspective."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "One favorable column shift."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "This target condition does not specify anti-tank fire or artillery bombardment."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "chart",
+        "readings": [
+          "rows"
+        ],
+        "modality": "consequence",
+        "normalized": "The Friendly row gives L1 for Anti-Armor and Close Assault. The Enemy row lists no combat shifts.",
+        "scope": "Minefields §26.26",
+        "actor": [
+          "Defender"
+        ],
+        "timing": "Terrain adjustment",
+        "preconditions": [
+          "Defender occupies the Friendly field."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Neither row gives a barrage shift."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "overlap",
+        "readings": [
+          "note"
+        ],
+        "modality": "consequence",
+        "normalized": "Give non-Phasing forces L1 for Anti-Armor and Close Assault when assaulting forces occupy an Enemy field.",
+        "scope": "Minefields §26.26",
+        "actor": [
+          "Non-Phasing forces"
+        ],
+        "timing": "Combat adjustment",
+        "preconditions": [
+          "Assaulting forces are in an Enemy field."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Do not repeat a shift already earned for occupying a Friendly field."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "chart-8-37",
+        "relation": "incoming",
+        "reason": "Minefield rows and note 13."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "Either player can attack or defend in anti-armor fire."
+      }
+    ],
+    "addenda": [
+      "addendum-14-0"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "direction",
+        "reading": "text",
+        "description": "Defender and non-Phasing force need not coincide. The Friendly row also lists Anti-Armor where the target clause says Close Assault.",
+        "alternatives": [
+          "Apply §26.26 by attacking and defending roles, limiting the target branch to Close Assault.",
+          "Use chart occupancy and note 13 by phasing status for both combat types."
+        ],
+        "proposed": null,
+        "impact": "Changes eligibility and the beneficiary of a single shift in reverse fire.",
+        "addenda": [
+          "addendum-14-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
