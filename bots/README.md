@@ -5,6 +5,8 @@ Run from this directory with the adjacent engine checkout.
 ```sh
 cargo run --locked --offline --example movement
 cargo run --locked --offline --example land_turn
+cargo run --locked --offline --example land_cycle
+cargo run --locked --offline --example assault_decision
 cargo test --locked --offline
 cargo fmt --check
 cargo clippy --locked --offline --all-targets -- -D warnings
@@ -16,6 +18,19 @@ Normal weather on sheet B, then makes one stop. The host checks replay
 against recorded decisions and rolls. Other work is scripted and repeat
 eligibility is assumed. See the [one-stop decision](../docs/backlog.md#one-stop-land-rehearsal)
 and [current work queue](../docs/engine-work.md).
+
+In [land_cycle](examples/land_cycle.rs), two policies use separate seat views
+to move synthetic tanks and answer Reaction on Clear terrain. The quiet run
+completes three stages. Changing the rally goal in the opposed runs leads to
+a stop before combat or at disputed §8.53(c) eligibility. Each policy attempts
+at most one voluntary segment per portion.
+
+[assault_decision](examples/assault_decision.rs) prints a **private host audit**.
+The attacker chooses whether to commit tanks alongside infantry using turn 31
+ratings and available ammunition. When §15.82 applies, the defender chooses
+full withdrawal or standing with extra losses. Partial retreat, movement and
+casualty allocation are outside this exercise. Both examples replay recorded
+choices without consulting the policies again.
 
 ## Debug transit offline
 

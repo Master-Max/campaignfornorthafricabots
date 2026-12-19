@@ -320,3 +320,10 @@ The [Land barrage](../engine/src/land_barrage.rs) at `7ef26dc`, wired at `d6424e
 - The [foot retreat policy](../bots/tests/retreat.rs) `4805e85` passed for both phasing sides, including the prior Holding Off debit, legal short withdrawals and recorded replay. Ordinary incoming fire and a surviving friendly screen remain outside this exercise.
 - The [settled view](../engine/src/land_cycle/reaction.rs) `c8ff6dc` after a suspended Reaction shows both enemy counter positions to each seat, preserving duplicate positions without identifying the enemy slots. It grants no action. This recheck covers the visibility fix to `5d8066f`. Review of the base Land cycle `21aa1f9` remains separate.
 - The [Halfaya planner](../bots/tests/halfaya.rs) `1fc05be` passed for owner-selected printed origins, changing objectives and hypothetical motorized budgets, abstention and replay on priced crossings. No unit moves. Motorization, occupancy, fuel, breakdown rolls and movement permission remain outside this estimate.
+
+### Land cycle and assault decision practice
+
+2026-12-19 · Two [runnable examples](../bots/README.md) are under independent review. Both use synthetic positions and replay recorded decisions. Neither expands the competitive play gate.
+
+- [Land cycle](../bots/tests/land_cycle.rs) `d2cbcd1` exercises movement and private Reaction with separate seat views, §32 fuel and one voluntary segment per portion. Changing the rally goal, available fuel or concealed breakdown outcome tests the point at which a seat can act. The referee stops before combat or a disputed §8.53(c) reply.
+- [Assault decisions](../bots/tests/assault_decision.rs) `1b610ca` exercises turn 31 tank ratings, commitment and a defender’s §15.82 choice between standing and full withdrawal. The host retains the dice and stops on missing or overlapping losses, a prisoner check or disputed engagement. Historical availability, partial retreat, movement and casualty allocation remain open.
