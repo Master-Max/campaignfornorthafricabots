@@ -1,0 +1,2322 @@
+{
+  "rule-15-0": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          219,
+          258,
+          397,
+          701
+        ],
+        "verbatim": "[15.0] CLOSE ASSAULT GENERAL RULE: Close Assault is the last step of the Combat procedure. In Close Assault, the Phasing Player is the attacker and the non-Phasing Player is the defender. The Phasing Player may assault any adjacent Enemy-occupied hex, within the terrain restrictions for Close Assault. Close Assault resolution involves an Assault Differential, in which the Close Assault Points of the Defender are subtracted from those of the Attacker; results are expressed in Casualties (either losses or prisoners) plus Engaged and Retreat results. The Assault Differential may be modified by terrain, morale, and the effects of Combined Arms. Close Assault expends ammunition for both sides. A form of modified Close Assault — the Probe — is discussed in Case 15.9. In Close Assault, the Phasing Player is always attacking (or assaulting), the non-Phasing Player is defending against the assault. PROCEDURE: Each Player totals his Actual Close Assault Points (either Offensive or Defensive, depending on whether he is Phasing or non-Phasing) involved in each separate Close Assault. The non-Phasing (defending) Player then subtracts his Actual Close Assault Points from the Offensive Actual Close Assault Points of the Phasing (attacking) Player, obtaining an Assault Differential (a positive or negative number, or a zero). This Diffrential is then modified by any terrain effects, morale considerations, and/or difference in unit organizational size between opposing forces. The Phasing Player then consults the Adjusted Assault Differential and rolls two dice, reading the dice sequentially: the large die is read first, then the small die so that a large die roll of 6 and a small die roll of 3 is 63. The non-Phasing Player does the same, and both consult the Close Assault Combat Results Table to determine what losses, if any, have occurred. Such losses, as well as any other results, are taken immediately before proceeding to the next hex’s Close Assault. CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "roles",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The Phasing Player attacks and the non-Phasing Player defends. A Probe is a modified Close Assault.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Last step of Combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "targets",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Assault adjacent Enemy-occupied hexes within terrain restrictions.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Selecting targets",
+        "preconditions": [
+          "Adjacent Enemy occupation"
+        ],
+        "legal_choices": [
+          "Select eligible hexes."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Terrain can prohibit assault."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ammunition",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Both sides expend ammunition in Close Assault.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Deduct ammunition for each side. The rate is outside this passage."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "difference",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Each side totals Actual Close Assault Points for this assault. The defender subtracts defensive Actual from offensive Actual.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The differential can be positive, negative or zero."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "modify",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply applicable terrain, morale and organizational size effects. The general rule also names Combined Arms.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Before rolling",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the adjusted differential."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "roll",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "The attacker rolls two dice first, then the defender does likewise. Read large die then small die and consult the Close Assault Combat Results Table.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine casualties as losses or prisoners and check Engaged and Retreat."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.73 and September §15.27 also use the sum for other results."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "sequence",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Large die 6 and small die 3 read as 63.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "apply",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply losses and all other results immediately.",
+        "scope": "Close Assault procedure",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Before proceeding to the next hex",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-9",
+        "relation": "explicit",
+        "reason": "Modified assault procedure."
+      },
+      {
+        "target": "rule-15-4",
+        "relation": "context",
+        "reason": "Unsupported tanks lose Actual strength."
+      },
+      {
+        "target": "rule-15-27",
+        "relation": "context",
+        "reason": "Adjust columns and distinguish the two readings of the dice."
+      },
+      {
+        "target": "rule-15-73",
+        "relation": "context",
+        "reason": "Individual loss rolls and sums for additional results."
+      },
+      {
+        "target": "rule-50-12",
+        "relation": "context",
+        "reason": "Using assault strength consumes ammunition."
+      },
+      {
+        "target": "rule-50-2",
+        "relation": "context",
+        "reason": "Rates by combat function."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 limits disclosure to participating unit types, including those forced in by Overrun. Numbers, weapon systems and loss recipients remain hidden."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [
+      "The Procedure prints “Diffrential”. September 1979 scan p. 1 right, §15.27 supplements the sequential reading with addition for other outcomes."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-1": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          219,
+          703,
+          397,
+          732
+        ],
+        "verbatim": "[15.1] WHICH UNITS MAY PARTICIPATE IN CLOSE ASSAULT",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This heading introduces eligibility to participate in Close Assault.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-24",
+        "relation": "incoming",
+        "reason": "Multiple-hex participation invokes this section."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy changes the uppercase heading to title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-11": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 2,
+        "box_pt": [
+          219,
+          733,
+          397,
+          745
+        ],
+        "verbatim": "[15.11] All units which possess a Close Assault",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          18,
+          582,
+          65
+        ],
+        "verbatim": "Rating may use their ratings to aid in either Offensive Assault or Defense Against Assault. (Units without Ratings may also participate, even though they add nothing to the point total; see Case 15.17.)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rated",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "permission",
+        "normalized": "A rated unit may contribute its rating in offense or defense.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": [
+          "Has a Close Assault Rating."
+        ],
+        "legal_choices": [
+          "Use the applicable rating."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Commitment and eligibility restrictions apply."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "unrated",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "permission",
+        "normalized": "Unrated units may participate.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": [
+          "No Close Assault Rating."
+        ],
+        "legal_choices": [
+          "Participate without contributing rating points."
+        ],
+        "costs": null,
+        "effects": [
+          "Add nothing to the total."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-17",
+        "relation": "explicit",
+        "reason": "The printed reference concerns parenthesized ratings."
+      },
+      {
+        "target": "rule-15-14",
+        "relation": "context",
+        "reason": "Only committed units contribute."
+      },
+      {
+        "target": "rule-15-21",
+        "relation": "context",
+        "reason": "Offensive ratings and target eligibility."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-12": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          67,
+          582,
+          150
+        ],
+        "verbatim": "[15.12] Pinned units and units retreated before assault into a hex under Close Assault attack may not add their Ratings to Defensive Close Assault. However, the TOE strengths of such defending units are considered for purposes of determining casualties vis a vis the number of TOE Strength Points in a hex, a percentage of which will be eliminated. This pertains only to non-Phasing defending units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "exclude",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not add the ratings of Pinned defenders or units that retreated before assault into the attacked hex.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": [
+          "Pinned or retreated into this hex before assault."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No defensive rating contribution."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "count",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Include those defenders’ TOE strength in the casualty base.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "Assessing percentage losses",
+        "preconditions": [
+          "Non-Phasing defenders subject to this exclusion."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "They count toward the strength exposed to percentage loss."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-83",
+        "relation": "context",
+        "reason": "Loss procedure adds Raw strength for Pinned and previously retreated defenders."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "context",
+        "reason": "No allocation can cause automatic retreat."
+      },
+      {
+        "target": "rule-13-0",
+        "relation": "context",
+        "reason": "Retreat Before Assault movement."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan reads “such defending units” where the reading copy has “sucvh defending units”.",
+      "September 1979 scan p. 1 right, §15.56 adds zero defense and a two-column shift right for an assaulted all-Pinned hex, citing §15.51."
+    ],
+    "issues": [
+      {
+        "id": "all-pinned",
+        "reading": "body",
+        "description": "What happens when all defenders are Pinned and none are allocated?",
+        "alternatives": [
+          "Apply §15.29 automatic retreat.",
+          "Resolve at zero defense with the September §15.56 shift."
+        ],
+        "proposed": null,
+        "impact": "Determines whether the assault is rolled and whether retreat and DPs are automatic.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-13": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          150,
+          582,
+          206
+        ],
+        "verbatim": "[15.13] Guns that are Back are not affected by Close Assault unless there is an Overrun situation (see Case 15.86). Guns that are Forward may participate in Offensive or Defensive Close Assault, but their Vulnerability Ratings may be affected (see Case 12.18).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "back",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Back guns are unaffected by Close Assault.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": [
+          "Guns are Back."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Overrun can affect Back guns."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "forward",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Forward guns may participate on offense or defense.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": [
+          "Guns are Forward."
+        ],
+        "legal_choices": [
+          "Commit eligible Forward guns."
+        ],
+        "costs": null,
+        "effects": [
+          "Vulnerability Ratings may change."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-86",
+        "relation": "explicit",
+        "reason": "Printed Overrun citation describes captured TOE points."
+      },
+      {
+        "target": "rule-12-18",
+        "relation": "explicit",
+        "reason": "Forward artillery needs ammunition and ratings. Offensive participation halves Vulnerability, rounded up."
+      },
+      {
+        "target": "rule-15-84",
+        "relation": "context",
+        "reason": "Overrun and Forward gun losses."
+      },
+      {
+        "target": "rule-12-17",
+        "relation": "context",
+        "reason": "Forward defending guns can suffer losses without participating."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan cites §15.86 after Overrun. §15.84 addresses gun losses and §15.86 describes capture."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-14": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          207,
+          582,
+          264
+        ],
+        "verbatim": "[15.14] Only those units committed to Close Assault (either Offense or Defense) may add their Ratings to the total Assault Ratings. However, certain non-Phasing units may be affected by results even though they do not participate (see Cases 15.12, and 15.15).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "commitment",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Exclude ratings of uncommitted units from both totals.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": [
+          "Unit is not committed to the assault."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Some nonparticipating defenders still suffer results."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-12",
+        "relation": "explicit",
+        "reason": "Pinned and previously retreated defenders."
+      },
+      {
+        "target": "rule-15-15",
+        "relation": "explicit",
+        "reason": "Defenders without ammunition."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 limits disclosure to participating unit types, including those forced in by Overrun. Numbers, weapon systems and loss recipients remain hidden."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-15": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          264,
+          582,
+          367
+        ],
+        "verbatim": "[15.15] Units that are out of ammunition may not Close Assault, either offensively or defensively. However, as in Case 15.12, such units are considered when determining percentage losses if they are non-Phasing defending units. Phasing units that are out of ammunition are simply ignored. If all non-Phasing, defending units in a hex are out of ammunition for Close Assault purposes, and such units are Assaulted, they automatically Surrender en masse (i.e., every unit in the hex Surrenders).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "empty",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Units out of ammunition cannot Close Assault on offense or defense.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": [
+          "Out of ammunition."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Ignore such Phasing units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "exposure",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Count non-Phasing defenders without ammunition for percentage losses.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "Assessing percentage losses",
+        "preconditions": [
+          "Defending unit lacks ammunition."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "surrender",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Every unit in the hex automatically surrenders.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "When assaulted",
+        "preconditions": [
+          "All defenders lack ammunition for Close Assault and are assaulted."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Surrender the entire hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-12",
+        "relation": "explicit",
+        "reason": "Comparable casualty inclusion."
+      },
+      {
+        "target": "rule-15-88",
+        "relation": "context",
+        "reason": "Automatic surrender language for assaulted units."
+      },
+      {
+        "target": "rule-50-12",
+        "relation": "context",
+        "reason": "Ammunition and surrender conditions."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "context",
+        "reason": "No defensive allocation triggers retreat."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 2 right, §50.12 requires an assault (Anti-Armor or Close) for surrender without ammunition. Enemy ZOC or Barrage alone does not suffice."
+    ],
+    "issues": [
+      {
+        "id": "mixed-hex",
+        "reading": "body",
+        "description": "§15.15 specifies all defenders while §15.88 refers to individual units without ammunition.",
+        "alternatives": [
+          "Count unarmed defenders in mixed stacks for losses without automatic surrender.",
+          "Apply §15.88 individually to assaulted units without ammunition."
+        ],
+        "proposed": null,
+        "impact": "Changes prisoner and loss allocation when some defenders have ammunition.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-16": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          371,
+          582,
+          462
+        ],
+        "verbatim": "[15.16] A given Phasing unit may split its TOE Strength Points and make one Close Assault with some Points and another with the rest, or simply withhold a portion from any Offensive Close Assault. A non-Phasing Player may withhold individual TOE Strength Points, too, but, unlike Phasing units, these Points are considered in determining percentage losses. Note: The same hex may never be Close Assaulted more than once per Combat Segment.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "split",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Divide a unit’s TOE Strength Points between assaults or withhold a portion.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": null,
+        "legal_choices": [
+          "Assign portions to different assaults.",
+          "Withhold some points from all attacks."
+        ],
+        "costs": null,
+        "effects": [
+          "Withheld attacking points do not count for percentage losses."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "withhold",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "The defender may withhold individual TOE Strength Points.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": null,
+        "legal_choices": [
+          "Withhold individual points."
+        ],
+        "costs": null,
+        "effects": [
+          "Withheld defending points count for percentage losses."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "limit",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never Close Assault the same hex more than once.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Within a Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-23",
+        "relation": "context",
+        "reason": "One combined limit for assaults and Probes."
+      },
+      {
+        "target": "rule-15-25",
+        "relation": "incoming",
+        "reason": "Commitment across attacks determines Probe status."
+      },
+      {
+        "target": "rule-15-83",
+        "relation": "context",
+        "reason": "Raw loss base and inclusion of all withheld defenders in Overrun."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "withheld-base",
+        "reading": "body",
+        "description": "§15.16 counts withheld defensive points. §15.83 specifically adds Pinned and retreated units and includes all withheld defenders in Overrun.",
+        "alternatives": [
+          "Count all withheld defensive points in ordinary assaults.",
+          "Limit ordinary additions to the categories in §15.83."
+        ],
+        "proposed": null,
+        "impact": "Changes the casualty base outside Overrun.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-17": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          463,
+          582,
+          592
+        ],
+        "verbatim": "[15.17] Units with Close Assault Ratings in parentheses may use those ratings in combat only if they occupy a hex that is unoccupied by combat units. Such units do not include their TOE Strength for determining losses when they occupy a hex with combat units unless the “losing” Player so wishes. In such a case, units with parenthesized ratings may be used to absorb losses but may not absorb more than 25% of such losses. Note that if a Phasing unit Close Assaults two hexes in the same Close Assault at the same time, and one of the hexes contains solely a unit with parenthesized Defensive Close Assault Rating, that defending unit may use its parenthesized rating in that combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "rating",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "A parenthesized rating cannot be used when combat units occupy the same hex.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": [
+          "A combat unit shares the hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "absorb",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Normally exclude these units’ TOE strength when stacked with combat units. The losing player may include them to absorb losses.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Losing Player"
+        ],
+        "timing": "Assessing percentage losses",
+        "preconditions": [
+          "Parenthesized units share a hex with combat units."
+        ],
+        "legal_choices": [
+          "Exclude their TOE strength.",
+          "Elect to include them."
+        ],
+        "costs": null,
+        "effects": [
+          "They may absorb at most 25% of those losses."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "two-hex",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A lone defender with a parenthesized Defensive rating in one target hex may use it.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "One simultaneous assault against two hexes",
+        "preconditions": [
+          "One Phasing unit assaults both hexes at once and this defender is alone in its hex."
+        ],
+        "legal_choices": [
+          "Use the parenthesized rating."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-18",
+        "relation": "context",
+        "reason": "Special Raw strength comparison."
+      },
+      {
+        "target": "rule-15-24",
+        "relation": "context",
+        "reason": "Simultaneous target geometry."
+      },
+      {
+        "target": "rule-15-83",
+        "relation": "context",
+        "reason": "Loss distribution."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "The PDF p. 45 addition concerns parenthesized Anti-Armor ratings separately."
+      }
+    ],
+    "addenda": [
+      "addendum-14-15"
+    ],
+    "discrepancies": [
+      "September 1979 scan p. 1 left, §3.36 cites §15.17 for HQ with parenthesized combat values defending. §3.4 permits parenthesized strengths only when attacked alone or with other units having only parenthesized strengths."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-18": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          592,
+          582,
+          745
+        ],
+        "verbatim": "[15.18] In a Close Assault involving only non-Phasing units with only parenthesized Close Assault Ratings, if the attacking force has a Raw Offensive Close Assault strength at least three times the defending parenthesized units’ Raw Defensive Close Assault strength the following two effects apply: • The attacking (Enemy) force ignores the first 20% losses it receives from the Close Assault; and; • If the defending parenthesized units receive a Close Assault result of Casualties of 20% or greater, any TOE Strength Points remaining after losses are assessed are captured (if the Enemy forces survive). Thus, an AA/Flak unit, for example, may be able",
+        "confidence": "high"
+      },
+      {
+        "id": "continued",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          27,
+          211,
+          49
+        ],
+        "verbatim": "to hold off a small Enemy detachment, but it will most likely be overrun by anything larger.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "relief",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Ignore the first 20% losses received from this assault.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Assessing percentage losses",
+        "preconditions": [
+          "Only parenthesized defenders oppose Raw Offensive strength at least three times their Raw Defensive strength."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Disregard the first 20% attacking losses."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capture",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Capture all remaining defending TOE Strength Points.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "After losses are assessed",
+        "preconditions": [
+          "Only parenthesized defenders oppose Raw Offensive strength at least three times their Raw Defensive strength.",
+          "Defending casualty result is at least 20%.",
+          "Enemy forces survive."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remaining defending TOE points become captives."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "flak",
+        "readings": [
+          "body",
+          "continued"
+        ],
+        "modality": "example",
+        "normalized": "An AA/Flak unit might hold off a small detachment but is likely to be overrun by a larger force.",
+        "scope": "Close Assault participation and losses",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Use of parenthesized ratings."
+      },
+      {
+        "target": "rule-15-51",
+        "relation": "context",
+        "reason": "Separate general Raw superiority adjustment."
+      },
+      {
+        "target": "rule-15-86",
+        "relation": "context",
+        "reason": "Ordinary capture calculation."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-2": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          57,
+          211,
+          70
+        ],
+        "verbatim": "[15.2] HOW CLOSE ASSAULT OCCURS",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This heading introduces the Close Assault procedure.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Close Assault step",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-0",
+        "relation": "context",
+        "reason": "General rule and procedure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy changes the uppercase heading to title case."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-21": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          74,
+          211,
+          131
+        ],
+        "verbatim": "[15.21] Phasing units with Offensive Close Assault Ratings may Close Assault any Enemy units in adjacent hexes, unless Assault is prohibited by terrain (see Case 15.3). Units assigned to Anti-Armor may not participate in Close Assault (however, see Case 14.23).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "adjacent",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Phasing units with Offensive Close Assault Ratings may assault adjacent Enemy units.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Choosing targets",
+        "preconditions": [
+          "Offensive rating present.",
+          "Enemy occupies an adjacent hex."
+        ],
+        "legal_choices": [
+          "Select adjacent Enemy units."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Terrain may prohibit assault."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Units assigned to Anti-Armor may not participate in Close Assault.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": [
+          "Assigned to Anti-Armor."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§14.23 permits limited reassignment when the target lacks armor."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-3",
+        "relation": "explicit",
+        "reason": "Terrain prohibitions."
+      },
+      {
+        "target": "rule-14-23",
+        "relation": "explicit",
+        "reason": "With no defending armor, the firing player may reassign up to half the Anti-Armor points, rounded down, for that segment."
+      },
+      {
+        "target": "rule-15-11",
+        "relation": "context",
+        "reason": "Participation by unrated units."
+      },
+      {
+        "target": "rule-15-94",
+        "relation": "context",
+        "reason": "Assignment precedes Anti-Armor Combat."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 2 right, §49.4 requires motorized infantry without fuel to dismount to assault. Mechanized and tank/AC/recce units without fuel cannot Close Assault or Armour Assault. Defense remains at normal strength, with a two-column benefit to the attacker against fuel-less defending tank types."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-22": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          136,
+          211,
+          203
+        ],
+        "verbatim": "[15.22] The Phasing Player announces which hexes he is assaulting, and both Players determine their respective total Points. The Phasing Player states whether his attack constitutes a Close Assault or a Probe (see Case 15.9), and then each individual assault is resolved sequentially, with results being taken as they occur.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "announce",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Announce the hexes to be assaulted.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Before totaling points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Announce target hexes to the opponent.",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "total",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Each player determines their respective total Points.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "After the target announcement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "declare",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "State whether the attack is a Close Assault or Probe.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "After totaling points, before sequential resolution in this passage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "The attacker states the attack type.",
+        "exceptions": [
+          "§15.94 permits later Probe disclosure."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "resolve",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Resolve individual assaults sequentially.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "After declaration in the printed sequence",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply each result as it occurs."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-9",
+        "relation": "explicit",
+        "reason": "Probe rules."
+      },
+      {
+        "target": "rule-15-94",
+        "relation": "context",
+        "reason": "Probe declaration may wait until after the assault."
+      },
+      {
+        "target": "rule-15-25",
+        "relation": "context",
+        "reason": "Low commitment automatically makes a Probe."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 limits disclosure to participating unit types, including those forced in by Overrun. Numbers, weapon systems and loss recipients remain hidden."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "declaration",
+        "reading": "body",
+        "description": "§15.22 places the declaration before resolution while §15.94 allows delaying it.",
+        "alternatives": [
+          "State the attack type before resolving.",
+          "Allow the attacker to defer Probe disclosure until the assault is over."
+        ],
+        "proposed": null,
+        "impact": "Changes information available during resolution.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-23": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          207,
+          211,
+          264
+        ],
+        "verbatim": "[15.23] An Enemy-occupied hex may be Close Assaulted or Probed only once per Combat Segment, regardless of the number of units in that hex. The Phasing Player may not attack some of the units in that hex with one group and some others with another group.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "one-target",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not attack an Enemy-occupied hex more than once across Close Assaults and Probes combined.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Per Combat Segment",
+        "preconditions": [
+          "Any number of Enemy units occupies the hex."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Separate groups cannot attack different subsets of that hex’s units."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-16",
+        "relation": "context",
+        "reason": "Splitting attacking points does not permit repeat attacks."
+      },
+      {
+        "target": "rule-15-24",
+        "relation": "context",
+        "reason": "Several origins may attack one hex together."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-24": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          268,
+          211,
+          344
+        ],
+        "verbatim": "[15.24] As many units from as many hexes as are adjacent to an Enemy-occupied hex may attack that hex, terrain permitting. Furthermore, a Phasing unit may Close Assault more than one hex at the same time, as long as the assaulted hexes are all adjacent to both the hex from which the assault initiates as well as adjacent to each other. The units that may participate are listed in Case 15.1.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "converge",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Any number of eligible units from any number of adjacent hexes may attack the target.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Selecting participating units",
+        "preconditions": [
+          "Enemy-occupied target."
+        ],
+        "legal_choices": [
+          "Combine eligible adjacent forces."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Terrain restrictions apply."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "multiple",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "A Phasing unit may assault multiple hexes simultaneously.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "One simultaneous assault",
+        "preconditions": [
+          "Every target adjoins the origin.",
+          "Every target adjoins every other target."
+        ],
+        "legal_choices": [
+          "Select mutually adjacent targets."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-1",
+        "relation": "explicit",
+        "reason": "Participation requirements."
+      },
+      {
+        "target": "rule-15-16",
+        "relation": "context",
+        "reason": "Splitting TOE points."
+      },
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Lone parenthesized defender in one of two hexes."
+      },
+      {
+        "target": "rule-15-23",
+        "relation": "context",
+        "reason": "One attack per target."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-25": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          353,
+          211,
+          534
+        ],
+        "verbatim": "[15.25] Any number of TOE Strength Points from a unit may be assigned to a given Close Assault (see Case 15.16); however, if the units making a given Close Assault have committed less than 50% of their available TOE Strength Points, that Close Assault is automatically considered a Probe and not a Close Assault. You must Close Assault with 50% or more of your available strength (although some of those Points may be directed elsewhere) to attack with a normal Close Assault (see Section 16.0). Example: A unit with a TOE Strength of 7 uses 2 Points to assault Hex A and 1 Point to assault Hex B, withholding the other Point because of ammunition problems. Neither assault is a full Close Assault; both are Probes. If he used 3 Points against Hex A instead of 2, both would be considered Full Assaults, as he would have used at least 50% of his available strength somewhere.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "allocate",
+        "readings": [
+          "body"
+        ],
+        "modality": "permission",
+        "normalized": "Assign any number of TOE Strength Points from a unit to a given assault.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": null,
+        "legal_choices": [
+          "Divide commitment between targets or withhold points."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "probe",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Commitment below 50% of available TOE Strength Points automatically makes the attack a Probe.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Classifying an attack",
+        "preconditions": [
+          "Units making the assault commit less than half their available TOE strength."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Treat the attack as a Probe."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "full",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A normal Close Assault requires commitment of at least 50% of available strength.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Classifying an attack",
+        "preconditions": [
+          "Attempting normal Close Assault."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Points directed elsewhere may count toward the threshold."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A strength-7 unit sends 2 points to A and 1 to B. Both attacks are Probes. Sending 3 to A and 1 to B makes both full assaults.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "Assigning units and TOE Strength Points",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The example compares combined commitments of 3/7 and 4/7."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "The printed singular withheld Point conflicts with the September correction to 4."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-16",
+        "relation": "explicit",
+        "reason": "Split or withheld points."
+      },
+      {
+        "target": "rule-16-0",
+        "relation": "explicit",
+        "reason": "The printed reference following the normal assault threshold leads to Patrols and Reconnaissance."
+      },
+      {
+        "target": "rule-15-91",
+        "relation": "incoming",
+        "reason": "Probe definition includes another attack."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The printed §16.0 reference leads to Patrols and Reconnaissance. Compare §15.91 for the Probe threshold.",
+      "PDF p. 23 says “withholding the other Point” for ammunition problems. September 1979 scan p. 1 right, §15.25 Example says the other 4 Points are withheld."
+    ],
+    "issues": [
+      {
+        "id": "withheld",
+        "reading": "body",
+        "description": "The printed example accounts for only four of seven points with its singular wording.",
+        "alternatives": [
+          "Retain one expressly withheld point and leave three unaccounted for.",
+          "Read four withheld points per September §15.25."
+        ],
+        "proposed": null,
+        "impact": "Changes the number recorded as withheld for ammunition reasons.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-26": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          539,
+          211,
+          622
+        ],
+        "verbatim": "[15.26] Each Player determines which of his units are participating in a given Close Assault. Each Player then determines his Actual Close Assault Strength Points, as stated in Case 15.4. The defending, non-Phasing Player now subtracts his total from that of the attacking, Phasing Player to achieve the Basic Assault Differential. Thus, if the Attacker has 6 points and the Defender eight, the Basic Assault Differential would be − 2.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "participants",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Each player identifies participating units and then determines Actual Close Assault Strength Points.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Before calculating the Basic Assault Differential",
+        "preconditions": null,
+        "legal_choices": [
+          "Select participating units subject to eligibility and commitment rules."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "subtract",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Subtract the defender’s Actual total from the attacker’s Actual total.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "After both Actual totals are known",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The signed result is the Basic Assault Differential."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "negative",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Attacker 6 less defender 8 gives a Basic Assault Differential of −2.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-4",
+        "relation": "explicit",
+        "reason": "Printed reference for Actual strength addresses Combined Arms."
+      },
+      {
+        "target": "rule-11-32",
+        "relation": "context",
+        "reason": "September §15.26 cites the Actual strength formula. September §11.32 also corrects the printed operator."
+      },
+      {
+        "target": "rule-11-35",
+        "relation": "context",
+        "reason": "September §15.26 cites the divisional examples."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Pool Raw points against the same target before division."
+      },
+      {
+        "target": "rule-15-28",
+        "relation": "context",
+        "reason": "Low Raw strength special cases."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The scan separates the minus sign from 2 in the example.",
+      "September 1979 scan p. 1 right, §15.26 replaces the fourth-line §15.4 reference with §§11.32 and 11.35. The original target concerns Combined Arms."
+    ],
+    "issues": [
+      {
+        "id": "actual-reference",
+        "reading": "body",
+        "description": "The printed and September references direct readers to different steps.",
+        "alternatives": [
+          "Follow the printed §15.4 Combined Arms reference.",
+          "Consult §§11.32 and 11.35 for calculation as specified in September."
+        ],
+        "proposed": null,
+        "impact": "Affects how Actual strength is derived before subtraction.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-27": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 1,
+        "box_pt": [
+          35,
+          635,
+          211,
+          755
+        ],
+        "verbatim": "[15.27] The Basic Assault Differential is now adjusted, where necessary, for Terrain Effects (Case 15.3), Morale (Case 15.6), or Units Size Differential (Case 15.5). These effects result in an adjustment of the Differential Column (not the Differential number) either one way or the other, and the cumulative effect of all these upon the Assault Differential produces an Adjusted Assault Differential, which is then used to determine the results of the Assault. Consult the Procedure, Section 15.0. Remember, the two dice are read sequentially (6 and 2 = 62) not mathematically (6 and 2 = 8) in Assault Combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "columns",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Accumulate applicable terrain, morale and unit size shifts in either direction on the differential column.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "After determining the Basic Assault Differential",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use the adjusted column to resolve results. Do not change the numerical Basic Differential."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dice",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Read the dice sequentially for the printed Assault Combat instruction.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September §15.27 also calls for the sum of the same roll for other results."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "six-two",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "A 6 followed by 2 reads as 62. Their arithmetic sum is 8.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Resolving each assault",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-3",
+        "relation": "explicit",
+        "reason": "Terrain effects."
+      },
+      {
+        "target": "rule-15-6",
+        "relation": "explicit",
+        "reason": "Morale."
+      },
+      {
+        "target": "rule-15-5",
+        "relation": "explicit",
+        "reason": "Unit size differential."
+      },
+      {
+        "target": "rule-15-0",
+        "relation": "explicit",
+        "reason": "Dice order and resolution procedure."
+      },
+      {
+        "target": "rule-15-73",
+        "relation": "context",
+        "reason": "Sequential loss lookup and sums for Engaged, Retreat and capture checks."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 1 right, §15.27 calls the last sentence incomplete. The same roll is also added (6 + 2 = 8) for retreats, surrenders and other results."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-15-28": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          28,
+          397,
+          103
+        ],
+        "verbatim": "[15.28] In Close Assault (and Probe) only, if one Player has fewer than 5 Raw Assault Points, he is considered to have zero Close Assault Points, and the Differential is determined from that figure. If each Player has fewer than 10 Raw Strength Points, the Raw Assault Strength Points are used as if they were Actual Assault Strength Points (see also Case 15.51).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "zero",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "For Close Assault and Probe only, use zero Close Assault Points for a side below 5 Raw Assault Points.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": [
+          "That side has fewer than 5 Raw Assault Points."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Determine the differential using zero for that side."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "small",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Use Raw Assault Strength Points as Actual for both players when each has fewer than 10 Raw Strength Points.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker",
+          "Non-Phasing defender"
+        ],
+        "timing": "Determining Close Assault strength",
+        "preconditions": [
+          "Both totals are strictly below 10 Raw."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Use Raw totals directly as Actual totals."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-51",
+        "relation": "explicit",
+        "reason": "Raw strength superiority can shift the differential column."
+      },
+      {
+        "target": "rule-11-33",
+        "relation": "context",
+        "reason": "Parallel zero threshold and both-below-ten wording."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "overlap",
+        "reading": "body",
+        "description": "Both tests apply when both sides have fewer than 10 Raw and at least one has fewer than 5.",
+        "alternatives": [
+          "Keep zero for any side below 5.",
+          "Use both Raw totals as Actual even below 5."
+        ],
+        "proposed": null,
+        "impact": "Changes the differential in small assaults and Probes.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-15-29": {
+    "author": "s10-assault-strength-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 23,
+        "column": 2,
+        "box_pt": [
+          219,
+          108,
+          397,
+          243
+        ],
+        "verbatim": "[15.29] There is a possibility that one or both Players do not allocate any units to Assault. In such cases the following occurs: • If the Defender/Non-Phasing Player, for any reason, allocates no units to an Assault all his units in that hex automatically retreat three hexes and earn three Disorganization Points (as if it had taken 30% losses) in addition to any DP’s earned by the move. • If the Attacker/Phasing Player does not allocate any units to Assault there is no Assault; it is ignored. This can occur only under Case 10.31 et seq;",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "none-defense",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "All defending units in the hex automatically retreat three hexes and earn three Disorganization Points as if suffering 30% losses.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Non-Phasing defender"
+        ],
+        "timing": "When no defending units are allocated",
+        "preconditions": [
+          "Defender allocates no units for any reason."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Disorganization",
+            "quantity": "3",
+            "unit": "DP",
+            "per": "defending unit in the hex in addition to movement DPs"
+          }
+        ],
+        "effects": [
+          "Retreat all units three hexes.",
+          "Add three DPs in addition to any earned by the move."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "none-attack",
+        "readings": [
+          "body"
+        ],
+        "modality": "consequence",
+        "normalized": "Ignore the assault. This possibility is limited to §10.31 and following cases.",
+        "scope": "Close Assault and Probe allocation and resolution",
+        "actor": [
+          "Phasing attacker"
+        ],
+        "timing": "When no attacking units are allocated",
+        "preconditions": [
+          "No attacking units allocated.",
+          "§10.31 et seq. applies."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No assault takes place."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-31",
+        "relation": "explicit",
+        "reason": "Mandatory attacks on Enemy ZOCs and qualifying Probes."
+      },
+      {
+        "target": "rule-6-21",
+        "relation": "incoming",
+        "reason": "References §15.29b for three DPs after 30% losses. The printed bullets here have no letters."
+      },
+      {
+        "target": "rule-15-82",
+        "relation": "context",
+        "reason": "Retreat movement, CPs and failure to retreat."
+      },
+      {
+        "target": "rule-15-87",
+        "relation": "context",
+        "reason": "Three DP consequence of actual losses of at least 30%."
+      },
+      {
+        "target": "rule-15-12",
+        "relation": "context",
+        "reason": "Pinned defenders cannot add ratings."
+      },
+      {
+        "target": "rule-15-15",
+        "relation": "context",
+        "reason": "All defenders without ammunition surrender when assaulted."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 1 middle, §10.3 exempts the non-Phasing player from that section. Page 1 right, §15.56 gives an assaulted all-Pinned defense zero strength and a two-column shift right."
+    ],
+    "issues": [
+      {
+        "id": "neither",
+        "reading": "body",
+        "description": "The introduction allows both sides to allocate nothing but the bullets give no precedence.",
+        "alternatives": [
+          "Ignore the assault with no attacker.",
+          "Apply the no-defender retreat and DPs even when neither side allocates."
+        ],
+        "proposed": null,
+        "impact": "Changes movement and Disorganization.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "special-defense",
+        "reading": "body",
+        "description": "The no-allocation rule says for any reason. All-Pinned and ammunitionless defenses have separate provisions.",
+        "alternatives": [
+          "Retreat automatically whenever no defenders are allocated.",
+          "Apply September §15.56 to all-Pinned defenses or §15.15 to ammunitionless defenses when assaulted."
+        ],
+        "proposed": null,
+        "impact": "Changes resolution, retreat and capture.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
