@@ -84,6 +84,13 @@ class CombinedRulebookTests(unittest.TestCase):
         self.assertEqual(escape('1. *a* <b> [c](d)'), r'1\. \*a\* \<b\> \[c\](d)')
         self.assertEqual(escape('    A   |  B'), '    A   |  B')
 
+    def test_map_scales_stay_with_their_sources(self):
+        expected = 'Geographical Section, General Staff No 4076. 1:100,000\n\nWorld (Africa). 1:1,000,000'
+        self.assertIn(expected, self.by_id['block-p090-l81']['text'])
+        for suffix in ('txt', 'md'):
+            for path in (DATA / 'rules' / f'campaign-notes.{suffix}', OUTPUT / f'rulebook.{suffix}'):
+                self.assertIn(expected, path.read_text(), path)
+
     def test_cross_file_cases_addenda_and_charts(self):
         get = self.by_id.__getitem__
         self.assertEqual([s['page'] for s in get('rule-54-14')['spans']], [69, 74])

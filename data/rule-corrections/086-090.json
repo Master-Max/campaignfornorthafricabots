@@ -95,5 +95,7 @@
   {"page": 90, "line": 129, "old": "War IT", "new": "War II"},
   {"page": 90, "line": 129, "old": "von ' Senger", "new": "von Senger"},
   {"page": 90, "line": 133, "old": "standard } reference", "new": "standard reference"},
-  {"page": 90, "line": 133, "old": "War IT", "new": "War II"}
+  {"page": 90, "line": 133, "old": "War IT", "new": "War II"},
+  {"page": 90, "line": 135, "old": "Geographical Section, General Staff No 4076.", "new": "Geographical Section, General Staff No 4076. 1:100,000"},
+  {"page": 90, "line": 137, "old": "1:100,000 World (Africa).", "new": "World (Africa)."}
 ]
