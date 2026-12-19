@@ -191,3 +191,17 @@ Earlier practice policies exercise individually accepted behavior. G5 covers for
 ### Default evidence for assignments
 
 2026-12-19 · The user directed all agents to use extracted documents by default. The [current exception policy](index.md#choose-evidence-first) supersedes routine scan rereading in older instructions and decision records. Blind design remains independent of the proposed solution. No gate changed.
+
+### Patch and schedule policies
+
+2026-12-19 · The lead accepted the [Clear patch policy](../bots/tests/route_patch.rs) at `51132eb` across 441 ordered cell pairs for each of three profiles. The [Land schedule policy](../bots/tests/land_turn.rs) at `095a93e` passed for clock and initiative choices with other work scripted. Both policy checks leave the live joins open. Weather-dependent routing and downstream breakdown observations remain outside these approvals.
+
+### First-stop record
+
+2026-12-19 · The lead accepted the [first-stop calculation](../engine/tests/stop_record.rs) at `6759168` for the one-tank fixture, including the numbered marker, owner repair entry and separation of usable and unspent CP. The start-hex exception, later stops, order retries, bot observations and durable history remain outside this pass.
+
+### Water and truck transfers
+
+2026-12-19 · The lead accepted [post-entry water draws](../engine/src/water.rs) at `f6e9f04` and [same-hex single-commodity truck transfers](../engine/src/trucks.rs) at `3ebb041` in isolation. Same-stage reload and a combined draw-to-dump transaction remain unverified.
+
+The ten [module exports](../engine/src/lib.rs) at `13c43d3` and allowance correction at `a858ee1` make the calculations available for testing. Wiring alone grants no acceptance. No gate changed.
