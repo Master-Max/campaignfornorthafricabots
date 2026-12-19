@@ -111,7 +111,13 @@
       "The reading copy substitutes “(addendum)” for the separate printed “(addition)” and breaks the introductory paragraph before “Even”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-information-independent-reader",
+      "at": "2026-12-19T16:00:27-05:00",
+      "outcome": "changes_requested",
+      "notes": "Verified one reading and three clauses on p. 45. Align the actor of contributors with the reporting player in combat-totals or phrase the restriction from the recipient’s perspective. Preserve the specific combat qualifications. See docs/information-review.md.",
+      "digest": "06f0ffaf4c53f0e4d24e5bf7edd0fdda59119b5d34f119db6b9085a0ea34b4de"
+    }
   },
   "addendum-3-61": {
     "author": "information-source-reader",
@@ -230,7 +236,13 @@
       "Raw OCR opens the number with a brace. The scan reads [3.61]. “Addendum” is an editorial heading in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s08-information-independent-reader",
+      "at": "2026-12-19T16:00:27-05:00",
+      "outcome": "accepted",
+      "notes": "Verified one reading and three clauses on p. 45 against the at-press context and September print. Every opposing counter attribute requires express authority. §§4.5–4.51 supply no teammate permissions.",
+      "digest": "97d5f166d513b898e56cd33e81c5c3c150025fd5dd3e45510c2b8f5abdcb1ccb"
+    }
   },
   "addendum-3-62": {
     "author": "information-source-reader",
@@ -1418,6 +1430,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-information-independent-reader",
+      "at": "2026-12-19T16:00:27-05:00",
+      "outcome": "changes_requested",
+      "notes": "Verified 12 readings and 43 clauses across p. 45 and checked September print. Preserve axis-qualifier, rating-boundary and air-defense-scope. Qualify less-detail and Replacement Point secrecy against §47.63 aggregate convoy reporting. Keep §16.51 motorization mandatory where applicable. See docs/information-review.md.",
+      "digest": "44b0eecc3d8b6963c8aceaa918752aaae977f707ac3440563a30eb3382b4f5d4"
+    }
   }
 }
