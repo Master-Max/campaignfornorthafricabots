@@ -6,7 +6,7 @@
 use crate::board::{CampaignBoard, Grid};
 use crate::calendar::CampaignDate;
 use crate::Side;
-use std::collections::BTreeSet;
+use std::collections::{BTreeMap, BTreeSet};
 
 const LAND: &str = include_str!("../fixtures/setup.tsv");
 const TRUCKS: &str = include_str!("../fixtures/setup-trucks.tsv");
@@ -84,6 +84,15 @@ pub struct FirstLine {
 pub struct Setup {
     records: Vec<Record>,
     trucks: Vec<FirstLine>,
+    // Proposals never replace the printed alternatives in Record.
+    proposed: BTreeMap<&'static str, &'static str>,
+}
+
+/// An owner-bound planning handle. The host supplies the authenticated
+/// side. A proposal contains only the owner's front ID and desired hex.
+pub struct CityPlanner<'a> {
+    setup: &'a mut Setup,
+    side: Side,
 }
 
 pub struct Seat<'a> {
@@ -169,6 +178,13 @@ impl Setup {
 
     pub fn seat(&self, side: Side) -> Seat<'_> {
         Seat { setup: self, side }
+    }
+
+    pub fn city_planner(&mut self, authenticated: Side) -> CityPlanner<'_> {
+        CityPlanner {
+            setup: self,
+            side: authenticated,
+        }
     }
 
     // The generated data are compiled in. Never parse a client-supplied roster.
@@ -286,6 +302,7 @@ impl Setup {
         Ok(Self {
             records,
             trucks: pools,
+            proposed: BTreeMap::new(),
         })
     }
 }
@@ -307,6 +324,14 @@ impl<'a> Seat<'a> {
             .ok_or(Error::Unknown)
     }
 
+    /// Last provisional city selection for this owner's unit only.
+    pub fn proposed_city(&self, front: &str) -> Result<Option<&'static str>, Error> {
+        if !matches!(self.find(front)?.placement, Placement::City(_)) {
+            return Err(Error::NotCityChoice);
+        }
+        Ok(self.setup.proposed.get(front).copied())
+    }
+
     /// §59.2 validate one owner's city selection. A proposal only, pending
     /// stacking, formation and truck assignment. No area or movement authority.
     pub fn choose_city(&self, front: &str, hex: &str) -> Result<&'static str, Error> {
@@ -317,6 +342,18 @@ impl<'a> Seat<'a> {
             .split(',')
             .find(|&id| id == hex)
             .ok_or(Error::OutsideArea)
+    }
+}
+
+impl CityPlanner<'_> {
+    /// Revise one private proposal after validating ownership and the
+    /// printed alternatives. This leaves stacking and deployment pending.
+    pub fn propose(&mut self, front: &str, hex: &str) -> Result<(), Error> {
+        let owner = self.setup.seat(self.side);
+        let destination = owner.choose_city(front, hex)?;
+        let id = owner.find(front)?.front().ok_or(Error::Unknown)?;
+        self.setup.proposed.insert(id, destination);
+        Ok(())
     }
 }
 
@@ -585,6 +622,86 @@ mod tests {
             [Some(1000), Some(3000), Some(4000), None]
         );
         assert_eq!(axis.supplies()[3].points, [None, Some(250), Some(50), None]);
+    }
+
+    #[test]
+    fn all_city_proposals_remain_private_revisable_and_provisional() {
+        // §60.41 names five Alexandria units, four Cairo units and the
+        // Australian division in training, which may also choose Helwan.
+        let cities = [
+            "E3613", "E3714", "E1730", "E1829", "E1830", "E1930", "E1931", "E1430",
+        ];
+        let matrix = [
+            ("s05-r05-c11", 0..2),
+            ("s05-r05-c12", 0..2),
+            ("s05-r09-c13", 0..2),
+            ("s05-r09-c12", 0..2),
+            ("s05-r10-c11", 0..2),
+            ("s07-r07-c18", 2..7),
+            ("s08-r08-c03", 2..7),
+            ("s07-r06-c16", 2..7),
+            ("s07-r03-c20", 2..7),
+            ("s08-r07-c07", 2..8),
+        ];
+        let mut setup = Setup::opening().unwrap();
+        let mut replay = Setup::opening().unwrap();
+        let mut accepted = Vec::new();
+        assert_eq!(
+            setup
+                .seat(Commonwealth)
+                .owned()
+                .filter(|r| matches!(r.placement, Placement::City(_)))
+                .count(),
+            matrix.len()
+        );
+        for (id, choices) in matrix {
+            let mut last = None;
+            for (i, &hex) in cities.iter().enumerate() {
+                assert_eq!(setup.seat(Commonwealth).proposed_city(id), Ok(last));
+                assert_eq!(setup.seat(Axis).proposed_city(id), Err(Error::Unknown));
+                assert_eq!(
+                    setup.city_planner(Axis).propose(id, hex),
+                    Err(Error::Unknown)
+                );
+                let result = setup.city_planner(Commonwealth).propose(id, hex);
+                if choices.contains(&i) {
+                    assert_eq!(result, Ok(()));
+                    accepted.push((id, hex));
+                    last = Some(hex);
+                } else {
+                    assert_eq!(result, Err(Error::OutsideArea));
+                }
+                assert_eq!(setup.seat(Commonwealth).proposed_city(id), Ok(last));
+            }
+        }
+        assert_eq!(accepted.len(), 36);
+        for (id, hex) in accepted {
+            replay.city_planner(Commonwealth).propose(id, hex).unwrap();
+        }
+        for (id, hex, error) in [
+            ("s05-r05-c11", "e3714", Error::OutsideArea),
+            ("s05-r05-c11", "E3714 ", Error::OutsideArea),
+            ("s07-r06-c12", "E1730", Error::NotCityChoice), // fixed
+            ("s05-r07-c18", "E1730", Error::NotCityChoice), // deferred
+            ("s07-r07-c14", "E1730", Error::NotCityChoice), // area
+            ("s07-r03-c06", "E1730", Error::Unknown),       // ambiguous
+            ("s01-r08-c10", "E1730", Error::Unknown),       // opposing
+            ("bogus", "E1730", Error::Unknown),
+        ] {
+            assert_eq!(
+                setup.city_planner(Commonwealth).propose(id, hex),
+                Err(error)
+            );
+        }
+        assert_eq!(setup.proposed, replay.proposed);
+        assert_eq!(setup.proposed.len(), 10);
+        assert_eq!(setup.records, Setup::opening().unwrap().records);
+        assert_eq!(setup.trucks, Setup::opening().unwrap().trucks);
+        assert!(setup
+            .seat(Commonwealth)
+            .find("s08-r07-c07")
+            .unwrap()
+            .in_training());
     }
 
     #[test]
