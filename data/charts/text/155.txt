@@ -1,0 +1,60 @@
+                       Benghazi     Garrison      (Hex:   A4827)     (a)
+                       Basic  Morale:   —3
+                                                                         Counter              ID                                                             .
+                       Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives
+                                  II Libyan   Coastal  Defense   Bn      HLibCD               x          N                                                  D
+                                  VI  Coastal   Defense                  VIUCD                tt         6x  ‘TV’ Light AA                                  D
+                                  Arty/AA    Group
+                                  XX   Corps  Artillery  Regt            XX   Cp               Il        6 x  100/17  Howitzer                              D
+                                  VII/H    Engineer.  Bn                 VIL/T                bb         N                                                  D
+                      ° Notes:
+                        a= The  two coastal artillery groups at Benghazi (II and III) possess- against land forces.  As  Commonwealth      ships may   not  reach        *
+                        ed  emplaced  guns  that  were  faced seaward   and  could  not fire  Benghazi, these units were not inchidéed in CNA.
+                        The   Tobruk     Garrison     (Hex:    C4807)
+                        Basic Morale:    —3
+                                                                          Counter              ID
+                        Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives
+                                   3ist Gaf  S di   C HQF                 31 GaF               f          N                                                  D
+                                     1/31   Gaf S$ diC   Bn               I                    x          N                                                  D
+                                     TI/3i  Gaf  S$ diC  Bn               i]                   x          N                                                  D
+                                     IlI/31  Gaf  S  diC  Bn              ul                   x          N                                                  D
+                                   32nd  Gaf  S$ di  C HQE                32 GaF               f          N                                                  D
+                                     1/32   Gaf S  di C  Bn               I                    Vv         N                                                  D
+                                     11/32  Gaf  §  diC  Bn               UW                   v          N                                                  D
+                                     IlI/32  Gaf  S  di  C Bn             Ul                   Vv         N                                                  D
+                                   Marine   Regimental    HQ              Marines               f         N                                                  D
+                                      Ist Marine  Bn                      i                    x          N                                                  D
+                                     2nd  Marine    Bn                    2                    x          N                                                  D
+                                     3rd  Marine   Bn                     3                    x          N                                                  Dp
+                                   XXXI    Libyan   Coast  Def  Bn        XXXILID              x          N                                                  D
+                           a       31 Gaf  S  di C Artiglieri
+                                     5th  Artiglieri Regt                 Vv                    mm        2x  100/17   Howitzer                              D
+                                     6th  Artiglieri Regt                 VI                    mm        2x  149mm    Vichy   French   Gun                  D
+                                     7th  Artiglieri Regt                 VIE                   mm        2x  149/13   Howitzer                       .      D
+                           b       Tobruk   Coastal   Defense   Arty
+                                      Ist Tobruk   CD   Arty  Group)    = 1/TbrkCD             pp         2x  149/13   Howitzer                              D
+                                     2nd   Tobruk   CD   Arty  Group)     2/TbrkCD              pp        6 x (4) 100/17   Howitzer,                         D
+                                                                                                          6x  ‘I? Light  AA
+                                     8rd  Tobruk    CD  Arty  Group       3/TbrkCD              pp        4x  75/18   Gun-Howitzer,                          D
+                                                                                                          8x‘P    Light  AA
+                                     4th  Tobruk    CD  Arty  Group       4/TbrkCD              pp        6 x (2) 105/28   Gun,                              D
+                                                                                                          4x‘T’   Heavy   AA
+                                      Sth Tobruk    CD  Arty  Group     = 5/TbrkCD             pp         6x  (2) 149/13   Howitzer,                         D
+                                                                                                          2x‘     Heavy   AA
+                                     Tobruk    Light  AA   Bn             TbrkLt                Ss        8x  ‘IT’ Light AA                                  D
+                           c       The  San  Giorgio                      San  Giorgio
+                        Notes:
+                        a=There   is no  headquarters  for these artillery regiments as this   Points may  be added  to these units. (5) All of the artillery and anti-
+                        would  permit  greater flexibility than actually occurred during the   air TOE    Strength  Points  initially listed for the units  have  a
+                        campaign.  The  three artillery units are not part of the 31st Gaf Sdi Capability  Point   Allowance   of  zero  Capability  Points.  They
+                        C Infantry Regiment.                                                   possess a CPA    of 10 for combat   purposes  during an  Operations
+                        b=The    five artillery and one  anti-aircraft units of the Tobruk     Stage. No  more than one anti-air TOE  Strength Point may  be added
+                        Coastal Defense  Artillery possess the following characteristics. (1)  ©  @8Y  One of the six units during any  Operations  Stage. (6) The
+                        All of the  artillery TOE  Strength Points  are emplaced   and  may    anti-air TOE  Strength Points initially listed for the six units are not
+                        never be moved.   (2) All of the artillery TOE Strength Points  may    emplaced  and  may be motorized  by truck points.
+                        fire at Commonwealth    warships  (they are considered  to be ‘‘for-   ¢=The   San  Giorgio  was  an old Italian cruiser that was partially
+                        ward’’). The  numbers  in parentheses for the 2nd, 4th, and Sth CD   — sunk in Tobruk  harbor.  It partially blocks the harbor, but may free-
+                        Artillery Groups  indicate the number   of TOE   Strength Points  of _ ly fire at Commonwealth    warships (it is ‘‘forward’’) and airplanes
+                        the emplaced  guns  that may  barrage  land targets. (3) No artillery  using its barrage and  anti-air ratings respectively. It may not bar-
+                        TOE   Strength  Points may  participate in assault nor  may  any be  _ rage land targets nor may  it ever be attacked by land units. It may
+                        destroyed  as a result of  assault. (4) No  artillery TOE  Strength    not be refloated, although it may be destroyed.

@@ -1,0 +1,118 @@
+     |   8
+                (22.44,    DESTROYED             TANKS       REPAIR       TABLE
+                                              Axis  Repair  Facility               CW   Repair   Facility
+                DIE      Field      German        italian    Commonwealth            All Nationalities
+                i          R            R            R               R                       R
+                2     -    -            R            R                R                      R
+                3          ~            R            -                -                       -
+                4          -      .     -            -                -                       -
+                5          -            -            J                -                       -
+                6,7        -            J            J                J                       J
+                Add  one to the die roll if attempting repair through use of a Minor Repair Facility. Field:
+                Repair  in the Field. May   only  be attempted   by a Tank   Delivery  Squadron   on  Com-
+                monwealth   tanks  and the Mcbile   Tank  Recovery  Squadron   on  German   tanks.  R= The
+      °         tank TOE   Strength  Point is repaired.  J=The  tank TOE   Strength Point  is Junked (lost).
+                -=No    effect (may attempt repair again  on another  Op. Stage.).
+                    [22.8]    BROKEN         DOWN        VEHICLE         REPAIR        TABLE
+                                              Field                             Repair  Facility
+                    DIE      Truck      AC/R       Tank/SPA/TD              Temporary        Major
+      ‘             0,1         2          I             25%                    50%           75%
+                    2           1          0             10%  *                 33%           50%
+                    3           0          0              10%  *                25%           50%
+                    4           0          0              10%*                  25%           50%
+                    5           0          0               0%                   10%   *       33%                    \
+                    6           0          0               0%                   10%*          33%
+                    7          na         na               na                   10%*          25%
+                    8          na         na              na                    10%*          10%
+                    Field, Repair  Facility=The   place in  which  the repair attempt  is being made;                |
+                    AC/R=    Armored    Car/Recce;  SPA=Self-propelled     Artillery; TD=Tank     Des-               i
+                    troyer,   i= One Light or Medium   Truck  Point is repaired;  2= One Heavy  Truck                |
+                    Point  (or any combination   of Medium   and  Light Truck  Points equal  to two) is
+                    repaired.                                                                                        |
+                    AC/R:   | TOE  Strength  Point of either armored cars or recce is repaired. %: That              i
+                    percentage  of that type of vehicle is repaired, rounding fractions up. 10%  * = If              i
+                    only attempting  to repair a single TOE Strength Point, treat as a 0% (zero) result.             i
+                    Die  Roll Modifications:  Subtract one  from  the die roll if attempting to repair a             /
+                    broken  down   tank in the same  hex as Tank  Delivery Squadron   or Mobile  Tank                |
+                    Repair  Squad.  Add  one to the die roll if the Facility is in a Major City hex whose            |
+                    Fortification Level is at present two. Add two  to the die roll if attempting repairs            :
+                    at arepair facility in a Major City hex whose Fortification Level is at present one              i
+                    or zero.                                                                                         i
+                     (29.7)   FOUL      WEATHER           LOCATION           TABLE
+                    DIE                           i         2          3          4         5          6
+                    Map    Sections           A,B       Cc,D      D,E*         B,C       B,D     B,C,D
+                    Map   Sections=  The  map  sections on which  the Sandstorm   or Rainstorm   appear.
+                    Normal   Weather   occurs on  the unaffected map  sections. *=  A Sandstorm   occur-
+                    ting on a (Nile) Delta hex is treated as Normal Weather.   Note: Sandstorms   do not             ;
+                    extend  north of the coastal hexes.
+
+      (27.91)     DESERT       RAIDER
+                  RAIDS      TABLE
+      Target: Water  Pipeline
+      Die I...4: Target destroyed
+      Die 5,6: No effect
+      Notes:  Each Desert Raider  is limited to one at-
+      tempt  per OpStage.
+      Target: Airfield
+      Die 1,2: Reduce  one level of effectiveness
+      Die 3...6: No effect
+      Notes:  May  not be raided  if any combat units
+      are  present. An   airfield may  not  be raided
+      more  than once per Game-Turn.*
+      Target: Airplanes  on the ground
+      Die  1,2: 10%  of the planes are destroyed, the
+      planes being determined  by the raiding Player
+      Die 3...5: No effect
+      Die   6:  Planes   unaffected,   desert   raider
+      eliminated.
+       Notes: May  not  be raided if combat  units are
+      present. Flying boats are never affected by raid
+       results. *
+       Target: Rommel
+       Notes: Only  by  Commonwealth     Long  Range
+       Desert Groups. See Raid  on Rommel   Table.
+       Target: Supply dump  with combat  units in hex
+       Notes: Roll two dice. If the dice sum is equal to
+       or greater than  the total Raw   Close Assault
+       Defense   Points  (ignore   parentheses  when
+       calculating strength) of the combat units in the
+       hex the desert raider  survives and  attacks as
+       below. If the dice sum is less than the total Raw
+       Defensive  Close  Assault  Points,  the  desert
+       raider is eliminated.
+       Target: Supply  dump  with  no combat  units in
+       hex or one in which  the desert raider survived
+       Die 1,2: 10% of supplies in the dump destroyed
+       Die 3...5: No effect
+       Die 6: Supplies unaffected. If there are combat
+       units present, the desert raider is eliminated.
+       Notes: If the desert raider completes  the raid
+       without being  eliminated, the opposing  Player
+       must  inform  the raiding Player  if the supply
+       dump  is real, anon-dump,  ora dummy.
+       Target: Trucks in convoy
+       Die 1,2: 1 Truck  Point eliminated. The  raided
+       Player  determines  the  type of  Truck  Point
+       eliminated, the raiding Player then determines
+       the cargo  carried  eliminated,  with Replace-
+ i     ment Points  named  only if unavoidable.
+ i     Die 3...5: No effect
+       Die 6: Trucks  unaffected. If any of the trucks
+ i     in  that  convoy   are  transporting   infantry
+       Replacement   Points, roll one die again. If a 5
+ i     or 6 is rolled, the desert raider is eliminated.
+       Notes:  If all of the trucks in the convoy  are
+ |     transporting infantry Replacement   Points, the
+ |     desert raider is eliminated without the raiding          ;
+ |     Player determining  if the trucks are affected.
+       GENERAL      NOTES:    All raids require the ex-
+       penditure  of 5 CP’s  by the desert raider. No
+ |     target ina Major  City hex may  be raided. *The
+ |     raiding Player may  combine   attacks on an air-
+ |     field and the planes on the ground  in that hex
+ |     into a single raid. The  desert raider must ex-
+ |     pend  10 CP’s. The  results of ‘‘both’’ raids are
+ |     determined  separately with the airfield attack-
+ |     ed  first. No desert  raider may   perform  the
+ }     same  raid in the same  hex or attack the same
+       truck convoy  more  than once per OpStage.

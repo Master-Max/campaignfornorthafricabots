@@ -1,0 +1,68 @@
+                                                                                                                                                                                      |
+                  [4.46c]    GERMAN          UNIT      CHARACTERISTICS                  CHART                                      Close                                              |
+                                           ID                       Anti-                    Anti-        Vulner-     Armor        Assault     Maximum                                |
+                  Unit  Type               Code         CPA         Air          Barrage     Armor        ability     Prictn       Off/Def     TOE
+                  Headquarters             a            60          -            ~           ~            ~           ~            -           -                                      |
+                                           b*           30          -            -           -            -           -            -           -
+                                           c            307         -            -           -            -           -            -           _
+                                                                    may   assign  one  tank TOE    Strength   Point                            ()
+                                           d            30t         -            -           -            -           -            -           -
+                                                                    may   assign  one  artillery TOE   Strength  Point                          1
+                                           e*           30           1           ~           -            -           -            0/()          3
+                  Tank   Bn-Eq             f            25          -            -           -            -           -            -           -
+                                                                    may   assign  up  to fifteen tank  TOE   Strength   Points                  15
+                  Infantry   Bn-Eq         g            25          ~            -           -            -           -            3/2.        7
+                                           h            10          -            -           -            -           -            3/5         7
+                                                                    may   assign  one  paradropable    artillery
+                                                                    TOE    Strength  Point
+                                           j            104+        ~            -            I           -           1            2/2         7
+                                                                                                                                                                                      |
+                                           k            10+         -            -           -            -           -            2/2          7                                     |
+                                           ]            10          -            -           -            ~           -            1/2          7
+                                            m           10+         -            -            -           -            -           2/2          4
+                                            n            8+         -            -            -           -            -           4/6          9                                     |
+                                            p            8+          1           -            1           -            -           5/7          4                                     |
+                                            q            8+         -            -            -           -            -           4/6          4
+                  Infantry   Coy-Eq         r           25           -           ~            -           -            -           1/1          1                                     |
+                                            $           10           -           -            -           -            -           2/2          2
+                                            t           8            1           -            -           -            -           5/7          1
+                  Artillery  Bn-Eq          u           20           -           -            -           -            -           -            -
+                                                                             may   assign up  to six artillery TOE   Strength   Points          6
+                                            Vv          20           -           -            -           -            -           *            -
+                                                                            may  assign  up  to three  artillery TOE   Strength   Points        3
+                  Artillery  Coy-Eq         Ww          20           -           -            -           -            -           -            -
+                                                                                may   assign  one  artillery TOE   Strength   Point             1
+                   Anti-tank   Bn-Eq        x           20           -           -            -           -            -           -            -
+                                                                           may   assign up  to eight  anti-tank  TOE    Strength  Points        8
+                                            y           20           -           ~            =           ~            -           -            -
+                                                                            thay  assign  up  to six anti-tank  TGE   Strength   Points         6
+                  Light  Anti-air          Z            15**         -           -            -           -            -           -            -
+                     Bn-Eq                                              may  assign  up  to three light anti-air  and  three artillery TOE
+                                                                                                 Strength   Points                              6
+                                            aa          15           -           -            -           -            -           -            -
+                                                                        may   assign  up to twelve  light anti-air  TOE   Strength   Points     12
+                                            bb          15           -           -            -           -            -           -            -
+                                                                          may   assign  up  to six light anti-air TOE   Strength   Points       6
+                  Heavy    Anti-air         ce          15           -           -            -           -            -           -            -
+                                                                         may  assign  up  to four  heavy  anti-air  TOE   Strength   Points     4
+                   Bn-Eq                    dd           15
+                                                                         may   assign  up to  two  heavy  anti-air TOE    Strength  Points      2
+                   Reconnaissance           ee           45          -            -           1           -            2            3/3         8
+                      Battalion-Eq
+                                            ff           45          -            -           -            -           1            3/2         8
+                   Engineer   Bn/Coy-Eq     gg           25          -            -           -            ~           -            0/()        ()
+                   CPA=Capability     Point  Allowance.  Anti-Air=   Anti-Air Rating.     TOE   Strength Points assigned. {The  unit, when  being transported
+                   Barrage=   Barrage   Rating.  Anti-Armor=Anti-Armor        Rating.      by truck/motorization  points, is considered to be in halftracks (see
+                   Vulnerability  = Vulnerability Rating. Armor  Prtetm=  Armor  Pro-      Case  14.88) In all other situations, the unit’s Armor  Protection
+                   tection Rating. Close  Assault Off/Def  = The  respective Offensive     Rating does not exist. + =The   unit was historically supplied with
+                   and Defensive  Close Assault  Ratings. Maximum    TOE  = The  max-      enough  trucks to entirely motorize its components.  If motorized,
+                   imum   number  of TOE   Strength Points  that the unit may contain.     only the units  Capability Point  Allowance   changes  during  the
+                   Note  that this may be exceeded  only due to the unit’s arrival TOE     period of its motorization  (unless it is ID Code ‘‘j’? — see ‘‘t”’
+                   Strength.  -=Not     applicable  (e.g., an  infantry  unit has   no     above).
+                   Vulnerability  and may   therefore not be  harmed  by  Anti-Armor       Notes:  1) Beginning   with  the  1/39  Game-Turn     “‘ff’’ recon-
+                   fire). ()= May  not use that Rating if there are any units in that hex  —_naissance units may be upgraded (see Case 20.5). 2) Beginning with
+                   possessing Ammo    and non-parenthesized   numbers  for that rating.    the 1/75 Game-Turn,   all German   battle groups and certain head-
+                   Note  that replacement  points do  not prevent the unit from  using     quarters may be augmented   by anti-tank TOE   Strength Points (see
+                   this rating. *This headquarters  may  be eligible for augmentation      Case  19.8). 3  Units  with  ID  Codes   of “ee”   and  ‘ff?  have
+                   by anti-tank  TOE  Strength  Points (see Case 19.8). **The  unit re-    Breakdown   Adjustment   Rating  of 1 Left.
+                   tains this Capability Point Allowance  regardless of the CPA of the

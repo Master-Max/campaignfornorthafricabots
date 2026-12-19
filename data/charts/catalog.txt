@@ -1,0 +1,89 @@
+91 Counter sections 1 and 2
+92 Counter sections 3 and 4
+93 Counter sections 5 and 6
+94 Counter sections 7 and 8
+95 Counter section 9, front and back
+96 [6.3] Capability point expenditure summary | [15.53] Organization size close assault modifications | [16.6] Patrol survival
+97 [7.2] Initiative ratings | [9.4] Stacking point values | [11.4] Land combat calculations | [12.6] Barrage against land units
+98 [14.6] Anti-armor fire combat results | [15.89] Prisoners captured | [27.93] Special Air Service Brigade raid | [16.7] Patrol reconnaissance | [16.8] Objective loss
+99 [15.79] Close assault combat results
+100 [17.4] Morale modifier | [17.6] Training | [52.8] Poisoning and sweetening wells | [40.8] Strafing
+101 [19.5] Maximum attachment | [39.5] Aircraft mission summary | [29.61] Weather
+102 [20.3] Replacement point conversion | [21.38] Breakdown | [22.15] Vehicle repair supply costs
+103 [22.44] Destroyed tanks repair | [22.8] Broken down vehicle repair | [29.7] Foul weather location | [27.91] Desert raider raids
+104 [24.17] Construction
+105 [24.18] Demolition | [35.23] Squadron capacity | [38.37] Aircraft refit | [45.6] Pilot and plane recovery
+106 [40.4] Scramble | [42.27] Air reconnaissance of land units | [41.39] Mining harbor by plane | [45.4] Air-air combat maneuver adjustment | [45.5] Tacair kill | [49.19] Fuel consumption | [46.4] Flak adjustment
+107 [41.5] Air bombardment and secondary barrage targets
+108 [41.5] Air bombardment key | [46.3] Anti-aircraft combat results | [50.2] Ammunition consumption rates | [58.5] Abstract truck loss
+109 [52.7] Water availability | [54.12] Supply dump capacity | [54.17] Supply dump demolition | [54.2] Truck characteristics
+110 [54.5] Equivalent weights | [55.3] Port capacity and efficiency level
+111 Index to common charts and tables
+112 [4.44A] Commonwealth aircraft characteristics, fighters and fighter-bombers
+113 [4.44A] Commonwealth aircraft, bombers, flying boats, transports and reconnaissance
+114 [4.43a] Commonwealth land unit reinforcement schedule
+115 [4.43a] Commonwealth land unit reinforcements, continued and notes
+116 [4.44B] Commonwealth organization at arrival, key and 1st Armored Division
+117 [4.44B] British 2nd and 7th Armored Divisions
+118 [4.44B] British 8th Armored and 44th (Home Counties) Infantry Divisions
+119 [4.44B] 10th Armored, 50th (Northumbrian) Infantry and 1st Army Tank Brigade
+120 [4.44B] 51st (Highland) and 70th Infantry Divisions
+121 [4.44B] 22nd Armored Brigade, Selby Force, Matruh, 22nd Guards Brigade and anti-tank regiments
+122 [4.44B] Unassigned armor and British infantry units
+123 [4.44B] Unassigned artillery units
+124 [4.44B] Unassigned anti-aircraft units and 6th Australian Division
+125 [4.44B] 9th Australian Division and 18th Australian Brigade
+126 [4.44B] 4th Indian Division and 3rd Indian Motorized Brigade
+127 [4.44B] 5th Indian Division and unassigned Indian units
+128 [4.44B] 10th Indian Division, 18th Indian and 161st Indian Motor Brigades
+129 [4.44B] 2nd New Zealand Division and unassigned South African units
+130 [4.44B] 1st South African Infantry Division and unassigned New Zealand units
+131 [4.44B] 2nd South African Infantry Division and 1st Free French Brigade
+132 [4.44B] 2nd Free French, Greek and Polish brigades and unassigned Allied units
+133 [4.46a] Commonwealth unit characteristics
+134 [4.46a] Commonwealth unit characteristics, continued and key
+135 [19.31] Commonwealth formation organization
+136 [4.46b] Italian unit characteristics
+137 [4.46c] German unit characteristics
+138 [4.47] Commonwealth tank and gun characteristics
+139 [4.48] Italian tank and gun characteristics
+140 [4.49] German tank and gun characteristics
+141 [20.78] Commonwealth production system | [20.78A] Truck production | [20.78B] Infantry production | [20.78C] Production chart | [27.54] Raid on Rommel
+142 [30.6] Commonwealth fleet reinforcement schedule | [32.47] Commonwealth simplified supply availability | [34.86] Commonwealth pilot arrival | [42.53] Air reconnaissance of Axis naval convoys
+143 [34.84] Commonwealth airplane reinforcement and squadron withdrawal
+144 [4.44b] Italian aircraft characteristics | [4.44c] German aircraft characteristics
+145 [4.44b] German aircraft characteristics, continued | [4.43b] Axis land unit reinforcement schedule
+146 [4.43b] Axis land unit reinforcements, continued and notes
+147 [4.44b] Italian organization at arrival, key and Ariete
+148 [4.44b] Littorio, 1st and 2nd Libyan Divisions
+149 [4.44b] Libyan Tank Command, Pistoia and Sabratha
+150 [4.44b] Gruppo Maletti and Pavia
+151 [4.44b] Bologna and Trieste
+152 [4.44b] Savona and Brescia
+153 [4.44b] Catanzaro and Trento
+154 [4.44b] Giovani Fascisti, Folgore, reconnaissance and Saharan detachment
+155 [4.44b] Benghazi and Tobruk garrisons
+156 [4.44b] Bardia and Derna garrisons
+157 [4.44b] Giarabub oasis, minor garrisons and unassigned armored units
+158 [4.44b] Assigned units without a parent formation, battle groups, infantry and reconnaissance
+159 [4.44b] Unassigned gun units and 3rd CCNN Division
+160 [4.44b] Italian Blackshirt units, 1st and 2nd CCNN Divisions
+161 [4.44b] 4th CCNN Division and unassigned Blackshirt units
+162 [4.45c] German organization at arrival, 5th Light (later 21st Panzer) and Sonderverband 288
+163 [4.45c] 15th Panzer Division and 300th Oasis Battalion
+164 [4.45c] 164th Light Afrika, Fallschirmjäger-Brigade Ramcke and unassigned infantry
+165 [4.45c] Kampfgruppen headquarters and non-divisional artillery
+166 [4.45c] Unassigned anti-air units and 90th Light Division
+167 [4.46a] Commonwealth unit characteristics
+168 [4.46a] Commonwealth unit characteristics, continued and key
+169 [4.46b] Italian unit characteristics
+170 [4.46b] Italian unit characteristics, continued and key
+171 [4.46c] German unit characteristics
+172 [4.48] Italian tank and gun characteristics
+173 [4.49] German tank and gun characteristics
+174 [19.32] Italian formation organization
+175 [19.33] German formation organization
+176 [20.66] Axis replacement pool and German and Italian production | [20.66a] Axis truck production
+177 [30.46] Chariot raid | [32.46] Axis simplified supply availability | [32.66] Simple Axis naval convoy bombing | [34.85] Axis airplane reinforcement
+178 [44.5] Maltese air facility construction | [34.89a] Italian pilot arrival | [34.89b] German pilot arrival | [44.41] Axis strategic airforce commitment | [44.42] Axis Malta availability
+179 [56.4] Axis naval convoy level | [56.5] Axis naval convoy capacity | [4.47] Commonwealth tank and gun characteristics

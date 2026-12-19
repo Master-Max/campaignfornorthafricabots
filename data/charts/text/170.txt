@@ -1,0 +1,59 @@
+                                                                                                                                           Close
+                                                   ID                       Anti-                    Anti-        Vulmer-     Armor       Assault      Maximum
+                          Unit  Type               Code         CPA         Air         Barrage      Armor        ability     Prictn       Off/Def     TOE
+                          ArtilleryBn-Eq           ij           15          -           -            -           -            -           ~            -
+                                                                may  assign  up  to twelve  artillery TOE   Strength   Points                          12
+                                                   kk           rr                                               ef                       -            -
+                                                                may  assign  up  to nine  artillery TOE   Strength  Points                             9
+                                                                & up  to three  Heavy   AA   or up  to three  Light  AA                                +3
+                                                                TOE   Strength   Points
+                                                   i            15          -           -            ~           -            ~           -            -
+                                                                may  assign  up  to nine  artillery TOE   Strength  Points                             9
+                                                   mm           15          -           -            -           -            -           -            -
+                                                                may  assign  up  to four  artillery TOE   Strength  Points                             4
+                          Artillery  Coy-Eq        nn           18          ~           -            ~           ~            -           -            ~
+                                                                may  assign  one  artillery TOE   Strength  Point                                      1
+                                                   pp            0          -           -            -          _             -           -            -
+                                                                the emplaced   guns   and  may  assign  up  to eight anti-air TOE
+                                                                Strength  Points                                                                       8AA
+                          Anti-tank   Bn-Eq        aq           15          -           -            -           -            -           -            -
+                                                                may  assign  up  to six anti-tank  TOE   Strength   Points                             6
+                          Anti-tank   Coy-Eq    ©  rr           15          -           -            -           -            -           -            -
+                                                                may  assign  up  to two  anti-tank  TOE    Strength  Points                            2
+                          Anti-air  Bn-Eq          88           15          -           -            -           -            -           -            -
+                                                               may   assign  up  to eight Light  anti-air TOE    Strength  Points                      8
+                                                   tt           15          ~           -            -           -            -           -            -
+                                                               may   assign  up  to six anti-air TOE   Strength   Points                               6
+                          Anti-air  Coy-Eq         uu           15          -           -            -           -            -           -            _
+                                                                may  assign  up  to three anti-air TOE    Strength  Points                             3
+                          Recce   Bn-Eq            vv          45           -           -            1           -            1           3/2          6
+                                                   ww          45           -           -            -           ~            1           3/2          6
+                                                   XX           35          -           -            -           -            -            1/2         3
+                                                   yy           15          -           -            -           -            -           W/i          5
+                                                   ZZ           10          -           -            -           -            -            1/1         5
+                          Reconnaissance           aaa         25           -           ~            -           -            -           4/3          i
+                             Company-Eq                                                                                                                                               |
+                          Engineer                 bbb         25           -           -            -           -            -           0/(1)        (1)
+                             Battalion-Eq
+                          CPA=Capability     Point  Allowance.   AA=  Anti-Air  Rating. Bar-   motorized,  only  the unit’s Capability Point  Allowance   changes
+                          rage=Barrage      Rating.     Anti-armor=Anti-armor        Rating.   during the period  of its motorization.
+                          Vulnerability  = Vulnerability Rating. Armor   Protection=  Armor    Notes:  1) Beginning with  1/39  Game-Turn    ‘ww’ reconnaissance
+                          Protection Rating.  Close Assault Off/Def  = The respective Offen-   units may be upgraded  (see Case 20.5). 2) Beginning with  the 1/75
+                          sive and Defensive  Close Assault  Ratings. Maximum    TOE=The       Game-Turn,    all Italian Battle Groups  and certain headquarters
+                          maximum    number  of TOE   Strength Points that the unit may con-   may  be augmented    by anti-tank TOE   Strength  Points (see Case                     |
+                          tain. Note  that this may  be exceeded  only due  to the unit’s ar-  19.8). 3) ‘vv’ ID Code   units are comprised  of Autoblinda   41’s;                    |
+                          rival/deployment   TOE  Strength,  -~=Not  applicable (e.g., an in-  ‘ww’  ID Code  units are comprised   of Autoblinda  40’s. Units  of
+                          fantry unit has no Vulnerability and may  therefore not be harmed    both ID  Codes possess a BAR   of | Left. 4) All units deployed/ar-                    |
+                          by Anti-armor   fire). () = May not use that rating if there are any riving with Heavy   Anti-air TOE   Strength  Points possess  75/46                     |
+                          units in  that hex  that  possess Ammo     and  non-parenthesized    anti-aircraft guns (see Italian Tank & Gun Characteristics Chart).                     |
+                          numbers  for that rating. Note that replacement  points do not pre-  5) “‘t’’ ID Code units only possess and Armor  Protection Rating if                    |
+                          vent  the unit from   using this rating. *=The    unit retains this  they are being transported by  truck/motorization  points, the unit                    \
+                          Capability  Point Allowance   regardless of the CPA    of the TOE    then  being considered   to be  mounted   in halftracks  (see Case                     '
+                          Strength  Points assigned.  + = The unit was  historically supplied  14.88).
+                          with  enough   trucks  to entirely  motorize  its components.    If                                                                   .
+                                                                                                                                                                                      |
+                                                                                                                                                                                      |
+                                                                                                                                                                                      |
+                                                                                                                                                                                      |
+                                                                                                                                                                                      |
+                                                                                                                                                                                      |

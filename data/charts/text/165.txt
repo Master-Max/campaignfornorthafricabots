@@ -1,0 +1,55 @@
+                       Kampfgruppen          HQ’s     (a)
+                       Basic   Morale:  That  of the attached  units
+                       ID  Code:  b
+                        Notes:
+                        a=Kampferuppen     were  ad hoc  formations  (brigade-level) of vir-   1. A  Kampfgruppe   is formed simply  by attaching a German  unit to
+                        tually every type and combination  of units. They were  formed  for    it, thereby creating the unit.
+                        specific missions,  and   reflected  the  incredible  German    ad-
+                        ministrative/organizational flexibility. German  units rarely stayed   2. The  Kampfgruppe    counter  must be  removed  (disbanded)  when
+                        in division formation in Africa, and the use of Kampfgruppen    was  _ detaching  the final German  unit (elimination through combat  does
+                        prevalent. The Kampferuppen    headquarters  listed below arearan-   _— not apply). In such a situation any remaining Italian units must be
+                        dom   selection of actual  groups  formed   during  the  campaign:      detached and  any remaining  anti-tank TOE  Strength Points assign-
+                        Gruppe  Badde,   Gruppe   Bach  (Bach), Gruppe   Dedeking,  Kamp-       ed to the headquarters become replacement  points.
+                        feruppe Fischer, Kampfgruppe    Graf  (Graf), Kampfgruppe   Kaiser,
+                        Kampfgruppe   Knabe   (Knabe),  Kampfgruppe   Kost,  Gruppe Marcks      3. The  German   Player  may  never  attach/assign more   than two
+                        (Marcks),  Kampfgruppe     Menny,    Kampfgruppe     Mitte,  Kamp-      artillery-type units to a Kampfgruppe  unless it is either the Ist or
+                        fgruppe   Pfeiffer (Pfeiffer),  Gruppe   Schwerin   (Schwrn),   and     2nd Afrika  Artillery Regiment headquarters  (see the German  non-
+                        Gruppe  Voss.  These  units may  be formed  and  disbanded  at will,    Divisional artillery units sheet).
+                        within the restrictions listed below. If the Axis Player  wishes  to
+                        form  more  Kampfgruppen     that he  has battlegroup  counters, he    4.  No more  than a total of three Italian units may be attached to all
+                        may  do so.                                                             of the German Kampfgruppen     in play at any time.
+                        Non-Divisional        Artillery    Units
+                        Basic  Morale:   +1
+                                                                          Counter               ID
+                        Notes      Unit                                   Abbreviation          Code      TOE    & Weapon     System(s)                   Arrives
+                           a       ist Afrika  Arty   Regt  HQ            1 Afr                 b         N                                                2/80
+                           a       2nd  Afrika  Arty   Regt  HO           2 Afr                 b         N                                                3/97
+                           b       Artillery  Command      104 HQ         ArKo    104           b         N                                                3/31
+                           c          149 Coastal   Def  Arty  Bn         149                   v         3x  10.5cem  Med   Gun                            1/45
+                                      362 Artillery  Bty                  362                   x          1x  17cm  Gun                                   2/30
+                                      408  SP Artillery  Bn               408                  Vv         3x   15cm  SP  Gun                               2/30
+                                      528  Artillery Bn                   528                   Vv         3x  155mm    (Fr. 1915  short)                   3/24
+                                    155th Artillery  Regt  HQ              155                  b          N                                                3/35
+                           d          1/155  Artillery  Bn                 I                    Vv         3x  15cm  Med   Gun                              3/32
+                            e         11/155  Artillery  Bn                il                   v
+                            f         1/155    Artillery  Bn               Til                  v          3x  iSem   Gun                                   2/34
+                                    364 Artillery  Bty                     364                  Ww         1x  17cm   Gun                                   1/74
+                            c       §23 Coastal   Def  Arty  Bn            523                  Vv         3x  155mm    (Fr. 1915  short)                   3/24
+                            c       526 Coastal   Def  Arty  Bn            526                  Vv         3x  10.5cm   Med   Gun                           3/71
+                            c       §29 Coastal   Def  Arty  Bn            529                  Vv         3x  155mm    (Fr. 1915  short)                   2/24
+                            c       §32 Coastal   Def  Arty  Bn            532                  Vv         3x  155mm    (Fr. 1915  short)                   2/24
+                            c       533 Coastal   Def  Arty  Bn            533                  v          3x  10.5cem  Med   Gun                           1/66
+                                    557 Artillery  Bn                      557                  Vv         3x  15cm   Med   Field Howitzer                  2/36
+                                    1/722  Artillery Bty                   1/722*               w          1x  15cm   Med   Field Howitzer                  2/68
+                                    1/902  Artillery  Bty                  1/902                w          1x  2icm   Howitzer                              3/40
+                         Notes:
+                         a=  May  haye a maximum   of three artillery units assigned.           d=  Formerly  the 864th Heavy Artillery Battalion.
+                         b=   This headquarters unit, know mostly  as ArKo  104, was to putit   e=The    1/75 Artillery Battalion  of the 5/21  Panzer  Division  is
+                         mildly a hodgepodge    unit. Essentially it acted as a Kampfgruppe     “‘reassigned’’ to the 155th Artillery Regt as its second battalion if
+                         for artillery units and has been treated as such.  It may containa     the  155th Artillery Regt  becomes   assigned  to the  5/21  Panzer
+                         maximum    of five artillery units at any one time. The  units listed  (which  occurred  in November    of 1941),  Upon  reassignment   the
+                         under  it above were at one point assigned to ArKo  104 (then again,   1/75 counter is removed  from play and is replaced by the 11/155.
+                         so were many  others, including some Italian artillery units!),        f = Formerly the 911th Heavy  Artillery Battalion.
+                         e=  This is simply its name. The artillery was neither emplaced nor
+                         was  it required to be of true coastal defense ability/qualtity/perfor- *The counter abbreviation ‘‘1/772”’ is incorrect.
+        |                mance.

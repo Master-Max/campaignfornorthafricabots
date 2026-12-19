@@ -1,0 +1,46 @@
+                                                                                                                                          Close
+                                                   ID                       Anti-                   Anti-        Vulmer-      Armor       Assault     Maximum
+                          Unit  Type               Code        CPA          Air         Barrage     Armor        ability      Prtctn      Off/Def     TOE
+                          Anti-tank               cc           15           -           -~          =            ~            -           -           -
+                            Company-Eq                                      may  assign  up  to four  anti-tank  TOE   Strength   Points              4
+                                                   dd          15           -           -            -           -            -    @      -           -
+                                                                            may  assign  up  to two  anti-tank  TOE    Strength  Points               2
+                          Light  Anti-air          ee          15           -           ~            -           ~            -           ~            -
+                            Bn-Eq                                           may  assign  up  to six Light  AA   TOE   Strength   Points                6
+                                                   ff          15           -           -            -           -            -           -            -
+                                                                            may  assign  up  to four  Light  AA   TOE   Strength   Point  s            4
+                          Heavy   Anti-air         ge          15           -           ~            ~           -            -           -            -
+                             Battalion-Eq                                   may  assign  up  to two  Heavy   AA   TOE    Strength  Points              2
+                          Reconnaissance           hh          45           -           -            1           -            2           3/3          8
+                             Battalion-Eq
+                                                   ii          45           -           -            ~           -            2           3/3          8
+                                                   kk          45           -           -            -           -            2           2/3          8
+                                                   ii          45           -           -            -           -            ]           2/3          8
+                                                   mm          45           -           -            1           -            2           3/3          6
+                                                   nn          45           -           -            -           -            i           3/3          6
+                                                   pp          45           -           -            -           -            2           2/3          6
+                                                   aq          45           -           -            ~           -            1           2/3          6
+                                                   Ir           45          -           -            -           -            2           3/3          4
+                                                   8            45          ~            -           -           -            1            1/2         4
+                                                   tt           35          1            -           2            -           3           4/4          3
+                          Construction             wu           25          -           ~            ~           -            -           0/(1)        ql)                            |
+                             (Road/RR)                                                                                  :                                                             |
+                          Key: CPA=Capability     Point  Alowance,  AA  = Anti-air rating.    + = The  unit was historically supplied with enough trucks to en-                       |
+                          Barrage=  Barrage   Rating.   Anti-armor=Anti-armor      rating.    tirely motorize its components. Note  that only commonwealth                            |
+                          Vulnerability = Vulnerability  Rating.   Armor    Protection=-      battalion and company-equivalent    units may  be motorized.  If                        |
+                          Armor  Protection  Rating. Close Assault Off/Def=   The  respec-    motorized,  only the unit’s Capability Point Allowance  changes                         |
+                          tive Offensive and Defensive  Close Assault Ratings.  Maximum       during the period of its motorization.
+                          TOE  =  The maximum    number  of TOE   Strength Points that the    Notes: 1) Beginning  with the 1/39 Game-Turn,    certain Recon-
+                          unit may contain. Note  that this may be exceeded only duetothe     _naissance units may be upgraded  (see Case 20.5). 2) Beginning
+                          unit’s arrival/deployment   TOE   Strength.  -=Not    applicable    with the 1/75 Game-Turn,   infantry battalions with ID Codes  of
+                          (e.g., an infantry unit has no Vulnerability and  may  therefore    ‘k’ thru  ‘t’ inclusive may  be augmented    by anti-tank  TOE
+                          not be harmed  by anti-armor  fire). ()=May   not use that rating   Strength  Points (see Case  19.9). 3) Beginning  with  the  1/87
+                          if there are any units in that hex that possess Ammo   and non-     Game-Turn,   infantry battalions with  ID Codes   of ‘n’, ‘p’, ‘1’                      |
+                          parenthesized  numbers  for that rating. Note that Replacement      _and ‘s’ may be upgraded (see Case 20.77). 4) The two units with                        |
+                          Points do not prevent the unit from using this Rating. *The unit    ID Codes  ‘h’ and ‘j’ are non-motorized  (although  they may  be                        |
+                          retains this Capability Point Allowance  regardless of the CPA      motorized  by  assigning  Truck  Points  and  the SAS   may   be                        |
+                          of the TOE  Strength  Points assigned. fIf the unit is comprised    motorized  by  a Commonwealth     LDG,  Case  27.88), regardless                        |
+                          entirely of US  tank TOE   Strength  Points, its maximum   TOE      of all references in the game-rules to  leg infantry giving only
+                          Strength  is nine points. See  Commonwealth     Tank   and  Gun     CPA’s  of 8 &  10.
+                          Characteristics Chart for a list of US tank TOE Strength Points.
+                                                                                                                                                                                     A

@@ -1,0 +1,88 @@
+            Key  to Air Bombardment      and  Secondary   Barrage   Targets  Table
+            Key:  a= Use  only when  attacking ships of the Commonwealth    Fleet. Attacks consisting of Bomb   and
+            Torpedo  Points  are performed  as two attacks. Attacks by planes armed with Torpedos   against Ports or
+            Axis Naval  Convoys   are carried out using the Bomb  Points row  (see Case 41.7). b= Calculated  in the
+            same  manner  as for the Master  Barrage Against  Units CRT.   Results: An Airlanding  Strip receiving a
+            result of 1 or greater is eliminated. Airfield: That number of Squadron  GroundSupport    Units may  no
+            longer use  the Airfield’s Readying  Capacity.  Ports: Reduce  the Porft  by that nujber  of Efficiency
+            Levels. Supply Dump:   Eliminate  that percentage of all Supplies in that Dump. In addition, lose 1 Truck
+            Point  for each 10%,  if possible, defender’s choice. Trucks: That  number   of Truck  Points and  their
+
+  cargo destroyed. Flak  Suppression: That  number  of TOE   Strength Points  eliminated. Combat   Units:
+ That  number  of Batrtalion-equivalents (and  then Company-equivalents)   Pinned  (see Case 41.9). Com-
+  monwealth  Fleet: That number   of Damage  Points. Axis Naval  Convoys:  That percentage  of the Shipp-
+  ing that is eliminated. Fortification: Reduced one Level or not affected. Railroad: Destroyed or not af-
+  fected. Road: Reduced  to a Track or not affected. Modiciations: If at least 50% of the planes attacking
+ an Axis  Naval Convoy   are armed with Torpedos,   increase the total Bomb Points by 25%.  Subtract one
+  from      the     results    of     Land      Support       Bombing       against     armor      units.
+
+            [46.3]   ANTI-AIRCRAFT               COMBAT          RESULTS         TABLE
+                                                              Number     of Flak  Points
+             Target      4..4       5... 8    9...12    13...16   17...20    21...24    25...28    29...32   33...36     37+       Result    2g
+                        11...55   11..45     11...36    11...32    11...21   11...12       -          -         -          -          0      *
+    |                   56...66   46...65    41...62    33...56   22...55    13...53    11...45    11...36    11...32   11...24       1       2
+    |             %        -         66      63...66    61...64   56...64    54.,.63    46...61   41....54   33...51    25...43       2       2
+                 2         -          -         -       65...66   65...66    64...66    62...65    55...64   52...62    44...56       3       ©
+                 8         -          -         -          -          -         ~         66      65...66    63...65    61...64       4      3
+                 5         -          -         -          -          -         -          -          -         66      65...66       5       6
+                 =      11...53   11...42    11...31    11...22    11...13      -          -          -         -          -          0       2
+                  .     54,..66   43...64    32...62    23...55    14...52   11.,.44    11...31    11...21)  11...12       ~          1       °
+                 A         -      65...66    63...66    56...64   53...62    45...55    32...52   22...43    13...34    11...26       2       J
+                  3        ~          ~         -       65...66   63...65    56,..63    53...62   44...55    35,..51    31..43        3       A
+                           -          -         -          -         66      64...66    63...66   56...65    52...63    44...54       4       >
+                           -          -         -          -          -         -          -         66      64...65    55.62         5       8
+                           -          -         -          -          -         -          -          -         66      63..65        6       B
+                           ~          -         ~          -         ~-         -          ~          -         -         66          7
+           3    ry      11...64   11...56    11...52    11...42    11...31   11...16       -          -         -          -          0   SZ
+           Bes          65...66   61...66    53...66    43,..66   32...65    21...62    11...56    11...46   11...34    11...16       1   &  7
+           S85             -          -         -          -         66      63...66    61...66   51...64    35...62    21.56         2   28
+                 °         -                    -          -          -         -          -~     65..,66    63...66    61.66         3   &8
+           Notes:  Each Target  Group  is attacked separately. Attacks against a Target Group  comprised  of Planes on Other  Missions con-
+           taining a multiple of twelve Bomber-Class   or Transport-Class  aircraft or any combination shift the Nr. of Flak Points one col-
+           umn   to the right for each twelve aircraft exceeding twelve aircraft (i.e., 24 aircraft shift one column to the right).
+
+   (50.2)   AMMUNITION
+            CONSUMPTION                RATES
+            TABLE
+   Logistics  Game   Played
+   Action                                                      Ammo
+   Barrage                                                         4
+   Anti-armor                                                      3
+   Close  Assault:  Armor-class,    Gun-class,
+  MG-inf,    HvyWpn-inf                                            2
+   Anti-air  at single target group                                2
+   Rearm   any  portion  of  a squadron’s   planes’
+   tacair rating                                                   1
+   Rearm   one  plane  with  bombs,   torpedoes,
+   or mines                                                        1
+  Engage    in air-to-air combat   and/or   strafe             TacAir
+                                                             Bombload
+  Logistics  Game   Abstracted
+   Action                                                      Ammo
+  Barrage:   Phasing   Battalion-Eq                                4
+   Barrage:  non-Phasing     Battalion-Eq                          2
+  Assault:   Phasing   Battalion-Eq                                1
+  Assault:   non-Phasing    Battalion-Eq                           1
+  Anti-air  Fire:  Gun-class   unit at a single
+  target  group                                                    1
+  Rearm    any  portion  of  a non-fighter
+  squadron’s
+  tacair  ratings and  bombload                                    1
+  Flight  by  a non-fighter   plane                          Bombload
+  Ammo    = If the logistics game is being played, the number   of Ammo
+  Points  that must be expended  in order for one TOE   Strength Point  to
+  perform   the action. If the  Logistics Game   is being abstracted,  the
+  number   of Ammo   Points that must be expended  for the unit to perform
+  the action.
+                                                                      a
+                                                                                  1
+
+                  [58.5]    ABSTRACT           TRUCK       LOSS      CHART
+                                                                                Month
+                  Year          Jan      Feb      Mar      Apr      May      June     July      Aug      Sept      Oct     Nov       Dec
+                   1940          -        -         -        -        -        -        -         -        -       6/2      5/3      4/4
+                  1941          2/3      2/3      10/1     9/2      1/3       5/4      4/3      3/3      3/3       3/3      3/5      3/4
+                  1942          2/4      3/3      3/3      3/3       3/3      3/4      3/4      3/4       3/4      3/4      4/6      3/5                :
+                  1943          2/4       -        ~         ~        -        -        -         -        -        -        -        -                 .
+                   Nr/=  Percentage  of Commonwealth     Motorization  Points in N. Africa  that are destroyed.
+                   /Nr=  Percentage  of Axis Motorization  Points in N. Africa (Tripoli/Tunis/etc are part of N. Africa) that are destroyed.

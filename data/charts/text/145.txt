@@ -1,0 +1,53 @@
+                    [4.446]    German      Aircraft    Characteristics       Chart   (cont.)
+                    Bombers,    Flying  Boats,  Transports,   Reconnaissance
+                                                                                                                                           Mission
+                                                                                                                                         Capability
+                    Aircraft                            Range           Tac   Air       Maneuver        Bomb            Fuel            D   R  B   Transport       Manufacturer
+                    Ar.  196                            60              @)              10              i               1               .   rd,                    Arado
+                    Fw.  200  C                         205             (5)             21              14              3               fai.       .,              Focke  Wulf
+                    He.  111                            112             (6)             22              27              3               N.,.                       Heinkel
+                    Hs.  126                            45              (2)             14              2               1               rr.        ,               Henschel
+                    Ju. 52/3m     —                     72              (2)             8               -       ;       2               .   .  .   Lor21/2         Junkers
+                    Ju. 87B                             36              (3)             25              5               1               fo...                      Junkers
+                    Ju. 87D                             62          "(4                 22          -   20              2               t.o.                       Junkers
+                    Ju.  88D                            118             (5)             25              33              2               tro,                       Junkers
+                          Fighters & Fighter-bombers  = Those  planes that require a pilotinorder   sions.   R= Reconnaissance  Mission.  D=Strafe    and/or   any  type of
+                          to be flown  on  a mission.  Bombers,   Flying  Boats, Transports   and   bombing    missions (see  ‘B’ below).  B=Maltese    and  Land  Support
+                          Reconnaissance  = Those  planes that do not requirea pilotinordertobe     Bombing    missions.  Transport=   Transport   Missions.  -=Does    not
+                          flown  on a mission. Range    =In hexes. TacAir=Tactical   Air Combat     possess this capability. ! = Does possess this capability, but may not be
+                          Rating. A  parenthesized  rating indicates that the plane may  never be   flown  on night  missions.  N= Possesses  this mission(s) capability and
+                          flown  on   a  mission  permitting  it to  initiate air-to-air combat.    may  be  flown on  night missions. 0,1=The    number  of TOE   Strength
+                          Maneuver=   Maneuver     Rating.   Bomb=Bombload        Capacity   and    Points or Replacement   Points the aircraft may transport. 1P = May on-
+                          torpedo carrying capability, if any, in points. An ‘‘-’’ indicatesthatthe ly transport one TOE   Strength  Point of troops that will be paradrop-
+                  .       plane may  not carry bombs. Only  planes possessing an ‘‘/T’’ may carry   ped.1/2,   2 1/2=The    number   of  tons of  supplies the aircraft may
+                          torpedos. The  number  to the left of the stroke is the Bombload Capaci-  transport. or=  The  plane may  be readied so that it possesses either of
+                          ty. The  number   to the right of  the ‘‘T’’ is the Torpedo  Capacity.    the two  rows of characteristics.
+                          Fuel=Fuel   Consumption    Rating  in the  number   of Fuel Points  the
+                          plane requires before it may be flown.  Mission Capability=The    types   Notes:
+                          of missions the plane may be assigned. Note  that certain characteristics The  German   Ar. 196 and  Italian Cant Z.506B  Airone  and Cant  Z.501
+                          are not compatible   with certain missions.  E.g., a plane  armed  with   Gabbianoare   flying boats.
+                          bombs  may  not be flown  on a Reconnaissance   Missions.  A plane may
+                          not carry bombs  and supplies at the same time. F= Offensive  or Defen-   *The  Bf.110  and  Ju.88C  may  be assigned  only Night  Scramble  Mis-
+                          sive Combat  Air Patrol (CAP)  or Strafing Missions. S=  Scramble  Mis-   sions. They  do not possess daylight Scramble   Capability.
+|                 [4.43b]    AXIS    LAND       UNIT                                   &  I1(L) tank  Bns]:  Trucks:            24      1     ——«sEt: 25 Bologna Div [Att: 32
+|                            REINFORCEMENT                                             25  L, 40M,    5H.                                     32  CCNN     Bn}; Trucks:   10  L,
+|                            SCHEDULE                                    20      2     Gam   Rommel     [DAK].                                30M,    10  H.
+                  GT/OpS                                                 21.     1     Gm:   3rd  Aufklarungs    Bn                     2     Gm:   II/5  Panzer   Bn  [5 Le]
+                  Arrives       Units  &  Attached   Trucks                            [R,  5 Le], 39  Panzerjaeger   Bn                      529  CD   Arty  Bn,  532  CD   Arty
+                   9      2     it: XXV   Corps   Arty  Regt.                          [AT,   5 Le]; Trucks:   40 M.   It:                    Bn;  Trucks:   10 M.
+                  10      1     li: 22 Brs  Coy  [R]                                   102  Trento   Div; Trucks:   10  L,              3     3Gm:    33 Panzerjaeger    Bn  [AT,
+                          >     ILXXXIN       Lib BLL                                  95  M,  15 H.                                           15], 528 Arty   Bn  [ArKo],   523
+                                  *     OXUT   Lib Bn  [I,"].                    2     Gm:   200  Eng  Bn   [5 Le}. It: 27                    CD   Arty  Bn,  Tank   Recovery
+                          3     Ht: 61 Sirte Div;  Trucks:   10 L,                     Brescia  Div  [AH:   33 CCNN     Bn                    Squadron,
+                                35 M,   15 H.                                          &  56 CCNN     Bn];  Trucks:   15L,      25      1      Gm:   Ist & 2nd  Coys   of 300
+                  il      i     Tt: 10 Brs  Regt;  Trucks:  2 L,                       40  M,  10H.                                           Oasis   Bn. It: 55  Savona   Div
+                                25 M,   3H.                                      3.    Gm:   HO   5 Le  Div.                                   [Att:  7 CCNN    Regt];  Trucks:
+                  12.     1   — ‘It: 60 Sabratha  Div;  Trucks:          22      1     Gm:   HQ  5  Panzer   Regt  [5 Lel,                     10 L, 45  M,  5H.
+                                10 L,  35 M,   15 H.                             2     Gm:   1/5  Panzer  Bn  [5 Le],                   2      Gm:  3rd  Coy   of 300  Oasis  Bn.
+                          2  =  ‘It: XXXIV    Lib Bn  [I,*].                           606  Flak  Bn  [5 Le]; Trucks:   10              3.     Gm:  2  MG   Bn  [5 Le];
+                  13      3     Tf: V(M)   Bn  [T], 140                                L,  10 H.  It: 17 Pavia  Div  [Att:                    Trucks:40    M.
+                                CCNN     Bn.                                           9 CCNN     Regt];  Trucks:   25 L,       6       1      GM:   8 MG   Bn  [5 Le];  Trucks:
+                  15      2     it: XXX   V Lib  Bn   [I,*], If/87                     30M.                                                    10 L,  5 H.  It: Four arty  Bns  of
+                                Bn  [I,*].                                       3     Gm:   605  Panzerjaeger    Bn  [AT,                    2nd   Arty  Ragruppamento.
+                  17      3     Tt: XXICQV)   Bn  [T].                                 5 Le],  1/33 Flak  Bn   [5 Le].          27      i      Gm:  4th  Coy   of 300  Oasis  Bn.
+                  18      1     Tt: 132 Ariete  Div  [T,  Att: I(L)      23      1     Gm:   [/75  Arty  Bn  [5 Le].                    2      Gm:  HQ    200 Schutzen    Regt

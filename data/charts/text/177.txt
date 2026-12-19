@@ -1,0 +1,232 @@
+      |  [30.46]    CHARIOT          RAID      TABLE          |
+      |  DIE        Result
+      |  7         Roll  three  dice
+      |  2,3        Roll two  dice
+      |  45         Roll one  die
+         6         No   effect                                |
+      |  Roll dice= Roll  that number  of dice. The  total is
+      |  the number  of Damage   Points  (see Air Bombard-    |
+      |  ment,  30.34) that may  be distributed  among  the   |
+      |  ships in the hex at the Axis Player’s choice.        |
+      |   [32.46]    AXIS     SIMPLIFIED                      |
+                     SUPPLY        AVAILABILITY               |
+      |              TABLE                                    |
+      |            Tonnage    Availability  Letter
+         DIE      A     B    C    D     E    F    G
+          I        0    0     1    1    1     1    2
+         2         Oo   i     1    1    2     2    3
+|         3        1    i     11   2    2     3    3
+|         4        122             3    3     4    4
+      |}  5        2    2    3     3    3     4    5
+      |   6        2    3    3     3    4    4     6
+          #Supply Units  Available for that
+          Game-Turn.
+
+                                                                                                                      |
+                                                                                                                      |
+                   [32.66]    SIMPLE        AXIS    NAVAL        CONVOY                                               |
+                             BOMBING          CHART                                                                   |
+                                           Convoy   Route                                                             |
+                        1         2          3          4         5          6       Bomb   Pts
+                     Cxx01     Dxx01      Dxx01      Exx0l]     Exxii     Dxxll       21...  40
+                     Bxxi6     Cxxl6      Cxx21      Dxx2i1     Exx0l     Dxx0l       41...  80                       |
+                     Bxx0l      Cxx0l]    Cxxll      Dxxll      Dxx21    9 Cxx21      81...120
+                     Axxi8     Bxxl6      Cxx0l      Dxx0l      Dxxll     Cxxll      121,..160
+                        -       Bxx01     Bxx26      Cxx21      Dxx0l1    Cxx0l    = 161...200
+                        -      Axxl8      Bxx20      Cxxll      Cxx21     Bxx26    = 201...260                        |
+                        -         -       Bxxl0      Cxx0l1     Cxxll     Bxx20      261...320
+                        -         -       Bxx0i      Bxx26      Cxx01     BxxlO      321...390
+                        -         -       Axxl8      Bxx20      Bxx26     Bxx0l      391...470                        |
+                        _         -          ~       Bxxl10     Bxx20     Axxi8        471+                           |
+                   Bomb   Pts=The    column  on  the Air Bombardment     and  Secondary  Barrage
+                   Targets CRT   on which the attack is to be resolved. Cxx01 (e.g,) = The location                   |
+                   of the qualifying division. The capital letter indicates the Game Map-Section,
+                   the two small X’s indicate that any north-south hex may  be used. The numbers                      |
+                   indicate the east-west hexrow  which  must  be used, To  determine  how  many
+                   Bomb   Points may  be used to bomb a specific Axis Convoy,  find the number of
+                   the Convoy  Route  along which  the naval convoy is being shipped. Read  down                      |
+                   the column  beneath  the Convoy   Route  number  until you locate the western-                     |
+                   most hexrow  beyond   which a qualifying Allied division is situated. (A qualify-                  |
+                   ing Allied division is any complete (i.e., non-shell) Allied division that is east                 |
+                   of, or in the same east-west hexrow as, at least one other Allied non-shell divi-
+                   sion,) Attacks on  one Convoy   have no  effect on the attack strength directed
+                   against and/or  results against shipping in other convoys.                                         |
+
+                   [34.85]    AXIS     AIRPLAI
+                   Sept IV, 1940 (GT 2). It:
+                   12x Ba65
+                   Oct (GT 3...6). It: 12 x Ba65
+                   Nov (GT  7...10). It: 16 x CR42
+                   Dec (GT 11...14). It: 40x CR42,
+                   24x  G50, 24x Ba65, 3x Z501,
+                   2x Ro37bis, 53 x SM79
+                   Jan, 1941 (GT 15...18). Tt:
+                   36 x CR42, 12x G50, 12 x Ba6S,
+                   12x  SM79
+                   Feb (GT 19...22). Ge: 30 x Bf110,
+                   15 x FW200C, 30x  Ju87B,
+                   36 x Ju88D. It: 12 x CR42,
+                   24 x G50, 6 x Ba65, 6x ZS01,
+                   6x Z1007, 12 x Ro37bis
+                   Mar (GT  23...26). Ge: 32 x BF110,
+                   12x Hs126, 15x Ju87B. ft:
+                   36 x CR42, 36 x G50, 12 x Ba6S,
+                   12x BR20, 6 x Z501, 6x Z1007,
+                   12x SM79
+                   Apr (GT 27...30). Ge:
+                   46 x BFIO9E, 12 x BfI 10,
+                   12 x JuS2, 15 x Ju87B,
+                   12 x -Ju88D. It: 6x CR42,
+                   6x C200, 24 x G50, 6 x Ba6S,
+                   12 x BR20, 12 x Ro37bis,
+                   18x SM79
+                   May  (GT 31...34). Ge:
+                   42x Bf1O9E, 18 x Bf110,
+                   15x Helll, 15x Ju§2,
+                   24x Ju87B, 15x Ju88D.  it:
+                   12x  CR42, 12x CR42AS,
+                   12 x C200, 6 x Ba65, 12 x BR20,
+                   18x Ca3l1, 6x  Z501,
+                   12 x Ro37bis, 12x SM79,
+                   12* SM81
+                   Jun (GT 35...38). Ge:
+                   36  BFIO9E, 15x Helll,
+                   12 x Ju87B, 15x 88D.
+                   Tt:12 x CR42, 30 x C200,
+                   24x G50, 6x  BR20, 12x Ca31],
+                   6x Z501, 24* x SM79
+
+VE  REINFORCEMENT                  C
+    Jul (GT 39...42). Ge:
+    40 x Bf109E, 15 x BFIO9F,
+    6x  Bfl10, 15 x Ju52.
+    10:24 x CR42, 48 x C200, 6 x G50,
+    12 x Ba65, 12 x BR20, 6x Ca311,
+    12 x SM79
+    Aug  (GT 43...46). Ge:
+    38 x Bf1O9E, 18 x BFI09F,
+    15 x Bf110, 24 x Ju87B,
+    18 x Ju88D. It: 12x CR42,
+    24x  C200, 12 x G50, 24 x BR20,
+    12x  Ca31l1, 18* x SM79
+    Sept (GT 47...50). Ge:
+    42x  Bf1O9E, 32 x Bf109F,
+    28 x Bf110, 12x FW200C,
+    18x  Helil, 10x Ju87B,12 x-
+    Ju87D,  30x Ju88D. Ht:
+    36 x CR42, 6X CR42AS,
+    24 x C200, 24x G50, 12x BR20,
+     12 x Ca311, 12x SM79
+    Oct (GT  51...54). Ge:
+    56x  Bfl09E, 42 x BfIO9F,
+    28 x Bf110, 12x Arado196,
+    12x  Hell], 18x Ju52,
+    12 x Ju87D,18 x Ju88D. Ht:
+    24 x CR42, 12x C200, 6 x G50,
+    12 x Re2001, 12x BR20,
+    6x  SM79, 6x SM81
+    Nov  (GT 55...58). Ge:
+    50 x Bf109E, 30x BflO9F,
+    6x  BfL10, 15 x Ju88C, 12 x Jus2,
+    18 x Ju87D, 18 x Ju88D. it:
+    12x  CR42, 6x CR42AS,
+    18 x C200, 60 x C202, 6x G50,
+    24 x Re2001, 12 x BR20,
+    6x  Ca311, 36+ x SM79
+    Dec (GT  59...62). Ge:
+    18 x BF109E, 38 x Bf109F,
+    15 x Bf110, 30 x Ju87D,6 x -
+    Ju88D.  It: 36x CR42, 48 x C200,
+    60 x C202, 6x Re2001, 18 x BR20,
+    12 x Z506B, 12x  SM79
+
+HART
+       Jan, 1942 (GT63...66). Ge:
+       12 x Bf109E, 48 x BfI09F,
+       15 x Bfl10, 15x Ju88c,
+       6x Helll, 12x Ju52, 15 x Ju87D,
+       6x Ju88D. It: 12x CR42,
+       40 x C200, 18 x Re2001,
+       Bx BR20,  12x SM79.
+       Feb (GT 67...70). Ge:
+       36x BfLOSE, 12x
+       BflO9OF, 15x Bf110, 18x Ju88c,
+       18x Hell1, 30x Ju87D,
+       12 x Ju88D. ft: 24x CR42,
+       36 x C200, 12 x C202,
+       12 x G50, 12 x Re2001, 6 x BR20,
+       6x Ca3ll
+       Mar (GT  71...74). Ge:
+       9x Bfl09E, 45 x Bf109F,
+       15x BF110, 12x Ju52,
+       15x Ju87D, 12x Ju88D.  it:
+       24x CR42,12  x C200, 24 x C202,
+       12x G50, 12 x Re2001, 6* x SM79
+       Apr (GT 75...78). Ge:
+       36x BFlO9F, 40x
+       Bf109G, 12x Bf110, 18x Ju88Cc,
+       6x Aradol96, 6x Ju87D.  it:
+       12 x CR42,6x CR42AS,
+       24 x C200, 24 x C202,24 x Re2001,
+       6X BR20, 12 x SM79,12t x SM84
+       May (GT  79...82). Ge:
+       30 x BFIO9F, 36 x
+       Bf109G, 12x  FW200C,
+       12  Hell1,18 x Ju52, 24 x Ju87D,
+       30x Ju88D. Ht:
+       24x  CR42, 24x C200, 36 x C202,
+       12x GSO, 6 x Re2001,
+       12 x Z1007bis
+       6x SM79, 6* x SM84
+       Jun (GT 83...86). Ge:
+       15x BFLO9F, 48 x
+       Bfl09G, 12x Helll,  1S x Jus2,
+       10x Ju87D, 30x Ju88D.  It:
+       12x  CR42
+       6x CR42AS,  18 x C200,
+
+    12 x C202,18 x G50, 6x Re2001,                  |
+    6xCa3ll,
+    12 x Z1007bis, 6 x SM84
+    Jul (GT 87,..90). Ge: 20 x BFLO9F,
+    18x Bf109G,  12 x Jussc,
+    12x JuS2, 12x Ju87D.  it:
+    18x  CR42, 12 x C200,
+    36 x C202, 6x G50, 18 x Re2001,
+    12 x Z1007bis, 6x SM79,
+    12 x SM8&4
+    Aug  (GF 91...94). Ge:                          |
+    36x  BFl09G, 12x
+    Ju87D,  15 x Ju88D, It: 18 x CR42
+    12x C200, 24x  C202, 6x G50,
+    6x  SM79, 12x SM84
+    Sept (GF 95.,.98). Ge:
+    45 x Bf109G, 18 x
+    Ju52, 6x Ju87D,  12x Ju88D. Et:
+    36 x CR42, 6x CR42AS,
+    6X  C200, 36 x C202, 12x G50,
+    6x  Re2001, 12x
+    Z1007bis, 12t x SM79
+    Oct (GT  99...102). Ge:
+     12 x Bf109G, 12x
+    Helll,  12x Ju87D, 6x Ju88D  It:
+    24x  CR42, 6x CR42AS,
+     12x C200,
+    48 x C202,  6x G50, 6x SM79
+     Nov (GT 103...106). Ge:
+     12 x Bf109G,8 x Ju87D. Tt:
+    36 x CR42, 24 x C202
+     Dee (GT 107...110). Tt:
+     12x CR42, 6x  C200, 12 x C202
+    ®Six  of  these  S.M.79’s  were
+    operated  as  torpedo  bombers.
+    +Twelve  of these S.M.79’s  were
+    operated as torpedo-bombers. En-
+    tries are the number of that type of
+    plane that 1s received by the Axis
+    Player during that month, unless a
+    particular Game-Turn 1s specified.
+    The planes must be divided as even-
+    ly amongst the four weeks as possi-
+    ble.
+                                                 gy

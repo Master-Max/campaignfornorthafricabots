@@ -1,0 +1,57 @@
+      |  14                                                                                 |
+              [52.7]    WATER        AVAILABILITY             TABLE                         |
+      |                                                                                     |
+              DIE           1        2        3        4        5        6
+              Town:        100      150      200      300     350*     500*                 |
+              Bir:          50.     100      150      200*    300*     400*                 |
+              Number  = Number   of Water Points drawn.
+      |       *Roll one die again, secretly. If the die roll is a ‘l’, the Town or Bir in that i
+      i       hex is Depleted. Note that a Player may  draw  an unlimited number   of
+      |      Water  Points from  an Oasis or Major City, which  never deplete.              ;
+
+           [54.12]    SUPPLY        DUMP       CAPACITY           CHART
+           Location             Ammo        Fuel      Stores    Water
+ ]         Tunis/Tripoli           U          U         U          U
+           Major   City            U          U         U          U
+           Village               2,500      8,000     3,000      1,000
+           Other  Terrain        1,500      5,000     1,000      1,000
+           Non-Dump                  50         0         50          0              !
+ |         Tunis/Tripoli=  Each  of the four Axis Off-map   boxes for the
+           Tripoli through  Tunis  region. Location=The     hex in which
+           the dump  is located or the type of dump. Nr=  The number   of
+ |         points of that type of supply that may be stored in a dump  in
+           that location. U=An     unlimited  number   of points may   be            ;
+ i         stored. Note  that water may  be drawn   as well as stored in a           |
+           village, major city hex  or Tunis/Tripoli  box. Note  that the
+ f         Tunis/Tripoli/In   Transit boxes  may  not be  used as supply
+ |         dumps.
+
+                                                [54.17]     SUPPLY        DUMP      DEMOLITION             TABLE
+                                                DIE:                 -~2   -~-1   @     1     2      3     4     §      6     7     8  or more
+                                                %   Supplies          0    33     0     10    20    33    S50    75   100    33  = 100
+                                                Die  = The die roll, modified as listed below. % Supplies = Percentage of all
+                                                supplies in that dump that are destroyed.
+                                                Modifications  (cumulative):
+                                                 +1...for each additional 1/3 or the unit’s Basic CPA expended  and
+                                                 +1...if the attempting unit is a full (non-shell) division, or
+                                                 —1...if the attempting unit(s) total one Stacking Point or less, and
+                                                 —2...if the attempt is being made ina Major City hex. If not, then
+                                                 +1...if the total of the dump’s supplies is 500 or less points, or
+                                                 ~1...if the total of the dump’s supplies is 4000 or more points, and
+                                                 +1...if the attempting unit(s) ‘‘just’’ captured the dump, or
+                                                 — 1...if the dump has not just been captured and the nearest enemy unit is at least
+                                                20 CP’s  (via a medium truck) away.
+|
+            [54.2]    TRUCK       CHARACTERISTICS                  CHART
+                                                                   MAXIMUM        TRANSPORT         CAPACITY
+                                                             TOE    Strength                                                                     Fuel
+            Truck                       CPA                       Points                     Supply   Points                    Fuel        Consumption
+            Type            Inf     Guns      Supplies*     Inf    Arty   AA     Ammo         Fuel     Stores     Water      Capacity           Factor         BAR
+            Light            25       na          40        wt      na      1        2         50          6         40          8                1             2Lf
+            Medium           20       15          30          1      |      2        4        120         15        100          6                1             2L
+            Heavy            20       15          30         2       1      4        8        250         30        200          6                1             2L
+            Inf = Infantry. Arty = Artillery. AA = Anti-aircraft. BAR  = Breakdown   Adjustment  Rating,  in column shifts to the left. CPA = The Capability Point Allowance
+            of the Truck Point when  transporting  (motorizing) the item listed. ma = Not allowed. *Applies only to Trucks in Convoy  carrying Supplies. *Requires two Light
+            Truck  Points to motorize one  Infantry TOE  Strength  Point. tLight Trucks, if not being moved  along a Road,  garner one break down  point in addition to those
+            acquired  by entering the hex or crossing the hexside. e.g., moving along a track one hex across a wadi into a rough hex accumulates 18 BP’s (2  x 8 for the wadi
+            +   %  x 8 for the rough  +  1 each for the wadi hexside  and the rough  hex).

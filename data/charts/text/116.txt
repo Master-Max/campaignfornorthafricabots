@@ -1,0 +1,63 @@
+                   [4.44]         COMMONWEALTH                                              tions,  which   changed    units  regularly.  E.g.,  armored    bat-
+                                   ORGANIZATION                                             talions  (or regiments   as they were  called) went   from  brigade
+                                                 -                                          to brigade  and  the  brigades  shifted divisional  assign     t
+                                                                                                                                                    spent   as
+                      .            AT      ARRIVAL            CHART                         and  where   needed,  even  to the point  of being  split to-fight in
+                   This  chart  subdivides  the  commonwealth      units  into group-       support   roles. The  Commonwealth       Order  At  Arrival  Sheets
+                   whee  termed    sheets’’. Example:    the  Ist Armored    Division       (thus,  their  order   of battle)  should   be  viewed   from   this
+                   sheet  lists all of the counters  used  in CNA    to represent  the      perspective   in terms  of  its historical accuracy.  We   have  at-
+                   forces  historically assigned   to the Ist Armored     Division.         tempted    to locate units with  the unit  they first arrived with.
+                   An  order  of battle  for the Commonwealth       (i.e., British, In-     Notes   with each  unit explain  some   of the various  changes   of
+                   dian,  Australian,   New   Zealand,  etc.) forces  is a frustrating      assignment.     The   Commonwealth       Player   may    choose   to
+                   objective  at  best. The   Allies switched   unit  assignments   so      maintain    the original  assignments   or  may  choose   to switch
+                   often  that it is almost impossible   to follow  the location   and      the  units around   in a haphazard    fashion  (however,    see Sec-
+                   assignment   of a particular  unit with  any accuracy,   especially      tion  19), as did the actual  Allied  commanders.     The  choice  is
+                   in game   terms. Most   affected  were armor   and  Indian  forma-       his, we  simply   provide  the  units.                                                    |
+               Formation:  The  grouping  of unitsinthissheet.    not   its  size  equivalent):   Div=Division;      that  number     of  TOE     Strength   Points.
+               Basic Morale:  The   rating for all of the units   Bde=Brigade;     Regt=Regiment;      Bn=Bat-       O@#=Overstrength       at  ‘x’ TOE     Strength
+               listed on this sheet. A number in parenthesisin-   _talion; Coy = Company.  TYPE:   HO    E=Head-     Points.  The  unit  arrives/deploys  with  that
+               dicates the  Morale   Rating  all the units ar-    quarters    with     engineering    capability;    number  of TOE   Strength Points, but may  only
+               rive/deploy  with. Unit Assignment:  This is in-   H@=Headquarters         without    engineering     absorb replacement   points up to the maximum
+               dicated by the position of a unit’s name inthe     capability;   Arty = Artillery;  AA=Anti-air;    | number  permitted  for that ID Code. Tank  and
+               “Unit”   column.  A unit whose  name  is not in-   Inf=Infantry;      MG  = Machinegun       infan-   gun TOE   Strength Points (even if assigned toa
+               dented  does not possess  a parent unit.   Aunit   try.OTHER:      Ryl=Royal;     Rfls=Rifles.   -  | non-tank   or-gun  unit) are  always  listed by
+               whose  name  is indented two spaces possessesa     Counter  Abbr.:  The  type as it appears on the  — number  of the Weapons   System. (For example,
+               parent  unit. Its parent  unit is the first unit   counter’s unit identification line. ID Cede: In-   a unit possessing six 2-pounder anti-tank TOE
+               above  it whose  name  is not indented.  A unit    dicates the unit’s basic characteristics thru use | Strength Points  and  eight six-pounder   anti-
+               whose  name   is indented four spaces possesses  _ of a letter key (‘a’ thru ‘uu’). The explanation   tank TOE   Strength  Points would  be listed as:
+               two   parent   units. The   brigade-equivalent     of these characteristics is listed in the Com-     6X  2-pounder  & 8x6-pounder).   [It is not  in-
+               parent unit is the first unit above it whosename   monwealth   Unit Characteristics Chart. TOE   &  | dicated whether  the TOE   Strength  Points are
+               is indented two  spaces. Its division-equivalent   Weapon   Systems(s): Indicates the number  and     over or  under the maximum     number  for that
+               parent   unit  is  the  division  headquarters     type of TOE  Strength Points  the unit possesses   type  permitted.  Arrives: The  date,  in CNA
+               counter.  Certain abbreviations  of unit names     upon  arrival/deployment.   The  following  are  | game  terms, on which  the unit is placed on the
+               have  been made.  Those  that are not explained    used  for non-tank  or gun  units:  N=The  unit    game  map.  D=   Deployed.  The unit begins the
+               in the Notes are as follows: NATIONALITY:        — possesses  the  maximum     number    of  TOE      first Operation  Stage of  Game-Turn    One  on
+               Aus  = Australian;     NZ=New         Zealand;     Strength    Points    listed  on    the    Unit    the game   map.  #/-=The   Operation   Stage of
+               SA  = South African.  (Note  that Indian Rajput    Characteristics    Chart     for    that     ID    the  Game-Turn    the  unit  arrives. -/#=The
+               units are  not an  abbreviation  for Rajputana     Code.U@#=Understrength          at   ‘x’  TOE      Game-Turn    on which  the unit arrives.
+               units). SIZE-DESIGNATION         (actual name,     Strength Points. The  unit arrives/deploys with
+                   BRITISH
+                   This  group  includes   all of the units colored   and  specified  on the  counter  sheet  as British.
+                   ist  Armored      Division
+                   Basic  Morale:   +2  (+1)
+                                                                     Counter               ID
+                   Notes      Unit                                   Abbreviation          Code      TOE    & Weapon     System(s)                   Arrives
+                              ist Armored    Div  HQ                 1                     b          1 x Stuart                                      3/56
+                                 2nd  Armored    Bde  HQ             2                     b         1x  Stuart                                       3/58
+                      a            2nd  Bays                         2 Bays                g         8 x Crusader    Mk  I, 2x  A13                   3/58
+                                    10th Royal   Hussars             10  Hus               g         9x  Crusader    Mk  I, 1x  A13                   3/58
+                                   9th  Lancers                      9 Lancr               g          10 x Stuarts                                     3/58
+                                    ist Rifle Brigade                 1 RflBde             1         N                                                3/58
+                                 Ist Support   Group   HQ             1Spt                 a         N                                                 3/59
+                      b            2nd  KRRC                         2KRRC                 1         N                                              -  3/59
+                                    76th Anti-tank   Regt            76                    aa         8 x 2-pounders                                   3/59
+                                    1ith Royal   Horse  Arty          11 RHA               x         6x  25-pounders                                   3/59
+                                    6lst Light  AA   Regt             61 LAA               ee         6x  Light AA                                     3/59
+                                 12th  Lancers  Bn                    12 Laner             tl         N                                                3/58
+                    Notes:
+                    a= The 2nd  Queens  Own  Dragoon  Guards,  the Bays.                    mixed   up. For  example,  there is a motorized  rifle unit assigned
+                     _            .           .                                             directly to the armored  brigade, and the Support  Brigade Group   is
+                    b= The  2nd Kings Royal  Rifle Corps.                                   understrength   and  confused.   The  22nd  Armored    Brigade  was
+                    Historical: The Ist Armored   Division  was formed   along the new       originally destined for this division, but it became assigned to the
+                    (armored division type I) lines. However, even here —  as with most     7th Armored   Division instead.
+                    armored  divisions in the desert — the formation’s  organization  is

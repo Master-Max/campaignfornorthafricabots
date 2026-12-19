@@ -1,0 +1,58 @@
+                     133rd    ‘‘Littorio’’    Divisione     Corazzata      (Armored)      (a)
+                      Basic Morale:   0                                Counter               ID
+                      Notes     Unit                                   Abbreviation          Code      TOE    & Weapon     System(s)                   Arrives
+                                Littorio  (133rd) Div  HQE             Littorio              d          1x L6/40                                        3/62
+                                   133rd  Regt  Corazzata   HQ         133  RC               d         1x  L6/40                                        3/62
+                                     X(M)   Tank   Bn                  X(M)                  l         5 x M13/40,    2   M14/41                        3/62
+                                     XICM)    Tank  Bn                 XIdM)                 1         TXM14/41                                          3/62
+                                     XII(M)    Tank   Bn               XIT(M)                I         4x  M13/40,    3 x M14/41                         3/62
+                        b          12th Bersaglieri  Regt  HQ          12  Brs               c         N                                                 3/62
+                a                    23rd  Bersaglieri  Mtr  Bn        23/12   Brs           t         N                                                 3/62
+                                     36th  Bersaglieri  Mtr  Bn        36/12   Brs           t         N                                                 3/62                         |
+                                   RECo    ‘Lanceria  di Novara’       LancNov               vw        N                                                 3/62                         )
+                        c          3rd Articelere  Regt                                                                                                                               |
+                                     2ist  Artillery Bn                21/3                  kk        3 x  100/17  Howitzer,   6x  Light  AA            3/62
+                        d            V  Articelere  Bn                 V/3                   mm        2x  Semovente     75/18  SP  Gun                  3/62
+                        d            VI  Articelere  Bn                VI/3                  mm        2x  Semovente     75/18  SP  Gun                  3/62
+                     Notes:                                                                  c= The  original unit was the 133rd  Artillery Regiment. However,
+                     a=The    133rd was originally the 33rd (R.C.), Upon   its arrival, the  the inclusion of the two battalions of self-propelled guns made the
+                     Littorio was  used  almost exclusively as replacements   for the ex-    unit what  was  called, with  more  hope  than  performance,   ‘Ar-
+                     hausted  Ariete division, most of its tank and bothits self-propelled __ ticelere’ or ‘Fast’ artillery. The regimental counter for this unit does
+                     artillery battalions were stripped. Only upon the later arrival of ad- _ not exist.
+                     ditional Medium   Tank battalions and other articelere battalions did © d=These   two  battalions contained  some   of the first Semovente
+                     the Littorio actually enter the fighting.                              75/18   self-propelled guns, which   proved  to be  one of  the best
+                     b=  The  12th Bersaglieri also had a mitraglieri battalion, the 21st.  eee       es  neta         rshe’ ape   wh  dere   replaced daaby
+                     However,   it was sunk in transit and is not included.                 the DLIV  and  DLVI  Articelere Bat talions.
+                       ist Libyan     Infantry    Division    (Sibille)
+                       Basic Morale:   —  2                              Counter              ID
+                       Notes     Unit                                    Abbreviation         Code       TOE   &  Weapon    System(s)                   Arrives
+                                  ist Libyan  Infantry   HOQ®            1 Libyan             b          N                                                  D
+                                    Ist Libyan   Regt  HQ                1Libyan              h          1x  65/17  Gun                                    D
+                                       VII   Libyan  Bn                  VIH/IL               x          N                                                  D
+                                       LX  Libyan   Bn                   IX/1L                x          N                                                 D
+                                       X  Libyan   Bn                   X/IL                  x          N                                                  D
+                                    2nd  Libyan   Regt  HQ               2 Libyan             h          1x  65/17  Gun.                                    D
+                                       XJ  Libyan   Bn                  I1/2L                 x          N                                                  D
+                                       XII  Libyan   Bn                  XII/2L               Xx         N                                                  D
+                                       XI    Libyan   Bn                XUIT/2L               x          N                                                  D
+                                    ist Libyan   Artillery  Regt         1 Libyan             jj         6x  75/27  Gun                                     D
+                                    lst Libyan   Anti-tank   Coy         1 Libyan             IT         2x  47/32  Gun                                     D
+                       2nd   Libyan    (Pescatori)     Infantry    Division
+                       Basic  Morale:   —2
+                                                                         Counter              ID
+                       Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon     System(s)                   Arrives
+                                  2nd  Libyan   Infantry  HQE            2 Libyan             b          N                                                  D
+                                    3rd  Libyan   Regt  HQ               3 Libyan             h          1x  65/17                                          D
+                                       II Libyan   Bn                    /3L                  x          N                                          :       D
+                                       VI  Libyan   Bn                   VI/3L                x          N                                                  D
+                                       VII  Libyan   Bn                  VII/3L               x          N                                                  D
+                                    4th  Libyan   Regt  HQ               4 Libyan             h          1x  65/17  Gun                                     D
+                                       XIV   Libyan   Bn                 XIV/4L               x          N                                                  D
+                                       XV   Libyan   Bn                  XV/4L                x          N                                                  D
+                                       XVI   Libyan   Bn                 XVI/4L               x          N                                                  D
+                                    2nd   Libyan  Artillery  Regt        2 Libyan             ij         9x  75/27   Gun,  3x  100/17                       D
+                                                                                                         Howitzer
+                          a         TX(L)   Tank   Bn                    TX(L)                                                                              D
+                       Notes:
+                       a=IX(L)   is officially part of the Libyan Tank Command.   It begins
+                       the campaign  attached to the 2nd Libyan.

@@ -1,0 +1,85 @@
+        10
+           (24.18)    DEMOLITION             CHART                                                  Nr.  O
+                                                                                                      r,   Op
+           Item                   Situation                  Unit  Required                         Stages            Restrictions/Commentary
+           Fortification          Reduce    1 Level          Not  allowed                                             May   be reduced   by  air bombardment      or bar-
+                                                                                                                      rage.
+           Fake  Minefield        Clear                      Any  unit                              1                 Cleared   at the end  of the  Movement     Segment
+                                                                                                                      in which   it is entered.
+           Real  Minefield        Clear                      Any  E  or tank  bn  with  6+          1
+                                                             TOE   of  Scorpions
+           Railroad               Destroy                    Any  E  or inf bn  with3+     TOE      1                 May   also be  destroyed   by air bombardment
+                                                                                                                      or barrage.
+           Road                   “Destroy                   Not  allowed                           1                 May   only  be destroyed   by  air bombardment
+                                                                                                                      or barrage.
+           Repair  Faciltiy       Dismantle                  Any   E                                1                 May   also be  reduced   by barrage   or air bom-
+                                                                                                                      bardment.    Recover   25 Fuel  and   120 Stores
+                                                                                                                      when   dismantled.
+           Water   Pipeline       Destroy                    HO  E   or any  units with  1+                           May   also be  destroyed   by barrage,   strafing,
+                                                             TOE                                    1                 and  desert  raider raids.
+           Air  Facility          Reduce    I Level          Not  allowed                                             Airfields  may  be  reduced,   but not  destroyed,
+                                                                                                                      by  desert raider  raids and  may   be reduced   by
+                                                                                                                      air bombardment.
+           Port  of Tobruk        Unblock    1 Level         E  bn or  CHQE                         1                 As  ‘‘other’’ port,  except  unblocking    1 Level
+                                                                                                                      requires  25 Ammo      +  10 Stores.
+           Port  of Benghazi      Unblock    1 Level         Total  2 E    bnand/or CHQE            1                 As  ‘‘other’’ port,  except  unblocking    1 Level
+                                                                                                                      requires  100  Ammo     +  50 Stores.
+           Port  (other)          Unblock    1 Level         EbnorCHQE                              1                 This  applies  whether   the port  was  blocked   by
+                                                                                                                      mines   or ships. Air  bombardment      damage    is
+                                                                                                                      automatic.   Requires   50  Ammo     +  25 Stores  to
+                                                                                                                      unblock   1 Level.
+           Fake  Supply   Dump     _  Destroy                Any   unit                             upon   entry      May   also be  eliminated   by a desert  raider.
+           Real  Supply   Dump     _— Blow                   Any   unit                             %   of CP’s     | May   be  damaged    by a desert  raider  raid, air
+                                                                                                                      bombardment,      or barrage.
+           Nr.  OpStages=Number      of Operations   Stages required  to demolish  the   quarters with engineering  capability. CHQ   E=  Allied headquarters  with
+           item. Amy  E = Any engineer  battalion, engineer company,  or headquarters    engineering capability. Inf ba with  3+ TOE  = Any  infantry-type unit with
+           with  engineering  capability. E bm=Engineer     battalion. HQ   E=Head-      atleast 3 TOE Strength Points.
+
+              [35.23]    SQUADRON            CAPACITY
+                         CHART
+              Nationality                                      Ready      Reserve       Total
+              Italian Squadriglia                                  9          3           12
+              German    Staffel                                  12           4           16
+              Commonwealth       Squadron    (1940-41)            12          4           16
+              Commonwealth       Squadron    (1942-43)            18          6           24
+              (38.37,    AIRCRAFT           REFIT      TABLE
+              A.   By   Plane:
+                                       Commonwealth         German       Italian
+              Dice  Roll  to Refit           2...8            2...7       2...6
+              #,..#= Plane refitted. Modifier: Add  two to the dice roll if the plane
+              is not assigned to the Squadron   Ground  Support  Unit  attempting
+              the refit.
+              B.   By   Squadron:
+              Dice  Roll:                       1      2      3      4      5     6,7    8,9
+              %   of Planes  Refitted:        100     80     70     60      50    40      33
+              Modifiers:  German  Squadron   Ground  Support  Unit add  1. Italian Ground Sup-
+      |       port  Unit add  2. Planes  attempting  refit not assigned to  Squadron  Ground
+              Suport  Unit attempting  refit add 1.
+
+ i                                                                       i
+             [45.6]    PELOT      AND     PLANE
+                       RECOVERY           TABLE                          |
+           DIE                     1         2      3.6:                 |
+ i                                                                       f
+            Strafed:               R         R        L                  |
+ i                                                                       i
+ |          Fiak/Air-Alr         R&A       L&A      L&k                  |
+ |                                                                       |
+ |          Strafed = Any plane lost thru a destroyed result on
+ i          the Strafing CRT   may   be rolled for. Flak/Air-
+ |          Air=   Only   fighter/fighter-bombers   and   their          i
+ |          pilots lost in plane-plane comabt or from Flak Fire
+ |          may  be  rolled for. R=The    plane  is repairable.          |
+ i          L=  The plane is permenently  eliminated.  A= The
+ i          pilot survives, K=The    pilot is eliminated. Note           |
+ i          that plane and pilot recovery may  only be attemp~
+ |          ted, and  1 Fuel and  1 Stores Point expended  for           i
+ |          each  reparable  plane,  during  the  first eligible         i
+            Maintenance   Segment/Phase    after the plane was           |
+ |          lost. A  repaired  plane  is considered: unfueled,           i
+ |          unarmed   and unfit and normal   maintenance  may
+ |          not be performedon    it until one Game-Turn   has
+ |          elapsed from  this saving die roll. A surviving pilot         i
+ ;          may  not  be returned  to his squadron   until one            i
+            Game-Turn    after this saving die roll.                      |
+ I                                                                        i

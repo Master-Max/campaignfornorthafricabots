@@ -1,0 +1,52 @@
+                      Bardia    Garrison     (Hex:   C4321)
+                      Basic Morale:   -3
+                                                                        Counter              ID
+                      Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon     System(s)                   Arrives
+                                 30th Gaf.   S. di C. HQE               32GaF                f          N                                                  D
+                                   1/30  Gaf.  S. di C.  Bn             I                    u          N                                                  D
+                                   11/30  Gaf.  S. di C.  Bn            Il                   u          N                                                  D
+                                    111/30 Gaf.  S. di  C. Bn           Ul                   u          N                                                  D
+                         a       VEC   Machinegun     Bn                VEC                  aa         N                                                  D
+                                 30 Gaf  Antitank    Bn                 30                   qq         6x  47/32   Gun                                    D
+|                        b       30 Gaf  S  di C Artiglieri
+                                   8th  Gaf  S$ di C Arty  Regt         Vill                  li        4x  100/17   Howitzer                              D
+                                    9th Gaf  S  di C Arty  Regt         IX                    11        4x  100/17   Howitzer,                             D
+                                                                                                        2x  75/27   Gun
+                                    10th Gaf   S di C Arty   Regt       x                     i         4x  105/28   Gun,                                  D
+                                                                                                        3 x 100/17   Howitzer
+                         c          V Coastal   Defense   Arty
+                                 Group                                  VCD                   pp         1x 75/27   Gun                                    D
+                                                                                                         1 x 100/17  Howitzer,
+                                                                                                         1 x 105/28  Gun
+                                    XVII   Anti-air Group               XVI                   58        8 Light   AA                                       D
+                      Notes:
+                      a=This   is the Vittorio  Emanuelle   Cavalleria Machinegun    Bat-   2   All may fire at Commonwealth    warships (they are considered to
+                      talion, Squadron   IV.  It was  equipped  with  pre-WWI    machine  _ be ‘‘forward’’), or barrage  land targets.
+                      guns. (Anything  in a pinch.)                                         3   None  may  participate in an assault nor may any be destroyed as
+                                :                     :             :       :           P         It of assault
+                      b= There  is no headquarters unit for these artillery regiments as this 2 TSU    .       :              .                           .
+                      would  permit greater flexibility than actually occurred during the   4   No  artillery TOE Strength Points may  be added  to the unit. On-
+                      campaign.                                                             ly one anti-air TOE Strength Point  may be added  during any Opera-
+                                       .                       ,                       ,    tions Stage.
+                      ¢=The   three artillery TOE  Strength Points  possess the following   §   The  artillery TOE  Strength Points  possess a Capability  Point
+                      characteristics:                                                      Allowance   of zero. They possess a CPA   of 10 for combat purposes
+                      1  All are emplaced  and  may  never be moved.                        during  an Operations  Stage.
+                     Derna     Garrison     (Hex:   B5925)
+                      Basic Morale:   -3
+                                                                        Counter              ID
+                      Notes     Unit                                    Abbreviation         Cede       TOE   &  Weapon     System(s)                  Arrives
+                         a      54th  Territorial  Inf. Regt            54 Ter               ™m         N                                                  D
+                         b      IV  Coastal   Def  Arty  Group          IV  CD               pp         5x  75/18  Gun   Howitzer                          D
+                         b      VI  Coastal   Def  Arty  Group          VICD                 pp         2x  75/18  Gun-Howitzer                            D
+                                XV   Coastal   Def  AA   Group          XV   CD              tt         6x  Light  AA                                      D
+                      Notes:
+                      a=The   54th  Territorial Infantry Regiment   is a hodge-podge    of  monwealth   warships  (they are considered ‘‘forward’’), or may bar-
+                      local recruits lumped  into one regiment.  They  have  been given a   rage  land targets.
+                      regimental status (as opposed  to an headquarters  plus component      3  Noartillery TOE   Strength Points may  participate in assault nor
+                      battalions) because their poor training and  officer cadre wouldn’t   may   any be destroyed  as a result of assault.
+                      allow for breakdown   into smaller formations,  etc.                   4  No  artillery TOE Strength  Points may  be added  to these units.
+                      b=th           ‘ll      :           he followi    h        ste.        5  AH  of the artillery TOE  Strength Points  initially listed for the
+                        =t  il wane    ai  TOR    Stren  ‘he  OMOWINE  C  eS      nee        units have a capability Point Allowance  of zero Capability Points.
+                      1A    a   the artillery     Strength  Points are emplaced  and  may    They possess  a CPA  of 10 for combat purposes during   Operations
+                      never   be moved,                                                      Stage. No more  than one anti-air TOE Strength Point  may  be added
+                      2   All of the  artillery TOE  Strength  Poinis  may  fire at Com-_    to either unit during any Operations  Stage.

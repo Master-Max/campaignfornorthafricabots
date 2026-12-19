@@ -1,0 +1,58 @@
+             [4.44A]     —continued     from   page  one
+             Bombers,    Flying  Boats,  Transports,   Reconnaissance                                                              Mission
+                                                                                                                                  Capability
+             Aircraft                           Range            TacAir          Maneuver        Bomb            Fuel            D  RB      Transport       Manufacturer
+             Albacore                           7h               (2)             6               8/T8            2               ..     O.                  Fairey
+             Anson   Mk.   I                    71               (2)             20              2               2               .   ft.                    Avro
+             B-17/D   Flying  Fortress          275**            (5)             29           7                  5               toe    a                   Boeing
+                      :                   or     186             ®               27              37              4               ~.     bf,
+             B-24/PB4y    Liberator   III       208              (5)             23              64              7               »   .  fo,                 Consolidated
+             B-25  Mitchell  Tl,                 125             (6)             25              14              4               ead.                       North      —
+                                                                                                                                                           American
+             B-26  Marauder                      170**           (4)             28              -               5               Loe    oe                  Martin
+                                          or    46               (4)             25              25              5               ..     9,
+             A-30  Baltimore   |                 101             (6)            22               10              3               2.     by,                 Glenn  Martin
+             Beaufort   Mk.   I                  144             (2)             24              -/T8            1               W.         i.              Bristol
+             Blenheim   Mk.   I                  101             €3)             22              5               2               -.     ty                  Bristol
+             Blenheim   Mk.   [V                 131             (3)             21              6               3               2.     do.                 Bristol
+             Bombay    Mk.   I                  203**           (D               6               -               2               coe    es                  Bristol
+                                        or      88              dd)             ss)              10              2               .  .   !   For  10 tons
+             Boston   Mk.  III                   102             (5)             23              10              3               ..     fo.                 Douglas
+             Halifax  Mk.   I                    194             (6))            27              7               6               ~  oe  Py                  Handley-
+                                                                                                                                                           Page
+                                     or         62               (5)             26              65              6               ~  .   dy
+             A-28  Hudson                        145             (3)             8               -               2               .   .  .   lorl10tons      Lockheed
+             Lysander   Mk,   I                 60               (2)            20               -               1               Si...                     Westland
+|            167 Maryland                       76               (3)             20              9               3               .   Pd,                    Glenn  Martin
+             63.11                              75              ()               26              -               i               -   ti.    .               Potez
+             Sunderland                         238              (5)             7               -               4               2   fo.                    Short
+                                          or     176            (5)              11              9               4               -.     Po.
+             Swordfish   Mk.   I                48               ad)             7               ~/T8            1               eo     dy                  Fairey
+             Tiger  Moth   Mk.  II              27               0               14              -               1               .   fou.                   de Haviland
+             Valentia                           31               0               i               10              1               .  .   !   I/4or   S$ tons -
+             Wellington   Mk.   I               229              (3)             20              5               4               ..     N.                  Vickers
+                                          or     108             (3)             18              23              4               .  .   N.,
+           * Wellington   Mk.   IV              220             (3)              23              6               5               ..N.                       Vickers
+                                          or     157             (3)             19              17              5               ».     N.,
+                                          or     126             3)              18              23              5               ..     NN,
+            Fighters & Fighter-Bombers   = Those  planes that require a pilot in order to      capability.  != Does possess this mission capability, but may not be flown
+            be flown  on  a mission. Bombers,   Flying Boats,  Transports  and  Recon-         on night missions.  N = Possesses the missions capability and may be flown
+            naissance = Those  planes that do not require a pilot in order to be flown on      on night missions. A=   Possesses the missions capability, and in addition
+            a mission.Range=In     hexes.  TacAir=  Tactical  Air  Combat   Rating.  A         may  strafe armored  vehicles. 6=The  Blenheim  IVF  may  be assigned only
+            parenthesized rating indicates that the plane may never be flown  ona  mis-        Night Scramble  missions, it does not possess daylight Scramble capability.
+            sion  permitting  it to initiate air-to-air combat.Maneuver    = Maneuver          The  Albacore  may  only be  assigned Night  Land  Support  or Axis  Naval
+            Rating. Bomb=Bombload        Capacity  and torpedo  carrying  capability, if       Convoy   Bombing   missions.  S= May only  Strafe, may not be assigned any
+            any, in points. ‘‘-’?=May   not  carry bombs.   Only  planes possessing an         bombing   missions.  1/4,1=The     number   of  TOE   Strength   Points  or
+            “*/T”? may  carry torpedos.  The  number   to the left of the stroke is the        Replacement  Points  the aircraft may transport. 5,10 = The number of tons
+            Bombload   Capacity.  The  number  to the right of the ‘‘T”’ is the Torpedo        of supplies  the aircraft may   transport. Note  that  the plane  may  not
+            Capacity.Fuel=   Fuel Consumption    Rating in the number   of Fuel Points         transport troops and supplies at the same time. * = These aircraft are carry-
+            the plane requires before it may be flown. Mission  Capability  = The types        ing drop  tanks.  **=The    range  if being flown  on  a  transfer mission
+            of  missions   that  the  plane  may   be   assigned.  Note   that  certain        (remember  to double this number).  or= The  plane may be readied so that it
+            characteristics are not compatible  with certain missions.  I.e., an Anson         possesses any one  of the two or three possible rows of characteristics.
+            Mk.  I (or another plane) armed with bombs   may not be flown  ona  Recon-         Notes: The  Sunderland   is a flying boat. The Skua  is a divebomber.  The
+            naissance Mission. A  plane may  not carry bombs  and torpedos  at the same        Gladiator,  Sea  Gladiator,  Swordfish   and  Valentia  are biplanes.  The
+            time. F=  Offensive  or Defensive  Combat   Air Patrol  (CAP)  or Strafing         C714,  D.520  and  MS406    are French   aircraft. MS406,  Sea  Gladiator,
+            missions.  § = Scramble Mission.  F = Reconnaissance  (naval  and/or  land)        Swordfish  and Valentia aircraft are never received as reinforcements. The
+            missions.  D=Strafe   and/or   any  type  of  bombing   missions  (see  ‘B’        Kittyhawk  [TI was indeed  a worse airplane  than the Kittyhawk  I.  A not
+            below).B=  Axis  Naval  Convoy    and  Land  Support   Bombing   missions.         unusual  occurrence during  wartime.
+            Transport=  Transport    missions.  .=Does     not  possess  this  mission

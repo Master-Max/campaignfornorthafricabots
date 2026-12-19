@@ -1,0 +1,58 @@
+                                                                                                                                                                                      1
+                       136th   ‘Giovani      Fascisti’’   Divisione     Fanteria
+                       Basic  Morale:   — 3                             Counter               ID                                                                                1
+                       Notes     Unit                                   Abbreviation          Code      TOE    &  Weapon    System(s)                   Arrives
+                                  136th Giovani   Fascisti               136GGFF              b          N                                                1/97
+                                 Div  HOF
+                                    136th  Fanteria   Regt  HQ           136                  h          1« 65/17   Gun                                   1/97
+                                       1/136  Infantry  Bn               1/136                u          N                                                1/97
+                                       11/136  Infantry  Bn              11/136               u          N                                                1/97
+                                       III/136  Heavy   Wpns    Bn       111/136              S          N                                                1/97
+                                    136th  Artiglieria  Regt             136                  kk         6x  75/27  Gun,   2x  100/17   Howitzer,         1/97
+                                                                                                         3x  Heavy   AA
+                       185th    ‘‘Folgore”’    Division     (a)
+                       Basic  Morale:   + 1
+                                                                         Counter              ID
+                       Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives                      |
+                                  185th  Folgore  Div   HQF              185  Folg            b          N                                                2/94                        |
+                                     186th  Airborne   Regt  HQ          186                  h          1 x 47/32  Gun                                   2/94                        |
+                                       V/186   Bn                        V/186                v          N                                                2/94
+                                       VI/186   Bn                       VI/186               Vv         N                                                2/94
+                                       VII/186   Bn                      VII/186              Vv         N                                                2/94                        |
+                                     187th  Airborne   Regt  HQ          187                  h          1x 47/32    Gun                                  2/94                        |
+                                       11/187  Bn                        11/187               v          N                                                2/94.                       |
+                                       IV/187   Bn                       1V/187               Vv         N                                                2/94                        |
+                                       LX/187   Bn                       1X/187                v         N                                                2/94                        |
+                                     185th  Artigliera  Regt             185                   kk        6x  ParaArt,   3 x 75/46   AA   Gun              2/94                        |
+                       Notes:                                                                                                                                                         |
+                       a=  This is an airborne division. It may be airdropped (Case 42.4).                                                                                            |
+                                                                                                                                                                                      |
+                        Raggruppamento          Esplorante      del  Corpo     Di  Manovra      (a)
+                        Basic Morale:   —  1
+                                                                          Counter              ID
+                        Notes     Unit                                    Abbreviation         Code       TOE   &  Weapon    System(s}                   Arrives
+                                  RECAM      HQ                           RECAM                a          1xvv                                             1/45
+                                     R.  Gessi  PAI  Bn                   PAI                  vv         N                                                1/45
+                                     I/Santamaria                         1/Snta               cc         N                                                1/45
+                                  Machinegun     Coy
+                                     RECAM      Artiglierie  Regt         RECAM                it         6x  65/17  Gun                                   1/45
+                                     31  Guastatori   Engineer   Bn       31 Guast             bbb        N                                                1/45
+                        Notes:
+                        a= The  RECAM     had,  at various times, several tank platoons  at-
+                        tached. These tanks came  from  units such as the Babini or indepen-
+                        dent formations such  as the LII(M) Tank Battalion.
+|
+                        The   Saharan     Detachment
+|                       Basic  Morale:   +  1                                                                                                       .
+                                                                          Counter              ID
+                        Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon     System(s)                   Arrives
+                                   Saharan   Detachment     HQ            Sahara               b          N                                                  D
+                                      1 Saharan/Libyan     Bn             1Sah/L               x          N                                                  D
+                                     2  Saharan/Libyan     Bn             2 Sah/L              x          N                                                  D
+                                     Sahara   Machinegun     Bn           Sahara               Zz         N                                                  D
+                                      Sahara  Mtr                         SahMtr               hh         N                                                  D
+                                      Machinegun    Coy
+                                      Saharan   Artillery                 Sahara               mm         3x  65/17   Gun,  2x  Light  AA                    D
+                                      Battery
+|                                     Meharisiti  Camel                   Mhrsti               yy         U@2                                                D
+                                      Cavalry

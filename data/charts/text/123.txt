@@ -1,0 +1,59 @@
+                         Unassigned       Artillery   Units
+                         Basic  Morale:   +1
+                                                                           Counter              ID
+                         Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives
+                                    3rd Field  Artillery  Regt             3 Fld                x          6x  3.7"  Howitzer                               2/80
+                                    Ath Field  Artillery Regt              4 Fid                x          6 xX 25-pounder                                   1/33
+                      °             8th Field  Artillery  Regt             8 Fid                Xx         6 x 25-pounder                                     D
+                                    1ith  Field Artillery  Regt             11 Fid               x         6 x 25-pounder                                    1/86
+                                  - 18th  Field Artillery  Regt             18 Fld               x         6 x 25-pounder                                   3/38
+                                    32nd  Field  Artillery  Regt           32  Fld              Xx         6 x 25-pounder                                    1/85
+                                    51st Field  Artillery Regt             51  Fld               x         6 x 25-pounder                                    1/15
+                                    53rd  Field Artillery  Regt            §3  Fld               x          6 X 25-pounder                                   3/89
+                                    60th  Field Artillery  Regt            60  Fid               x          6 x 25-pounder                                   2/48
+                                    78th  Field Artillery  Regt            78  Fid               x          6 x 25-pounder                                   1/56
+                                    98th  Field Artillery  Regt             98 Fld               x          6 x 25-pounder                                   3/83
+                                    111th  Field  Artillery Regt            111 Fld              x          6x  3.7" Howitzer                                3/60
+                            a       12ist  Field Artillery  Regt            121 Fld              x          6 x 25-pounder                                   1/85
+                                    146th  Field  Artillery Regt            146 Fid              x          6 x 25-pounder                                   3/28
+:                                   154th  Field  Artillery  Regt           154 Fld              x          6 x 25-pounder                                   3/60
+                                    7th  Medium    Artillery  Regt          7 Med                x          6 x 60-pounder                                    D
+                                    8th  Medium    Artillery  Regt          8 Med                x          1x6"   Howitzer,    3 x 60-pounder                D
+                                    27th  Medium     Artillery Regt         27 Med               x          6x  4.5"  Gun                                    2/44
+                                    64th  Medium     Artillery Regt         64 Med               x          6x  4.5"  Gun                                    1/16
+                                    67th  Medium     Artillery Regt         67 Med               x          6x  155mm    Howitzer                            1/55
+                                    68th  Medium     Artillery Regt         68 Med               x          6x  4.5"  Gun                                    2/44
+                                    69th  Medium     Artillery Regt         69 Med               Xx         6x  5.5”  Gun-Howitzer                           3/83
+                                     ist Royal  Horse   Arty  Regt          1 RHA                x          6 x 25-pounder                                   1/15
+                                     Sth Royal   Horse  Arty   Regt         5 RHA                x          6x  105mm    Howitzer    (SPA)                   3/89
+                            b        11th Royal   Horse   Arty  Regt        11 RHA               x          6x  SP  25-pounder                               3/92
+                                     104th  Royal  Horse   Arty  Regt       104  RHA             x          4x  25-pounder                                   2/15
+                                     107th  Royal  Horse   Arty  Regt       107  RHA             x          6 x 25-pounder                                    3/9
+                                                            Notes:
+                                                            a=This   unit was  attached to the  18th Indian Brigade  for a short
+                                                            time,  after which it saw duty  for the remainder  of the campaign
+                                                            with the 10th Indian Division.
+                                                             b= This unit is a refitted version of the 11 RHA assigned to the Ist
+                                                             Armored   Division.  It is not a unit per se. The  Commonwealth
+                                                             Player may  refit an artillery regiment with up to six TOE Strength
+                                                             Points of  Bishops.  These  self-propelled artillery TOE   Strength
+                                                             Points are not listed on the Commonwealth     Production   Chart as
+                                                             they are ‘‘free.”?’ The Commonwealth     Player may   refit any one
+                                                             Royal  Horse  Artillery Regiment  (RHA)   which  is at that point in
+                                                             time  assigned,  although  not  necessarily attached,  to  a  Com-
+                                                             monwealth   Armored    Division. The  refitting requires the unit to
+                                                             spend four continuous  Game-Turns   (one month),  beginning  on any
+                                                             Operations  Stage, in Cairo.  If the unit being refitted is the Lith
+                                                             RHA,   it may not finish refitting earlier than Operations Stage 3 of
+                                                             Game-Turn    92 (August  1942). If any other RHA   unit, it may not
+                                                             finish refitting earier than Operations  Stage 3 of Game-Turn    94
+                                                             (August  1942). At  the end of  the four Game-Turns,    the unit ex-
+                                                             changes  (converts) any 25-pounder  TOE  Strength  Points that com-
+                                                             prised the unit before it actually began the refitting into Bishops (SP
+                                                             25-pounders).  Note   that if the unit  lost any  25-pounder   TOE                                                     ‘
+                                                             Strength Points  (for any reason) during the refitting, it would still
+                                                             receive Bishops equal to the number  it began the refitting with. The
+                                                             new  counter may   be used as a replacement  for the old 11th RHA
+‘                                                            upon  completion  of the refitting. (Actually, it can be used for any
+                                                             RHA   that has been  refit, as the refit has no effect on the ability of
+                                                             an artillery regiment to contain SPA.)

@@ -1,0 +1,54 @@
+                        15th  Panzer     Division
+                        Basic Morale:   +  2
+                                                                          Counter              iD
+                        Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon    System(s)                   Arrives
+                                   1Sth Panzer   Div  HQ                  15                   c          1x  PzHTH                                        3/29
+                                     8th  Panzer   Regiment   HQ          8                    c          ix  Pz                                           2/31
+                                        1/8 Panzer   Bn                   1/8                  f          4x  PzII,  8 x PzIIH,   2 x PzIVE                2/31
+                                        I1/8 Panzer   Bn                  t/8                  f          4x  Pzll,   7x PzillH,  4x  PzIVD                1/32
+                      “a             200th   Schutzen   Regt  HQ          200                  b          N                                                2/27
+                                        i5th  Kradschutzen    Bn          15/200               g          N                                                2/27
+                           b      .   15th Schutzen   Bde   HQ            15                   b          N                                                1/28
+                           c            104th  Schutzen   Regt   HQ       104                  d          1x7.5em     Lt Inf  Gun                          1/28
+                                           1/104  Schutzen   Bn           1/104                j          N                                                1/28
+                                           11/104  Schutzen   Bn          11/104               j          N                                                1/29
+                                         115th Schutzen    Regt  HQ       115                   d         1x7.5cm     Lt Inf  Gun                          1/30
+                                           1/115  Schutzen   Bn           I/115                j          N                                                1/30
+                                           11/115  Schutzen   Bn          11/115               j          N                                                1/30
+                                      33rd  Panzerjaeger    Bn            33                    x         §x%3,7em,    3x  5em                             3/24
+                                      33rd  Artillery Regt                33                    u         2x   15cm  Med   Inf Gun                          1/33
+                                      1/115  Artillery Bn                 T/115                 u         4x  7.5em   Lt  Inf Gun                          2/30
+                                      140th  Artillery  Regt               140                  u         3x   15cm  Gun                                   2/34
+                °                     33rd  Aufklarungs    Bn             33                    ee        N                                                3/28
+                                      33rd  Pioneer   Bn                   33                   gg        N                                                 1/28                  ;
+                         Notes:
+                         a= The  unit was shifted about a lot. It showed up with the 5th Light   The   104th became  part of the 21st Panzer Division, after the lat-
+                         and later the (same, but renamed) 21st Panzer.                        ter’s reorganization from  the 5th Light late in 1941. At the time of
+                         b= This was  the headquarters unit for the 104th and 115th Infantry   its assignment it was enlarged to contain three battalions. The 104th
+                         Regiments.  The  15th may  be used as an intermediate headquarters    acted, in many   instances, like a Kampfgruppe,   attaching  several
+                         unit, in which case it may never possess more than six infantry-type  different units at different times.
+                         battalions among   its attached regiments.  The  15th  may  also be   The  15th Panzer  Division  is by far the most powerful  unit in the
+                         simply used  as a conventional regimental (2-Stacking  Point) head-   game.  Adequately  supplied and  used with skill it is virtually unstop-
+                         quarters, in which   case it may   never possess  more   than three   pable. It reflects the marvelous use the Germans  made   of the divi-
+                         infantry-type battalions,                                             sional organization, It is a lesson in combined arms operations.
+                         300th   Oasis   Battalion     (a)
+                         Basic  Morale:  0
+                                                                           Counter              ID
+                         Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives
+                                    Ist Oasis  Koy                         i                    r          N                                                1/25
+                                    2nd  Oasis  Koy                        2                    r          N                                                1/25
+                                    3rd Oasis  Koy                         3                    T          N                                                2/25
+                                    4th Oasis  Koy                         4                     r         N                                                1/27
+                                    5th Oasis  Koy                         5                     r         N                                                2/29
+                                    6th Oasis   Koy                        6                     r         N                                                2/30
+                                    7th  Oasis Koy                         7                     r         N                                                2/30
+                                    8th  Oasis  Koy                        8                     r         N                                                2/31
+                                    9th  Oasis  Koy                        9                     r         N                                                2/31
+                                    10th  Oasis  Koy                        10                   r          N                                               3/33
+                                    11th  Oasis  Koy                        11                  tT          N                                                3/34
+                                    12th  Oasis  Koy                        12                   r          N                                                2/35
+                                    13th  Oasis  Koy                        13                   t          N                                                1/39
+                          Notes:
+                          a= The  300th Oasis Battalion was  an administrative, not an opera-
+                          tional headquarters.  The  companies   are  independent  company-
+                          jevel units.

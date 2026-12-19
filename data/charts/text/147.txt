@@ -1,0 +1,68 @@
+                        (4.44b]        ITALIAN             ORGANIZATION                       AT     ARRIVAL             CHART
+                        This  chart  divides  the  Italian units  into  groupings   termed    contradictory.    We  have  attempted   to  provide  every  unit we
+                        “‘sheets.’’ For   example,   the  16th ‘Pistoia’?   Division  sheet   could   get  accurate   research   on,  on  a  battalion-regiment
+                        lists all of the counters  used  in CNA    to represent  the forces   level.  To  that  end  many    units  have  been   “melded?     into
+                        historically  assigned   to the  16th  Semi-motorized     Infantry    others,   for the  sake  of  simplicity  and,   to be  honest,   the
+                        Division.                                                             parameters    of the  counter-mix.   For  example,   all the Italian
+                        The  following   sheets  represent  something    of  a compromise     81mm    mortar   companies   have  been  abstracted  into other  ar-
+                        between    game   and   simulation,   There   were  a  great  many    ‘illery units or headquarters   units’ values.
+                        unassigned   and  ad  Hoc Italian units;  certainly the number   of   Each    nation’s  Order   of  Battle  had   its own   peculiar  dif-
+                        artillery units  —- as  compared    to the  opposition,   and  even    ficulties; the Italian’s was  confusion   and  profusion.   Of  the
+                      - those   of the  Germans     —   is almost  staggering.   Likewise,    three  OB’s   for  the game,   it is probably   the least  accurate
+                        many   of these  units were  captured   in entirety or  completely     historically. This group   includes  all of the units colored  and
+                        destroyed.   Records   for these units  are scarce and  somewhat     _ specified on the counter   sheet as Italians.
+              Formation:  The  grouping of units in this sheet.      Anti-air; Inf = Infantry; MG   =  Machinegun;          Strength    Points    listed   on   the    Unit
+              Basic Morale:  The  rating for all of the units       Mtr   =   Motorized;   Mitrg   =   Motorcycle;          Characteristics Chart for that ID Code. U@   =
+              listed on this sheet. Unit Assigmment:  This  is      Heavy   Wpms    =  Heavy   Weapons;    Schwinf          Understrength  at ‘x’ TOE Strength  Points. The
+              indicated by the position of a unit’t name in the     (Schwertze-Infanteriegeschutzen)     =   Heavy          unit arrives/deploys with that number  of TOE
+              “Unit”? column.   A unit whose  name  is not in-      Weapons.   OTHER:     CCNN    =  The  abbrevia-         Strength  Points.0  @   =  Overstrength  at  ‘x’
+              dented does  not possess a parent formation. A        tion  for Camicie  Nera   (which  is Italian for        TOE  Strength Points. The  unit arrives/deploys
+              unit  whose   name    is indented  two   spaces       ‘Blackshirt’);  RECo     =    Raggruppamento            with that number  of TOE   Strength Points, but
+              possesses a parent formation.  Its parent unit is     Esplorante   Companie    (reconnaissance  com-          may  only absorb  replacement  points up to the
+              the first unit above it on the sheet whose name       pany)’  Gaf S  di C =  Guardia  alla Fronteria,         maximum    number  permitted  for that ID Code.
+              is not indented. A unit whose name  is indented       Settore  di Coperature  (roughly  translates as         Tank  and  gun  TOE   Strength  Points (even  if
+              four  spaces possesses  two  parent units. The        Garrison  Troops), These  GaF  units were made          assigned to a non-tank or -gun unit) are always
+              brigade-equivalent  parent unit is the first unit     up.  Europeans   living in Libya  ‘‘dragooned’”’        listed by number of each Weapons   System.  For
+              above it whose name  is indented two spaces. Its      for  the occasion.  They  were  poor  troops  at        example:  A unit posessing six 65/17 Gun  TOE
+              division-equivalent parent  unit is the division      best; CD  =  Coastal  Defense. Counter   Abbr.:         Strength Points and  four 75/18 Gun-Howitzer
+              headquarters   counter. Certain  abbreviations        The  type  as it appears on  the counter’s unit         TOE   Strength  Points  would   be listed as: 6
+              of unit names  have been  made. Those  that are       identification  line.1D  Code:   Indicates  the         65/17  Gun  & 4 75/18  Gun-Howitzer.   It is not
+              not  explained  ir the  Notes  are  as follows:       unit’s basic characteristics thru the use of a let-     indicated whether  the TOE  Strength Points ex-
+              SIZE-DESIGNATION         (actual name,  not  its      ter   key.    The    explanation     of   these         ceed or are less than the maximum  number  per-
+              size equivalent): Div = Division; Regt =  Regi-       characteristics is  listed in the  Italian Unit         mitted for that type of unit. Arrives: The date,
+              ment;  Bn  =  Battalion; Coy  or Koy   =  Com-        Characteristics   Chart.   TOE     &   Weapon           in CNA  game   terms, on which  the unit is plac-
+              pany;  Bty   =  Battery.  (Note  these  are the       System(s):  Indicates the number   and  type of         ed on the game  map.  D  = Deployed.   The unit
+              English  translations.) TYPE:   HQE   =  Head-        TOE   Strength  Points the unit possesses upon          begins the first Operations Stage of Game Turn
+              quarters  with engineering  capability; HQ   =        its arrival/deployment. The  following are used         One  on the game   map.  #/- =  The  Operation
+|             Headquarters   without  engineering capability;       for  non-tank  or  -gun units:  N  =  The  unit         /Stage of the Game   Turn  the unit arrives. -/#
+              Arty  =  Artillery; AT   =  Anti-tank;  AA   =        posesses   the  maximum     number    of   TOE          =  The  Game-Turn   on which  the unit arrives.
+|
+|                       132nd    “‘Ariete’’   Divisione     Corazzata      (Armored)       (a)
+                       Basic  Morale:   +1
+                                                                         Counter               ID
+                        Notes     Unit                                   Abbreviation          Code       TOE   &  Weapon    System(s)                   Arrives
+                                  Ariete  (132nd)  Div  HQE              Ariete                d          1x  M13/40                                       1/18
+                          b          132  Regi  Corazzata   HQ            132 RC               d          1x  M13/40                                       1/18
+                                        VII(M)  Tank    Bn               VII(M)                l          7x  M13/40                                       1/18
+                                        VIHGV)    Tank  Bn               VHICM)                I          7x  M13/40                                       1/18
+                                        IX@)    Tank   Bn                 TX(M)                l          7x  M13/40                                       1/18
+                                     8th Bersaglieri  Regt  HQ            8Brs                 c          N                                                1/18
+                                        3rd Bersaglieri  Mitrg  Bn        3/8 Brs              n          N                                                1/18
+                                        Sth Bersaglieri  Mitrg  Bn        5/8 Brs              t          N                                                1/18
+                                        12th Bersaglieri  Mitrg  Bn       12/8  Brs            t          N                                                1/18
+                          c          2nd  Anti-tank   Bn                 2                     aq         6X  47/32                                        1/18
+                                     RECo    ‘Nizza  Cavalleria’          NizCav               ww         N                                                1/18
+                          d          132nd  Artillery  Regt               132                  kk         3 x 75/27  Gun,   3 x 75/18  Gun-                1/18
+                                                                                                          Howitzer,   3 x 105/28   Gun
+                                                                                                          6x  Light  AA
+                          e          I¢L) Tank   Bn                       I(L)                                                                             1/18
+                          e          IIL)  Tank   Bn                     vd                                                                                1/18
+                        Notes:
+                        a=The   Ariete  Division, probably  the best Italian division in the  c=A   conglomeration   of the  72nd,  132nd, and  142nd  Anti-tank
+                        desert, had a variety of different OB’s during the campaign. For ex-  Companies.
+                        ample,  it was reinforced by units stripped from  the Littorio upon   d=  The regiment  took on several 75/18 self-propelled Sermovente’s
+                        the latter’s arrival. The above OB and TOE  covers the initial arrival stripped from the Littorio.
+                        of the  Ariete’s units (it went into  battle in April, 1941  with a   »— The  two Light Tank  battalions are attached, not assigned. They
+                        somewhat  different OB).                                              are listed here as they arrived with the Ariete and saw a considerable
+                        b= This was  originally the 32nd R.C.                                 amount  of combat  while controlled by the division.
+      t                                                                                                                                              _

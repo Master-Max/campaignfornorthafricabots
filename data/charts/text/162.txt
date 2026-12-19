@@ -1,0 +1,54 @@
+                     [4.45c]        GERMAN              ORGANIZATION                       AT    ARRIVAL              CHART
+                     This  chart  divides the  German    units into groupings    termed      Panzer=Armor;        Machinegewehr      = Machinegun;      Panzer-
+                     “‘sheets.”’ For  example,    the Sonderverband      288  Regiment       jaeger=Anti-tank;      Flak  = Anti-air;  Aufklarungs     = Recon-
+                     sheet  lists all of the counters  used  in CNA    to represent  the     naissance;   Piomeer=Engineer:        Schutzen   =Motorized     In-
+                     forces   historically  assigned    to  the  Sonderverband       288     fantry;   Kradschutzen    = Motorcycle     infantry;    Gebergs=
+                     Kampfgruppe.      This  chart  includes  all of the  units colored      Mountain    infantry;   PnarGrndr     (PanzerGrenadier)     = ‘‘Ar-
+                     and  specified on  the counter  sheet as Germans.                       mored’”’     infantry;      Schwinf   = Schwertze-Infanteriege-
+                     The   following   German     terms  appear    in the  OA    Chart.      schutzen  (Heavy   Weapons).
+                     oth  Light   (“‘Leichte’’)     Panzer    Division    (Later    the 21st    Panzer   Division)
+                     Basic Morale:    + 2
+                                                                       Counter              ID
+                     Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon    System(s)                   Arrives
+                        a       5th Light  Panzer   Div  HQ            5 Le                 Cc         1x  Pzil                                         3/21
+                        b       21st Panzer   Div  HQ                  21                   c          {b)                                              2/58
+                                  Sth  Panzer   Regt  HQ               5                    c          1x  Pzil                                         2/21
+                                     1/5 Panzer   Bn                   1/5                  f          1x  PzI, 4x  Pzil,    1x PzileE,                 1/22
+                                                                                                       7x  PzitlH,    1x PzIVD
+                                     II/5 Panzer   Bn                  I/5                  f          5x  Pz,   6x  PzlITH,   2x  PzIVD,               2/22
+                                                                                                       1x  P2ZIVE
+                        c         2nd  Machinegewehr      Bn           2                    n          N                                                2/24
+                        c         8th  Machinegewehr     Bn            8                    n          N                                                1/26
+                                  39th  Panzerjaeger    Bn             39                   x          5x  3.7cm,  3x  Sem                              1/21
+                                  605th  SP  Panzerjaeger    Bn        605                  y          3x  Pzjgl                                        3/22
+                        d         1/75  Artillery Bn                   1/75                 v          3x  10.5cm   Med   Gun                           1/23
+                                  1/33  Flak  Bn                       1/33                 bb         6x  Light  AA                                    3/22
+                                  606  Flak  Bn                        606                  cc         4x  Heavy   AA                                   2/22
+                                  3rd  Aufklarungs    Bn               3                    ff         N                                                1/21
+                                  200th  Pioneer   Bn                  200                  gg         N                                                2/21
+                     Notes:
+                     a=In   the second  Operations  Stage  of the Novemeber    IV,  1941    c¢=The  units were reassigned to other organizations several times.
+                     Game-Turn   (2/58), the 5th Light Panzer  Division was reorganized     For example,  one  or both served  with the 200th Panzergrenadier
+                     as the 2Ist Panzer  Division. The  counter  is replaced by the 21st    Regiment  and the 104th  Infantry Regiment  at various times during
+                     Panzer’s HQ  counter.                                                  the campaign.
+                     b=Note   that this unit possesses a slightly different organization    d=The   1/75 Artillery Battalion became   the II/155 Artillery Bat-
+                     from  that of the Sth Light. The headquarters  possess the same  (if _ talion of the 155th Artillery Regiment upon the latter’s assignment
+                     any) tank TOE   Strength Point  attached to the 5th Light. Upon  its — to the division in November  of 1941. The  Axis Player  is provided
+                     reorganization, the 104th Infantry Regiment  (from  the 15th Panzer  —_ with both counters but may only replace one with the other (i.e., he
+                     Division) and 155th Artillery Regiment were assigned to the 21st.      may not create a 11/155 from replacement  points).
+                    Sonderverband         283
+                    Basic  Morale:   +1
+                                                                      Counter               ID
+|                    Notes     Unit                                   Abbreviation          Code      TOE    &  Weapon    System(s)                   Arrives   _
+|                      a       Sonderverband     288  HQ              288  Son              e         N                                                 2/76
+                       b          2/288  Gebergs   Inf  Bn            2                     m         U@3                                           “2/76
+                                  3/288  SchwInf    Bn                3                     p         N                                                 2/76
+                                  4/288  Machinegewehr                4                     q         N                                                 2/76    -
+                                  288 Panzerjaeger    Bn              288                   y         2x  5em                                           2/76
+                                  288 Pioneer   Coy                   288                   gg        N                                                 2/76
+                    Notes
+                    a=  This unit is really a ‘*formal’? Kampfgruppe, and, as it retained
+                    its formation for a good deal of its stay in Africa it has been includ-
+                    ed as a specific unit. It was renamed the PanzerGrenadier-Regiment
+                    Afrika  late in October, 1942 (3/102).
+                    b=  A motorized  mountain  infantry unit!

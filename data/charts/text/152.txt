@@ -1,0 +1,48 @@
+                                                                                                                                                                                i
+                     SSth    ‘Savona’      Division     (Semi-motorized)
+                     Basic  Morale:   —1
+                                                                       Counter               ID
+                      Notes     Unit                                   Abbreviation          Code      TOE    & Weapon     System(s)                   Arrives
+                                55th  Savona   Div  HQ                 55  Sav               e         N                                                 1/25
+                                   15th  Infantry  Regt  HQ             15                   h          1x 65/17   Gun                                   1/25
+                                      1/15 Infantry   Bn               1/15                  u         N                                                 1/25
+                                      j1/15 Infantry   Bn              /i5                   u         N                                                 1/25
+                                      IiI/15  Infantry  Bn              WI/15                u          N                                                1/25
+                                   16th  Infantry  Regt  HQ             16                   h          165/17     Gun                                   1/25
+                                      1/16  Infantry  Bn                1/16                 u          N                                                1/25
+                                      11/16 Infantry   Bn              1/16                  u          N                                                1/25
+                                      111/16  Infantry  Bn              WI/16                u          N                                                1/25
+                                   55th  Machinegun     Bn              55                   bb         N                                                1/25
+                                   §5th  Anti-tank   Coy                55                   Ir         2x  47/32  Gun                                   1/25
+                                   12th  Artillery  Regt                12                   kk         6x  75/18  Gun-Howitzer,     3 x 100/17          1/25
+                                                                                                        Howitzer,     2X Heavy  AA
+                                   55th  Engineer   Bn                  55                   bbb        N                                                1/25
+                         a         7th  CCNN    Legion   HQ             7 CCNN                                                                           1/25
+                         a            7th CCNN     Bn                   7                                                                                1/25
+                      Notes:
+                      a=The   7th CCNN    Legion (Blackshirts) is officially a brigade-level
+                      independent  unit. It arrives attached to the Savona.
+                      27th   ‘Brescia’      Division    (Semi-motorized)
+                      Basic Morale:   —  1
+                                                                        Counter              ID
+                      Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon    System(s)                   Arrives
+                                 27 Brescia  Div  HQ                    27 Bre               b          N                                                2/21
+                                    19th Infantry   Regt  HQ            19                   h          1x  65/17  Gun                                   2/21
+                                      1/19  Infantry  Bn                1/19                 u          N                                                2/21
+                                      1/19   Infantry  Bn               11/19                u          N                                                2/21
+                                      111/19  Infantry  Bn              HI/19                u          N                                                2/21
+                                    20th Infantry   Regt  HQ            20                   h          1x  65/17  Gun                                   2/21
+                                      1/20  Infantry  Bn                1/20                 u          N                                                2/21
+|                                     11/20  Infantry  Bn               11/20                u          N                                                2/21
+                                      10/20   Infantry  Bn              HI/20                u          N                                                2/21
+                                    27th Machinegun     Bn              27                    bb        N                                                2/21
+|                                   27th  Anti-tank   Coy               27                   iT         2x  47/32   Gun                             “2/21
+                                    57th  Artillery Regt                57                    kk        6x  75/18   Gun-Howitzer,     3 x 100/17         2/21
+                                                                                                        Howitzer,     2x Heavy   AA
+                                    27th  Engineer  Bn                  27                    bbb       N                                                2/21
+                         a          33rd  CCNN     Bn                   33                                                                               2/21                         |
+                         a          56th  CCNN    Bn                    36                                                                               2/21
+                                                                                                                                                                                      |
+                       Notes:                                                                                                                                                         |
+                       a= The  33rd CCNN    and 56th CCNN    (Blackshirts) are officially in-
+                       dependent  battalion-level units. They arrive attached to the Brescia.

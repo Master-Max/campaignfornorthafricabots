@@ -1,0 +1,106 @@
+                                                                                             |
+                                                                                             |
+          [20.78]    COMMONWEALTH                    PRODUCTION              SYSTEM          |
+       |  [20.78A]      Commonwealth                                                         |
+                        Truck    Production       Table                                      |
+                        Game-Turns     1...30              Game-Turns     31...107
+       |  DIE      Light     Medium       Heavy        Light     Medium        Heavy         [
+       |  2          0          10           0            3          30            3
+          2          2          12           0             5         38            4         f
+       |  3          3          15.          2            9          44            6         |
+       |  4          4          15           3            11         48            8
+          5          4          18           3            13         55           10         |
+          6          5          20           4            14         60           13         /
+          #= That  number   of that type of truck arrives four Game-Turns   hence. Note
+          that there are three die rolls per Truck Production, one for each truck type. No
+          more  than 25%  of the total trucks produced  may  arrive at Alexandria during     |
+          the Game-Turn.   Game-Turns   31+  reflects the increased US Lend-Lease  situa-    !
+       |  tion. Note that trucks produced by this table have no effect on (and are not af-   |
+          fected by) trucks arriving as reinforcements.                                      |
+                          [27.54]    RATD      ON    ROMMEL          TABLE
+                          DICE        Result
+                          2           AI  temp   3
+                          3           LRDG     elim
+                          4...8       No   effect
+|                         9           LRDG     elim
+|                         10          No   effect
+                          I]          LRDG     elim
+                          i2          AI  perm   3
+                          LRDG    elim   =  The   Desert  Raider   unit is
+                          eliminated unless there are no  combat   and/or
+                          HQ  units  in the Hex.  AI  temp  3 =  Axis  In-
+                          itiative Rating is 3 during the next two Game-                      |
+                          Turns  Initiative determination, Al  perm  3  =
+                          Remove   the Rommel    counter  from  the game-                     |
+                          maps.                                                               |
+                          ‘Historical’  description of dice rolls:                            :
+                          2 = The  Raid is partially successful as Rommel
+                          is wounded.   4  =  The  Raid  succeeds  except
+                          Rommel   is in Berlin for a brief visit. The LRDG                   |
+                          goes home   empty-handed.    Sorry!  16  =  The
+                          Raid  succeeds  but Rommel    is disguised as  a
+                          Polish solider and goes unnoticed.  The  LRDG
+                          goes home   empty-handed.    Sorry!  12  =  The
+                          Raid  succeeds and  Rommel    is captured!  The
+                          LRDG   escapes  with the Desert Fox.
+LL
+
+   [20.78C]      COMMONWEALTH                    PRODUCTION
+                 CHART
+                                                      Availability
+   Item                                   Number       Max         Date(s)
+   Armored    Recce/Armored       Car       90          2             3
+   Light  AA                                75          1             7
+   Heavy   AA                               15          1*           11
+   25-pounders                            250           4            ll
+   4.5’’ Guns                               25          3            76
+   5.5’? Howitzers                          12          1            83
+   155mm,   Howitzers                       6           1            51/59
+   2-pounders                               60          5*            5/86
+   6-pounders                               80          Bs)          75
+   SP  6-pounders                            7          3            716
+   17-pounders                               6          3           103
+   Mark   VI  Light                         15          3*            3/38
+   A9  Cruiser                               8          2*            3/38
+   A10   Cruiser                            10          3%            3/38
+   A13  Cruiser                              8          2*            9/38
+   Crusader   Mk   I                        35          5*           31/76
+   Crusader   Mk   II                       30          5*           41/78
+   Crusader   Mk   II                       18          6T           88
+   Matilda                                  25          2*            9/74
+   Valentine                                20          3*           39
+   Stuart                                  44          10*           35/54
+   Grant                                    56          8*           66
+   Sherman                                  62         12            89
+   Churchill                                 1         -             90
+   #= Total  number  of replacement  points of that type that may be brought in.
+   Max=   maximum    number   of replacement  points  of that type that may  be
+   brought  in per Game-Turn  (however,  see below). Date(s) = Nr/Nr: First/last
+   Game-Turn    on which  the replacement  point may  be planned. * = The max-
+   imum   number   of points of that  type that may  be brought   in per month
+   (Note: by months,  not four  week cycles from  original week of availability).
+   +=  The maximum    number   that may be brought  in every two weeks  (i.e., in
+   the period of the first and second weeks  of a month   and the period  of the
+   third and fourth weeks  of a month).
+   Note that the ‘‘Tiger’’ Convoy (GT  32), a shipment of tanks and planes, is in
+   addition to any replacements   listed on this chart.
+            (20.78B]      COMMONWEALTH                   INFANTRY
+                          PRODUCTION              TABLE
+                                     Game-Turn
+            pice     -3...30    31.46      47...102     103...107
+             2        none       none           5          none
+             3          3           4          22             5
+             4         15          10          25             3
+             5        none        22           13             2
+             6          5         13           28            if
+|             7         6         15           20          none
+             8          4           8          16           13
+             9          5         18           30             i
+            LO           8        20           19             5
+            il         10         25           35             7
+            i2         20        none           8          none
+            Date=  The  Game-Turn   on  which  infantry Replacement
+            Points are planned  for (and therefore arrive four Game-              |
+            Turns  later). Note that the infantry Replacement Points
+            arriving during a Game-Turn    must  all be placed in the
+            same  city.

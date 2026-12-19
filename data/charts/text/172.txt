@@ -1,0 +1,44 @@
+                    [4.48]    ITALIAN        TANK      AND     GUN     CHARACTERISTICS                  CHART
+                    Tank   Weapon    Systems                                                                                    Close  Assasult
+                                                                                             Anti-                    Armor                    Fuel
+                    Type                               CPA          AA          Barrage      Armor       Yul          Prictn      Off/Def      Rate        BAR
+                    CV  33(L3/35)                      25           0           -            0                        1            1/2         I           2R
+                    L 6/40                             25           0           -            1           -            2           2/2          2           0
+                    M  11/39                           20           1           -            2           -            2           3/3          2            IR
+                    M  13/40                           20           1           -            3           ~            3           3/3          2            IR
+                    M14/41                             20           1           -            3           -            3           3/3          2           0
+                    Gun   Weapon    Systems
+                    65/17  Gun                          15          -           5            0           3            -            1/1         1            -
+                    75/18  Gun-Howitzer                 15          -           6            0           5            -            1/0         1           -
+                    75/18  Gun*                        20           -           6            6           4            3           3/3          2            IR
+                    75/27  Gun                          15          -           6            2**         4            -            V1          I           -
+                    100/17  Howitzer                    15          -            8           0            5           ~            1/0         1            -
+                    105/28   Gun                        15          -           9            1           7            ~            i/t         1           -
+                    149/13   Howitzer                   15          -            15          0            5           -            1/0         1            -
+                    ParaArt***                          15          ~           2            2            1           -            1/1         1            -
+                    149mm    Vichy  French              15          -            10          1            5           -           0/1          1            -
+                    155mm    Rimhailo(Fr.)              15          -            13          0            3           ~           0/0          1            -
+                    AntiTank
+                    47/32  Mod.   37                    15          -            -           4            2           -            1/1         1            -
+                    Anti-Air
+                    Light  (20mm    M/35   Breda)       15          1            -           2            2           -            (1)/()      1            -                         .
+                    ‘V  Light****                       O+          1            -           2            2           -            ()/d        1            ~                         |
+                    Heavy   (75/46  Mod.    34)         15          2            -           (5)          2           -            (i)/Q)      1            -
+                    ‘VY Heavy                           O+          2           -            (5)         2            -            day/a)      0            -                         |
+                    Heavy   (90/53)                     15          3            -           9            2           -            ()/d)       1            -
+                                                                                                                                                                                      |
+                    CPA=Capability     Point Allowance.   AA=   Anti-air Rating, in points. Barrage = Barrage Rating, in points, Vul=  Vulnerability
+                    Rating, in points. Armor  Protection  = Armor   Protection Rating,  in points. Close Assault Off/Def  = Respectively, the Offen-
+                    sive and Defensive Close  Assault Ratings in points. Fuel Rate = In Points. BAR=   Breakdown   Adjustment   Rating in number  of
+                    column   shifts to the right (‘R’) or none (‘0’) when  determining  breakdown   for  these vehicles.  -= Not applicable or zero.
+                    (  )=May   not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers  for this rating.
+                    Note  that replacement points do not prevent the unit from using this rating. *Semovente self-propelled 75/18 gun. These proved
+                    to the one of the best weapons  the Italians had. **The 75/27  guns have  an anti-armor rating of zero until the first Operations
+                    Stage in Jan of 11942 (Game-Turn   63), ***This is comprised of 81mm  mortars  and light (37mm, etc.) anti-tank guns. It is the on-
+                    ly Italian Gun Weapons   System  that may  be airdropped.  ****These  0+  CPA   anti-aircraft TOE Strength  Points were without
+                    organic transport rather  than being encased  in cement bunkers.  They  may  be moved   if sufficient truck points are assigned td
+                    motorize  the unit. Note, however, that those assigned to the Tobruk Ist thru 5th CD Artillery Groups are part of immobile  units                                 |
+                    and may  not be moved   unless the artillery TOE Strength Points are entirely eliminated. The only 0+ CAP  TOE   Strength Points
+                    in the entire game of CNA  are initially deployed at Tobruk, Benghazi and Benina.                                                           .
+                                                                                                                                                                                      i
+   rs

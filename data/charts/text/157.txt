@@ -1,0 +1,52 @@
+                       Giariabub      Oasis    Complex       Garrisom     (Hex:    C  1014)
+                       Basic  Morale:  O
+                                                                         Counter              ID
+                       Notes      Unit                                   Abbreviation          Code      TOE    & Weapon     System(s)                   Arrives
+                                  Giariabub   Oasis  Mtr   MG   Bn       Grbub                 hh        N                                                  D
+                                  Giariabub   Oasis  Infantry   Bn       Grbub                 gg        N                                                  D
+                                  Giariabub   Oasis  MG    Bn            Grbub                 y         U@4                                                D
+                                  Giariabub   Oasis   Anti-tank          Grbub                 ir        2 47/32   Gun                                      D
+                      °           Coy
+                                  Giariabub   Oasis  Artillery  Bty      Grbub                 mm         1 65/17  Gun                                      D          *
+                                  Giariabub   Oasis  Anti-Air   Bty      Grbub                 uu        3  Light  AA                                       D
+                       Minor     Garrison     Units   (a)
+                       Basic  Morale:  -3
+                                                                         Counter               iD
+                        Notes     Unit                                   Abbreviation          Code      TOE    &  Weapon    System(s)                   Arrives
+                                  Sceferzen   Oasis  Garrison   Bn       Scfzrn                dd        N                                                  D
+                                  Fort  Maddalenna     Garrison   Bn     FtMad                  q        U@2                                                D
+                                  EGUG     Garrison   Bn                 EGUG                  ee        N                                                  D
+                                  Benina   AA   Battery                  Benina                uu        2x   Light AA                                      D
+                                  Mechili  Garrison   Bn                 Mechili               r         U@2                                                D
+                                  Soluch   Garrison   AT  Coy            Soluch                IT         2x 47/32   Gun                                    D
+                                  Soluch   Garrison   ARty   Regt        Soluch                v          12x  100/17   Howitzer                            D
+                        Notes:
+                        a=The   minor  garrison units are all rather unusual (vis a vis stan-
+                        dard units) because they were relatively small detachments of mixed
+                       weapons.   Their  heavy  weapons   designation tries to account  for
+                        this.
+                        Garrison Locations:  Sceferzen Oasis at C3419 (Bir Sceferzen); Fort
+                        Maddalenna   at  C3019;  EGUG    at C  1715  (el Grein); Benina  at
+                        A4829;  Mechili at B4921; and  Soluch  at A4130.
+                       Unassigned       Armored      Units
+                       Basic  Morale:   O
+                                                                         Counter               ID
+                        Notes     Unit                                   Abbreviation          Code       TOE   &  Weapon    System(s)                   Arrives
+                          a       I(L) Tank   Bn                          I(L)                            4 CV  33                                         1/18
+                          a       Ii(L) Tank   Bn                        Wd)                              4 CY  33                                         1/18
+                          b       ITI(M)  Tank   Bn                      TLI(M)                           T™. 13/40                                        1/55
+                          ¢c      IV(M)   Tank   Bn                      Iva)                             7™M  13/740                                      2/90
+                          b       V(M)TankBn                              V(M)                            7M   13/40                                       3/13
+                          d       XTII(M)   Tank   Bn                     XU)                             7M   14/41                                       1/92
+                          b       XXI(M)    Tank   Bn                     XXI(M)                          7M   13/40                                       3/17
+                          c       LIC)    Tank   Bn                       LI(M)                           7M   13/40                                       3/71
+                          d       LH(M)    Tank   Bn                      LIK(M)                          7 M13/40                                         3/55
+                        Notes:
+                        a= Arrive attached  to the 132nd (Ariete) Armored   Division.
+                        b= These  three units formed an ‘‘ad hoc’’unit entitled Brigata Cor-
+                        azzata Speciale (Tank  Battle Group).
+                        c= Assigned  to the 133rd RC (Littorio) to replace units stripped and
+                        sent to the Ariete.
+                        d= Attached  to the 132nd RC  (Ariete) at one time or another during
+                        the campaign.
+       {                                                                            _                                     .

@@ -1,0 +1,57 @@
+                       Unassigned       Gun   Units
+                       Basic Morale:   As  listed in the Notes Column
+                                                                         Counter              TD
+                       Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon    System(s)                    Arrives
+                        (-2)      6th Gaf  S  di C Arty   Regt           6 GaF                mm         3x  75/27  Gun                                     D
+                        (-2)      16th Gaf   S di C  Arty  Regt          16 GaF               mm         2x  75/18  Gun-Howtizer      °                     D
+                        (-—2)     22nd  Gaf  S  di C Arty  Regt          22 GaF               mm         3 x 75/27  Gun                                     D
+                        (-2)      42nd  Gaf  S di C  Arty  Regt          42 GaF               mm         4x  100/17   Howitzer                              D
+                        (—2)      350th  Gaf  S di C  Arty  Regt         350  GaF             mm         2x  105/28   Gun                                   D
+                      ~{-1)    =  131st Artiglieri  Bn                   131                  mm         2.x 100/17   Howtizer                              D
+                        (-1)      147th  Artiglieri Bn                   147                  mm         2x  75/27  Gun                                     D
+                        a(0)      DLIV   Articelere  Bn                  DLIV                 mm         275/18     SP  Gun                               3/71
+                        a(0)      DLVI   Articelere  Bn                  DLVI                 mm         2x  75/18  SP  Gun                               3/71
+                        (—1)      Sth Bn,  Ist Artiglieri                5/1                  mm         4x  75/27  Gun                                     D
+                        (-1)   9  2nd  Bn,  24th Artiglieri              2/24                 mm         3 x 75/27  Gun                                     D
+                        b(0)     I Articelere  Regt                      1 Arte               H          4%  75/27  Gun,   4x  100/17   Howtizer          1/55
+                         (0)      II Articelere Regt                     2 Arte               HH         4x  75/27  Gun,   3 x 100/17   Howitzer          1/55
+                       e(-1)      Ist Artillery Ragruppamento
+                                    ist Bn,  1 Arty  Reppmnto            V/IAR                mm         3x 75/27   Gun                                    D
+                                    2nd  Bn,  1 Arty  Rgppmnto           2/1AR                mm         3 x 75/18  Gun-Howitzer                            D
+                                    3rd  Bn,  1 Arty  Rgppmnto           3/1AR                mm         3x  105/28   Gun                                  D
+                                    4th  Bn,  1 Arty  Rgppmnto           4/1AR                mm         3 x 100/17   Howitzer                             D
+                       c(—1)}    2nd  Artillery  Ragruppamento                                                                 :
+                                    ist Bn,   2 Arty Rgppmnto            1/2AR                mm         3x  75/27  Gun                                   1/26
+                                    2nd  Bn,  2 Arty  Rgppmnto           2/2AR                mm         3 x 75/18  Gun-Howitzer                          1/26
+                                    3rd  Bn,  2 Arty  Reppmnto           3/2AR                mm         3x  100/17   Howitzer                            1/26
+                                    4th  Bn, 2  Arty  Rgppmnto           4/2AR                mm         3 x 105/28  Gun                                  1/26
+                       d(—2)     X  Corps   Artillery Regt               X  Cp                kk         4x  100/17  Howitzer                              D
+                         (0)     XXI   Corps   Artillery  Regt           XXI   Cp             kk         3 x 75/27  Gun,   6 x 100/17   Howitzer,          D
+                                                                                                         3x  Light  AA
+                         (0)     XXII   Corps   Artillery  Regt          XXII   Cp            kk         9x  100/17  Howitzer,    3 x Light  AA            D
+                         (0)     AXIL    Corps   Artillery  Regt         XXII    Cp           kk         9x  100/17  Howitzer,    3 x Light  AA            D
+                         (0)     XXV    Corps   Artillery Regt           XXV   Cp             kk         9x  105/28  Gun,   3x  Light  AA                 2/9
+                         (0)     XXVI    Corps   Artillery  Regt         XXVI   Cp            kk         9x  75/27  Gun,   3x  Light  AA                   D
+                       Notes:                                                                ¢= There  are no formal headquarters  units for the battalions, as the
+                       a= These  ‘‘fast artillery’’ units were assigned to the 133rd RC (Lit- ragruppamento   designation was  purely administrative.  These  are
+                       toric) to replace units that had been stripped from that division and independent  units.
+                      sent to the Ariete.                                                    d= This  unit begins the campaign  stationed at Soluch. However,  it
+                       b = The unit was attached uponits arrival.                            is not a garrison unit.
+                      2nd   CCNN      (‘28th     October’’)     Division
+                      Basic  Morale:  0
+                                                                        Counter               ID
+                      Notes      Unit                                   Abbreviation          Code      TOE    &  Weapon    System(s)                   Arrives
+                                 2nd  CCNN     Div  HQ                  2 CCNN                g         N                                                  D
+                                    238th  Legion   HQ                  238  Len              g          1x 65/17   Gun                                    D
+                                      138th  Infantry   Bn              138                   x         N                                                  D
+                                      140th  Infantry   Bn              140                   x         N                                                  D
+                                      145th  Infantry   Bn              145                   x         N                                                  D
+                                    231st Legion   HQ                   231  Lgn             g          1 x 65/17   Gun                                    D
+                                      131st  Infantry  Bn               131                  x          N                                                  D
+                                      132nd   Infantry  Bn              132                  x          N                                                  D
+                                      135th  Infantry   Bn              135                  x          N                                                  D
+                                   202nd   Machinegun     Bn            202                  bb         N                                                  D
+                                   202nd   Artillery  Regt              202                  kk         3 x 75/18   Gun-Howitzer,     6 x 100/17           D
+                                                                                                        Howitzer,   2x  Heavy   AA
+                                   202nd   Engineer   Bn                202                  bbb        N                                                  D
+                                   202nd   Bersaglieri  Mitrg  Coy      202  Brs             aaa        N                                                  D

@@ -1,0 +1,201 @@
+        [4.43a]     COMMONWEALTH                   LAND
+                    AND     WITHDRAWAL               SCHIE
+        GT/OpS
+        Arrives       Units  & Attached  Trucks
+         1     3      Polish  Bde.
+         2     3      2RTR,    7 RTR,  6th NZ  Fld Arty
+                      Regt.
+         3     3       1 Fid Arty Regt [4 7m].
+         4     3      3rd  Hussars  [7].
+         5      1     7 in Bde  [4 In]; Trucks: 5 L, 20 M.
+         6     3      6NZ   Bde: Trucks:  25 L, 85M,  5H.
+         7      1     2/2  Aus  Fid Arty Regt  [6 Aus}.
+         8     3       11th Czech  Bn.
+         9     2       19 Aus Bde  [6 Aus]; Trucks:  28 L.
+                      74M,    15H.
+               3       107th RHA.
+        11      1      2/1 Aus  Fid Arty Regt  [6 Aus],
+                       106 RHA   [AT].
+                2      13th LAA   Regt.
+        12     3       74th HAA   Regt, 52nd  LAA   Rest.
+         13     1      20 Aus  Bde [9 Aus]; Trucks:  10 L,
+                       25M,   6H.
+                3      WD:  Sth In Bde  [4 in]; Tpt: 10/10.
+         14     3      18 Aus  Bde [*]; Trucks: 12 L. 30
+                       M,  10H.
+                       WD:  7 In Bde  [4 Inj; Tpt: 23/20.
+         15     1      2nd Armored   Div,  Ist RHA,  SI
+                       Fld Arty Regt,  2nd HAA    Regt;
+                       Trucks  (2nd): 4 L, 72 M,  13 H.
+                2      104th RHA.   WD:  4  In Div [Less
+                       (obviously) the 5th & 7ith Bdes];
+                       Tpt: 16/12.
+         16     1      64th Medium   Arty  Regt.
+         19     2      **A”’ [I; SpecSrvc] in Alexandria.
+        20      3      HO  9 Aus  Div, 26 Aus  Bde  [9
+                       Aus}, 2/3  Aus AT  Bn  [9 Aus], HO
+                       22nd  Guards  Bde; Trucks:  10 L. 25
+                       M,  6H.
+         21     2      24 Aus  Bde  [9 Aus; Less: 2/32 Aus
+                       Bn], HQ   70 Infantry Div; Trucks:
+                       10 L, 34M,   6H.
+         23     3      3rd In Motor  Bde  [Less: 2 In Fld
+                       Arty Bn];  Trucks: 10 L, 25 M.
+                       WD:   Ist Armored  Bde  [2]; Tpt:
+                       40/30,
+         25     1      WD:   4th NZ  Bde; Tpt:  10/10
+                2      WD:   2NZ  Div  [Less: 4th & 5th
+                       Bdes, 4th Fld  Arty Regt and  6th
+                       Fld Arty  Regt]; Tpt: 25/15.
+         26     I      WD:   [6th Aus  Bde  [6 Aus]; Tpt:
+                       20/20.
+         27     1      73rd AT   Regt.
+                2      WD:   6 Aus  Div [Less: 16th & 17th
+                       Bdes]; Tpt:  78/50.
+         28     1      61st HAA   Regt.
+                2      WD:   17 Aus  Bde [6 Aus}; Tpt:
+                       20/20.
+                3      Rtn: 4 In Div  [Less: 7th & Lith
+                       Bdes]; Trucks:  30 L, 74M,   16H.
+         29     2      4RTR,   Desert  Tank  Delivery
+                       Squadrons   A,   B&C.
+                3      9 Aus  Cavalry  Regt, 2/7, 2/8 and
+                       2/12  Aus Fld Arty  Regts, 2/3 Aus
+                       LAA   Regt  and 2/1 Aus  Pioneer  Bn
+
+UNIT     REINFORCEMENT
+IDULE
+                [all of 9 Aus], 2/5 Mahratta  Light
+                Infantry  Bn [In].
+  30     I      2/2  Aus MG   Bn  [9 Aus]. Rtn: 11
+                In Bde  [4 Jn]; Trucks: 4 L, 6 M,  1
+                H.
+         2      37th  LAA   Regt. Rim: 7 In Bde  [4
+                Inj; Trucks:    4L, 6M, 14H.
+  31      1      lst, The Royal Dragoons   [R], Ist
+                LAA   Regt.  Rtn: 6th NZ  Bde  [the
+                three infantry battalions each with
+                only  2 TOE  Strength  Points];
+                Trucks:  6 L, 6 M,  Ist Armored
+                Bde  [2, note that the entire brigade
+                is treated as a training battalion,
+                see OA   Sheet]; Tpt: See 3/23.
+  32      I     HQ   i SA  Div, 5 SA  Bde [7 SA],
+                 ist Imperial Light Horse  [3/2SA],
+                 10 NZ  RR  Bn; Trucks:  10 L, 34
+                M,  5H.
+         2       ist SA LAA   Regt  [7 SA].
+         3      The  Tiger Convoy   (in Alexandria)
+                 of tank replacement  points which
+                consists of:   4.x Mk VI Light, 13 x
+                Crusader   I, 27 x Matilda and 3 x
+                Al3.
+  33      1     4th  Fld Arty Regt.
+  35      H      14 Infantry Bde  [70}, 5 Nz Bde, 5
+                NZ   Fld Arty Regt,  7 NZ AT   Regt,
+                 14 NZ  LAA   Regt; Trucks  (14/70):
+                5 L,  25 M, 6 H.  Rtn: The  re-
+                mainder   of the 2nd NZ  Division
+                 [the seven infantry-type units each
+                with  two TOE   Strength Points];
+                 Tpt: See 1 & 2/25.
+  36      1      1st Army  Tank  Bde  {Less 42 Rtr];
+                 Trucks: 20 M,    4H. WD:  5 In Bde
+                 [again, 4 Zn]; Tpt: 32/30.
+          2     HQ   2 SA  Div.
+          3      2 SA Bde  [/ SA; Less: Capetown
+                 Highlanders],  1 SA At  Regt [7
+                 SA], 150 Infantry  Bde [50};
+                 Trucks: (1 SA=)   10 L, 34M,   5H,
+                 (150=)  8 L, 30M,   2H. WD:   HO
+                 70 Infantry Div, 16 Infantry  Bde
+                 [70]; Tpt: 20/20.
+  37      2      Ist SA Bde  [J SA; Less: ist
+                 Transvaal  Scots]; Trucks: 10 L, 34
+                 M,6H.
+  38      1      Capetown   Highlanders  Bn  [2//SA]
+                 President Steyn MG   Bn  [/ SA], 3
+                 SA Bde  [2 SA;  Less: Ist Imperial
+                 Light Horse],  6 SA Bde  [2 SA];
+                 Trucks: 20 L, 68 M,  12 H.
+          2      9 In Bde [5 Jn}; Trucks: 10 L, 25
+                 M, 5 H,  WD:   1 Essex Bn and  Ist
+                 Durham   Light Infantry  Bn [both
+                 of 23/70]; Tpt: 15/15.
+         3       Ist Transvall Scots [///SA},
+                HQ   5 In Div. 144th Fld Arty  Regt
+                [5 In], 18th Fld Arty Regt; Trucks:
+                (5 In)   4M, 5H.
+  40   1         10 In Bde [5 In, Less: 3/18 Royal
+                 Garhwal  Rifles]; Trucks: 9 L, 25
+                 M, 5 H.  WD;   14 Infantry Bde  [70];
+                 Tpt: 20/20,
+         3      29  In Bde [5 In, Less: 3/2 Punjab
+                Regt],  Ist DOY  Cavalry  [RI];
+                Trucks  (29/5 In): 10 L. 25M,   5H.
+
+  4]     2      Die  Middelandse  MG   Regt  [2 SA],
+                14th  LAA   Regt, 87th HAA   Regt.
+         3      3/2  Punjab  Regt [29,5 In].
+  42     3      88th  HAA   Regt.
+  43     1       102nd AT  Regt,  57th HAA   Regt.
+         2      7 SA  Recce  Bn [2 SA], 28  Fld Arty
+                Regt  [5 In].
+         3       16th LAA   Regt, 94th HAA    Regt.
+  44     2       Ist, 2nd and 5th SA  Fld Arty Regts
+                [all of 2 SA], 4th SA Armored    Car
+                Regt,  27th and 68th  Medium   Arty
+                Regts.  WD:  150  Infantry Bde  [50];
+                Tpt:  38/32.
+         3      4 SA  Bde  [2 SA]; Trucks:  10 L, 34
+                M,6H.
+  45      1     4 SA  Fld Arty  Regt [/ SA],   2SA
+                AT   Regt [2 SA],  2 SA LAA   Regt
+                 [2 SA], 2nd LAA   Regt, 89th  HAA
+                Regt.
+  46      1     WD:   18 Aus  Bde  fi.e, all units
+                assighed  to the 7th Australian
+                Division]; Tpt:  56/40.
+         3      WD:   5 In Div  [Less 10th & 29th
+                Bdes]:  Tpt: 27/20.
+  47      1     3rd  SA Armored    Car Bn  [J SA].
+         2       Special Air Service Brigade [I], 6th
+                 SA Armored   Car  Regt.
+  48     2      60  Fid Arty Regt,  25th LAA   Rest.
+  49     2       WD:  9 Aus  Div  [Less: 20th &26th
+                 Bdes]; Tpt: 67/47.
+  50      i      1 SA Road   Construction  Bn. WD:
+                 10 In Bde  [5 In]; Tpt: 39/30.
+  50     2       23 Brigade AT  Coy   [23/70]. Rtn:
+                 16 Infantry Bde  [70]; Tpt: See
+                 3/36.
+          3      13th NZ  RR  Bn.
+  51      i      3rd SA  Fid Regt [7 SA]. Replace
+                 the 3rd Armored   Brigade’s HQ
+                 with that of the 32nd Armored
+                 Brigade.
+         2       22nd Armored   Bde;  Trucks:  5 L,
+                 30M,   6H.
+         3       HQ  23 Infantry  Bde [70]; 4th
+                 Borderers  [23/70]. Rtn: Ist Essex
+                 and Ist Durham   Light Infantry
+                 Bns [both  of 23/70]; Tpt: See
+                 2/38.
+  52      i      7 SA Fid  Arty Regt  [J SA].
+  53      1      3/18 Royal  Garhwals   [10/5 In].
+          2      WD:   26 Aus Bde  [9 Aus]; Tpt:
+                33/21.
+   54     1      Rtn: 14 Infantry  Bde  [70]; Tpt: See
+                 1/40.         .
+          2      WD:   20 Aus  Bde [9 Aus]; Tpt:
+                 33/21.
+  55      1      67th Medium   Arty  Regt.
+  56     2       78th Fld Arty  Regt.
+          3      HQ   1st Armored  Div; Trucks:  2 L,
+                 2M
+  58     2      50th  Recce Regt  [50], 34th LAA
+                Regt.
+          3     2nd  Armsored   Bde  [/], 12th
+                Lancers  Bn  [R, J Spt/J]; Trucks:
+                (2/1): 10 L, 30M,   6H.  Rin:  150
+                Infantry  Bde [50}; Tpt: See 2/44.

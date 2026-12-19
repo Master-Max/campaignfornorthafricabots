@@ -1,0 +1,67 @@
+  (56.4)    AXIS     NAVAL       CONVOY          LEVEL       CHART
+                                                 Month
+  Year      Jan    Feb    Mar    Apr    May    Jume   July    Aug    Sept   Oct    Nov    Dec
+  1940       -      _       ~      ~      ~      -      -      -      B      B      B       B
+  1941       B      E      F      E       D      G      Cc     E      Cc     D      E      A
+  1942,      C      B      B      G       F      A      F      B      D      A      G       Cc
+  Letter = Axis Naval  Convoy   Level for that month.
+|
+
+    [56.5]   AXIS     NAVAL        CONVOY
+             CAPACITY           TABLE
+    Axis                                                                 |
+ |  Convoy    Level    Fixed  Tommage       +     Variable   Tonnage     |
+ LA                          6,000                 1,000  x  Die  Roll   |
+ |  B                        7,000                 1,500  x  Die  Roll   |
+ lc                         10,000                 1,500  x  Die  Roll   |
+    D                       11,000                2,000   x  Die  Roll   |
+    E                       11,000                2,500   X  Die  Roll   |
+    F                       15,000                2,000   x  Die  Roll   |
+ |G                         32,000                3,000   x  Die  Roll   |
+ |  Axis Convoy   Capacity  is equal to the sum  of the Fixed  Tonnage             |
+    plus the Variable Tonnage   multiplied by the die roll. Round  frac- i         |
+    tions upwards  to the nearest 1,000 tons.                            |         |
+ f.    ;                                                                 j         |
+
+                                                                                                                                                                                      |
+|                                                                                                                                                                                     ,
+              [4.47]    COMMONWEALTH                    TANK       AND     GUN      CHARACTERISTICS                  CHART                                                            7
+|              Tank  Weapon    Systems                                                                                        ose    ‘                                                |
+|                                                                                  -    Anti-                   Armor                    Fuel                                         |
+              Type                                CPA         AA           Barrage      Armor       Vul         Prtetn       Off/Def     Rate         BAR*                            |
+              A9  Cruiser                         25           1           -            3           -           -            3/3         2            IR                              :
+              A10   Cruiser                       15           1           -            3           -           2            3/3         2            IR                              |
+|             A13   Cruiser                       30          0            -            3           -           2            2/3         2            IR                              |
+|             Churchill   I                       15           1           -            6           -           7            5/6         7            0                               }
+              Crusader    Mk.I                    25           1           -            3           -            3           3/4          3           IR                              |
+:             Crusader    Mk.II                   25           1           -            3           ~           4            4/4          3           IR                              |
+              Crusader    Mk.II                   25           1           -            6           -           4            4/5          3           IR                              |
+:             Grant   M3*                         20           1           -            7           -            4           6/5          7           0                               |
+              Mark    VI Light                    35           1           .            0           -            1           2/2          1           0                               |
+              Matilda   Mk.II                     15           0           -            3           -            6           3/4          3           IR                              |
+              Sherman*                            20           1           -            6           -            6           5/5          6           0                               |
+|             Stuart  M3*                         35           1           -            4           -            3           4/4          4           0                               7
+              Valentine   Mk.II                   15           0           -            3           -            5           3/4          3           0
+              Scorpiont                           25           0           -            0           -            7           0/(2)        3           iL
+              Artillery
+               18-pounder   Gun                   15           -           7            (2)         4            -           0/1          1           -
+|              18/25-pounder    Gun               15           ~           8            2           5            -           1/1          1           -
+|             25-pounder    Gun                   15           -           8            5           6            -           1/1          i           -
+3             4.5”  Gun                           15           -           ie           i           9            -           1/0          1           -
+:             5.5’?  Gun/Howitzer                 15           -            15          1           7            -           1/0          1           -
+|             60-pounder    Gun                   15           -           12           I           7            -           1/0          1           -
+!             SP  25-pounder    Gunt              15           -           8            4           3            5           2/1          3           2R
+|             3.7”  Howitzer                      1s           -           7            0           3            -           0/0          1           -
+,             4.5’?  Howitzer                     15           -           9            0           3            -            1/0         1           -
+|             6’  Howitzer                        15           -           15           1           5            -           1/0          1           -
+               155mm    Howitzer                  15           -            15          1           6            -            1/0         1           -
+               105mm    SP  Howitzert             20           1           9            2           4            4           2/3          3           0
+              Anti-tank
+              2-pounder                           15           -           -            4           2            -            1/1         1           -
+              6-pounder                           15           -           -            7           2            -           V1           1           -
+               17-pounder                         15           -           -            13          2            -            1/1         1           -
+              SP  6-poundert                      20           -           _            7           2            1           2/2          1           iL
+              Anti-air
+               Light  AA  (Bofors   40mm)          15          1           -            (1)         2            -           a@/ay        1           -
+|              Heavy   AA   (3.7”)                15           4           -            (1)         2            -           ada          1           -
+Ye                                              ..                 en                                    .               ee

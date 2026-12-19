@@ -1,0 +1,58 @@
+                                                 -        —s                                                                                                                    |
+    '
+                          Unassigned       Anti-Air    Units    (a)
+                          Basic  Morale:   +1                                                                                                                                   :
+                                                                            Counter              ID
+                          Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon     System(s)                   Arrives
+                                     30th Flak  Battery                     30                   dd         1x  Heavy   AA                                   1/39
+                                     II/S Flak  Bn                          U/5                  ce         3x  Heavy   AA                                   2/93
+                                     1/6 Flak  Bn                           1/6                  ce         4x  Heavy   AA                                   1/68
+                                     11/12 Flak  Bn                         1/12                 aa         8x  Light  AA                                    2/92
+                             b       1/18 Flak  Bn                          1/18                 ce         4x  Heavy   AA                                   3/52
+                             b       11/25  Flak Bn                         11/25                ae         4x  Heavy   AA                                   2/59
+                                     1/43 Flak  Bn                          1/43                 aa         8x  Light  AA                                    1/67
+                                     11/46  Flak Bn                         11/46                bb         6x  Light  AA                                    2/88
+                                     1/53 Flak  Bn                          1/53                 bb         6x  Light  AA                                    2/59
+                                     1/54 Flak  Bn                          1/54                 bb         6x  Light  AA                                    2/89
+                                     114 Flak  Bn                           114                  dd         2x  Heavy   AA                                   2/66
+                                     192 Flak  Bn                           192                  bb         5x  Light  AA                                    1/61
+                                     211 Flak  Bn                           211                  aa         12x  Light  AA                                   3/89
+                                     243 Flak  Bn                           243                  aa         12x  Light  AA                                   1/91
+                                     329 Flak  Bn                           329                  aa         8x  Light  AA                                    3/91
+                                     358 Flak  Bn                           358                  bb         6x  Light  AA                                    2/92
+                                     368 Heavy    Flak  Bn                  368                  cc         3x  Heavy   AA                                   3/60
+                                     442 Flak  Bn                           449                  aa         10x  Light  AA                                   3/66
+                                     612 Army    Flak  Bn                   612                  aa         8x  Light  AA                                    1/58
+                                     617 Army    Flak  Bn                   617                  aa         12x  Light  AA                                   2/70
+                                     841 Light  Flak  Bn                    841  Lt              bb         6x  Light  AA                                    1/61
+                                     860 Flak  Bn                           860                  aa         8x  Light  AA                                    3/92
+                           Notes;
+                           a= Most  of these flak units were under the aegis of either the 19th or |b = These units were eventually grouped under the 135th Flak Regi-
+  ;                        20th Anti-Aircraft  Division. As  these were purely  administrative  | ment (the Hecht Group).
+                           headquarters, and  in addition, most of the anti-aircraft units were
+                           dispersed amongst  combat  units, the headquarters are omitted.
+                           90th   Light   (‘The    Afrika’’)    Division     (a)
+                           Basic Morale:    +1
+                                                                             Counter              ID
+                           Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon    System(s)                   Arrives
+                                      90th Light  Div  HQ                    90 Le                b          N                                                2/44
+                                        155th  Schutzen   Regt   HQ          155                  b          N                                                3/32
+                                           1/155  Schutzen   Bn              1/155                k          N                                                3/32                    |
+                                           11/155  Schutzen   Bn             11/155               K          N                                                3/32
+                                           1/155    Schutzen   Bn            HI/155               k          N                                                3/32
+                              b         361st  Afrika  Regt  HQ              361 Af               b          N                                                1/37
+                                           1/361  Bn                         1/361                j          U@3                                              1/37
+                                           11/361  Bn                        1/361                l          U@6                                              1/37
+                                           361  Artillery Bn                 361/361              Vv         3x  10.5cm   Med   Gun                           1/37
+                              c         11/255   Schutzen   Bn               III/255              l          N                                      :         3/49
+                              c         111/347  Schutzen   Bn               11/347               1          N                                                3/49
+                                        190th  Artillery  Regt               190                  u          3x  21em   How,   3x  10.5cm   Med   Gun         2/82                    |
+                                        613  Flak  Bn                        613                  Zz         3x7.5cm    Lt  Gun,   3x  Light  AA              1/37
+                                        190th  Panzerjaeger    Bn            190                  x          4x  5cem                                         1/9]                    |
+                                        580th  Aufklarungs    Bn             580                  ee         U@6                                              1/43                    |
+                                        900th  Pioneer   Bn                  900                  gg         N                                                1/34
+                                                         Notes:
+                           a=The   division  was  originally named  the  Afrika  Division. On    essentially assigned units without  their owning   formation   (i.e.,
+                           November   27, 1941 it became the 90th Light Division.                would  normally bear an ‘‘*’’). However, the Germans  were so flexi-
+                           b = It contains ex-members of the French Foreign Legion.              ble they have been placed with the forces they started the campaign
+                           c= There  are no regimental headquarters  for these units. They are   with. They later became part of the 200th Panzergrenadier  Regt.                     |

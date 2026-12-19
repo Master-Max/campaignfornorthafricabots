@@ -1,0 +1,50 @@
+                        64th   ‘‘Catanzaro’’      Division     (Semi-motorized)
+                        Basic Morale:    —1
+                                                                          Counter              ID
+                        Notes      Unit                                   Abbreviation         Code-      TOE    & Weapon     System(s)                   Arrives
+                                   64th  Catanzaro   Div  HQ              64  Cat              b          N                                                  D
+                                      14ist Infantry  Regt   HQ           141                  h          1x  65/17  Gun                                     D
+                                        1/141  Infantry   Bn              1/141                u          N                                                  D
+                     :                  11/141  Infantry   Bn             1/141                u          N                                                  D
+                                        111/141  Infantry   Bn            111/141              u          N                                                  D
+                                  -   142nd  Infantry   Regt  HQ          142                  h          1x  65/17   Gun                                    D
+                                        1/142  Infantry   Bn              1/142                u          N                                                  D
+                                        11/142  Infantry   Bn             11/142               u          N                                                  D
+                                        111/142  Infantry   Bn            111/142              u          N                                                  D
+                                      64th Machinegun     Bn              64                   bb         N                                                  D
+                                      64th Anti-tank   Coy                64                    IT        2x  47/32   Gun                                    D
+                           a         203rd   Artillery Regt               203                  kk         6x  75/18   Gun-Howitzer,     3 x 105/28           D
+                                                                                                          Gun,   3x  Light  AA
+                                      64th Engineer   Bn                  64                   bbb        N                                                  D
+                        Notes:
+                        a= This  artillery unit seems to have originally been assigned to the
+                        dispersed 3rd CCNN    Division.
+                        102nd     ‘‘Trento’’    Divisione     Fanteria    Motorizzate       (a)
+:                       Basic  Morale:  0
+|                                                                         Counter               ID
+|                        Notes     Unit                                   Abbreviation          Code      TOE    & Weapon     System(s)                   Arrives
+                                   102nd   Trento  Div  HQ                102  Trn             b          N                                                1/21
+                                      6ist Regt  Mtr  HQ                  61                   j          2x  65/17   Gun                                  1/21
+                           b            1/61  Bn                          l/6l                  u         N                                                1/21
+                           b            11/61  Bn                         11/61                 u         N                                                1/21
+                           b            Tl /6l                            Il/61                 u         N                                                1/21
+                                      62nd  Regt  Mtr  HQ                 62                   j          2x  65/17   Gun                                  1/21
+                           b            1/62  Bn                          1/62                  u         N                                                1/21
+                           b            H1/62  Bn                         11/62                 u         N                                                1/21
+                           b            Hi/62   Bn                        11/62                 u         N                                                1/21
+                                      7th Bersaglieri  Regt  HQ           7Brs                  c         N                                                1/2]
+                                        8th  Bersaglieri  Mitrg  Bn       8/7Brs                n         N                                                1/21
+                                        10th  Bersaglieri  Mtr  Bn        10/7  Brs             t         N                                                1/21
+                                        11th  Bersaglieri  Mtr  Bn        11/7  Brs             t         N                                                1/21
+                                      55ist Machinegun     Bn             551                   bb        N                                                1/21
+                                      102nd  Anti-tank   Bn               102                   aq        8 x 47/32   Gun                                  1/21
+                                   46th  Artillery Regt                   46                   jj         6x  75/27   Gun,  3 X 100/17   Howitzer          1/21
+                                      S5ist Engineer  Bn                  51                    bbb       N                                                1/21
+                                      102nd  Anti-aircraft   Bn           102                   Ss        8x  Light  AA                                    1/21
+                        Notes:
+                        a=  The Trento  was  only theoretically a Motorized   Infantry Divi-
+                        sion. Upon  its arrival, most of its trucks were stripped to support
+                        other units,
+                        b=These    units  historicaily contained enough   trucks  to totally
+                        motorize  the battalion. Their CPA   should  therefore read “‘10+”’
+      |                 instead of ‘‘10.”’

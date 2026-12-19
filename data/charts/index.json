@@ -1,0 +1,1642 @@
+[
+  {
+    "page": 91,
+    "category": "counter-guides",
+    "items": [
+      {
+        "number": null,
+        "title": "Counter sections 1 and 2"
+      }
+    ],
+    "text": "data/ocr/091.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 1431,
+    "source": "source/CampaignNorthAfrica.pdf#page=91",
+    "verified_cells": false
+  },
+  {
+    "page": 92,
+    "category": "counter-guides",
+    "items": [
+      {
+        "number": null,
+        "title": "Counter sections 3 and 4"
+      }
+    ],
+    "text": "data/ocr/092.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 1007,
+    "source": "source/CampaignNorthAfrica.pdf#page=92",
+    "verified_cells": false
+  },
+  {
+    "page": 93,
+    "category": "counter-guides",
+    "items": [
+      {
+        "number": null,
+        "title": "Counter sections 5 and 6"
+      }
+    ],
+    "text": "data/ocr/093.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 931,
+    "source": "source/CampaignNorthAfrica.pdf#page=93",
+    "verified_cells": false
+  },
+  {
+    "page": 94,
+    "category": "counter-guides",
+    "items": [
+      {
+        "number": null,
+        "title": "Counter sections 7 and 8"
+      }
+    ],
+    "text": "data/ocr/094.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 1353,
+    "source": "source/CampaignNorthAfrica.pdf#page=94",
+    "verified_cells": false
+  },
+  {
+    "page": 95,
+    "category": "counter-guides",
+    "items": [
+      {
+        "number": null,
+        "title": "Counter section 9, front and back"
+      }
+    ],
+    "text": "data/ocr/095.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 701,
+    "source": "source/CampaignNorthAfrica.pdf#page=95",
+    "verified_cells": false
+  },
+  {
+    "page": 96,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "6.3",
+        "title": "Capability point expenditure summary"
+      },
+      {
+        "number": "15.53",
+        "title": "Organization size close assault modifications"
+      },
+      {
+        "number": "16.6",
+        "title": "Patrol survival"
+      }
+    ],
+    "text": "data/charts/text/096.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 627,
+    "source": "source/CampaignNorthAfrica.pdf#page=96",
+    "verified_cells": false
+  },
+  {
+    "page": 97,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "7.2",
+        "title": "Initiative ratings"
+      },
+      {
+        "number": "9.4",
+        "title": "Stacking point values"
+      },
+      {
+        "number": "11.4",
+        "title": "Land combat calculations"
+      },
+      {
+        "number": "12.6",
+        "title": "Barrage against land units"
+      }
+    ],
+    "text": "data/charts/text/097.txt",
+    "rotation_clockwise": 0,
+    "panels": 4,
+    "words": 612,
+    "source": "source/CampaignNorthAfrica.pdf#page=97",
+    "verified_cells": false
+  },
+  {
+    "page": 98,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "14.6",
+        "title": "Anti-armor fire combat results"
+      },
+      {
+        "number": "15.89",
+        "title": "Prisoners captured"
+      },
+      {
+        "number": "27.93",
+        "title": "Special Air Service Brigade raid"
+      },
+      {
+        "number": "16.7",
+        "title": "Patrol reconnaissance"
+      },
+      {
+        "number": "16.8",
+        "title": "Objective loss"
+      }
+    ],
+    "text": "data/charts/text/098.txt",
+    "rotation_clockwise": 0,
+    "panels": 4,
+    "words": 697,
+    "source": "source/CampaignNorthAfrica.pdf#page=98",
+    "verified_cells": false
+  },
+  {
+    "page": 99,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "15.79",
+        "title": "Close assault combat results"
+      }
+    ],
+    "text": "data/charts/text/099.txt",
+    "rotation_clockwise": -90,
+    "panels": 1,
+    "words": 702,
+    "source": "source/CampaignNorthAfrica.pdf#page=99",
+    "verified_cells": false
+  },
+  {
+    "page": 100,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "17.4",
+        "title": "Morale modifier"
+      },
+      {
+        "number": "17.6",
+        "title": "Training"
+      },
+      {
+        "number": "52.8",
+        "title": "Poisoning and sweetening wells"
+      },
+      {
+        "number": "40.8",
+        "title": "Strafing"
+      }
+    ],
+    "text": "data/charts/text/100.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 771,
+    "source": "source/CampaignNorthAfrica.pdf#page=100",
+    "verified_cells": false
+  },
+  {
+    "page": 101,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "19.5",
+        "title": "Maximum attachment"
+      },
+      {
+        "number": "39.5",
+        "title": "Aircraft mission summary"
+      },
+      {
+        "number": "29.61",
+        "title": "Weather"
+      }
+    ],
+    "text": "data/charts/text/101.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 503,
+    "source": "source/CampaignNorthAfrica.pdf#page=101",
+    "verified_cells": false
+  },
+  {
+    "page": 102,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "20.3",
+        "title": "Replacement point conversion"
+      },
+      {
+        "number": "21.38",
+        "title": "Breakdown"
+      },
+      {
+        "number": "22.15",
+        "title": "Vehicle repair supply costs"
+      }
+    ],
+    "text": "data/charts/text/102.txt",
+    "rotation_clockwise": 90,
+    "panels": 3,
+    "words": 618,
+    "source": "source/CampaignNorthAfrica.pdf#page=102",
+    "verified_cells": false
+  },
+  {
+    "page": 103,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "22.44",
+        "title": "Destroyed tanks repair"
+      },
+      {
+        "number": "22.8",
+        "title": "Broken down vehicle repair"
+      },
+      {
+        "number": "29.7",
+        "title": "Foul weather location"
+      },
+      {
+        "number": "27.91",
+        "title": "Desert raider raids"
+      }
+    ],
+    "text": "data/charts/text/103.txt",
+    "rotation_clockwise": 0,
+    "panels": 2,
+    "words": 927,
+    "source": "source/CampaignNorthAfrica.pdf#page=103",
+    "verified_cells": false
+  },
+  {
+    "page": 104,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "24.17",
+        "title": "Construction"
+      }
+    ],
+    "text": "data/charts/text/104.txt",
+    "rotation_clockwise": 90,
+    "panels": 1,
+    "words": 576,
+    "source": "source/CampaignNorthAfrica.pdf#page=104",
+    "verified_cells": false
+  },
+  {
+    "page": 105,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "24.18",
+        "title": "Demolition"
+      },
+      {
+        "number": "35.23",
+        "title": "Squadron capacity"
+      },
+      {
+        "number": "38.37",
+        "title": "Aircraft refit"
+      },
+      {
+        "number": "45.6",
+        "title": "Pilot and plane recovery"
+      }
+    ],
+    "text": "data/charts/text/105.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 659,
+    "source": "source/CampaignNorthAfrica.pdf#page=105",
+    "verified_cells": false
+  },
+  {
+    "page": 106,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "40.4",
+        "title": "Scramble"
+      },
+      {
+        "number": "42.27",
+        "title": "Air reconnaissance of land units"
+      },
+      {
+        "number": "41.39",
+        "title": "Mining harbor by plane"
+      },
+      {
+        "number": "45.4",
+        "title": "Air-air combat maneuver adjustment"
+      },
+      {
+        "number": "45.5",
+        "title": "Tacair kill"
+      },
+      {
+        "number": "49.19",
+        "title": "Fuel consumption"
+      },
+      {
+        "number": "46.4",
+        "title": "Flak adjustment"
+      }
+    ],
+    "text": "data/charts/text/106.txt",
+    "rotation_clockwise": 0,
+    "panels": 5,
+    "words": 557,
+    "source": "source/CampaignNorthAfrica.pdf#page=106",
+    "verified_cells": false
+  },
+  {
+    "page": 107,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "41.5",
+        "title": "Air bombardment and secondary barrage targets"
+      }
+    ],
+    "text": "data/charts/text/107.txt",
+    "rotation_clockwise": 90,
+    "panels": 1,
+    "words": 513,
+    "source": "source/CampaignNorthAfrica.pdf#page=107",
+    "verified_cells": false
+  },
+  {
+    "page": 108,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "41.5",
+        "title": "Air bombardment key"
+      },
+      {
+        "number": "46.3",
+        "title": "Anti-aircraft combat results"
+      },
+      {
+        "number": "50.2",
+        "title": "Ammunition consumption rates"
+      },
+      {
+        "number": "58.5",
+        "title": "Abstract truck loss"
+      }
+    ],
+    "text": "data/charts/text/108.txt",
+    "rotation_clockwise": 90,
+    "panels": 5,
+    "words": 812,
+    "source": "source/CampaignNorthAfrica.pdf#page=108",
+    "verified_cells": false
+  },
+  {
+    "page": 109,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "52.7",
+        "title": "Water availability"
+      },
+      {
+        "number": "54.12",
+        "title": "Supply dump capacity"
+      },
+      {
+        "number": "54.17",
+        "title": "Supply dump demolition"
+      },
+      {
+        "number": "54.2",
+        "title": "Truck characteristics"
+      }
+    ],
+    "text": "data/charts/text/109.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 583,
+    "source": "source/CampaignNorthAfrica.pdf#page=109",
+    "verified_cells": false
+  },
+  {
+    "page": 110,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": "54.5",
+        "title": "Equivalent weights"
+      },
+      {
+        "number": "55.3",
+        "title": "Port capacity and efficiency level"
+      }
+    ],
+    "text": "data/charts/text/110.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 441,
+    "source": "source/CampaignNorthAfrica.pdf#page=110",
+    "verified_cells": false
+  },
+  {
+    "page": 111,
+    "category": "common-charts",
+    "items": [
+      {
+        "number": null,
+        "title": "Index to common charts and tables"
+      }
+    ],
+    "text": "data/charts/text/111.txt",
+    "rotation_clockwise": 0,
+    "panels": 2,
+    "words": 338,
+    "source": "source/CampaignNorthAfrica.pdf#page=111",
+    "verified_cells": false
+  },
+  {
+    "page": 112,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44A",
+        "title": "Commonwealth aircraft characteristics, fighters and fighter-bombers"
+      }
+    ],
+    "text": "data/charts/text/112.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 434,
+    "source": "source/CampaignNorthAfrica.pdf#page=112",
+    "verified_cells": false
+  },
+  {
+    "page": 113,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44A",
+        "title": "Commonwealth aircraft, bombers, flying boats, transports and reconnaissance"
+      }
+    ],
+    "text": "data/charts/text/113.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 811,
+    "source": "source/CampaignNorthAfrica.pdf#page=113",
+    "verified_cells": false
+  },
+  {
+    "page": 114,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.43a",
+        "title": "Commonwealth land unit reinforcement schedule"
+      }
+    ],
+    "text": "data/charts/text/114.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 1210,
+    "source": "source/CampaignNorthAfrica.pdf#page=114",
+    "verified_cells": false
+  },
+  {
+    "page": 115,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.43a",
+        "title": "Commonwealth land unit reinforcements, continued and notes"
+      }
+    ],
+    "text": "data/charts/text/115.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 1306,
+    "source": "source/CampaignNorthAfrica.pdf#page=115",
+    "verified_cells": false
+  },
+  {
+    "page": 116,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "Commonwealth organization at arrival, key and 1st Armored Division"
+      }
+    ],
+    "text": "data/charts/text/116.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 953,
+    "source": "source/CampaignNorthAfrica.pdf#page=116",
+    "verified_cells": false
+  },
+  {
+    "page": 117,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "British 2nd and 7th Armored Divisions"
+      }
+    ],
+    "text": "data/charts/text/117.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 580,
+    "source": "source/CampaignNorthAfrica.pdf#page=117",
+    "verified_cells": false
+  },
+  {
+    "page": 118,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "British 8th Armored and 44th (Home Counties) Infantry Divisions"
+      }
+    ],
+    "text": "data/charts/text/118.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 528,
+    "source": "source/CampaignNorthAfrica.pdf#page=118",
+    "verified_cells": false
+  },
+  {
+    "page": 119,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "10th Armored, 50th (Northumbrian) Infantry and 1st Army Tank Brigade"
+      }
+    ],
+    "text": "data/charts/text/119.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 540,
+    "source": "source/CampaignNorthAfrica.pdf#page=119",
+    "verified_cells": false
+  },
+  {
+    "page": 120,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "51st (Highland) and 70th Infantry Divisions"
+      }
+    ],
+    "text": "data/charts/text/120.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 575,
+    "source": "source/CampaignNorthAfrica.pdf#page=120",
+    "verified_cells": false
+  },
+  {
+    "page": 121,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "22nd Armored Brigade, Selby Force, Matruh, 22nd Guards Brigade and anti-tank regiments"
+      }
+    ],
+    "text": "data/charts/text/121.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 812,
+    "source": "source/CampaignNorthAfrica.pdf#page=121",
+    "verified_cells": false
+  },
+  {
+    "page": 122,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "Unassigned armor and British infantry units"
+      }
+    ],
+    "text": "data/charts/text/122.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 671,
+    "source": "source/CampaignNorthAfrica.pdf#page=122",
+    "verified_cells": false
+  },
+  {
+    "page": 123,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "Unassigned artillery units"
+      }
+    ],
+    "text": "data/charts/text/123.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 620,
+    "source": "source/CampaignNorthAfrica.pdf#page=123",
+    "verified_cells": false
+  },
+  {
+    "page": 124,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "Unassigned anti-aircraft units and 6th Australian Division"
+      }
+    ],
+    "text": "data/charts/text/124.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 579,
+    "source": "source/CampaignNorthAfrica.pdf#page=124",
+    "verified_cells": false
+  },
+  {
+    "page": 125,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "9th Australian Division and 18th Australian Brigade"
+      }
+    ],
+    "text": "data/charts/text/125.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 690,
+    "source": "source/CampaignNorthAfrica.pdf#page=125",
+    "verified_cells": false
+  },
+  {
+    "page": 126,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "4th Indian Division and 3rd Indian Motorized Brigade"
+      }
+    ],
+    "text": "data/charts/text/126.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 486,
+    "source": "source/CampaignNorthAfrica.pdf#page=126",
+    "verified_cells": false
+  },
+  {
+    "page": 127,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "5th Indian Division and unassigned Indian units"
+      }
+    ],
+    "text": "data/charts/text/127.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 495,
+    "source": "source/CampaignNorthAfrica.pdf#page=127",
+    "verified_cells": false
+  },
+  {
+    "page": 128,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "10th Indian Division, 18th Indian and 161st Indian Motor Brigades"
+      }
+    ],
+    "text": "data/charts/text/128.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 534,
+    "source": "source/CampaignNorthAfrica.pdf#page=128",
+    "verified_cells": false
+  },
+  {
+    "page": 129,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "2nd New Zealand Division and unassigned South African units"
+      }
+    ],
+    "text": "data/charts/text/129.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 504,
+    "source": "source/CampaignNorthAfrica.pdf#page=129",
+    "verified_cells": false
+  },
+  {
+    "page": 130,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "1st South African Infantry Division and unassigned New Zealand units"
+      }
+    ],
+    "text": "data/charts/text/130.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 335,
+    "source": "source/CampaignNorthAfrica.pdf#page=130",
+    "verified_cells": false
+  },
+  {
+    "page": 131,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "2nd South African Infantry Division and 1st Free French Brigade"
+      }
+    ],
+    "text": "data/charts/text/131.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 571,
+    "source": "source/CampaignNorthAfrica.pdf#page=131",
+    "verified_cells": false
+  },
+  {
+    "page": 132,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.44B",
+        "title": "2nd Free French, Greek and Polish brigades and unassigned Allied units"
+      }
+    ],
+    "text": "data/charts/text/132.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 393,
+    "source": "source/CampaignNorthAfrica.pdf#page=132",
+    "verified_cells": false
+  },
+  {
+    "page": 133,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.46a",
+        "title": "Commonwealth unit characteristics"
+      }
+    ],
+    "text": "data/charts/text/133.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 370,
+    "source": "source/CampaignNorthAfrica.pdf#page=133",
+    "verified_cells": false
+  },
+  {
+    "page": 134,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.46a",
+        "title": "Commonwealth unit characteristics, continued and key"
+      }
+    ],
+    "text": "data/charts/text/134.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 578,
+    "source": "source/CampaignNorthAfrica.pdf#page=134",
+    "verified_cells": false
+  },
+  {
+    "page": 135,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "19.31",
+        "title": "Commonwealth formation organization"
+      }
+    ],
+    "text": "data/charts/text/135.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 521,
+    "source": "source/CampaignNorthAfrica.pdf#page=135",
+    "verified_cells": false
+  },
+  {
+    "page": 136,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.46b",
+        "title": "Italian unit characteristics"
+      }
+    ],
+    "text": "data/charts/text/136.txt",
+    "rotation_clockwise": 90,
+    "panels": 2,
+    "words": 717,
+    "source": "source/CampaignNorthAfrica.pdf#page=136",
+    "verified_cells": false
+  },
+  {
+    "page": 137,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.46c",
+        "title": "German unit characteristics"
+      }
+    ],
+    "text": "data/charts/text/137.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 751,
+    "source": "source/CampaignNorthAfrica.pdf#page=137",
+    "verified_cells": false
+  },
+  {
+    "page": 138,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.47",
+        "title": "Commonwealth tank and gun characteristics"
+      }
+    ],
+    "text": "data/charts/text/138.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 683,
+    "source": "source/CampaignNorthAfrica.pdf#page=138",
+    "verified_cells": false
+  },
+  {
+    "page": 139,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.48",
+        "title": "Italian tank and gun characteristics"
+      }
+    ],
+    "text": "data/charts/text/139.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 536,
+    "source": "source/CampaignNorthAfrica.pdf#page=139",
+    "verified_cells": false
+  },
+  {
+    "page": 140,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "4.49",
+        "title": "German tank and gun characteristics"
+      }
+    ],
+    "text": "data/charts/text/140.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 558,
+    "source": "source/CampaignNorthAfrica.pdf#page=140",
+    "verified_cells": false
+  },
+  {
+    "page": 141,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "20.78",
+        "title": "Commonwealth production system"
+      },
+      {
+        "number": "20.78A",
+        "title": "Truck production"
+      },
+      {
+        "number": "20.78B",
+        "title": "Infantry production"
+      },
+      {
+        "number": "20.78C",
+        "title": "Production chart"
+      },
+      {
+        "number": "27.54",
+        "title": "Raid on Rommel"
+      }
+    ],
+    "text": "data/charts/text/141.txt",
+    "rotation_clockwise": 0,
+    "panels": 2,
+    "words": 681,
+    "source": "source/CampaignNorthAfrica.pdf#page=141",
+    "verified_cells": false
+  },
+  {
+    "page": 142,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "30.6",
+        "title": "Commonwealth fleet reinforcement schedule"
+      },
+      {
+        "number": "32.47",
+        "title": "Commonwealth simplified supply availability"
+      },
+      {
+        "number": "34.86",
+        "title": "Commonwealth pilot arrival"
+      },
+      {
+        "number": "42.53",
+        "title": "Air reconnaissance of Axis naval convoys"
+      }
+    ],
+    "text": "data/charts/text/142.txt",
+    "rotation_clockwise": 0,
+    "panels": 4,
+    "words": 421,
+    "source": "source/CampaignNorthAfrica.pdf#page=142",
+    "verified_cells": false
+  },
+  {
+    "page": 143,
+    "category": "commonwealth-charts",
+    "items": [
+      {
+        "number": "34.84",
+        "title": "Commonwealth airplane reinforcement and squadron withdrawal"
+      }
+    ],
+    "text": "data/charts/text/143.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 1330,
+    "source": "source/CampaignNorthAfrica.pdf#page=143",
+    "verified_cells": false
+  },
+  {
+    "page": 144,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Italian aircraft characteristics"
+      },
+      {
+        "number": "4.44c",
+        "title": "German aircraft characteristics"
+      }
+    ],
+    "text": "data/charts/text/144.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 392,
+    "source": "source/CampaignNorthAfrica.pdf#page=144",
+    "verified_cells": false
+  },
+  {
+    "page": 145,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "German aircraft characteristics, continued"
+      },
+      {
+        "number": "4.43b",
+        "title": "Axis land unit reinforcement schedule"
+      }
+    ],
+    "text": "data/charts/text/145.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 830,
+    "source": "source/CampaignNorthAfrica.pdf#page=145",
+    "verified_cells": false
+  },
+  {
+    "page": 146,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.43b",
+        "title": "Axis land unit reinforcements, continued and notes"
+      }
+    ],
+    "text": "data/charts/text/146.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 999,
+    "source": "source/CampaignNorthAfrica.pdf#page=146",
+    "verified_cells": false
+  },
+  {
+    "page": 147,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Italian organization at arrival, key and Ariete"
+      }
+    ],
+    "text": "data/charts/text/147.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 1050,
+    "source": "source/CampaignNorthAfrica.pdf#page=147",
+    "verified_cells": false
+  },
+  {
+    "page": 148,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Littorio, 1st and 2nd Libyan Divisions"
+      }
+    ],
+    "text": "data/charts/text/148.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 556,
+    "source": "source/CampaignNorthAfrica.pdf#page=148",
+    "verified_cells": false
+  },
+  {
+    "page": 149,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Libyan Tank Command, Pistoia and Sabratha"
+      }
+    ],
+    "text": "data/charts/text/149.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 479,
+    "source": "source/CampaignNorthAfrica.pdf#page=149",
+    "verified_cells": false
+  },
+  {
+    "page": 150,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Gruppo Maletti and Pavia"
+      }
+    ],
+    "text": "data/charts/text/150.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 378,
+    "source": "source/CampaignNorthAfrica.pdf#page=150",
+    "verified_cells": false
+  },
+  {
+    "page": 151,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Bologna and Trieste"
+      }
+    ],
+    "text": "data/charts/text/151.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 456,
+    "source": "source/CampaignNorthAfrica.pdf#page=151",
+    "verified_cells": false
+  },
+  {
+    "page": 152,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Savona and Brescia"
+      }
+    ],
+    "text": "data/charts/text/152.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 327,
+    "source": "source/CampaignNorthAfrica.pdf#page=152",
+    "verified_cells": false
+  },
+  {
+    "page": 153,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Catanzaro and Trento"
+      }
+    ],
+    "text": "data/charts/text/153.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 368,
+    "source": "source/CampaignNorthAfrica.pdf#page=153",
+    "verified_cells": false
+  },
+  {
+    "page": 154,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Giovani Fascisti, Folgore, reconnaissance and Saharan detachment"
+      }
+    ],
+    "text": "data/charts/text/154.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 372,
+    "source": "source/CampaignNorthAfrica.pdf#page=154",
+    "verified_cells": false
+  },
+  {
+    "page": 155,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Benghazi and Tobruk garrisons"
+      }
+    ],
+    "text": "data/charts/text/155.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 671,
+    "source": "source/CampaignNorthAfrica.pdf#page=155",
+    "verified_cells": false
+  },
+  {
+    "page": 156,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Bardia and Derna garrisons"
+      }
+    ],
+    "text": "data/charts/text/156.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 574,
+    "source": "source/CampaignNorthAfrica.pdf#page=156",
+    "verified_cells": false
+  },
+  {
+    "page": 157,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Giarabub oasis, minor garrisons and unassigned armored units"
+      }
+    ],
+    "text": "data/charts/text/157.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 365,
+    "source": "source/CampaignNorthAfrica.pdf#page=157",
+    "verified_cells": false
+  },
+  {
+    "page": 158,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Assigned units without a parent formation, battle groups, infantry and reconnaissance"
+      }
+    ],
+    "text": "data/charts/text/158.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 662,
+    "source": "source/CampaignNorthAfrica.pdf#page=158",
+    "verified_cells": false
+  },
+  {
+    "page": 159,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Unassigned gun units and 3rd CCNN Division"
+      }
+    ],
+    "text": "data/charts/text/159.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 594,
+    "source": "source/CampaignNorthAfrica.pdf#page=159",
+    "verified_cells": false
+  },
+  {
+    "page": 160,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "Italian Blackshirt units, 1st and 2nd CCNN Divisions"
+      }
+    ],
+    "text": "data/charts/text/160.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 350,
+    "source": "source/CampaignNorthAfrica.pdf#page=160",
+    "verified_cells": false
+  },
+  {
+    "page": 161,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.44b",
+        "title": "4th CCNN Division and unassigned Blackshirt units"
+      }
+    ],
+    "text": "data/charts/text/161.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 313,
+    "source": "source/CampaignNorthAfrica.pdf#page=161",
+    "verified_cells": false
+  },
+  {
+    "page": 162,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.45c",
+        "title": "German organization at arrival, 5th Light (later 21st Panzer) and Sonderverband 288"
+      }
+    ],
+    "text": "data/charts/text/162.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 556,
+    "source": "source/CampaignNorthAfrica.pdf#page=162",
+    "verified_cells": false
+  },
+  {
+    "page": 163,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.45c",
+        "title": "15th Panzer Division and 300th Oasis Battalion"
+      }
+    ],
+    "text": "data/charts/text/163.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 511,
+    "source": "source/CampaignNorthAfrica.pdf#page=163",
+    "verified_cells": false
+  },
+  {
+    "page": 164,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.45c",
+        "title": "164th Light Afrika, Fallschirmjäger-Brigade Ramcke and unassigned infantry"
+      }
+    ],
+    "text": "data/charts/text/164.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 444,
+    "source": "source/CampaignNorthAfrica.pdf#page=164",
+    "verified_cells": false
+  },
+  {
+    "page": 165,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.45c",
+        "title": "Kampfgruppen headquarters and non-divisional artillery"
+      }
+    ],
+    "text": "data/charts/text/165.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 679,
+    "source": "source/CampaignNorthAfrica.pdf#page=165",
+    "verified_cells": false
+  },
+  {
+    "page": 166,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.45c",
+        "title": "Unassigned anti-air units and 90th Light Division"
+      }
+    ],
+    "text": "data/charts/text/166.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 528,
+    "source": "source/CampaignNorthAfrica.pdf#page=166",
+    "verified_cells": false
+  },
+  {
+    "page": 167,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.46a",
+        "title": "Commonwealth unit characteristics"
+      }
+    ],
+    "text": "data/charts/text/167.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 379,
+    "source": "source/CampaignNorthAfrica.pdf#page=167",
+    "verified_cells": false
+  },
+  {
+    "page": 168,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.46a",
+        "title": "Commonwealth unit characteristics, continued and key"
+      }
+    ],
+    "text": "data/charts/text/168.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 579,
+    "source": "source/CampaignNorthAfrica.pdf#page=168",
+    "verified_cells": false
+  },
+  {
+    "page": 169,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.46b",
+        "title": "Italian unit characteristics"
+      }
+    ],
+    "text": "data/charts/text/169.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 402,
+    "source": "source/CampaignNorthAfrica.pdf#page=169",
+    "verified_cells": false
+  },
+  {
+    "page": 170,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.46b",
+        "title": "Italian unit characteristics, continued and key"
+      }
+    ],
+    "text": "data/charts/text/170.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 629,
+    "source": "source/CampaignNorthAfrica.pdf#page=170",
+    "verified_cells": false
+  },
+  {
+    "page": 171,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.46c",
+        "title": "German unit characteristics"
+      }
+    ],
+    "text": "data/charts/text/171.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 743,
+    "source": "source/CampaignNorthAfrica.pdf#page=171",
+    "verified_cells": false
+  },
+  {
+    "page": 172,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.48",
+        "title": "Italian tank and gun characteristics"
+      }
+    ],
+    "text": "data/charts/text/172.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 529,
+    "source": "source/CampaignNorthAfrica.pdf#page=172",
+    "verified_cells": false
+  },
+  {
+    "page": 173,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "4.49",
+        "title": "German tank and gun characteristics"
+      }
+    ],
+    "text": "data/charts/text/173.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 557,
+    "source": "source/CampaignNorthAfrica.pdf#page=173",
+    "verified_cells": false
+  },
+  {
+    "page": 174,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "19.32",
+        "title": "Italian formation organization"
+      }
+    ],
+    "text": "data/charts/text/174.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 537,
+    "source": "source/CampaignNorthAfrica.pdf#page=174",
+    "verified_cells": false
+  },
+  {
+    "page": 175,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "19.33",
+        "title": "German formation organization"
+      }
+    ],
+    "text": "data/charts/text/175.txt",
+    "rotation_clockwise": 0,
+    "panels": 1,
+    "words": 361,
+    "source": "source/CampaignNorthAfrica.pdf#page=175",
+    "verified_cells": false
+  },
+  {
+    "page": 176,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "20.66",
+        "title": "Axis replacement pool and German and Italian production"
+      },
+      {
+        "number": "20.66a",
+        "title": "Axis truck production"
+      }
+    ],
+    "text": "data/charts/text/176.txt",
+    "rotation_clockwise": 0,
+    "panels": 2,
+    "words": 856,
+    "source": "source/CampaignNorthAfrica.pdf#page=176",
+    "verified_cells": false
+  },
+  {
+    "page": 177,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "30.46",
+        "title": "Chariot raid"
+      },
+      {
+        "number": "32.46",
+        "title": "Axis simplified supply availability"
+      },
+      {
+        "number": "32.66",
+        "title": "Simple Axis naval convoy bombing"
+      },
+      {
+        "number": "34.85",
+        "title": "Axis airplane reinforcement"
+      }
+    ],
+    "text": "data/charts/text/177.txt",
+    "rotation_clockwise": 0,
+    "panels": 6,
+    "words": 1329,
+    "source": "source/CampaignNorthAfrica.pdf#page=177",
+    "verified_cells": false
+  },
+  {
+    "page": 178,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "44.5",
+        "title": "Maltese air facility construction"
+      },
+      {
+        "number": "34.89a",
+        "title": "Italian pilot arrival"
+      },
+      {
+        "number": "34.89b",
+        "title": "German pilot arrival"
+      },
+      {
+        "number": "44.41",
+        "title": "Axis strategic airforce commitment"
+      },
+      {
+        "number": "44.42",
+        "title": "Axis Malta availability"
+      }
+    ],
+    "text": "data/charts/text/178.txt",
+    "rotation_clockwise": 0,
+    "panels": 2,
+    "words": 638,
+    "source": "source/CampaignNorthAfrica.pdf#page=178",
+    "verified_cells": false
+  },
+  {
+    "page": 179,
+    "category": "axis-charts",
+    "items": [
+      {
+        "number": "56.4",
+        "title": "Axis naval convoy level"
+      },
+      {
+        "number": "56.5",
+        "title": "Axis naval convoy capacity"
+      },
+      {
+        "number": "4.47",
+        "title": "Commonwealth tank and gun characteristics"
+      }
+    ],
+    "text": "data/charts/text/179.txt",
+    "rotation_clockwise": 0,
+    "panels": 3,
+    "words": 599,
+    "source": "source/CampaignNorthAfrica.pdf#page=179",
+    "verified_cells": false
+  }
+]

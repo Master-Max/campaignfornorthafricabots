@@ -1,0 +1,59 @@
+                     Unassigned       Armor-Class       Units
+                     Basic  Morale:   +1
+                                                                       Counter              ID
+                     Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives
+                        a       3rd Kings   Own   Hussars              3 Hus                g          10x   Mark   VI Light                             3/4
+                        b       2nd  Royal  Tank   Regt                2RTR                 g          10x  A13   Cruiser                                3/2
+                                7th Royal   Tank   Regt                7RTR                 g          10 x Matilda                                      3/2
+                        c       4th Royal   Tank   Regt                4RTR                 g          10 x Matilda                                     2/29
+                        d       10th, QVOC     Guides                  10 QVG               mm         N                                                2/84
+                        e       ist, The  Royal  Dragoons              1 Royals             kk         N                                                1/31
+                     Notes:
+                     a= This  unit was later assigned to the 9th Armored  Brigade  of the   e= Usually known   simply  as the Royals. The unit was  originally a
+                     10th Armored   Divison. By that time the unit was composed  of three   cavalry regiment in Palestine.
+                     TOE  Strength  Points of Grants and  seven of Stuarts (by way of let-  we might  note here that the Ist Household Cavalry  Regiment,  con-
+                     ting you know  that the make-up of the tank regiment had changed).     sisting of 53 armored  cars (Marmon-Herringtons      and Daimlers)
+                     b = Upon  arrival it was assigned to the 4/7 Armored Brigade.          was at Alamein  in October 1942. However,   it saw little — if any —
+                     c=The   men   for this battalion arrived  in mid-February.   Unfor-    Combat. Previously  it had been assigned to duty with Dummy   Tank                        |
+                     tunately, the tanks did not appear until April.                        Formations  (it formed  the phantom   101 Royal  Tank  Regiment  in
+                                        .   .                      .          .             February-March   1942). It is not included in the game because of its                     |
+                     d=  10th, Queen  Victoria’s Own  Corps  of Guides  (Frontier Force),   minimal  impact
+                     sometimes  called the Guides Cavalry.                                                  :
+                    Unassigned       British   Infantry-type       Units
+                    Basic  Morale:   +1
+                                                                       Counter              ID
+                     Notes     Unit                                   Abbreviation          Code      TOE    &  Weapon    System(s)                   Arrives    ~
+                       a        Ist Buffs                              1 Buffs              p          N                                                  D
+                       b       3rd  Coldstream    Guards               3 CldGds             p          N                                                  D
+                        c       1st Hampshire                          1 Hamp               p          N                                                  D
+                       d       2nd  King’s  Own    Royal  Regt        2  KOR                m          N                                                 D
+                                Ist South  Staffordshires              1 SoStff             p          N                                                  D
+                       b       2nd  Scots  Guards                     2  SctGds             p          N                                                  D
+                        e       Ist Cheshire  MG    Bn                 1 Ches               u          N                                                  D
+                        f      lst RNF    MG   Bn                      1 RNF                u          N                                                  D
+                       g       ‘*A’’  Bn,  Special  Service Bde        “A”                  h          N                                                2/19
+                       h       Special  Air  Service  Bde             SAS                   j          N                                                2/47
+                        j       Ist Sherwood    Forresters             1 Frstrs             1          N                                                1/65
+                       k       Royal   Yugoslav   Guards              RYugGd                t          N                                                1/70
+                        l       14th Sherwood    Forresters            14 Frstrs            l          N                                                2/89
+                       m       The   Yorkshire   Dragoons             YrkDrgen              I          N                                                1/94
+                     Notes:
+                     a=Replaced   the Ist Royal Fusiliers in the 5th Indian Brigade (4th  —h=   The unit may be paradropped   (see Air Game).
+                     Indian Division) from October  through December   1941.                j= Attached  to the 201st Guards Brigade and  lost at Tobruk in June
+                     b = Served under the 22nd Guards  Brigade.                             1942.
+                     c= Sent to Malta early in February 1941,                               k = This is one of those Slavic units that seems to have been drumm-
+                    d=  Was  sent to Syria in June  1941 (3/36) to join the 16st  Indian    4  up by the Commonwealth    from  the “‘conquered”’ countries. The
+                    Motor   Brigade.                                                        RYG   saw Line of Command    duty at Mersa  Matruh,  serving as gar-
+                                                                                            rison for a variety of villages and key locations,
+                     e= Sent to Malta July 1941,                                                                 a
+                                      :                                                     l= Was  part of the original 8th Support Group; see also the 8th Ar-
+                     f =The Ist Battalion, Royal Northumberland   Fusiliers.                mored  Divison.
+                    g=The     “Layforce’’  commando.    unit.  Layforce  is actually  an    j=  Originally a horsed  cavalry regiment  of the Ist Cavalry  Divi-
+                    abstract composite  of  a number of small commando   units, usedata     sion the Yorkshire  Dragootis were  converted to a Motor  Battalion
+                    variety of times. These  are as follows: No.  7 Commando     {A Bat-    prior to Alamein and sent to the desert.
+                    talion); No.  8 Commando     (B  Battalion); No.  11 Commando     (C
+                     Battalion); 11th Royal Marine   Commandos;    No.  50, Middle  East
+                    Commandos;     No. 51, Middle  East Commandos    (No. 51 being com-
+                    prised of 60%   Palestinian Jews and  40%  Palestinian Arabs!)}; No.
+                     52, Middle  East  Commandos     (includes  a company    of Spanish
+                     troops).

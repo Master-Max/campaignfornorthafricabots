@@ -1,0 +1,55 @@
+                                                                                                                                                                           15
+                                                [54.5]    EQUIVALENT
+                                                          WEIGHTS         CHART
+                                                               In  Tonnage
+                                                Supplies   by   Naval    Convoy,    Interport
+                                                Transfer,  Railroad   or Air  Transport:
+                                                                       Equivalent
+                                                One  Point  Of         Tonnage
+                                                Ammo                   4
+                                                Fuel                   1/8
+                                                Stores                 1
+                                                Water                  1/6
+                                                One  Replacement     Point  By            Equivalent    Tonnage
+                                               Axis  Naval   Convoy                       Varies,  see Axis  Replacement     Pool
+                                                Interport  or Railroad                    na  (See below)
+                                               Air                                        2*
+                                               Truck/Motorization       Point  by         Equivalent   Tonnage
+                                               Axis  Naval   Convoy                       Varies,  see Axis  Replacement     Pool
+                                               Railroad                                   n/a  (see below)
+                                               Interport                                  507
+                                               Air                                        P
+                                                                               Im  Stacking  Points
+                                               Railroad    /Interport                     Stacking   Point  Equivalent
+                                               Truck/Motorization      Point}             1/10
+                                               Replacement     Point                      1/5
+                                               Squadron    Ground    Support   Unit       1/2
+                                               Unit  of Stacking  Points                  1/2
+                                               Key:  n/a=  Not applicable. P = Prohibited. * = Note that only infantry-class replace-
+                                               ment  points may   be transported  by air.  t=Only   applies to unattached  points  or
+                                               those attached points in excess of the sum total of the TOE Strength Points  compris-
+                                               ing the Parent  unit to which  they are attached.  ¢  =-Only  applies to points being
+                                               transported  by rail that are unattached or those attached points in excess of the sum                                                 |
+                                               total of TOE  Strength Points comprising  the Parent unit to which  they are attached,
+         [55.3]    PORT      CAPACITY           AND     EFFICIENCY            LEVEL       CHART                            .      ;                                 ;
+                                                                                                                     Stacking  Poimts: The  number   of stacking points of
+                                                                                                                     items that may be  shipped in and may  be shipped out
+                                                   .       .                                                         in one  Operations  Stage. Maximum     Tonnage:  The
+                                             Stacking  Points                                                        total tonnage  of  supplies that may   be shipped  in
+                               Efficiency                     Maximum                                                and/or   out  in one  Operations   Stage.  Efficiency
+         Port                     Level        In    Out      Tonnage                                                Level: A  rating expressing a port’s ability to absorb
+                                                                                                                     damage  without  being affected. A loss of one level of
+         Tripoli                    10         10     15        15,000                                               efficiency decreases the port’s capacity by a fraction
+           .     x                                                                                                   equal to one over the listed efficiency level. Note that
+         Bizerta                    10         10     15         3,333                                               reinforcements  are never affected by a port’s capaci-
+         Alexandria                 10          §     10        15,000                                               ty or  current efficiency; that  the stacking  points
+                                                                                                                     handled  and tonnage  handled  by  a port have no  ef-
+         Tobrukt                     5          I       3        1,700                                               fect upon  each  other; and  that replacement  points
+         Benghazi                    3          2       5        2,500                                               shipped by  an Axis Naval  Convoy   are off-loaded by
+         Mersa   Matruh              1          1       3          250                                               the Stacking Point  schedule, not the maximum    ton-
+               i                                                                                                     nage schedule. *May   not be used by  the Axis Player
+         Bardia                      1          Of      1          400                                               before Game-Turn   35, at which point he may  roll for
+         Sollum                      j          ot      j          250                                               activation. }Begins the campaign   with an efficiency
+                                                        1          300                                               below the listed five due to the San Girogio partially
+         Derna                       1        na                                                                     blocking the harbor. {Any   one unit of zero Stacking
+         All others                  1        na      ona          100                                               Points may  be shipped  in.

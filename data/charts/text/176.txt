@@ -1,0 +1,115 @@
+    | [20.66]    AXIS     REPLACEMENT                POOL
+    | (20.66a]     Axis   Truck    Production       Chart           |
+      Truck   Type      Number      Max/Dates         Tonnage       |
+    | Light               835        4      4,12       45
+                                    15      13+                     /
+      Medium            2,890       20      6...12     80           :
+                                    50      13+                     :
+    | Heavy               525        3      5..412    150           |
+                                    8      13+
+    | Number=Total     number   of Truck  Points of that type that
+    | may be brought  in. Max=  Maximum    number   of truck points |
+    | of  that type  that  may   be  brought   in per  game-turn.   {
+    | Dates=  The first game-turn on  which the truck replacement
+    | points for that Max may  be planned  (and therefore arriving  |
+    | two  weeks  later). Tonnage=The     number   of Axis  Naval
+    | Convoy   tons required to transport that type of truck toN.   |
+    i Africa.
+      [20.66]    GERMAN          PRODUCTION
+                 CHART
+                                          Availability
+      Ttem                    Number     Max     Date   Tonnage
+      Infantry                  400        12     38        30
+      Armed    Recce             25         2*    47        80
+      Light  AA                  40         2     59        13
+      Heavy   AA                 10         17    59        65
+      75.cm   IG18               20         1     45         5
+      10.5em   KI8               40         1     45        66
+      15cm   sFH18                10        1     45        65
+      i5em   siG33                 5        1     45        18
+      15cm   K18                  18        1     45       150
+      17em   K18                   5        lt    65       206
+      21cm   Mrs.18                5        lf    60       197
+      SP   10.5cm                  3        3+    «63      120
+      S5cm  Pak38                 25        1     45        12
+      2.8cm   s.Pz.B.41
+         28/20  Pak               15        1     4s          5
+      7.62cm   Pak(R)             22        1     64        15
+      Marder    HI                 9        ly    64       132
+      Pail                         5         1    41       135
+      P2ZULE                      38        5      53      190
+      Pzill  H                    31        5      53      200
+      PzIll  J Special            17        2      76      220
+      Pziv   D                    18         1     59      215
+       PzZIVE                     15         }     59      220
+       PzIV  F2  Special           7         1*    81      235
+      #=  Total number  of replacement  points of that type that may
+      be  brought  in.  Max=  Maximum     number    of replacement
+      points of  that type that may  be  brought  in per game-turn
+      (however,  see below). Date=  The  first Game-Turn  on which
+      the Replacement   Point  may  be planned  (therefore  arriving
+      two Game-Turns    later}. *The maxintum  number   of points of
+      that type that may be brought  in every two weeks (i.c., in the
+      period  of the first and second  weeks  of  a month   and the
+      period of the third and fourth weeks of  a month), }The max-
+      imum   number  of points of that type that may  be brought  in
+      per month.  (Note:  by months,  not 4-week  cycles if the first
+      available game-turn  is not the first week of a month).
+
+  [20.66]     Italian   Production       Chart
+                                                                   Availability
+  Item                                Number            Max               Dates             Tonnage
+  Infantry                              100               5                5...8            30
+                                                        10                 9...24
+                                      1100              25                25
+  Armored     Reconnaissance/
+  Armored     Car*                       25               1               31                59
+   Anti-Air
+   Light  AA                             15               2                2...24            6
+                                         45               1               25
+   Heavy   AA   (75/46)                   )               1               10...24           59
+                                         25               1               25
+   Heavy   AA   (90/53)                  10               i               73                92
+   Anti-tank
+   47/32  Mod.   37                       8               2               10...24            9
+                                         25               1               25
+   Artillery
+   65/17  Gun                             5               1                 9...24            3
+                                         15               1               25
+   75/27  Gun                            12               2                 9,..24          12
+                                         26               2               25
+   75/18  Howitzer                        6               1                 9...24          12
+                                           5              It              25
+   100/17   Howitzer                     10               1                 9...24          17
+                                         22               2               25
+   105/28   Gun                            3              lt                9...24          48
+                                           6              If              25
+   Semovente    75/18   SP  Gun            8              If              65                60
+   149/13   Howitzer                       6              1+               25               84
+   ParaArt                                 4              2                96                 3
+   149mm    (Fr.)t                        10              2                39               50
+   155mm    Rimhailo    (Fr)t             10              2                39               53                 |
+   Tank
+   CV   L.3  or CV  33/35                 68              5                3                 16
+   CA   L6/40                              5              lt               33,,.68          28
+                                         21               2                69
+   CA   M   13/40                         49              2                25                70
+   CA   M  14/41                          61              3                59                73
+    Number=   Total  number   of replacements  points of that type that may  be  brought  in. An item
+   possessing  two  Numbers   may   have replacement   points equal  to the sum  of the two  numbers
+    brought in. However,  the Axis Player is limited to bringing in no more than the first Number dur-
+    ing the time period listed, Example: The Axis Player may  bring in up to 60 Light AA Replacement
+    Points during the game,  However,   he may  only bring in up  to 15 of those points during Game-
+    Turns 4 thru 26. Infantry Replacement   Points  are further subdivided as-to the rate at which the
+    maximum    of 100 infantry replacement  points may  be planned  during  game-turns  5 through  24.
+    Max  = The maximum    number  of replacement  points of that type that may be planned/brought   in         |
+    per game-turn  during the time period listed (however, see t below). Dates: The first game-turn on
+    which  the item may  be planned  (and  therefore arrives two game-turns  later). 2...24, etc. = The
+    first,..Jast game-turns during which the item may be planned  at its listed Max.*All are Autobelin-
+    da 41’s (ID Code  ‘‘vv’”). #TRhe maximum  number   of points that may  be planned/brought   in per
+    month  (Note:  by months,  not  four week  cycles from  the original week of availability). {These
+    points are located in the Tunis  box. They  are available on  Game-Turn   39, there being  no two          |
+    weeks delay. They  may  be moved  by land and/or  Axis Coastal  Shipping. They  do not require any
+    supplies until they reach Map Section ‘‘A”’ proper (i.e,, the hexfield). Note that only two points of
+    each  type may   be ‘‘called up’’ during  a game-turn.   Note  that  there are no  M   13/39 tank
+    replacements.

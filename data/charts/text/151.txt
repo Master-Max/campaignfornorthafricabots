@@ -1,0 +1,54 @@
+                        25th   ‘“Bologna’’     Division     (Semi-motorized)
+                        Basic Morale:    — 1
+                                                                          Counter              ID
+                        Notes      Unit                                   Abbreviation         Code       TOE    & Weapon     System(s)                   Arrives
+                                   25th Bologna    Div  HQ                25  Bol              e          N                                                1/24
+                                     39th  Infantry   Regt  HQ            39                   h          1x  65/17   Gun                                  1/24
+                                        1/39  Infantry  Bn                1/39                 u          N                                                1/24
+                      ;                 11/39  Infantry  Bn               11/39                u          N                                                1/24
+                                        If1/39  Infantry  Bn              111/39               u          N                                                1/24
+                                     40th  Infantry   Regt  HQ            40                   h          1x  65/17   Gun                                  1/24
+                                  ,     1/40  Infantry  Bn                1/40                 u          N                                                1/24
+                                        11/40  Infantry  Bn               11/40                u          N                                                1/24
+                                        111/40  Infantry  Bn              HI/40                u          N                                                1/24
+                                     25th  Machinegun     Bn              25                   bb         N                                                1/24
+                                     25th  Anti-tank   Coy                25                   rr         2x  47/32   Gun                                  1/24
+                                      10th Artillery  Regt                10                   kk         6X  75/27   Gun,  3 x 100/17   Howitzer,         1/24
+                                                                                                          2x  Heavy   AA
+                                     25th  Engineer   Bn                  25                   bbb        N                                                1/24
+                           a         32nd   CCNN     Bn                   32                                                                               1/24
+                        Notes:
+                        a=  The 32nd  CCNN   (Blackshirts) Infantry Battalion is officially an
+                        independent  battalion-level unit. It arrives attached to the Bologna,
+i                       10ist   ‘‘Trieste’’   Division    Fanteria     Motorizzate      (a)
+                        Basic Morale:   0
+                                                                          Counter              ID
+                        Notes      Unit                                   Abbreviation         Code       TOE   &  Weapon    System(s)                   Arrives
+                                   101st Trieste  Div  HQ                 101 Tst              b          N                                                3/50
+                                     65th  Regt  Mtr  HQ                  65                   j          2x  65/17  Gun                                   3/50
+                           b            1/65  Bn                          1/65                 u          N                                                3/50
+                           b            11/65                             11/65                u          N                                                3/50
+                           ¢            IiI/65  Heavy   Wpns   Bn         11/65                p          N                                                3/50
+                                     66th  Regt  Mtr  HQ                  66                   j          2x  65/17  Gun                                   3/50
+                           b            1/66  Bn                          1/66                 u          N                                                3/50
+                           b            11/66  Bn                         11/66                u          N                                                3/50
+                           b            111/66  Bn                        II1/66               u          N                                                3/50
+                                        IV/66   Support   Coy             IV/66                ff         N                                                3/50
+                                     Sth  Bersaglieri  Regt  HQ           9 Brs                c          N                                                3/50
+                                        28th  Bersaglieri  Mtr  Bn        28/9Brs              t          N                                                3/50
+                                        30th  Bersaglieri Mtr   Bn        30/9Brs              t          N                                                3/50
+                                        32nd  Bersaglieri  Mitrg  Bn      32/9Brs              n          N                                                3/50
+                                        40th  Heavy   Wpns   Bn           40/9  Brs            p          N                                                3/50
+                           d          101st Heavy   Wpns    Bn            101                  p          N                                                3/50
+                           e         21st  Artillery Regt                 21                   ji         6X  75/27  Gun,   3 x 100/17   Howitzer,         3/50
+                                                                                                          3x  105/28   Gun
+                                     21st  Anti-air  Gruppo               21                   tt         6x  Light  AA                                    3/50
+                                     8th  Armored    Bersaglieri  Bn      8 ArmBr              vv         N                                                2/70
+                                     10ist  Engineer   Bn                 101                  bbb        N                                                3/50
+                        Notes:
+                        a= The  TOE  and  Order  of Battle for this division is quite unusual. ¢=One  of those fairly impossible-to-classify units; possessing mor-
+                        It possessed  several  more   battalions  with a  wide   variety of   tars, anti-air guns with anti-tank capability, light machineguns, etc.
+                        weaponry  than the standard Motorized   Infantry Division.            d=Same    as ‘‘c’’ above. Also, it is listed in some sources as the
+                        b=These    units historically contained  enough   trucks  to totally  508th Divisional Heavy  Weapons   Battalion.
+                        motorize  the battalion. Their CPA   should therefore read  “10+”?    e=Do   not confuse  with the 21st Artillery Battalion of the 3rd Ar-
+                        instead of ‘‘10.’’                                                    tillery Regiment (21/3) unit of the Littorio Division.

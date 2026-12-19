@@ -1,0 +1,44 @@
+          (24.17)    CONSTRUCTION                CHART                                                                                            Nr   O
+                                                                                                                                                    r.   Op
+          Item                               Situation                    Unit(s)  Required                      Supplies  Required*              Stages         Restrictions}
+          1 Level  of Fortification          Build/Rebuildt               AnyE    +  Inf Bn  with3+     TOE      30 Stores                        3              May   not be  built in a Salt Barsh,   Delta  or Major   City
+                                                                                                                                                                 hex. May   be  rebuilt in a Major   City  hex  in an ememy
+                                                                                                                                                                 ZOC.   No  construction    other  than construction/demoli-
+                                                                                                                                                                 tion of ports  and/or   flying boat  facilities may
+                                                                                                                                                                 simultaneously    occur  in same   hex.
+          Real  Minefield                     Build                       EBn,   ECoy   or  CHQ®                  15 Ammo     +  15  Stores        1             May   only be  built in Clear,  Sand/Gravel    and   Salt Marsh
+                                                                                                                                                                 hexes.
+          Fake  Minefield                    Build                        EBn,   ECoy   or CHQ®                  3 Stores                          1             As  above.
+          Railroad                           Build                        NZRRC                                  1 Stores                          1             Building  limited  to head  of  track.
+          Railroad                           Rebuild                      AnyE                                   1 Stores/hex                     1              One  hex  and  any  two  adjacent   hexes  may  be  rebuilt
+                                                                                                                                                                 simultaneously.
+          Road                               Build/Rebuilt                a) Inf Bn  with    3+ TOE   or         2 Stores/hex                      1             May   only build  in ‘‘unfinished   road’’  hexes.
+                                                                               ECoy,   HO®                                                                       a) Only  the hex  occupied.
+                                                                          b)EBn   or ECoy,    HQ®   +  Inf  Bn                                                   b) The  hex  occupied   and  any  two  adjacent   hexes. May
+                                                                               with    3+ TOE                                                                    combine   building  and   rebuilding  except  as restricted
+                                                                                                                                                                 above.
+          Temporary    Repair   Facility     Build                        AnyE                                   50 Fuel   +  250  Stores         1              May   only be  built in  a Major  City  or Village/Town     hex,
+          Repair  Facility                   Rebuild   1 Levelt           AnyE            \                      10 Fuel   +  50 Stores            1             May   be rebuilt in an  enemy   ZOC.
+          Water   Pipeline                   Build/Rebuilt                EBn   or CHQ®                          10 Stores                         1             May   only be  built from   a Major   City hex.  Building
+                                                                                                                                                                 limited to head   of pipe.
+          Airfield                            Build                       EBn   or CSGSU                         50  Fuel  +  100  Stores         3              May   only be  built in Clear,  Major   City, Desert   and
+          Air Field  or                      Rebuild   1 Levelt                                                                                                  Sand/Gravel    hexes.
+          Air Landing    Strip               Build                        EBn,   ECoy   or SGSU                  10  Fuel  +  20 Stores            1             As Airfield  above.
+          Flying  Boat  Basin                Build                        EBn   or CSGSU                         25  Fuel  +  50 Stores           3              In any  Coastal  hex  (only)  regardless  of terrain.
+          Flying  Boat  Basin  or             Rebuild   1 Levelt          EBn,   ECoy   or  SGSU                  10 Fuel  +  10  Stores           1             As  Flying  Boat  Basin  above.
+          Flying  Boat  Alighting   Area      Build
+          Port                                Block  I Levelt             EBn   or CHQ®             a) Tobruk    50  Ammo     +  25 Stores        1             The   ports of  Tripoli, Bizerta  (Tunis),  Alexandria
+                                                                                                    b) Other     25  Ammo     +  10 Stores                      (£3613),   Aboukir   (E3815)   and  Rosetta   (£4019)  may   not
+                                                                                                                                                                be  blocked.
+          Real  Supply   Dump                 Build                       Any  unit  with   1+ TOE               10 Stores                        3 CP’s        None.
+          Fake  Supply   Dump                Build                        Any  unit  with  i+  TOE               none.                            2 CP’s        May   not  be constructed   if the percentage   of  Fake  Supply
+                                                                                                                                                                Dumps    in play  is, or would  exceed,   50%   of the  Real
+                                                                                                                                                                Supply   Dumps    in play.
+                                                  * Key: Nr. Op  Stages = Number   of Operations  Stages of constructions required. AnyE  = Any  engineer  battalion, engineer company
+                                                    or headquarters unit with engineering  capability. EBm=  Engineer  battalion. ECoy  = Engineer company.   HOE   = Any headquarters
+                                                    with engineering  capability. CHOQ® = Allied  headquarters  with engineering  capability. SGSU  =  Any  Squadron  Ground    Support
+                                                    Unit. CSGSU   = Allied Squadron  Ground   Support Unit. Inf Ba with   3+ TOE  = Any infantry-type battalion possessing at least three
+                                         ,          TOE  Strength Points.CP’s   = Capability Points.
+                                                    Notes: + = Unless otherwise stated, an item may  not be constructed in an enemy  ZOC.  *=If  the hex is affected by Hot Weather, an
+                                                    additional J0 Water  Points are required for each item, other than a Supply Dump,   under  construction. {=  Only one may  be built,
+                                                    rebuilt or blocked  at a time                                                                                                                                                o
