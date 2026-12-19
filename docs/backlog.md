@@ -6,13 +6,18 @@ See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules
 
 ### Where review stands
 
-[Coverage](../data/evidence/coverage.json) counts 1,765 indexed headings. **9 reviewed, 2 disputed, 1,754 indexed only.** The annotated subset has 39 clauses and three open issues across §8.31 and §52.6. Unindexed print has no established denominator. Next, reconcile S02 by scan page and column, including figures, continuations and short numerical differences. Use the [critic’s checks](critic.md) and [blind packet procedure](review-assignments.md). Keep S03–S07 open.
+Use the [live coverage totals](../data/evidence/coverage.json) and [section breakdown](evidence-index.md) for indexed entries. The [scan inventory](scan-inventory.md) locates print to check for omissions, including figures and continuations. The total number of printed blocks is still unknown. See the [decision record](#decision-record) for the 2026-12-19 checkpoint at `13da24e` and the two limited source approvals.
+
+1. **Finish §7 initiative first.** Reconcile [p. 13](../source/CampaignNorthAfrica.pdf#page=13), including the example, with the [§7.2 panel on p. 97](chart-readings.md), [§31 on p. 42](../source/CampaignNorthAfrica.pdf#page=42) and first-turn initiative in §§60.6, 61.5, 62.7, 63.6 and 64.4. Check timing and exceptions across those sources before accepting an interpretation.
+2. **Complete §§1–2**, reusing the [foundations review](foundations-review.md), then **finish §8 land movement**. Compare the [movement readings](terrain-movement-review.md) with the [p. 70 terrain chart](terrain-review.md). Nine printed positions remain open there. Track interpretation disputes separately from uncertain marks.
+
+For later corrections, use the [source locators](../ingestion/source-followup.md) and [September scan comparison](september-scan.md). The prose comparison still needs independent review. Keep the at-press addenda, September print and later retyping distinct.
 
 See [workflow and inputs](../ingestion/README.md), [source lineage](../ingestion/sources.md) and [historical commit translation](lfs-commit-map.csv). The decision record preserves original IDs. Later entries use public history where available.
 
 ## How to run this queue
 
-The orchestrator owns dependencies and acceptance. Each implementation task goes to a subagent after its prerequisites pass. Give it a bounded input range, file ownership, applicable rules and exceptions, a concrete output, and a test or review procedure. Use a fresh reviewer for the same evidence. Overlapping writes run in sequence. Independent tasks may run together. Use local commits and retain the original scan. Keep working files and visual comparisons in T3.
+The orchestrator owns dependencies and acceptance. Assign each implementation batch to a subagent with a bounded input range, file ownership, applicable rules and exceptions, a concrete output and a test or review procedure. Run overlapping writes in sequence. Use local commits and retain the original scan. Keep working files and visual comparisons in T3.
 
 - A check marks completion at the scope of that line only. Extraction, independent review and gate acceptance are separate decisions. Evidence attached to an extraction never certifies its correctness.
 - Append a dated entry to the decision record below on each gate change. Include the input commit, produced artifacts, tests, reviewer findings, remaining issues and affected task IDs. A later source or interpretation change reopens dependent checks.
@@ -38,9 +43,14 @@ The orchestrator owns dependencies and acceptance. Each implementation task goes
 
 ## G1 · Reviewed rules and semantic game definition
 
-For direct extraction and visual review use the [review assignment guide](review-assignments.md). Work on map features can proceed from A04 and A11. S04 and S05 sign-off still requires the independent checks below.
+The dependencies below govern **final task sign-off**. Start independent batches in parallel when their own source inventory and local prerequisites are ready. For example, map feature capture can proceed from A04 and A11 while S03 and S04 remain open. Limit work in progress by finishing the current section and its linked checks before opening another. Record any blocking dispute and continue independent work.
 
-A source inventory is the prerequisite for each batch. Review can start as soon as that inventory exists. No execution work starts until all batches and the G1 sign-off are complete.
+Track four decisions within each G1 task using the [assignment guide](review-assignments.md) and [critic’s checks](critic.md).
+
+1. **Capture.** Account for the print by page and region, including seams, figures, examples and continuations. Reuse verified readings with their exact scope and source revision. Use rectangles to locate gaps. There is no need to transcribe every rectangle twice.
+2. **Independent source review.** A fresh reader checks the scan for omissions and errors in every gameplay-affecting rule and datum. Preserve blind readings of uncertain material and independently double-enter every gameplay chart cell with its headers, units and notes.
+3. **Disputed interpretations.** Separate uncertainty about the print from conflicts about meaning, timing or precedence. Keep alternatives and effects on play open until adjudicated.
+4. **Explicit acceptance.** The orchestrator records exactly which source readings or interpretations passed. Leave the task open until all its requirements and dependencies pass. No execution work starts until G1 is accepted.
 
 - [x] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
 - [ ] S02 Reconcile the two contents lists, 65 major sections, every subcase, worked example, note, diagram, addendum and printing discrepancy. Identify omitted or duplicate clauses by page and column. Dependencies S01, A03.
@@ -118,3 +128,6 @@ Every task below depends on G1. Follow [the engine plan](../engine/architecture.
 - 2026-12-19 · S04–S05 [blind pilot](../visualization/map-benchmark.md) at `a23b67d`, `0d1757b` and `85b37e6` covers five geographic pairs and two challenges. The [p02 recheck](map-recheck.md) at `454dc08` reopened river, rail and road assignments. The [Living Rules comparison](living-map.md) at `9f853ed` and `7bcbaf3` checks 7,010 common addresses against a pinned projection. Neither matching readings nor shared geometry certify terrain.
 - 2026-12-19 · S02–S16 [outside leads](../ingestion/external-sources.md) at `2a7f8c7` include a later September transcription. The [119-item index](../ingestion/september-1979.md) at `b0fbef6` received an [independent retyping comparison](september-review.md) at `dcad1f1`. Seven summaries changed. Original printed errata remain unverified. No patch was adopted into game records.
 - 2026-12-19 · S08–S09 [foundations](foundations-review.md) at `598c680` and `c72cd9a` restored the §8.31 road fraction and reviewed ten annotations including §2.3. Nine accepted readings and the disputed §8.31 reference leave the two earlier §52.6 questions open as well. No gate change.
+- 2026-12-19 · S03 limited acceptance at `2cb9658`. After two blind readings, a third scan check and spot checks, the orchestrator accepted the literal contents and structure of the [two upper panels on p. 97](chart-readings.md) (§§7.2 and 9.4), covering 39 cells and three notes. Other panels, duplicate charts and interpretations remain open.
+- 2026-12-19 · S06 limited acceptance at `c129b09`. After two independent readings and a third scan check, the orchestrator accepted the 43 printed rows (258 cells) of the [three September formation tables](september-formations.md). Candidate counter identities and interpretations remain open.
+- 2026-12-19 · S02, S08–S09 checkpoint at `13da24e`. Of 1,765 indexed entries, 1,727 were indexed only, 10 draft, 11 disputed and 17 reviewed. The annotated subset contained 127 clauses and 17 open issues. This includes the [terrain movement review](terrain-movement-review.md) at `726efc2` and 14 further movement cases awaiting review or resolution. S02–S18 remain open. No gate change.
