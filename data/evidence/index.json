@@ -3116,7 +3116,7 @@
       "number": "8.32",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 14,
@@ -3128,14 +3128,94 @@
         "markdown": "data/rules/land.md#rule-8-32",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 14,
+            "column": 2,
+            "box_pt": [
+              222,
+              567,
+              396,
+              604
+            ],
+            "verbatim": "[8.32] Certain types of hexes and/or hexsides are prohibited to certain types of units. E.g., certain vehicles may never enter a Salt Marsh hex, unless it is on a road or track.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "prohibited-terrain",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "Some combinations of unit type and hex or hexside type are prohibited.",
+            "scope": "Terrain restrictions on land movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hex entry or hexside crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "salt-marsh",
+            "readings": [
+              "body"
+            ],
+            "modality": "example",
+            "normalized": "Certain vehicles may never enter a Salt Marsh hex except on a road or track.",
+            "scope": "Terrain restrictions on land movement",
+            "actor": [
+              "Certain vehicles"
+            ],
+            "timing": "Salt Marsh entry",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "The example names a road or track. Compare §8.44 and chart note 2."
+            ],
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-44",
+            "relation": "context",
+            "reason": "Names the vehicle exceptions and gives the Road or Track wording."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "Note 2 limits the listed vehicles to a track. See the route dispute in §8.44."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR joins “on a road” as “onaroad”. The reading copies restore the spaces."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-33",
       "number": "8.33",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3147,14 +3227,149 @@
         "markdown": "data/rules/land.md#rule-8-33",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 14,
+            "column": 2,
+            "box_pt": [
+              222,
+              606,
+              396,
+              705
+            ],
+            "verbatim": "[8.33] Roads and Tracks may be used to facilitate movement through terrain obstacles and speed movement over the entire game-map. For a unit to gain any benefit from movement on a Road or Track it must move from one Road/Track hex directly into an adjacent, connecting Road/Track hex through a Road/Track hexside. Units which are moving along Roads or Tracks ignore, for movement purposes, any other terrain in the hex or hexside, with the exception of vehicles crossing Escarpments (see 8.42).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "use",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "Roads and Tracks may facilitate movement through obstacles and speed travel across the map.",
+            "scope": "Road and Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Land movement",
+            "preconditions": null,
+            "legal_choices": [
+              "Use a Road or Track to facilitate movement."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "connection",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "To gain a Road or Track benefit, move directly from a Road/Track hex to an adjacent connecting Road/Track hex through a Road/Track hexside.",
+            "scope": "Road and Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hex entry",
+            "preconditions": [
+              "A Road or Track movement benefit is claimed."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "other-terrain",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "This case says to ignore other terrain in the hex or hexside for movement along Roads or Tracks.",
+            "scope": "Road and Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hex entry or hexside crossing",
+            "preconditions": [
+              "Moving along a Road or Track."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Vehicles crossing Escarpments (§8.42)."
+            ],
+            "confidence": "medium"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-42",
+            "relation": "explicit",
+            "reason": "The printed exception concerns vehicles crossing Escarpments."
+          },
+          {
+            "target": "rule-8-41",
+            "relation": "context",
+            "reason": "Track use halves the cost of crossing a wadi."
+          },
+          {
+            "target": "rule-8-45",
+            "relation": "context",
+            "reason": "The Desert prohibition applies even on a Track."
+          },
+          {
+            "target": "rule-8-46",
+            "relation": "context",
+            "reason": "Track movement retains most hexside costs at half rate."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "Compare notes 3, 6 and 8 on Desert entry and route effects."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR reads “Track if must move”. The reading copies restore “Track it must move”."
+        ],
+        "issues": [
+          {
+            "id": "other-terrain",
+            "reading": "body",
+            "description": "The general instruction to ignore other terrain names only vehicle Escarpment crossings as an exception. §§8.41, 8.45 and 8.46 retain other restrictions and costs on Tracks.",
+            "alternatives": [
+              "Read §8.33 literally for movement except for vehicles crossing Escarpments.",
+              "Apply the specific terrain prohibitions and Track costs as further limits on §8.33."
+            ],
+            "proposed": null,
+            "impact": "Changes permissible routes and the CP cost of crossing terrain on a Track.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-34",
       "number": "8.34",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3166,7 +3381,160 @@
         "markdown": "data/rules/land.md#rule-8-34",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "start",
+            "page": 14,
+            "column": 2,
+            "box_pt": [
+              222,
+              708,
+              396,
+              754
+            ],
+            "verbatim": "[8.34] A unit comprised (at least in part) of vehicles (i.e., tanks, trucks, artillery, etc.) that is moving along a Road or Track is limited in its ability to move through other Friendly units on the Road or Track in that hex; see Case 9.33. Such",
+            "confidence": "high"
+          },
+          {
+            "id": "continuation",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              30,
+              582,
+              84
+            ],
+            "verbatim": "moving units may always pass around Friendly units that are on a Road or Track by moving through the terrain in the hex, i.e., bypassing the units on the road by moving off the road and around them, going back on the road in the next hex.",
+            "confidence": "high"
+          },
+          {
+            "id": "stacking-note",
+            "page": 17,
+            "column": 3,
+            "box_pt": [
+              403,
+              73,
+              578,
+              102
+            ],
+            "verbatim": "Note: some terrain is prohibited to motorized units and such units could not move off a road to “go around” in such terrain.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "passage",
+            "readings": [
+              "start"
+            ],
+            "modality": "requirement",
+            "normalized": "Observe the limits on moving through other Friendly units on the Road or Track in that hex.",
+            "scope": "Passing Friendly units on Roads or Tracks",
+            "actor": [
+              "Unit containing any vehicles, including tanks, trucks or artillery"
+            ],
+            "timing": "Movement along a Road or Track",
+            "preconditions": [
+              "Other Friendly units are on the route in the hex."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "bypass",
+            "readings": [
+              "start",
+              "continuation"
+            ],
+            "modality": "permission",
+            "normalized": "The case says such moving units may always bypass Friendly units via the terrain in the hex and return to the road in the next hex.",
+            "scope": "Passing Friendly units on Roads or Tracks",
+            "actor": [
+              "Unit containing any vehicles"
+            ],
+            "timing": "Passing Friendly units on a Road or Track",
+            "preconditions": null,
+            "legal_choices": [
+              "Leave the road, move around the Friendly units through the hex terrain and rejoin the road in the next hex."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "terrain-limit",
+            "readings": [
+              "stacking-note"
+            ],
+            "modality": "prohibition",
+            "normalized": "The note in §9.33 bars moving off the road to go around in terrain prohibited to the motorized unit.",
+            "scope": "Passing Friendly units on Roads or Tracks",
+            "actor": [
+              "Motorized unit"
+            ],
+            "timing": "Off-road bypass",
+            "preconditions": [
+              "The terrain is prohibited to that unit."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-9-33",
+            "relation": "explicit",
+            "reason": "The cited case sets a stacking limit and qualifies the bypass."
+          },
+          {
+            "target": "rule-9-34",
+            "relation": "context",
+            "reason": "Covers splitting units and blocked Escarpment crossings."
+          },
+          {
+            "target": "rule-8-11",
+            "relation": "incoming",
+            "reason": "Points to this case for the exception to free passage through Friendly units."
+          },
+          {
+            "target": "rule-32-9",
+            "relation": "context",
+            "reason": "The Road and Track stacking modification instructs players to ignore the §9.0 Road and Track stacking restrictions."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [
+          {
+            "id": "always-bypass",
+            "reading": "continuation",
+            "description": "The word “always” in the continuation is broader than the explicit prohibition in §9.33.",
+            "alternatives": [
+              "Allow a bypass whenever a Friendly unit blocks passage on the route.",
+              "Allow a bypass only if the unit can enter the underlying terrain off the route."
+            ],
+            "proposed": null,
+            "impact": "Determines whether otherwise prohibited terrain can be used to bypass a blocked route.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-35",
@@ -3381,7 +3749,7 @@
       "number": "8.36",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 14,
@@ -3393,14 +3761,101 @@
         "markdown": "data/rules/land.md#rule-8-36",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              408,
+              347,
+              583,
+              392
+            ],
+            "verbatim": "[8.36] Certain types of terrain restrict combat or give the attacker or defender a combat benefit. These benefits are discussed throughout the sections on Combat, but they are all summarized on the Terrain Effects Chart.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "combat",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "Certain terrain restricts combat or benefits the attacker or defender.",
+            "scope": "Terrain effects on combat",
+            "actor": [
+              "Attacker",
+              "Defender"
+            ],
+            "timing": "Combat",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "summary",
+            "readings": [
+              "body"
+            ],
+            "modality": "guidance",
+            "normalized": "Consult the combat sections for the benefits and the Terrain Effects Chart for their summary.",
+            "scope": "Terrain effects on combat",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "chart-8-37",
+            "relation": "explicit",
+            "reason": "The chart is named as the summary of terrain benefits."
+          },
+          {
+            "target": "rule-14-3",
+            "relation": "context",
+            "reason": "Compare terrain effects on Anti-Armor Fire."
+          },
+          {
+            "target": "rule-15-3",
+            "relation": "context",
+            "reason": "Compare terrain effects on Close Assault."
+          },
+          {
+            "target": "addendum-12-46",
+            "relation": "addendum",
+            "reason": "The Barrage clarification denies terrain benefits to trucks."
+          }
+        ],
+        "addenda": [
+          "addendum-12-46"
+        ],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-37",
       "number": "8.37",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 14,
@@ -3412,7 +3867,85 @@
         "markdown": "data/rules/land.md#rule-8-37",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              408,
+              395,
+              583,
+              413
+            ],
+            "verbatim": "[8.37] Terrain Effects Chart (see Charts and Tables)",
+            "confidence": "high"
+          },
+          {
+            "id": "title",
+            "page": 70,
+            "column": 1,
+            "box_pt": [
+              121,
+              59,
+              421,
+              80
+            ],
+            "verbatim": "[8.37] TERRAIN EFFECTS CHART",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "chart",
+            "readings": [
+              "body",
+              "title"
+            ],
+            "modality": "guidance",
+            "normalized": "Consult Charts and Tables for the Terrain Effects Chart. The chart on PDF p. 70 has the same number.",
+            "scope": "Terrain Effects Chart reference",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "chart-8-37",
+            "relation": "explicit",
+            "reason": "The named chart is printed on PDF p. 70."
+          },
+          {
+            "target": "rule-8-31",
+            "relation": "context",
+            "reason": "The earlier chart citation uses a different number."
+          },
+          {
+            "target": "rule-8-46",
+            "relation": "context",
+            "reason": "Compare the printed Track cost with note 8 and the September lead."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The index uses the parent title “Terrain Effects on Movement” for rule-8-37. The printed subcase names the Terrain Effects Chart.",
+          "§8.31 prints (8.9) after the chart name. The rule and chart headings both print [8.37].",
+          "The September retyping lead sep1979-021 (p. 1, column 3) concerns the placement of notes 4 and 8 and the Track cost. The scan places 4 on Swamp while note 4 discusses cities. Keep chart review separate from this pointer.",
+          "Separate printed correction at https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), September 1979, p. 1, column 2, §8.37, [217,373,391,428] pt. It moves note 4 from Swamp to Major City, gives note 8 precedence over the printed 1 and specifies half the terrain cost. No change applied to the original rule or chart."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-4",
@@ -3438,7 +3971,7 @@
       "number": "8.41",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3450,14 +3983,449 @@
         "markdown": "data/rules/land.md#rule-8-41",
         "ocr": "data/ocr/014.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "background",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              513,
+              582,
+              604
+            ],
+            "verbatim": "[8.41] Wadis. Wadis are, in essence, dried-out river beds. There are several major areas of wadis in North Africa. While the series of wadis that “guards” the Libyan Sand Desert, south of Cyrenaica, is the largest group, perhaps the most important series of wadis are those extending like fingers from the Jebel Akhdar (game-map B). Along with the other difficult terrain in the area, the wadis of the Jebel Akhdar greatly hinder rapid movement.",
+            "confidence": "high"
+          },
+          {
+            "id": "crossing",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              606,
+              582,
+              706
+            ],
+            "verbatim": "All units expend CP’s to cross a Wadi hexside. (All wadis in CNA have been placed along hexsides, with the exception of the Wadi Natrun, just west of the Nile Delta, which is treated, for game-purposes, as if it were Salt Marsh.) In addition, there is a Breakdown Factor of eight for vehicles crossing a wadi hexside. Roads negate wadis for movement purposes, while Tracks halve the cost to cross. Vehicles crossing a Wadi on a Road use the Road Breakdown Rate (½ BP), while vehicles crossing on Tracks garner four BP’s, not eight.",
+            "confidence": "high"
+          },
+          {
+            "id": "storm",
+            "page": 14,
+            "column": 3,
+            "box_pt": [
+              407,
+              709,
+              582,
+              754
+            ],
+            "verbatim": "Players should note that in an Operations Stage in which the Weather is Rainstorm wadis in affected map sections are impassable at all points, except where they are traversed by roads. The cost to cross a rain-swollen wadi by Road is + 2 CP’s;",
+            "confidence": "high"
+          },
+          {
+            "id": "continuation",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              31,
+              40,
+              207,
+              59
+            ],
+            "verbatim": "there is no additional Breakdown cost (i.e., it is still ½ BP).",
+            "confidence": "high"
+          },
+          {
+            "id": "note-10",
+            "page": 70,
+            "column": 1,
+            "box_pt": [
+              121,
+              662,
+              525,
+              680
+            ],
+            "verbatim": "10. May only be crossed during a Rainstorm if the hexside is crossed by a road or railroad (which is treated as a road for this purpose) at a cost of two additional Capability Points.",
+            "confidence": "high"
+          },
+          {
+            "id": "weather",
+            "page": 41,
+            "column": 2,
+            "box_pt": [
+              217,
+              405,
+              393,
+              474
+            ],
+            "verbatim": "[29.55] All wadi hexsides are uncrossable during a rainstorm, except by Roads (see Case 29.56). Players may not use wadis to draw water. [29.56] All road hexes have the same Movement Cost and Breakdown Rate as tracks during rainstorms. Tracks, themselves, remain as tracks, with the exception of Case 29.55.",
+            "confidence": "high"
+          },
+          {
+            "id": "breakdown",
+            "page": 34,
+            "column": 1,
+            "box_pt": [
+              31,
+              322,
+              208,
+              342
+            ],
+            "verbatim": "c. Rainstorms: All Road Breakdown Point Values are treated as Track Breakdown Point Values.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "setting",
+            "readings": [
+              "background"
+            ],
+            "modality": "commentary",
+            "normalized": "Wadis are dried-out river beds. The text describes the group south of Cyrenaica and the movement obstacle at Jebel Akhdar on map B.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "location",
+            "readings": [
+              "crossing"
+            ],
+            "modality": "definition",
+            "normalized": "Wadis follow hexsides except for Wadi Natrun, west of the Nile Delta.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Treat Wadi Natrun as Salt Marsh for game purposes."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "cross",
+            "readings": [
+              "crossing"
+            ],
+            "modality": "requirement",
+            "normalized": "All units expend CPs to cross a Wadi hexside. Vehicles also incur a Breakdown Factor of eight.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "All units"
+            ],
+            "timing": "Wadi hexside crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Roads negate the wadi for movement.",
+              "Tracks halve the crossing cost.",
+              "Rainstorm restrictions apply in affected map sections."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "vehicle",
+            "readings": [
+              "crossing"
+            ],
+            "modality": "requirement",
+            "normalized": "The ordinary vehicle crossing adds eight Breakdown Points.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Vehicle"
+            ],
+            "timing": "Wadi hexside crossing",
+            "preconditions": [
+              "Crossing without Road or Track benefits."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Breakdown",
+                "quantity": "8",
+                "unit": "BP",
+                "per": "wadi hexside crossing"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "road",
+            "readings": [
+              "crossing"
+            ],
+            "modality": "consequence",
+            "normalized": "Roads negate wadis for movement. A vehicle uses the Road Breakdown Rate.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Road crossing of a Wadi",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Breakdown",
+                "quantity": "1/2",
+                "unit": "BP",
+                "per": "vehicle using the Road rate at the crossing"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "There is a separate Rainstorm rule."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "track",
+            "readings": [
+              "crossing"
+            ],
+            "modality": "consequence",
+            "normalized": "A Track halves the crossing cost. A vehicle incurs four BP in place of eight.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Track crossing of a Wadi",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Breakdown",
+                "quantity": "4",
+                "unit": "BP",
+                "per": "vehicle crossing a wadi hexside on a Track"
+              }
+            ],
+            "effects": [
+              "Halve the crossing CP cost."
+            ],
+            "visibility": null,
+            "exceptions": [
+              "The Rainstorm passage restriction still applies."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "storm-bar",
+            "readings": [
+              "storm",
+              "weather"
+            ],
+            "modality": "prohibition",
+            "normalized": "Wadis in affected map sections are impassable during a Rainstorm except where traversed by roads.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Operations Stage with Rainstorm weather",
+            "preconditions": [
+              "The map section is affected."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Crossing by Road. See also the railroad wording of chart note 10."
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "storm-rate",
+            "readings": [
+              "storm",
+              "continuation"
+            ],
+            "modality": "requirement",
+            "normalized": "§8.41 adds two CP for a road crossing in rain and expressly retains the ½ BP rate with no additional Breakdown cost.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Operations Stage with Rainstorm weather",
+            "preconditions": [
+              "Crossing a rain-swollen wadi by Road."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "2",
+                "unit": "CP",
+                "per": "additional cost per Road crossing of a rain-swollen wadi"
+              },
+              {
+                "resource": "Breakdown",
+                "quantity": "1/2",
+                "unit": "BP",
+                "per": "vehicle using the stated Road rate, with no extra BP for the crossing"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "chart-routes",
+            "readings": [
+              "note-10"
+            ],
+            "modality": "requirement",
+            "normalized": "Chart note 10 allows a road or railroad crossing in rain and treats the railroad as a road for this purpose.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Rainstorm crossing",
+            "preconditions": [
+              "The hexside is crossed by a road or railroad."
+            ],
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "2",
+                "unit": "CP",
+                "per": "additional cost per permitted Rainstorm crossing under note 10"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "rain-rates",
+            "readings": [
+              "weather",
+              "breakdown"
+            ],
+            "modality": "consequence",
+            "normalized": "The weather and Breakdown rules use Track rates for roads in rain. §29.56 includes movement cost, and both rules cover Breakdown.",
+            "scope": "Wadi movement and Breakdown",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Rainstorm",
+            "preconditions": [
+              "Using a road hex."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Use Track movement and Breakdown rates under §29.56."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-44",
+            "relation": "context",
+            "reason": "Wadi Natrun uses the Salt Marsh treatment."
+          },
+          {
+            "target": "rule-8-33",
+            "relation": "context",
+            "reason": "Check route connectivity before claiming movement benefits."
+          },
+          {
+            "target": "rule-8-46",
+            "relation": "context",
+            "reason": "Compare the general Track cost provisions."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "The Wadi row cites note 10. Compare notes 6 and 8 for route effects."
+          },
+          {
+            "target": "rule-29-55",
+            "relation": "context",
+            "reason": "Specifies Roads for Rainstorm wadi crossings."
+          },
+          {
+            "target": "rule-29-56",
+            "relation": "context",
+            "reason": "Assigns Track movement and Breakdown rates to road hexes during rain."
+          },
+          {
+            "target": "rule-21-37",
+            "relation": "context",
+            "reason": "Part c applies Track Breakdown Point Values to roads in rain."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR has “% BP” at data/ocr/014.txt line 220 and “4% BP” at data/ocr/015.txt line 3. Both printed rates are ½ BP. The second is the continuation above §8.42.",
+          "The reading copies also correct the malformed quotation after “guards”, a stray underscore before “fingers”, “Allunits” and “ail points”. The scan opens the case with a square bracket."
+        ],
+        "issues": [
+          {
+            "id": "storm-railroad",
+            "reading": "storm",
+            "description": "§8.41 and §29.55 name roads only. Chart note 10 expressly includes railroads treated as roads for this purpose.",
+            "alternatives": [
+              "Permit a Rainstorm crossing only by Road.",
+              "Also permit a railroad crossing under note 10 at the stated additional cost."
+            ],
+            "proposed": null,
+            "impact": "Determines whether a railroad alone permits passage across a flooded wadi.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "storm-breakdown",
+            "reading": "continuation",
+            "description": "The continuation retains ½ BP while §§21.37(c) and 29.56 assign Track rates to roads in rain.",
+            "alternatives": [
+              "Retain the stated ½ BP for the vehicle at this crossing.",
+              "Use the rain-adjusted Track rate for the road hex with no extra Breakdown for the wadi."
+            ],
+            "proposed": null,
+            "impact": "Changes the Breakdown Points accumulated at the crossing.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-42",
       "number": "8.42",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 15,
@@ -3469,14 +4437,163 @@
         "markdown": "data/rules/land.md#rule-8-42",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              31,
+              61,
+              207,
+              206
+            ],
+            "verbatim": "[8.42] Escarpments. The escarpments, which were such an integral part of the Desert Campaign, are at the edge of the Libyan Plateau, which rises from the edge of the strip of land that borders the Mediterranean. In some places the rise is gradual; in others it is sharp and severe, virtually uncrossable by vehicles. Movement costs for crossing escarpment hexsides are listed in the Terrain Effects Chart (8.37). However, other factors must be noted. No vehicle may ever move “up” an escarpment (i.e., cross an escarpment hexside by moving from the down side to the up side). If a Track crosses an escarpment hexside, vehicles may use the Track to move down the escarpment, but never up. The cost for moving down via Track would be + 8 CP’s and six Breakdown Points.",
+            "confidence": "high"
+          },
+          {
+            "id": "note-9",
+            "page": 70,
+            "column": 1,
+            "box_pt": [
+              121,
+              653,
+              525,
+              662
+            ],
+            "verbatim": "9. Motorized units and trucks may only cross on a track.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "direction",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "A vehicle may never cross an Escarpment from the down side to the up side, even via a Track.",
+            "scope": "Vehicle movement across Escarpments",
+            "actor": [
+              "Vehicle"
+            ],
+            "timing": "Escarpment crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "descent",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "Vehicles may descend an Escarpment via a crossing Track.",
+            "scope": "Vehicle movement across Escarpments",
+            "actor": [
+              "Vehicle"
+            ],
+            "timing": "Escarpment crossing",
+            "preconditions": [
+              "A Track crosses the Escarpment hexside."
+            ],
+            "legal_choices": [
+              "Move down via the Track."
+            ],
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "8",
+                "unit": "CP",
+                "per": "additional cost per descent via Track"
+              },
+              {
+                "resource": "Breakdown",
+                "quantity": "6",
+                "unit": "BP",
+                "per": "descent via Track"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "track-only",
+            "readings": [
+              "note-9"
+            ],
+            "modality": "requirement",
+            "normalized": "Chart note 9 restricts motorized units and trucks to a Track for this crossing.",
+            "scope": "Vehicle movement across Escarpments",
+            "actor": [
+              "Motorized unit",
+              "Truck"
+            ],
+            "timing": "Down Escarpment crossing",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-37",
+            "relation": "explicit",
+            "reason": "The case cites the Terrain Effects Chart for crossing costs."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "The Down Escarpment row points to note 9. Note 8 excludes vehicle descent costs from halving."
+          },
+          {
+            "target": "rule-8-35",
+            "relation": "context",
+            "reason": "Defines the up and down sides."
+          },
+          {
+            "target": "rule-8-33",
+            "relation": "incoming",
+            "reason": "Names vehicle Escarpment crossings as an exception."
+          },
+          {
+            "target": "rule-8-31",
+            "relation": "incoming",
+            "reason": "Gives a vehicle descent via Track as a +8 CP example."
+          },
+          {
+            "target": "rule-9-34",
+            "relation": "context",
+            "reason": "Friendly units may obstruct Track passage on either side."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR adds quotation marks around “up” and renders “i.e.” as “i.€.”. The reading copies restore both."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-43",
       "number": "8.43",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 15,
@@ -3488,14 +4605,77 @@
         "markdown": "data/rules/land.md#rule-8-43",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              28,
+              208,
+              207,
+              237
+            ],
+            "verbatim": "[8.43] Slopes and Ridges. These were discussed in 8.35. All units may cross these hexsides at a variety of Movement and Breakdown costs; see 8.37.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "crossing",
+            "readings": [
+              "body"
+            ],
+            "modality": "permission",
+            "normalized": "All units may cross Slope and Ridge hexsides at varying movement and Breakdown costs.",
+            "scope": "Slope and Ridge movement",
+            "actor": [
+              "All units"
+            ],
+            "timing": "Hexside crossing",
+            "preconditions": null,
+            "legal_choices": [
+              "Cross a Slope or Ridge hexside."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-35",
+            "relation": "explicit",
+            "reason": "The case points back to the discussion of Slopes and Ridges."
+          },
+          {
+            "target": "rule-8-37",
+            "relation": "explicit",
+            "reason": "The case directs the reader to the chart for costs."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "Compare the Ridge, Up Slope and Down Slope rows."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-44",
       "number": "8.44",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 15,
@@ -3507,14 +4687,317 @@
         "markdown": "data/rules/land.md#rule-8-44",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              28,
+              256,
+              207,
+              410
+            ],
+            "verbatim": "[8.44] Salt Marsh. Salt marshes are depressions consisting of very fine and treacherous salty sand —a veritable quicksand grave for vehicles, and no fun for infantry either. Vehicles, except for Light Trucks, Recce-type units, and motorcycle infantry may enter or leave a Salt Marsh hex only on a Road or Track. A prohibited vehicle that enters a Salt Marsh hex without using the Track, whatever the reason, is Abandoned (see 5.33). Because most vehicles are prohibited from entering Salt Marshes in a normal manner, no motorized unit or AFV (tank, armored car, etc.) may ever engage in Assault with units defending in a Salt Marsh hex. The one camel unit in the game (the Italian Meharisti Camel Cavalry) travels as infantry in non-track Salt Marsh hexes, as these hexes could not support loaded camels.",
+            "confidence": "high"
+          },
+          {
+            "id": "note-2",
+            "page": 70,
+            "column": 1,
+            "box_pt": [
+              121,
+              572,
+              525,
+              590
+            ],
+            "verbatim": "2. Vehicles other than Light Trucks, Recce-type units, and motorcycle infantry may only enter/leave the hex on a track. Motorized units may not engage in combat into/out of a Salt Marsh (Case 8.44).",
+            "confidence": "high"
+          },
+          {
+            "id": "abandonment",
+            "page": 69,
+            "column": 3,
+            "box_pt": [
+              405,
+              221,
+              583,
+              249
+            ],
+            "verbatim": "[53.31] Trucks, or any prohibited vehicles, that are in a salt marsh hex and not on a road or track are automatically abandoned (see 8.44).",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "access",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "§8.44 requires vehicles to use a Road or Track to enter or leave a Salt Marsh, with three exceptions.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Vehicle"
+            ],
+            "timing": "Salt Marsh entry or exit",
+            "preconditions": null,
+            "legal_choices": [
+              "Use a Road.",
+              "Use a Track."
+            ],
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Light Trucks",
+              "Recce-type units",
+              "Motorcycle infantry"
+            ],
+            "confidence": "medium"
+          },
+          {
+            "id": "abandoned",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "A prohibited vehicle entering without using the Track is Abandoned for any reason.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Prohibited vehicle"
+            ],
+            "timing": "Salt Marsh entry",
+            "preconditions": [
+              "Enters without using the Track."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "The vehicle is Abandoned."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "assault",
+            "readings": [
+              "body"
+            ],
+            "modality": "prohibition",
+            "normalized": "A motorized unit or AFV may never engage in Assault against units defending in a Salt Marsh hex.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Motorized unit",
+              "AFV"
+            ],
+            "timing": "Assault",
+            "preconditions": [
+              "The defending units occupy a Salt Marsh hex."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "camel",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "The Italian Meharisti Camel Cavalry travels as infantry in non-track Salt Marsh hexes because loaded camels cannot be supported.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Italian Meharisti Camel Cavalry"
+            ],
+            "timing": "Movement in non-track Salt Marsh hexes",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Use infantry travel."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "chart-access",
+            "readings": [
+              "note-2"
+            ],
+            "modality": "requirement",
+            "normalized": "Chart note 2 requires a track for vehicle entry or exit, subject to the same listed exceptions.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Vehicle"
+            ],
+            "timing": "Salt Marsh entry or exit",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [
+              "Light Trucks",
+              "Recce-type units",
+              "Motorcycle infantry"
+            ],
+            "confidence": "high"
+          },
+          {
+            "id": "chart-combat",
+            "readings": [
+              "note-2"
+            ],
+            "modality": "prohibition",
+            "normalized": "Chart note 2 prohibits motorized units from engaging in combat into or out of a Salt Marsh.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Motorized unit"
+            ],
+            "timing": "Combat into or out of a Salt Marsh",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "logistics",
+            "readings": [
+              "abandonment"
+            ],
+            "modality": "consequence",
+            "normalized": "§53.31 automatically abandons trucks or any prohibited vehicles in a salt marsh hex off both road and track.",
+            "scope": "Salt Marsh movement and combat",
+            "actor": [
+              "Truck",
+              "Prohibited vehicle"
+            ],
+            "timing": "Presence in a Salt Marsh hex",
+            "preconditions": [
+              "On neither a road nor a track."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Automatic abandonment."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-32",
+            "relation": "context",
+            "reason": "The movement example includes road or track access."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "incoming",
+            "reason": "Note 2 names §8.44 and covers access and combat."
+          },
+          {
+            "target": "rule-53-3",
+            "relation": "context",
+            "reason": "Possible target of the unresolved printed “5.33”."
+          },
+          {
+            "target": "rule-53-31",
+            "relation": "incoming",
+            "reason": "Cites §8.44 and gives a road or track test for abandonment."
+          },
+          {
+            "target": "rule-15-34",
+            "relation": "context",
+            "reason": "Compare the prohibition on motorized assaults against defenders in Salt Marshes."
+          },
+          {
+            "target": "rule-8-41",
+            "relation": "incoming",
+            "reason": "Wadi Natrun is treated as Salt Marsh."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The reading copies restore “on a Road”, “no motorized unit” and “loaded camels” from “ona Road”, “zo motorized unit” and “/oaded camels”.",
+          "The scan prints “(see 5.33)”. There is no such indexed anchor. §53.3 is headed Abandoned Vehicles, and §53.31 cites §8.44."
+        ],
+        "issues": [
+          {
+            "id": "road-access",
+            "reading": "body",
+            "description": "§§8.32 and 8.44 allow a Road or Track for restricted vehicles. Note 2 requires a track. The abandonment sentence in §8.44 mentions only the Track, while §53.31 names both routes.",
+            "alternatives": [
+              "Allow a Road or Track for entry and exit and exempt either from abandonment.",
+              "Require a Track and apply the “without using the Track” consequence even on road-only entry."
+            ],
+            "proposed": null,
+            "impact": "Changes access, exit and abandonment on a road without a track.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "light-trucks",
+            "reading": "abandonment",
+            "description": "§8.44 and note 2 except Light Trucks from the route condition. §53.31 separately names Trucks in its abandonment rule.",
+            "alternatives": [
+              "Include Light Trucks in the unqualified “Trucks” of §53.31.",
+              "Limit the truck abandonment rule to vehicles subject to the route restriction."
+            ],
+            "proposed": null,
+            "impact": "Determines whether a Light Truck off both routes is automatically abandoned.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "combat-scope",
+            "reading": "note-2",
+            "description": "§8.44 prohibits Assault by motorized units or AFVs against defenders in the hex. Note 2 prohibits motorized combat into and out of the hex.",
+            "alternatives": [
+              "Apply the stated Assault restriction against defenders in Salt Marshes.",
+              "Also prohibit motorized combat into or out of Salt Marshes as in note 2."
+            ],
+            "proposed": null,
+            "impact": "Affects combat type, direction and which units can take part.",
+            "addenda": [],
+            "disposition": null
+          },
+          {
+            "id": "abandonment-citation",
+            "reading": "body",
+            "description": "The printed abandonment reference 5.33 has no indexed target.",
+            "alternatives": [
+              "Retain §5.33 as an unresolved reference.",
+              "Read the intended reference as §53.3, whose §53.31 cites this case."
+            ],
+            "proposed": null,
+            "impact": "Determines which additional abandonment and recovery provisions to consult.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-45",
       "number": "8.45",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 15,
@@ -3526,14 +5009,91 @@
         "markdown": "data/rules/land.md#rule-8-45",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              28,
+              412,
+              207,
+              512
+            ],
+            "verbatim": "[8.45] Desert. Desert hexes, which comprise the area known as the Libyan Sand Desert, contain soft, shifting sand (as opposed to “Clear” hexes, which have a clay-like substance more supportive of vehicular traffic.) Desert hexes are forbidden to Light Trucks, Motorcycle infantry, and motorcycle Recce units whose weight was not sufficient enough to provide the traction necessary for moving vehicles through the soft surface. Such units may not enter any Desert hexes, whether traversed by Tracks or not. See 8.37 for all terrain costs.",
+            "confidence": "high"
+          },
+          {
+            "id": "note-3",
+            "page": 70,
+            "column": 1,
+            "box_pt": [
+              121,
+              590,
+              525,
+              599
+            ],
+            "verbatim": "3. Light Trucks, motorcycle reconnaissance units, and motorcycle infantry units may not enter, even via a track.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "entry",
+            "readings": [
+              "body",
+              "note-3"
+            ],
+            "modality": "prohibition",
+            "normalized": "The listed units may never enter a Desert hex, even along Tracks. The case distinguishes the soft sand of Desert from the clay-like surface of Clear hexes.",
+            "scope": "Desert movement",
+            "actor": [
+              "Light Truck",
+              "Motorcycle infantry",
+              "Motorcycle Recce unit"
+            ],
+            "timing": "Desert hex entry",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": [],
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-37",
+            "relation": "explicit",
+            "reason": "The text refers to §8.37 for terrain costs."
+          },
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "Note 3 repeats the restriction even via a track."
+          },
+          {
+            "target": "rule-8-33",
+            "relation": "context",
+            "reason": "Compare the broader instruction to ignore terrain on Roads and Tracks."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-46",
       "number": "8.46",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "disputed",
       "source": {
         "category": "land",
         "page": 15,
@@ -3545,14 +5105,210 @@
         "markdown": "data/rules/land.md#rule-8-46",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              28,
+              514,
+              207,
+              623
+            ],
+            "verbatim": "[8.46] Tracks. The major communication network of the North African Plateau is the series of tracks that criss-cross the entire area. The tracks are useful not in that they are easier to walk or ride in (in some places they are no easier than the terrain in the hex); what they do provide is direction — i.e., which way to go. Sense of direction in the “desert” is almost non-existent; the tracks provide that. Movement along tracks is at 1 CP per hex and halves most hexside crossing CP costs. In addition, units using a track pay only one-half the normal Breakdown cost for that hex.",
+            "confidence": "high"
+          },
+          {
+            "id": "note-8",
+            "page": 70,
+            "column": 1,
+            "box_pt": [
+              121,
+              635,
+              525,
+              653
+            ],
+            "verbatim": "8. Halves all terrain feature entry costs and all hex/hexside Breakdown Point values except the Capability Points expended and the Breakdown acquired by moving a vehicle down an escarpment.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "direction",
+            "readings": [
+              "body"
+            ],
+            "modality": "commentary",
+            "normalized": "The description emphasizes the direction Tracks provide across the North African Plateau, even where travel is as difficult as in the surrounding terrain.",
+            "scope": "Track movement",
+            "actor": null,
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "entry",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "The printed body gives a flat cost of one CP per hex along a Track.",
+            "scope": "Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Track hex entry",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": [
+              {
+                "resource": "Capability",
+                "quantity": "1",
+                "unit": "CP",
+                "per": "hex entered along a Track under §8.46"
+              }
+            ],
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "medium"
+          },
+          {
+            "id": "crossing",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "Movement along a Track halves most hexside crossing CP costs.",
+            "scope": "Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Hexside crossing along a Track",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Halve most hexside CP costs."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "breakdown",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Units using a Track pay half the normal Breakdown cost for the hex.",
+            "scope": "Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Track hex entry",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Multiply the normal Breakdown cost of the hex by 1/2."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "chart",
+            "readings": [
+              "note-8"
+            ],
+            "modality": "consequence",
+            "normalized": "Chart note 8 halves terrain feature entry costs and all hex and hexside Breakdown Point values, except for vehicle descent of an Escarpment.",
+            "scope": "Track movement",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Track movement",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Halve terrain feature entry costs.",
+              "Halve hex and hexside Breakdown Point values."
+            ],
+            "visibility": null,
+            "exceptions": [
+              "Do not halve the CP expended or Breakdown acquired by moving a vehicle down an Escarpment."
+            ],
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "Compare the Track row with its note 8 and the Down Escarpment row."
+          },
+          {
+            "target": "rule-8-33",
+            "relation": "context",
+            "reason": "The general route rule requires direct, connected movement and says to ignore other terrain."
+          },
+          {
+            "target": "rule-8-41",
+            "relation": "context",
+            "reason": "Wadi crossing via Track has separate CP and Breakdown provisions."
+          },
+          {
+            "target": "rule-8-42",
+            "relation": "context",
+            "reason": "Vehicle descent via Track has an explicit cost."
+          },
+          {
+            "target": "rule-8-47",
+            "relation": "context",
+            "reason": "Treat unconstructed roads as tracks."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "Raw OCR adds a stray opening quotation mark before “desert”. The reading copies remove it.",
+          "The original Track row on p. 70 prints 1 in the CP columns with note 8. The note specifies halving. The later retyping indexed as sep1979-021 (p. 1, column 3) gives the half-terrain-cost correction.",
+          "Separate printed correction at https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), September 1979, p. 1, column 2, §8.37, [217,373,391,428] pt. It moves note 4 from Swamp to Major City, gives note 8 precedence over the printed 1 and specifies half the terrain cost. No change applied to the original rule or chart."
+        ],
+        "issues": [
+          {
+            "id": "track-entry",
+            "reading": "body",
+            "description": "§8.46 prints 1 CP per hex. The chart row shows 1 with note 8, which halves terrain costs. The separate September 1979 printed correction to §8.37 explicitly favors note 8.",
+            "alternatives": [
+              "Use the original flat 1 CP per Track hex.",
+              "Use half the cost of the terrain in the hex, as directed by the September correction."
+            ],
+            "proposed": null,
+            "impact": "The readings yield different CP costs when the underlying terrain cost differs from 2 CP. Edition choice remains open.",
+            "addenda": [],
+            "disposition": null
+          }
+        ],
+        "review": null
+      }
     },
     {
       "id": "rule-8-47",
       "number": "8.47",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 15,
@@ -3564,14 +5320,142 @@
         "markdown": "data/rules/land.md#rule-8-47",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              28,
+              634,
+              207,
+              725
+            ],
+            "verbatim": "[8.47] Railroads and Roads. The use of these two are discussed quite succinctly in the body of the rules. However, Players should note that, on the game-map, there are large sections of railroad and some roads that are not constructed as of September 1940 and must be constructed to exist. Specific later scenarios will list the hexes that have been constructed by that time. Unconstructed railroad hexes are ignored for all purposes. Unconstructed roads are treated as tracks.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "construction",
+            "readings": [
+              "body"
+            ],
+            "modality": "requirement",
+            "normalized": "Large sections of railroad and some roads on the map are unconstructed in September 1940 and must be constructed to exist as such.",
+            "scope": "Construction status of railroads and roads",
+            "actor": null,
+            "timing": "September 1940 and subsequent construction",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "scenarios",
+            "readings": [
+              "body"
+            ],
+            "modality": "guidance",
+            "normalized": "Consult the specific later scenario for the list of hexes constructed by that time.",
+            "scope": "Construction status of railroads and roads",
+            "actor": null,
+            "timing": "Later scenario setup",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "railroad",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "Ignore unconstructed railroad hexes for all purposes.",
+            "scope": "Construction status of railroads and roads",
+            "actor": null,
+            "timing": null,
+            "preconditions": [
+              "The railroad is unconstructed."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Ignore the railroad hex for all purposes."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "road",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "Treat unconstructed roads as tracks.",
+            "scope": "Construction status of railroads and roads",
+            "actor": null,
+            "timing": null,
+            "preconditions": [
+              "The road is unconstructed."
+            ],
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Use Track treatment."
+            ],
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "rule-8-46",
+            "relation": "context",
+            "reason": "Gives the printed Track movement provisions."
+          },
+          {
+            "target": "rule-8-71",
+            "relation": "context",
+            "reason": "Distinguishes the two railroad lines and their uses."
+          },
+          {
+            "target": "rule-24-52",
+            "relation": "context",
+            "reason": "Gives Track treatment to unfinished and destroyed roads."
+          },
+          {
+            "target": "rule-24-6",
+            "relation": "context",
+            "reason": "Covers building and repairing railroads."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The scan has a small mark after “some”. Raw OCR treats it as an apostrophe. The reading copies read “some roads”."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-48",
       "number": "8.48",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "indexed",
+      "status": "draft",
       "source": {
         "category": "land",
         "page": 15,
@@ -3583,7 +5467,89 @@
         "markdown": "data/rules/land.md#rule-8-48",
         "ocr": "data/ocr/015.txt"
       },
-      "annotation": null
+      "annotation": {
+        "author": "terrain-rules-first-reader",
+        "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+        "readings": [
+          {
+            "id": "body",
+            "page": 15,
+            "column": 1,
+            "box_pt": [
+              28,
+              728,
+              207,
+              765
+            ],
+            "verbatim": "[8.48] Oases do not affect movement, But it might be worthwhile to point out here that Oases are considered to be nondiminishing Supply Dumps for Water and Stores.",
+            "confidence": "high"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "movement",
+            "readings": [
+              "body"
+            ],
+            "modality": "consequence",
+            "normalized": "Oases have no movement effect.",
+            "scope": "Oases",
+            "actor": [
+              "Moving unit"
+            ],
+            "timing": "Movement through an Oasis hex",
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": null,
+            "visibility": null,
+            "exceptions": null,
+            "confidence": "high"
+          },
+          {
+            "id": "supply",
+            "readings": [
+              "body"
+            ],
+            "modality": "definition",
+            "normalized": "Oases count as nondiminishing Supply Dumps for Water and Stores.",
+            "scope": "Oases",
+            "actor": [
+              "Oasis"
+            ],
+            "timing": null,
+            "preconditions": null,
+            "legal_choices": null,
+            "costs": null,
+            "effects": [
+              "Nondiminishing supply of Water and Stores as stated here."
+            ],
+            "visibility": null,
+            "exceptions": [
+              "Compare the non-construction Stores qualification in §52.3."
+            ],
+            "confidence": "high"
+          }
+        ],
+        "cross_references": [
+          {
+            "target": "chart-8-37",
+            "relation": "context",
+            "reason": "The Village/Bir/Oasis row refers to terrain in the hex."
+          },
+          {
+            "target": "rule-52-3",
+            "relation": "context",
+            "reason": "Specifies non-construction Stores, unlimited water, immunity to poisoning and the restriction on pipelines from Oases."
+          }
+        ],
+        "addenda": [],
+        "discrepancies": [
+          "The scan prints “movement, But” with a comma and capital B. The reading copies retain it."
+        ],
+        "issues": [],
+        "review": null
+      }
     },
     {
       "id": "rule-8-49",

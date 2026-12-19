@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
-  "index_sha256": "60d638dba9f1d127f8aa9012e499eb75aeb2fde053a23aa44f1fbac9e79c6c8f",
+  "index_sha256": "d9d61c4baa54fb4bb9bcb16608f09c933b3c4a4f9ffc83c9ced243c7313ef141",
   "scope": "Entries in data/rules/index.json only. Zero coverage is implied for unindexed material.",
   "total": 1765,
   "status": {
-    "indexed": 1754,
-    "draft": 0,
-    "disputed": 2,
+    "indexed": 1741,
+    "draft": 8,
+    "disputed": 7,
     "reviewed": 9
   },
   "kind": {
@@ -15,8 +15,8 @@
     "addendum": 21,
     "chart": 7
   },
-  "clauses": 39,
-  "open_issues": 3,
+  "clauses": 83,
+  "open_issues": 12,
   "sections": {
     "1": {
       "title": "INTRODUCTION",
@@ -173,17 +173,17 @@
       ],
       "total": 82,
       "status": {
-        "indexed": 80,
-        "draft": 0,
-        "disputed": 1,
+        "indexed": 67,
+        "draft": 8,
+        "disputed": 6,
         "reviewed": 1
       },
       "kind": {
         "rule": 80,
         "chart": 2
       },
-      "clauses": 10,
-      "open_issues": 1
+      "clauses": 54,
+      "open_issues": 10
     },
     "9": {
       "title": "STACKING",
@@ -1356,6 +1356,19 @@
   },
   "pending_review": [
     "rule-8-31",
+    "rule-8-32",
+    "rule-8-33",
+    "rule-8-34",
+    "rule-8-36",
+    "rule-8-37",
+    "rule-8-41",
+    "rule-8-42",
+    "rule-8-43",
+    "rule-8-44",
+    "rule-8-45",
+    "rule-8-46",
+    "rule-8-47",
+    "rule-8-48",
     "rule-52-6"
   ]
 }
