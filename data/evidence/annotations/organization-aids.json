@@ -176,7 +176,13 @@
       "September 1979 print p. 2 column 1 (spi-sep1979-scan, sep1979-050) corrects §20.72 to one month ahead. Its separate Production Tables direction prints “plants his arrivals” and says the original did the opposite. Preserve the planning-month versus arrival-month question independently of lead time. §4.4 sets neither interval nor table month."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-revision-scan-reviewer",
+      "at": "2026-12-19T16:22:25-05:00",
+      "outcome": "accepted",
+      "notes": "Page 9 states the purpose of replacement planning. Page 31 separates advance scheduling, designation on arrival and absorption. Page 32, at-press §20.63 and September 050 support keeping lead times and the production-table question separate from §4.4.",
+      "digest": "711229134bb0dcb6bc4e317e6c76d334b3ce5afd37c1f3aec1a05fcbd2bbf209"
+    }
   },
   "rule-4-41": {
     "author": "organization-aids-source-reader",
@@ -1882,7 +1888,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "organization-aids-revision-scan-reviewer",
+      "at": "2026-12-19T16:22:25-05:00",
+      "outcome": "changes_requested",
+      "notes": "The chart comparison matches both code g rows, their keys and p. 138. Keep both issues open pending evidence or adjudication. Reconcile the undated composition limit with p. 10 before assigning any turn or later maximum. Resolve the same-rating Ammo test against at-press §14.15 and the distinct September HQ, attack and engineer restrictions before permitting use.",
+      "digest": "8dd1ca094dad0b104a4d69960dd60004686b688f9284bacafc162df76c15a17c"
+    }
   },
   "rule-4-47": {
     "author": "organization-aids-source-reader",
