@@ -1,6 +1,6 @@
 # Visual source review
 
-Inspect the comparisons offline in a checkout with [assets](../assets/) present. These views compare source material and derivatives. Gameplay visualization is blocked by the [review gates](../docs/backlog.md).
+Inspect the comparisons offline in a checkout with [assets](../assets/) present. These views compare source material and derivatives. Gameplay visualization remains a separate [G3 milestone](../docs/backlog.md#g3--first-visual-slice). Headless Rust tests can run independently.
 
 | Inspect | Open | Follow up |
 |---|---|---|

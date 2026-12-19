@@ -4,14 +4,24 @@ Use **Terra** by default for high-volume manual inspection, transcription, compa
 
 Use **Luna** for small, bounded checks. Reserve **Astra** at high reasoning effort for small method studies and difficult adjudication when needed. Model agreement alone never establishes correctness. Every batch still needs a separate reader.
 
+## Review a Rust mechanic
+
+1. Implement one bounded behavior and run source-derived tests. The implementer claims completion for a stated scope and identifies limitations and assumptions. Keep a printed regression example separate from the assumptions used to construct the test.
+2. After that claim, assign fresh independent agents to critique the tests. For **completeness**, look for uncovered boundaries, exceptions, rejected orders, state changes and replay paths. For **validity**, derive expected results from the original pages, applicable amendments and actual chart cells before comparing with the assertions. Challenge tests that copy implementation logic or treat a fixture choice as a general rule.
+3. Fix defects in the tests or implementation, rerun the affected tests and obtain an independent recheck of findings before accepting the stated scope. Record the result with the work. A source citation and the tests can carry the evidence without a separate prose JSON record.
+
+For example, the [§49.13 tank calculation](../source/CampaignNorthAfrica.pdf#page=67) gives a regression case. Choosing a route with no special crossings limits the fixture. It provides no evidence about how a bridge or track affects expenditure. Keep consequential unresolved choices in the ambiguity register (`docs/ambiguities.md`) and continue unrelated work.
+
 ## Blind source capture
+
+Prioritize new structured capture of charts and tables, including shared headings, units, notes and exceptions. Use the following procedure for independent transcription packets and difficult source readings.
 
 The coordinator uses [focused queries](index.md) to locate one page, row or cluster. Assign two independent readers fresh contexts and unique output paths. Record source revision, crop hash, task ID, reader, question, scope and expected denominator. Send only source pixels, essential printed context and an empty response format. Withhold candidate values, OCR, prior votes, conclusions, reconstructions, detectors and outside interpretations. Preserve both originals before revealing any comparisons.
 
 | Batch | Source packet | Record |
 |---|---|---|
 | Map | Untouched crop and p188 key first. Then reveal registration labels and empty address template. Check both original views at a seam. | Printed IDs, fills, symbols, endpoints, along versus across, orientation, clipped edges and explicit unknowns. |
-| Rules | One case or column with its continuation and illustrations | Exact text, region, hierarchy, signs, digits, units, exceptions and footnotes. Account for unnumbered material. |
+| Focused rule check | One case or column with its continuation and illustrations | Page, disputed wording, signs, digits, units, exceptions and effects on the mechanic. Preserve alternative readings. |
 | Chart | One panel or row range with printed headers, units, key and notes | Row and column keys, literal values and notation. Keep blank, dash, unknown and zero distinct. |
 | Counters | One printed row, sheet key and physical positions | Per-face labels, affiliation, symbols, color, size, uncertain strokes and reverse alignment. |
 | Forms | One original panel | Printed labels, bounds, capacity, row and column relationships. |

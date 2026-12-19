@@ -2,6 +2,12 @@
 
 Start with the [65-section directory](evidence-index.md). The [coverage report](../data/evidence/coverage.json) counts entries in the [numbered rule index](../data/rules/index.json). It does not establish whether every printed case, example, diagram or amendment has been found. That reconciliation belongs to S02 in the [work queue](backlog.md).
 
+## Use evidence in Rust
+
+Use the combined [rulebook](rulebook.md) to locate the primary case. Verify it against the scan, amendments and actual chart cells. Cite those sources in the mechanic and its tests. After the implementer declares scope and limitations, [fresh independent reviewers](review-assignments.md#review-a-rust-mechanic) check test completeness and validity, including edge cases and assumptions. Track unresolved interpretations in the ambiguity register (`docs/ambiguities.md`). A missing annotation does not block implementation. A disputed case still needs an explicit disposition before it can be treated as settled.
+
+New structured extraction focuses on [charts and tables](charts.md). Preserve the existing rule annotations, disagreements and review history. Their counts describe this archive only. There is no quota for prose annotations or normalized clauses. The schema and build commands below apply when maintaining these records.
+
 ## Read a small subset
 
 Run from the repository root after `uv sync --locked`. `show` returns every match for a number, including amendments. A full anchor selects one record. `section` returns at most 20 summaries by default, with the total and offset. Set a limit between 1 and 100.
@@ -33,7 +39,7 @@ For the [terrain movement review](terrain-movement-review.md), run `.venv/bin/py
 - **[§2.3, PDF p. 4, right column](../source/CampaignNorthAfrica.pdf#page=4)** describes a recommended team structure and examples of coordination. The nine proposed clauses record guidance. They do not grant information access or require a particular number of seats. A stray 7 after “competently.” and a colon after “all intelligence” in the [reading copy](../data/rules/land.md#rule-2-3) are absent from the scan.
 - **[§52.6, PDF p. 69, left column](../source/CampaignNorthAfrica.pdf#page=69)** contains four proposed clauses. The scan supports the additional 1 Water Point, the voluntary CPA restriction for that Turn, the −10 or worse threshold, treatment as if at −26, and restoration of prior Cohesion. Two questions remain open. How broadly does “Any battalion-sized unit” apply following the Italian requirement? What happens if the battalion receives no Stores at all? Compare the [reading copy](../data/rules/logistics.md#rule-52-6), related rules and amendments before deciding either question.
 
-## Extend the evidence
+## Maintain existing rule evidence
 
 Use the [Draft 2020-12 schema](../data/evidence/schema.json). Keep one authoritative annotation per anchor in the pilot file or a new `data/evidence/annotations/*.json` object keyed by existing anchor. The build rejects duplicate keys or ownership. Never edit generated inventory rows directly.
 

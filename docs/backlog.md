@@ -1,12 +1,19 @@
 # Campaign work queue
 
-**Current gate — G0 accepted for the archive snapshot. G1 verification is in progress. Engine work is blocked.** The scan is the source of evidence. No game execution, event viewer, scripted gameplay, or bot work is authorized by this checklist until the applicable gate passes. A/B comparisons and blank or filled source forms are extraction checks. The unfinished viewer snapshot in commit `7d075d0` predates the hold. Keep it dormant.
+**Current gate — G0 accepted for the archive snapshot. G1 remains open. Headless Rust development and mechanic tests proceed now.** The [superseding decision](#superseding-workflow-decision) allows implementation and independent source review to run in parallel. No new gate has passed. Keep gameplay visualization at G3 and the viewer snapshot in `7d075d0` dormant. Competitive bots require whole-game conformance, privacy and reliability.
 
 See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules.md), [map](../game/map.md) and [counter inventory](../visualization/counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
 
+### Active work
+
+1. **Build one headless Movement Segment.** Start [K01–K06](#g2--rust-authority-and-replay-contracts) with the [movement contract](../engine/engine.md#first-movement-segment). Use applicable [§8.37 cells and notes](terrain-review.md) and [§49.13 on-board fuel](../source/CampaignNorthAfrica.pdf#page=67). Test atomic acceptance and rejection, exact expenditure and replay. Keep unrelated mechanics out of the fixture.
+2. **Prioritize structured charts and tables.** Capture the actual rows, units, signs, heading spans, notes and exceptions needed by mechanics. Check them independently against the scan. Retain existing prose evidence and its review history. No per-rule JSON or target number of annotations is required.
+3. **Challenge the tests after the completion claim.** The implementer runs source-derived tests and states what works, what remains unsupported and which assumptions limit the claim. Then [fresh independent agents](review-assignments.md#review-a-rust-mechanic) critique completeness and validity against the rule, amendments and actual chart cells. Check for omitted cases and wrong expected results. Fix findings, rerun tests and obtain an independent recheck before accepting the claimed scope.
+4. **Keep examples and assumptions separate.** The §49.13 tank calculation is a regression example. Starting with an eligible tank and only on-board fuel is a fixture assumption. It cannot settle eligibility or other fuel sources. Compare the [p. 106 fuel chart](../source/CampaignNorthAfrica.pdf#page=106) with §49.13 before adjudicating partial groups. Record consequential uncertainty in the ambiguity register (`docs/ambiguities.md`). Isolate unresolved branches and continue with supported cases.
+
 ### Where review stands
 
-**S02 text extraction is complete.** Read the 90-page [combined rulebook](rulebook.md) in [Markdown](../data/rulebook/rulebook.md), [TXT](../data/rulebook/rulebook.txt) or [JSONL](../data/rulebook/blocks.jsonl). The [brief reports](../data/rule-briefs/reviews/) cover summaries. The [formal evidence counts](../data/evidence/coverage.json) and [section breakdown](evidence-index.md) cover indexed entries only. The number of printed blocks remains unknown.
+**S02 text extraction is complete.** Read the 90-page [combined rulebook](rulebook.md) in [Markdown](../data/rulebook/rulebook.md), [TXT](../data/rulebook/rulebook.txt) or [JSONL](../data/rulebook/blocks.jsonl). The [brief reports](../data/rule-briefs/reviews/) cover summaries. The [formal evidence counts](../data/evidence/coverage.json) and [section breakdown](evidence-index.md) describe the existing annotations. They do not measure implementation readiness. The number of printed blocks remains unknown.
 
 1. **Resolve §8 movement disputes under S09 and S03.** The [truck recheck](motorized-review.md) accepted revised §8.98. For disputed §8.96, determine who controls trucks when attachment and assignment give different parents. Reconcile the [movement charts](movement-charts-review.md) and [uncertain terrain positions](terrain-review.md) separately from interpretation disputes. Use [live coverage](../data/evidence/coverage.json) for current counts.
 2. **Reconcile the S08 schedules.** Independent readers accepted the §5.0 heading and definition and requested changes to [§5.2 Land](land-sequence-review.md), [§33 Land/Air](air-sequence-review.md) and [§48 Logistics](logistics-sequence-review.md). Compare the [three schedules](../game/sequence.md) for convoy and replacement timing, Reaction references and the missing Player B repeat after Patrol in §48. The [§48 quotation recheck](logistics-sequence-review.md) is complete. Keep the planning horizon separate from the month used for the production table.
@@ -24,7 +31,7 @@ The orchestrator owns dependencies and acceptance. Assign each implementation ba
 
 - A check marks completion at the scope of that line only. Extraction, independent review and gate acceptance are separate decisions. Evidence attached to an extraction never certifies its correctness.
 - Append a dated entry to the decision record below on each gate change. Include the input commit, produced artifacts, tests, reviewer findings, remaining issues and affected task IDs. A later source or interpretation change reopens dependent checks.
-- For each dispute retain competing readings, page and region, applicable errata, proposed interpretation, effect on play and reviewer disposition. Escalate unresolved choices to the user. Keep unknown values explicit. No inference of zero, passability or permission from missing evidence.
+- For each dispute retain competing readings, page and region, applicable errata, proposed interpretation, effect on play and reviewer disposition. Escalate choices that need a ruling and keep unrelated work moving. Keep unknown values explicit. No inference of zero, passability or permission from missing evidence.
 - Individual verification requires a different reader to check the scan, not a second pass over the generated text. Preserve discrepancies even after resolution. Never let the agent that extracted a batch certify it.
 
 ## G0 · Reproducible source archive
@@ -46,14 +53,14 @@ The orchestrator owns dependencies and acceptance. Assign each implementation ba
 
 ## G1 · Reviewed rules and semantic game definition
 
-The dependencies below govern **final task sign-off**. Start independent batches in parallel when their own source inventory and local prerequisites are ready. For example, map feature capture can proceed from A04 and A11 while S03 and S04 remain open. Limit work in progress by finishing the current section and its linked checks before opening another. Record any blocking dispute and continue independent work.
+The dependencies below govern **final task sign-off**. Review source packets in parallel with Rust implementation. Use the S08–S16 list as a conformance checklist for mechanics and their interactions. A rule citation, independently checked tests and any necessary ambiguity record can document a mechanic without a separate structured prose record.
 
 Track four decisions within each G1 task using the [assignment guide](review-assignments.md) and [critic’s checks](critic.md).
 
 1. **Capture.** Account for the print by page and region, including seams, figures, examples and continuations. Reuse verified readings with their exact scope and source revision. Use rectangles to locate gaps. There is no need to transcribe every rectangle twice.
 2. **Independent source review.** A fresh reader checks the scan for omissions and errors in every gameplay-affecting rule and datum. Preserve blind readings of uncertain material and independently double-enter every gameplay chart cell with its headers, units and notes.
 3. **Disputed interpretations.** Separate uncertainty about the print from conflicts about meaning, timing or precedence. Keep alternatives and effects on play open until adjudicated.
-4. **Explicit acceptance.** The orchestrator records exactly which source readings or interpretations passed. Leave the task open until all its requirements and dependencies pass. No execution work starts until G1 is accepted.
+4. **Explicit acceptance.** The orchestrator records exactly which source readings or interpretations passed. Leave the task open until all its requirements and dependencies pass. A decision about one mechanic covers only its tested scope.
 
 - [x] S01 Define a versioned evidence schema with stable source anchors, verbatim readings, normalized clauses, scope, actor, timing, preconditions, legal choices, costs, effects, visibility, exceptions, cross-references, addenda, confidence and review status. Include a complete coverage report. Dependency A03.
 - [x] S02 initial extraction · Combine the ten reading copies for pp. 1–90 and supply full text and summaries for all indexed anchors.
@@ -72,16 +79,16 @@ Track four decisions within each G1 task using the [assignment guide](review-ass
 - [ ] S14 Verify fuel, ammunition, stores, water, transport, dumps, ports, convoys, Commonwealth supply and abstract air §§49–58. Dependencies S03, S05–S08.
 - [ ] S15 Reconcile mode-specific substitutions, errata, schedules, joint operations and circular references across S08–S14. Preserve units, dice distributions and the order of every rounding step.
 - [ ] S16 Check each scenario §§60–64 independently. Record initial placements, formations, strengths, reinforcements, dates, modifiers, special rules and victory tests. Classify §65 and other non-operative material. Dependencies S05–S06, S15.
-- [ ] S17 Produce source-derived **paper examples** with expected inputs and results for every decision family. Include negative cases, timing, exceptions, hidden facts and losses. No simulated moves or engine code. Dependencies S15–S16.
-- [ ] S18 Independent audit of S01–S17. Require every operative clause, table cell, map feature and scenario datum to have a reviewed source or an explicitly adjudicated disposition. Check cross-references both ways. Publish coverage totals, disagreement list and versioned data digest.
+- [ ] S17 Derive examples and expected results from the primary sources. Use them directly in Rust tests as each mechanic is built. Cover negative cases, timing, exceptions, hidden facts and losses. Check interactions across S15–S16 for final sign-off.
+- [ ] S18 Independently audit S01–S17 against the implemented behavior, cited sources, chart data, map features and scenarios. Check gaps and cross-references in both directions. Publish results, unresolved decisions and versioned data digests.
 - [ ] **Accept G1** only after G0, S18, zero unresolved gameplay-affecting issues and recorded orchestrator approval. A green test run alone cannot open this gate.
 
 ## G2 · Rust authority and replay contracts
 
-Every task below depends on G1. Follow [the engine plan](../engine/architecture.md). Keep implementation separate from its conformance review.
+Begin now with [one headless segment](../engine/engine.md#first-movement-segment). Develop the pieces of each contract needed by that example together, then expand in small tested steps. The K dependencies describe completion of the general contracts. G1 review proceeds alongside this work. Follow [the engine plan](../engine/architecture.md) and keep implementation separate from independent conformance review.
 
 - [ ] K01 Freeze schema compatibility, stable IDs, exact arithmetic, error vocabulary and reproducible build settings. Build and test the Rust engine with no presentation dependencies or artwork present.
-- [ ] K02 Load the verified data snapshot and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
+- [ ] K02 Load versioned data for the supported scope and reject mismatches, missing records, conflicting edges or invalid scenarios. Depends on K01.
 - [ ] K03 Implement deterministic clocks, phases, decision windows, ordering and audited randomness. Depends on K01–K02.
 - [ ] K04 Implement isolated command validation, capability checks, revision checks, idempotence, cancellation and atomic commits. Depends on K03.
 - [ ] K05 Build audience-specific queries, event projections and private notebooks. Verify indistinguishability when only hidden state differs. Depends on K04.
@@ -91,22 +98,26 @@ Every task below depends on G1. Follow [the engine plan](../engine/architecture.
 
 ## G3 · First visual slice
 
+Gameplay visualization starts after G1 and G2 acceptance. Source comparisons remain available throughout. The headless movement contract is developed independently of this client.
+
 - [ ] V01 Select a vector renderer by testing local assets, licensing, accessibility, frame pacing and headless support. Reassess the dormant draft. Depends on G2.
-- [ ] V02 Implement one small verified movement example using real command and projection contracts. No bot strategy. Depends on G2.
+- [ ] V02 Present one independently verified movement example using the headless command and projection contracts. No bot strategy. Depends on G2.
 - [ ] V03 Display projected events with pan, zoom, selection, play, pause, stepping, speed, seek and reverse. Interpolate movement without mutating history. Depends on V01–V02.
 - [ ] V04 Review the same scripted moves from authorized seats and referee view. Compare start, middle, end and rewind to golden states. Verify no hidden labels, events or notes leak. Depends on V03.
 - [ ] **Accept G3** when the same revision renders identically after forward and backward seeks and playback cannot affect a live game.
 
 ## G4 · Complete simulation and conformance
 
+Develop individual mechanics now. These dependencies govern integration and release of the whole game. No headless mechanic depends on a renderer.
+
 - [ ] E01 Implement setup, turn windows and verified mode switches. Depends on G2.
-- [ ] E02 Implement map movement, costs, contact and stacking. Depends on E01 and the V02 movement contract.
+- [ ] E02 Implement map movement, costs, contact and stacking. Integrate with E01 and the K04 order contract.
 - [ ] E03 Implement organization, maintenance and logistics accounting with conservation tests. Depends on E01.
 - [ ] E04 Implement ground combat, fire, retreat, morale and losses. Depends on E02–E03.
 - [ ] E05 Implement air and naval operations, special units, weather and joint effects. Depends on E02–E04.
 - [ ] E06 Complete five scenario groups, endings and scoring. Cross-check every S17 example and map each implemented rule to a passing case. Depends on E01–E05.
 - [ ] E07 Run restart, replay, concurrency, privacy and long-duration tests. Profile memory and throughput. Parallelize pure computations only where equality to the serial baseline is demonstrated. Depends on E06.
-- [ ] **Accept G4** after G3 and independent conformance review. Resolve all divergence, authority and privacy failures before strategy optimization.
+- [ ] **Accept G4** after G1–G3 and independent whole-game conformance review. Resolve all divergence, authority, privacy and reliability failures before competitive bot work.
 
 ## G5 · Ten-seat bot campaign
 
@@ -145,3 +156,7 @@ Every task below depends on G1. Follow [the engine plan](../engine/architecture.
 - 2026-12-19 · S07 accepted [source lookup coverage and type matching](../data/logs/reviews/field-sources.md) at `0a6d3fa`. All 2,584 fields across 13 forms matched their catalog types. Only sampled field meanings were checked. Authority, access and timing remain open.
 - 2026-12-19 · S03 accepted [transcription and lookup coverage for pp. 96–99](chart-readings.md) through `59cbd66`. The 13 charts contain 1,168 positions including labels. The [p. 99 loss anomalies](chart-readings.md#page-99) remain open. This decision makes no gameplay ruling.
 - 2026-12-19 · S08 closed the [§48 production quotation finding](logistics-sequence-review.md) at `e655298`. All 12 issues remain open, including phase timing, planning lead time and table selection. S02, S03, S07, S08 and G1 remain open.
+
+### Superseding workflow decision
+
+2026-12-19 · The user authorized incremental headless Rust mechanics and tests while G1 remains open. This supersedes the earlier implementation hold and the requirement for detailed semantic extraction of all prose. Preserve prior readings and approvals. Direct new structured extraction to charts and tables. Check each mechanic against the scan, amendments and relevant cells, with independent review and focused ambiguity tracking. Begin with one Movement Segment, on-board fuel, atomic orders and replay. After each completion claim, fresh agents critique the tests for completeness and validity. Fix and recheck findings before accepting that scope. G3 visualization remains separate. Whole-game conformance, privacy and reliability precede competitive bots. No gate status changed.

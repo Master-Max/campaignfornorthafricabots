@@ -1,13 +1,19 @@
 # Task router
 
-Check the **current gate** at the top of the [work queue](backlog.md). Pick one task ID and one row below. See [checkout](../README.md#verify-a-checkout), [rebuild order](../ingestion/README.md#rebuild-the-archive) or [source lineage](../ingestion/sources.md) as needed. For headless work, start with [engine boundaries](../engine/engine.md) and [evidence](evidence.md). Reserve the [architecture plan](../engine/architecture.md) for decisions about proposed components and dependencies.
+Check the **current gate** at the top of the [work queue](backlog.md). Choose a mechanic or a source packet below. See [checkout](../README.md#verify-a-checkout), [rebuild order](../ingestion/README.md#rebuild-the-archive) or [source lineage](../ingestion/sources.md) as needed. For headless work, start with [engine boundaries](../engine/engine.md) and [evidence](evidence.md). Reserve the [architecture plan](../engine/architecture.md) for decisions about proposed components and dependencies.
+
+## Implement a mechanic
+
+Headless Rust development and independent source review run in parallel. Start with [one Movement Segment](../engine/engine.md#first-movement-segment). Check the [§8.37 terrain chart](terrain-review.md) and [§49.13 fuel example](../source/CampaignNorthAfrica.pdf#page=67), then test the order, rejection and replay. The [engine guide](../engine/README.md) covers the code. The [assignment guide](review-assignments.md) covers independent checks.
+
+Direct new structured extraction to [charts and tables](charts.md). For prose, cite the primary rule and applicable amendments in the mechanic and tests. Consult existing annotations where useful. Record unresolved choices affecting play in the ambiguity register (`docs/ambiguities.md`). No annotation count controls when a mechanic can start.
 
 ## What the checks establish
 
 - **Text checked** means a reader compared the specified passage or [flagged marker](rule-inventory.md#review-of-the-130-marker-signals) with the scan. The rest of the page can still contain errors.
 - **Rule reviewed** means a separate reader accepted that revision after checking amendments and resolving issues. **Disputed** means an issue remains open or the reviewer requested changes. See the [status definitions](evidence.md) and [current coverage](../data/evidence/coverage.json).
 - **Build passed** means the [archive checks](../README.md#verify-a-checkout) succeeded for the tested inputs. A build cannot settle a disputed reading.
-- **Full gameplay verification** requires an independent audit of the rules and game data, resolution of all issues affecting play and recorded [G1 acceptance](backlog.md#g1--reviewed-rules-and-semantic-game-definition). G1 remains open.
+- **Whole-game conformance** requires independent review of the supported rules, data and interactions, including privacy, recovery and replay. [G1](backlog.md#g1--reviewed-rules-and-semantic-game-definition) remains open for source review. [G4](backlog.md#g4--complete-simulation-and-conformance) covers the complete simulation before competitive bots.
 
 ## Read the combined rulebook
 
@@ -52,10 +58,10 @@ For a `hex` result, `features` contains place-level flags. The separate `feature
 
 ## Keep headless inputs separate
 
-- **Rules and adjudication** use [evidence records](evidence.md), the [case index](../data/rules/index.json) and [chart entries](../data/charts/index.json). OCR is search material. A chart row or rule interpretation needs independent review before use.
+- **Rules and adjudication** start with the [case index](../data/rules/index.json), [chart entries](../data/charts/index.json) and original scan. OCR and [prior evidence records](evidence.md) help locate questions. A fresh reader checks the source and expected result before accepting a mechanic.
 - **Piece identity** lives in `data/semantic/counters.jsonl`. There is one line per physical ID. A null back means no reverse was supplied. A back labeled Blank is an observed face. Side, faction, kind and label confidence are recorded separately. No strengths are inferred. Rebuild with `python -m campaign.counter_records`.
 - **Board identity** lives in `data/semantic/hexes.jsonl`. Resolve aliases before comparing [locations](../data/locations.csv). Rebuild with `python -m campaign.hex_records`. For §8.37 cell inspection the [terrain evidence packet](terrain-review.md) supersedes the [archive CSV](../data/terrain.csv). Gameplay interpretations remain open.
-- **Paper fields** are keyed by form and field IDs. Keep edits and notes distinct from any future authoritative state. All these records remain subject to the [review gates](backlog.md).
+- **Paper fields** are keyed by form and field IDs. Keep edits and notes distinct from authoritative engine state. All these records remain subject to the [review gates](backlog.md).
 
 ## Graphics and source inspection only
 

@@ -1,10 +1,10 @@
 **VIBE REPO WARNING**
 
-# Campaign for North Africa archive
+# Campaign for North Africa archive and Rust engine
 
-This repository preserves a [192-page scan](source/CampaignNorthAfrica.pdf) and the evidence used to transcribe its rules, charts, forms, counters and maps. **G0 archive integrity was accepted. G1 verification remains open.** Gameplay, simulation, gameplay visualization and bots are on hold. See the [work queue and decisions](docs/backlog.md).
+This repository preserves a [192-page scan](source/CampaignNorthAfrica.pdf) and the evidence used to transcribe its rules, charts, forms, counters and maps. **G0 archive integrity was accepted. G1 verification remains open.** Headless Rust development and mechanic tests proceed alongside source review. Gameplay visualization is a separate G3 milestone. Competitive bots require whole-game conformance, privacy and reliability. See the [work queue and decisions](docs/backlog.md).
 
-**Read the combined rulebook** in [Markdown](data/rulebook/rulebook.md), [plain text](data/rulebook/rulebook.txt) or [JSON Lines](data/rulebook/blocks.jsonl). The initial S02 extraction covers PDF pages 1–90 and all 65 sections. All 1,765 indexed anchors have full text and draft summaries. The [11 brief reviews](data/rule-briefs/reviews/) cover all summaries. Scan reconciliation and [formal clause review](data/evidence/coverage.json) continue. See the [rulebook guide](docs/rulebook.md) for queries and source spans.
+**Read the combined rulebook** in [Markdown](data/rulebook/rulebook.md), [plain text](data/rulebook/rulebook.txt) or [JSON Lines](data/rulebook/blocks.jsonl). The initial S02 extraction covers PDF pages 1–90 and all 65 sections. All 1,765 indexed anchors have full text and draft summaries. The [11 brief reviews](data/rule-briefs/reviews/) cover all summaries. The [existing rule annotations](data/evidence/coverage.json) preserve earlier readings and disputes. New structured extraction focuses on charts and tables. See the [rulebook guide](docs/rulebook.md) for queries and source spans.
 
 Start at the [task router](docs/index.md) for one case, cell, piece or field. The [extraction workflow](ingestion/README.md) traces inputs to outputs, and the [source register](ingestion/sources.md) distinguishes print, later corrections and outside comparisons.
 
@@ -13,9 +13,15 @@ Start at the [task router](docs/index.md) for one case, cell, piece or field. Th
 | [Ingestion](ingestion/README.md) | Extract scans, rebuild indexes and verify the archive |
 | [Game](game/README.md) | Read the [split reading copies](game/rules.md), [chart directory](docs/charts.md), map and paper records |
 | [Visualization](visualization/README.md) | Compare [pieces and joins](visualization/review.html), [maps](visualization/map-review.html) or [forms](visualization/review-logs.html) offline |
-| [Engine](engine/README.md) | Review the proposed architecture and prerequisites. Planning only. |
+| [Engine](engine/README.md) | Build and test headless mechanics. See the [first movement segment](engine/engine.md#first-movement-segment). |
 
 The original [source](source/), [data](data/) and [assets](assets/) keep stable paths for citations and digest checks. The [campaign package](campaign/__init__.py) keeps the existing module commands available from the repository root.
+
+## Work on one mechanic
+
+Start from the relevant rule, amendments and chart cells. Write Rust tests for the printed examples, limits and rejected orders. Record unresolved interpretations in the ambiguity register (`docs/ambiguities.md`). After the implementer reports what passed and the limits of the claim, [fresh reviewers](docs/review-assignments.md#review-a-rust-mechanic) check test coverage and validity. The first slice covers one Movement Segment with [§8.37 terrain costs](docs/terrain-review.md), [§49.13 on-board fuel](source/CampaignNorthAfrica.pdf#page=67), atomic orders and replay. A mechanic can be implemented without a JSON transcription of its prose.
+
+Run the [headless Rust tests](engine/README.md) from the repository root with `cargo test --manifest-path engine/Cargo.toml --locked --offline`.
 
 ## Verify a checkout
 

@@ -1,6 +1,6 @@
 # Independent methods audit · 2026-12-19
 
-**Historical audit.** Counts and file readings below describe the audited revisions. See [current coverage](../data/evidence/coverage.json), [the subsequent fraction correction and review](foundations-review.md), the [p02 recheck](map-recheck.md) and [revised blind handoff](review-assignments.md).
+**Historical audit.** Counts and file readings below describe the audited revisions. The [current workflow](backlog.md#superseding-workflow-decision) supersedes the execution hold recommended in section 4. See [current coverage](../data/evidence/coverage.json), [the subsequent fraction correction and review](foundations-review.md), the [p02 recheck](map-recheck.md) and [revised blind handoff](review-assignments.md).
 
 **Keep G1 open.** G0 establishes reproducibility of an archive. The [evidence totals](../data/evidence/coverage.json) cover 1,765 indexed headings with zero reviewed, 13 proposed clauses and two open issues. They give no denominator for unindexed print. This spot check covers the pilot through `da599b2`, [external registry](../data/external/sources.json) at `d1376dd` and the rule inventory at `6c3f617` and Living Rules comparison at `ab55453`. It grants no source approvals.
 
