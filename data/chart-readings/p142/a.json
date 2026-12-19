@@ -1,0 +1,23 @@
+{
+  "reader": "a",
+  "page": 142,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "a44b38c475b28d72b77cd6e55ecdbf37c23754c9cd94424681d0f23289640e66",
+  "charts": {
+    "32.47": {
+      "title": "[32.47] COMMONWEALTH SIMPLIFIED SUPPLY AVAILABILITY TABLE",
+      "groups": ["Supply Period"],
+      "columns": ["DIE", "I", "II", "III"],
+      "rows": [
+        ["1", "1", "2", "3"],
+        ["2", "1", "3", "4"],
+        ["3", "2", "3", "5"],
+        ["4", "2", "3", "5"],
+        ["5", "3", "4", "6"],
+        ["6", "3", "4", "7"]
+      ],
+      "notes": ["# = Number of Supply Units available that Game-Turn.", "Period I = 1940 through end of April, 1941; II = May, 1941 through end of May, 1942; III = June, 1942 to end of game."],
+      "uncertainties": []
+    }
+  }
+}

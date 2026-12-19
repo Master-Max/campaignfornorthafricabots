@@ -1,0 +1,23 @@
+{
+  "reader": "a",
+  "page": 177,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "3ce44a194dfbf7f90000f7fd6fa5bf67c932b22ec765dea73c6b90e3d456c8bd",
+  "charts": {
+    "32.46": {
+      "title": "[32.46] AXIS SIMPLIFIED SUPPLY AVAILABILITY TABLE",
+      "groups": ["Tonnage Availability Letter"],
+      "columns": ["DIE", "A", "B", "C", "D", "E", "F", "G"],
+      "rows": [
+        ["1", "0", "0", "1", "1", "1", "1", "2"],
+        ["2", "0", "1", "1", "1", "2", "2", "3"],
+        ["3", "1", "1", "1", "2", "2", "3", "3"],
+        ["4", "1", "2", "2", "3", "3", "4", "4"],
+        ["5", "2", "2", "3", "3", "3", "4", "5"],
+        ["6", "2", "3", "3", "3", "4", "4", "6"]
+      ],
+      "notes": ["#Supply Units Available for that Game-Turn."],
+      "uncertainties": []
+    }
+  }
+}
