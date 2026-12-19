@@ -107,6 +107,11 @@ impl Host {
     /// Host attaches private draws after receiving the authenticated order.
     pub fn submit(&mut self, actor: Side, order: Battalion, dice: [[u8; 2]; 2]) -> Option<Record> {
         let before = self.view(actor)?;
+        // An attacker chart gap stops resolve before it reads the defender.
+        // Validate the complete host input before accepting a paid gap.
+        if !dice.iter().flatten().all(|die| (1..=6).contains(die)) {
+            return None;
+        }
         let i = usize::from(order == Battalion::Second);
         let paid = self.units[i].spend(Action::Assault, 10).ok()?;
         let attacker = Check {

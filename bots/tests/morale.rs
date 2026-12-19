@@ -118,3 +118,23 @@ fn wrong_seat_and_invalid_draw_leave_no_charge_or_decision() {
     assert_eq!(host.submit(Commonwealth, Second, [[2, 3], [0, 4]]), None);
     assert_eq!(host, before);
 }
+
+#[test]
+fn chart_gap_cannot_hide_invalid_dice_in_play_or_replay() {
+    let initial = Host::new([14, 10], [0, 0], 0);
+    let mut paid = initial;
+    let valid = paid.play(PressAttack, [[5, 6], [1, 4]]).unwrap();
+    assert_eq!(valid.effect, Err(Error::MissingRoll56AtMinusFour));
+    assert_eq!(initial.replay(valid), Some(paid));
+
+    for (pair, die) in [(1, 0), (1, 1), (0, 0), (0, 1)] {
+        for invalid in [0, 7] {
+            let mut malformed = valid;
+            malformed.dice[pair][die] = invalid;
+            let mut host = initial;
+            assert_eq!(host.play(PressAttack, malformed.dice), None);
+            assert_eq!(host, initial);
+            assert_eq!(initial.replay(malformed), None);
+        }
+    }
+}
