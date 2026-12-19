@@ -645,7 +645,6 @@ mod tests {
             turn: 35,
             stage: 1,
             stage_completed: false,
-            ..END
         };
         let isolated = Position {
             axis: &[],
