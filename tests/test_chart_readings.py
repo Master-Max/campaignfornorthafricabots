@@ -118,6 +118,8 @@ class AdditionalReadings(unittest.TestCase):
         cls.p104 = cr.load(104)
         cls.p105 = cr.load(105)
         cls.p106 = cr.load(106)
+        cls.p109 = cr.load(109)
+        cls.p138 = cr.load(138)
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
@@ -131,6 +133,8 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p104, (1, 18, 108, 2, 5, 2, 0)),
                                  (self.p105, (5, 21, 101, 12, 19, 11, 0)),
                                  (self.p106, (7, 23, 171, 8, 5, 5, 0)),
+                                 (self.p109, (4, 11, 93, 17, 5, 5, 0)),
+                                 (self.p138, (1, 32, 320, 4, 1, 2, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -156,7 +160,9 @@ class AdditionalReadings(unittest.TestCase):
                                   ("40.4", 106, "full"), ("42.27", 106, "full"),
                                   ("49.19", 106, "full"), ("41.39", 106, "full"),
                                   ("45.4", 106, "full"), ("46.4", 106, "full"),
-                                  ("45.5", 106, "full")):
+                                  ("45.5", 106, "full"), ("52.7", 109, "full"),
+                                  ("54.12", 109, "full"), ("54.17", 109, "full"),
+                                  ("54.2", 109, "full"), ("4.47", 138, "full")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -726,8 +732,79 @@ class AdditionalReadings(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "invalid columns"):
                 list(cr.fields(bad, kill))
 
+    def test_water_and_dump_amendments(self):
+        water = cr.report(*self.p109, "52.7")
+        self.assertEqual(water["rows"][0], ["Town:", "100", "150", "200", "300", "350*", "500*"])
+        self.assertEqual(water["rows"][1], ["Bir:", "50", "100", "150", "200*", "300*", "400*"])
+        self.assertEqual(water["correction"], "sep1979-102")
+        supply = cr.report(*self.p109, "54.12")
+        self.assertEqual(supply["rule_conflict"]["case"], "54.13")
+        self.assertEqual(sum(r.count("U") for r in supply["rows"]), 8)
+        self.assertEqual(supply["rows"][-1], ["Non-Dump", "50", "0", "50", "0"])
+        dump = cr.report(*self.p109, "54.17")
+        self.assertIn("1/3 or the unit’s Basic CPA", dump["notes"][2])
+        self.assertEqual(dump["uncertainties"], [])
+        self.assertEqual(dump["rule_conflict"]["status"], "unresolved")
+        self.assertEqual(dump["correction"], "sep1979-103")
+        self.assertEqual([entry["amended"] for entry in dump["amended_cells"]], ["0", "100"])
+        for change, column in zip(dump["amended_cells"], (3, 11)):
+            cell = cr.report(*self.p109, "54.17", 1, column)
+            self.assertEqual((cell["heading"], cell["value"]), (change["heading"], "33"))
+
+    def test_truck_capacity_heading_levels(self):
+        chart = cr.report(*self.p109, "54.2")
+        self.assertEqual(chart["markers"], {"†": [[1, 5]], "‡": [[1, 14]]})
+        self.assertEqual(chart["header_markers"], {"*": [4]})
+        self.assertIn("18 BP’s", chart["notes"][3])
+        self.assertEqual(chart["rule_conflict"]["status"], "unresolved")
+        for col in range(1, 15):
+            cell = cr.report(*self.p109, "54.2", 1, col)
+            if 5 <= col <= 11:
+                inner = "TOE Strength Points" if col <= 7 else "Supply Points"
+                self.assertEqual(cell["group_headings"], ["MAXIMUM TRANSPORT CAPACITY", inner])
+                self.assertEqual(cell["group_heading"], inner)
+            elif 2 <= col <= 4:
+                self.assertEqual(cell["group_heading"], "CPA")
+            else:
+                self.assertNotIn("group_heading", cell)
+        for reader, key in (("a", "span"), ("b", "columns")):
+            path = cr.ROOT / "data/chart-readings/p109" / f"{reader}.json"
+            raw = json.loads(path.read_bytes())["charts"]["54.2"]
+            raw["groups"][3][key].reverse()
+            with self.assertRaisesRegex(ValueError, "columns differ"):
+                list(cr.fields(raw, chart))
+        chart = copy.deepcopy(chart)
+        chart["group_spans"][2] = [5, 8]
+        with self.assertRaisesRegex(ValueError, "truck group spans"):
+            list(cr.fields(raw, chart))
+
+    def test_commonwealth_weapon_groups(self):
+        for first, last, name in ((1, 14, "Tank Weapon Systems"), (15, 26, "Artillery"),
+                                  (27, 30, "Anti-tank"), (31, 32, "Anti-air")):
+            for row in range(first, last + 1):
+                cell = cr.report(*self.p138, "4.47", row, 8)
+                self.assertEqual((cell["row_group_heading"], cell["heading"]),
+                                 (name, "Close Assasult Off/Def"))
+                self.assertNotIn("group_heading", cell)
+        chart = cr.report(*self.p138, "4.47")
+        self.assertEqual(chart["rows"][0][6], "1")
+        self.assertEqual(chart["rows"][13][7:], ["0/(2)", "3", "1L"])
+        self.assertEqual(chart["rows"][14][-1], "–")
+        self.assertEqual(chart["rows"][25][-1], "0")
+        self.assertIn("Close Assault Off/Def", chart["notes"][0])
+        self.assertTrue(chart["notes"][1].startswith("*US tank."))
+        self.assertEqual(chart["header_markers"], {"*": [10]})
+        self.assertEqual(chart["markers"]["*"], [[8, 1], [11, 1], [12, 1]])
+        self.assertIn("addendum-23-15", chart["amendments"])
+        bad = copy.deepcopy(self.p138[1]["4.47"])
+        bad["groups"][1]["first_row"] = 14
+        with self.assertRaisesRegex(ValueError, "row group span"):
+            list(cr.fields(bad, chart))
+
     def test_scan_decisions_and_frozen_captures(self):
-        for meta, result in (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106):
+        packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
+                   self.p109, self.p138)
+        for meta, result in packets:
             folder = cr.ROOT / meta["assessment"]
             raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
                    for r in "ab"}
@@ -756,7 +833,8 @@ class AdditionalReadings(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "source").symlink_to(cr.ROOT / "source", target_is_directory=True)
-            for page in range(100, 107):
+            for meta, _ in packets:
+                page = meta["page"]
                 directory = Path(f"data/chart-readings/p{page}")
                 target = root / directory
                 shutil.copytree(cr.ROOT / directory, target)

@@ -40,6 +40,10 @@ PACKETS = {
                     "0a4d64c91ba4e6e429a9c29dc33ffda03e0964c9f68da56943efb831a62fb078"),
     (106, "full"): (("40.4", "42.27", "49.19", "41.39", "45.4", "46.4", "45.5"),
                     "aa082b9f78c52255bf75bef4bad26f7358b0fe82684feef890ed97e2a7337101"),
+    (109, "full"): (("52.7", "54.12", "54.17", "54.2"),
+                    "3eff0c3eec196300951393146b075b8a1d8db7fa64a0a7ac97849ee7b90a5f4d"),
+    (138, "full"): (("4.47",),
+                    "583eb530e740409566f8dda8e67923897734ff1176b064bb2b20d7684e4142dd"),
 }
 
 
@@ -80,35 +84,62 @@ def fields(chart, spec):
         for index, value in enumerate(chart[name], 1):
             yield f"{name}/{index}", value
     require(len(chart["columns"]) == width, "column count")
-    spans = spec.get("capture_group_spans", spec["group_spans"])
-    groups = chart["groups"]
-    # Some readers also index section headings that run down the page.
-    sections = spec.get("section_rows", [])
-    if sections and groups:
-        require(not spans, "mixed group axes")
-        spans = [[1, width]] * len(sections)
-    require(isinstance(groups, list) and isinstance(spans, list)
-            and len(spans) == len(groups), "group count")
-    end = 0
-    for index, (group, span) in enumerate(zip(groups, spans), 1):
-        require(pair(span) and end < span[0] <= span[1] <= width, "invalid group span")
-        end = span[1]
-        label = group
-        if isinstance(group, dict):
-            require(group.keys() == {"label", "columns"}
-                    and group["columns"] == chart["columns"][span[0] - 1:end],
-                    "group columns differ from span")
-            label = group["label"]
-        require(isinstance(label, str) and label.strip(), "invalid group label")
-        yield f"groups/{index}", group
-        if sections:
-            end = 0
+    yield from group_fields(chart, spec)
     rows = chart["rows"]
     require(isinstance(rows, list) and len(rows) == height, "row count")
     for i, row in enumerate(rows, 1):
         require(strings(row) and len(row) == width, f"invalid row {i}")
         for j, value in enumerate(row, 1):
             yield f"rows/{i}/{j}", value
+
+
+def group_fields(chart, spec):
+    """Check the repeated address ranges in each capture against the assessed axes."""
+    height, width = spec["shape"]
+    spans = spec.get("capture_group_spans", spec["group_spans"])
+    groups = chart["groups"]
+    # Some readers also index section headings that run down the page.
+    sections = spec.get("section_rows", [])
+    if "row_group_spans" in spec:
+        rows = spec["row_group_spans"]
+        require(not spans and not sections and isinstance(groups, list) and isinstance(rows, list)
+                and len(groups) == len(rows), "row group count or mixed axes")
+        end = 0
+        for i, (group, span) in enumerate(zip(groups, rows), 1):
+            require(pair(span) and span[0] == end + 1 and span[0] <= span[1] <= height
+                    and isinstance(group, dict) and group.keys() == {"label", "first_row", "last_row"}
+                    and isinstance(group["label"], str) and group["label"].strip()
+                    and pair([group["first_row"], group["last_row"]])
+                    and [group["first_row"], group["last_row"]] == span, "invalid row group span")
+            end = span[1]
+            yield f"groups/{i}", group
+        require(end == height, "incomplete row groups")
+        return
+    if sections and groups:
+        require(not spans, "mixed group axes")
+        spans = [[1, width]] * len(sections)
+    require(isinstance(groups, list) and isinstance(spans, list)
+            and len(spans) == len(groups), "group count")
+    truck = "54.2" in spec.get("cases", [])
+    if truck:
+        require(spans == [[2, 4], [5, 11], [5, 7], [8, 11]], "invalid truck group spans")
+    end = 0
+    for index, (group, span) in enumerate(zip(groups, spans), 1):
+        if truck and index == 3:
+            end = 4  # The two lower headings partition the capacity span.
+        require(pair(span) and end < span[0] <= span[1] <= width, "invalid group span")
+        end = span[1]
+        label = group
+        if isinstance(group, dict):
+            name = "span" if truck and "span" in group else "columns"
+            require(group.keys() == {"label", name}
+                    and group[name] == chart["columns"][span[0] - 1:end],
+                    "group columns differ from span")
+            label = group["label"]
+        require(isinstance(label, str) and label.strip(), "invalid group label")
+        yield f"groups/{index}", group
+        if sections:
+            end = 0
 
 
 def split_refit(a):
@@ -186,6 +217,17 @@ def check_notes(chart, spec):
 def layout(item, spec, left, right, out):
     """Check a recorded change and return the raw disagreement paths it consumes."""
     field, a, b, scan = (item[k] for k in ("field", "a", "b", "scan"))
+    if (item["chart"], field) == ("4.47", "columns/8"):
+        require(left["columns"][7] == right["columns"][7] == a == b == "Close Assault Off/Def"
+                and scan == "Close Assasult Off/Def", "printed assault heading")
+        out["columns"][7] = scan
+        return []
+    if (item["chart"], field) == ("4.47", "notes/2"):
+        require(left["notes"][1] == a and right["notes"][1] == b == scan
+                and a.startswith("* US tank.") and b == "*" + a[2:],
+                "US tank note spacing")
+        out["notes"][1] = scan
+        return [field]
     if item["chart"] in ("24.18", "45.6") and field == "notes":
         expected = a[:]
         joined = " ".join(a)
@@ -344,9 +386,15 @@ def reconcile(meta, charts, differences):
             require((case, field) in remaining, "stale group resolution")
             index = int(field.split("/")[1]) - 1
             group = left["groups"][index]
-            require(isinstance(group, dict) and group == item["a"]
-                    and group["label"] == right["groups"][index] == item["b"] == item["scan"],
+            other = right["groups"][index]
+            require(isinstance(group, dict) and group == item["a"] and other == item["b"]
+                    and group["label"] == item["scan"],
                     "group label or captured columns differ")
+            if case == "54.2":
+                require("span" in group and other == {"label": group["label"], "columns": group["span"]},
+                        "truck heading or columns differ")
+            else:
+                require(other == group["label"], "group label differs")
             result[case]["groups"][index] = group["label"]
             remaining.remove((case, field))
         elif (case, field) == ("12.6", "rows/1-13/1-9"):
@@ -372,7 +420,8 @@ def reconcile(meta, charts, differences):
     for case, chart in result.items():
         spec = meta["charts"][case]
         require(not chart["uncertainties"], f"{case} unresolved: {chart['uncertainties']}")
-        spans = zip(chart["groups"], spec["group_spans"], strict=True)
+        spans = zip([] if "row_group_spans" in spec else chart["groups"],
+                    spec["group_spans"], strict=True)
         for index, (group, (first, last)) in enumerate(spans):
             if isinstance(group, dict):
                 require(group["columns"] == chart.get("lookup_columns", chart["columns"])[first-1:last],
@@ -461,6 +510,8 @@ def report(meta, charts, case=None, row=None, column=None):
     require(case in charts, "unknown chart")
     chart = charts[case]
     result.update(chart, case=case, **meta["charts"][case])
+    if "amendments" in meta:
+        result["amendments"] = meta["amendments"]
     result["source"] = {"pdf": "source/CampaignNorthAfrica.pdf", "sha256": DIGEST,
                         "clip": meta["clip"], "crop_sha256": meta["crop_sha256"]}
     result["readers"] = meta["readers"]
@@ -470,6 +521,9 @@ def report(meta, charts, case=None, row=None, column=None):
         require(1 <= row <= len(chart["rows"]), "row out of range")
         result["row"] = row
         result["values"] = result.pop("rows")[row - 1]
+        for group, (first, last) in zip(chart["groups"], result.get("row_group_spans", [])):
+            if first <= row <= last:
+                result["row_group_heading"] = group["label"]
     if column is not None:
         require(row is not None and 1 <= column <= len(result["values"]), "invalid row/column")
         result.update(column=column, value=result["values"][column - 1])
@@ -480,9 +534,12 @@ def report(meta, charts, case=None, row=None, column=None):
         result["heading"] = headings[column - 1] if headings else None
         if "lookup_columns" in chart:
             result["lookup_heading"] = chart["lookup_columns"][column - 1]
-        for label, (first, last) in zip(chart["groups"], result["group_spans"]):
-            if first <= column <= last:
-                result["group_heading"] = label
+        labels = [label for label, (first, last) in zip(chart["groups"], result["group_spans"])
+                  if first <= column <= last]
+        if labels:
+            result["group_heading"] = labels[-1]
+        if len(labels) > 1:
+            result["group_headings"] = labels
     return result
 
 
