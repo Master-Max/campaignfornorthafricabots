@@ -1,0 +1,3353 @@
+{
+  "rule-11-0": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "opening",
+        "page": 18,
+        "column": 2,
+        "box_pt": [
+          222,
+          506,
+          396,
+          744
+        ],
+        "verbatim": "[11.0] THE COMBAT SYSTEM COMMENTARY: CNA is an operational-level simulation, and it has been the history of operational games to have combat systems of a generally simple level (cf. Panzergruppe Guderian, Battle of the Bulge, even War in Europe). However, the combat system in CNA is a multi-layered sequence consisting of several steps, all of which have been designed to take into effect not only the characteristics of the individual types of weapons (small arms fire vis a vis indirect artillery fire, etc.) but also the uniqueness of desert warfare. This imparts a tactical flavor to combat without resort to actual play-outs of combat on a tactical level. Much has been abstracted (the major abstraction being artillery ranges), but there is still a wealth of information available as to relative strengths, compositions and capabilities of the different units. Above all, we have attempted to instill a “combined arms” imperative in the combat system, with the result that unit composition is as important as actual strength. The CNA combat system requires some mathematical dexterity, but most of all it requires a good sense of organization and planning. Most",
+        "confidence": "high"
+      },
+      {
+        "id": "advice",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          20,
+          582,
+          105
+        ],
+        "verbatim": "Players will enter combat “blind,” knowing little about the Enemy. Knowing what to hold back and where to assign guns and tanks is all important. The Combat System may appear complex, but it is simply a matter of following the sequence and making the necessary calculations as you progress. This section should be referred to when undergoing combat, at least until the mechanics of the sequence are well within the grasp of the Players.",
+        "confidence": "high"
+      },
+      {
+        "id": "general",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          115,
+          582,
+          340
+        ],
+        "verbatim": "GENERAL RULE: During each Combat Segment, combat is mandatory between opposing units in adjacent controlled hexes. There are four basic types of combat activity: Barrage, Retreat Before Assault (non-Phasing units only), Anti-Armor, and Close Assault (offensive for the Phasing Player’s units and defensive for the non-Phasing Player’s units). Prior to the resolution of each type of combat, the Phasing and non-Phasing Players secretly allocate units to perform one or more of these activities, as they choose. The relative ability of a unit to perform a combat activity is a function of its basic rating for that activity modified by its current TOE Strength Level (excepting Retreat Before Combat, which any unpinned units may perform). Each activity necessitates the expenditure of Capability Points. This Section discusses combat in general terms, as well as showing how the combat ratings are used. Combat resolution for each type of activity is discussed specifically in Sections 12.0 (Barrage), 13.0 (Retreat Before Combat), 14.0 (Anti-Armor Fire), and 15.0 (Close Assault).",
+        "confidence": "high"
+      },
+      {
+        "id": "attacks",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          345,
+          582,
+          441
+        ],
+        "verbatim": "PROCEDURE: Once all movement has ceased (i.e., the Phasing Player’s movement and the non-Phasing Player’s reactions), combat may occur. During a Combat Segment, the Phasing Player must attack all Enemy-occupied hexes which have units exerting Zones of Control upon Friendly units (see Case 10.3). Any other Enemy units in hexes adjacent to Friendly units may be attacked subject to terrain restrictions on combat.",
+        "confidence": "high"
+      },
+      {
+        "id": "positions",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          432,
+          582,
+          522
+        ],
+        "verbatim": "After determining which units are undergoing combat, each Player decides which Gun-class units in hexes adjacent to Enemy units will be placed in a Forward position and which will be considered in a Back position (see Case 12.1). This is done “secretly,” each Player simply noting on either the TOE sheets or some other piece of paper the appropriate positions of his guns. Gun units remain in their specified positions throughout that Combat Segment.",
+        "confidence": "high"
+      },
+      {
+        "id": "barrage",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          513,
+          582,
+          612
+        ],
+        "verbatim": "Players now engage in Barrage. Each Player decides which of his units will Barrage which Enemy hexes (see Case 12.2), noting the targets secretly on a piece of paper. Any adjacent hex containing Enemy units may be barraged. Both Players now Barrage individually, hex by hex, but casualties and Pinned results are taken after all Barrages have been completed. Players should note here any Barrages undertaken as Holding Off actions to satisfy ZOC combat requirements (see Case 10.3).",
+        "confidence": "high"
+      },
+      {
+        "id": "retreat",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          624,
+          582,
+          651
+        ],
+        "verbatim": "The non-Phasing Player may now Retreat Before Assault with any of his units that were not Pinned during Barrage.",
+        "confidence": "high"
+      },
+      {
+        "id": "allocation",
+        "page": 18,
+        "column": 3,
+        "box_pt": [
+          407,
+          654,
+          582,
+          745
+        ],
+        "verbatim": "Both Players now (and secretly, again) assign their units (including forward Gun-class units) to Anti-Armor and/or Close Assault roles. Any unit with an Anti-Armor rating may be assigned to the former. An individual unit may be assigned to both Anti-Armor Assault and Close Assault. This is done by dividing the TOE Strength Points of that unit between both types of Assault. However, an individual TOE Strength Point may never be so divided. Players may also choose to withhold un-",
+        "confidence": "high"
+      },
+      {
+        "id": "withholding",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          32,
+          207,
+          69
+        ],
+        "verbatim": "pinned Armor or Gun-class units out of combat (for whatever reason they so desire; usually ammunition costs). The strengths of these units is not considered; see Cases 15.29 and 15.8.",
+        "confidence": "high"
+      },
+      {
+        "id": "fire",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          71,
+          207,
+          144
+        ],
+        "verbatim": "Both sides now engage in Anti-Armor Fire, each side firing at the other’s “armor”. All results from Anti-Armor Fire are taken before proceeding to Close Assault. All Armor units assigned to Anti-Armor or Close Assault are subject to Anti-Armor Fire. Withheld armor units are not subject to such fire. Thus, tanks assigned to Close Assault roles may be destroyed during Anti-Armor Fire.",
+        "confidence": "high"
+      },
+      {
+        "id": "assault",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          146,
+          207,
+          264
+        ],
+        "verbatim": "After assessing losses from Anti-Armor Fire the Phasing Player engages in Close Assault against the non-Phasing Player. Only units assigned to Close Assault are used to determine the Assault Differential (however, see Case 14.26). Remember to adjust Close Assault Strengths for losses incurred from Anti-Armor Fire. Players now take casualties from Close Assault, place “Engaged” markers as needed and conduct any Retreats mandated by the Close Assault CRT. This concludes the Combat Segment, and the Phasing Player may now release any reserves he wishes and proceeds back to his Movement Segment (if he so desires).",
+        "confidence": "high"
+      },
+      {
+        "id": "cases",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          276,
+          207,
+          318
+        ],
+        "verbatim": "The above sequence is general. For a complete description of all activities, consult Sections 12.0 through 15.0 CASES:",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "design",
+        "readings": [
+          "opening",
+          "advice"
+        ],
+        "modality": "commentary",
+        "normalized": "The sequence abstracts tactical play and artillery ranges while emphasizing weapon differences, combined arms, composition and planning with limited intelligence.",
+        "scope": "Operational combat",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "consult",
+        "readings": [
+          "advice",
+          "cases"
+        ],
+        "modality": "guidance",
+        "normalized": "Follow the sequence and calculate as play progresses. Consult §§12–15 for the complete procedures.",
+        "scope": "General outline",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "activities",
+        "readings": [
+          "general"
+        ],
+        "modality": "definition",
+        "normalized": "Combat between opposing units in adjacent controlled hexes is mandatory. Activities are Barrage, non-Phasing Retreat Before Assault, Anti-Armor and Close Assault. The Phasing side attacks in Close Assault and the other defends.",
+        "scope": "Adjacent controlled hexes",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§10.3 qualifies the obligation to attack."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "commit",
+        "readings": [
+          "general"
+        ],
+        "modality": "requirement",
+        "normalized": "Allocate units secretly to one or more activities before resolution. Each activity entails CP expenditure.",
+        "scope": "Participating units",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Before each type of combat",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose activities subject to eligibility"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Secret from the opponent",
+        "exceptions": [
+          "§11.2 specifies shared costs, caps and exceptions."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ability",
+        "readings": [
+          "general"
+        ],
+        "modality": "definition",
+        "normalized": "Current TOE Strength modifies the basic rating for the activity.",
+        "scope": "Combat effectiveness",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Retreat Before Combat uses pin status instead of a rating. See §13.1 for cohesion."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "required",
+        "readings": [
+          "attacks"
+        ],
+        "modality": "requirement",
+        "normalized": "Attack every Enemy-occupied hex projecting a ZOC onto Friendly units.",
+        "scope": "Enemy hexes",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After Phasing movement and non-Phasing reactions cease",
+        "preconditions": [
+          "Enemy ZOC on Friendly units"
+        ],
+        "legal_choices": [
+          "Close Assault",
+          "Holding Off Barrage meeting §10.34",
+          "Probe with basic differential −4 or better (§10.31)"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§10.31 specifies Friendly combat units. September §10.3 excludes the non-Phasing side.",
+          "§10.32 exempts forces consisting only of Artillery, anti-tank, anti-aircraft or non-combat units, or with all other types Pinned.",
+          "If neither Assault nor Holding Off is possible, §10.36 requires retreat or surrender."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "optional",
+        "readings": [
+          "attacks"
+        ],
+        "modality": "permission",
+        "normalized": "Other adjacent Enemy units may also be attacked.",
+        "scope": "Other Enemy targets",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After movement and reactions",
+        "preconditions": [
+          "Adjacent to Friendly units",
+          "Terrain permits combat"
+        ],
+        "legal_choices": [
+          "Attack",
+          "Decline attack"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "guns",
+        "readings": [
+          "positions"
+        ],
+        "modality": "requirement",
+        "normalized": "Record a position for each adjacent Gun-class unit on a TOE sheet or other paper and retain it throughout this segment.",
+        "scope": "Guns adjacent to Enemy units",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After identifying combatants, before Barrage",
+        "preconditions": null,
+        "legal_choices": [
+          "Forward",
+          "Back"
+        ],
+        "costs": null,
+        "effects": [
+          "Position fixed through segment end"
+        ],
+        "visibility": "Secret from the opponent",
+        "exceptions": [
+          "§12.11 positions an entire artillery unit together. §14.13 requires firing anti-armor guns Forward."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "targets",
+        "readings": [
+          "barrage"
+        ],
+        "modality": "requirement",
+        "normalized": "Write down which units will Barrage which adjacent Enemy-occupied hexes.",
+        "scope": "Barrage assignments",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After positioning guns",
+        "preconditions": [
+          "Barrage rating and sufficient ammunition under §12.0"
+        ],
+        "legal_choices": [
+          "Select firing units and targets"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Secret written assignments. Under §12.23 announce firing hexes and obtain adjacent target counts and classes, without automatic disclosure of strength, designation or exact type.",
+        "exceptions": [
+          "§12.22 defines eligible targets. §12.23 and September §12.44 direct fire against specific targets within a hex.",
+          "Commonwealth warships are historically identified under the §12.23 addition."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "resolve",
+        "readings": [
+          "barrage"
+        ],
+        "modality": "requirement",
+        "normalized": "Resolve Barrages separately by hex. Apply casualties and Pinned results only after all Barrages finish.",
+        "scope": "All Barrages",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After target assignment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Deferred casualties and pins on both sides"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "holding",
+        "readings": [
+          "barrage"
+        ],
+        "modality": "guidance",
+        "normalized": "Note which Barrages serve as Holding Off actions to satisfy ZOC obligations.",
+        "scope": "§10.3 obligations",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "During Barrage",
+        "preconditions": [
+          "At least one Actual Barrage Point per Enemy battalion-equivalent combat unit in the target hex, excluding Guns and units below one Stacking Point (§10.34)."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "withdraw",
+        "readings": [
+          "general",
+          "retreat"
+        ],
+        "modality": "permission",
+        "normalized": "Unpinned non-Phasing units may Retreat Before Assault.",
+        "scope": "Retreat Before Assault",
+        "actor": [
+          "non-Phasing Player"
+        ],
+        "timing": "After all Barrage results",
+        "preconditions": [
+          "Not Pinned"
+        ],
+        "legal_choices": [
+          "Retreat",
+          "Remain"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§13.1 excludes Cohesion −26 or worse.",
+          "§13.28 restricts later participation and retains exposure."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "roles",
+        "readings": [
+          "allocation"
+        ],
+        "modality": "requirement",
+        "normalized": "Assign participating units, including Forward guns, to Anti-Armor, Close Assault or both. Anti-Armor requires the rating.",
+        "scope": "Post-retreat assignments",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After retreat and before Anti-Armor fire",
+        "preconditions": null,
+        "legal_choices": [
+          "Anti-Armor",
+          "Close Assault",
+          "Both using separate points"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": "Secret from the opponent",
+        "exceptions": [
+          "At-press §14.15 permits parenthesized Anti-Armor only in the absence of ordinary Anti-Armor ratings, disregarding replacement points.",
+          "Forward artillery needs the appropriate rating and ammunition. Back artillery cannot participate in Anti-Armor.",
+          "Pinned or previously retreated defenders cannot add Close Assault ratings. Units without ammunition cannot Close Assault."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "split",
+        "readings": [
+          "allocation"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit may divide its TOE between roles but may never divide one TOE Strength Point between them.",
+        "scope": "Individual TOE Strength Point",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "At assignment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Each point serves at most one role"
+        ],
+        "visibility": "Secret from the opponent",
+        "exceptions": [
+          "Phasing TOE may split across hexes within one role under the §14.27 clarification."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "withhold",
+        "readings": [
+          "allocation",
+          "withholding",
+          "fire"
+        ],
+        "modality": "permission",
+        "normalized": "Either side may withhold unpinned Armor or Gun-class units for any reason, including ammunition costs. Exclude their strengths.",
+        "scope": "Unpinned Armor or Gun-class units",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "At assignment",
+        "preconditions": null,
+        "legal_choices": [
+          "Withhold",
+          "Commit if eligible"
+        ],
+        "costs": null,
+        "effects": [
+          "Withheld armor avoids Anti-Armor fire"
+        ],
+        "visibility": "Secret from the opponent",
+        "exceptions": [
+          "Withholding does not confer immunity to Close Assault results (§§15.29, 15.8) or hex CP costs (§11.25)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "exchange",
+        "readings": [
+          "fire"
+        ],
+        "modality": "requirement",
+        "normalized": "Both sides fire on opposing armor. Resolve all Anti-Armor results before Close Assault.",
+        "scope": "One Anti-Armor attack per target hex per segment, combining fire from different origins (§14.22)",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After secret assignments",
+        "preconditions": [
+          "Only assigned units with Anti-Armor ratings fire.",
+          "Phasing fire targets a whole adjacent Enemy hex. Non-Phasing fire targets Phasing armor assaulting that hex (§14.12)."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "All Armor assigned to either role is exposed, including tanks committed only to Close Assault."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Withheld armor is exempt.",
+          "Retreated units under §14.12 cannot withhold from fire or fire back.",
+          "With no defending armor in the target hex, §14.23 permits reassignment of up to half the Anti-Armor points, rounded down, to Close Assault."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "adjust",
+        "readings": [
+          "fire",
+          "assault"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply Anti-Armor losses to Close Assault strengths before determining the differential. Count only units assigned to Close Assault.",
+        "scope": "Close Assault differential",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After Anti-Armor losses",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Destroyed tanks no longer contribute"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Printed reference to §14.26 concerns allocation. Compare §14.23 on reassignment."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "close",
+        "readings": [
+          "assault"
+        ],
+        "modality": "requirement",
+        "normalized": "Conduct Close Assault against the non-Phasing side, take casualties, mark Engaged results as needed and carry out CRT-mandated retreats.",
+        "scope": "One Close Assault or Probe per Enemy hex per segment (§15.23)",
+        "actor": [
+          "Phasing Player",
+          "non-Phasing Player"
+        ],
+        "timing": "After loss adjustment",
+        "preconditions": [
+          "Terrain permits attack from adjacent hexes. Multiple target hexes for one attacking unit must also be mutually adjacent (§15.24)."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Compare attacking Actual Offensive minus defending Actual Defensive strength (§15.26).",
+          "Resolve individual assaults sequentially and apply results as they occur (§15.22).",
+          "Combat Segment ends after results."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§15.93 disregards Engaged for Probes.",
+          "Defending units may suffer results even if withheld (§§15.12–16)."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "resume",
+        "readings": [
+          "assault"
+        ],
+        "modality": "permission",
+        "normalized": "The Phasing Player may release reserves and return to movement.",
+        "scope": "Continuation after combat",
+        "actor": [
+          "Phasing Player"
+        ],
+        "timing": "After segment end",
+        "preconditions": null,
+        "legal_choices": [
+          "Release desired reserves",
+          "Resume movement if desired"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-10-3",
+        "relation": "explicit",
+        "reason": "ZOC obligations and Holding Off."
+      },
+      {
+        "target": "rule-12-1",
+        "relation": "explicit",
+        "reason": "Gun positions."
+      },
+      {
+        "target": "rule-12-2",
+        "relation": "explicit",
+        "reason": "Target designation."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "explicit",
+        "reason": "Barrage procedure."
+      },
+      {
+        "target": "rule-13-0",
+        "relation": "explicit",
+        "reason": "Retreat Before Assault, also called Retreat Before Combat here."
+      },
+      {
+        "target": "rule-14-0",
+        "relation": "explicit",
+        "reason": "Anti-Armor exchange."
+      },
+      {
+        "target": "rule-15-0",
+        "relation": "explicit",
+        "reason": "Close Assault procedure."
+      },
+      {
+        "target": "rule-15-29",
+        "relation": "explicit",
+        "reason": "No units allocated."
+      },
+      {
+        "target": "rule-15-8",
+        "relation": "explicit",
+        "reason": "Results affecting withheld units."
+      },
+      {
+        "target": "rule-14-26",
+        "relation": "explicit",
+        "reason": "No double use of a TOE point."
+      },
+      {
+        "target": "rule-10-32",
+        "relation": "context",
+        "reason": "Exempt forces."
+      },
+      {
+        "target": "rule-10-34",
+        "relation": "context",
+        "reason": "Holding Off minimum."
+      },
+      {
+        "target": "rule-12-18",
+        "relation": "context",
+        "reason": "Forward guns require ratings and ammunition."
+      },
+      {
+        "target": "rule-13-1",
+        "relation": "context",
+        "reason": "Cohesion limit."
+      },
+      {
+        "target": "rule-13-28",
+        "relation": "context",
+        "reason": "Retreated units remain exposed."
+      },
+      {
+        "target": "rule-14-12",
+        "relation": "context",
+        "reason": "Direction of fire and retreat exception."
+      },
+      {
+        "target": "rule-14-13",
+        "relation": "context",
+        "reason": "Back artillery excluded."
+      },
+      {
+        "target": "rule-14-23",
+        "relation": "context",
+        "reason": "Reassignment when no armor present."
+      },
+      {
+        "target": "rule-15-1",
+        "relation": "context",
+        "reason": "Close Assault eligibility."
+      },
+      {
+        "target": "rule-15-23",
+        "relation": "context",
+        "reason": "One Close Assault or Probe per Enemy hex per segment."
+      },
+      {
+        "target": "rule-15-24",
+        "relation": "context",
+        "reason": "Adjacent origins and multiple targets."
+      },
+      {
+        "target": "rule-15-94",
+        "relation": "context",
+        "reason": "Probe disclosure may wait until after assault."
+      },
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Only totals normally revealed in land combat."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Specific unit-type disclosures during fire and assault."
+      },
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Artillery in §12 includes units with Barrage-rated TOE."
+      },
+      {
+        "target": "addendum-14-0",
+        "relation": "addendum",
+        "reason": "Fire takes place in the non-Phasing hex. Either side may attack or defend."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Parenthesized Anti-Armor requires absence of non-parenthesized ratings, ignoring replacement points."
+      },
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Phasing TOE may split between hexes even within a single role."
+      },
+      {
+        "target": "rule-10-31",
+        "relation": "context",
+        "reason": "Qualifying Probe threshold."
+      },
+      {
+        "target": "rule-10-36",
+        "relation": "context",
+        "reason": "Failure to meet ZOC obligation."
+      },
+      {
+        "target": "rule-12-22",
+        "relation": "context",
+        "reason": "Barrage target eligibility."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Disclosure of firing hexes, target counts and classes."
+      },
+      {
+        "target": "rule-14-22",
+        "relation": "context",
+        "reason": "Combined fire and one attack per hex."
+      },
+      {
+        "target": "rule-15-22",
+        "relation": "context",
+        "reason": "Declaration of assault type and sequential resolution."
+      },
+      {
+        "target": "rule-15-26",
+        "relation": "context",
+        "reason": "Subtract defense from offense."
+      },
+      {
+        "target": "rule-15-16",
+        "relation": "context",
+        "reason": "Withheld defensive TOE still count for percentage losses."
+      },
+      {
+        "target": "rule-15-93",
+        "relation": "context",
+        "reason": "Probe results."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships always historically identified."
+      }
+    ],
+    "addenda": [
+      "addendum-3-6",
+      "addendum-3-62",
+      "addendum-12-0",
+      "addendum-14-0",
+      "addendum-14-15",
+      "addendum-14-27",
+      "addendum-12-23"
+    ],
+    "discrepancies": [
+      "The page break divides “un-” and “pinned”. The general rule calls §13 Retreat Before Combat as well as Retreat Before Assault.",
+      "September 1979 scan p. 1, middle column, §10.3 explicitly exempts the non-Phasing player. §12.44 there specifies individual battalion-equivalent targets, not a division or whole hex.",
+      "September p. 1 right, §15.56 adds zero defense and a two-column right shift for an all-Pinned defense. Compare §15.29 before inferring automatic retreat from absence of assignments."
+    ],
+    "issues": [
+      {
+        "id": "no-defense",
+        "reading": "assault",
+        "description": "§15.29 orders retreat for no defensive allocation for any reason. September §15.56 instead describes an assault on all-Pinned defenders.",
+        "alternatives": [
+          "Apply the no-allocation retreat.",
+          "Resolve against zero with the September shift when all defenders are Pinned."
+        ],
+        "impact": "Determines whether to resolve the assault and apply losses or impose retreat and disorganization.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-6",
+          "addendum-3-62",
+          "addendum-12-0",
+          "addendum-14-0",
+          "addendum-14-15",
+          "addendum-14-27"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "probe-announcement",
+        "reading": "allocation",
+        "description": "Secret pre-fire allocation coexists with §15.22 calling for declaration of assault type and §15.94 allowing delayed Probe announcement.",
+        "alternatives": [
+          "Announce the type before resolving the assault.",
+          "Allow the Probing side to defer its announcement until after resolution."
+        ],
+        "impact": "Determines what the defender knows at resolution and when Probe status becomes public.",
+        "proposed": null,
+        "addenda": [
+          "addendum-3-6",
+          "addendum-3-62",
+          "addendum-12-0",
+          "addendum-14-0",
+          "addendum-14-15",
+          "addendum-14-27",
+          "addendum-12-23"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-1": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          321,
+          207,
+          450
+        ],
+        "verbatim": "[11.1] UNIT COMBAT CHARACTERISTICS There are seven Land Unit Combat characteristics: Barrage, Vulnerability, Anti-Armor, Armor Protection, Offensive Close Assault, Defensive Close Assault, and Anti-Aircraft. (The individual OA Sheets carry all the information for each unit in the game; the unit counters do not carry this information.) Every Land unit has been given a Rating (or a Factor used to multiply by TOE Strength) of its capabilities and relative strength in each of these areas. (See Designer’s Notes for a discussion of how these ratings were arrived at). These are described in Case 3.5.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ratings",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The seven characteristics are Barrage, Vulnerability, Anti-Armor, Armor Protection, Offensive Close Assault, Defensive Close Assault and Anti-Aircraft. Look up unit ratings or factors on the OA Sheets. Counters omit them.",
+        "scope": "Land units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The following cases distinguish which units possess particular ratings."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-5",
+        "relation": "explicit",
+        "reason": "Description of ratings. Designer’s Notes are also mentioned without a numbered case."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-11": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          452,
+          207,
+          480
+        ],
+        "verbatim": "[11.11] The Barrage Rating is the measure of a unit’s ability to engage in long-range indirect fire. Only Artillery units possess a Barrage rating.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "indirect",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Barrage measures long-range indirect fire. Only Artillery has this rating in the terminology of this case.",
+        "scope": "Barrage Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "At-press §12.0 uses artillery for any unit with Barrage-rated TOE within that section."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "Functional artillery definition for Barrage."
+      },
+      {
+        "target": "rule-12-0",
+        "relation": "context",
+        "reason": "Includes combat or HQ units with the rating and ammunition."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-12": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          482,
+          207,
+          537
+        ],
+        "verbatim": "[11.12] The Vulnerability Rating is an abstraction of a Gun unit’s susceptibility to Close Assault, or how far back from the front it can operate without being affected by direct fire. All Guns — i.e., Artillery and Anti-Tank units — possess Vulnerability Ratings.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "guns",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "All Guns, including Artillery and Anti-Tank, have Vulnerability Ratings. These reflect susceptibility to Close Assault and distance from direct fire.",
+        "scope": "Gun Vulnerability",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-18",
+        "relation": "context",
+        "reason": "Offensive Close Assault halves artillery Vulnerability, rounding up."
+      },
+      {
+        "target": "rule-12-19",
+        "relation": "context",
+        "reason": "Anti-Armor role sets artillery Vulnerability to 2."
+      },
+      {
+        "target": "rule-15-84",
+        "relation": "context",
+        "reason": "Forward and Overrun gun losses."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-13": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          539,
+          207,
+          567
+        ],
+        "verbatim": "[11.13] The Anti-Armor Rating is a measure of a unit’s ability to engage in direct fire with and destroy opposing Armored units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "direct",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Anti-Armor measures direct fire against opposing Armored units and the ability to destroy them.",
+        "scope": "Anti-Armor Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Restricts use of parenthesized Anti-Armor ratings when ordinary ratings are present."
+      }
+    ],
+    "addenda": [
+      "addendum-14-15"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-14": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          569,
+          207,
+          624
+        ],
+        "verbatim": "[11.14] Armor Protection is a measure of a unit’s armor, its strength and thickness vis a vis opposing Anti-Armor Ratings. Units that have Armor Protection Ratings are usually limited to Tanks, Recce and Armored Car units, and Self-Propelled Artillery.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "protection",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Armor Protection measures armor strength and thickness relative to enemy Anti-Armor. Typical bearers are Tanks, Recce, Armored Cars and Self-Propelled Artillery.",
+        "scope": "Armor Protection Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The list is qualified by “usually”."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-42",
+        "relation": "context",
+        "reason": "Absorption of Damage Points."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "Printed self-propelled gun formula is challenged by September §14.47."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 p. 1 right, §14.47 replaces combined Armor Protection and Vulnerability for SP guns with ordinary Armor Protection. A gun barraging Back cannot absorb or be affected by Anti-Armor fire."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-15": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          626,
+          207,
+          664
+        ],
+        "verbatim": "[11.15] The two Close Assault Ratings are a measure of a unit’s ability to perform (Offensive Assault) and defend against (Defensive Assault) Close Assault combat.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "offense",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Offensive Assault measures ability to conduct Close Assault.",
+        "scope": "Offensive Close Assault Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "defense",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Defensive Assault measures ability to defend against Close Assault.",
+        "scope": "Defensive Close Assault Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-16": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          665,
+          207,
+          712
+        ],
+        "verbatim": "[11.16] The AA Rating of a unit is its ability to shoot down planes. For the most part, only AA/Flak units have this rating, but it can be found on other units. E.g., some Tanks have AA/Flak capability, as do some HQ units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "air",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "AA measures ability to shoot down aircraft. AA/Flak units usually have it, and some Tanks and HQ units also possess it.",
+        "scope": "Anti-Aircraft Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-37",
+        "relation": "context",
+        "reason": "AA uses Raw Points directly."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-2": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          712,
+          207,
+          730
+        ],
+        "verbatim": "[11.2] CAPABILITY POINT EXPENDITURES FOR COMBAT",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "This heading groups combat Capability Point expenditures.",
+        "scope": "§§11.21–11.27",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-24",
+        "relation": "context",
+        "reason": "Segment caps."
+      },
+      {
+        "target": "rule-11-25",
+        "relation": "context",
+        "reason": "Hex-wide application."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-21": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "condition",
+        "page": 19,
+        "column": 1,
+        "box_pt": [
+          32,
+          730,
+          207,
+          757
+        ],
+        "verbatim": "[11.21] A non-Phasing unit expends three CP’s if it undergoes an attack. Exception: see Case 11.27. This will occur under the following circumstances:",
+        "confidence": "high"
+      },
+      {
+        "id": "events",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          32,
+          394,
+          98
+        ],
+        "verbatim": "a. If it Barrages an Enemy (Phasing) unit; or b. If it undergoes any form of Assault (Anti-Tank, Close) except Probe (2 CP’s). This includes the situation where a unit Retreats Before Assault into a Friendly hex that is later assaulted. c. If it undergoes a Holding Off Barrage (see Case 10.3).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "fire",
+        "readings": [
+          "condition",
+          "events"
+        ],
+        "modality": "requirement",
+        "normalized": "Charge three CP for this listed circumstance.",
+        "scope": "non-Phasing unit in combat",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Fires a Barrage at a Phasing unit"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "non-Phasing unit in combat"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probe costs two under this case.",
+          "§11.27 reduces qualifying defense to one.",
+          "§11.24 caps the segment total."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "assault",
+        "readings": [
+          "condition",
+          "events"
+        ],
+        "modality": "requirement",
+        "normalized": "Charge three CP for this listed circumstance.",
+        "scope": "non-Phasing unit in combat",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Undergoes an Anti-Tank or Close Assault, including in a Friendly hex entered by Retreat Before Assault and subsequently assaulted"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "non-Phasing unit in combat"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probe costs two under this case.",
+          "§11.27 reduces qualifying defense to one.",
+          "§11.24 caps the segment total."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "holding",
+        "readings": [
+          "condition",
+          "events"
+        ],
+        "modality": "requirement",
+        "normalized": "Charge three CP for this listed circumstance.",
+        "scope": "non-Phasing unit in combat",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Undergoes a Holding Off Barrage"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "non-Phasing unit in combat"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probe costs two under this case.",
+          "§11.27 reduces qualifying defense to one.",
+          "§11.24 caps the segment total."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "probe",
+        "readings": [
+          "events"
+        ],
+        "modality": "requirement",
+        "normalized": "Defense against a Probe costs two CP.",
+        "scope": "defending unit under Probe",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Undergoes Probe"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "defending unit under Probe"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§15.96 charges no defense CP if the Final Adjusted Differential is worse than −3."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-27",
+        "relation": "explicit",
+        "reason": "One-CP full assault defense."
+      },
+      {
+        "target": "rule-10-3",
+        "relation": "explicit",
+        "reason": "Holding Off."
+      },
+      {
+        "target": "rule-15-96",
+        "relation": "context",
+        "reason": "Zero defense CP against the specified unsuccessful Probe."
+      },
+      {
+        "target": "rule-13-28",
+        "relation": "context",
+        "reason": "Subsequent exposure after retreat."
+      },
+      {
+        "target": "rule-11-24",
+        "relation": "context",
+        "reason": "Per-segment ceiling."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "ordinary-barrage",
+        "reading": "events",
+        "description": "The opening says an attack costs three, while the list names only Holding Off as incoming Barrage.",
+        "alternatives": [
+          "Any incoming Barrage counts as an attack.",
+          "Only the listed triggers count, including Holding Off but excluding an ordinary incoming Barrage alone."
+        ],
+        "impact": "Determines CP for a non-Phasing hex subjected only to ordinary Barrage.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-22": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          100,
+          394,
+          195
+        ],
+        "verbatim": "[11.22] A Phasing unit expends five CP’s to perform any form of attack, other than a Probe. It can never expend more than five CP’s in a given Combat, although if it engages in a different (new) round of combat after completing the first round of combat it will (possibly) expend more CP’s. The following is a list of circumstances under which a combat unit expends 5 CP’s to attack: 1. It Barrages an Enemy unit; or 2. It engages in Anti-Armor or Close Assault.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "attack",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A Phasing unit pays five CP for firing a Barrage, engaging in Anti-Armor or making a Close Assault.",
+        "scope": "Phasing unit per combat",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Performs any listed attack"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Phasing unit per combat"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probe under §11.23"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "ceiling",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not exceed five CP in a single combat. A different round after completion may entail further CP.",
+        "scope": "Phasing unit per combat",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Within a combat and on starting a new round",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Multiple activities do not stack above five."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§11.24 also caps the whole segment."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-24",
+        "relation": "context",
+        "reason": "Segment ceiling across combats."
+      },
+      {
+        "target": "rule-11-23",
+        "relation": "context",
+        "reason": "Probe and incoming Barrage."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-23": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          197,
+          394,
+          240
+        ],
+        "verbatim": "[11.23] A Phasing unit expends fewer than 5 CP’s under the following circumstances: 1. It Probes an Enemy unit (2 CP’s), or 2. It undergoes Barrage (3 CP’s).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "probe",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A Phasing unit pays two CP to Probe.",
+        "scope": "Phasing unit making a Probe",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Probes an Enemy unit"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "2",
+            "unit": "CP",
+            "per": "Phasing unit making a Probe"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Same-hex Barrage under §11.26"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "barraged",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "A Phasing unit pays three CP for undergoing Barrage.",
+        "scope": "Phasing unit under Barrage",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Receives Barrage"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "Phasing unit under Barrage"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Subject to the overall segment cap."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-26",
+        "relation": "context",
+        "reason": "Barrage by units in the probing hex."
+      },
+      {
+        "target": "rule-11-24",
+        "relation": "context",
+        "reason": "Cap on multiple activities."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "mixed",
+        "reading": "body",
+        "description": "No combination rule here specifies how to charge a unit both Probing and receiving Barrage.",
+        "alternatives": [
+          "Add two and three within the five-CP cap.",
+          "Charge only the greater applicable expenditure."
+        ],
+        "impact": "Changes Phasing CP used in a mixed segment.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-24": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          241,
+          394,
+          295
+        ],
+        "verbatim": "[11.24] A non-Phasing unit never expends more than three CP’s in combat in a given Combat Segment, regardless of what happens to it in that Segment. A Phasing unit never expends more than five CP’s in a given Combat Segment. See Case 11.27.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "defense",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Combat expenditures cannot exceed 3 CP for the unit in one Combat Segment, regardless of events.",
+        "scope": "Non-Phasing unit per Combat Segment",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Ceiling of 3 CP"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§11.27 gives a lower defense cost."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "attack",
+        "readings": [
+          "body"
+        ],
+        "modality": "prohibition",
+        "normalized": "Combat expenditures cannot exceed 5 CP for the unit in one Combat Segment, regardless of events.",
+        "scope": "Phasing unit per Combat Segment",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Ceiling of 5 CP"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§11.27 gives a lower defense cost."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-27",
+        "relation": "explicit",
+        "reason": "Reduced defense expenditure."
+      },
+      {
+        "target": "rule-13-21",
+        "relation": "context",
+        "reason": "Voluntary Retreat Before Assault uses movement CP."
+      },
+      {
+        "target": "rule-13-23",
+        "relation": "context",
+        "reason": "Adjacent retreaters may expend as many CP as desired."
+      },
+      {
+        "target": "rule-11-22",
+        "relation": "context",
+        "reason": "New combat rounds may entail more CP."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "retreat-costs",
+        "reading": "body",
+        "description": "§11.0 lists retreat as a combat activity. §§13.21–24 treat it as movement with distinct limits.",
+        "alternatives": [
+          "Cap only combat charges, accounting for retreat movement separately.",
+          "Include retreat expenditures in the non-Phasing combat ceiling."
+        ],
+        "impact": "Changes available retreat distance and CP when a retreating unit is subsequently attacked.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-25": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          298,
+          394,
+          407
+        ],
+        "verbatim": "[11.25] CP expenditures apply to all units in a hex, even if certain units did not participate in combat in any way. This applies to Phasing and non-Phasing units. Thus, if the Commonwealth Player Close Assaults with his entire 7th Armored Division, but chooses to withhold the 1st KRRC, the entire division expends five CP’s, including the non-participating 1st KRRC. Concurrently, if the Artillery units of the 7th Armored Division had barraged Enemy units and then the 7th Armored did nothing else, the entire division (if it were all in the same hex) would still expend 5 CP’s.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "hex",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply the combat expenditure to every unit in the hex on either side, including nonparticipants.",
+        "scope": "Each affected hex",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Withholding does not save CP for units sharing the hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "krrc",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "The Commonwealth 7th Armored Division Close Assaults while withholding 1st KRRC. The whole division including 1st KRRC pays five CP.",
+        "scope": "unit in the example hex",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "unit in the example hex"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "If only its artillery Barrages and the entire 7th Armored occupies one hex, all its units still pay five CP.",
+        "scope": "unit in the example hex",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Entire division in one hex"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "unit in the example hex"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-26": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          409,
+          394,
+          473
+        ],
+        "verbatim": "[11.26] Generally, Phasing units will expend 5 CP’s and non-Phasing units 3 CP’s in a given combat Segment, except where a Phasing unit chooses to Probe. However, remember, if units in the hex with the Probing units Barrage the Enemy units those units expend 5 CP’s, regardless of the Probe attempt.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "phasing",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The usual combat expenditure is 5 CP.",
+        "scope": "Phasing unit per Combat Segment",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "Phasing unit per Combat Segment"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probe",
+          "Specific exceptions in §§11.21–27"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "non-phasing",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The usual combat expenditure is 3 CP.",
+        "scope": "Non-Phasing unit per Combat Segment",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "Non-Phasing unit per Combat Segment"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probe",
+          "Specific exceptions in §§11.21–27"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "mixed",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Barrage by units sharing the probing hex entails five CP despite the Probe.",
+        "scope": "unit subject to the same-hex Barrage charge",
+        "actor": [
+          "Phasing unit"
+        ],
+        "timing": "Combat Segment",
+        "preconditions": [
+          "Units in the probing hex Barrage the Enemy"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "5",
+            "unit": "CP",
+            "per": "unit subject to the same-hex Barrage charge"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-25",
+        "relation": "context",
+        "reason": "All units in the hex pay, even nonparticipants."
+      },
+      {
+        "target": "rule-11-23",
+        "relation": "context",
+        "reason": "Ordinary Probe expenditure."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "those-units",
+        "reading": "body",
+        "description": "“Those units” may refer narrowly to the firing units or to the entire probing hex under §11.25.",
+        "alternatives": [
+          "Only the firing units pay five.",
+          "All units in that hex pay five."
+        ],
+        "impact": "Determines what the probing units pay when other units fire.",
+        "proposed": "Apply §11.25 throughout the hex pending review.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-27": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          475,
+          394,
+          511
+        ],
+        "verbatim": "[11.27] A unit defending against a full (non-Probe) Close Assault in which the final Assault Differential is minus four or worse expends only one CP to defend.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "defend",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Defense costs only one CP when the final Assault Differential is −4 or worse.",
+        "scope": "unit defending against full Close Assault",
+        "actor": [
+          "Non-Phasing unit"
+        ],
+        "timing": "On determining final Assault Differential",
+        "preconditions": [
+          "Full Close Assault",
+          "Final differential −4 or worse"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "1",
+            "unit": "CP",
+            "per": "unit defending against full Close Assault"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Probes excluded"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-26",
+        "relation": "context",
+        "reason": "Basic differential is attacking minus defending strength."
+      },
+      {
+        "target": "rule-15-27",
+        "relation": "context",
+        "reason": "Column adjustments yield the adjusted differential."
+      },
+      {
+        "target": "rule-15-96",
+        "relation": "context",
+        "reason": "Separate Probe exception."
+      },
+      {
+        "target": "rule-11-21",
+        "relation": "context",
+        "reason": "General three-CP triggers."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "other-actions",
+        "reading": "body",
+        "description": "One CP is charged “to defend” but the same unit may also have fired a Barrage.",
+        "alternatives": [
+          "Reduce the entire combat expenditure to one.",
+          "Reduce only defense, retaining any separate three-CP trigger within the cap."
+        ],
+        "impact": "Changes expenditure when defense and firing coincide.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-3": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          513,
+          394,
+          614
+        ],
+        "verbatim": "[11.3] CALCULATION OF COMBAT STRENGTHS The Combat Strengths of a unit for a given function (Assault, Anti-Tank, etc.) are stated in Actual Strength Points, which are arrived at by multiplying the TOE Strength by the Combat Rating for that particular function and then dividing this Raw Strength by ten (except for A.A). This does not apply to a unit’s Armor Protection or Vulnerability Ratings, which remain constant and are applied and used differently.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "raw",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Multiply TOE Strength by the applicable Combat Rating to obtain Raw Strength for the function.",
+        "scope": "Unit combat function",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Armor Protection and Vulnerability are separate ratings."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "actual",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Divide Raw Strength by ten for Actual Strength Points.",
+        "scope": "Ordinary combat strength",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "AA uses Raw Strength directly.",
+          "Armor Protection and Vulnerability do not scale with TOE.",
+          "§11.33 gives a small-force exception.",
+          "§11.32 prints a different operator."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "constant",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Armor Protection and Vulnerability remain constant with respect to the TOE conversion.",
+        "scope": "Loss ratings",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Role-specific Vulnerability changes under §§12.18–19."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-32",
+        "relation": "context",
+        "reason": "Conflicting printed formula and September correction."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Total before dividing."
+      },
+      {
+        "target": "rule-11-37",
+        "relation": "context",
+        "reason": "AA exception."
+      },
+      {
+        "target": "rule-11-38",
+        "relation": "context",
+        "reason": "Loss ratings."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-31": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          615,
+          394,
+          679
+        ],
+        "verbatim": "[11.31] The relative strength value of units during combat (with some exceptions noted’below) is expressed in Actual Stength Points. These Actual Points are either applied directly to a hex or unit (as in Barrage or Anti-Armor) or compared with the Enemy forces (as in Close Assault or Probe). Case 12.54 is a minor exception to this rule.",
+        "confidence": "medium"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "direct",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Apply Actual Points directly against a hex or unit in Barrage and Anti-Armor.",
+        "scope": "Direct application",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§12.54 uses Raw Barrage Points for Supply Dumps or Air Facilities on the Air Bombardment Table."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "compare",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Compare opposing strengths in Close Assault or Probe using Actual Points.",
+        "scope": "Opposed comparison",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§11.33 treats small Raw totals as Actual when both sides qualify."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-54",
+        "relation": "explicit",
+        "reason": "Raw rather than Actual for specific facility targets."
+      },
+      {
+        "target": "rule-11-33",
+        "relation": "context",
+        "reason": "Small-force comparison."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The print has “Stength” and a small raised mark between “noted” and “below”, represented here by ’. Its exact shape is unclear."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-32": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          682,
+          394,
+          728
+        ],
+        "verbatim": "[11.32] The formula for arriving at the Actual Strength of a unit is as follows: Combat Rating × TOE Strength used + 10 = Actual Strength Points. Players should round any decimals to the nearest whole number: 11.4 = 11, 11.5 = 12.",
+        "confidence": "high"
+      },
+      {
+        "id": "barrage",
+        "page": 97,
+        "column": 1,
+        "box_pt": [
+          38,
+          258,
+          318,
+          357
+        ],
+        "verbatim": "[11.4] LAND COMBAT CALCULATIONS SUMMARY Barrage: Raw Barrage Points = Sum of the various Ratings × the respective assigned TOE Strength Points Actual Barrage Points = Raw Points ÷ 10 Ability to combine to attack a single target is affected by whether the barraging unit is Forward or Back and/or Italian. Terrain may benefit the target.",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "page": 97,
+        "column": 1,
+        "box_pt": [
+          37,
+          372,
+          282,
+          465
+        ],
+        "verbatim": "Anti-armor: Raw Anti-armor Points = Sum of the various Ratings × the respective assigned TOE Strength Points Actual Anti-armor Point = Raw Points ÷ 10 Terrain may benefit either Player. Minefields benefit the non-Phasing Player. Non-phasing Player is benefitted by the Phasing Player’s forces having to enter the Non-Phasing Player’s hex.",
+        "confidence": "high"
+      },
+      {
+        "id": "close",
+        "page": 97,
+        "column": 2,
+        "box_pt": [
+          341,
+          258,
+          585,
+          466
+        ],
+        "verbatim": "Close Assault Raw Close Assault Points = Sum of the Various respective Offensive or Defensive Ratings × the respective assigned TOE Strength Points Phasing Player may be restricted because he is performing a Probe Either Player’s Ratings may be reduced because their tank TOE Strength Points are not involved in a Combined Arms attack. Actual Close Assault Points = Raw Points ÷ 10 Terrain may benefit either Player. Morale may benefit either Player. Organizational size of the units involved may benefit either Player. 2:1 superiority in Raw Close Assault Points may benefit either Player. Minefields may benefit the non-Phasing Player. Engineer Units may benefit the Phasing Player.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "print",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "The printed expression is (Combat Rating × TOE Strength used) + 10 = Actual Strength Points. The operator is disputed.",
+        "scope": "Literal §11.32 formula",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "low"
+      },
+      {
+        "id": "round",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Round decimals to the nearest whole point. The examples round 11.4 to 11 and 11.5 to 12.",
+        "scope": "Actual Strength Points",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "After conversion",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "summary",
+        "readings": [
+          "barrage",
+          "anti-armor",
+          "close"
+        ],
+        "modality": "definition",
+        "normalized": "For each activity sum each applicable rating times its assigned TOE Strength Points, then divide the Raw total by ten. Use the respective Offensive or Defensive ratings for Close Assault.",
+        "scope": "§11.4 Barrage, Anti-armor and Close Assault calculations",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combine",
+        "readings": [
+          "barrage"
+        ],
+        "modality": "definition",
+        "normalized": "Forward or Back position and Italian status affect combination against one target. Terrain may benefit the target.",
+        "scope": "§11.4 Barrage modifiers",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "At-press §12.46 excludes Trucks from terrain benefits."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "anti-modifiers",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "definition",
+        "normalized": "Terrain may favor either side. Minefields and the requirement for Phasing forces to enter the non-Phasing hex favor the non-Phasing Player.",
+        "scope": "§11.4 Anti-armor modifiers",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§14.33 uses the best in-hex effect, including fortifications, plus applicable hexside effects. §14.34 prohibits certain fire across uncrossed terrain."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "restrictions",
+        "readings": [
+          "close"
+        ],
+        "modality": "definition",
+        "normalized": "A Probe may restrict the Phasing Player. Either side may face reduced ratings for tanks lacking Combined Arms support.",
+        "scope": "§11.4 Close Assault limitations",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§15.4 describes a reduction to Actual strength."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "close-modifiers",
+        "readings": [
+          "close"
+        ],
+        "modality": "definition",
+        "normalized": "Terrain, morale, organizational size and 2:1 Raw superiority may favor either side. Minefields may favor the non-Phasing Player and engineers the Phasing Player.",
+        "scope": "§11.4 Close Assault modifiers",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§15.51 gives the side with at least twice the opposing Raw strength a two-column shift, subject to §15.54."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-3",
+        "relation": "context",
+        "reason": "Division by ten in prose."
+      },
+      {
+        "target": "rule-11-33",
+        "relation": "context",
+        "reason": "Raw threshold."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Divide the aggregate."
+      },
+      {
+        "target": "rule-11-35",
+        "relation": "context",
+        "reason": "90th Leichte examples."
+      },
+      {
+        "target": "rule-12-14",
+        "relation": "context",
+        "reason": "Italian coordination limits."
+      },
+      {
+        "target": "rule-15-4",
+        "relation": "context",
+        "reason": "Combined arms penalty applies to Actual points."
+      },
+      {
+        "target": "rule-15-51",
+        "relation": "context",
+        "reason": "Raw superiority adjusts columns."
+      },
+      {
+        "target": "rule-15-26",
+        "relation": "incoming",
+        "reason": "September 1979 p. 1 right corrects the fourth-line reference to §§11.32 and 11.35."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefit under Barrage."
+      },
+      {
+        "target": "rule-14-33",
+        "relation": "context",
+        "reason": "Interaction between in-hex and hexside effects."
+      },
+      {
+        "target": "rule-14-34",
+        "relation": "context",
+        "reason": "Restrictions on fire across ridges, slopes and escarpments."
+      },
+      {
+        "target": "rule-15-54",
+        "relation": "context",
+        "reason": "Lone unit with no Defensive Close Assault Rating."
+      }
+    ],
+    "addenda": [
+      "addendum-12-46"
+    ],
+    "discrepancies": [
+      "September 1979 grog.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), p. 1 middle column [218, 665, 391, 683] pt: [11.32] (correction) The “+” in the third line should be a “×”. No direct §11 correction appears in the at-press addenda."
+    ],
+    "issues": [
+      {
+        "id": "operator",
+        "reading": "body",
+        "description": "The supplied p. 19 third line shows + 10. September explicitly substitutes ×. All three p. 97 §11.4 formulas and §§11.3, 11.34–35 support ÷ 10.",
+        "alternatives": [
+          "Add ten to the product as printed.",
+          "Multiply the product by ten as directed in September.",
+          "Divide the Raw total by ten as in the prose, chart and examples."
+        ],
+        "impact": "For 108 Raw the readings yield 118, 1080 or 11 rounded Actual Points.",
+        "proposed": "Division fits the examples, pending adjudication of the explicit correction.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "combined-arms",
+        "reading": "close",
+        "description": "§11.4 mentions reduced Ratings while §15.4 reduces Actual tank strength. September p. 1 right corrects the first unsupported-tank example to one.",
+        "alternatives": [
+          "Reduce ratings before conversion.",
+          "Reduce Actual Points after conversion per §15.4."
+        ],
+        "impact": "Changes the stage and magnitude of the unsupported-tank penalty.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-33": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "threshold",
+        "page": 19,
+        "column": 2,
+        "box_pt": [
+          218,
+          729,
+          394,
+          757
+        ],
+        "verbatim": "[11.33] A unit that has less than .5 Actual Points (or, to state it differently, has only four or less Raw Points) has an Actual Strength of zero (0).",
+        "confidence": "high"
+      },
+      {
+        "id": "small",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          32,
+          576,
+          87
+        ],
+        "verbatim": "However, if both sides of a Close Assault or Probe have less than ten Raw Points Players should use the Raw Points as if they were Actual Points. See also Case 15.51. Raw Points are the numbers arrived at by multiplying the Combat Rating by the TOE Strength.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "zero",
+        "readings": [
+          "threshold"
+        ],
+        "modality": "consequence",
+        "normalized": "Below one-half Actual Point, equivalently four or fewer Raw Points, a unit has zero Actual Strength.",
+        "scope": "Unit strength",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Less than 1/2 Actual Point"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Zero Actual Strength"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Both sides below ten Raw in Close Assault or Probe."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "exception",
+        "readings": [
+          "small"
+        ],
+        "modality": "guidance",
+        "normalized": "Use Raw Points as Actual Points when each side has fewer than ten Raw Points. Raw equals Combat Rating times TOE Strength.",
+        "scope": "Close Assault or Probe",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Before comparison",
+        "preconditions": [
+          "Both sides below ten Raw"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-51",
+        "relation": "explicit",
+        "reason": "At least twice the opposing Raw strength shifts two columns, subject to §15.54."
+      },
+      {
+        "target": "rule-11-34",
+        "relation": "context",
+        "reason": "Totaling before division."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "threshold-order",
+        "reading": "threshold",
+        "description": "The zero threshold is stated for a unit while §11.34 aggregates all Raw Points before division.",
+        "alternatives": [
+          "Drop individual contributions of four Raw or fewer before totaling.",
+          "Retain all Raw contributions and apply the threshold only after totaling."
+        ],
+        "impact": "Multiple small contributions can jointly reach a whole Actual Point.",
+        "proposed": "Retain all Raw Points per §11.34 pending review.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-11-34": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          89,
+          576,
+          126
+        ],
+        "verbatim": "[11.34] All Raw Points are totaled before dividing by 10 for Actual Strength. This applies for units within a hex as well as units attacking from different hexes (against the same target).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "aggregate",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Total all Raw Points before division by ten, both within a hex and across attacking hexes against the same target.",
+        "scope": "Combined strength against one target",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Before conversion and rounding",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Combination must be permitted for the activity.",
+          "§11.33 small opposing forces",
+          "§11.37 AA"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-13",
+        "relation": "context",
+        "reason": "Forward artillery coordination."
+      },
+      {
+        "target": "rule-12-14",
+        "relation": "context",
+        "reason": "Italian restriction."
+      },
+      {
+        "target": "rule-12-16",
+        "relation": "context",
+        "reason": "Back guns cannot coordinate or split."
+      },
+      {
+        "target": "rule-14-22",
+        "relation": "context",
+        "reason": "Combined Anti-Armor fire against one hex."
+      },
+      {
+        "target": "rule-15-24",
+        "relation": "context",
+        "reason": "Multi-hex Close Assault."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-35": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "division",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          128,
+          576,
+          201
+        ],
+        "verbatim": "[11.35] As an example, we will demonstrate how to determine a variety of combat strengths for an entire Division, using the German 90th Leichte Division as an example (see the OA Sheets for this unit). We will assume the unit is at full strength and that all units assigned are currently attached to the division and that there are no other units attached.",
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          203,
+          576,
+          358
+        ],
+        "verbatim": "The Axis Player wishes to use the Artillery in the 90th to Barrage the enemy; it has the 361 Artillery Battalion and the 190th Artillery Rgt. to do this. The 361 has 3 TOE points of 9-rating Barrage, or 27 Raw Points. The 190 has 3 TOE of 18 Rating Barrage plus 3 TOE points of 9-Rating Barrage, for a total of 81 Raw points (27 + 54 = 81). Thus a combined total of 108 Raw Barrage Points is available, which equals 11 Actual Barrage Points (108 ÷ 10 = 10.8, rounded up to 11). The 90th may now Barrage with those 11 Actual Points against the enemy. The Axis Player could also split up its TOE Strength if he wishes, using 2 TOE points of the 361st (or 2 Actual Points) against one unit and the other TOE point against a different unit. There are restrictions involved, and the Section on Barrage (12.0) covers them all.",
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          360,
+          576,
+          496
+        ],
+        "verbatim": "Skipping to Close Assault — for demonstration purposes — we see that the 90th Leichte has seven Infantry Battalions: the entire 155th Schutzen Regt. (3 battalions), the two battalions of the 361st Afrika Regt plus the III/225 and the III/347 Battalions. The 155th provides 42 Raw Points, the 361st provides 9 Raw Points (it would provide 18 on defense) and the two odd battalions an additional 14, for a grand total of 65 Raw Offensive Close Assault Points (excluding any Artillery firing in Assault), or 7 Actual Points (6.5 rounded up). As above, these points could be split, by dividing the TOE points, or assigning different battalions to assault different hexes, etc. Each separate Close Assault is determined individually.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "setup",
+        "readings": [
+          "division"
+        ],
+        "modality": "example",
+        "normalized": "Assume the German 90th Leichte Division at full strength with all assigned units attached and no others attached.",
+        "scope": "90th Leichte OA example",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "barrage",
+        "readings": [
+          "division",
+          "artillery"
+        ],
+        "modality": "example",
+        "normalized": "361 Artillery Battalion gives 3 × 9 = 27 Raw. The 190th Artillery Regiment gives 3 × 18 plus 3 × 9 = 81 Raw. Together 108 Raw ÷ 10 = 10.8, rounded to 11 Actual Barrage Points.",
+        "scope": "Combined divisional Barrage",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "split",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "example",
+        "normalized": "Two TOE of the 361st may supply two Actual Points against one unit and the remaining TOE may target another, subject to §12.0.",
+        "scope": "Split Barrage illustration",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Combine fire",
+          "Split eligible fire by TOE"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "composition",
+        "readings": [
+          "infantry"
+        ],
+        "modality": "example",
+        "normalized": "Seven infantry battalions comprise three of 155th Schutzen, two of 361st Afrika, III/225 and III/347.",
+        "scope": "90th Leichte infantry",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "close",
+        "readings": [
+          "infantry"
+        ],
+        "modality": "example",
+        "normalized": "The 155th gives 42 Raw, the 361st 9 on offense (18 on defense), and the remaining two 14. Excluding artillery, 65 Raw yields 6.5 rounded to seven Actual Offensive Close Assault Points.",
+        "scope": "Offensive Close Assault illustration",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "separate",
+        "readings": [
+          "infantry"
+        ],
+        "modality": "example",
+        "normalized": "Split by TOE or allocate battalions to different hexes and determine each separate Close Assault individually.",
+        "scope": "Multiple Close Assaults",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [
+          "Divide TOE",
+          "Assign different battalions"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-0",
+        "relation": "explicit",
+        "reason": "Restrictions on splitting Barrage."
+      },
+      {
+        "target": "rule-12-15",
+        "relation": "context",
+        "reason": "Forward artillery may split."
+      },
+      {
+        "target": "rule-12-16",
+        "relation": "context",
+        "reason": "Back artillery may not split."
+      },
+      {
+        "target": "rule-15-24",
+        "relation": "context",
+        "reason": "Adjacency of multiple assault targets."
+      },
+      {
+        "target": "rule-11-32",
+        "relation": "context",
+        "reason": "Printed formula conflict."
+      },
+      {
+        "target": "addendum-14-27",
+        "relation": "addendum",
+        "reason": "Phasing TOE may split across hexes even within a single role."
+      },
+      {
+        "target": "rule-15-26",
+        "relation": "incoming",
+        "reason": "September p. 1 right changes the strength calculation reference to §§11.32 and 11.35."
+      }
+    ],
+    "addenda": [
+      "addendum-14-27"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-36": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          497,
+          576,
+          552
+        ],
+        "verbatim": "[11.36] It will behoove the Players to keep a running track of all Raw and Actual Point totals for his Parent organizations on his TOE Sheets, so he knows at a glance what is available and what his strengths are. These strengths are to be kept secret from opposing Players, revealed only upon attack.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "track",
+        "readings": [
+          "body"
+        ],
+        "modality": "guidance",
+        "normalized": "Keep running Raw and Actual totals for Parent organizations on TOE Sheets.",
+        "scope": "Parent organization strengths",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Ongoing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Private to own side",
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "secret",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Keep strengths secret from opposing Players and reveal only upon attack.",
+        "scope": "Strength totals",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Until attack",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Reveal combat totals on attack. Underlying unit contributions remain secret.",
+        "exceptions": [
+          "At-press §3.62 specifies limited participating type information."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "Parent Unit and Parent Formation terminology."
+      },
+      {
+        "target": "addendum-3-6",
+        "relation": "addendum",
+        "reason": "Land combat totals only."
+      },
+      {
+        "target": "addendum-3-61",
+        "relation": "addendum",
+        "reason": "No other knowledge unless expressly allowed."
+      },
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "Anti-Armor and Close Assault disclose specified types but not numbers or detailed loss allocations."
+      },
+      {
+        "target": "rule-15-22",
+        "relation": "context",
+        "reason": "Attack announcement and totals."
+      },
+      {
+        "target": "rule-15-94",
+        "relation": "context",
+        "reason": "Delayed Probe announcement."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1",
+      "addendum-3-6",
+      "addendum-3-61",
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-37": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          556,
+          576,
+          628
+        ],
+        "verbatim": "[11.37] AA/Flak Actual Points are calculated the same as other strengths, with one major difference. As with anti-armor, close assault, and barrage calculations, multiply the TOE Strength by the AA Rating. But do not divide by ten; the raw AA Points are the Actual AA Points. Thus, an AA unit with a rating of 4 and a strength of 2 would have 8 AA Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "aa",
+        "readings": [
+          "body"
+        ],
+        "modality": "requirement",
+        "normalized": "Multiply TOE Strength by AA Rating and use the Raw product directly as Actual AA Points. Do not divide by ten.",
+        "scope": "AA/Flak strength",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "On calculating AA strength",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "body"
+        ],
+        "modality": "example",
+        "normalized": "Rating 4 and strength 2 yield 8 AA Points.",
+        "scope": "AA/Flak example",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-11-3",
+        "relation": "context",
+        "reason": "Exception to the ordinary divisor."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-11-38": {
+    "author": "s10-land-combat-first-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "body",
+        "page": 19,
+        "column": 3,
+        "box_pt": [
+          401,
+          631,
+          576,
+          685
+        ],
+        "verbatim": "[11.38] The only combat ratings that do not use the above formula (multiplying by TOE Strength, etc.) are the Vulnerability and Armor Protection ratings. These ratings are used to determine the number of gun and armor losses and are discussed in Cases 14.42 and 15.85.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "losses",
+        "readings": [
+          "body"
+        ],
+        "modality": "definition",
+        "normalized": "Vulnerability and Armor Protection alone bypass multiplication by TOE Strength. They determine gun and armor losses.",
+        "scope": "Loss ratings",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Role adjustments to Vulnerability still apply."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-14-42",
+        "relation": "explicit",
+        "reason": "Armor Protection and damage absorption."
+      },
+      {
+        "target": "rule-15-85",
+        "relation": "explicit",
+        "reason": "Printed reference concerns captured losses and cites §§15.83–84."
+      },
+      {
+        "target": "rule-15-84",
+        "relation": "context",
+        "reason": "Gun loss provisions including Vulnerability."
+      },
+      {
+        "target": "rule-12-18",
+        "relation": "context",
+        "reason": "Offensive artillery Vulnerability adjustment."
+      },
+      {
+        "target": "rule-12-19",
+        "relation": "context",
+        "reason": "Anti-Armor role adjustment."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "gun-reference",
+        "reading": "body",
+        "description": "The printed gun-loss reference points to §15.85 on captures. §15.84 explicitly treats Vulnerability.",
+        "alternatives": [
+          "Follow §15.85 through its references to the underlying losses.",
+          "Read the direct gun-loss reference as §15.84."
+        ],
+        "impact": "Affects where to locate the Vulnerability calculation and distinguish it from capture conversion.",
+        "proposed": null,
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
