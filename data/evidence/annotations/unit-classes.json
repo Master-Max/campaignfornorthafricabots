@@ -1,0 +1,1271 @@
+{
+  "rule-3-2": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "heading",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          391,
+          625,
+          567,
+          637
+        ],
+        "verbatim": "[3.2] UNIT DIFFERENTIATION",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "heading"
+        ],
+        "modality": "commentary",
+        "normalized": "Introduces unit differentiation.",
+        "scope": "Section heading",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-21",
+        "relation": "context",
+        "reason": "Unit types under this heading."
+      },
+      {
+        "target": "rule-3-22",
+        "relation": "context",
+        "reason": "Target classes under this heading."
+      },
+      {
+        "target": "rule-3-23",
+        "relation": "context",
+        "reason": "Combat status under this heading."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-21": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "categories",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          391,
+          638,
+          567,
+          693
+        ],
+        "verbatim": "[3.21] Units are differentiated into the following categories: Infantry-Type, Tank-Type, Recce-Type, Artillery-Type, Anti-Tank-Type, Anti-Aircraft-Type, Headquarters, Engineers, Tank Recovery Squadrons, Squadron Ground Support Units, Dummy Tank Formations, and Trucks.",
+        "confidence": "high"
+      },
+      {
+        "id": "manifest",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          391,
+          693,
+          567,
+          729
+        ],
+        "verbatim": "The counters comprising each type are indicated in the Counter Manifest (4.22) with the exception of Dummy Tank Formations, which do not possess a counter.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "categories"
+        ],
+        "modality": "definition",
+        "normalized": "Units are differentiated into the following categories: Infantry-Type, Tank-Type, Recce-Type, Artillery-Type, Anti-Tank-Type, Anti-Aircraft-Type, Headquarters, Engineers, Tank Recovery Squadrons, Squadron Ground Support Units, Dummy Tank Formations, and Trucks.",
+        "scope": "Unit categories",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "counters",
+        "readings": [
+          "manifest"
+        ],
+        "modality": "definition",
+        "normalized": "The Counter Manifest identifies counters by type. Dummy Tank Formations have no counter.",
+        "scope": "Counters by type",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Dummy Tank Formations"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-4-22",
+        "relation": "explicit",
+        "reason": "Counter Manifest for each represented type."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "A small stray mark between the comma after Tank-Type and Recce-Type on p. 5 is omitted as apparent scan noise."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-22": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "attacks",
+        "page": 5,
+        "column": 3,
+        "box_pt": [
+          391,
+          731,
+          567,
+          760
+        ],
+        "verbatim": "[3.22] For Barrage and aircraft attacks (Strafing and Bombardment) units are grouped into the following classes:",
+        "confidence": "high"
+      },
+      {
+        "id": "infantry",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          24,
+          214,
+          71
+        ],
+        "verbatim": "Infantry-class: All Infantry-Type, Engineers, Headquarters possessing a defensive Close Assault Rating but not possessing an Armor Protection Rating, SGSU, and Recce-Type that do not possess an Armor Protection Rating.",
+        "confidence": "high"
+      },
+      {
+        "id": "armor",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          72,
+          214,
+          136
+        ],
+        "verbatim": "Armor-class: All Tank-Type, Dummy Tank Formations, Tank Recovery Squadrons, headquarters possessing an Armor Protection Rating, Recce-Type possessing an Armor Protection Rating, and those Artillery and Anti-tank-Type units possessing an Armor Protection Rating (SPA and Tank Destroyers).",
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          138,
+          214,
+          185
+        ],
+        "verbatim": "Gun-class: All Artillery-Type, Anti-aircraft-Type and Anti-tank-Type units comprised of any TOE Strength Points not possessing an Armor Protection Rating, including’HQs and infantry with Barrage capability.",
+        "confidence": "medium"
+      },
+      {
+        "id": "truck",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          187,
+          214,
+          196
+        ],
+        "verbatim": "Truck-class:All Trucks.",
+        "confidence": "high"
+      },
+      {
+        "id": "mixed",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          199,
+          214,
+          236
+        ],
+        "verbatim": "Note: Any Artillery or Anti-tank unit that is comprised of weapons (TOE Strength Points) with an Armor Protection Rating and of weapons without one are considered two units for target purposes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "infantry",
+        "readings": [
+          "attacks",
+          "infantry"
+        ],
+        "modality": "definition",
+        "normalized": "Infantry-class includes all Infantry-Type, Engineers, SGSU, HQs with a defensive Close Assault Rating but no Armor Protection Rating, and Recce-Type without an Armor Protection Rating.",
+        "scope": "Barrage and aircraft attacks (Strafing and Bombardment)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "armor",
+        "readings": [
+          "attacks",
+          "armor"
+        ],
+        "modality": "definition",
+        "normalized": "Armor-class includes all Tank-Type, Dummy Tank Formations and Tank Recovery Squadrons. It also includes HQs, Recce-Type, Artillery and Anti-tank-Type with an Armor Protection Rating (SPA and Tank Destroyers for the last two types).",
+        "scope": "Barrage and aircraft attacks (Strafing and Bombardment)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "gun",
+        "readings": [
+          "attacks",
+          "gun"
+        ],
+        "modality": "definition",
+        "normalized": "Gun-class covers Artillery-Type, Anti-aircraft-Type and Anti-tank-Type with any TOE Strength Points lacking an Armor Protection Rating. The list includes HQs and infantry with Barrage capability.",
+        "scope": "Barrage and aircraft attacks (Strafing and Bombardment)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "truck",
+        "readings": [
+          "attacks",
+          "truck"
+        ],
+        "modality": "definition",
+        "normalized": "All Trucks are Truck-class.",
+        "scope": "Barrage and aircraft attacks (Strafing and Bombardment)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "two-targets",
+        "readings": [
+          "attacks",
+          "mixed"
+        ],
+        "modality": "consequence",
+        "normalized": "Treat a mixed unit as two units for targeting.",
+        "scope": "Artillery or Anti-tank unit",
+        "actor": null,
+        "timing": "Barrage and aircraft attacks (Strafing and Bombardment)",
+        "preconditions": [
+          "Some weapon TOE Strength Points have an Armor Protection Rating.",
+          "Others lack that rating."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count two units for target purposes only."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-12-0",
+        "relation": "addendum",
+        "reason": "The at-press clarification limits references to artillery in §12 to units with Barrage-rated TOE Strength Points."
+      },
+      {
+        "target": "rule-12-44",
+        "relation": "context",
+        "reason": "September 1979 print p. 1, middle column defines the entire target unit at battalion-equivalent level, with a British artillery regiment example and specific artillery targets."
+      },
+      {
+        "target": "rule-3-34",
+        "relation": "context",
+        "reason": "Regimental HQs can have guns under direct command."
+      }
+    ],
+    "addenda": [
+      "addendum-12-0"
+    ],
+    "discrepancies": [
+      "The p. 6 Gun-class line has a small raised mark after “including”, represented as ’ in the transcript. Its significance is unclear.",
+      "The transcript adds space after the Truck-class colon."
+    ],
+    "issues": [
+      {
+        "id": "overlap",
+        "reading": "gun",
+        "description": "Infantry and some HQs appear in another class as well as the Gun-class inclusion. The two-unit note expressly names Artillery and Anti-tank only.",
+        "alternatives": [
+          "Apply Gun-class in place of the other class for qualifying targets.",
+          "Retain overlapping classes pending the specific attack procedure."
+        ],
+        "proposed": null,
+        "impact": "Affects class selection for Barrage-capable infantry and HQs.",
+        "addenda": [
+          "addendum-12-0"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-3-23": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "combat",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          238,
+          214,
+          302
+        ],
+        "verbatim": "[3.23] Combat units consist of all Infantry-Type, Tank-Type Recce-Type, Artillery-Type, Anti-tank-Type, and Anti-aircraft-Type units. For certain determinations, such as Zone of Control, Reconnaissance, Barrage and Bombardment, certain non-combat units may be considered combat units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "combat"
+        ],
+        "modality": "definition",
+        "normalized": "All Infantry-Type, Tank-Type, Recce-Type, Artillery-Type, Anti-tank-Type and Anti-aircraft-Type units are combat units.",
+        "scope": "Combat units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "special",
+        "readings": [
+          "combat"
+        ],
+        "modality": "definition",
+        "normalized": "Certain non-combat units may count as combat units for particular determinations. Examples include Zone of Control, Reconnaissance, Barrage and Bombardment.",
+        "scope": "Determination-specific combat status",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "The determination and unit qualify under the relevant rule."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-21",
+        "relation": "context",
+        "reason": "Separate Tank-Type and Recce-Type categories."
+      },
+      {
+        "target": "rule-3-31",
+        "relation": "context",
+        "reason": "HQ combat status with attached combat units."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Print and transcript both lack a comma between Tank-Type and Recce-Type. The separate categories follow §3.21."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-3": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "functions",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          305,
+          214,
+          356
+        ],
+        "verbatim": "[3.3] HEADQUARTERS UNITS\nHQ’s serve two functions: They act as command coordination for the individual units under them, and they also represent, when on the game-map, all of the units attached to that HQ.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "command",
+        "readings": [
+          "functions"
+        ],
+        "modality": "definition",
+        "normalized": "HQs coordinate command for the individual units under them.",
+        "scope": "HQ command",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "representation",
+        "readings": [
+          "functions"
+        ],
+        "modality": "definition",
+        "normalized": "An HQ on the game-map represents all units attached to it.",
+        "scope": "HQ representation",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "HQ is on the game-map."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-31",
+        "relation": "context",
+        "reason": "Contents and combined combat strengths."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript uses title case for the uppercase heading."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-31": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "hq",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          357,
+          214,
+          404
+        ],
+        "verbatim": "[3.31] HQ units represent all combat units, Trucks (and their Supplies), etc. attached to that counter. If any combat units are attached, the HQ counter itself is considered a combat unit, and fights with the combined strengths of all units in it.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "contents",
+        "readings": [
+          "hq"
+        ],
+        "modality": "definition",
+        "normalized": "An HQ represents everything attached to its counter, including combat units, Trucks and their Supplies.",
+        "scope": "HQ counter",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combined",
+        "readings": [
+          "hq"
+        ],
+        "modality": "consequence",
+        "normalized": "The HQ counter counts as a combat unit and fights with the combined strengths of all units in it.",
+        "scope": "HQ with combat attachments",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "At least one combat unit is attached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Combat unit status",
+          "Combined strengths of all contained units"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-33",
+        "relation": "context",
+        "reason": "Status without attached combat units."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-32": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "hq",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          406,
+          214,
+          434
+        ],
+        "verbatim": "[3.32] An HQ (and for that matter, all Parent Units) have a CPA equal to the CPA of the ‘slowest’ unit attached to the HQ.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "slowest",
+        "readings": [
+          "hq"
+        ],
+        "modality": "definition",
+        "normalized": "CPA equals the CPA of the slowest attached unit.",
+        "scope": "HQs and all Parent Units",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "There is an attached unit from which to determine CPA."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "Parent Unit has attached counters. Parent Formation has assigned counters."
+      },
+      {
+        "target": "rule-19-5",
+        "relation": "context",
+        "reason": "September 1979 print p. 1, right column distinguishes additional attachments from assignments and requires TOE log records."
+      }
+    ],
+    "addenda": [
+      "addendum-3-1"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-33": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "hq",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          436,
+          214,
+          528
+        ],
+        "verbatim": "[3.33] The Stacking Points printed on the HQ are those of a full complement of units. Thus a divisional HQ representing an entire division occupies 5 Stacking Points of space. The rules on unit Equivalents (see Case 9.2) discuss what happens if the division operates at less than full strength. If an HQ has no combat units attached it occupies zero Stacking Points and may use its parenthesized Ratings. It is no longer considered to be a combat unit and may not voluntarily attack.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "printed",
+        "readings": [
+          "hq"
+        ],
+        "modality": "definition",
+        "normalized": "The printed value represents a full complement of units.",
+        "scope": "Printed HQ Stacking Points",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "division",
+        "readings": [
+          "hq"
+        ],
+        "modality": "example",
+        "normalized": "An HQ representing an entire division occupies 5 Stacking Points.",
+        "scope": "Divisional HQ",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Entire division represented."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "quantity": "5",
+            "resource": "Stacking",
+            "unit": "Point",
+            "per": "divisional HQ representing an entire division"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "reduced",
+        "readings": [
+          "hq"
+        ],
+        "modality": "commentary",
+        "normalized": "Consult the Unit Equivalents rules in §9.2 for a division operating below full strength.",
+        "scope": "Division below full strength",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "empty",
+        "readings": [
+          "hq"
+        ],
+        "modality": "consequence",
+        "normalized": "The HQ occupies zero Stacking Points and loses combat unit status.",
+        "scope": "HQ without combat attachments",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "No combat units are attached to the HQ."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "quantity": "0",
+            "resource": "Stacking",
+            "unit": "Point",
+            "per": "HQ without attached combat units"
+          }
+        ],
+        "effects": [
+          "Non-combat HQ",
+          "Zero Stacking Points"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ratings",
+        "readings": [
+          "hq"
+        ],
+        "modality": "permission",
+        "normalized": "The HQ may use its parenthesized Ratings subject to the applicable combat restrictions.",
+        "scope": "Parenthesized HQ Ratings",
+        "actor": [
+          "HQ"
+        ],
+        "timing": null,
+        "preconditions": [
+          "No combat units are attached to the HQ."
+        ],
+        "legal_choices": [
+          "Use eligible parenthesized Ratings."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      },
+      {
+        "id": "attack",
+        "readings": [
+          "hq"
+        ],
+        "modality": "prohibition",
+        "normalized": "The HQ may not voluntarily attack.",
+        "scope": "Voluntary attack",
+        "actor": [
+          "HQ"
+        ],
+        "timing": null,
+        "preconditions": [
+          "No combat units are attached to the HQ."
+        ],
+        "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-9-2",
+        "relation": "explicit",
+        "reason": "Unit Equivalents for divisions below full strength."
+      },
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "September 1979 print p. 1, left column restricts parenthesized strengths to defense alone in a hex or with only other units having exclusively parenthesized strengths."
+      },
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Parenthesized Close Assault Ratings require a hex unoccupied by combat units."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Parenthesized anti-armor fire depends on the absence of qualifying non-parenthesized anti-armor ratings. Replacement points do not affect eligibility."
+      }
+    ],
+    "addenda": [
+      "addendum-14-15"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "ratings",
+        "reading": "hq",
+        "description": "The attachment test does not establish who else occupies the hex. September §3.4, §15.17 and the at-press anti-armor addition use different tests.",
+        "alternatives": [
+          "Apply the September hex restriction cumulatively with each rating-specific restriction.",
+          "Use the specific combat rule for its rating where the hex tests differ."
+        ],
+        "proposed": null,
+        "impact": "Determines which parenthesized strengths can be used when other units share the hex.",
+        "addenda": [
+          "addendum-14-15"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-3-34": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "hq",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          534,
+          214,
+          607
+        ],
+        "verbatim": "[3.34] Certain HQ units, mostly with the Italian Army, have artillery assigned to regimental HQ’s (guns directly under command of the HQ). These HQ’s may use their combat strengths, and losses for the guns are taken as regular losses. However, when all gun TOE Strength Points are eliminated, the HQ is not destroyed: it reverts to the status of a non-combat HQ.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "guns",
+        "readings": [
+          "hq"
+        ],
+        "modality": "definition",
+        "normalized": "Certain HQs, mostly Italian Army, have artillery assigned directly under regimental HQ command.",
+        "scope": "Regimental HQs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "strengths",
+        "readings": [
+          "hq"
+        ],
+        "modality": "permission",
+        "normalized": "These HQs may use their combat strengths.",
+        "scope": "Regimental HQ with assigned guns",
+        "actor": [
+          "Regimental HQ"
+        ],
+        "timing": null,
+        "preconditions": [
+          "Guns assigned directly to the HQ."
+        ],
+        "legal_choices": [
+          "Use combat strengths."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "losses",
+        "readings": [
+          "hq"
+        ],
+        "modality": "requirement",
+        "normalized": "Take gun losses as regular losses.",
+        "scope": "HQ artillery losses",
+        "actor": null,
+        "timing": "Assigning losses to the guns",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "survival",
+        "readings": [
+          "hq"
+        ],
+        "modality": "consequence",
+        "normalized": "The HQ survives and reverts to non-combat HQ status.",
+        "scope": "Loss of all HQ guns",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "All gun TOE Strength Points are eliminated."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "HQ survives as a non-combat HQ."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-31",
+        "relation": "context",
+        "reason": "Combat attachments confer combat status on the HQ."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "attachments",
+        "reading": "hq",
+        "description": "The gun-loss rule does not discuss remaining combat attachments.",
+        "alternatives": [
+          "Revert immediately even with other combat attachments.",
+          "Apply §3.31 while any combat units remain attached."
+        ],
+        "proposed": null,
+        "impact": "Determines HQ combat status after its last gun is lost.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-3-35": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "hq",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          609,
+          214,
+          655
+        ],
+        "verbatim": "[3.35] Armored Division and Armored Brigade HQ units usually have a “platoon” of tanks assigned, as Players will note by the ratings of each such HQ. These tanks may not be used in combat unless the HQ has no combat units attached.",
+        "confidence": "high"
+      },
+      {
+        "id": "tanks",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          655,
+          214,
+          700
+        ],
+        "verbatim": "Tanks assigned to HQ’s may not be transferred to combat units, regardless of the situation. If such an HQ loses its tanks, they should be replaced by the first available Tank Replacement Points. HQ’s with tanks attached are not subject to Breakdown.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "platoon",
+        "readings": [
+          "hq"
+        ],
+        "modality": "definition",
+        "normalized": "These HQs usually have a tank “platoon” assigned, reflected in their ratings.",
+        "scope": "Armored Division and Armored Brigade HQs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "use",
+        "readings": [
+          "hq"
+        ],
+        "modality": "prohibition",
+        "normalized": "HQ tanks cannot be used in combat while any combat units are attached.",
+        "scope": "Assigned tank combat use",
+        "actor": [
+          "HQ"
+        ],
+        "timing": "Combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "HQ has no combat units attached."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "transfer",
+        "readings": [
+          "tanks"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not transfer HQ tanks to combat units under any circumstances.",
+        "scope": "Tanks assigned to HQs",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [],
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "readings": [
+          "tanks"
+        ],
+        "modality": "guidance",
+        "normalized": "Replace lost HQ tanks with the first available Tank Replacement Points.",
+        "scope": "Lost HQ tanks",
+        "actor": null,
+        "timing": "First availability of Tank Replacement Points",
+        "preconditions": [
+          "The HQ loses its tanks."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "tanks"
+        ],
+        "modality": "definition",
+        "normalized": "These HQs are exempt from Breakdown.",
+        "scope": "HQs with tanks attached",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Tanks attached."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No Breakdown."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-21-11",
+        "relation": "addendum",
+        "reason": "The at-press addition exempts TOE Strength Points comprising an HQ from breakdown regardless of type."
+      },
+      {
+        "target": "rule-3-33",
+        "relation": "context",
+        "reason": "An HQ without combat attachments cannot attack voluntarily."
+      }
+    ],
+    "addenda": [
+      "addendum-21-11"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-3-36": {
+    "author": "unit-classes-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "capture",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          702,
+          214,
+          749
+        ],
+        "verbatim": "[3.36] An HQ unit that has no combat values, either with or without parentheses, is captured instantly if it is in a hex without any combat units and an Enemy combat unit places the HQ in its Zone of Control. There is no Capability Point ex-",
+        "confidence": "high"
+      },
+      {
+        "id": "prisoner",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          220,
+          23,
+          399,
+          42
+        ],
+        "verbatim": "penditure required for such a capture, and the HQ is treated as one Prisoner Point.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "capture",
+        "readings": [
+          "capture"
+        ],
+        "modality": "consequence",
+        "normalized": "Capture the HQ instantly when an Enemy combat unit places it in its Zone of Control and its hex contains no combat units.",
+        "scope": "HQ lacking all combat values",
+        "actor": [
+          "Enemy combat unit"
+        ],
+        "timing": "Instantly upon placement in the Enemy combat unit’s Zone of Control",
+        "preconditions": [
+          "HQ has no combat values of any kind, including parenthesized values.",
+          "No combat units occupy the HQ hex.",
+          "An Enemy combat unit places the HQ in its Zone of Control."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "HQ captured instantly."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "HQs with parenthesized combat values fall outside this capture rule."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cost",
+        "readings": [
+          "capture",
+          "prisoner"
+        ],
+        "modality": "definition",
+        "normalized": "No Capability Point expenditure is required.",
+        "scope": "Instant HQ capture",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "quantity": "0",
+            "resource": "Capability",
+            "unit": "Point",
+            "per": "such capture"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "prisoner",
+        "readings": [
+          "capture",
+          "prisoner"
+        ],
+        "modality": "consequence",
+        "normalized": "Treat the captured HQ as one Prisoner Point.",
+        "scope": "Captured HQ",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Capture under §3.36."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Count 1 Prisoner Point per captured HQ."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "September 1979 printed §3.36 clarification, p. 1 left column, confirms the complete absence of combat values and directs HQs with values in parentheses to §15.17 for defense."
+      },
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "September 1979 print p. 1 left column also clarifies the conditions for using parenthesized strengths."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The transcript joins “ex-” at the foot of column 1 with “penditure” at the top of column 2."
+    ],
+    "issues": [],
+    "review": null
+  }
+}
