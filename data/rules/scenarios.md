@@ -344,7 +344,7 @@ C. Unattached Motorization Points (see Case 59.63 “B”) are divided into thos
 
 <a id="rule-60-0"></a>
 
-### [60.0] SCENARIO GROUP I: The Italians
+### [60.0] SCENARIO GROUP ONE: The Italians
 
 CASES:
 
@@ -931,7 +931,7 @@ Msus (B4004): 1st Coy French Motor Marines Trucks: 3 Medium.
 
 Any hex within the triangle formed by Tocra (B5501), Er Regima (A4830) and Benghazi: 24 Aus Bde (9 Aus; Less: 2/32 Bn); 20th Aus Bde (9 Aus Bde); 2/3 Aus AT Regt (9 Aus); 51st Field Arty Regt; Trucks: 5 Light, 35 Medium.
 
-Jalo (B0513): One unit of the LRDG Tobruk (C4807): HQ: 9 Aus Division; 26th Aus Bde (9 Aus); 1st RHA; 8th Field Arty Regt; 104th RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th Heavy AA Regt; 15th Light AA Regt; 57th Light AA Regt Trucks: 5 light, 5 Medium.
+Jalo (B0513): One unit of the LRDG | Tobruk (C4807): HQ: 9 Aus Division; 26th Aus Bde (9 Aus); 1st RHA; 8th Field Arty Regt; 104th RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th Heavy AA Regt; 15th Light AA Regt; 57th Light AA Regt Trucks: 5 light, 5 Medium.
 
 Anywhere within one hex of:
 

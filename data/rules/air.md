@@ -4,7 +4,7 @@
 
 ## [PDF page 50](../../source/CampaignNorthAfrica.pdf#page=50)
 
-THE AIR
+THE AIR GAME
 
 The following rules Sections cover the air war in CNA. In essence, all planes are represented individually, and fighters have pilots. Each type of plane has differing characteristics and mission capabilities. All of these are listed in the Aircraft Characteristics Charts for each nationality. Yet, in keeping with the tone of the land game, the feel of the game is operational. While there is plane-to-plane combat, it is not resolved tactically, and all strengths have been considered operationally.
 
@@ -26,7 +26,7 @@ I. INITIATIVE DETERMINATION STAGE
 
 The Players determine who will have the initiative for the coming Game-Turn (see Section 7.0). The Player going first within the Operations Stage (see below) is known as “Player A”; the other is “Player B”.
 
-Il. STRATEGIC AIR PLANNING STAGE
+II. STRATEGIC AIR PLANNING STAGE
 
 A. Designation Phase:
 
@@ -78,7 +78,7 @@ b. Training Initiation/Continuation Step: Any units beginning or continuing trai
 
 D. Naval Convoy Arrival Phase All land and air reinforcements, Replacement Points, and Supplies scheduled for arrival (and actually arriving) appear in their designated ports of arrival or entrance hexes. Check Reinforcement Tables and Convoy Rules. The Axis Player plans for the arrival of future Replacement Points from the Axis Replacement Points Pool, if he is the phasing Player. In his first Naval Convoy Arrival Phase of each month, the Commonwealth Player consults the Commonwealth Production Table and determines how many Replacement Points he will receive one month hence and plans for their arrival.
 
-E. Commonweaith Fleet Phase L
+E. Commonwealth Fleet Phase
 
 1. Fleet Assignment Segment: The Commonwealth Player assigns his Ships to any Sea or Coastal hexes for Bombardment purposes.
 
@@ -144,7 +144,7 @@ M. Patrol Phase If the Phasing Player has not engaged in Assault, he may use pat
 
 At this point, Phases G, H, J, K, L, and M are repeated, except that for “Player ‘A’” read “Player ‘B’”.
 
-V¥. SECOND OPERATIONS STAGE
+V. SECOND OPERATIONS STAGE
 
 Both Players repeat all facets of the First Operations Stage.
 
@@ -152,13 +152,13 @@ VI. THIRD OPERATIONS STAGE
 
 Both Players repeat all facets of the First Operations Stage.
 
-VIL. STRATEGIC AIR RECOVERY STAGE
+VII. STRATEGIC AIR RECOVERY STAGE
 
 A. Return to Base Phase All surviving planes from missions flown in Stage II are returned to their base or origin if possible.
 
 B. Aircraft Maintenance Phase Both Players may attempt to ready planes that have flown missions during the Strategic Air Stage.
 
-VU. END OF GAME-TURN
+VIII. END OF GAME-TURN
 
 You have now completed one full Game-Turn, replete with airplanes and sandstorms and the lot!
 
@@ -356,9 +356,9 @@ Transports may never initiate air-to-air combat. They receive no benefit from fo
 
 <a id="rule-34-6"></a>
 
-#### [34.6] Aircraft Capability Chart
+#### [34.6] AIRCRAFT CHARACTERISTICS CHARTS
 
-CHARTS (see Charts and Tables)
+(see Charts and Tables)
 
 <a id="rule-34-7"></a>
 
@@ -921,7 +921,7 @@ CASES:
 
 <a id="rule-38-1"></a>
 
-#### [38.1] Rearming Aircraft
+#### [38.1] READYING AIRCRAFT
 
 An airplane that is readied is one capable of performing a mission. Readying aircraft is performing maintenance so that the planes may be capable of flight and combat. There are three different types of maintenance. The different types of maintenance are:
 
@@ -1249,7 +1249,7 @@ Aircraft may also abort involuntarily; e.g., as a result of AA/flak fire (see Ca
 
 <a id="rule-39-4"></a>
 
-#### [39.4] Night Missions
+#### [39.4] NIGHT MISSION
 
 <a id="rule-39-41"></a>
 
@@ -1313,7 +1313,7 @@ Rather, pilots enter the game through the Reinforcement Track as “numbers,” 
 
 Pilots are assigned to squadrons. They are assigned to a particular squadron — and become available for use by that squadron — in the first Operations Stage of the turn of their Arrival. As each squadron usually contains only one type of plane, that is the type of plane the pilot is trained to fly. Thus a pilot assigned to a squadron of Hurricanes is trained to fly Hurricanes.
 
-9
+
 
 <a id="rule-40-13"></a>
 
@@ -1725,7 +1725,7 @@ Once a bomber has reached the target hex, any air-to-air combat is resolved. The
 
 
 
-11
+
 
 <a id="rule-41-3"></a>
 
@@ -2249,7 +2249,7 @@ Units may be airdropped into any clear, gravel or desert hex. They may not be ai
 
 
 
-13
+
 
 <a id="rule-42-44"></a>
 
@@ -2880,7 +2880,7 @@ Certain aircraft have more than one maneuver rating. Such an aircraft must utili
 
 <a id="rule-46-0"></a>
 
-### [46.0] ANTI-AIRCRAFT (Flak)
+### [46.0] ANTI-AIRCRAFT FIRE (FLAK)
 
        III          III
     1            1

@@ -252,7 +252,7 @@ The Motorization Points transporting these supplies may be detached from the uni
 
 C. Unattached Motorization Points (see Case 59.63 “B”) are divided into those that are listed as initially available at air facilities (these appear only if playing the Air Game) and all other unattached Motorization Points. Air facility Motorization Points may begin by transporting additional supply units as follows: Each 50 Motorization Points in a hex may start with a depot supply unit; each 30 Motorization Points in a hex may start with a regular supply unit. Each 30 other unattached Motorization Points in a hex may start with a regular supply unit. Example: 80 air facility and 100 other Motorization Points may begin with the air facility points transporting one depot and one regular supply unit while the other points may begin with three regular supply units. Note that for these Motorization Points to begin with a supply unit they must be in groups of 30 (and/or 50 if air facility) points (i.e., 20 Motorization Points may not begin with a supply unit). The Tripoli/Tunisia boxes are hexes for the purposes of this Case.
 
-[60.0] SCENARIO GROUP I: The Italians
+[60.0] SCENARIO GROUP ONE: The Italians
 
 CASES:
 
@@ -767,7 +767,7 @@ Msus (B4004): 1st Coy French Motor Marines Trucks: 3 Medium.
 
 Any hex within the triangle formed by Tocra (B5501), Er Regima (A4830) and Benghazi: 24 Aus Bde (9 Aus; Less: 2/32 Bn); 20th Aus Bde (9 Aus Bde); 2/3 Aus AT Regt (9 Aus); 51st Field Arty Regt; Trucks: 5 Light, 35 Medium.
 
-Jalo (B0513): One unit of the LRDG Tobruk (C4807): HQ: 9 Aus Division; 26th Aus Bde (9 Aus); 1st RHA; 8th Field Arty Regt; 104th RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th Heavy AA Regt; 15th Light AA Regt; 57th Light AA Regt Trucks: 5 light, 5 Medium.
+Jalo (B0513): One unit of the LRDG | Tobruk (C4807): HQ: 9 Aus Division; 26th Aus Bde (9 Aus); 1st RHA; 8th Field Arty Regt; 104th RHA; 65th AT Regt; 2nd Heavy AA Regt; 9th Heavy AA Regt; 15th Light AA Regt; 57th Light AA Regt Trucks: 5 light, 5 Medium.
 
 Anywhere within one hex of:
 

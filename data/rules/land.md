@@ -974,7 +974,7 @@ The Player who will have the Initiative is determined at the beginning of each G
 
 Each side possesses an Initiative Rating (7.2), which is dependent on the date of the Game-Turn.
 
-13
+
 
 <a id="rule-7-14"></a>
 
@@ -2330,7 +2330,7 @@ In Barrages directed against Supply Dumps or Air Facilities the Player uses Air 
 
 Off-Shore Bombardment may be used to Barrage facilities; see Case 30.12.
 
-4
+
 
 <a id="rule-12-6"></a>
 
@@ -2438,7 +2438,7 @@ Anti-Armor Combat pits units with Anti-Armor Ratings firing against targets that
 
 Units with Armor Protection Ratings withheld from combat are not affected by Anti-Armor fire.
 
-21
+
 
 <a id="rule-14-12"></a>
 

@@ -5,6 +5,16 @@ import re
 
 ROOT = Path('data/rules')
 OUTLINE = dict(line.split(' ', 1) for line in (ROOT / 'outline.txt').read_text().splitlines())
+# The contents on pp. 48–49 and the printed rule headings differ. Preserve
+# both readings, including the title inherited by each indexed subcase.
+BODY_TITLES = OUTLINE | {
+    '34.6': 'AIRCRAFT CHARACTERISTICS CHARTS',  # p. 52
+    '38.1': 'READYING AIRCRAFT',                # p. 54
+    '39.4': 'NIGHT MISSION',                   # p. 56
+    '46.0': 'ANTI-AIRCRAFT FIRE (FLAK)',       # p. 64
+    '54.3': 'THE COMMONWEALTH RAILROAD: Supplies',  # p. 74
+    '60.0': 'SCENARIO GROUP ONE: The Italians',     # p. 77
+}
 # Misread leading digits and closing brackets. Only change case markers, never
 # embedded references. A pair with a prefix disambiguates two similar markers.
 FIXES = {
@@ -253,13 +263,13 @@ def blocks(page, raw):
             continue
         kind = 'addendum' if page == 45 and not number.startswith('32.') else 'rule'
         if number in OUTLINE and (kind == 'rule' or number == '3.6'):
-            title = OUTLINE[number]
+            title = BODY_TITLES[number]
             size = heading_length(title, lines[:5])
             if any('see charts' in s.lower() for s in lines[:size]):
                 lines.insert(size, '(see Charts and Tables)')
             lines = lines[size:]
         else:
-            title = OUTLINE.get(number, OUTLINE.get(number[:-1], ''))
+            title = BODY_TITLES.get(number, BODY_TITLES.get(number[:-1], ''))
         yield number, title, kind, list(prose(page, number, lines))
 
 

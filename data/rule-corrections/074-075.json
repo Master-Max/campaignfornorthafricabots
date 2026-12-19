@@ -1,6 +1,7 @@
 [
   {"page": 74, "line": 5, "old": "adump.", "new": "a dump."},
   {"page": 74, "line": 27, "old": "CHART (see", "new": "(see"},
+  {"page": 74, "line": 77, "old": "any.type", "new": "any type"},
   {"page": 74, "line": 107, "old": "number 23 of", "new": "number of"},
   {"page": 74, "line": 123, "old": "adjust ali", "new": "adjust all"},
   {"page": 74, "line": 123, "old": "a// shipments", "new": "all shipments"},

@@ -37,7 +37,7 @@ class CombinedRulebookTests(unittest.TestCase):
                 label = f'[{LABELS[note["kind"]]}] ' if note['editorial'] else ''
                 key = (by_page[note['page']], note['line'], note['position'])
                 additions[key].append(label + note['text'])
-        self.assertEqual(sum(map(len, additions.values())), 135)
+        self.assertEqual(sum(map(len, additions.values())), 123)
         expected_plain = []
         for path, text in files.items():
             for line, value in enumerate(text.splitlines(), 1):

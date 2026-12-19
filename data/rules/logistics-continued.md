@@ -40,7 +40,7 @@ Supply Dump Demolition Table (see Charts and Tables)
 
 <a id="rule-54-3"></a>
 
-#### [54.3] The Commonwealth Railroad
+#### [54.3] THE COMMONWEALTH RAILROAD: Supplies
 
 <a id="rule-54-31"></a>
 
@@ -106,7 +106,7 @@ To make use of controlled Commonwealth Raillines the Axis Player must convoy Rol
 
 **[54.44]**
 
-In order to transport one Stacking Point of any.type of unit the Axis Player must have active enough Rolling Stock to transport thé equivalent of 900 Tons of Supplies in any one direction.
+In order to transport one Stacking Point of any type of unit the Axis Player must have active enough Rolling Stock to transport thé equivalent of 900 Tons of Supplies in any one direction.
 
 <a id="rule-54-45"></a>
 

@@ -9226,7 +9226,7 @@
   },
   {
     "number": "34.6",
-    "title": "Aircraft Capability Chart",
+    "title": "AIRCRAFT CHARACTERISTICS CHARTS",
     "category": "air",
     "page": 52,
     "line": 297,
@@ -9883,7 +9883,7 @@
   },
   {
     "number": "38.1",
-    "title": "Rearming Aircraft",
+    "title": "READYING AIRCRAFT",
     "category": "air",
     "page": 54,
     "line": 716,
@@ -10306,7 +10306,7 @@
   },
   {
     "number": "39.4",
-    "title": "Night Missions",
+    "title": "NIGHT MISSION",
     "category": "air",
     "page": 56,
     "line": 950,
@@ -10315,7 +10315,7 @@
   },
   {
     "number": "39.41",
-    "title": "Night Missions",
+    "title": "NIGHT MISSION",
     "category": "air",
     "page": 56,
     "line": 952,
@@ -10324,7 +10324,7 @@
   },
   {
     "number": "39.42",
-    "title": "Night Missions",
+    "title": "NIGHT MISSION",
     "category": "air",
     "page": 56,
     "line": 956,
@@ -10333,7 +10333,7 @@
   },
   {
     "number": "39.43",
-    "title": "Night Missions",
+    "title": "NIGHT MISSION",
     "category": "air",
     "page": 56,
     "line": 960,
@@ -10342,7 +10342,7 @@
   },
   {
     "number": "39.44",
-    "title": "Night Missions",
+    "title": "NIGHT MISSION",
     "category": "air",
     "page": 56,
     "line": 964,
@@ -12358,7 +12358,7 @@
   },
   {
     "number": "46.0",
-    "title": "ANTI-AIRCRAFT (Flak)",
+    "title": "ANTI-AIRCRAFT FIRE (FLAK)",
     "category": "air",
     "page": 64,
     "line": 2125,
@@ -13721,7 +13721,7 @@
   },
   {
     "number": "54.3",
-    "title": "The Commonwealth Railroad",
+    "title": "THE COMMONWEALTH RAILROAD: Supplies",
     "category": "logistics-continued",
     "page": 74,
     "line": 31,
@@ -13730,7 +13730,7 @@
   },
   {
     "number": "54.31",
-    "title": "The Commonwealth Railroad",
+    "title": "THE COMMONWEALTH RAILROAD: Supplies",
     "category": "logistics-continued",
     "page": 74,
     "line": 33,
@@ -13739,7 +13739,7 @@
   },
   {
     "number": "54.32",
-    "title": "The Commonwealth Railroad",
+    "title": "THE COMMONWEALTH RAILROAD: Supplies",
     "category": "logistics-continued",
     "page": 74,
     "line": 37,
@@ -13748,7 +13748,7 @@
   },
   {
     "number": "54.33",
-    "title": "The Commonwealth Railroad",
+    "title": "THE COMMONWEALTH RAILROAD: Supplies",
     "category": "logistics-continued",
     "page": 74,
     "line": 41,
@@ -13757,7 +13757,7 @@
   },
   {
     "number": "54.34",
-    "title": "The Commonwealth Railroad",
+    "title": "THE COMMONWEALTH RAILROAD: Supplies",
     "category": "logistics-continued",
     "page": 74,
     "line": 45,
@@ -13766,7 +13766,7 @@
   },
   {
     "number": "54.35",
-    "title": "The Commonwealth Railroad",
+    "title": "THE COMMONWEALTH RAILROAD: Supplies",
     "category": "logistics-continued",
     "page": 74,
     "line": 49,
@@ -14621,7 +14621,7 @@
   },
   {
     "number": "60.0",
-    "title": "SCENARIO GROUP I: The Italians",
+    "title": "SCENARIO GROUP ONE: The Italians",
     "category": "scenarios",
     "page": 77,
     "line": 255,

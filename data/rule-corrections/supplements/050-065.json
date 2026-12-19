@@ -1,13 +1,6 @@
 [
   {
     "page": 50,
-    "line": 5,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “THE AIR GAME”."
-  },
-  {
-    "page": 50,
     "line": 11,
     "position": "after",
     "kind": "print-note",
@@ -15,45 +8,10 @@
   },
   {
     "page": 50,
-    "line": 25,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “II. STRATEGIC AIR PLANNING STAGE”."
-  },
-  {
-    "page": 50,
     "line": 71,
     "position": "after",
     "kind": "figure",
     "text": "A square counter shows a truck facing right above 34."
-  },
-  {
-    "page": 50,
-    "line": 77,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “E. Commonwealth Fleet Phase”."
-  },
-  {
-    "page": 51,
-    "line": 143,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “V. SECOND OPERATIONS STAGE”."
-  },
-  {
-    "page": 51,
-    "line": 151,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “VII. STRATEGIC AIR RECOVERY STAGE”."
-  },
-  {
-    "page": 51,
-    "line": 157,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “VIII. END OF GAME-TURN”."
   },
   {
     "page": 51,
@@ -89,13 +47,6 @@
     "position": "after",
     "kind": "figure",
     "text": "The square TRANSPRT counter shows a plane pointing up with broad, swept wings."
-  },
-  {
-    "page": 52,
-    "line": 297,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “[34.6] AIRCRAFT CHARACTERISTICS CHARTS”."
   },
   {
     "page": 52,
@@ -140,25 +91,11 @@
     "text": "The alighting area counter shows an anchor above two crossing runways at left, 1 at upper right and T below."
   },
   {
-    "page": 54,
-    "line": 716,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “[38.1] READYING AIRCRAFT”."
-  },
-  {
     "page": 55,
     "line": 776,
     "position": "after",
     "kind": "figure",
     "text": "The three lines are centered on a single square counter."
-  },
-  {
-    "page": 56,
-    "line": 950,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “[39.4] NIGHT MISSION”."
   },
   {
     "page": 56,
@@ -215,13 +152,6 @@
     "position": "after",
     "kind": "figure",
     "text": "A horizontal rule separates Player A’s numbers from Player B’s letters. Read down each column for a match-up. The extra planes are A under D in column 1, C and F under E in column 2, and M under K in column 7."
-  },
-  {
-    "page": 64,
-    "line": 2125,
-    "position": "after",
-    "kind": "print-note",
-    "text": "The printed heading reads “[46.0] ANTI-AIRCRAFT FIRE (FLAK)”."
   },
   {
     "page": 64,
