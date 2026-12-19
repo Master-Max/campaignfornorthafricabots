@@ -8,6 +8,8 @@
 //! proposed path/combat, commit both together and apply the returned debits
 //! once. The host establishes legality outside §18 (including §6.26, §8.17,
 //! terrain, fuel, compulsory combat and §11.2 segment/stack accounting).
+//! Record Movement or Idle at each friendly G.1 after the first ordinary
+//! or immediately post-release segment, even if no order was submitted.
 //! No special transport, formation changes, refunds, mixed combat while held
 //! or air effects. Reaction and retreats after opening are unsupported.
 //! September 002 / §41.9 supersedes §3.1: bombing never
@@ -70,6 +72,7 @@ pub struct View {
     pub revision: u64,
     pub status: Status,
     pub window: Window,
+    pub basic_cp: u16,
     pub spent_half_cp: u32,
     /// None means §18 imposes no release ceiling. Other limits still apply.
     pub ceiling_half_cp: Option<u32>,
@@ -125,6 +128,11 @@ pub enum Activity {
         destination: Control,
         prior: Nearby,
     },
+    /// Host closes a friendly Movement Segment without moving this unit.
+    /// As for Movement, report the previous segment's finish, before combat.
+    Idle {
+        prior: Nearby,
+    },
     Combat {
         kind: Combat,
         voluntary: bool,
@@ -150,6 +158,8 @@ pub struct Reserve {
     spent: u32,
     status: Status,
     released_cycle: Option<u64>,
+    next_proximity_check: u64,
+    continuation: Result<(), Error>,
     offensive_used: bool,
     extra_dp: u32,
     last_action: Option<u64>,
@@ -178,6 +188,8 @@ impl Reserve {
             spent: ledger.spent_half_cp(),
             status: Status::Ordinary,
             released_cycle: None,
+            next_proximity_check: 2,
+            continuation: Ok(()),
             offensive_used: false,
             extra_dp: 0,
             last_action: None,
@@ -259,6 +271,7 @@ impl Reserve {
             revision: clock.revision(),
             status: self.status,
             window: self.window(clock),
+            basic_cp: self.basic_cp,
             spent_half_cp: self.spent,
             ceiling_half_cp: self.ceiling(),
             offensive_limit_used: self.offensive_used,
@@ -285,6 +298,8 @@ impl Reserve {
             (Window::ReleaseOrRetain, Choice::Retain, _) => Status::Held(Marker::II),
             (Window::ReleaseOrRetain, Choice::Release, Status::Held(face)) => {
                 self.released_cycle = clock.cycle();
+                // §18.25 exempts only G.1 of cycle n+1. Check its finish at n+2.
+                self.next_proximity_check = clock.cycle().unwrap() + 2;
                 Status::Released(face)
             }
             _ => return Err(Error::WrongWindow),
@@ -315,6 +330,25 @@ impl Reserve {
         next.last_action = Some(clock.revision());
         *self = next;
         Ok(debit)
+    }
+
+    // §8.23 sentence 2 bars the rest of this phase. A later close finish
+    // while idle cannot undo a distant one. Missing history is inconclusive.
+    fn check_continuation(&mut self, clock: &LandClock, prior: Nearby) -> Result<(), Error> {
+        self.continuation?;
+        if clock.cycle() == Some(1) || self.waived(clock) {
+            return Ok(());
+        }
+        if clock.cycle() != Some(self.next_proximity_check) {
+            return Err(Error::Unsupported);
+        }
+        self.next_proximity_check += 1;
+        match prior {
+            Nearby::Unknown => Err(Error::Unsupported),
+            Nearby::CombatWithinTwo => Ok(()),
+            Nearby::OnlyNoncombatWithinTwo if self.rulings.noncombat_counts => Ok(()),
+            _ => Err(Error::TooFar),
+        }
     }
 
     fn evaluate(&mut self, clock: &LandClock, event: Activity) -> Result<(Debit, bool), Error> {
@@ -352,15 +386,19 @@ impl Reserve {
                             HeldMove::OneHexFree => bill.half_cp = 0,
                         }
                     }
-                    _ if clock.cycle() != Some(1) && !self.waived(clock) => match prior {
-                        Nearby::Unknown => return Err(Error::Unsupported),
-                        Nearby::CombatWithinTwo => (),
-                        Nearby::OnlyNoncombatWithinTwo if self.rulings.noncombat_counts => (),
-                        _ => return Err(Error::TooFar),
-                    },
-                    _ => (),
+                    _ => self.check_continuation(clock, prior)?,
                 }
                 true
+            }
+            Activity::Idle { prior } => {
+                if clock.required() != Host(Work::Movement) || !own {
+                    return Err(Error::WrongWindow);
+                }
+                if !matches!(self.status, Status::Held(_)) {
+                    // Ineligibility prevents another move, never standing still.
+                    self.continuation = self.check_continuation(clock, prior);
+                }
+                false
             }
             Activity::IncidentalCombatCost(cost) => {
                 if !matches!(
@@ -689,6 +727,62 @@ mod tests {
             advance(&mut c, StageEnd);
             c.complete(c.revision(), StageEnd).unwrap();
             assert_eq!(r.view(Axis, &c), Err(Error::WrongStage));
+        }
+    }
+
+    #[test]
+    fn skipped_segment_cannot_restore_a_distant_finish_on_either_face() {
+        for face in [Marker::I, Marker::II] {
+            let (mut r, mut c) = released(face, RULES);
+            // §18.25 permits this move despite the pre-release distance.
+            r.record(&c, movement(4, Nearby::NoneWithinTwo)).unwrap();
+            assert!(!r.view(Axis, &c).unwrap().distance_waived);
+            repeat(&mut c);
+            reject(
+                &mut r,
+                &c,
+                movement(4, Nearby::NoneWithinTwo),
+                Error::TooFar,
+            );
+            let mut near = r;
+            let mut missing = r;
+            r.record(
+                &c,
+                Activity::Idle {
+                    prior: Nearby::NoneWithinTwo,
+                },
+            )
+            .unwrap();
+            near.record(
+                &c,
+                Activity::Idle {
+                    prior: Nearby::CombatWithinTwo,
+                },
+            )
+            .unwrap();
+            repeat(&mut c);
+            let renewed = movement(4, Nearby::CombatWithinTwo);
+            reject(&mut r, &c, renewed, Error::TooFar);
+            reject(&mut missing, &c, renewed, Error::Unsupported);
+            near.record(&c, renewed).unwrap();
+            assert_eq!((r.spent, near.spent), (4, 8));
+
+            let (mut idle, mut c) = released(face, RULES);
+            idle.record(
+                &c,
+                Activity::Idle {
+                    prior: Nearby::Unknown,
+                },
+            )
+            .unwrap();
+            repeat(&mut c);
+            assert!(!idle.view(Axis, &c).unwrap().distance_waived);
+            reject(
+                &mut idle,
+                &c,
+                movement(4, Nearby::NoneWithinTwo),
+                Error::TooFar,
+            );
         }
     }
 
