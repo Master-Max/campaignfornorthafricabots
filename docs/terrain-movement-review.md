@@ -1,0 +1,15 @@
+# Terrain movement: independent source reading
+
+Source-first notes frozen before comparison with the draft (PDF pages are one-based):
+
+- p14 §8.32: certain hexes/hexsides prohibit certain units; example certain vehicles cannot enter salt marsh except on road or track. §8.33 requires adjacent connecting road/track hexes and hexside for benefits; other terrain ignored for movement except vehicles crossing escarpments. §8.34 references 9.33 limits on vehicles passing friendly units on road/track and allows bypass through terrain.
+- p14 §8.36 combat terrain effects summarized in chart; §8.37 points to chart. §8.41 wadis: all pay crossing CP, Wadi Natrun treated as salt marsh; vehicle breakdown 8, road negates wadi with ½ BP, track halves crossing cost and gives 4 BP; rainstorm impassable except road, road +2 CP and still ½ BP (continuation p15).
+- p15 §8.42 vehicles never ascend escarpment; track permits descent at +8 CP and 6 BP. §8.43 all units may cross slopes/ridges at varying costs. §8.44 vehicle exceptions, restricted road/track entry or exit, abandonment without track, assault restriction and camel infantry treatment. §8.45 desert excludes light trucks, motorcycle infantry and motorcycle recce even on tracks. §8.46 track 1 CP/hex, halves most hexside CP and normal breakdown. §8.47 unconstructed railroad ignored; unconstructed roads treated as tracks. §8.48 oases do not affect movement and are nondiminishing water/stores dumps.
+- p70 chart note 2 says track for restricted salt marsh vehicles and motorized units may not engage in combat into/out of salt marsh; note 3 desert restriction; note 8 halves terrain costs and breakdown except vehicle descent of escarpment; note 10 permits rainstorm crossing on road or railroad for +2 CP. These differ in detail from body wording.
+- pp45–46 printed addenda contain no case 8.32–8.48 entry. September 1979 addenda p1 §8.37 moves footnote 4 to Major City and says track 1 CP is wrong: tracks halve terrain cost. This is a separate later source and conflicts with §8.46 body text.
+
+## Comparison and scope
+
+Accepted the source readings and normalized clauses for §§8.32, 8.36–8.37, 8.42–8.43, 8.45 and 8.47–8.48. This acceptance concerns those annotations and their cited regions, not chart-wide certification or a gate. The September transcription's sep1979-021 places the entry in column 3; the inspected printed addenda page places it in column 2. Its substance agrees with the printed correction.
+
+Five records remain without a review object: §§8.33–8.34, 8.41, 8.44 and 8.46. Their existing disputes remain open. In particular, the road/track general rule and specific terrain provisions differ; the printed salt-marsh rule and chart note differ on routes and combat; the storm wadi text and chart note differ on rail; and the later track correction does not itself settle edition choice. Some of these records cite other source pages that have not been independently checked in this pass. The body text in §8.46 explicitly says 1 CP per hex; the September correction explicitly says tracks halve terrain cost. No clauses were changed or disputes disposed.

@@ -3116,7 +3116,7 @@
       "number": "8.32",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3207,7 +3207,13 @@
           "Raw OCR joins “on a road” as “onaroad”. The reading copies restore the spaces."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "c33aa6b86aa9dc2cb649d8ee16f0d93a2ddb79b59fe40fa6909ff179dbe0dd98"
+        }
       }
     },
     {
@@ -3749,7 +3755,7 @@
       "number": "8.36",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3847,7 +3853,13 @@
         ],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "630cd20dbf5912bfd9723d4a44d786db1bb000be5043bc436d833b4d84b827ad"
+        }
       }
     },
     {
@@ -3855,7 +3867,7 @@
       "number": "8.37",
       "title": "Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 14,
@@ -3944,7 +3956,13 @@
           "Separate printed correction at https://grognard.com/scans/CNA%20Addenda%20Sep%2079.pdf (SHA-256 293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e), September 1979, p. 1, column 2, §8.37, [217,373,391,428] pt. It moves note 4 from Swamp to Major City, gives note 8 precedence over the printed 1 and specifies half the terrain cost. No change applied to the original rule or chart."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "fe692c4e4189935c4a629afd2b50a1994f1e367f404e40df9fa04c20a304f330"
+        }
       }
     },
     {
@@ -4425,7 +4443,7 @@
       "number": "8.42",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 15,
@@ -4585,7 +4603,13 @@
           "Raw OCR adds quotation marks around “up” and renders “i.e.” as “i.€.”. The reading copies restore both."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "a2c6daf98d6056e66acd0fd1b1ecce138da05c6aedef8a7506fdfea3629c8c45"
+        }
       }
     },
     {
@@ -4593,7 +4617,7 @@
       "number": "8.43",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 15,
@@ -4667,7 +4691,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "d29500366ef6135e9830832dee02053524ffdb60686122f9ebc6aa74bee079a9"
+        }
       }
     },
     {
@@ -4997,7 +5027,7 @@
       "number": "8.45",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 15,
@@ -5085,7 +5115,13 @@
         "addenda": [],
         "discrepancies": [],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "c24112a9cea8d5ad3c87922fc39896186917b60452ed06dc1950cafb458fa4df"
+        }
       }
     },
     {
@@ -5308,7 +5344,7 @@
       "number": "8.47",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 15,
@@ -5447,7 +5483,13 @@
           "The scan has a small mark after “some”. Raw OCR treats it as an apostrophe. The reading copies read “some roads”."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "5eb7839b72d2cdb2eb2288e48bc66a30e9e5eca6f631cf1be7bf5724a8ffc32c"
+        }
       }
     },
     {
@@ -5455,7 +5497,7 @@
       "number": "8.48",
       "title": "Special Terrain Effects on Movement",
       "kind": "rule",
-      "status": "draft",
+      "status": "reviewed",
       "source": {
         "category": "land",
         "page": 15,
@@ -5548,7 +5590,13 @@
           "The scan prints “movement, But” with a comma and capital B. The reading copies retain it."
         ],
         "issues": [],
-        "review": null
+        "review": {
+          "reviewer": "terrain-independent-source-reviewer",
+          "outcome": "accepted",
+          "notes": "Compared the cited reading regions and normalized clauses to the printed scan; checked at-press and September addenda separately. Scope and open matters in docs/terrain-movement-review.md.",
+          "at": "2026-12-19T15:25:56-05:00",
+          "digest": "73950df44caeda801ba80d15f2a3dc9db30c60eb4546032e0611da3897f939be"
+        }
       }
     },
     {
