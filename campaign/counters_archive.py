@@ -13,7 +13,7 @@ import pymupdf
 from PIL import Image
 
 from .counters_tags import metadata, reverse_label
-from .counters_vector import svg_sheet, trace
+from .counters_vector import rebuild
 
 TILE = 192
 # Native pixel coordinates. Each section has two blocks of five double rows.
@@ -207,7 +207,6 @@ def build(pdf, root):
                 gray = cv2.GaussianBlur(np.asarray(image.convert("L")), (5, 5), 1.2)
             name = f"s{section:02}" + ("-back" if sheet == 10 else "")
             atlas = Image.new("RGB", (20 * TILE, 10 * TILE))
-            groups = []
             for row, col, box in boxes(sheet, gray):
                 key = f"s{section:02}-r{row:02}-c{col:02}"
                 x, y = (col - 1) * TILE, (row - 1) * TILE
@@ -221,7 +220,6 @@ def build(pdf, root):
                     "bounds_px": box,
                 }
                 tags = metadata(section, row, col)
-                groups.append((x, y, key, trace(tile, tags["faction"])))
                 if sheet == 10:
                     face["label"] = reverse_label(row, col, counters[key]["label"])
                     counters[key]["back"] = face
@@ -235,7 +233,6 @@ def build(pdf, root):
                         back=None,
                         **tags,
                     )
-            (assets / f"{name}.svg").write_text(svg_sheet(groups))
             atlas.save(assets / f"{name}.webp", quality=94, method=5)
             print(name, flush=True)
     index = {
@@ -262,6 +259,9 @@ def build(pdf, root):
         "counters": [counters[k] for k in sorted(counters)],
     }
     (data / "index.json").write_text(json.dumps(index, indent=2) + "\n")
+
+
+    rebuild(root)
 
 
 if __name__ == "__main__":

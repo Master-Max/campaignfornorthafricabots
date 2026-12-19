@@ -1,4 +1,6 @@
 import json
+from base64 import b64decode
+from io import BytesIO
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -56,9 +58,17 @@ class CounterArchiveTests(unittest.TestCase):
                 self.assertEqual(image.size, (3840, 1920))
             svg = ET.parse(path.with_suffix(".svg"))
             self.assertEqual(
-                {g.attrib["id"] for g in svg.findall(".//*[@id]")}, expected
+                {g.attrib["id"] for g in svg.findall(".//{*}g[@id]")}, expected
             )
-            self.assertFalse(svg.findall(".//{*}image"))
+            self.assertFalse(svg.findall(".//{*}path"))
+            [source] = svg.findall(".//{*}image")
+            self.assertEqual(source.get("href"), path.name)
+            for g in svg.findall(".//{*}g[@id]"):
+                row = self.items[g.get("id")]
+                side = row["back"] if path.stem.endswith("-back") else row["front"]
+                self.assertEqual(g.find("{*}svg").get("viewBox"), f"{side['x']} {side['y']} 192 192")
+                self.assertEqual(g.find(".//{*}use").get("href"), "#" + source.get("id"))
+                self.assertEqual(g.findtext("{*}title"), side.get("label", row["label"]))
 
     def test_tags(self):
         self.assertEqual(
@@ -90,6 +100,10 @@ class CounterArchiveTests(unittest.TestCase):
             png = svg.with_suffix(".png")
             export("s09-r01-c11", svg, back=True)
             self.assertEqual(ET.parse(svg).findtext("{*}title"), "Contact")
+            uri = ET.parse(svg).find("{*}image").get("href")
+            with Image.open(BytesIO(b64decode(uri.split(",", 1)[1]))) as crop:
+                with Image.open(ROOT / "assets/counters/s09-back.webp") as source:
+                    self.assertEqual(crop.tobytes(), source.crop((1920, 0, 2112, 192)).tobytes())
             export("s01-r01-c01", png)
             with Image.open(png) as image:
                 self.assertEqual(image.size, (192, 192))

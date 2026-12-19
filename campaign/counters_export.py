@@ -1,6 +1,8 @@
 """Export one archived counter face to an individual SVG or PNG."""
 
 import argparse
+from base64 import b64encode
+from io import BytesIO
 import json
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -22,16 +24,19 @@ def export(key, output, *, back=False, root=ROOT):
     tile = index["tile"]
     output = Path(output)
     if output.suffix.lower() == ".svg":
-        sheet = ET.parse(atlas.with_suffix(".svg")).getroot()
-        group = sheet.find(f".//*[@id='{key}']")
-        if group is None:
-            raise ValueError(f"SVG group missing for {key}")
+        # A single file can be opened without its parent atlas. Preserve the
+        # already-decoded pixels losslessly, with no additional JPEG/WebP loss.
+        x, y = face["x"], face["y"]
+        stream = BytesIO()
+        with Image.open(atlas) as image:
+            image.crop((x, y, x + tile, y + tile)).save(stream, format="PNG")
         ns = "{http://www.w3.org/2000/svg}"
         svg = ET.Element(
             ns + "svg", viewBox=f"0 0 {tile} {tile}", width="12.7mm", height="12.7mm"
         )
         ET.SubElement(svg, ns + "title").text = face.get("label", record["label"])
-        svg.append(group)
+        uri = "data:image/png;base64," + b64encode(stream.getvalue()).decode("ascii")
+        ET.SubElement(svg, ns + "image", id=key, width=str(tile), height=str(tile), href=uri)
         ET.register_namespace("", ns[1:-1])
         ET.ElementTree(svg).write(output, encoding="utf-8")
     elif output.suffix.lower() == ".png":
