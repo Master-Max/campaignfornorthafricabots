@@ -1,0 +1,2320 @@
+{
+  "rule-20-6": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          32,
+          446,
+          207,
+          493
+        ],
+        "verbatim": "[20.6] AXIS PLANNED REPLACEMENTS Italian and German Replacement Points enter the game from the Axis Replacement Pool (20.66) as a result of direct planning by the Axis Player.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "source",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "The Axis Player plans Italian and German Replacement Point entry directly from the Axis Replacement Pool.",
+        "scope": "Axis Planned Replacements",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Planning for entry",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The pool supplies the planned points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-66",
+        "relation": "explicit",
+        "reason": "The parenthesis identifies the Axis Replacement Pool."
+      },
+      {
+        "target": "rule-20-2",
+        "relation": "incoming",
+        "reason": "The class and source overview points to this case."
+      },
+      {
+        "target": "rule-20-21",
+        "relation": "incoming",
+        "reason": "Arrival stages and advance planning are specified separately."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The printed heading ends in plural REPLACEMENTS. The transcript heading uses the singular."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-61": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          32,
+          495,
+          207,
+          568
+        ],
+        "verbatim": "[20.61] In the Axis Replacement Pool, the Axis Player will find the maximum number of Replacement Points for each type of point for the entire Campaign Game. (Each Scenario lists the maximum available for that Scenario, if any). The Axis Player may never use more Replacement Points than are provided. This is further limited by the maximum points available per turn, per type.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ceiling",
+        "readings": [
+          "print"
+        ],
+        "modality": "prohibition",
+        "normalized": "Never use more points of a type than provided.",
+        "scope": "Axis Pool limits by point type",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Entire Campaign Game or applicable scenario",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The pool sets the campaign maximum for each type."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Use the scenario maximum where one is listed."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "turn",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Also observe each type’s separate per-turn maximum.",
+        "scope": "Axis Pool limits by point type",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Each turn",
+        "preconditions": [
+          "Points remain available under the aggregate limit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remaining pool availability alone does not authorize a larger shipment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-23",
+        "relation": "context",
+        "reason": "Also describes the per-turn maximum by type."
+      },
+      {
+        "target": "rule-20-66",
+        "relation": "context",
+        "reason": "Pool table pointer."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-62": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          32,
+          570,
+          207,
+          669
+        ],
+        "verbatim": "[20.62] The Axis Player may bring in any number of Replacement Points of any and all Classes during any one OpStage (see Case 20.23) limited of course by the pool restrictions. However, each Replacement Point is counted against the Shipping Tonnage allowance for that Game-Turn (see Case 51.5). The equivalent tonnage of each Point is given in the Pool Table. Thus, if the Axis Player wishes to bring in 10 Italian Infantry Replacement Points, he would need 350 Tons of Shipping availability.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "mix",
+        "readings": [
+          "print"
+        ],
+        "modality": "permission",
+        "normalized": "Choose the number and mix of classes to bring in.",
+        "scope": "Axis Pool shipments",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Any one OpStage",
+        "preconditions": [
+          "Observe pool limits by type and turn."
+        ],
+        "legal_choices": [
+          "Select any number from any or all classes."
+        ],
+        "costs": null,
+        "effects": [
+          "Count each point at its Pool Table tonnage against this Game-Turn’s Shipping Tonnage allowance."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Compare the separate simplified convoy procedure in §47.61."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "print"
+        ],
+        "modality": "example",
+        "normalized": "The printed example requires 350 tons for ten Italian Infantry Replacement Points.",
+        "scope": "Axis Pool shipments",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Shipment Game-Turn",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Shipping Tonnage",
+            "quantity": "350",
+            "unit": "tons",
+            "per": "10 Italian Infantry Replacement Points in the printed example"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-23",
+        "relation": "explicit",
+        "reason": "Explicit limit on pool draws."
+      },
+      {
+        "target": "rule-20-66",
+        "relation": "explicit",
+        "reason": "The Pool Table supplies tonnage equivalents."
+      },
+      {
+        "target": "rule-56-5",
+        "relation": "context",
+        "reason": "Axis Convoy Capacity Table is a possible intended reference for printed 51.5."
+      },
+      {
+        "target": "rule-47-61",
+        "relation": "context",
+        "reason": "Simplified convoy assignments expressly lack tonnage limits."
+      },
+      {
+        "target": "rule-47-62",
+        "relation": "context",
+        "reason": "Simplified rules still cap total replacements per type for a turn."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 2 left, §20.62, corrects the example to 300 (not 350) tons for the same ten points. The reading and example cost retain the printed value.",
+      "The printed Case 51.5 has no indexed target. §51 covers Stores."
+    ],
+    "issues": [
+      {
+        "id": "capacity",
+        "reading": "print",
+        "description": "The cross-reference is missing from the indexed cases.",
+        "alternatives": [
+          "Leave 51.5 unresolved.",
+          "Read it as 56.5 by subject and numbering."
+        ],
+        "proposed": null,
+        "impact": "Identifies which capacity table to consult.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-63": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 1,
+        "box_pt": [
+          32,
+          672,
+          207,
+          745
+        ],
+        "verbatim": "[20.63] All Axis Replacement Points coming from the Axis Replacement Pool must be Planned for at least two turns in advance. In other words, Axis Planned Replacements for July, 1941 must be determined in the Naval Convoy Arrival Phase of the 1/IIIGame-Turn of June, 1941. Replacement planned in June III may arrive in any OP Stage Navel Convoy Arrival Phase of July I.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lead",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Plan every Axis Pool replacement at least two turns ahead.",
+        "scope": "Axis Pool advance planning",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At least two turns before arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "july",
+        "readings": [
+          "print"
+        ],
+        "modality": "example",
+        "normalized": "For July 1941 the print names June’s 1/IIIGame-Turn Naval Convoy Arrival Phase.",
+        "scope": "Axis Pool advance planning",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "June III 1941",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Replacement planned then may arrive in any July I OP Stage “Navel Convoy Arrival Phase”."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-21",
+        "relation": "incoming",
+        "reason": "Specifies two full Game-Turns and Axis choice of arrival stage."
+      },
+      {
+        "target": "addendum-20-63",
+        "relation": "addendum",
+        "reason": "At-press text uses weeks, Schedule and a separate capacity decision."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land II.A places future replacement planning in Naval Convoy Schedule."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Land/Air IV.D places Axis planning in Arrival if the Axis is phasing. III.A schedules next turn’s convoy cargo."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Logistics V.D places Axis planning in Arrival without that phasing qualification. III.A schedules next turn’s convoy cargo."
+      }
+    ],
+    "addenda": [
+      "addendum-20-63"
+    ],
+    "discrepancies": [
+      "The run-together 1/IIIGame-Turn and Navel are printed. The following sentence uses June III."
+    ],
+    "issues": [
+      {
+        "id": "planning-phase",
+        "reading": "print",
+        "description": "The body example uses Arrival while the addendum example uses Schedule.",
+        "alternatives": [
+          "Treat Schedule as the commitment phase in every module.",
+          "Preserve module-specific Arrival planning, potentially distinct from Schedule commitment."
+        ],
+        "proposed": null,
+        "impact": "Determines when Axis choices bind and whether phasing matters.",
+        "addenda": [
+          "addendum-20-63"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "lead-unit",
+        "reading": "print",
+        "description": "The minimum is expressed in turns here and weeks in the addendum.",
+        "alternatives": [
+          "Apply two weekly Game-Turns as the same interval.",
+          "Track calendar weeks and full Game-Turns separately pending reconciliation."
+        ],
+        "proposed": null,
+        "impact": "Affects eligibility at turn and month boundaries.",
+        "addenda": [
+          "addendum-20-63"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-64": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          22,
+          393,
+          112
+        ],
+        "verbatim": "[20.64] Replacement Points have priority in Shipping Space over any type of supplies. The Axis Logistics Commander thus has to keep a close watch (and tight rein) on what he is shipping at what time, as he rarely knows that far in advance exactly how much shipping he will have available (see Section 51.0). Remember, Axis Shipping is subject to Commonwealth air Raid, so keep an eye on Malta and the location of Commonwealth air-fields.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "priority",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Give Replacement Points shipping space ahead of every kind of supply.",
+        "scope": "Axis shipping priority",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "When allocating shipping space",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Supplies take lower priority."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "watch",
+        "readings": [
+          "print"
+        ],
+        "modality": "guidance",
+        "normalized": "Monitor cargo and dispatch dates because future capacity is uncertain. Watch Malta and Commonwealth airfields because Commonwealth air raids threaten shipping.",
+        "scope": "Axis shipping priority",
+        "actor": [
+          "Axis Logistics Commander"
+        ],
+        "timing": "While planning shipments",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-51-0",
+        "relation": "explicit",
+        "reason": "Printed Section 51.0 concerns Stores in the index."
+      },
+      {
+        "target": "rule-56-5",
+        "relation": "context",
+        "reason": "Convoy capacity is relevant context, without changing the citation."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "Section 51.0 is printed in the shipping discussion despite its Stores title."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-65": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          117,
+          393,
+          145
+        ],
+        "verbatim": "[20.65] Replacement Points may not be absorbed by units that have no place for them, so remember to space your Replacements carefully.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "space",
+        "readings": [
+          "print"
+        ],
+        "modality": "prohibition",
+        "normalized": "A unit cannot absorb points for which it has no room.",
+        "scope": "Absorption of Axis replacements",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At absorption",
+        "preconditions": [
+          "The receiving unit lacks space."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The unit cannot take those points."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "spacing",
+        "readings": [
+          "print"
+        ],
+        "modality": "guidance",
+        "normalized": "Space replacement arrivals carefully.",
+        "scope": "Absorption of Axis replacements",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "When planning shipments",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-49",
+        "relation": "context",
+        "reason": "Identifies the Reorganization Segment for absorption."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-66": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          148,
+          393,
+          166
+        ],
+        "verbatim": "[20.66] The Axis Replacement Pool Table (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "table",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "Consult Charts and Tables for the Axis Replacement Pool Table.",
+        "scope": "Axis Replacement Pool Table",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-6",
+        "relation": "incoming",
+        "reason": "Names this table as the source of planned points."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 2 left corrects the penultimate explanation line on the §20.66 Italian Production Chart to Italian M 11/39’s from 13/39’s. This does not alter the pointer here or verify chart cells on PDF p. 176."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-67": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          169,
+          393,
+          187
+        ],
+        "verbatim": "[20.67] Axis Replacement Point Type Limitations Chart (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "chart",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "The case directs the reader to Charts and Tables for limitations by type. It states no values.",
+        "scope": "Axis Replacement Point Type Limitations Chart",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-61",
+        "relation": "context",
+        "reason": "Per-type limits apply across the campaign and within each turn."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-7": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          191,
+          393,
+          210
+        ],
+        "verbatim": "[20.7] COMMONWEALTH PRODUCTION",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "This heading introduces the Commonwealth Production cases.",
+        "scope": "Commonwealth Production",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-2",
+        "relation": "incoming",
+        "reason": "Identifies Production as a Commonwealth source."
+      },
+      {
+        "target": "rule-20-21",
+        "relation": "incoming",
+        "reason": "Names this case for advance determination of arrival stages."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-71": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          211,
+          393,
+          264
+        ],
+        "verbatim": "[20.71] Most Commonwealth units and some of their Replacements arrive via the Reinforcement Track. However, most Replacements — mostly “drafts” and transport — arrive somewhat randomly as mandated by the Commonwealth Production Tables (20.78).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "track",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "Most units and some replacements arrive via the Reinforcement Track.",
+        "scope": "Commonwealth replacement sources",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Scheduled arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "production",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "The Production Tables govern most replacements, chiefly drafts and transport. Their arrival involves some randomness.",
+        "scope": "Commonwealth replacement sources",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Production determination",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-78",
+        "relation": "explicit",
+        "reason": "Production Tables reference."
+      },
+      {
+        "target": "rule-20-73",
+        "relation": "context",
+        "reason": "Identifies which points require a roll."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-72": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          266,
+          393,
+          365
+        ],
+        "verbatim": "[20.72] The Commonwealth Player must plan two months in advance (unless specified in a given Scenario) for the arrival of Replacement Points via Production. Thus, for Points required for August, 1942, the Commonwealth Player must plan — using the Production Systems — in the first Naval Convoy Schedule Phase of July, 1942. However, the Commonwealth Player always uses the Production Table for the month (one months in the future) in which he wishes his units to arrive — not the month in which he is consulting it.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "lead",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "The printed rule requires two months of advance planning for Production arrivals.",
+        "scope": "Commonwealth Production planning",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Two months before arrival as printed",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "A given scenario may specify otherwise."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "august",
+        "readings": [
+          "print"
+        ],
+        "modality": "example",
+        "normalized": "Plan for points required in August 1942 using the Production Systems in July’s first Naval Convoy Schedule Phase.",
+        "scope": "Commonwealth Production planning",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "First Naval Convoy Schedule Phase of July 1942",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The example spans one month."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "table",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "The print directs the player to use the table for the desired arrival month, excluding the consultation month.",
+        "scope": "Commonwealth Production planning",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When consulting Production Tables",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "In the example this implies August 1942."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-21",
+        "relation": "incoming",
+        "reason": "Specifies four Game-Turns in advance and Commonwealth choice of arrival stages."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land II.A consults the table in Schedule for two turns hence."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Land/Air IV.D uses the player’s first monthly Arrival phase and one month hence."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Logistics V.D uses the player’s first monthly Arrival phase and two months hence."
+      },
+      {
+        "target": "rule-20-73",
+        "relation": "context",
+        "reason": "Dice provision mentions the arrival date separately."
+      },
+      {
+        "target": "rule-20-78",
+        "relation": "context",
+        "reason": "Production System table pointer."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The parenthesis reads “one months in the future”. September 1979 scan p. 2 left, §20.72, expressly changes the first line to one month in advance.",
+      "The same correction says “the Production Tables are used for the Month/Turn in which the CW Player plants his arrivals.” It calls the original opposite wrong. Reading “plants” as “plans” is an inference."
+    ],
+    "issues": [
+      {
+        "id": "horizon",
+        "reading": "print",
+        "description": "Printed lead, worked interval and schedule leads differ.",
+        "alternatives": [
+          "Use the printed two months, also in §48.",
+          "Use September’s one month, matching the example and §33."
+        ],
+        "proposed": "Use one month for corrected §20.72, retaining the scenario exception. Reconcile §5’s two turns and §20.21’s four Game-Turns separately.",
+        "impact": "Changes the month that can receive planned points.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "basis",
+        "reading": "print",
+        "description": "September reverses the arrival-month instruction but prints “plants”.",
+        "alternatives": [
+          "Use August’s arrival table as printed in the case.",
+          "Infer “plans” and use July’s planning table."
+        ],
+        "proposed": "The express reversal favors the planning Month/Turn. Check §20.73 separately.",
+        "impact": "Changes the table consulted even at a fixed lead.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "phase",
+        "reading": "print",
+        "description": "The example uses Schedule while both longer sequences use Arrival.",
+        "alternatives": [
+          "Use the example’s first Schedule phase.",
+          "Use the first monthly Arrival phase under §§33 and 48."
+        ],
+        "proposed": null,
+        "impact": "Changes when the player consults the table and commits to arrivals.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-73": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          368,
+          393,
+          421
+        ],
+        "verbatim": "[20.73] The Commonwealth Production System functions like the Axis Pools except for Infantry and Truck Points. The Player uses a random dice roll to determine what Infantry and Truck Points he receives per turn, depending upon the date of arrival.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "pool",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "Production operates like the Axis Pools except for Infantry and Truck Points.",
+        "scope": "Commonwealth Production quantities",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When determining availability",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Infantry and Truck Points use random determination."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "roll",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Use a random dice roll to determine Infantry and Truck Points received per turn according to the arrival date.",
+        "scope": "Commonwealth Production quantities",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "For each turn’s receipts",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "The roll determines Infantry and Truck quantities."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-72",
+        "relation": "context",
+        "reason": "September changes the table basis discussion in this neighboring case."
+      },
+      {
+        "target": "rule-20-24",
+        "relation": "context",
+        "reason": "Production availability is organized by type."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "date",
+        "reading": "print",
+        "description": "The arrival-date dependency may interact with September’s reversal of §20.72.",
+        "alternatives": [
+          "Use arrival date for the roll even when consulting the planning month’s table.",
+          "Treat the corrected table date as controlling the whole determination."
+        ],
+        "proposed": null,
+        "impact": "May change the random allocation for a turn.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-74": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          422,
+          393,
+          476
+        ],
+        "verbatim": "[20.74] Replacement Points scheduled for any given turn must be divided among the OpStagesas evenly as possible. This refers to the total Points for all types. Thus the Commonwealth Player may bring 10 Medium Trucks in one OpStage and 10 Infantry Points in the next.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "balance",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Distribute the turn’s scheduled points as evenly as possible across OpStages, counting all types together.",
+        "scope": "Commonwealth distribution across OpStages",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When scheduling a given turn",
+        "preconditions": null,
+        "legal_choices": [
+          "Vary the class mix by stage while balancing aggregate points."
+        ],
+        "costs": null,
+        "effects": [
+          "Individual types need not be evenly distributed."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mix",
+        "readings": [
+          "print"
+        ],
+        "modality": "example",
+        "normalized": "Ten Medium Trucks in one OpStage may be followed by ten Infantry Points in the next.",
+        "scope": "Commonwealth distribution across OpStages",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Consecutive OpStages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-21",
+        "relation": "context",
+        "reason": "The Commonwealth Player determines specific arrival stages."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The print runs “OpStagesas” together. The clause interprets the ending as “as”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-75": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          478,
+          393,
+          522
+        ],
+        "verbatim": "[20.75] Replacement Points listed in the Reinforcement Schedule arrive in addition to any Production. The Commonwealth Player has no Shipping Problems; his Replacement Points simply arrive.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "addition",
+        "readings": [
+          "print"
+        ],
+        "modality": "consequence",
+        "normalized": "Reinforcement Schedule points supplement Production.",
+        "scope": "Commonwealth scheduled replacements",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Receive scheduled points in addition to Production."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "shipping",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "Commonwealth Replacement Points arrive without a shipping problem.",
+        "scope": "Commonwealth scheduled replacements",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When due",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No shipping capacity calculation is specified here."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-71",
+        "relation": "context",
+        "reason": "Distinguishes Track and Production arrivals."
+      },
+      {
+        "target": "rule-20-83",
+        "relation": "incoming",
+        "reason": "The withdrawal case cites this paragraph in error according to September."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-76": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          524,
+          393,
+          561
+        ],
+        "verbatim": "[20.76] All Planned Replacements arrive in any hex in Cairo or Alexandria. They, like other Replacements, must undergo Training (see Case 20.43).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "entry",
+        "readings": [
+          "print"
+        ],
+        "modality": "permission",
+        "normalized": "All planned replacements enter in a hex in either listed city.",
+        "scope": "Commonwealth planned arrivals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On arrival",
+        "preconditions": null,
+        "legal_choices": [
+          "Any hex in Cairo",
+          "Any hex in Alexandria"
+        ],
+        "costs": null,
+        "effects": [
+          "Place the replacements in the selected city hex."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "training",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Planned replacements must undergo Training like other replacements.",
+        "scope": "Commonwealth planned arrivals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Following arrival",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "§20.77 waives Training for Infantry Replacement Points scheduled for upgrading."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-43",
+        "relation": "explicit",
+        "reason": "Explicit Training reference."
+      },
+      {
+        "target": "rule-20-77",
+        "relation": "context",
+        "reason": "Upgrade-specific waiver."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-77": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 2,
+        "box_pt": [
+          218,
+          565,
+          393,
+          746
+        ],
+        "verbatim": "[20.77] The Commonwealth Player may “upgrade” his Infantry units in much the same fashion as his Recce/AC units. This applies only to infantry units with a 1/2 (Off/Def) Close Assault Rating. The Commonwealth Player simply uses one Infantry Replacement Point for each TOE Strength Point in the unit he wishes to upgrade. Furthermore, the Commonwealth Player must upgrade all TOE Points in that unit at the same time. The Replacement Point used is absorbed to increase the Assault Rating to 2/2; it does not increase the TOE Strength itself. No upgrading may take place before the July 1/I, 1942 Game-Turn, which means they may be “planned” in June, 1942. Infantry Replacement Points scheduled for upgrading need not be Trained. Once upgraded additional replacements assigned to that unit only require 1 Infantry Replacement Point per TOE Point, not 2 (1&1) Infantry Replacement Points.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "upgrade",
+        "readings": [
+          "print"
+        ],
+        "modality": "permission",
+        "normalized": "The Commonwealth Player may upgrade Infantry with a 1/2 offensive/defensive Close Assault Rating.",
+        "scope": "Commonwealth Infantry upgrades",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "No earlier than the July 1/I, 1942 Game-Turn",
+        "preconditions": [
+          "Infantry unit has a 1/2 Close Assault Rating."
+        ],
+        "legal_choices": [
+          "Upgrade the whole unit.",
+          "Leave the unit unchanged."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "plan",
+        "readings": [
+          "print"
+        ],
+        "modality": "permission",
+        "normalized": "Upgrades may be planned in June 1942.",
+        "scope": "Commonwealth Infantry upgrades",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "June 1942",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Planning does not advance the earliest upgrade date."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "all",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Upgrade all TOE Points in the unit simultaneously.",
+        "scope": "Commonwealth Infantry upgrades",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When upgrading",
+        "preconditions": [
+          "The player elects the upgrade."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry Replacements",
+            "quantity": "1",
+            "unit": "point",
+            "per": "TOE Strength Point in the unit"
+          }
+        ],
+        "effects": [
+          "Absorb the points to change the Assault Rating to 2/2.",
+          "TOE Strength does not increase."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "waiver",
+        "readings": [
+          "print"
+        ],
+        "modality": "permission",
+        "normalized": "Infantry Replacement Points scheduled for upgrading need not be Trained.",
+        "scope": "Commonwealth Infantry upgrades",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Before use for upgrading",
+        "preconditions": [
+          "Points are scheduled for upgrading."
+        ],
+        "legal_choices": [
+          "Use these points without Training."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "later",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Subsequent replacements cost one Infantry Replacement Point per TOE Point. Do not double the cost to cover the upgrade again.",
+        "scope": "Commonwealth Infantry upgrades",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "After the unit is upgraded",
+        "preconditions": [
+          "Assign additional replacements to the upgraded unit."
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Infantry Replacements",
+            "quantity": "1",
+            "unit": "point",
+            "per": "additional TOE Point"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-5",
+        "relation": "explicit",
+        "reason": "Comparison to Recce/AC upgrading."
+      },
+      {
+        "target": "rule-20-76",
+        "relation": "context",
+        "reason": "General Training obligation."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-78": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          22,
+          579,
+          41
+        ],
+        "verbatim": "[20.78] Commonwealth Production System (see Charts and Tables)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "table",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "Consult Charts and Tables for the Commonwealth Production System.",
+        "scope": "Commonwealth Production System",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-71",
+        "relation": "incoming",
+        "reason": "Directs the reader here for Production Tables."
+      },
+      {
+        "target": "rule-20-72",
+        "relation": "context",
+        "reason": "Gives the contested date basis for consultation."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-8": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          45,
+          579,
+          129
+        ],
+        "verbatim": "[20.8] COMMONWEALTH MANDATORY WITHDRAWALS During the Desert Campaign, Commonwealth units were often withdrawn and sent elsewhere (Crete, Greece, Syria, Iraq, Cyprus, Sudan, etc.). This is reflected in the Commonwealth Reinforcement Schedule, which tells the Commonwealth Player if, when, and how many units must be removed from the game.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "background",
+        "readings": [
+          "print"
+        ],
+        "modality": "commentary",
+        "normalized": "Commonwealth forces left the desert for other theaters including Crete, Greece, Syria, Iraq, Cyprus and Sudan.",
+        "scope": "Commonwealth Mandatory Withdrawals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "During the Desert Campaign",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "schedule",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the Commonwealth Reinforcement Schedule to determine whether withdrawals are required, their dates and unit counts.",
+        "scope": "Commonwealth Mandatory Withdrawals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "As scheduled",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the specified number of units from the game."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-9",
+        "relation": "incoming",
+        "reason": "Separately permits voluntary withdrawals."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-81": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          132,
+          579,
+          168
+        ],
+        "verbatim": "[20.81] Withdrawals are listed in the Reinforcement Schedule. They are listed as either actual units or as types of units (e.g., “Withdraw any two Armor Brigades”).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "form",
+        "readings": [
+          "print"
+        ],
+        "modality": "definition",
+        "normalized": "The Reinforcement Schedule lists actual units or unit types.",
+        "scope": "Mandatory withdrawal listings",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When reading the withdrawal entry",
+        "preconditions": null,
+        "legal_choices": [
+          "Follow a named unit entry.",
+          "Select units of the listed type when the entry allows a choice."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "example",
+        "readings": [
+          "print"
+        ],
+        "modality": "example",
+        "normalized": "A type entry may require any two Armor Brigades.",
+        "scope": "Mandatory withdrawal listings",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "At the scheduled withdrawal",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Select two qualifying brigades."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-82",
+        "relation": "context",
+        "reason": "Governs selection by type."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-82": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          171,
+          579,
+          216
+        ],
+        "verbatim": "[20.82] When a Withdrawal is listed by type, the unit chosen for Withdrawl must be at 75% maximum TOE Strength (at least), or, if no units are up to that level, the highest TOE Strength-level unit of its type available.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "threshold",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Select a unit at or above 75% of its maximum TOE Strength.",
+        "scope": "Mandatory withdrawal by type",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "When choosing by type",
+        "preconditions": [
+          "The schedule specifies a type."
+        ],
+        "legal_choices": [
+          "Choose a qualifying unit of that type."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "If none reaches 75%, choose the highest TOE Strength-level unit of that type available."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "fallback",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the strongest available unit of the required type if none reaches the threshold.",
+        "scope": "Mandatory withdrawal by type",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "At selection",
+        "preconditions": [
+          "All available units of that type are below 75%."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Selection alone does not specify final withdrawal eligibility."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-85",
+        "relation": "incoming",
+        "reason": "Requires reinforcement or substitution for below-threshold units."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "fallback",
+        "reading": "print",
+        "description": "The fallback permits selection below 75% while §20.85 requires a remedy.",
+        "alternatives": [
+          "Apply the fallback at selection only, then meet §20.85.",
+          "Treat the strongest available unit as excepted at withdrawal too."
+        ],
+        "proposed": "Separate selection from final compliance unless an express waiver is found.",
+        "impact": "Determines whether an understrength unit may leave without reinforcement or substitution.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-83": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          219,
+          579,
+          292
+        ],
+        "verbatim": "[20.83] Units to be Withdrawn must be moved to Cairo or Alexandria on or before the Game-Turn or Stage they are to be withdrawn. If they are not present or at required TOE Strength (20.75) by that time, they are eliminated. (This is a play mechanism to forestall procrastination.) Units so eliminated may not return (as many Withdrawls do, later in the game).",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "location",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Move the withdrawing unit to Cairo or Alexandria no later than its scheduled Game-Turn or Stage.",
+        "scope": "Mandatory withdrawal deadline",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On or before the designated Game-Turn or Stage",
+        "preconditions": [
+          "Unit due for withdrawal."
+        ],
+        "legal_choices": [
+          "Move to Cairo.",
+          "Move to Alexandria."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "failure",
+        "readings": [
+          "print"
+        ],
+        "modality": "consequence",
+        "normalized": "Failure to be present or to meet required TOE Strength by the deadline eliminates the unit.",
+        "scope": "Mandatory withdrawal deadline",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "At the withdrawal deadline",
+        "preconditions": [
+          "The unit is absent or fails the required strength test."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Eliminate the unit.",
+          "A unit eliminated this way may never return."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "purpose",
+        "readings": [
+          "print"
+        ],
+        "modality": "commentary",
+        "normalized": "The penalty discourages procrastination. Many ordinary withdrawals return later.",
+        "scope": "Mandatory withdrawal deadline",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "After withdrawal",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-75",
+        "relation": "explicit",
+        "reason": "Printed strength reference. September directs readers to ignore it."
+      },
+      {
+        "target": "rule-20-82",
+        "relation": "context",
+        "reason": "Relevant threshold for selection by type."
+      },
+      {
+        "target": "rule-20-85",
+        "relation": "context",
+        "reason": "Relevant threshold and remedies for scheduled withdrawals."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "September 1979 scan p. 2 left, §20.83, says “Ignore the reference to 20.75.” It supplies no replacement number. The print retains “Withdrawls”."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-20-84": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          295,
+          579,
+          313
+        ],
+        "verbatim": "[20.84] Once the units have reached Cairo or Alexandria, they are simply removed from play.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "remove",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Remove withdrawing units from play once they reach Cairo or Alexandria.",
+        "scope": "Removal on arrival",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Upon reaching either city",
+        "preconditions": [
+          "Unit is being withdrawn."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Remove the unit from play."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-83",
+        "relation": "context",
+        "reason": "Distinguishes missed-deadline elimination from removal."
+      },
+      {
+        "target": "rule-20-85",
+        "relation": "context",
+        "reason": "Sets the strength remedy before withdrawal."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "early",
+        "reading": "print",
+        "description": "Early arrival could precede the deadline for making up strength.",
+        "alternatives": [
+          "Remove immediately even if understrength and test compliance separately.",
+          "Require a compliant unit before completing removal."
+        ],
+        "proposed": null,
+        "impact": "Affects whether a unit can receive replacement points after reaching the city.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-85": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          316,
+          579,
+          370
+        ],
+        "verbatim": "[20.85] If a unit scheduled for Mandatory Withdrawal is less than 75% TOE Strength, it must be brought up to that level by Replacement Points before Withdrawal Date (see Case 20.82) or an equivalent substitute unit of similar type that is at least at 75% TOE strength.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "remedy",
+        "readings": [
+          "print"
+        ],
+        "modality": "requirement",
+        "normalized": "Bring a unit below 75% TOE Strength up to the threshold or provide an equivalent substitute of similar type at or above 75%.",
+        "scope": "Understrength mandatory withdrawals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Before Withdrawal Date for reinforcement",
+        "preconditions": [
+          "The scheduled unit is below 75% TOE Strength."
+        ],
+        "legal_choices": [
+          "Use Replacement Points to reach 75%.",
+          "Provide an equivalent similar-type substitute with at least 75% TOE strength."
+        ],
+        "costs": null,
+        "effects": [
+          "A qualifying original or substitute fulfills the strength requirement."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-82",
+        "relation": "explicit",
+        "reason": "Explicit reference to the selection rule."
+      },
+      {
+        "target": "rule-20-83",
+        "relation": "context",
+        "reason": "Deadline and failure consequences."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "substitute",
+        "reading": "print",
+        "description": "The second alternative omits a verb and does not define equivalence.",
+        "alternatives": [
+          "Read the alternative as permitting a similar equivalent unit even for a named withdrawal.",
+          "Limit substitution to entries that permit choice by type."
+        ],
+        "proposed": "The broad opening favors any scheduled unit. The substitute still has to be equivalent and of similar type.",
+        "impact": "Affects which units can satisfy a named withdrawal.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-20-9": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "print",
+        "page": 32,
+        "column": 3,
+        "box_pt": [
+          404,
+          374,
+          579,
+          594
+        ],
+        "verbatim": "[20.9] VOLUNTARY COMMONWEALTH WITHDRAWALS Throughout the Campaign, the Commonwealth was under great military and political pressure to support a wide variety of activities in such places as Cyprus, Sudan, Iraq, etc. Case 20.8 discusses large mandatory troop withdrawals. In addition, the Commonwealth, during lulls in action, would often send several ad hoc battalions to duty elsewhere; these units often shuffled back and forth in almost random fashion, dependent on the situation. It would be folly to list all such movements and even sillier to require a Player to follow them. (We are not too happy with Mandatory Withdrawals, but such unit absences on a large scale must be accounted for.) The Commonwealth Player therefore has the option to withdraw small forces at any time, thereby gaining Victory Points. Victory Points are given because these forces would aid campaigns elsewhere, put additional pressure on the enemy, etc. Returning voluntarily withdrawn units penalizes the Commonwealth Player. See the Campaign Game Victory Conditions.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "background",
+        "readings": [
+          "print"
+        ],
+        "modality": "commentary",
+        "normalized": "Historical detachments during lulls supported other campaigns. Their irregular movements explain the discretionary treatment.",
+        "scope": "Voluntary Commonwealth Withdrawals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Throughout the Campaign",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "option",
+        "readings": [
+          "print"
+        ],
+        "modality": "permission",
+        "normalized": "The Commonwealth Player may withdraw small forces voluntarily at any time.",
+        "scope": "Voluntary Commonwealth Withdrawals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "Any time",
+        "preconditions": null,
+        "legal_choices": [
+          "Withdraw a small force.",
+          "Keep it in play."
+        ],
+        "costs": null,
+        "effects": [
+          "Gain Victory Points for voluntary withdrawal."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "return",
+        "readings": [
+          "print"
+        ],
+        "modality": "consequence",
+        "normalized": "Returning voluntarily withdrawn units penalizes the Commonwealth Player. Consult Campaign Game Victory Conditions for scoring.",
+        "scope": "Voluntary Commonwealth Withdrawals",
+        "actor": [
+          "Commonwealth Player"
+        ],
+        "timing": "On return",
+        "preconditions": [
+          "A voluntarily withdrawn unit returns."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply the return penalty."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-8",
+        "relation": "explicit",
+        "reason": "Explicit contrast with mandatory troop withdrawals."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The Campaign Game Victory Conditions reference is unnumbered. This paragraph gives neither a numerical limit for small forces nor a scoring rate."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-20-63": {
+    "author": "s11-replacement-planning-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "opening",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          220,
+          729,
+          395,
+          758
+        ],
+        "verbatim": "[20.63] The Axis Player is required to schedule at least two weeks in advance, those Replacement Points (from his Axis Replacement Pool) he is sen-",
+        "confidence": "high"
+      },
+      {
+        "id": "continuation",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          405,
+          32,
+          581,
+          132
+        ],
+        "verbatim": "ding to NorthAfrica via the Axis naval convoys. Replacement Points may be scheduled to arrive during any OpStage of a Game-Turn, as per the naval convoy rules. For example, Replacement Points arriving during the third week of August, 1941 must be scheduled for Axis naval convoys in the first week of August’s Naval Convoy Schedule Phase. (Players should note that the maximum tonnage that the Axis naval convoys of the third week of August is determined during the second week of August!)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "advance",
+        "readings": [
+          "opening",
+          "continuation"
+        ],
+        "modality": "requirement",
+        "normalized": "Schedule Axis Pool points sent to North Africa by Axis naval convoy at least two weeks in advance.",
+        "scope": "Axis Pool replacements sent to North Africa by naval convoy",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At least two weeks before arrival",
+        "preconditions": [
+          "The Axis Player sends Pool points via naval convoy."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "stage",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "permission",
+        "normalized": "Schedule arrivals for any OpStage of a Game-Turn subject to naval convoy rules.",
+        "scope": "Axis Pool replacements sent to North Africa by naval convoy",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "At scheduling",
+        "preconditions": null,
+        "legal_choices": [
+          "Choose any OpStage allowed by the convoy rules."
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "august",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "For arrival in the third week of August 1941, schedule the points in the first week’s Naval Convoy Schedule Phase.",
+        "scope": "Axis Pool replacements sent to North Africa by naval convoy",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "First week of August 1941",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Commit the replacement shipment two weeks ahead."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "capacity",
+        "readings": [
+          "continuation"
+        ],
+        "modality": "example",
+        "normalized": "Maximum convoy tonnage for that third week is determined in the second week.",
+        "scope": "Axis Pool replacements sent to North Africa by naval convoy",
+        "actor": [
+          "Axis Player"
+        ],
+        "timing": "Second week of August 1941",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "In this example capacity becomes known after the replacement commitment."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-20-63",
+        "relation": "explicit",
+        "reason": "Amends the Axis planning rule and its Arrival example."
+      },
+      {
+        "target": "rule-20-64",
+        "relation": "context",
+        "reason": "Explains why the shipping allocation is uncertain when planning."
+      },
+      {
+        "target": "rule-5-2",
+        "relation": "context",
+        "reason": "Land II.A places future replacement planning in Naval Convoy Schedule."
+      },
+      {
+        "target": "rule-33-0",
+        "relation": "context",
+        "reason": "Land/Air IV.D places Axis planning in Arrival if the Axis is phasing. III.A schedules next turn’s convoy cargo."
+      },
+      {
+        "target": "rule-48-0",
+        "relation": "context",
+        "reason": "Logistics V.D places Axis planning in Arrival without that phasing qualification. III.A schedules next turn’s convoy cargo."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The column break divides sen- / ding. The print joins NorthAfrica and leaves “the maximum tonnage that the Axis naval convoys of the third week of August is determined” grammatically incomplete."
+    ],
+    "issues": [
+      {
+        "id": "capacity-shortfall",
+        "reading": "continuation",
+        "description": "The example sets commitments before capacity but gives no shortfall procedure.",
+        "alternatives": [
+          "Treat advance scheduling as binding subject to later capacity constraints.",
+          "Permit later revision of planned shipments when capacity becomes known."
+        ],
+        "proposed": "Check applicable convoy rules before inferring a revision right.",
+        "impact": "Determines whether the Axis can revise the replacement load.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
