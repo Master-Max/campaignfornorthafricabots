@@ -5,10 +5,10 @@ The full §64.2–4 campaign begins on GT 1, OpStage 1 with Italian initiative t
 | Owner | Land records | One provisional front | Multiple fronts | Unexpanded group | Deferred (included) |
 |---|---:|---:|---:|---:|---:|
 | Axis | 97 | 77 | 16 | 4 | 14 |
-| Commonwealth | 53 | 50 | 3 | 0 | 12 |
-| Total | 150 | 127 | 19 | 4 | 26 |
+| Commonwealth | 55 | 52 | 3 | 0 | 12 |
+| Total | 152 | 129 | 19 | 4 | 26 |
 
-These counts measure the selected records, not all units in the campaign. Of 124 opening records, 78 have a fixed hex, 11 a box, 10 a city choice, 24 an area restriction and one a disputed location. Of the 127 provisional matches, 62 have a fixed hex, including attached units. No count establishes independent movement or stacking strength.
+These counts measure the selected records, not all units in the campaign. Of 126 opening records, 80 have a fixed hex, 11 a box, 10 a city choice, 24 an area restriction and one a disputed location. Of the 129 provisional matches, 64 have a fixed hex, including attached units. No count establishes independent movement or stacking strength.
 
 ## Reproduce
 
@@ -30,5 +30,5 @@ The [generator](../../ingestion/campaign_setup.py) joins [scenario text](../../d
 
 1. Compare same-label pieces against guide parent, symbol and stripe evidence. Keep the nine September duplicate-label rows open, including the 102 Trn conflicts. Check both Libyan division HQs, both 203s, the two British 7s, 16 Brigade and the Saharan, Soluch and Giaribub groups. Expand the latter groups from pp154 and 157 before assigning their individual counters. [P160](../../data/charts/text/160.txt) denies a divisional HQ for 3 CCNN, so its seven constituent records appear instead.
 2. Expand the four remaining garrison groups from [p155](../../data/charts/text/155.txt) and [p156](../../data/charts/text/156.txt). Resolve B4827 in §60.31 versus A4827 in p155 and the register before placing Benghazi or its dump. Reconcile Aresca's “except XX” with [p149](../../data/charts/text/149.txt) before assigning additional tank battalions. The “Anywhere in Libya” line repeats XXI Cp and 4/1AR. One of each is retained pending comparison with p159 and September item 111, which mentions only XXI Cp.
-3. Check additional OA and reinforcement rows against both tracks. Current pages are extracted readings, including OCR. Formation membership is partial. The 7th Armored group at D3612 excludes the six named detachments under §60.41 and the later 7 Mtr redesignation. Matruh uses the p121 Selby HQ with its three attachments. Its movement restriction remains for downstream rules. The 6th Australian Division starts in training with the three listed exclusions deferred.
+3. Check additional OA and reinforcement rows against both tracks. Current pages are extracted readings, including OCR. Formation membership is partial. The 7th Armored group at D3612 excludes the six named detachments under §60.41 and the later 7 Mtr redesignation. At D3714, §60.41 lists the Selby HQ with three attachments. [September 010](../../data/external/sep1979-crosswalk.json) assigns 1st Buffs and 1st Hampshire to the Matruh Garrison at setup despite the [p121](../../data/charts/text/121.txt) prohibition on assignments. [P122](../../data/charts/text/122.txt) lists both as unassigned with D and N. The two amendments use the formation field only. Neither attachment nor movement permission follows from this assignment. The HQ movement restriction remains for downstream rules. The 6th Australian Division starts in training with the three listed exclusions deferred.
 4. Integrate area geography, stacking, regrouping, truck assignment, second/third lines, loaded supplies, mobile and dummy dump restrictions, repairs, broken vehicles and Autoblinda options. Air, fleet, shipping, convoy planning, subsequent schedules and victory require separate work. Preserve September items 109–113 and settle the fleet text before using it.

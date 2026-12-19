@@ -280,7 +280,7 @@ impl Setup {
             }
             pools.push(pool);
         }
-        if records.len() != 150 || pools.len() != 25 {
+        if records.len() != 152 || pools.len() != 25 {
             return Err(InvalidFixture);
         }
         Ok(Self {
@@ -479,7 +479,7 @@ mod tests {
         let replay = Setup::opening().unwrap();
         let roster = Roster::opening().unwrap();
         for (side, total, singles, deferred, trucks) in
-            [(Axis, 97, 77, 14, 13), (Commonwealth, 53, 50, 12, 12)]
+            [(Axis, 97, 77, 14, 13), (Commonwealth, 55, 52, 12, 12)]
         {
             let seat = setup.seat(side);
             assert!(seat.owned().eq(replay.seat(side).owned()));
@@ -512,6 +512,40 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn matruh_has_two_amended_assignments_and_three_separate_attachments() {
+        let setup = Setup::opening().unwrap();
+        let cw = setup.seat(Commonwealth);
+        for (id, name) in [
+            ("s07-r06-c12", "1st Buffs"),
+            ("s07-r06-c14", "1st Hampshire"),
+        ] {
+            let r = cw.find(id).unwrap();
+            assert_eq!((r.name, r.arrives, r.toe), (name, "D", Some("N")));
+            assert_eq!(r.placement, Placement::Hex("D3714"));
+            assert_eq!(r.formation, Some("Matruh Garrison"));
+            assert_eq!(r.attached_to, None);
+            assert!(r.source.contains("p122+sep1979-010"));
+            assert_eq!(cw.choose_city(id, "E1730"), Err(Error::NotCityChoice));
+            assert_eq!(setup.seat(Axis).find(id), Err(Error::Unknown));
+        }
+        let at_matruh = |r: &&Record| r.placement == Placement::Hex("D3714");
+        assert_eq!(cw.owned().filter(at_matruh).count(), 6);
+        assert_eq!(
+            cw.owned()
+                .filter(at_matruh)
+                .filter(|r| r.attached_to == Some("Matruh Garrison"))
+                .count(),
+            3
+        );
+        assert_eq!(
+            cw.first_line()
+                .filter(|pool| pool.location == Placement::Hex("D3714"))
+                .count(),
+            1
+        );
     }
 
     #[test]

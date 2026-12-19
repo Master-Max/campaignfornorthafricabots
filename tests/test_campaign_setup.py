@@ -39,11 +39,11 @@ class CampaignSetupTest(unittest.TestCase):
                 self.assertEqual(p["faction"], r["faction"])
                 self.assertEqual(p["front"]["label"], r["label"])
         self.assertEqual(counts, {("Axis", 1): 77, ("Axis", 0): 4, ("Axis", 2): 16,
-                                  ("Commonwealth", 1): 50, ("Commonwealth", 2): 3})
+                                  ("Commonwealth", 1): 52, ("Commonwealth", 2): 3})
 
     def test_scenario_exceptions(self):
         by_name = {r["record"]: r for r in self.rows}
-        self.assertEqual(len(by_name), 150)
+        self.assertEqual(len(by_name), 152)
         self.assertNotIn("3 CCNN Div", by_name)  # p160 note a
         self.assertEqual(by_name["250th Legion HQ"]["location"], "Tripoli")
         self.assertEqual(by_name["Benghazi Garrison"]["location"], "B4827?A4827")
@@ -55,6 +55,25 @@ class CampaignSetupTest(unittest.TestCase):
                               ("7th Indian Bde", "1/5"), ("Polish Bde", "3/1")]:
             self.assertEqual((by_name[name]["arrives"], by_name[name]["location"]), (arrives, "-"))
         self.assertEqual(sum(r["arrives"] != "D" for r in self.rows), 26)
+
+    def test_september_assignments_are_not_the_three_matruh_attachments(self):
+        at_matruh = [r for r in self.rows if r["location"] == "D3714"]
+        self.assertEqual(len(at_matruh), 6)
+        self.assertEqual({r["record"] for r in at_matruh if r["attached_to"] == "Matruh Garrison"},
+                         {"1 Essex", "1st Durham Lt Inf", "1st South Stafforshires"})
+        self.assertEqual([(r["record"], r["candidates"], r["arrives"], r["toe"], r["attached_to"])
+                          for r in at_matruh if r["formation"] == "Matruh Garrison"],
+                         [("1st Buffs", "s07-r06-c12", "D", "N", "-"),
+                          ("1st Hampshire", "s07-r06-c14", "D", "N", "-")])
+        chart = (setup.ROOT / "data/charts/text/122.txt").read_text()
+        hq = (setup.ROOT / "data/charts/text/121.txt").read_text()
+        amendments = json.loads((setup.ROOT / "data/external/sep1979-crosswalk.json").read_text())
+        for changes, headquarters, units in [
+                ({"entries": []}, hq, chart), (amendments, "", chart),
+                (amendments, hq, chart.replace("1 Hamp", "Other")),
+                (amendments, hq, chart.replace("1 Buffs", "Other"))]:
+            with self.assertRaises(ValueError):
+                list(setup.matruh_assignments(changes, headquarters, units))
 
     def test_truck_points(self):
         pools = list(csv.DictReader(self.output["setup-trucks.tsv"].splitlines(), delimiter="\t"))

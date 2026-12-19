@@ -18,6 +18,24 @@ def table(rows):
     return "".join("\t".join(row) + "\n" for row in rows)
 
 
+def matruh_assignments(addenda, headquarters, infantry):
+    """September 010 changes initial assignment only. OA p121 still differs."""
+    rows = [row for row in addenda["entries"] if row["id"] == "sep1979-010"]
+    if (len(rows) != 1 or rows[0]["locator"] != "4.44b" or rows[0]["item"] != "2"
+            or rows[0]["print_summary"] != "CW 1st Buffs and 1st Hampshires assigned to "
+            "Matruh Garrison at campaign and Italian scenario start."
+            or "No units may be assigned" not in " ".join(headquarters.split())):
+        raise ValueError("recheck Matruh assignment against September 010 and OA p121")
+    # OA p122 lists both as unassigned, N and D. Preserve the printed singular
+    # Hampshire and accept the extracted OCR's capital I in the Buffs ordinal.
+    lines = [" ".join(line.split()) for line in infantry.splitlines()]
+    for note, name, label in [("a", "1st Buffs", "1 Buffs"), ("c", "1st Hampshire", "1 Hamp")]:
+        expected = f"{note} {name} {label} p N D"
+        if sum(line.replace("Ist Buffs", "1st Buffs") == expected for line in lines) != 1:
+            raise ValueError(f"recheck {name} with OA p122")
+        yield name, label
+
+
 def build():
     text = (ROOT / "data/rules/scenarios.txt").read_text()
     axis = text.split("[60.31]")[1].split("[60.32]")[0]
@@ -163,6 +181,12 @@ def build():
             ("1 Essex", "1 Essex", None, "23/70", "Matruh Garrison"),
             ("1st Durham Lt Inf", "1 DurLt", None, "23/70", "Matruh Garrison"),
             ("1st South Stafforshires", "1SoStff", None, None, "Matruh Garrison"), page="+p121")
+    for name, label in matruh_assignments(
+            json.loads((ROOT / "data/external/sep1979-crosswalk.json").read_text()),
+            (ROOT / "data/charts/text/121.txt").read_text(),
+            (ROOT / "data/charts/text/122.txt").read_text()):
+        add(name, label, "D3714", "British", "60.41+p121+p122+sep1979-010",
+            formation="Matruh Garrison", toe="N")
     british("D3612", ("7th Armored Division", "7", None, None, None, "1 x Mark VI Light"), page="+p117")
     for name, label, formation, toe in [
         ("4th Armored Bde HQ", "4", "7", "1 x Mark VI Light"),
