@@ -1,0 +1,250 @@
+{
+  "p01": {
+    "arm": "geographic",
+    "zone": "coastal settlement",
+    "cells": [
+      "A1815",
+      "A1816"
+    ],
+    "frame_size": 2,
+    "sides": [
+      "A1715/A1815",
+      "A1716/A1815",
+      "A1716/A1816",
+      "A1717/A1816",
+      "A1814/A1815",
+      "A1815/A1816",
+      "A1815/A1915",
+      "A1815/A1916",
+      "A1816/A1817",
+      "A1816/A1916",
+      "A1816/A1917"
+    ],
+    "aliases": {},
+    "pages": [
+      188
+    ],
+    "box": [
+      2558,
+      7048,
+      3506,
+      7768
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "345c65aca29973af3e9ed5d22cc010f172ad884fae0902145b49000607517aef"
+  },
+  "p02": {
+    "arm": "geographic",
+    "zone": "Nile transport corridor",
+    "cells": [
+      "E1129",
+      "E1130"
+    ],
+    "frame_size": 3,
+    "sides": [
+      "E1028/E1129",
+      "E1029/E1129",
+      "E1029/E1130",
+      "E1030/E1130",
+      "E1128/E1129",
+      "E1129/E1130",
+      "E1129/E1228",
+      "E1129/E1229",
+      "E1130/E1131",
+      "E1130/E1229",
+      "E1130/E1230"
+    ],
+    "aliases": {},
+    "pages": [
+      192
+    ],
+    "box": [
+      29989,
+      8188,
+      30937,
+      8908
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "6f5d7ac5f7c5fb683dd898e84b8c38f35f33933eb9355879ad40c69e9eb2dcdd"
+  },
+  "p03": {
+    "arm": "geographic",
+    "zone": "mixed interior",
+    "cells": [
+      "C2715",
+      "C2716"
+    ],
+    "frame_size": 49,
+    "sides": [
+      "C2614/C2715",
+      "C2615/C2715",
+      "C2615/C2716",
+      "C2616/C2716",
+      "C2714/C2715",
+      "C2715/C2716",
+      "C2715/C2814",
+      "C2715/C2815",
+      "C2716/C2717",
+      "C2716/C2815",
+      "C2716/C2816"
+    ],
+    "aliases": {},
+    "pages": [
+      190
+    ],
+    "box": [
+      14909,
+      5596,
+      15857,
+      6316
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "3721425df0c12ae91857be7a495a8a4632dba7019fcfafd1120b155244558c37"
+  },
+  "p04": {
+    "arm": "geographic",
+    "zone": "A/B overlap",
+    "cells": [
+      "B0901",
+      "B0902"
+    ],
+    "frame_size": 4,
+    "sides": [
+      "A0833/B0901",
+      "A0933/B0901",
+      "A1033/B0901",
+      "B0801/B0901",
+      "B0801/B0902",
+      "B0802/B0902",
+      "B0901/B0902",
+      "B0901/B1001",
+      "B0902/B0903",
+      "B0902/B1001",
+      "B0902/B1002"
+    ],
+    "aliases": {
+      "A0934": "B0901"
+    },
+    "pages": [
+      188,
+      189
+    ],
+    "box": [
+      6044,
+      8506,
+      6992,
+      9226
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "3cea339a125a756f97ba526b70427e582569b31c76f59b206a6a4a59aa2d6673"
+  },
+  "p05": {
+    "arm": "geographic",
+    "zone": "sparse interior",
+    "cells": [
+      "D1122",
+      "D1123"
+    ],
+    "frame_size": 77,
+    "sides": [
+      "D1021/D1122",
+      "D1022/D1122",
+      "D1022/D1123",
+      "D1023/D1123",
+      "D1121/D1122",
+      "D1122/D1123",
+      "D1122/D1221",
+      "D1122/D1222",
+      "D1123/D1124",
+      "D1123/D1222",
+      "D1123/D1223"
+    ],
+    "aliases": {},
+    "pages": [
+      191
+    ],
+    "box": [
+      22449,
+      8193,
+      23397,
+      8913
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "24b277def028ab472c541592617351872b68357f9540fed37c87d35e226dc63b"
+  },
+  "p06": {
+    "arm": "challenge",
+    "zone": "relief and transport",
+    "cells": [
+      "C3527",
+      "C3528"
+    ],
+    "frame_size": null,
+    "sides": [
+      "C3426/C3527",
+      "C3427/C3527",
+      "C3427/C3528",
+      "C3428/C3528",
+      "C3526/C3527",
+      "C3527/C3528",
+      "C3527/C3626",
+      "C3527/C3627",
+      "C3528/C3529",
+      "C3528/C3627",
+      "C3528/C3628"
+    ],
+    "aliases": {},
+    "pages": [
+      190
+    ],
+    "box": [
+      17174,
+      4306,
+      18122,
+      5026
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "a75c04005e19677fdc83a0550c37e4a6f670c1c46d224d4b955fc729c1f51e6e"
+  },
+  "p07": {
+    "arm": "challenge",
+    "zone": "wadis",
+    "cells": [
+      "B4810",
+      "B4811"
+    ],
+    "frame_size": null,
+    "sides": [
+      "B4710/B4810",
+      "B4711/B4810",
+      "B4711/B4811",
+      "B4712/B4811",
+      "B4809/B4810",
+      "B4810/B4811",
+      "B4810/B4910",
+      "B4810/B4911",
+      "B4811/B4812",
+      "B4811/B4911",
+      "B4811/B4912"
+    ],
+    "aliases": {},
+    "pages": [
+      189
+    ],
+    "box": [
+      7835,
+      2199,
+      8783,
+      2919
+    ],
+    "pdf_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "registration_sha256": "f57f782af15fc34d6438472923e3a69a17e8aa0e9af0e597b895c504509fbfbc",
+    "rgb_sha256": "adee78b68ddd2a5d63e8710f7dd7749ebb84599d9bde181747ae6a74087ab82e"
+  }
+}

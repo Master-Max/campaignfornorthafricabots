@@ -1,0 +1,263 @@
+{
+  "type": "object",
+  "properties": {
+    "packet": {
+      "enum": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07"
+      ]
+    },
+    "reader": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "vocabulary": {
+      "const": {
+        "fill": [
+          "clear",
+          "salt_marsh",
+          "desert",
+          "rock_gravel",
+          "rough",
+          "mountain",
+          "heavy_vegetation",
+          "delta",
+          "swamp",
+          "sea",
+          "coast"
+        ],
+        "point": [
+          "port",
+          "village_bir",
+          "oasis",
+          "major_city",
+          "airfield",
+          "flying_boat_basin",
+          "flying_boat_alighting_area",
+          "training_area"
+        ],
+        "route": [
+          "road",
+          "unfinished_road",
+          "track",
+          "railroad",
+          "unfinished_railroad"
+        ],
+        "water": [
+          "wadi",
+          "major_river",
+          "minor_river"
+        ],
+        "relief": [
+          "slope",
+          "ridge",
+          "escarpment"
+        ],
+        "border": [
+          "border"
+        ]
+      }
+    },
+    "cells": {
+      "type": "object",
+      "minProperties": 2,
+      "maxProperties": 2,
+      "propertyNames": {
+        "pattern": "^[A-E][0-9]{4}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "fill": {
+            "oneOf": [
+              {
+                "enum": [
+                  "unknown",
+                  "absent"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "clear",
+                    "salt_marsh",
+                    "desert",
+                    "rock_gravel",
+                    "rough",
+                    "mountain",
+                    "heavy_vegetation",
+                    "delta",
+                    "swamp",
+                    "sea",
+                    "coast"
+                  ]
+                }
+              }
+            ]
+          },
+          "point": {
+            "oneOf": [
+              {
+                "enum": [
+                  "unknown",
+                  "absent"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "port",
+                    "village_bir",
+                    "oasis",
+                    "major_city",
+                    "airfield",
+                    "flying_boat_basin",
+                    "flying_boat_alighting_area",
+                    "training_area"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "required": [
+          "fill",
+          "point"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sides": {
+      "type": "object",
+      "minProperties": 11,
+      "maxProperties": 11,
+      "propertyNames": {
+        "pattern": "^[A-E][0-9]{4}/[A-E][0-9]{4}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "route": {
+            "oneOf": [
+              {
+                "enum": [
+                  "unknown",
+                  "absent"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "road",
+                    "unfinished_road",
+                    "track",
+                    "railroad",
+                    "unfinished_railroad"
+                  ]
+                }
+              }
+            ]
+          },
+          "water": {
+            "oneOf": [
+              {
+                "enum": [
+                  "unknown",
+                  "absent"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "wadi",
+                    "major_river",
+                    "minor_river"
+                  ]
+                }
+              }
+            ]
+          },
+          "relief": {
+            "oneOf": [
+              {
+                "enum": [
+                  "unknown",
+                  "absent"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "slope",
+                    "ridge",
+                    "escarpment"
+                  ]
+                }
+              }
+            ]
+          },
+          "border": {
+            "oneOf": [
+              {
+                "enum": [
+                  "unknown",
+                  "absent"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "border"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "required": [
+          "route",
+          "water",
+          "relief",
+          "border"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "packet",
+    "reader",
+    "notes",
+    "vocabulary",
+    "cells",
+    "sides"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
