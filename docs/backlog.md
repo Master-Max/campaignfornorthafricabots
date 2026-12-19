@@ -359,3 +359,11 @@ The [§14 exchange](../engine/src/armor.rs) `285143e`, wired at `4a07c7f`, passe
 The [Land cycle](../engine/src/land_cycle/tests.rs) `cd8cc67` passed the repeated dice and complete replay recheck with a host-supplied attempt count. Intermediate §10.16 answers remain open. The [barrage policies](../bots/tests/barrage.rs) `2b6dcd9` passed in both §32 and §48 windows through Retreat Before Assault. Disclosed plots survive a bad roll and host reconstruction using an intact ordered private journal. Persistent storage and rollback protection remain open.
 
 The [armor correction](../engine/src/armor.rs) `189a687` awaits recheck. Both shots freeze before each owner privately allocates the required losses between firing and assault. The supported count is the minimum sufficient loss in a homogeneous unit. Voluntary extra losses remain unresolved. Withhold numerical strengths pending resolution of §11.36 versus the §3.62 addendum. Even a disclosed zero column can identify one firing point.
+
+### Land and combat corrections
+
+2026-12-19 · At `aa7c20e` the lead accepted these three corrections for practice bots after an independent reviewer passed 46 focused tests. The acceptance covers only the cases below.
+
+- [Land cycle](../engine/src/land_cycle/tests.rs) `e7b1ab9` preserves §10.16 answers in order at the start of a Movement Segment and on each accepted entry, including repeated visits. Seat privacy and replay passed. Revising a route in progress and reporting after Reaction remain open.
+- [Anti-armor combat](../engine/src/armor/tests.rs) `189a687` freezes both shots before losses, preserving simultaneous return fire. Each owner can privately split two losses between firing and assault in all three legal ways, 2+0, 1+1 or 0+2. Numerical strengths stay withheld. Wider return-fire eligibility remains provisional.
+- [Foot assault](../engine/src/foot_assault/tests.rs) `89ca0c3` retains the 3 CP barrage charge and shows settled cohesion only to the owner. A §17.25 cancellation has a distinct outcome and stops play pending accounting. Turn handoff remains open.
