@@ -1,0 +1,317 @@
+{
+  "reader": "a",
+  "page": 103,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "4c708cea84beda76cf7300bf986e5ffe3a26bb7e1e3d1286c5efc382d170832c",
+  "charts": {
+    "22.44": {
+      "title": "[22.44] DESTROYED TANKS REPAIR TABLE",
+      "groups": [
+        {
+          "label": "Axis Repair Facility",
+          "columns": [
+            "German",
+            "Italian",
+            "Commonwealth"
+          ]
+        },
+        {
+          "label": "CW Repair Facility",
+          "columns": [
+            "All Nationalities"
+          ]
+        }
+      ],
+      "columns": [
+        "DIE",
+        "Field",
+        "German",
+        "Italian",
+        "Commonwealth",
+        "All Nationalities"
+      ],
+      "rows": [
+        [
+          "1",
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "2",
+          "-",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "3",
+          "-",
+          "R",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "4",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "5",
+          "-",
+          "-",
+          "J",
+          "-",
+          "-"
+        ],
+        [
+          "6,7",
+          "-",
+          "J",
+          "J",
+          "J",
+          "J"
+        ]
+      ],
+      "notes": [
+        "Add one to the die roll if attempting repair through use of a Minor Repair Facility.",
+        "Field: Repair in the Field. May only be attempted by a Tank Delivery Squadron on Commonwealth tanks and the Mobile Tank Recovery Squadron on German tanks.",
+        "R = The tank TOE Strength Point is repaired. J = The tank TOE Strength Point is Junked (lost). - = No effect (may attempt repair again on another Op. Stage.)."
+      ],
+      "uncertainties": []
+    },
+    "22.8": {
+      "title": "[22.8] BROKEN DOWN VEHICLE REPAIR TABLE",
+      "groups": [
+        {
+          "label": "Field",
+          "columns": [
+            "Truck",
+            "AC/R",
+            "Tank/SPA/TD"
+          ]
+        },
+        {
+          "label": "Repair Facility",
+          "columns": [
+            "Temporary",
+            "Major"
+          ]
+        }
+      ],
+      "columns": [
+        "DIE",
+        "Truck",
+        "AC/R",
+        "Tank/SPA/TD",
+        "Temporary",
+        "Major"
+      ],
+      "rows": [
+        [
+          "0,1",
+          "2",
+          "1",
+          "25%",
+          "50%",
+          "75%"
+        ],
+        [
+          "2",
+          "1",
+          "0",
+          "10%*",
+          "33%",
+          "50%"
+        ],
+        [
+          "3",
+          "0",
+          "0",
+          "10%*",
+          "25%",
+          "50%"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "10%*",
+          "25%",
+          "50%"
+        ],
+        [
+          "5",
+          "0",
+          "0",
+          "0%",
+          "10%*",
+          "33%"
+        ],
+        [
+          "6",
+          "0",
+          "0",
+          "0%",
+          "10%*",
+          "33%"
+        ],
+        [
+          "7",
+          "na",
+          "na",
+          "na",
+          "10%*",
+          "25%"
+        ],
+        [
+          "8",
+          "na",
+          "na",
+          "na",
+          "10%*",
+          "10%"
+        ]
+      ],
+      "notes": [
+        "Field, Repair Facility = The place in which the repair attempt is being made; AC/R = Armored Car/Recce; SPA = Self-propelled Artillery; TD = Tank Destroyer.",
+        "1 = One Light or Medium Truck Point is repaired; 2 = One Heavy Truck Point (or any combination of Medium and Light Truck Points equal to two) is repaired.",
+        "AC/R: 1 TOE Strength Point of either armored cars or recce is repaired. %: That percentage of that type of vehicle is repaired, rounding fractions up. 10%* = If only attempting to repair a single TOE Strength Point, treat as a 0% (zero) result.",
+        "Die Roll Modifications: Subtract one from the die roll if attempting to repair a broken down tank in the same hex as Tank Delivery Squadron or Mobile Tank Repair Squad. Add one to the die roll if the Facility is in a Major City hex whose Fortification Level is at present two. Add two to the die roll if attempting repairs at a repair facility in a Major City hex whose Fortification Level is at present one or zero."
+      ],
+      "uncertainties": []
+    },
+    "29.7": {
+      "title": "[29.7] FOUL WEATHER LOCATION TABLE",
+      "groups": [],
+      "columns": [
+        "DIE",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "rows": [
+        [
+          "Map Sections",
+          "A,B",
+          "C,D",
+          "D,E*",
+          "B,C",
+          "B,D",
+          "B,C,D"
+        ]
+      ],
+      "notes": [
+        "Map Sections = The map sections on which the Sandstorm or Rainstorm appear. Normal Weather occurs on the unaffected map sections. * = A Sandstorm occurring on a (Nile) Delta hex is treated as Normal Weather. Note: Sandstorms do not extend north of the coastal hexes."
+      ],
+      "uncertainties": []
+    },
+    "27.91": {
+      "title": "[27.91] DESERT RAIDER RAIDS TABLE",
+      "groups": [],
+      "columns": [
+        "Target",
+        "Die",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Water Pipeline",
+          "1...4",
+          "Target destroyed"
+        ],
+        [
+          "Water Pipeline",
+          "5,6",
+          "No effect"
+        ],
+        [
+          "Airfield",
+          "1,2",
+          "Reduce one level of effectiveness"
+        ],
+        [
+          "Airfield",
+          "3...6",
+          "No effect"
+        ],
+        [
+          "Airplanes on the ground",
+          "1,2",
+          "10% of the planes are destroyed, the planes being determined by the raiding Player"
+        ],
+        [
+          "Airplanes on the ground",
+          "3...5",
+          "No effect"
+        ],
+        [
+          "Airplanes on the ground",
+          "6",
+          "Planes unaffected, desert raider eliminated."
+        ],
+        [
+          "Rommel",
+          "",
+          ""
+        ],
+        [
+          "Supply dump with combat units in hex",
+          "",
+          ""
+        ],
+        [
+          "Supply dump with no combat units in hex or one in which the desert raider survived",
+          "1,2",
+          "10% of supplies in the dump destroyed"
+        ],
+        [
+          "Supply dump with no combat units in hex or one in which the desert raider survived",
+          "3...5",
+          "No effect"
+        ],
+        [
+          "Supply dump with no combat units in hex or one in which the desert raider survived",
+          "6",
+          "Supplies unaffected. If there are combat units present, the desert raider is eliminated."
+        ],
+        [
+          "Trucks in convoy",
+          "1,2",
+          "1 Truck Point eliminated. The raided Player determines the type of Truck Point eliminated, the raiding Player then determines the cargo carried eliminated, with Replacement Points named only if unavoidable."
+        ],
+        [
+          "Trucks in convoy",
+          "3...5",
+          "No effect"
+        ],
+        [
+          "Trucks in convoy",
+          "6",
+          "Trucks unaffected. If any of the trucks in that convoy are transporting infantry Replacement Points, roll one die again. If a 5 or 6 is rolled, the desert raider is eliminated."
+        ]
+      ],
+      "notes": [
+        "Water Pipeline: Each Desert Raider is limited to one attempt per OpStage.",
+        "Airfield: May not be raided if any combat units are present. An airfield may not be raided more than once per Game-Turn.*",
+        "Airplanes on the ground: May not be raided if combat units are present. Flying boats are never affected by raid results.*",
+        "Rommel: Only by Commonwealth Long Range Desert Groups. See Raid on Rommel Table.",
+        "Supply dump with combat units in hex: Roll two dice. If the dice sum is equal to or greater than the total Raw Close Assault Defense Points (ignore parentheses when calculating strength) of the combat units in the hex the desert raider survives and attacks as below. If the dice sum is less than the total Raw Defensive Close Assault Points, the desert raider is eliminated.",
+        "Supply dump with no combat units in hex or one in which the desert raider survived: If the desert raider completes the raid without being eliminated, the opposing Player must inform the raiding Player if the supply dump is real, a non-dump, or a dummy.",
+        "Trucks in convoy: If all of the trucks in the convoy are transporting infantry Replacement Points, the desert raider is eliminated without the raiding Player determining if the trucks are affected.",
+        "GENERAL NOTES: All raids require the expenditure of 5 CP’s by the desert raider. No target in a Major City hex may be raided. *The raiding Player may combine attacks on an airfield and the planes on the ground in that hex into a single raid. The desert raider must expend 10 CP’s. The results of “both” raids are determined separately with the airfield attacked first. No desert raider may perform the same raid in the same hex or attack the same truck convoy more than once per OpStage."
+      ],
+      "uncertainties": []
+    }
+  }
+}
