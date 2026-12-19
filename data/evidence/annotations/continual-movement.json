@@ -167,7 +167,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Voluntary timing, opposing movement opportunities, CP expenditure, vehicle checks and route qualification verified. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "af5f39f569fb9ebc1a3b48ba687d9daa65abe981ba844618a31f1aae80ad2edb"
+    }
   },
   "rule-8-12": {
     "author": "continual-movement-first-reader",
@@ -265,7 +271,13 @@
       "The word “retreating” spans a page boundary. The p. 13 region ends in “retreat-” and p. 14 begins “ing Player”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified both sides of the page break and the involuntary movement requirements. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "b12f84d5853d5768c1ad463ab7bd08d2d469b7792344245b5d6cd0071e0c9804"
+    }
   },
   "rule-8-13": {
     "author": "continual-movement-first-reader",
@@ -353,7 +365,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the §27.4 pointer, consecutive entry and aircraft qualification. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "5a9c5ecd881cff94189da0ccd82d63424781be5d2bffa353b6b08b848a777a9f"
+    }
   },
   "rule-8-14": {
     "author": "continual-movement-first-reader",
@@ -442,7 +460,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the immediate Segment stop and qualified attack language. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "29764007d7812a704321fbfb9b79385c8f0d0fe18282d17bbe17ad4b3df8411e"
+    }
   },
   "rule-8-15": {
     "author": "continual-movement-first-reader",
@@ -600,7 +624,13 @@
       "Raw OCR doubles the opening quotation mark before “Contact” in condition 2. The reading copies restore a single pair of marks."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the Segment trigger, §10.24 pointer and alternative 2 and 4 CP costs. Timing across cases remains open under §8.24. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "71ea9e611cac93a2abf9a61102450149a8fa86b908a1bf3df027ec4a8889a878"
+    }
   },
   "rule-8-16": {
     "author": "continual-movement-first-reader",
@@ -690,7 +720,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the §8.2 qualification and Cohesion consequence of exceeding CPA. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "c459c028bdd6641b414936309c24c3b159f81c8018b850a2760baacf2324d55d"
+    }
   },
   "rule-8-17": {
     "author": "continual-movement-first-reader",
@@ -1130,7 +1166,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified Commonwealth Land scope, direction, A2109 and unconditional timing. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "d184da9e549386fb3887d55006a5bcdc54e845d01fb9fdf71db625d109be5c9d"
+    }
   },
   "rule-8-21": {
     "author": "continual-movement-first-reader",
@@ -1264,7 +1306,13 @@
       "A stray “me” at the column break interrupts the OCR list after 6.26. The middle column begins “8.17, and 8.23.” The copies remove the artifact and restore “all actions” from “a//actions”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified the three exceptions across the column break, example and CP requirement. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "fe49cb49251f83855d93d94ab87da86fc723c1555ce3ec2a7c4611fdcdd9c41c"
+    }
   },
   "rule-8-22": {
     "author": "continual-movement-first-reader",
@@ -1382,7 +1430,13 @@
       "The copies remove a stray opening quote before “completed” and restore “all movement” from “a@// movement”."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified movement completion before combat within each sequence and the repetition conditions. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "a38314117a47123a5555c98d9d0bccceefb27517d87e9fb49df13112e494926c"
+    }
   },
   "rule-8-23": {
     "author": "continual-movement-first-reader",
@@ -1820,6 +1874,12 @@
       "The scan prints “after all movement of other units cease.” The reading copies retain that wording."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "continual-movement-independent-scan-reviewer",
+      "outcome": "accepted",
+      "notes": "Verified stationary repeat attacks, movement completion, Ammunition and CP conditions. See docs/continual-movement-review.md for scan and addenda checks.",
+      "at": "2026-12-19T20:40:00+00:00",
+      "digest": "df73f88773b540d7758d1fbf9389883533dbccdf5dcbf387336db16d4aaf7698"
+    }
   }
 }
