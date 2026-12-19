@@ -197,6 +197,227 @@
         ],
         "verbatim": "Units with Parenthesized Strengths: Certain combat units — and certain non-combat units — have parenthesized Combat Ratings. These ratings may be used only if such a unit is in a hex not occupied by Friendly combat units with appropriate non-parenthesized ratings is attacked by Enemy units.",
         "confidence": "high"
+      },
+      {
+        "id": "truck-cpa",
+        "page": 12,
+        "column": 3,
+        "box_pt": [
+          411,
+          675,
+          587,
+          730
+        ],
+        "verbatim": "[6.17] Certain units may become “motorized” during the game: i.e., Infantry units (those units with a basic CPA of 10 or less) may use Truck units to transport them. Infantry units being thus transported by Trucks assume the CPA of the Truck unit carrying them.",
+        "confidence": "high"
+      },
+      {
+        "id": "village",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          32,
+          257,
+          207,
+          321
+        ],
+        "verbatim": "a. Garrison units (those units with a “G” above their Stacking Point number) stack freely in the city/village to which they are assigned as a Garrison. E.g., the Italian Heavy Weapons battalion assigned as garrison to Fort Maddalenna would have ‘0’ Stacking Points in that village but ‘1’ point anywhere else.",
+        "confidence": "high"
+      },
+      {
+        "id": "scramble",
+        "page": 57,
+        "column": 2,
+        "box_pt": [
+          219,
+          244,
+          341,
+          263
+        ],
+        "verbatim": "[40.4] SCRAMBLE TABLE (see Charts and Tables)",
+        "confidence": "high"
+      },
+      {
+        "id": "paratroops",
+        "page": 60,
+        "column": 2,
+        "box_pt": [
+          222,
+          504,
+          355,
+          522
+        ],
+        "verbatim": "[42.4] AIRDROP MISSIONS (PARATROOPS)",
+        "confidence": "high"
+      },
+      {
+        "id": "recce-symbols",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          257,
+          130,
+          355
+        ],
+        "verbatim": "Recce-Type Camel Recon Recon Motorcycle Recon Armored Recon Armored Car",
+        "confidence": "high"
+      },
+      {
+        "id": "mixed-target",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          199,
+          214,
+          236
+        ],
+        "verbatim": "Note: Any Artillery or Anti-tank unit that is comprised of weapons (TOE Strength Points) with an Armor Protection Rating and of weapons without one are considered two units for target purposes.",
+        "confidence": "high"
+      },
+      {
+        "id": "weapons",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          178,
+          399,
+          227
+        ],
+        "verbatim": "A unit comprising multiple weapons systems is a single unit for all purposes. However, all actions are undertaken using the ratings of the individual TOE Strength Points",
+        "confidence": "high"
+      },
+      {
+        "id": "absorption",
+        "page": 22,
+        "column": 1,
+        "box_pt": [
+          32,
+          541,
+          206,
+          587
+        ],
+        "verbatim": "[14.47] Self-propelled guns may absorb anti-armor Damage Points at a rate equal to their Armor Protection Rating plus their Vulnerability Rating (modified if necessary if the point is engaging in anti-armor fire, etc.)",
+        "confidence": "high"
+      },
+      {
+        "id": "nominal",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          431,
+          210,
+          493
+        ],
+        "verbatim": "A. In name only: A number of units possess the title of Coastal Defense Artillery that are nothing of the sort. These may be distinguished by the fact that their guns possess CPA’s of 15. They were simply artillery units (theoretically) assigned to a coastal defense role. They may contain any type of artillery.",
+        "confidence": "high"
+      },
+      {
+        "id": "sited",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          497,
+          210,
+          542
+        ],
+        "verbatim": "B. Sited Guns: These units and/or TOE Strength Points possess a CPA of “0+.” This indicates that while the guns did not possess organic transport, had transport been available, the guns could have been moved with little trouble.",
+        "confidence": "high"
+      },
+      {
+        "id": "emplaced",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          545,
+          210,
+          626
+        ],
+        "verbatim": "C. Emplaced Guns: The units and/or TOE Strength Points possess a CPA of “0.” This indicates that the guns have been “fixed” in revetments and may never be moved. Note that there were emplaced guns at Benghazi that are not represented in CNA due to their inability to fire at shoreward targets coupled with the game restriction as to how far west Commonwealth warships may operate.",
+        "confidence": "high"
+      },
+      {
+        "id": "ships",
+        "page": 42,
+        "column": 1,
+        "box_pt": [
+          32,
+          542,
+          207,
+          580
+        ],
+        "verbatim": "[30.35] Artillery units (with Vulnerability Ratings of 6 or more) and emplaced guns may be used against Enemy ships in the same hex as the artillery unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "raw",
+        "page": 42,
+        "column": 1,
+        "box_pt": [
+          32,
+          632,
+          207,
+          651
+        ],
+        "verbatim": "Emplaced Guns (those Guns with a zero CPA) do not halve their Raw Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "abstract",
+        "page": 44,
+        "column": 1,
+        "box_pt": [
+          32,
+          499,
+          207,
+          536
+        ],
+        "verbatim": "[32.53] Motorization Points may be used to transport units and all Guns with a CPA of 0+. All normal units are considered to possess their own ‘built-in’ transport, as in the standard game.",
+        "confidence": "high"
+      },
+      {
+        "id": "close",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          465,
+          580,
+          592
+        ],
+        "verbatim": "[15.17] Units with Close Assault Ratings in parentheses may use those ratings in combat only if they occupy a hex that is unoccupied by combat units. Such units do not include their TOE Strength for determining losses when they occupy a hex with combat units unless the “losing” Player so wishes. In such a case, units with parenthesized ratings may be used to absorb losses but may not absorb more than 25% of such losses. Note that if a Phasing unit Close Assaults two hexes in the same Close Assault at the same time, and one of the hexes contains solely a unit with parenthesized Defensive Close Assault Rating, that defending unit may use its parenthesized rating in that combat.",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          221,
+          526,
+          397,
+          572
+        ],
+        "verbatim": "[14.15] (addition) A parenthesized anti-armor rating may only be used if there are no units comprising TOE Strength Points possessing non-parenthesized anti-armor ratings. Note that replacement points do not affect this ability.",
+        "confidence": "high"
+      },
+      {
+        "id": "engineers",
+        "page": 35,
+        "column": 3,
+        "box_pt": [
+          399,
+          697,
+          573,
+          761
+        ],
+        "verbatim": "[23.11] Engineer counters have no real combat value, nor do they exert Zones of Control. They are not combat units in any way, shape, or form. Engineer units may never enter Enemy-controlled hexes voluntarily, and they may use their parenthesized strength only if they are stacked with a Friendly combat unit.",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -221,7 +442,8 @@
       {
         "id": "motorized",
         "readings": [
-          "motorized"
+          "motorized",
+          "truck-cpa"
         ],
         "modality": "requirement",
         "normalized": "The British often called these Lorried infantry. Characteristics Charts identify usual motorization. Actual Trucks are required to use the Truck CPA.",
@@ -239,7 +461,9 @@
           "Without Trucks treat the unit as regular foot Infantry."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "September §49.4 gives infantry in unfueled Trucks non-motorized CPA and normal defense. They must dismount to Close Assault."
+        ],
         "confidence": "high"
       },
       {
@@ -260,7 +484,8 @@
         "effects": null,
         "visibility": null,
         "exceptions": [
-          "A terrible and total emergency."
+          "A terrible and total emergency.",
+          "September §49.4 separately bars Close Assault and Armour Assault without Fuel for mechanized and tank/AC/recce units."
         ],
         "confidence": "high"
       },
@@ -363,7 +588,8 @@
       {
         "id": "free-stack",
         "readings": [
-          "garrison"
+          "garrison",
+          "village"
         ],
         "modality": "consequence",
         "normalized": "A G-marked unit stacks free in its originally assigned city or town.",
@@ -381,7 +607,9 @@
           "Zero Stacking Points there."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "§9.16 uses assigned city/village and gives a village example. The location wording remains open."
+        ],
         "confidence": "high"
       },
       {
@@ -423,7 +651,9 @@
       {
         "id": "airborne",
         "readings": [
-          "airborne"
+          "airborne",
+          "scramble",
+          "paratroops"
         ],
         "modality": "requirement",
         "normalized": "Treat as ordinary infantry unless the unit’s Arrival Sheet indicates paradrop capability.",
@@ -443,7 +673,8 @@
       {
         "id": "recce",
         "readings": [
-          "recce"
+          "recce",
+          "recce-symbols"
         ],
         "modality": "definition",
         "normalized": "Recce usually has light cars such as Bren Carriers and Autoblindas. Armored Car units have heavier cars and some tanks such as Stuarts or PzII’s, making them virtually light Tank Battalions. The British classed Recce as infantry and Armored Car as armored.",
@@ -455,7 +686,9 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "The historical classifications and light Tank Battalion comparison leave Armored Car under Recce-Type in §4.22."
+        ],
         "confidence": "high"
       },
       {
@@ -562,7 +795,9 @@
       {
         "id": "mixed",
         "readings": [
-          "artillery"
+          "artillery",
+          "weapons",
+          "mixed-target"
         ],
         "modality": "requirement",
         "normalized": "Treat all guns of a mixed artillery unit as one unit, as in the 221st Artillery Regt. of the German 90th Light Division.",
@@ -576,16 +811,19 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Use individual TOE point ratings under §4.46. Only mixed armor protection within Artillery or Anti-tank produces two targets under §3.22."
+        ],
         "confidence": "high"
       },
       {
         "id": "sp",
         "readings": [
-          "sp"
+          "sp",
+          "absorption"
         ],
         "modality": "definition",
-        "normalized": "Guns on tank or quasi-tank chassis fire like guns and have Vulnerability Ratings, increased mobility and Assault value. Anti-Tank Fire can also destroy them.",
+        "normalized": "Guns on tank or quasi-tank chassis fire like guns and have Vulnerability Ratings, increased mobility and Assault value. They are normally vulnerable to Anti-Tank Fire.",
         "scope": "Self-Propelled Artillery",
         "actor": null,
         "timing": null,
@@ -593,10 +831,12 @@
         "legal_choices": null,
         "costs": null,
         "effects": [
-          "Subject to destruction by Anti-Tank Fire."
+          "September §14.47 applies normal Armor Protection Ratings to SP guns."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "While barraging “Back” an SP gun can neither absorb nor be affected by Anti-Armor Fire under September §14.47."
+        ],
         "confidence": "high"
       },
       {
@@ -622,7 +862,8 @@
       {
         "id": "coast",
         "readings": [
-          "coast"
+          "coast",
+          "nominal"
         ],
         "modality": "definition",
         "normalized": "CPA 10 applies for combat only unless the printed CPA exceeds ten.",
@@ -635,14 +876,18 @@
         "effects": null,
         "visibility": null,
         "exceptions": [
-          "Printed CPA above 10."
+          "Printed CPA above 10, including the nominal CPA 15 category at press."
         ],
         "confidence": "high"
       },
       {
         "id": "coast-move",
         "readings": [
-          "coast"
+          "coast",
+          "sited",
+          "emplaced",
+          "nominal",
+          "abstract"
         ],
         "modality": "requirement",
         "normalized": "Movement requires Trucks both attached and assigned for this purpose.",
@@ -657,14 +902,17 @@
         "effects": null,
         "visibility": null,
         "exceptions": [
-          "Emplaced guns can never move."
+          "Emplaced CPA 0 guns can never move.",
+          "Sited 0+ guns lack organic transport. Abstract §32.53 separately permits Motorization Points for 0+ guns.",
+          "The applicability of this Truck requirement to nominal CPA 15 guns remains open in at-press §3.4."
         ],
         "confidence": "high"
       },
       {
         "id": "fixed",
         "readings": [
-          "coast"
+          "coast",
+          "emplaced"
         ],
         "modality": "prohibition",
         "normalized": "CPA 0 identifies emplaced guns. They may never move.",
@@ -686,7 +934,9 @@
       {
         "id": "fixed-loss",
         "readings": [
-          "coast"
+          "coast",
+          "ships",
+          "raw"
         ],
         "modality": "consequence",
         "normalized": "These guns lack a Vulnerability Rating. Only Barrage, Capture or Air Bombardment may destroy them.",
@@ -700,13 +950,16 @@
           "Restrict destruction to the three listed causes."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "§30.35 permits outgoing ship fire by emplaced guns without halving Raw Points. This supplies no additional destruction route."
+        ],
         "confidence": "high"
       },
       {
         "id": "coast-breakdown",
         "readings": [
-          "coast"
+          "coast",
+          "nominal"
         ],
         "modality": "consequence",
         "normalized": "Motorized coast defense artillery is subject to Breakdown.",
@@ -722,7 +975,9 @@
           "Breakdown applies."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "See the open nominal-transport issue in at-press §3.4 for nominal CPA 15 guns."
+        ],
         "confidence": "high"
       },
       {
@@ -820,7 +1075,10 @@
       {
         "id": "parentheses",
         "readings": [
-          "parentheses"
+          "parentheses",
+          "close",
+          "anti-armor",
+          "engineers"
         ],
         "modality": "requirement",
         "normalized": "Some combat and non-combat units carry these ratings. The printed sentence links use to Enemy attack and absence of Friendly combat units with appropriate non-parenthesized ratings. Its syntax is defective.",
@@ -836,8 +1094,50 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "September §3.4 requires attack alone or with others having only parenthesized strengths.",
+          "§15.17 uses combat occupancy for Close Assault. At-press §14.15 checks anti-armor TOE ratings and disregards replacements.",
+          "September §23.11 reverses the engineer condition to require absence of a stacked Friendly combat unit."
+        ],
         "confidence": "medium"
+      },
+      {
+        "id": "close-loss",
+        "readings": [
+          "close"
+        ],
+        "modality": "permission",
+        "normalized": "With combat units in the hex, omit these units’ TOE strength from loss determination unless the losing player chooses otherwise. They may then absorb at most 25% of the losses.",
+        "scope": "Parenthesized Close Assault Ratings under §15.17",
+        "actor": [
+          "Losing Player"
+        ],
+        "timing": "Close Assault loss determination",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "two-hex",
+        "readings": [
+          "close"
+        ],
+        "modality": "permission",
+        "normalized": "If one Phasing unit simultaneously Close Assaults two hexes, a sole defender with a parenthesized Defensive Close Assault Rating in one of them may use it in that combat.",
+        "scope": "Simultaneous Close Assault against two hexes under §15.17",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
       }
     ],
     "cross_references": [
@@ -879,7 +1179,7 @@
       {
         "target": "rule-9-16",
         "relation": "context",
-        "reason": "Garrison stacking uses city/village there. It also covers unmotorized 0+ guns."
+        "reason": "The example gives free stacking in an assigned village. The last visible paragraph starts mid-sentence with “a ‘0+’ CPA” and lacks a clear subject."
       },
       {
         "target": "rule-3-36",
@@ -915,6 +1215,26 @@
         "target": "rule-3-5",
         "relation": "context",
         "reason": "CPA, Vulnerability and weapon rating definitions."
+      },
+      {
+        "target": "rule-32-53",
+        "relation": "context",
+        "reason": "Separate abstract transport of 0+ guns."
+      },
+      {
+        "target": "rule-3-22",
+        "relation": "context",
+        "reason": "The split for mixed protection applies only to Artillery or Anti-tank targets."
+      },
+      {
+        "target": "rule-4-22",
+        "relation": "context",
+        "reason": "Armored Car symbol under Recce-Type."
+      },
+      {
+        "target": "rule-14-47",
+        "relation": "context",
+        "reason": "The original absorption formula adds Armor Protection and Vulnerability. September sep1979-031 corrects the rule."
       }
     ],
     "addenda": [
@@ -924,7 +1244,10 @@
     "discrepancies": [
       "The scan prints “Stacking Poins”, a repeated “unit.” after the Matruh instructions, “Cost Defense” and “AA/Flak unis”. The Recce sentence continues at the top of column 3. Inch marks are represented by ″.",
       "September 1979 printed addenda, sep1979-004, p. 1 left, box_pt [31, 354, 207, 400], inspected separately from the supplied PDF. “[3.4] (clarification of definition of Units with Parenthesized Strengths) Parenthesized strengths are used only if the unit is attacked while alone in a hex, or with other units having only parenthesized strengths.” This external reading has no local addendum anchor.",
-      "September sep1979-010, p. 1 left, item 2 under 4.44b, assigns the Commonwealth 1st Buffs and 1st Hampshires to Matruh Garrison at the start of the campaign and Italian scenarios. This is scenario context, separate from garrison status."
+      "September sep1979-010, p. 1 left, item 2 under 4.44b, assigns the Commonwealth 1st Buffs and 1st Hampshires to Matruh Garrison at the start of the campaign and Italian scenarios. This is scenario context, separate from garrison status.",
+      "September sep1979-027, p. 1 middle, says the third paragraph of §9.16 should be “c,” not “a”. This does not restore the missing start of the 0+ sentence in the supplied scan.",
+      "September sep1979-031, p. 1 right, corrects §14.47. SP guns use Armor Protection like other armored units. When barraging “Back” they neither absorb nor suffer Anti-Armor Fire. Keep the original combined-rating formula as the earlier reading only.",
+      "September sep1979-099, p. 2 right, §49.4 has no matching local anchor. Infantry without fuel in Trucks must get out to Close Assault and defend normally at non-motorized CPA. Unfueled mechanized and tank/AC/recce units may neither Close Assault nor Armour Assault and defend normally. The attacker gains a two-column adjustment against defending tank-type units without fuel."
     ],
     "issues": [
       {
@@ -949,7 +1272,7 @@
           "Require the attacked unit to be alone or stacked exclusively with units having only parenthesized strengths, subject to any controlling special cases."
         ],
         "proposed": null,
-        "impact": "Changes defensive eligibility in mixed stacks, including units with an unrelated non-parenthesized strength. Compare §§15.17 and 23.11 and September items 003 and 055.",
+        "impact": "A combat unit with only parenthesized strengths can satisfy the September stack wording yet fail the §15.17 occupancy test. An unrelated ordinary rating can block the September test while leaving the anti-armor test clear. §14.15 disregards replacements for that specific test.",
         "addenda": [
           "addendum-14-15"
         ],
@@ -958,7 +1281,7 @@
       {
         "id": "garrison-place",
         "reading": "garrison",
-        "description": "Section 3.4 names the original city or town. Section 9.16 uses assigned city/village and gives a village example.",
+        "description": "Section 3.4 names the original city or town. Section 9.16 uses assigned city/village and gives a village example. September §9.16 corrects a paragraph letter only. The Matruh assignments in September §4.44b item 2 do not redefine garrison status.",
         "alternatives": [
           "Restrict this wording to the original city or town.",
           "Read the assignment as also covering the village example in 9.16."
@@ -969,13 +1292,7 @@
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "The p. 6 type descriptions and Recce continuation are supported. Retain the printed 40.4, garrison location and parenthesized-strength disputes. Qualify mixed guns for §3.22 and SP exposure for September §14.47. Keep September §3.4 separate from the p. 45 coast clarification.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "20fbdb681de661f173c4af5c310fde260e1b2dd796104c145a937867573d657a"
-    }
+    "review": null
   },
   "rule-3-5": {
     "author": "unit-types-source-reader",
@@ -1584,6 +1901,84 @@
         ],
         "verbatim": "C. Emplaced Guns: The units and/or TOE Strength Points possess a CPA of “0.” This indicates that the guns have been “fixed” in revetments and may never be moved. Note that there were emplaced guns at Benghazi that are not represented in CNA due to their inability to fire at shoreward targets coupled with the game restriction as to how far west Commonwealth warships may operate.",
         "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          43,
+          585,
+          224
+        ],
+        "verbatim": "Artillery: The Artillery units in the game comprise a wide variety of weapons, from 65mm Infantry guns up to 21cm German howitzers and British 5.5″ howitzers. Some of the minor guns have been ignored or combined into one “piece” with similar ratings. Italian mortar companies have been melded into the regimental HQ’s and ad hoc artillery units. Ratings for guns and howitzers were based on Range and Penetration effect, as well as rate of fire and type of shell. Unless stated otherwise on the Arrival Sheet, all Artillery has its own intrinsic (built-in) transport, transport which may never be stripped (unless you wish to abandon the guns). Artillery units use Fuel (when moving) as well as Water. However, they are not subject to Breakdown. Players will also note that certain Artillery units have more than one type of gun (e.g., the 221st Artillery Regt. of the German 90th Light Division). All guns belong to the same unit and they are treated as one unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "sp",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          227,
+          585,
+          290
+        ],
+        "verbatim": "Self-Propelled Artillery: These are guns mounted on Tank or quasi-tank chassis. They fire like guns and have Vulnerability Ratings, but they also may be destroyed by Anti-Tank Fire. Their advantage is in increased mobility and Assault value. SP Artillery consumes Fuel and Water and suffers Breakdown.",
+        "confidence": "high"
+      },
+      {
+        "id": "coast",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          296,
+          585,
+          395
+        ],
+        "verbatim": "Coastal Defense Guns: These artillery units always have a CPA of 10 for combat purposes only, unless they have printed CPAs of greater than ten. They may not be moved unless Trucks are attached and assigned to that purpose. Guns with a ‘0’ (not ‘0+’) CPA are emplaced and may never be moved. Emplaced Guns do not possess a Vulnerability Rating and may be destroyed only by Barrage, Capture or Air Bombardment. Cost Defense Artillery that is motorized is subject to Breakdown.",
+        "confidence": "high"
+      },
+      {
+        "id": "ships",
+        "page": 42,
+        "column": 1,
+        "box_pt": [
+          32,
+          542,
+          207,
+          580
+        ],
+        "verbatim": "[30.35] Artillery units (with Vulnerability Ratings of 6 or more) and emplaced guns may be used against Enemy ships in the same hex as the artillery unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "raw",
+        "page": 42,
+        "column": 1,
+        "box_pt": [
+          32,
+          632,
+          207,
+          651
+        ],
+        "verbatim": "Emplaced Guns (those Guns with a zero CPA) do not halve their Raw Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "abstract",
+        "page": 44,
+        "column": 1,
+        "box_pt": [
+          32,
+          499,
+          207,
+          536
+        ],
+        "verbatim": "[32.53] Motorization Points may be used to transport units and all Guns with a CPA of 0+. All normal units are considered to possess their own ‘built-in’ transport, as in the standard game.",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -1608,7 +2003,10 @@
       {
         "id": "nominal",
         "readings": [
-          "nominal"
+          "nominal",
+          "artillery",
+          "sp",
+          "coast"
         ],
         "modality": "definition",
         "normalized": "Guns with CPA 15 identify ordinary artillery theoretically assigned a coastal role. Units bearing this title may contain any type of artillery.",
@@ -1620,16 +2018,20 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Printed CPA 15 exceeds the base combat-only CPA 10 threshold. The title alone leaves transport and Breakdown disputed."
+        ],
         "confidence": "high"
       },
       {
         "id": "sited",
         "readings": [
-          "sited"
+          "sited",
+          "coast",
+          "abstract"
         ],
         "modality": "definition",
-        "normalized": "CPA 0+ on units and/or TOE Strength Points marks guns without organic transport. They could have moved with little trouble had transport been available.",
+        "normalized": "CPA 0+ denotes sited guns without organic transport. §3.4 requires Trucks attached and assigned for movement. In the separate abstract §32.53 system Motorization Points may transport 0+ guns.",
         "scope": "B. Sited Guns",
         "actor": null,
         "timing": null,
@@ -1662,7 +2064,8 @@
       {
         "id": "immobile",
         "readings": [
-          "emplaced"
+          "emplaced",
+          "coast"
         ],
         "modality": "prohibition",
         "normalized": "Emplaced guns can never move.",
@@ -1700,6 +2103,45 @@
         "visibility": null,
         "exceptions": null,
         "confidence": "high"
+      },
+      {
+        "id": "emplaced-loss",
+        "readings": [
+          "emplaced",
+          "coast"
+        ],
+        "modality": "consequence",
+        "normalized": "Emplaced guns have no Vulnerability Rating. Only Barrage, Capture or Air Bombardment can destroy them.",
+        "scope": "Emplaced CPA 0 guns under §3.4",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ship-fire",
+        "readings": [
+          "emplaced",
+          "ships",
+          "raw"
+        ],
+        "modality": "permission",
+        "normalized": "Emplaced guns may fire at Enemy ships in the same hex without halving their Raw Points. The Vulnerability 6 or greater test is for the other artillery category.",
+        "scope": "Firing at ships under §30.35",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
       }
     ],
     "cross_references": [
@@ -1711,7 +2153,7 @@
       {
         "target": "rule-9-16",
         "relation": "context",
-        "reason": "Stacking context for 0+ guns without current motorization."
+        "reason": "The 0+ stacking fragment on p. 17 lacks its opening subject. September sep1979-027 corrects a letter only. Neither identifies nominal transport requirements."
       },
       {
         "target": "rule-30-35",
@@ -1726,31 +2168,26 @@
     ],
     "addenda": [],
     "discrepancies": [
-      "The printed heading reads “[3.4] (clarification) Coast Defense Guns.” The reading copy supplies an Addendum heading. The September §3.4 clarification concerns parenthesized strengths, a different passage."
+      "The printed heading reads “[3.4] (clarification) Coast Defense Guns.” The reading copy supplies an Addendum heading. The September §3.4 clarification concerns parenthesized strengths, a different passage.",
+      "The “Cost Defense Artillery” wording is preserved from p. 6. The September sep1979-004 clarification on p. 1 left concerns parenthesized strengths and supplies no coastal ruling."
     ],
     "issues": [
       {
         "id": "nominal-transport",
         "reading": "nominal",
-        "description": "The clarification calls CPA 15 units ordinary artillery in a nominal coastal role without expressly restating the movement or Breakdown rules.",
+        "description": "At-press §3.4 describes the CPA 15 title as nominal and allows any type of artillery. Base §3.4 gives ordinary artillery intrinsic transport unless the Arrival Sheet differs and exempts it from Breakdown. SP artillery has its own Breakdown rule. The coastal paragraph requires Trucks attached and assigned for movement and subjects motorized coastal artillery to Breakdown.",
         "alternatives": [
-          "Apply ordinary artillery transport and Breakdown provisions to nominal units.",
-          "Apply the coastal Truck requirement and motorized Breakdown provision by designation even to CPA 15 units."
+          "Use the actual artillery type and Arrival Sheet. Ordinary artillery retains its transport and Breakdown provisions and any SP artillery retains its own Breakdown requirement.",
+          "Apply the coastal Truck requirement and motorized Breakdown provision by title even to nominal CPA 15 units."
         ],
         "proposed": null,
-        "impact": "Determines transport and Breakdown treatment for nominal coastal units. Compare the Artillery and Coastal Defense Guns readings in rule-3-4.",
+        "impact": "Determines whether nominal artillery needs additional Trucks to move and whether motorization exposes otherwise exempt guns to Breakdown. The above-ten CPA exception addresses combat CPA only.",
         "addenda": [
           "addendum-3-4"
         ],
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "Page 45 supports all three categories, the absolute CPA 0 prohibition and both Benghazi reasons. Keep nominal CPA 15 transport and Breakdown unresolved against §3.4. September §3.4 addresses another subject.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "96ebf26fed362f1d3d6319e6e735c243027d6114c3e9115079d07611ffd89796"
-    }
+    "review": null
   }
 }

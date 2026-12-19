@@ -96,13 +96,92 @@
         ],
         "verbatim": "The counters comprising each type are indicated in the Counter Manifest (4.22) with the exception of Dummy Tank Formations, which do not possess a counter.",
         "confidence": "high"
+      },
+      {
+        "id": "symbols",
+        "page": 7,
+        "column": 3,
+        "box_pt": [
+          397,
+          684,
+          497,
+          695
+        ],
+        "verbatim": "[4.22] Unit Type Symbols",
+        "confidence": "high"
+      },
+      {
+        "id": "recce-symbols",
+        "page": 8,
+        "column": 1,
+        "box_pt": [
+          35,
+          257,
+          130,
+          355
+        ],
+        "verbatim": "Recce-Type Camel Recon Recon Motorcycle Recon Armored Recon Armored Car",
+        "confidence": "high"
+      },
+      {
+        "id": "summary",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          222,
+          22,
+          314,
+          33
+        ],
+        "verbatim": "[4.23] Counter Summary",
+        "confidence": "high"
+      },
+      {
+        "id": "convoy",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          264,
+          66,
+          356,
+          83
+        ],
+        "verbatim": "Trucks in Convoy (unattached, 2nd/3rd line)",
+        "confidence": "high"
+      },
+      {
+        "id": "sgsu",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          264,
+          112,
+          353,
+          127
+        ],
+        "verbatim": "German Squadron Ground Support Unit",
+        "confidence": "high"
+      },
+      {
+        "id": "recovery",
+        "page": 8,
+        "column": 2,
+        "box_pt": [
+          266,
+          202,
+          351,
+          218
+        ],
+        "verbatim": "Tank Delivery (CW)/Tank Recovery (Gm) Squadron",
+        "confidence": "high"
       }
     ],
     "clauses": [
       {
         "id": "types",
         "readings": [
-          "categories"
+          "categories",
+          "recce-symbols"
         ],
         "modality": "definition",
         "normalized": "Units are differentiated into the following categories: Infantry-Type, Tank-Type, Recce-Type, Artillery-Type, Anti-Tank-Type, Anti-Aircraft-Type, Headquarters, Engineers, Tank Recovery Squadrons, Squadron Ground Support Units, Dummy Tank Formations, and Trucks.",
@@ -120,10 +199,15 @@
       {
         "id": "counters",
         "readings": [
-          "manifest"
+          "manifest",
+          "symbols",
+          "summary",
+          "convoy",
+          "sgsu",
+          "recovery"
         ],
         "modality": "definition",
-        "normalized": "The Counter Manifest identifies counters by type. Dummy Tank Formations have no counter.",
+        "normalized": "§3.21 cites “Counter Manifest (4.22)” and says Dummy Tank Formations lack a counter. The cited heading is Unit Type Symbols. §4.23 separately illustrates Trucks in Convoy, Squadron Ground Support Units and Tank Delivery/Recovery.",
         "scope": "Counters by type",
         "actor": null,
         "timing": null,
@@ -142,21 +226,26 @@
       {
         "target": "rule-4-22",
         "relation": "explicit",
-        "reason": "Counter Manifest for each represented type."
+        "reason": "Literal reference in §3.21. The symbol list puts Armored Car under Recce-Type on p. 8."
+      },
+      {
+        "target": "rule-4-23",
+        "relation": "context",
+        "reason": "Counter Summary includes examples for additional types on p. 8."
+      },
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "The historical description of Recce and Armored Car units differs from the printed symbol grouping."
       }
     ],
     "addenda": [],
     "discrepancies": [
-      "A small stray mark between the comma after Tank-Type and Recce-Type on p. 5 is omitted as apparent scan noise."
+      "A small stray mark between the comma after Tank-Type and Recce-Type on p. 5 is omitted as apparent scan noise.",
+      "The reference to §4.22 alone does not supply a complete counter manifest. The light Tank Battalion comparison in §3.4 does not change the Armored Car symbol grouping."
     ],
     "issues": [],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "The twelve types and counterless Dummy Tank exception match p. 5. Preserve the printed 4.22 but flag the destination. It is Unit Type Symbols, with Trucks, SGSU and recovery counters shown separately in 4.23 on p. 8. Do not certify 4.22 as a complete manifest.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "cb48f494c38f835c700bea07c5b29b0ed173e009d3b89f40d39ecfe5483806e8"
-    }
+    "review": null
   },
   "rule-3-22": {
     "author": "unit-classes-source-reader",
@@ -238,6 +327,149 @@
           236
         ],
         "verbatim": "Note: Any Artillery or Anti-tank unit that is comprised of weapons (TOE Strength Points) with an Armor Protection Rating and of weapons without one are considered two units for target purposes.",
+        "confidence": "high"
+      },
+      {
+        "id": "selection",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          222,
+          254,
+          397,
+          345
+        ],
+        "verbatim": "[12.22] For Barrage purposes, all (with the following exceptions) counters, whether attached or not, in a hex that bear a Stacking Point indicator are targets. This includes engineer units but excludes Trucks, SGSU’s, etc. The exception is all HQ’s without TOE Strength Points or with only points with parenthesized Close Assault Ratings. In addition, Dummy Tank formations (see Case 16.4) and Commonwealth warships may be considered targets.",
+        "confidence": "high"
+      },
+      {
+        "id": "announce",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          222,
+          345,
+          397,
+          463
+        ],
+        "verbatim": "[12.23] Barrage is directed at a specific target combat unit (as defined in 12.22). The Barraging Player states which hexes he wishes to Barrage from. The opposing Player then states how many targets (individual battalions/companies) are in each hex adjacent to a hex which is firing. He also states whether each Target is a Gun class, Armor Class, or Infantry Class unit—see Case 3.2. He does not have to state the strength, exact type or designation of any unit. However, if a Player knows that a specific unit is in a hex under Barrage (through Patrol or previous combat) he may designate that specific unit as a target.",
+        "confidence": "high"
+      },
+      {
+        "id": "blind",
+        "page": 20,
+        "column": 2,
+        "box_pt": [
+          222,
+          465,
+          397,
+          502
+        ],
+        "verbatim": "[12.24] Except as stated in the last sentence of 12.23 the Barraging Player fires “blind”, stating only that he is firing at a given type of unit as target.",
+        "confidence": "high"
+      },
+      {
+        "id": "pin",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          408,
+          425,
+          583,
+          443
+        ],
+        "verbatim": "“Pin” results from Barrage do not occur againstGun-class units or Artillery HQ units.",
+        "confidence": "high"
+      },
+      {
+        "id": "concurrent",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          408,
+          485,
+          583,
+          540
+        ],
+        "verbatim": "[12.46] Trucks may be affected by Artillery Fire. Every time a Player fires at a given target, be it Infantry, Armor or whatever, he must roll a second time to determine whether any Trucks attached to the Target unit and/or its parent unit (if any) are affected.",
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "page": 20,
+        "column": 3,
+        "box_pt": [
+          408,
+          610,
+          583,
+          658
+        ],
+        "verbatim": "Players should note that when barraging Infantry, if those TOE points are already in Trucks (motorized) those Trucks are also eliminated, in addition to any Trucks actually noted on the Artillery Barrage Table.",
+        "confidence": "high"
+      },
+      {
+        "id": "section",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          221,
+          397,
+          397,
+          433
+        ],
+        "verbatim": "[12.0] (clarification) For the purposes of this Section, all references to artillery units apply to any unit comprised of TOE Strength Points with a Barrage Rating.",
+        "confidence": "high"
+      },
+      {
+        "id": "warships",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          221,
+          436,
+          397,
+          463
+        ],
+        "verbatim": "[12.23] (addition) Commonwealth warships are always considered to be historically identified targets.",
+        "confidence": "high"
+      },
+      {
+        "id": "terrain",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          221,
+          466,
+          397,
+          484
+        ],
+        "verbatim": "[12.46] (clarification) Trucks do not receive terrain benefits.",
+        "confidence": "high"
+      },
+      {
+        "id": "weapons",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          178,
+          399,
+          227
+        ],
+        "verbatim": "A unit comprising multiple weapons systems is a single unit for all purposes. However, all actions are undertaken using the ratings of the individual TOE Strength Points",
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          43,
+          585,
+          224
+        ],
+        "verbatim": "Artillery: The Artillery units in the game comprise a wide variety of weapons, from 65mm Infantry guns up to 21cm German howitzers and British 5.5″ howitzers. Some of the minor guns have been ignored or combined into one “piece” with similar ratings. Italian mortar companies have been melded into the regimental HQ’s and ad hoc artillery units. Ratings for guns and howitzers were based on Range and Penetration effect, as well as rate of fire and type of shell. Unless stated otherwise on the Arrival Sheet, all Artillery has its own intrinsic (built-in) transport, transport which may never be stripped (unless you wish to abandon the guns). Artillery units use Fuel (when moving) as well as Water. However, they are not subject to Breakdown. Players will also note that certain Artillery units have more than one type of gun (e.g., the 221st Artillery Regt. of the German 90th Light Division). All guns belong to the same unit and they are treated as one unit.",
         "confidence": "high"
       }
     ],
@@ -322,10 +554,12 @@
         "id": "two-targets",
         "readings": [
           "attacks",
-          "mixed"
+          "mixed",
+          "weapons",
+          "artillery"
         ],
         "modality": "consequence",
-        "normalized": "Treat a mixed unit as two units for targeting.",
+        "normalized": "Count Artillery or Anti-tank with both protected and unprotected weapon points as two targets only. Different gun models alone leave one unit using individual TOE ratings.",
         "scope": "Artillery or Anti-tank unit",
         "actor": null,
         "timing": "Barrage and aircraft attacks (Strafing and Bombardment)",
@@ -341,6 +575,100 @@
         "visibility": null,
         "exceptions": null,
         "confidence": "high"
+      },
+      {
+        "id": "selection",
+        "readings": [
+          "attacks",
+          "selection"
+        ],
+        "modality": "definition",
+        "normalized": "Check the Stacking Point indicator whether attached or separate. Engineers qualify. Dummy Tank formations and Commonwealth warships may also be targets. The four classes alone do not determine eligibility for Barrage, Strafing or Bombardment.",
+        "scope": "Barrage unit targets under §12.22",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Trucks and SGSUs are excluded from ordinary Barrage selection.",
+          "Exclude HQs with no TOE Strength Points or only points with parenthesized Close Assault Ratings."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "announce",
+        "readings": [
+          "announce",
+          "blind",
+          "warships"
+        ],
+        "modality": "requirement",
+        "normalized": "After the firer names firing hexes, the opponent reports target counts in each adjacent hex and the Gun, Armor or Infantry class of each target. The firer normally selects blind by type.",
+        "scope": "Barrage selection under §§12.23–24",
+        "actor": [
+          "Barraging Player",
+          "Opposing Player"
+        ],
+        "timing": "Barrage target selection",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": "Strength, exact type and designation need not be disclosed.",
+        "exceptions": [
+          "A specific unit known through Patrol or previous combat may be designated. Commonwealth warships are always historically identified under the at-press addition."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "pin",
+        "readings": [
+          "gun",
+          "section",
+          "pin"
+        ],
+        "modality": "consequence",
+        "normalized": "The at-press §12.0 extension to units with Barrage-rated TOE points applies within §12. It gives no class priority. §12.44 exempts Gun-class and Artillery HQ units from Barrage Pins.",
+        "scope": "§12 references and Pin results",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September §12.44 limits the entire target to the battalion-equivalent fired at."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "truck-effects",
+        "readings": [
+          "truck",
+          "concurrent",
+          "motorized",
+          "terrain"
+        ],
+        "modality": "requirement",
+        "normalized": "Roll again for Trucks attached to the target and/or its parent. Trucks carrying the affected motorized Infantry TOE points are also eliminated in addition to table losses.",
+        "scope": "Concurrent Truck losses under §12.46",
+        "actor": [
+          "Barraging Player"
+        ],
+        "timing": "Each time a target is fired at in Barrage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Trucks receive no terrain benefit under the at-press clarification."
+        ],
+        "confidence": "high"
       }
     ],
     "cross_references": [
@@ -352,45 +680,82 @@
       {
         "target": "rule-12-44",
         "relation": "context",
-        "reason": "September 1979 print p. 1, middle column defines the entire target unit at battalion-equivalent level, with a British artillery regiment example and specific artillery targets."
+        "reason": "Pin exemption for Gun-class and Artillery HQ. September sep1979-030, p. 1 middle, illustrates only the targeted German infantry battalion being pinned by British artillery, excluding its division and the rest of the hex."
       },
       {
         "target": "rule-3-34",
         "relation": "context",
         "reason": "Regimental HQs can have guns under direct command."
+      },
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "Multiple weapons systems count as one unit using individual TOE ratings. Compare §3.22 for targeting only."
+      },
+      {
+        "target": "rule-12-22",
+        "relation": "context",
+        "reason": "Unit targets and exceptions precede class announcement."
+      },
+      {
+        "target": "rule-12-23",
+        "relation": "context",
+        "reason": "Counts and partial class disclosure for available targets."
+      },
+      {
+        "target": "rule-12-24",
+        "relation": "context",
+        "reason": "Blind fire except for previously identified targets."
+      },
+      {
+        "target": "rule-12-46",
+        "relation": "context",
+        "reason": "Concurrent Truck effects differ from selecting Trucks as targets."
+      },
+      {
+        "target": "addendum-12-23",
+        "relation": "addendum",
+        "reason": "Commonwealth warships are historically identified."
+      },
+      {
+        "target": "addendum-12-46",
+        "relation": "addendum",
+        "reason": "Trucks receive no terrain benefits."
+      },
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "Several gun models in an artillery unit normally count together."
       }
     ],
     "addenda": [
-      "addendum-12-0"
+      "addendum-12-0",
+      "addendum-12-23",
+      "addendum-12-46"
     ],
     "discrepancies": [
       "The p. 6 Gun-class line has a small raised mark after “including”, represented as ’ in the transcript. Its significance is unclear.",
-      "The transcript adds space after the Truck-class colon."
+      "The transcript adds space after the Truck-class colon.",
+      "The §12.44 Pin exception on p. 20 prints “againstGun-class” without a clear space. The September §12.44 example identifies the firer as a British Artillery unit without specifying its organizational level."
     ],
     "issues": [
       {
         "id": "overlap",
         "reading": "gun",
-        "description": "Infantry and some HQs appear in another class as well as the Gun-class inclusion. The two-unit note expressly names Artillery and Anti-tank only.",
+        "description": "A Barrage-eligible HQ or infantry unit with Barrage capability can qualify for Gun and another announced class. Neither the raised mark nor §12.0 establishes priority. The two-target note covers only mixed protection within Artillery or Anti-tank.",
         "alternatives": [
-          "Apply Gun-class in place of the other class for qualifying targets.",
-          "Retain overlapping classes pending the specific attack procedure."
+          "Announce Gun for qualifying infantry or HQs despite another class match.",
+          "Retain all applicable classes until the attack procedure selects one. The scan gives no tie-breaker for this overlap."
         ],
         "proposed": null,
-        "impact": "Affects class selection for Barrage-capable infantry and HQs.",
+        "impact": "Changes Barrage class disclosure, results and the Gun Pin exemption where no separate Artillery HQ exemption applies. September §12.44 defines the affected target size only. No priority for aircraft attacks follows.",
         "addenda": [
           "addendum-12-0"
         ],
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "All four classes and the mixed protection split match pp. 5–6. Resolve or retain the HQ and infantry overlap explicitly against §§12.22–24 and 12.46. Distinguish class from eligibility and concurrent Truck effects. September §12.44 does not choose a class.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "c941955e4d8f2d3e8cc2a00b689275783647fe5b747e3eae11c56cffe12be5a4"
-    }
+    "review": null
   },
   "rule-3-23": {
     "author": "unit-classes-source-reader",
@@ -648,21 +1013,199 @@
         ],
         "verbatim": "[3.32] An HQ (and for that matter, all Parent Units) have a CPA equal to the CPA of the ‘slowest’ unit attached to the HQ.",
         "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          352,
+          211,
+          407
+        ],
+        "verbatim": "[3.1] (clarification) Parent Unit. The terms Parent Unit and Parent Formation have been used interchangeably. It was intended that they express the following distinction: a Parent Unit has counters attached while a Parent Formation has counters assigned.",
+        "confidence": "high"
+      },
+      {
+        "id": "assigned",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          247,
+          210,
+          301
+        ],
+        "verbatim": "[19.11] A unit is assigned to a specific Parent Formation if that unit is considered a part of that Parent Formations organization (e.g., the 8th Panzer Regiment — a Brigade equivalent, see Case 9.2 — begins the game assigned to the 15th Panzer Division).",
+        "confidence": "high"
+      },
+      {
+        "id": "attached",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          304,
+          210,
+          358
+        ],
+        "verbatim": "[19.12] A unit is attached to a specific Parent Formation if the counter representing the Parent Formation on the map represents the attached unit as well. (i.e., not only are both the attached unit and the Parent Formation in the same hex, but they are functionally combined into one unit).",
+        "confidence": "high"
+      },
+      {
+        "id": "both",
+        "page": 29,
+        "column": 1,
+        "box_pt": [
+          35,
+          416,
+          210,
+          479
+        ],
+        "verbatim": "Note: A unit must be in the same hex as a Parent Formation to which it is attached (indeed, it is represented on the game-map by the Parent Formation’s counter); it need not be in the same hex as a Parent Formation to which it is assigned. Of course, a particular unit may be both assigned and attached to the same Parent Formation.",
+        "confidence": "high"
+      },
+      {
+        "id": "limits",
+        "page": 30,
+        "column": 1,
+        "box_pt": [
+          34,
+          444,
+          210,
+          522
+        ],
+        "verbatim": "[19.5] MAXIMUM ATTACHMENT CHART (see Charts and Tables) The limits listed on this chart apply to all units of the indicated size and type, regardless of whether or not the unit’s organization is “standard” (i.e., whether it appears on the Formation Organization Chart, 19.3) or not.",
+        "confidence": "high"
+      },
+      {
+        "id": "constituent",
+        "page": 10,
+        "column": 2,
+        "box_pt": [
+          223,
+          270,
+          399,
+          297
+        ],
+        "verbatim": "Note that a unit comprising different TOE Strength Points normally possess a CPA of that of the slowest TOE Strength Point.",
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          354,
+          579,
+          390
+        ],
+        "verbatim": "[19.81] The Axis Player’s Brigade-Level HQ units (including Kampfgruppe) bearing an infantry-type symbol may contain up to six TOE Strength Points of anti-tank guns.",
+        "confidence": "high"
+      },
+      {
+        "id": "augment",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          389,
+          579,
+          452
+        ],
+        "verbatim": "[19.82] The Axis Player may augment any Brigade-Level HQ at any point in the game with Anti-tank TOE Strength Points if, at that point in time, all of his anti-tank units on the map (which includes the Tripoli-Tunisia boxes for this purpose) are at least 67% of their maximum permitted TOE Strength.",
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          456,
+          579,
+          501
+        ],
+        "verbatim": "[19.83] The augmentation is performed by assigning anti-tank Replacement TOE Strength Points to the HQ as if the HQ is an anti-tank unit. The initial assignment must be at least three TOE Strength Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "augmented",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          533,
+          579,
+          561
+        ],
+        "verbatim": "[19.85] An HQ that contains Anti-Tank TOE Strength Points possesses a CPA equal to that of those Anti-Tank Points.",
+        "confidence": "high"
       }
     ],
     "clauses": [
       {
         "id": "slowest",
         "readings": [
-          "hq"
+          "hq",
+          "parent",
+          "assigned",
+          "attached",
+          "both",
+          "limits"
         ],
         "modality": "definition",
-        "normalized": "CPA equals the CPA of the slowest attached unit.",
+        "normalized": "For HQs and all Parent Units use the CPA of the slowest attached unit. Attachment combines the unit with the parent counter in the same hex. Organizational assignment alone does not require co-location. Both relationships can hold together.",
         "scope": "HQs and all Parent Units",
         "actor": null,
         "timing": null,
         "preconditions": [
           "There is an attached unit from which to determine CPA."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The augmented HQ case in §19.85 remains open when a slower unit is attached."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "constituent",
+        "readings": [
+          "constituent"
+        ],
+        "modality": "definition",
+        "normalized": "Normally take the CPA of the slowest constituent TOE Strength Point. This test is internal to a unit, distinct from comparing attached units.",
+        "scope": "§4.46 mixed TOE points within one unit",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "augmented",
+        "readings": [
+          "axis",
+          "augment",
+          "replacement",
+          "augmented"
+        ],
+        "modality": "definition",
+        "normalized": "§19.85 gives an HQ containing Anti-Tank TOE Strength Points their CPA. §19.83 assigns replacement points directly. That assignment alone does not establish a separate attached unit.",
+        "scope": "§19.8 Axis brigade-level HQ augmentation",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Anti-Tank TOE Strength Points in the HQ under the Axis augmentation provisions."
         ],
         "legal_choices": null,
         "costs": null,
@@ -676,26 +1219,78 @@
       {
         "target": "addendum-3-1",
         "relation": "addendum",
-        "reason": "Parent Unit has attached counters. Parent Formation has assigned counters."
+        "reason": "The at-press distinction concerns attached counters for the Parent Unit and assigned counters for the Parent Formation."
       },
       {
         "target": "rule-19-5",
         "relation": "context",
         "reason": "September 1979 print p. 1, right column distinguishes additional attachments from assignments and requires TOE log records."
+      },
+      {
+        "target": "rule-19-11",
+        "relation": "context",
+        "reason": "Assignment denotes organizational membership."
+      },
+      {
+        "target": "rule-19-12",
+        "relation": "context",
+        "reason": "Attached units are functionally combined on the map."
+      },
+      {
+        "target": "rule-19-13",
+        "relation": "context",
+        "reason": "Assignment and attachment can coexist and differ in location requirements."
+      },
+      {
+        "target": "rule-4-46",
+        "relation": "context",
+        "reason": "The normal constituent rating test is at TOE point level."
+      },
+      {
+        "target": "rule-19-81",
+        "relation": "context",
+        "reason": "The infantry-symbol provision includes Kampfgruppe and permits up to six anti-tank points."
+      },
+      {
+        "target": "rule-19-82",
+        "relation": "context",
+        "reason": "The augmentation paragraph says any Brigade-Level HQ, subject to the 67% test for all Axis anti-tank units on the map including Tripoli-Tunisia boxes."
+      },
+      {
+        "target": "rule-19-83",
+        "relation": "context",
+        "reason": "The initial assignment is at least three replacement TOE points."
+      },
+      {
+        "target": "rule-19-85",
+        "relation": "context",
+        "reason": "The HQ takes the anti-tank points’ CPA."
       }
     ],
     "addenda": [
       "addendum-3-1"
     ],
-    "discrepancies": [],
-    "issues": [],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "The slowest attached unit matches p. 6 and the Parent Unit distinction on p. 45. Record the competing CPA in §19.85 for an augmented HQ with slower attachments. September §19.5 does not resolve it.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "99fb1e81eb978d0bcc215a601a3b25b868562e8ce146d690c737b6579172a1ae"
-    }
+    "discrepancies": [
+      "September sep1979-046, p. 1 right, permits extra attachments within §19.5 chart limits above §19.3 assigned levels and requires separate tracking on TOE Log Sheets. It supplies no CPA precedence."
+    ],
+    "issues": [
+      {
+        "id": "augmented-cpa",
+        "reading": "augmented",
+        "description": "An augmented Axis HQ has anti-tank points and a slower attached unit. §19.85 specifies the points’ CPA and §3.32 specifies the slowest attachment. §4.46 addresses a different level.",
+        "alternatives": [
+          "Use the anti-tank CPA for the HQ itself, then the slower attachment for the combined Parent Unit.",
+          "Apply §19.85 to the augmented HQ counter even when it represents slower attachments."
+        ],
+        "proposed": null,
+        "impact": "Determines available CPA for the combined counter.",
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
   },
   "rule-3-33": {
     "author": "unit-classes-source-reader",
@@ -713,13 +1308,197 @@
         ],
         "verbatim": "[3.33] The Stacking Points printed on the HQ are those of a full complement of units. Thus a divisional HQ representing an entire division occupies 5 Stacking Points of space. The rules on unit Equivalents (see Case 9.2) discuss what happens if the division operates at less than full strength. If an HQ has no combat units attached it occupies zero Stacking Points and may use its parenthesized Ratings. It is no longer considered to be a combat unit and may not voluntarily attack.",
         "confidence": "high"
+      },
+      {
+        "id": "stack",
+        "page": 16,
+        "column": 3,
+        "box_pt": [
+          411,
+          736,
+          587,
+          755
+        ],
+        "verbatim": "[9.12] HQ units, whether Division, Brigade, or Regiment, have parenthesized Stacking Point",
+        "confidence": "high"
+      },
+      {
+        "id": "stack-end",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          33,
+          25,
+          208,
+          80
+        ],
+        "verbatim": "values. This means the Stacking Point value of that HQ is ‘0’ when it has no combat units of any type attached; the printed number is its Stacking Point value when it represents the division or brigade as a combat unit. (See Unit Equivalents, 9.2).",
+        "confidence": "high"
+      },
+      {
+        "id": "full",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          33,
+          83,
+          208,
+          137
+        ],
+        "verbatim": "[9.13] Stacking Points not only represent a given number of men but they also, and more importantly, represent organizational ability. Thus a full division has a Stacking Point value of ‘5’, while, at the same time, it may include units whose total Stacking Point values are much greater than five.",
+        "confidence": "high"
+      },
+      {
+        "id": "division-units",
+        "page": 17,
+        "column": 1,
+        "box_pt": [
+          30,
+          409,
+          206,
+          491
+        ],
+        "verbatim": "[9.21] A Division is considered to represent all units assigned and attached to (not simply stacked with) the HQ unit for that division. Units assigned (19.1) to a division (see the TOE Sheets for the units) may not necessarily be part of that division at a given time; they may have been detached for duty elsewhere. Only those units with the Parent unit/HQ at a given time are considered to be part of that parent unit for Stacking purposes.",
+        "confidence": "high"
+      },
+      {
+        "id": "shell",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          219,
+          168,
+          393,
+          204
+        ],
+        "verbatim": "[9.26] A Division is considered a “shell” (see Case 3.1) when 50% or less of the total number of brigade-equivalents that may be assigned to it are attached to it.",
+        "confidence": "high"
+      },
+      {
+        "id": "shell-count",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          218,
+          349,
+          392,
+          386
+        ],
+        "verbatim": "[9.27] If a unit attached to a parent formation is a shell, it does not count as one of the pre-requisite lower level units necessary to allow the parent unit to qualify as a full-strength unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "shell-size",
+        "page": 17,
+        "column": 2,
+        "box_pt": [
+          218,
+          425,
+          392,
+          461
+        ],
+        "verbatim": "[9.28] A unit that is a shell is reduced one level to the next lowest-level formation for purposes of Unit Differentiation on Close Assault (see Case 15.5) and for any rule where unit size is important.",
+        "confidence": "high"
+      },
+      {
+        "id": "axis",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          354,
+          579,
+          390
+        ],
+        "verbatim": "[19.81] The Axis Player’s Brigade-Level HQ units (including Kampfgruppe) bearing an infantry-type symbol may contain up to six TOE Strength Points of anti-tank guns.",
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          456,
+          579,
+          501
+        ],
+        "verbatim": "[19.83] The augmentation is performed by assigning anti-tank Replacement TOE Strength Points to the HQ as if the HQ is an anti-tank unit. The initial assignment must be at least three TOE Strength Points.",
+        "confidence": "high"
+      },
+      {
+        "id": "zero",
+        "page": 30,
+        "column": 3,
+        "box_pt": [
+          405,
+          612,
+          579,
+          639
+        ],
+        "verbatim": "[19.87] An augmented HQ retains a Stacking Point value of zero regardless of the number of AT points it currently contains.",
+        "confidence": "high"
+      },
+      {
+        "id": "general",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          693,
+          585,
+          748
+        ],
+        "verbatim": "Units with Parenthesized Strengths: Certain combat units — and certain non-combat units — have parenthesized Combat Ratings. These ratings may be used only if such a unit is in a hex not occupied by Friendly combat units with appropriate non-parenthesized ratings is attacked by Enemy units.",
+        "confidence": "high"
+      },
+      {
+        "id": "capture",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          702,
+          214,
+          749
+        ],
+        "verbatim": "[3.36] An HQ unit that has no combat values, either with or without parentheses, is captured instantly if it is in a hex without any combat units and an Enemy combat unit places the HQ in its Zone of Control.",
+        "confidence": "high"
+      },
+      {
+        "id": "close",
+        "page": 22,
+        "column": 3,
+        "box_pt": [
+          404,
+          465,
+          580,
+          592
+        ],
+        "verbatim": "[15.17] Units with Close Assault Ratings in parentheses may use those ratings in combat only if they occupy a hex that is unoccupied by combat units. Such units do not include their TOE Strength for determining losses when they occupy a hex with combat units unless the “losing” Player so wishes. In such a case, units with parenthesized ratings may be used to absorb losses but may not absorb more than 25% of such losses. Note that if a Phasing unit Close Assaults two hexes in the same Close Assault at the same time, and one of the hexes contains solely a unit with parenthesized Defensive Close Assault Rating, that defending unit may use its parenthesized rating in that combat.",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "page": 45,
+        "column": 2,
+        "box_pt": [
+          221,
+          526,
+          397,
+          572
+        ],
+        "verbatim": "[14.15] (addition) A parenthesized anti-armor rating may only be used if there are no units comprising TOE Strength Points possessing non-parenthesized anti-armor ratings. Note that replacement points do not affect this ability.",
+        "confidence": "high"
       }
     ],
     "clauses": [
       {
         "id": "printed",
         "readings": [
-          "hq"
+          "hq",
+          "stack",
+          "stack-end"
         ],
         "modality": "definition",
         "normalized": "The printed value represents a full complement of units.",
@@ -737,7 +1516,8 @@
       {
         "id": "division",
         "readings": [
-          "hq"
+          "hq",
+          "full"
         ],
         "modality": "example",
         "normalized": "An HQ representing an entire division occupies 5 Stacking Points.",
@@ -764,10 +1544,14 @@
       {
         "id": "reduced",
         "readings": [
-          "hq"
+          "hq",
+          "division-units",
+          "shell",
+          "shell-count",
+          "shell-size"
         ],
         "modality": "commentary",
-        "normalized": "Consult the Unit Equivalents rules in §9.2 for a division operating below full strength.",
+        "normalized": "§9.2 counts units with the HQ, excluding mere stacking and detached assignments. A division is a shell at 50% or fewer of its assignable brigade-equivalents attached. Attached shells do not qualify a parent for full strength. Shells drop one level where size matters.",
         "scope": "Division below full strength",
         "actor": null,
         "timing": null,
@@ -782,7 +1566,9 @@
       {
         "id": "empty",
         "readings": [
-          "hq"
+          "hq",
+          "stack",
+          "stack-end"
         ],
         "modality": "consequence",
         "normalized": "The HQ occupies zero Stacking Points and loses combat unit status.",
@@ -806,16 +1592,22 @@
           "Zero Stacking Points"
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Assigned guns raise separate combat-status questions under §3.34."
+        ],
         "confidence": "high"
       },
       {
         "id": "ratings",
         "readings": [
-          "hq"
+          "hq",
+          "general",
+          "capture",
+          "close",
+          "anti-armor"
         ],
         "modality": "permission",
-        "normalized": "The HQ may use its parenthesized Ratings subject to the applicable combat restrictions.",
+        "normalized": "Absence of combat attachments permits consideration of parenthesized ratings. Eligibility still depends on the attack, hex occupants and rating used. A temporarily unusable value remains distinct from no combat values for §3.36.",
         "scope": "Parenthesized HQ Ratings",
         "actor": [
           "HQ"
@@ -830,7 +1622,11 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "September §3.4 requires attack alone or with others having only parenthesized strengths. September §3.36 directs HQ defense to §15.17.",
+          "§15.17 tests absence of combat units for Close Assault. A sole parenthesized defender in one of two hexes simultaneously assaulted by one Phasing unit may use its rating.",
+          "At-press §14.15 tests non-parenthesized anti-armor TOE ratings and disregards replacement points."
+        ],
         "confidence": "medium"
       },
       {
@@ -849,6 +1645,28 @@
           "No combat units are attached to the HQ."
         ],
         "legal_choices": [],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "The interaction with assigned regimental guns under §3.34 remains unresolved."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "augmented",
+        "readings": [
+          "axis",
+          "replacement",
+          "zero"
+        ],
+        "modality": "definition",
+        "normalized": "An augmented HQ retains zero Stacking Points regardless of how many AT points it contains. Assigned replacement points are distinct from additional combat units attached to the counter.",
+        "scope": "Axis anti-tank augmentation under §19.8",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
         "costs": null,
         "effects": null,
         "visibility": null,
@@ -876,6 +1694,61 @@
         "target": "addendum-14-15",
         "relation": "addendum",
         "reason": "Parenthesized anti-armor fire depends on the absence of qualifying non-parenthesized anti-armor ratings. Replacement points do not affect eligibility."
+      },
+      {
+        "target": "rule-9-12",
+        "relation": "context",
+        "reason": "General printed and zero HQ stacking tests across pp. 16–17."
+      },
+      {
+        "target": "rule-9-13",
+        "relation": "context",
+        "reason": "Full division counts five, even when constituent totals exceed five."
+      },
+      {
+        "target": "rule-9-21",
+        "relation": "context",
+        "reason": "Units with the parent for stacking."
+      },
+      {
+        "target": "rule-9-26",
+        "relation": "context",
+        "reason": "Division shell threshold."
+      },
+      {
+        "target": "rule-9-27",
+        "relation": "context",
+        "reason": "Exclude subordinate shells from full-strength prerequisites."
+      },
+      {
+        "target": "rule-9-28",
+        "relation": "context",
+        "reason": "Shell size reduction."
+      },
+      {
+        "target": "rule-19-81",
+        "relation": "context",
+        "reason": "Axis brigade-level HQ context."
+      },
+      {
+        "target": "rule-19-83",
+        "relation": "context",
+        "reason": "Anti-tank replacement points assigned to the HQ."
+      },
+      {
+        "target": "rule-19-87",
+        "relation": "context",
+        "reason": "Zero regardless of anti-tank point count."
+      },
+      {
+        "target": "rule-3-34",
+        "relation": "context",
+        "reason": "Regimental guns assigned without a separate combat attachment."
+      },
+      {
+        "target": "rule-3-36",
+        "relation": "context",
+        "reason": "September sep1979-003, p. 1 left, distinguishes no combat values from parenthesized HQ defense under §15.17."
       }
     ],
     "addenda": [
@@ -892,20 +1765,27 @@
           "Use the specific combat rule for its rating where the hex tests differ."
         ],
         "proposed": null,
-        "impact": "Determines which parenthesized strengths can be used when other units share the hex.",
+        "impact": "A combat unit with solely parenthesized strengths passes the September co-occupant test but conflicts with §15.17. An unrelated ordinary rating can fail September §3.4 while leaving the anti-armor test clear. At-press §14.15 explicitly disregards replacement points for that test.",
         "addenda": [
           "addendum-14-15"
         ],
         "disposition": null
+      },
+      {
+        "id": "augmented-stacking",
+        "reading": "zero",
+        "description": "§19.87 addresses AT point count. It does not specify whether zero extends to an augmented HQ also representing attached combat units under §§3.33 and 9.12.",
+        "alternatives": [
+          "Keep zero for the augmented HQ counter including combat attachments.",
+          "Ignore the assigned AT point count and apply ordinary formation stacking when combat units are attached."
+        ],
+        "proposed": null,
+        "impact": "Changes stacking for a combined formation, even when its assigned AT strength is unchanged.",
+        "addenda": [],
+        "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "Full strength, five and zero Stacking Points, loss of combat status and voluntary attack ban match p. 6. Retain the unresolved hex tests under September §§3.4 and 3.36, §15.17 and at-press §14.15. Check augmented HQ stacking under §19.87.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "6b9f40e76140025f7453be820749805e78ffc6344885efaf9554c2fe2de51457"
-    }
+    "review": null
   },
   "rule-3-34": {
     "author": "unit-classes-source-reader",
@@ -923,16 +1803,56 @@
         ],
         "verbatim": "[3.34] Certain HQ units, mostly with the Italian Army, have artillery assigned to regimental HQ’s (guns directly under command of the HQ). These HQ’s may use their combat strengths, and losses for the guns are taken as regular losses. However, when all gun TOE Strength Points are eliminated, the HQ is not destroyed: it reverts to the status of a non-combat HQ.",
         "confidence": "high"
+      },
+      {
+        "id": "parent",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          352,
+          211,
+          407
+        ],
+        "verbatim": "[3.1] (clarification) Parent Unit. The terms Parent Unit and Parent Formation have been used interchangeably. It was intended that they express the following distinction: a Parent Unit has counters attached while a Parent Formation has counters assigned.",
+        "confidence": "high"
+      },
+      {
+        "id": "combined",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          357,
+          214,
+          404
+        ],
+        "verbatim": "[3.31] HQ units represent all combat units, Trucks (and their Supplies), etc. attached to that counter. If any combat units are attached, the HQ counter itself is considered a combat unit, and fights with the combined strengths of all units in it.",
+        "confidence": "high"
+      },
+      {
+        "id": "without",
+        "page": 6,
+        "column": 1,
+        "box_pt": [
+          35,
+          436,
+          214,
+          528
+        ],
+        "verbatim": "[3.33] The Stacking Points printed on the HQ are those of a full complement of units. Thus a divisional HQ representing an entire division occupies 5 Stacking Points of space. The rules on unit Equivalents (see Case 9.2) discuss what happens if the division operates at less than full strength. If an HQ has no combat units attached it occupies zero Stacking Points and may use its parenthesized Ratings. It is no longer considered to be a combat unit and may not voluntarily attack.",
+        "confidence": "high"
       }
     ],
     "clauses": [
       {
         "id": "guns",
         "readings": [
-          "hq"
+          "hq",
+          "parent"
         ],
         "modality": "definition",
-        "normalized": "Certain HQs, mostly Italian Army, have artillery assigned directly under regimental HQ command.",
+        "normalized": "Certain regimental HQs, mostly Italian, have guns assigned directly to HQ command. The wording alone does not establish an attached combat unit.",
         "scope": "Regimental HQs",
         "actor": null,
         "timing": null,
@@ -947,7 +1867,8 @@
       {
         "id": "strengths",
         "readings": [
-          "hq"
+          "hq",
+          "without"
         ],
         "modality": "permission",
         "normalized": "These HQs may use their combat strengths.",
@@ -965,7 +1886,9 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Whether this permission overrides §3.33 for voluntary attacks without combat attachments remains open."
+        ],
         "confidence": "high"
       },
       {
@@ -989,7 +1912,8 @@
       {
         "id": "survival",
         "readings": [
-          "hq"
+          "hq",
+          "combined"
         ],
         "modality": "consequence",
         "normalized": "The HQ survives and reverts to non-combat HQ status.",
@@ -1002,10 +1926,12 @@
         "legal_choices": null,
         "costs": null,
         "effects": [
-          "HQ survives as a non-combat HQ."
+          "The HQ survives loss of its last gun TOE Strength Point."
         ],
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "Reversion conflicts with §3.31 if another combat unit remains attached."
+        ],
         "confidence": "high"
       }
     ],
@@ -1014,9 +1940,21 @@
         "target": "rule-3-31",
         "relation": "context",
         "reason": "Combat attachments confer combat status on the HQ."
+      },
+      {
+        "target": "addendum-3-1",
+        "relation": "addendum",
+        "reason": "The at-press distinction concerns attached counters for the Parent Unit and assigned counters for the Parent Formation."
+      },
+      {
+        "target": "rule-3-33",
+        "relation": "context",
+        "reason": "With no combat attachment the HQ loses combat status and cannot attack voluntarily."
       }
     ],
-    "addenda": [],
+    "addenda": [
+      "addendum-3-1"
+    ],
     "discrepancies": [],
     "issues": [
       {
@@ -1029,17 +1967,28 @@
         ],
         "proposed": null,
         "impact": "Determines HQ combat status after its last gun is lost.",
-        "addenda": [],
+        "addenda": [
+          "addendum-3-1"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "voluntary-attack",
+        "reading": "without",
+        "description": "The HQ retains assigned guns but has no combat unit attached. §3.34 permits use of combat strengths while §3.33 prohibits voluntary attack in that attachment state.",
+        "alternatives": [
+          "Use the assigned strengths only in situations consistent with the voluntary attack ban.",
+          "Treat §3.34 as specific permission for this HQ to initiate an attack with its assigned guns."
+        ],
+        "proposed": null,
+        "impact": "Determines whether the HQ may initiate combat before any combat unit is attached.",
+        "addenda": [
+          "addendum-3-1"
+        ],
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-unit-definitions-independent-reader",
-      "outcome": "changes_requested",
-      "notes": "The assigned guns, regular losses and survival on loss of the last gun match p. 6. Reconcile reversion with §§3.31 and 3.33 when combat attachments remain or assigned guns are present without attachments.",
-      "at": "2026-12-19T21:01:17+00:00",
-      "digest": "1d54644114f6c8e4aa8083dcfca48717d49bd4b9458a207eedebe50a8cf9b91f"
-    }
+    "review": null
   },
   "rule-3-35": {
     "author": "unit-classes-source-reader",
