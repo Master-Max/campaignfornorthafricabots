@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One barrage or two? · Private Land turn review</title>
+<style>
+:root {
+ color-scheme:light dark;
+ --ink:light-dark(#222b28,#f4f1e8);--soft:light-dark(#59635f,#c0c5bf);
+ --line:light-dark(#d4dad6,#49504d);--wash:color-mix(in srgb,var(--ink) 7%,transparent);
+ --axis:light-dark(#a23f2b,#ff9f87);--cw:light-dark(#006865,#72d7cb);
+ font:14px/1.35 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums
+}
+* {box-sizing:border-box}
+body {margin:0;padding:7px clamp(5px,1.4vw,12px)}
+main {max-width:840px;margin:auto;container-type:inline-size}
+button,select {cursor:pointer;color:inherit;font:inherit;background:none;border:0;border-radius:6px;min-height:33px}
+button {padding:0 8px;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap}
+button:disabled {opacity:.33;cursor:default}
+button:hover:not(:disabled),select:hover {background:var(--wash)}
+:focus-visible {outline:2px solid #4288be;outline-offset:-2px}
+nav,.controls,.branch,.key,.key span,.top,.brand {display:flex;align-items:center}
+.top {justify-content:space-between;color:var(--soft);font-size:12px;gap:5px}
+.brand {font-weight:650;color:var(--ink);gap:6px}
+.brand svg {width:15px;height:16px}
+nav {gap:3px;margin:9px 0 10px;border-bottom:1px solid var(--line)}
+nav button {border-radius:0;flex:1;font-size:13px;color:var(--soft);font-weight:550;border-bottom:2px solid transparent;margin-bottom:-1px}
+nav button[aria-current=true] {color:var(--ink);border-color:currentColor;font-weight:700}
+h1 {font:clamp(20px,3.35cqw,26px)/1.16 Georgia,serif;letter-spacing:-.02em;margin:0 0 4px;text-wrap:balance}
+p {margin:0}
+#caption {min-height:66px}
+#detail,footer {font-size:13px;color:var(--soft)}
+article {margin:6px 0 0}
+article+article {border-top:1px solid var(--line);padding-top:9px;margin-top:10px}
+.branch {gap:12px;font-size:13px;margin-bottom:5px}
+.branch strong {font-size:14px;white-space:nowrap}
+.branch .cue {color:var(--soft);flex:1}
+.branch small {font-size:11px;color:var(--soft);white-space:nowrap}
+.map {width:100%;display:block;border-radius:7px;background:#e6c895;overflow:hidden}
+.map text {font:600 15px ui-monospace,monospace;paint-order:stroke;stroke:#ebd3a8;stroke-width:4px;stroke-linejoin:round}
+.map .active {font-weight:800}
+.map .tag {font:700 15px system-ui,sans-serif;stroke:none;fill:#fff8e6}
+table {width:100%;table-layout:fixed;text-align:center;border-spacing:0;font-size:14px;margin-top:5px;line-height:1.35}
+th,td {padding:1px 0}
+th {text-align:inherit;color:var(--soft);font-size:12px;font-weight:500}
+th:first-child {width:24%;text-align:left}
+tbody th {color:var(--side);font-weight:625;font-size:13px}
+tbody th:before {content:"";display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:2px;background:currentColor}
+.axis {--side:var(--axis)}
+.cw {--side:var(--cw)}
+td {font-weight:575}
+td.changed {color:var(--side);font-weight:750;background:color-mix(in srgb,var(--side) 9%,transparent);border-radius:4px}
+#timeline {display:block;width:100%;height:24px;accent-color:var(--ink);margin:9px 0 2px;cursor:pointer}
+.controls {gap:4px;font-size:13px}
+.controls svg {width:16px;height:16px;fill:currentColor}
+#play {font-weight:650;background:var(--ink);color:light-dark(white,#1a2823);min-width:88px}
+#reset,select {border:1px solid var(--line)}
+select {padding:0 4px}
+option {background:Canvas;color:CanvasText}
+#count {margin:0 auto 0 3px;font-size:12px;color:var(--soft)}
+footer {margin-top:11px;padding:9px 0 4px;border-top:1px solid var(--line);font-size:12px}
+.key {gap:12px;flex-wrap:wrap}
+.key span {gap:5px}
+.key svg {width:19px;height:14px}
+summary {cursor:pointer}
+details {margin-top:6px}
+details p {margin-top:5px;max-width:75ch}
+@container(max-width:550px) {
+ nav button {font-size:12px;padding:0 3px}
+ .top {font-size:11px}
+ #caption {min-height:86px}
+ #detail {font-size:12px}
+ .branch {font-size:12px;gap:6px;flex-wrap:wrap;row-gap:2px}
+ .branch strong {font-size:13px}
+ .branch .cue {flex-basis:100%;order:3}
+ .branch small {margin-left:auto}
+ .map text {font-size:21px}
+ .map .tag {font-size:20px}
+ th:first-child {width:29%}
+ tbody th,th {font-size:11px}
+ tbody th:before {height:7px;width:7px;margin-right:3px}
+ td {font-size:13px}
+ .controls {font-size:12px;gap:2px}
+ .controls button {padding:0 6px}
+ #play {min-width:74px}
+ .key {gap:5px 10px}
+ .key span:last-child {flex-basis:100%}
+}
+@container(max-width:400px) {
+ #caption {min-height:94px}
+ .map text {font-size:23px}
+ thead th {font-size:10px}
+ th:first-child {width:30%}
+ thead th span {display:none}
+ tbody th:before {display:none}
+ .controls #reset span {display:none}
+ .brand svg {display:none}
+}
+</style>
+<main>
+<div class="top">
+ <span class="brand"><svg viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 1 15 5V13L8 17 1 13V5Z"/><path d="M5 9h6M8 6v6"/></svg>Land turn · Sheet B</span>
+ <span>Private referee comparison</span>
+</div>
+<nav aria-label="Jump to a stage">
+ <button data-step="0">III · Barrage</button>
+ <button data-step="11">IV · Rest</button>
+ <button data-step="14">V · Move</button>
+ <button data-step="16">VI · End</button>
+</nav>
+<div id="caption" aria-live="polite"><h1></h1><p id="detail"></p></div>
+<section id="lanes" aria-label="Two runs in sync"></section>
+<input type="range" id="timeline" min="0" step="any" aria-label="Replay position">
+<div class="controls">
+ <button id="reset" aria-label="Replay from approach" title="Replay from approach"><svg viewBox="0 0 20 20"><path d="M4 8a7 7 0 1 1 .6 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 3v7h7z"/></svg><span>From start</span></button>
+ <button id="back" aria-label="Previous event" title="Previous event"><svg viewBox="0 0 20 20"><path d="M3 3h2v14H3zM17 3 6 10l11 7z"/></svg></button>
+ <button id="play"></button>
+ <button id="next" aria-label="Next event" title="Next event"><svg viewBox="0 0 20 20"><path d="M15 3h2v14h-2zM3 3l11 7-11 7z"/></svg></button>
+ <span id="count"></span>
+ <select id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div>
+<footer>
+ <div class="key">
+  <span><svg viewBox="0 0 22 15" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="20" height="13"/><path d="M1 1L21 14M1 14L21 1"/></svg>Foot</span>
+  <span><svg viewBox="0 0 22 15" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="20" height="13"/><circle cx="11" cy="7.5" r="3" fill="currentColor"/></svg>Gun</span>
+  <span>TOE counts guns. Cohesion is for foot. CP spent applies to each battalion.</span>
+ </div>
+ <details><summary>Fixed conditions and limits</summary>
+ <p>Synthetic Clear corridor with Axis initiative, ordinary weather, abstract supply and no arrivals. The approach, Forward positions, Gun #1 targets, dice and Commonwealth break off are fixed. The runs differ in whether Axis keeps 4 Ammo in reserve. Both bots then use the same movement and rest policies.</p>
+ <p>No new contact or resupply follows the departure. Stage VI shows the end-of-turn projection, with no next-week rollover. Revisions are local to each run. The two ledgers and rolls are private to the referee.</p>
+ </details>
+</footer>
+</main>
+<script>
+"use strict";
+const {runs}=__TRACES__;
+const $=q=>document.querySelector(q);
+const sides=["axis","cw"],order=["once","repeat"];
+const color={axis:"#a63c28",cw:"#006c67"};
+const fields=[["ammo","Ammo"],["fuel","Fuel"],["toe","<span>Gun </span>TOE"],["cohesion","Cohesion"],["spent","CP<span> spent</span>"]];
+const hexes=["B1219","B1220","B1221","B1222","B1223"];
+const x=h=>72+144*hexes.indexOf(h);
+const y=52;
+const clamp=n=>Math.min(1,Math.max(0,n));
+const ease=n=>n*n*(3-2*n);
+const lerp=(a,b,t)=>a+(b-a)*t;
+// Group matching Forward declarations and plots. Freeze the first run
+// after its handover during the other run's second plot and exchange.
+const lanes=order.map((id,index)=>{
+ const r=runs.find(r=>r.id===id),a=r.frames;
+ const indices=index?[0,1,3,5,6,7,11,12,13,14,15]:[0,1,3,5,6,7,7,7,7,8,9];
+ const frames=indices.map(i=>a[i]).concat(r.continuation);
+ return {id,frames};
+});
+const beats=[
+ ["The same forces start two runs","Axis moves first. The upper run keeps 4 Ammo in reserve. The lower run allows a second barrage."],
+ ["Axis advances into enemy control","Each Axis battalion spends 2 CP to enter Clear terrain. The towed guns use 1 Fuel."],
+ ["Both sides bring their guns Forward","Each side records its own position privately. The referee can see both commitments."],
+ ["Both sides target the opposing guns","The two plots are now committed. Both shots use the full strength available before fire."],
+ ["Both sides lose gun strength","Both volleys fire together. The Axis guns spend 4 Ammo and the Commonwealth guns spend 2."],
+ ["Axis chooses whether to repeat","One run keeps 4 Ammo. In the other, Axis commits its last 4 Ammo to a second exchange."],
+ ["Only the lower run plots again","The surviving guns commit fewer points. The upper run has already handed over to Commonwealth."],
+ ["The second exchange misses","Axis reaches 12 CP against a foot allowance of 10. Foot cohesion drops to −2."],
+ ["Commonwealth takes over","Neither side resets expenditure at handover. The defensive barrage costs still count."],
+ ["Commonwealth pays to break contact","Each battalion pays 2 CP to break off and 2 CP to move. The guns spend 1 Fuel. No new contact follows."],
+ ["Stage III closes without rest","CP resets for Stage IV. Gun losses, remaining supplies and the lower run’s cohesion debt carry forward."],
+ ["The second barrage changes the order","Axis chooses first with ammunition left. With negative cohesion, it chooses second to rest."],
+ ["The first player acts in each run","Above, B1221 is still too close to the enemy. Below, Commonwealth moves first. Axis has yet to recover."],
+ ["Rest restores Axis cohesion at the end of IV","In the lower run, spending no CP all stage restores 2 cohesion. Both runs now reset CP for Stage V."],
+ ["Axis takes the first move in both runs","Both Axis stacks have zero cohesion. With Ammo, Axis aims for B1221. Without it, Axis heads for its store."],
+ ["A second barrage reverses the Axis move","Axis advances with 4 Ammo left. With none left, it falls back to its supply unit. Each move costs 2 CP and 1 Fuel."],
+ ["The two Axis stacks finish two hexes apart","Commonwealth holds at B1223 in both runs. Final CP stays visible. No resupply or next week follows."]
+];
+function terrain(id){
+ let sand="",grid="",seed=1567;
+ const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ for(let i=0;i<240;i++){
+  const a=rand()*720,b=rand()*124;
+  sand+='<path d="M'+a+' '+b+'l'+(1+rand()*9)+' -1" stroke="'+(i%2?"#a47842":"#ffefc2")+'"/>';
+ }
+ for(let i=0;i<5;i++){
+  grid+='<path d="M'+(i*144)+' 16l72 -41 72 41v81l-72 42-72-42Z" fill="#fff0ce" fill-opacity="'+(.1+rand()*.12)+'" stroke="#98744b" stroke-width="1.2"/>';
+ }
+ return `<defs>
+  <linearGradient id="${id}-sand" x2=".21" y2="1"><stop stop-color="#d9b780"/><stop offset=".55" stop-color="#eed1a0"/><stop offset="1" stop-color="#d9b47b"/></linearGradient>
+  <linearGradient id="${id}-shine" x2=".2" y2="1"><stop stop-color="#fff" stop-opacity=".26"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".22"/></linearGradient>
+  <pattern id="${id}-dune" width="250" height="84" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)"><path d="M-5 23Q68 5 120 26T255 23M-5 29Q68 11 120 32T255 29M-5 55Q80 68 164 54T256 54" stroke="#956732" stroke-width=".7" opacity=".23" fill="none"/></pattern>
+ </defs>
+ <rect width="720" height="124" fill="url(#${id}-sand)"/><rect width="720" height="124" fill="url(#${id}-dune)"/>
+ <g opacity=".28" stroke-width="1.2">${sand}</g>${grid}`;
+}
+for(const lane of lanes){
+ const {id}=lane;
+ const label=id==="once"?"One barrage":"Two barrages";
+ $("#lanes").insertAdjacentHTML("beforeend",`<article id="${id}" aria-label="${label}">
+  <div class="branch"><strong>${label}</strong><span class="cue"></span><small></small></div>
+  <svg viewBox="0 0 720 124" class="map" role="img">${terrain(id)}<g class="pieces"></g></svg>
+  <table aria-label="${label} balances"><thead><tr><th scope="col">Side</th>${fields.map(([,l])=>'<th scope="col">'+l+'</th>').join("")}</tr></thead>
+  <tbody>${sides.map(s=>`<tr class="${s}"><th scope="row">${s==="axis"?"Axis":"Commonwealth"}</th>${fields.map(([k])=>'<td data-key="'+k+'"></td>').join("")}</tr>`).join("")}</tbody></table>
+ </article>`);
+ lane.root=$("#"+id);
+ lane.map=lane.root.querySelector(".map");
+ lane.pieces=lane.map.querySelector(".pieces");
+}
+function stack(id,side,cx,armed){
+ const d=side==="axis"?24:-24;
+ return `<g transform="translate(${cx} ${y})" color="${color[side]}">
+ ${[false,true].map(gun=>`<g transform="translate(${gun?d:-d} 0)">
+  ${gun&&armed?'<rect x="-24" y="-21" width="48" height="44" rx="6" fill="#fff3c7" stroke="currentColor" stroke-width="2"/>':""}
+  <rect x="-21" y="-14" width="42" height="35" rx="4" fill="#41260f" opacity=".58"/>
+  <rect x="-21" y="-17" width="42" height="34" rx="4" fill="currentColor"/>
+  <rect x="-20" y="-16" width="40" height="32" rx="3" fill="url(#${id}-shine)" stroke="#fff2c7" stroke-opacity=".6"/>
+  <rect x="-14" y="-9" width="28" height="18" fill="none" stroke="#fff6e4" stroke-width="2.3"/>
+  ${gun?'<circle r="5.5" fill="#fff6e4"/>':'<path d="M-14-9 14 9M-14 9 14-9" stroke="#fff6e4" stroke-width="2.1"/>'}</g>`).join("")}</g>`;
+}
+function salvo(f,t) {
+ let back="",top="";
+ const guns=[x(f.axis.hex)+24,x(f.cw.hex)-24];
+ const travel=clamp(t/.64),impact=clamp((t-.64)/.36);
+ for(const [i,s] of sides.entries()){
+  const a=guns[i],b=guns[1-i],rise=i?75:-81,c=color[s];
+  const path=`M${a} ${y} Q${(a+b)/2} ${y+rise} ${b} ${y}`;
+  if(f.kind==="plot"){
+   back+=`<path d="${path}" stroke="${c}" stroke-dasharray="6 5" fill="none" stroke-width="3"/>`;
+   continue;
+  }
+  back+=`<g class="shot" opacity="${1-impact*.74}" fill="none" stroke-linecap="round">
+   <path d="${path}" pathLength="1" stroke="#ffefcf" stroke-width="7" stroke-dasharray="${travel} 1"/>
+   <path d="${path}" pathLength="1" stroke="${c}" stroke-width="3.5" stroke-dasharray="${travel} 1"/></g>`;
+  if(travel<1){
+   top+=`<circle cx="${lerp(a,b,travel)}" cy="${y+2*rise*travel*(1-travel)}" r="6" stroke="#fff9dd" stroke-width="2" fill="${c}"/>`;
+  }else{
+   const lost=f.losses[i],r=17+16*impact;
+   if(lost)top+=`<g transform="translate(${a} ${y})" opacity="${1-impact}"><circle r="${r}" fill="#ffce5d" fill-opacity=".65" stroke="#fff6bd" stroke-width="4"/>
+    ${Array.from({length:10},(_,n)=>`<path d="M${r} 0h10" transform="rotate(${n*36})" stroke="#8e4814" stroke-width="3"/>`).join("")}</g>`;
+   top+=`<g transform="translate(${a+(i?65:-65)} 17)"><rect x="-54" y="-14" width="108" height="28" rx="6" fill="${c}" stroke="#fff7d4" stroke-width="1.5"/><text class="tag" y="6" text-anchor="middle">${lost?"−"+lost+" TOE":"Miss"}</text></g>`;
+  }
+ }
+ return [back,top];
+}
+function draw(lane,f,prev,state,t){
+ let back="",front="",units="";
+ if(f.kind==="plot"||f.kind==="fire")[back,front]=salvo(f,t);
+ for(const s of sides){
+  const from=x(prev[s].hex),to=x(f[s].hex),c=color[s];
+  if(from!==to){
+   const d=Math.sign(to-from);
+   back+=`<g transform="translate(${from} ${y}) scale(${d} 1)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-12 0H79L64-13M79 0L64 13" stroke="#fff2cf" stroke-width="9"/>
+    <path d="M-12 0H79L64-13M79 0L64 13" stroke="${c}" stroke-width="4.5"/></g>`;
+  }
+  units+=stack(lane.id,s,lerp(from,to,ease(clamp(t/.72))),["forward","plot","fire"].includes(f.kind));
+ }
+ let labels="";
+ for(const hex of hexes){
+  const s=sides.find(side=>state[side].hex===hex);
+  labels+=`<text text-anchor="middle" x="${x(hex)}" y="112" fill="${s?color[s]:"#5d482e"}" class="${s?"active":""}">${hex}</text>`;
+ }
+ lane.pieces.innerHTML=back+units+front+labels;
+}
+function cue(lane,i,f,state){
+ const repeat=lane.id==="repeat";
+ if(!repeat&&i>=5&&i<=8)return i===5?"Axis hands over with 4 Ammo left.":"No further fire · 4 Ammo held in reserve.";
+ if(f.kind==="fire"){
+  const points=f.points.join(" / "),rolls=f.dice.join(" / ");
+  return `Axis / Commonwealth · ${points} points · rolls ${rolls}`;
+ }
+ switch(i){
+  case 0:return repeat?"Axis can spend all 8 Ammo.":"Axis will keep 4 Ammo in reserve.";
+  case 1:return "Axis moves to "+f.axis.hex+" and stops.";
+  case 2:return "Both gun battalions are Forward.";
+  case 3:case 6:return "Both sides plot against Gun #1 · "+f.points.join(" / ")+" points.";
+  case 5:return "Axis repeats without moving.";
+  case 8:return "Axis hands over with no Ammo left.";
+  case 9:return "Commonwealth breaks off to "+f.cw.hex+" · 4 CP per unit.";
+  case 10:return "Axis foot cohesion "+signed(state.axis.cohesion)+" · both sides reset CP.";
+  case 11:return f.kind==="first"?"Axis goes first to pursue its objective.":"Axis goes second to rest its foot battalion.";
+  case 12:return f.kind==="hold"?"Axis holds at "+f.axis.hex+".":"Commonwealth moves to "+f.target+" · "+f.cost+" CP.";
+  case 13:return f.kind==="hold"?
+   "Axis rests · +"+f.recovery[0]+" cohesion at stage end.":
+   "Commonwealth moves to "+f.target+" · "+f.stageSpent[1]+" CP before reset.";
+  case 14:return repeat?"Axis goes first to return to its store.":"Axis goes first to reach its objective.";
+  case 15:return (repeat?"Axis falls back to ":"Axis advances to ")+f.target+" · "+f.cost+" CP.";
+  case 16:return "Axis at "+state.axis.hex+" · Commonwealth holds at "+state.cw.hex+".";
+ }
+}
+const signed=n=>String(n).replace("-","−");
+let position=15,playing=false,preview=true,cache="",lastTime=0;
+const end=beats.length-1;
+$("#timeline").max=end;
+function render(){
+ const i=Math.ceil(position),t=i?1+position-i:1;
+ const stage=i<11?0:i<14?11:i<16?14:16;
+ const moving=lanes.some(l=>l.frames[i].kind==="move");
+ const firing=lanes.some(l=>l.frames[i].kind==="fire");
+ const committed=t >= (firing ? .64 : moving ? .72 : 0);
+ const key=[i,committed,playing,position===end,position===0].join();
+ $("#timeline").value=position;
+ if(cache!==key){
+  let [title,detail]=beats[i];
+  if(!committed&&firing){
+   title=i===4?"Both sides fire simultaneously":"Only the lower run fires again";
+   detail="The two shots use the strengths committed before either side takes losses.";
+  }
+  if(!committed&&i===13){
+   title="The second player finishes Stage IV";
+   detail="Above, Commonwealth moves. Below, Axis holds. Recovery and the CP reset follow at stage end.";
+  }
+  $("h1").textContent=title;
+  $("#detail").textContent=detail;
+  for(const button of document.querySelectorAll("nav button"))
+   button.setAttribute("aria-current",String(Number(button.dataset.step)===stage));
+  $("#count").textContent=(i+1)+" / "+beats.length;
+  $("#timeline").setAttribute("aria-valuetext",title);
+  $("#back").disabled=position===0;
+  $("#next").disabled=position===end;
+  $("#play").innerHTML=`<svg viewBox="0 0 20 20"><path d="${playing?"M4 3h4v14H4zM12 3h4v14h-4z":"M5 2l13 8-13 8z"}"/></svg>${playing?"Pause":position===end?"Replay":"Play"}`;
+ }
+ for(const lane of lanes){
+  const f=lane.frames[i],prev=lane.frames[Math.max(i-1,0)];
+  const state=committed?f:prev;
+  if(cache!==key){
+   lane.root.querySelector(".cue").textContent=!committed&&i===13&&lane.id==="repeat"?"Axis holds until stage end.":cue(lane,i,f,state);
+   lane.root.querySelector("small").textContent="Rev "+state.revision;
+   lane.map.setAttribute("aria-label","Axis at "+state.axis.hex+". Commonwealth at "+state.cw.hex+".");
+   for(const s of sides)for(const [k] of fields){
+    const cell=lane.root.querySelector("."+s+" [data-key="+k+"]");
+    cell.textContent=signed(state[s][k]);
+    cell.classList.toggle("changed",state[s][k]!==prev[s][k]);
+   }
+  }
+  if(cache!==key||f.kind==="move"||f.kind==="fire")draw(lane,f,prev,state,t);
+ }
+ cache=key;
+}
+window.seekTurn=function(p){
+ if(!Number.isFinite(p))throw Error("Invalid turn position");
+ position=Math.max(0,Math.min(p,end));
+ playing=false;preview=false;render();
+};
+function toggle(){
+ if(preview||position===end)position=0;
+ preview=false;
+ playing=!playing;
+ lastTime=performance.now()+(position===0?2000:0);
+ render();
+}
+function tick(time){
+ if(playing&&!document.hidden&&time>lastTime){
+  const i=Math.floor(position)+1,ms=[4,7].includes(i)?4450:[1,9,12,13,15].includes(i)?3300:2450;
+  position=Math.min(end,position+Math.min(100,time-lastTime)*Number($("#speed").value)/ms);
+  if(position===end)playing=false;
+  render();
+ }
+ lastTime=Math.max(lastTime,time);
+ requestAnimationFrame(tick);
+}
+$("#timeline").oninput=e=>seekTurn(Number(e.target.value));
+$("#play").onclick=toggle;
+$("#reset").onclick=()=>{seekTurn(0);toggle()};
+$("#back").onclick=()=>seekTurn(Math.ceil(position)-1);
+$("#next").onclick=()=>seekTurn(Math.floor(position)+1);
+for(const b of document.querySelectorAll("nav button"))b.onclick=()=>seekTurn(Number(b.dataset.step));
+render();
+requestAnimationFrame(tick);
+</script>
+</html>
