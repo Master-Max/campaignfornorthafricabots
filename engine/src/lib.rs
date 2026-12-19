@@ -17,6 +17,7 @@ pub mod equipment;
 pub mod fire;
 pub mod fuel;
 pub mod geography;
+pub mod halfaya;
 pub mod initiative;
 pub mod land_barrage;
 pub mod land_cycle;
