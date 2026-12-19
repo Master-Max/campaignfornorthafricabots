@@ -1,0 +1,254 @@
+{
+  "reader": "a",
+  "page": 105,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "f2d0a14aedd91fcea30f39e44d24ef77277e3a4ddbf512f6edcc90ef25dd7158",
+  "charts": {
+    "24.18": {
+      "title": "[24.18] DEMOLITION CHART",
+      "groups": [],
+      "columns": [
+        "Item",
+        "Situation",
+        "Unit Required",
+        "Nr. Op Stages",
+        "Restrictions/Commentary"
+      ],
+      "rows": [
+        [
+          "Fortification",
+          "Reduce 1 Level",
+          "Not allowed",
+          "",
+          "May be reduced by air bombardment or barrage."
+        ],
+        [
+          "Fake Minefield",
+          "Clear",
+          "Any unit",
+          "1",
+          "Cleared at the end of the Movement Segment in which it is entered."
+        ],
+        [
+          "Real Minefield",
+          "Clear",
+          "Any E or tank bn with 6+ TOE of Scorpions",
+          "1",
+          ""
+        ],
+        [
+          "Railroad",
+          "Destroy",
+          "Any E or inf bn with 3+ TOE",
+          "1",
+          "May also be destroyed by air bombardment or barrage."
+        ],
+        [
+          "Road",
+          "Destroy",
+          "Not allowed",
+          "1",
+          "May only be destroyed by air bombardment or barrage."
+        ],
+        [
+          "Repair Facility",
+          "Dismantle",
+          "Any E",
+          "1",
+          "May also be reduced by barrage or air bombardment. Recover 25 Fuel and 120 Stores when dismantled."
+        ],
+        [
+          "Water Pipeline",
+          "Destroy",
+          "HQ E or any units with 1+ TOE",
+          "1",
+          "May also be destroyed by barrage, strafing, and desert raider raids."
+        ],
+        [
+          "Air Facility",
+          "Reduce 1 Level",
+          "Not allowed",
+          "",
+          "Airfields may be reduced, but not destroyed, by desert raider raids and may be reduced by air bombardment."
+        ],
+        [
+          "Port of Tobruk",
+          "Unblock 1 Level",
+          "E bn or CHQ E",
+          "1",
+          "As “other” port, except unblocking 1 Level requires 25 Ammo + 10 Stores."
+        ],
+        [
+          "Port of Benghazi",
+          "Unblock 1 Level",
+          "Total 2 E bn and/or CHQ E",
+          "1",
+          "As “other” port, except unblocking 1 Level requires 100 Ammo + 50 Stores."
+        ],
+        [
+          "Port (other)",
+          "Unblock 1 Level",
+          "E bn or CHQ E",
+          "1",
+          "This applies whether the port was blocked by mines or ships. Air bombardment damage is automatic. Requires 50 Ammo + 25 Stores to unblock 1 Level."
+        ],
+        [
+          "Fake Supply Dump",
+          "Destroy",
+          "Any unit",
+          "upon entry",
+          "May also be eliminated by a desert raider."
+        ],
+        [
+          "Real Supply Dump",
+          "Blow",
+          "Any unit",
+          "% of CP’s",
+          "May be damaged by a desert raider raid, air bombardment, or barrage."
+        ]
+      ],
+      "notes": [
+        "Nr. OpStages = Number of Operations Stages required to demolish the item.",
+        "Any E = Any engineer battalion, engineer company, or headquarters with engineering capability.",
+        "E bn = Engineer battalion.",
+        "HQ E = Headquarters with engineering capability.",
+        "CHQ E = Allied headquarters with engineering capability.",
+        "Inf bn with 3+ TOE = Any infantry-type unit with at least 3 TOE Strength Points."
+      ],
+      "uncertainties": []
+    },
+    "35.23": {
+      "title": "[35.23] SQUADRON CAPACITY CHART",
+      "groups": [],
+      "columns": [
+        "Nationality",
+        "Ready",
+        "Reserve",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Italian Squadriglia",
+          "9",
+          "3",
+          "12"
+        ],
+        [
+          "German Staffel",
+          "12",
+          "4",
+          "16"
+        ],
+        [
+          "Commonwealth Squadron (1940-41)",
+          "12",
+          "4",
+          "16"
+        ],
+        [
+          "Commonwealth Squadron (1942-43)",
+          "18",
+          "6",
+          "24"
+        ]
+      ],
+      "notes": [],
+      "uncertainties": []
+    },
+    "38.37": {
+      "title": "[38.37] AIRCRAFT REFIT TABLE",
+      "groups": [
+        {
+          "label": "A. By Plane:",
+          "columns": [
+            "Commonwealth",
+            "German",
+            "Italian"
+          ]
+        },
+        {
+          "label": "B. By Squadron:",
+          "columns": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6,7",
+            "8,9"
+          ]
+        }
+      ],
+      "columns": [
+        "",
+        "Commonwealth / 1",
+        "German / 2",
+        "Italian / 3",
+        "4",
+        "5",
+        "6,7",
+        "8,9"
+      ],
+      "rows": [
+        [
+          "Dice Roll to Refit",
+          "2…8",
+          "2…7",
+          "2…6",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "% of Planes Refitted:",
+          "100",
+          "80",
+          "70",
+          "60",
+          "50",
+          "40",
+          "33"
+        ]
+      ],
+      "notes": [
+        "A. By Plane: #…# = Plane refitted. Modifier: Add two to the dice roll if the plane is not assigned to the Squadron Ground Support Unit attempting the refit.",
+        "B. By Squadron: Dice Roll: 1, 2, 3, 4, 5, 6,7, 8,9. Modifiers: German Squadron Ground Support Unit add 1. Italian Ground Support Unit add 2. Planes attempting refit not assigned to Squadron Ground Support Unit attempting refit add 1."
+      ],
+      "uncertainties": [
+        "Different column headings for panels A and B are combined in the columns array; original headings are retained in groups."
+      ]
+    },
+    "45.6": {
+      "title": "[45.6] PILOT AND PLANE RECOVERY TABLE",
+      "groups": [],
+      "columns": [
+        "DIE",
+        "1",
+        "2",
+        "3…6"
+      ],
+      "rows": [
+        [
+          "Strafed:",
+          "R",
+          "R",
+          "L"
+        ],
+        [
+          "Flak/Air-Air",
+          "R&A",
+          "L&A",
+          "L&K"
+        ]
+      ],
+      "notes": [
+        "Strafed = Any plane lost thru a destroyed result on the Strafing CRT may be rolled for.",
+        "Flak/Air-Air = Only fighter/fighter-bombers and their pilots lost in plane-plane combat or from Flak Fire may be rolled for.",
+        "R = The plane is repairable. L = The plane is permanently eliminated. A = The pilot survives. K = The pilot is eliminated.",
+        "Note that plane and pilot recovery may only be attempted, and 1 Fuel and 1 Stores Point expended for each reparable plane, during the first eligible Maintenance Segment/Phase after the plane was lost. A repaired plane is considered unfueled, unarmed and unfit and normal maintenance may not be performed on it until one Game-Turn has elapsed from this saving die roll. A surviving pilot may not be returned to his squadron until one Game-Turn after this saving die roll."
+      ],
+      "uncertainties": []
+    }
+  }
+}
