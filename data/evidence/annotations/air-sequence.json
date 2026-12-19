@@ -2486,6 +2486,12 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s08-air-sequence-independent-heading-check",
+      "at": "2026-12-19T15:56:45-05:00",
+      "outcome": "changes_requested",
+      "notes": "Checked all 55 readings and 71 clauses on pp. 50–51, at-press amendments and September print. Preserve the six open issues. Reconcile III.A tonnage with §47.61 and strategic recovery with §41.65 C/G. Qualify IV.F aborts and disclosure against §§39.31–38, 40.33 and 45.14. See docs/air-sequence-review.md for these dependencies and differences from §§5.2 and 48. No interpretation accepted.",
+      "digest": "9c377bb9d146e9fec8ad73e05b7851f84e0730389eec3d971caf2dcaf6f040d2"
+    }
   }
 }
