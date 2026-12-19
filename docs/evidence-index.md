@@ -1,6 +1,6 @@
 # Evidence by section
 
-1765 indexed items · 338 independently reviewed · 301 open issues in the annotated subset.
+1765 indexed items · 339 independently reviewed · 368 open issues in the annotated subset.
 
 Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states, headings and source anchors. Use `show rule-52-6` for one full record. [Status guide](evidence.md) · [Coverage](../data/evidence/coverage.json)
 
@@ -9,7 +9,7 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [1 · INTRODUCTION](../data/rules/land.md#rule-1-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 1 | 0 | 0 | 1 |
 | [2 · HOW TO PLAY THE GAME](../data/rules/land.md#rule-2-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 5 | 0 | 0 | 5 |
 | [3 · GLOSSARY AND UNIT DEFINITIONS](../data/rules/land.md#rule-3-0) | [5](../source/CampaignNorthAfrica.pdf#page=5) | 20 | 0 | 7 | 13 |
-| [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 1 | 10 | 16 |
+| [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 0 | 10 | 17 |
 | [5 · THE SEQUENCE OF PLAY (Land Game)](../data/rules/land.md#rule-5-0) | [11](../source/CampaignNorthAfrica.pdf#page=11) | 3 | 0 | 1 | 2 |
 | [6 · THE CAPABILITY POINT SYSTEM](../data/rules/land.md#rule-6-0) | [12](../source/CampaignNorthAfrica.pdf#page=12) | 20 | 0 | 8 | 12 |
 | [7 · INITIATIVE](../data/rules/land.md#rule-7-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 9 | 0 | 1 | 8 |
@@ -25,13 +25,13 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [17 · MORALE](../data/rules/land.md#rule-17-0) | [27](../source/CampaignNorthAfrica.pdf#page=27) | 28 | 0 | 6 | 22 |
 | [18 · RESERVE STATUS](../data/rules/land.md#rule-18-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 14 | 0 | 4 | 10 |
 | [19 · ORGANIZATION AND REORGANIZATION](../data/rules/land.md#rule-19-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 59 | 45 | 14 | 0 |
-| [20 · REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS](../data/rules/land.md#rule-20-0) | [31](../source/CampaignNorthAfrica.pdf#page=31) | 54 | 17 | 8 | 0 |
-| [21 · BREAKDOWN](../data/rules/land.md#rule-21-0) | [32](../source/CampaignNorthAfrica.pdf#page=32) | 49 | 19 | 3 | 0 |
-| [22 · REPAIR](../data/rules/land.md#rule-22-0) | [34](../source/CampaignNorthAfrica.pdf#page=34) | 39 | 0 | 0 | 0 |
+| [20 · REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS](../data/rules/land.md#rule-20-0) | [31](../source/CampaignNorthAfrica.pdf#page=31) | 54 | 39 | 15 | 0 |
+| [21 · BREAKDOWN](../data/rules/land.md#rule-21-0) | [32](../source/CampaignNorthAfrica.pdf#page=32) | 49 | 39 | 10 | 0 |
+| [22 · REPAIR](../data/rules/land.md#rule-22-0) | [34](../source/CampaignNorthAfrica.pdf#page=34) | 39 | 24 | 15 | 0 |
 | [23 · ENGINEERS](../data/rules/land.md#rule-23-0) | [35](../source/CampaignNorthAfrica.pdf#page=35) | 14 | 11 | 3 | 0 |
-| [24 · CONSTRUCTION](../data/rules/land.md#rule-24-0) | [36](../source/CampaignNorthAfrica.pdf#page=36) | 68 | 0 | 0 | 0 |
-| [25 · FORTIFICATIONS](../data/rules/land.md#rule-25-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 13 | 0 | 0 | 0 |
-| [26 · MINEFIELDS](../data/rules/land.md#rule-26-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 14 | 0 | 0 | 0 |
+| [24 · CONSTRUCTION](../data/rules/land.md#rule-24-0) | [36](../source/CampaignNorthAfrica.pdf#page=36) | 68 | 49 | 19 | 0 |
+| [25 · FORTIFICATIONS](../data/rules/land.md#rule-25-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 13 | 11 | 2 | 0 |
+| [26 · MINEFIELDS](../data/rules/land.md#rule-26-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 14 | 8 | 6 | 0 |
 | [27 · DESERT RAIDERS & COMMANDOS](../data/rules/land.md#rule-27-0) | [38](../source/CampaignNorthAfrica.pdf#page=38) | 62 | 0 | 0 | 0 |
 | [28 · PRISONERS](../data/rules/land.md#rule-28-0) | [40](../source/CampaignNorthAfrica.pdf#page=40) | 18 | 0 | 0 | 0 |
 | [29 · WEATHER](../data/rules/land.md#rule-29-0) | [41](../source/CampaignNorthAfrica.pdf#page=41) | 28 | 0 | 0 | 0 |
