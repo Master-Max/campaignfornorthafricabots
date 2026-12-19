@@ -38,6 +38,26 @@ class RulebookTests(unittest.TestCase):
         for n in range(1, 182):
             self.assertTrue(Path(f'data/ocr/{n:03}.txt').read_text().strip(), n)
 
+    def test_initiative_example_and_printed_spelling(self):
+        self.assertIn('Commonwealth total of ‘47', Path('data/ocr/013.txt').read_text())
+        for suffix in ('txt', 'md'):
+            copy = (ROOT / f'land.{suffix}').read_text()
+            section = copy.split('[7.0] INITIATIVE', 1)[1].split('[8.0] LAND MOVEMENT', 1)[0]
+            self.assertIn('of a given army', section)
+            self.assertIn('who has “Initiative”', section)
+            self.assertIn('keepts that Initiative', section)
+            self.assertIn('two “turns” in a row', section)
+            self.assertIn('Initiative Determinate Stage', section)
+            self.assertIn('were to roll a ‘4’', section)
+            self.assertIn('were to roll a ‘1’', section)
+            self.assertIn('Commonwealth total of ‘4’ (3 + 1 = 4)', section)
+            self.assertIn('Declaration Phase, whether', section)
+            self.assertIn('usually predetermined. Check', section)
+        phrase = 'Commonwealth total of ‘47 (3 + 1 = 4)'
+        for page, number in ((13, '7.15'), (14, '7.14')):
+            sample = f'{page}\n[{number}] {phrase}'
+            self.assertEqual(list(blocks(page, sample))[-1][-1], [phrase])
+
     def test_continual_movement_preserves_printed_disagreements(self):
         raw = Path('data/ocr/014.txt').read_text()
         self.assertIn('CPA’s of fen or less', raw)

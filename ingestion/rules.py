@@ -151,6 +151,15 @@ def reflow(lines):
 # Scan-checked prose corrections after reflow. None identifies the continuation
 # before the page's first case. Keep the OCR and printed cross-references intact.
 PROSE_FIXES = {
+    (13, '7.0'): {"of a ' given army": 'of a given army'},
+    (13, '7.11'): {'‘“‘Initiative”': '“Initiative”'},
+    (13, '7.12'): {'two “‘turns”’ in a row': 'two “turns” in a row'},
+    (13, '7.14'): {
+        'were to rolla ‘': 'were to roll a ‘',
+        'Commonwealth total of ‘47 (3 + 1 = 4)': 'Commonwealth total of ‘4’ (3 + 1 = 4)',
+        "Declaration Phase, ' whether": 'Declaration Phase, whether',
+    },
+    (13, '7.15'): {'usually predetermined, Check': 'usually predetermined. Check'},
     (14, '8.15'): {'in ““Contact”': 'in “Contact”'},
     (14, '8.17'): {'CPA’s of fen or less': 'CPA’s of ten or less'},
     (14, '8.21'): {
