@@ -1,0 +1,104 @@
+[
+  {
+    "page": 5,
+    "anchor": "rule-2-4",
+    "status": "confirmed",
+    "evidence": "p.4 \u201cin under\u201d continues p.5 \u201ctwo hours\u201d; \u00a73.0 follows."
+  },
+  {
+    "page": 6,
+    "anchor": "rule-3-22",
+    "status": "confirmed",
+    "evidence": "p.5 \u201cfollowing classes:\u201d continues p.6 Infantry-class; folio 6."
+  },
+  {
+    "page": 8,
+    "anchor": "rule-4-22",
+    "status": "confirmed",
+    "evidence": "p.7 Motorcycle Infantry continues p.8 Motorized Machinegun; folio 8."
+  },
+  {
+    "page": 9,
+    "anchor": "rule-4-24",
+    "status": "confirmed",
+    "evidence": "p.8 Blocked Harbor / Destroyed Railroad continues p.9 Repair Facility Damaged / Destroyed Road."
+  },
+  {
+    "page": 10,
+    "anchor": "rule-4-45",
+    "status": "confirmed",
+    "evidence": "p.9 ends \u201cinformation.\u201d; p.10 continues \u201cThere are three identically organized OA Charts\u201d; folio 10."
+  },
+  {
+    "page": 11,
+    "anchor": "rule-4-52",
+    "status": "confirmed",
+    "evidence": "p.10 \u201cformation\u2019s\u201d continues p.11 \u201corganization structure.\u201d"
+  },
+  {
+    "page": 12,
+    "anchor": "rule-5-2",
+    "status": "confirmed",
+    "evidence": "p.11 Naval Convoy Schedule Phase ends; p.12 Tactical Shipping Phase follows; folio 12."
+  },
+  {
+    "page": 13,
+    "anchor": "rule-6-17",
+    "status": "confirmed",
+    "evidence": "p.12 \u201cCPAs of\u201d continues p.13 \u201c0+ may be motorized\u201d; printed leading digit appears absent."
+  },
+  {
+    "page": 14,
+    "anchor": "rule-8-12",
+    "status": "confirmed",
+    "evidence": "p.13 \u201cretreat-\u201d continues p.14 \u201cing Player\u201d; folio 14."
+  },
+  {
+    "page": 15,
+    "anchor": "rule-8-41",
+    "status": "confirmed",
+    "evidence": "p.14 \u201c+2 CP\u2019s;\u201d continues p.15 \u201cthere is no additional Breakdown cost\u201d."
+  },
+  {
+    "page": 17,
+    "anchor": "rule-9-12",
+    "status": "confirmed",
+    "evidence": "p.16 \u201cStacking Point\u201d continues p.17 \u201cvalues. This means\u201d."
+  },
+  {
+    "page": 18,
+    "anchor": "rule-10-15",
+    "status": "confirmed",
+    "evidence": "p.17 \u201cDefensive Close\u201d continues p.18 \u201cAssault Points\u201d; folio 18."
+  },
+  {
+    "page": 19,
+    "anchor": "rule-11-0",
+    "status": "confirmed",
+    "evidence": "p.18 \u201cwithhold un-\u201d continues p.19 \u201cpinned Armor or Gun-class units\u201d."
+  },
+  {
+    "page": 20,
+    "anchor": "rule-12-0",
+    "status": "confirmed",
+    "evidence": "p.19 \u201cwith a Barrage\u201d continues p.20 \u201cRating (and enough ammunition)\u201d; folio 20."
+  },
+  {
+    "page": 22,
+    "anchor": "rule-14-34",
+    "status": "confirmed",
+    "evidence": "p.21 \u201cuncrossed by a\u201d continues p.22 \u201cRoad or Track\u201d; folio 22."
+  },
+  {
+    "page": 23,
+    "anchor": "rule-15-18",
+    "status": "confirmed",
+    "evidence": "p.22 \u201cmay be able\u201d continues p.23 \u201cto hold off a small Enemy detachment\u201d."
+  },
+  {
+    "page": 25,
+    "anchor": "rule-15-83",
+    "status": "confirmed",
+    "evidence": "p.24 \u201cdetermines the percentage\u201d continues p.25 \u201closs from the Assault Combat Results Table then\u201d."
+  }
+]
