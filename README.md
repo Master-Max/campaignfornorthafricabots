@@ -28,7 +28,9 @@ For S04–S05, start with [map review instructions](docs/map-review.md), the [of
 
 ## Verify a checkout
 
-The source PDF is a **134,328,922-byte Git blob**. Keep it with the repository when copying the archive. A hosting service with a smaller per-file limit may reject a push. The expected SHA-256 is `836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5`.
+The original scan is a **134,328,922-byte PDF stored with Git LFS**. Install [Git LFS](https://git-lfs.com/) and run `git lfs install` before cloning. In an existing checkout, run `git lfs pull` from the repository root to download the scan. Keep the full PDF with any offline copy. A Git archive may contain only a small pointer file.
+
+The [commit map](docs/lfs-commit-map.csv) translates the original commit IDs in review notes to the published Git history. The scan bytes are unchanged. The expected SHA-256 is `836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5`.
 
 Run from the repository root using Python 3.11 or later and uv. Only the setup step needs a package source or populated local cache.
 
