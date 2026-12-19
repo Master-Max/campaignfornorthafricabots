@@ -1,0 +1,387 @@
+{
+  "reader": "a",
+  "source_sha256": "293537c9442d5b76d50f03c7b33ffd0f00bd624e6ac84d1307cb26f76d9ff60e",
+  "formations": [
+    {
+      "page": 3,
+      "number": "61st",
+      "name": "Sirte",
+      "type": "Semi-motorized",
+      "morale": "-1",
+      "rows": [
+        [
+          "",
+          "61st Sirte Div HQ",
+          "61 Srt",
+          "b",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "69th Infantry Regt HQ",
+          "69",
+          "h",
+          "1 x 65/17 Gun",
+          "3/10"
+        ],
+        [
+          "",
+          "I/69 Infantry Bn",
+          "I/69",
+          "u",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "II/69 Infantry Bn",
+          "II/69",
+          "u",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "III/69 Infantry Bn",
+          "III/69",
+          "u",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "70th Infantry Regt HQ",
+          "70",
+          "h",
+          "1 x 65/17 Gun",
+          "3/10"
+        ],
+        [
+          "",
+          "I/70 Infantry Bn",
+          "I/70",
+          "u",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "II/70 Infantry Bn",
+          "II/70",
+          "u",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "III/70 Infantry Bn",
+          "III/70",
+          "u",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "61st Machinegun Bn",
+          "61",
+          "bb",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "61st Anti-tank Coy",
+          "61",
+          "rr",
+          "2 x 47/32 Gun",
+          "3/10"
+        ],
+        [
+          "",
+          "43rd Artillery Regt",
+          "43",
+          "kk",
+          "6 x 75/27 Gun, 3 x 100/17 Howitzer, 6 x Light AA",
+          "3/10"
+        ],
+        [
+          "",
+          "61st Engineer Bn",
+          "61",
+          "bbb",
+          "N",
+          "3/10"
+        ],
+        [
+          "",
+          "61st Bersaglieri Mitrg Coy",
+          "61 Brs",
+          "aaa",
+          "N",
+          "3/10"
+        ]
+      ],
+      "notes": [],
+      "uncertainties": []
+    },
+    {
+      "page": 3,
+      "number": "62nd",
+      "name": "Marmarica",
+      "type": "Semi-motorized",
+      "morale": "-1",
+      "rows": [
+        [
+          "",
+          "62nd Marmarica Div HQ",
+          "62 Mrm",
+          "b",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "115th Infantry Regt HQ",
+          "115",
+          "h",
+          "1 x 65/17 Gun",
+          "D"
+        ],
+        [
+          "",
+          "I/115 Infantry Bn",
+          "I/115",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "II/115 Infantry Bn",
+          "II/115",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "III/115 Infantry Bn",
+          "III/115",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "116th Infantry Regt HQ",
+          "116",
+          "h",
+          "1 x 65/17 Gun",
+          "D"
+        ],
+        [
+          "",
+          "I/116 Infantry Bn",
+          "I/116",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "II/116 Infantry Bn",
+          "II/116",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "III/116 Infantry Bn",
+          "III/116",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "62nd Machinegun Bn",
+          "62",
+          "bb",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "62nd Anti-tank Coy",
+          "62",
+          "rr",
+          "2 x 47/32 Gun",
+          "D"
+        ],
+        [
+          "",
+          "44th Artillery Regt",
+          "44",
+          "kk",
+          "6 x 75/27 Gun, 3 x 105/28 Gun, 3 x Light AA",
+          "D"
+        ],
+        [
+          "",
+          "62nd Engineer Bn",
+          "62",
+          "bbb",
+          "N",
+          "D"
+        ],
+        [
+          "a",
+          "LXII(L) Tank Bn",
+          "LXII(L)",
+          "",
+          "",
+          "D"
+        ]
+      ],
+      "notes": [
+        "a: LXII(L) tank battalion officially belongs to Libyan Tank Command and begins attached to 62nd Marmarica."
+      ],
+      "uncertainties": []
+    },
+    {
+      "page": 4,
+      "number": "63rd",
+      "name": "Cirene",
+      "type": "Semi-motorized",
+      "morale": "-1",
+      "rows": [
+        [
+          "",
+          "63rd Cirene Div HQ",
+          "63 Cir",
+          "b",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "157th Infantry Regt HQ",
+          "157",
+          "h",
+          "1 x 65/17 Gun",
+          "D"
+        ],
+        [
+          "",
+          "I/157 Infantry Bn",
+          "I/157",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "II/157 Infantry Bn",
+          "II/157",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "III/157 Infantry Bn",
+          "III/157",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "158th Infantry Regt HQ",
+          "158",
+          "h",
+          "1 x 65/17 Gun",
+          "D"
+        ],
+        [
+          "",
+          "I/158 Infantry Bn",
+          "I/158",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "II/158 Infantry Bn",
+          "II/158",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "III/158 Infantry Bn",
+          "III/158",
+          "u",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "63rd Machinegun Bn",
+          "63",
+          "bb",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "63rd Anti-tank Coy",
+          "63",
+          "rr",
+          "2 x 47/32 Gun",
+          "D"
+        ],
+        [
+          "",
+          "45th Artillery Regt",
+          "45",
+          "kk",
+          "6 x 75/18 Gun-Howitzer, 3 x 100/17 Howitzer, 3 x Light AA",
+          "D"
+        ],
+        [
+          "",
+          "63rd Engineer Bn",
+          "63",
+          "bbb",
+          "N",
+          "D"
+        ],
+        [
+          "",
+          "63rd Bersaglieri Mitrg Coy",
+          "63 Brs",
+          "aaa",
+          "N",
+          "D"
+        ],
+        [
+          "a",
+          "LXIII(L) Tank Bn",
+          "LXIII(L)",
+          "",
+          "",
+          "D"
+        ]
+      ],
+      "notes": [
+        "a: LXIII(L) tank battalion officially belongs to Libyan Tank Command and begins attached to 63rd Cirene."
+      ],
+      "uncertainties": []
+    }
+  ]
+}
