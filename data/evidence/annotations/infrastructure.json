@@ -1,0 +1,3636 @@
+{
+  "rule-24-5": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "opening",
+        "page": 36,
+        "column": 3,
+        "box_pt": [
+          400,
+          717,
+          575,
+          759
+        ],
+        "verbatim": "[24.5] ROAD CONSTRUCTION The Via Balbia is the major — actually the only — road that runs through North Africa. It provides the sole communications link and is of vital impor-",
+        "confidence": "high"
+      },
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          37,
+          209,
+          167
+        ],
+        "verbatim": "tance to both Players. At the beginning of the war, several sections of the Via Balbia were incomplete or in such a state of disrepair as to be nonexistent. Such stretches are noted on the game-map as unfinished roads. In addition, there is a similar stretch on game-map B that avoids the coastal port of Derna. This is the Derna Bypass, built by the Axis to avoid Allied coastal shelling by off-shore bombardment. Finally, the track running between Mersa Matruh and Siwa was tarred over and converted to a road by the 1st SA Road Construction Battalion. All unfinished road sections may be built by construction; any road hexes bombed and destroyed may be rebuilt.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "route",
+        "readings": [
+          "opening",
+          "text"
+        ],
+        "modality": "commentary",
+        "normalized": "Both sides depend on the Via Balbia. Its incomplete or badly damaged sections appear as unfinished road.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Beginning of the war",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "examples",
+        "readings": [
+          "text"
+        ],
+        "modality": "example",
+        "normalized": "Map B shows the Axis Derna Bypass to avoid offshore shelling. The 1st SA Road Construction Battalion tarred the Mersa Matruh–Siwa track.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Axis",
+          "1st SA Road Construction Battalion"
+        ],
+        "timing": "Historical background",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "work",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build unfinished stretches or restore bombed and destroyed roads.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Build",
+          "Rebuild"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 keeps the item undergoing construction or demolition secret."
+      },
+      {
+        "target": "rule-24-11",
+        "relation": "context",
+        "reason": "General timing and completion at the start of a succeeding Construction Segment."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-51": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          166,
+          209,
+          224
+        ],
+        "verbatim": "[24.51] Only those sections of road that appear as unfinished road hexes (see Terrain Key on map) may be built into actual road hexes. Neither Player may invent new stretches of road. Any road hex (actual) that has been destroyed by bombing may be rebuilt by construction.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limits",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Neither side may create a new route. Only unfinished hexes on the map Terrain Key qualify for new road.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New construction"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "restore",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Restore an actual road hex destroyed by bombing.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Actual road destroyed by bombing"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Road rebuilt"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-18",
+        "relation": "context",
+        "reason": "Compare Demolition Chart methods and restrictions on PDF p. 105."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "barrage",
+        "reading": "text",
+        "description": "The p. 105 Road row allows destruction by air bombardment or barrage. The case names bombing for rebuilding.",
+        "alternatives": [
+          "Rebuild any destroyed road under §24.53.",
+          "Restrict rebuilding to bombing damage."
+        ],
+        "proposed": null,
+        "impact": "Changes restoration after artillery damage.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-52": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          223,
+          209,
+          254
+        ],
+        "verbatim": "[24.52] Unfinished road hexes and destroyed road hexes (noted by markers for destroyed roads) are treated as tracks for all purposes.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "tracks",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Treat both kinds of hex as tracks for every purpose.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "While unfinished or destroyed",
+        "preconditions": [
+          "Unfinished road or marked destroyed road"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Track treatment"
+        ],
+        "visibility": "Markers identify destroyed roads.",
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-53": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          253,
+          209,
+          388
+        ],
+        "verbatim": "[24.53] There are several ways to Build or Rebuild Road hexes: a. Any Infantry Battalion of 3 TOE Strength Points or more may build or rebuild one road hex per Construction Stage; or b. Any Engineer company or HQ with Engineering capability may build or rebuild one road hex per Construction Segment; or c. Any Engineer battalion alone, or any Engineer company/HQ plus 3 TOE Infantry unit may build or rebuild three road hexes per Construction Segment. The three hexes include the hex the units are in plus any two road hexes adjacent to that hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "infantry",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build or rebuild one road hex per Construction Stage.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Infantry battalion"
+        ],
+        "timing": "Construction Stage",
+        "preconditions": [
+          "At least 3 TOE Strength Points"
+        ],
+        "legal_choices": [
+          "Build one hex",
+          "Rebuild one hex"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "company",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build or rebuild one road hex per Construction Segment.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Engineer company",
+          "HQ with Engineering capability"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Build one hex",
+          "Rebuild one hex"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "combined",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build or rebuild three road hexes in one segment.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Engineer battalion alone",
+          "Engineer company or HQ plus 3 TOE Infantry unit"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Include the occupied hex"
+        ],
+        "legal_choices": [
+          "Select any two adjacent road hexes"
+        ],
+        "costs": null,
+        "effects": [
+          "Occupied hex plus two adjacent road hexes"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "rule-24-11",
+        "relation": "context",
+        "reason": "Compare the printed Stage with the general Segment terminology."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "PDF p. 104 Road (a) specifies the occupied hex. Road (b) allows mixed building and rebuilding. The case does not spell out either point."
+    ],
+    "issues": [
+      {
+        "id": "infantry",
+        "reading": "text",
+        "description": "Compare §24.53(c) with chart row Road (b).",
+        "alternatives": [
+          "3 TOE Infantry unit as printed in the case.",
+          "Infantry battalion with at least 3 TOE as on p. 104."
+        ],
+        "proposed": null,
+        "impact": "Changes qualifying partners for three-hex work.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "stage",
+        "reading": "text",
+        "description": "Part (a) uses Construction Stage. Parts (b) and (c) use Construction Segment.",
+        "alternatives": [
+          "Read (a) as a segment under §24.11.",
+          "Retain Stage as a separate or undefined interval."
+        ],
+        "proposed": null,
+        "impact": "Determines the infantry work interval.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-54": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          387,
+          209,
+          428
+        ],
+        "verbatim": "[24.54] For each road hex to be built or rebuilt the Player must expend at the beginning of the Construction Segment two Stores Points that are in the same hex as the constructing units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "payment",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Spend two Stores Points per road hex at the start of the segment.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Beginning of Construction Segment",
+        "preconditions": [
+          "Stores in the constructing units’ hex"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "2",
+            "unit": "Point",
+            "per": "road hex built or rebuilt"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-55": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          427,
+          209,
+          449
+        ],
+        "verbatim": "[24.55] No Enemy-controlled road hex may be built or rebuilt.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "control",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not build or rebuild road in an Enemy-controlled hex.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-56": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          448,
+          209,
+          498
+        ],
+        "verbatim": "[24.56] The Player may use an End of Road marker to indicate how far construction of new road has extended. When an entire stretch is finished, Players should simply note the fact somewhere.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "marker",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Mark the current extent of new road.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Player"
+        ],
+        "timing": "During road extension",
+        "preconditions": null,
+        "legal_choices": [
+          "Use an End of Road marker"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "record",
+        "readings": [
+          "text"
+        ],
+        "modality": "guidance",
+        "normalized": "Note completion once the whole stretch is finished.",
+        "scope": "Road construction and rebuilding",
+        "actor": [
+          "Players"
+        ],
+        "timing": "Completion of entire stretch",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Record of completed stretch"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-6": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          497,
+          209,
+          592
+        ],
+        "verbatim": "[24.6] BUILDING AND REPAIRING RAILROADS There are two railroad lines on the game-maps: the rail complex that crisscrosses the Nile Delta and extends towards Mersa Matruh (eventually to be completed at Tobruk) plus a defunct Benghazi-Barce line. The latter has been included for historical purposes only and may never be used for any reason.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "network",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "The Nile Delta network reaches toward Mersa Matruh with eventual extension to Tobruk.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Map identification",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "defunct",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "The historical Benghazi–Barce line is unusable for any purpose.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "At all times",
+        "preconditions": [
+          "Defunct line"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 keeps the item undergoing construction or demolition secret."
+      },
+      {
+        "target": "rule-24-11",
+        "relation": "context",
+        "reason": "General timing and completion at the start of a succeeding Construction Segment."
+      },
+      {
+        "target": "rule-8-71",
+        "relation": "context",
+        "reason": "September 1979 p. 1, col. 2, §8.71 permits Axis rail use under §54.4. Distinguish use of the active network from construction and the defunct line."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-61": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          591,
+          209,
+          681
+        ],
+        "verbatim": "[24.61] The only units that may build railroads (see Case 8.47) are the two New Zealand railroad construction companies (the 10th and the 13th). The NZRRC companies are considered engineer companies, but they may be used only for RR work. All engineer battalions and companies, including the NZRRC — and Commonwealth (only) HQ with Engineering capabilities — may repair destroyed track.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "builders",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Only the 10th and 13th New Zealand railroad construction companies qualify to build new track.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "10th NZRRC",
+          "13th NZRRC"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New track"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "specialists",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Treat NZRRC as engineer companies restricted to railroad work.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "NZRRC companies"
+        ],
+        "timing": "Any assignment",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Railroad work permitted"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "repair",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Repair destroyed track. The Commonwealth restriction expressly qualifies headquarters.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Engineer battalions",
+          "Engineer companies including NZRRC",
+          "Commonwealth HQ with Engineering capabilities"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Destroyed track"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "rule-8-47",
+        "relation": "explicit",
+        "reason": "New track"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-62": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          680,
+          209,
+          725
+        ],
+        "verbatim": "[24.62] One NZRRC company requires two OpStages to build one hex of new track. Two NZRRC companies in the same hex can build one hex of new track in one OpStage.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "single",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "One company needs two OpStages for one new hex.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "One NZRRC company"
+        ],
+        "timing": "Two OpStages",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "One hex of new track"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "pair",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Two companies together can build one hex in one OpStage.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Two NZRRC companies"
+        ],
+        "timing": "One OpStage",
+        "preconditions": [
+          "Both in the same hex"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "One hex of new track"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "rate",
+        "reading": "text",
+        "description": "The p. 104 Railroad Build row lists NZRRC and one OpStage without a company count.",
+        "alternatives": [
+          "Use two stages for one company and one for a pair.",
+          "Use one stage for either complement."
+        ],
+        "proposed": null,
+        "impact": "Changes railhead completion time.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-63": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 1,
+        "box_pt": [
+          34,
+          724,
+          209,
+          763
+        ],
+        "verbatim": "[24.63] Each Engineer Unit may rebuild three destroyed railroad hexes per Construction Segment. The unit may rebuild the hex it occupies plus any two hexes adjacent to the Engineer unit.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "repairs",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Each Engineer may repair three destroyed rail hexes per segment.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Destroyed railroad hexes"
+        ],
+        "legal_choices": [
+          "Occupied hex plus any two adjacent hexes"
+        ],
+        "costs": null,
+        "effects": [
+          "Up to the stated three-hex repair allowance"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-64": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          37,
+          395,
+          77
+        ],
+        "verbatim": "[24.64] For each Railroad hex to be built or rebuilt there must be present with the Engineer unit — and actually expended in the Construction Segment — one Store Point.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "stores",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Spend one Store Point per railroad hex built or rebuilt.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Store Point present with Engineer"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "1",
+            "unit": "Point",
+            "per": "railroad hex built or rebuilt"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-65": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          76,
+          395,
+          98
+        ],
+        "verbatim": "[24.65] No Enemy-controlled or Enemy-occupied railroad hex may be built or rebuilt.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "enemy",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not build or rebuild rail in a hex under Enemy control or occupation.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Enemy control or Enemy occupation"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-66": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          97,
+          395,
+          192
+        ],
+        "verbatim": "[24.66] Railroad hexes may be destroyed by air bombardment or artillery barrage. They may also be destroyed by an Engineer unit, a HQ with Engineer capability, or an Infantry unit with three or more TOE Strength Points, if such a unit spends one complete OpStage in the hex to be destroyed without expending any Capability Points. Destroyed railroad hexes are indicated by placing a Destroyed RR Hex marker on the hex in question.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "fire",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Destroy a rail hex by air bombardment or artillery barrage.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Attacking Player"
+        ],
+        "timing": "Bombardment or barrage",
+        "preconditions": null,
+        "legal_choices": [
+          "Air bombardment",
+          "Artillery barrage"
+        ],
+        "costs": null,
+        "effects": [
+          "Rail hex destroyed"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "ground",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Destroy track by remaining in the target hex for a full OpStage without spending CP.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Engineer unit",
+          "HQ with Engineer capability",
+          "Infantry unit with at least 3 TOE Strength Points"
+        ],
+        "timing": "One complete OpStage",
+        "preconditions": [
+          "Remain in target hex throughout",
+          "Spend no Capability Points"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "0",
+            "unit": "CP",
+            "per": "demolishing unit during the complete OpStage"
+          }
+        ],
+        "effects": [
+          "Rail hex destroyed"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mark",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Place a Destroyed RR Hex marker in the affected hex.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Upon destruction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Marked destroyed railroad hex"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-18",
+        "relation": "context",
+        "reason": "Compare Demolition Chart methods and restrictions on PDF p. 105."
+      },
+      {
+        "target": "addendum-27-52",
+        "relation": "addendum",
+        "reason": "The printed raid clarification protects the railroad itself when raiding pipeline in rail hexes."
+      }
+    ],
+    "addenda": [
+      "addendum-27-52"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "infantry",
+        "reading": "text",
+        "description": "The p. 105 Railroad row specifies Inf bn with 3+ TOE. Its key describes any infantry-type unit with at least 3 TOE.",
+        "alternatives": [
+          "Any qualifying infantry unit per case and key.",
+          "Restrict to battalions per abbreviated row."
+        ],
+        "proposed": null,
+        "impact": "Determines demolition eligibility.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-67": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          191,
+          395,
+          277
+        ],
+        "verbatim": "[24.67] The Alexandria-Mersa Matruh-Tobruk line may be constructed in only one specific direction. Construction must start from the last completed hex extending from Mersa Matruh and grow westward towards Tobruk. No hex may be skipped, and a Railhead marker is provided to indicate the extent of construction. Unbuilt railroad hexes simply do not exist; they serve no function until actually built.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "direction",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Extend the Alexandria–Mersa Matruh–Tobruk line westward from the last completed hex out of Mersa Matruh.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "NZRRC companies"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Start at current railhead"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Advance toward Tobruk without skipping any hex"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "railhead",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "The Railhead marker indicates the extent of completed track.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Player"
+        ],
+        "timing": "During extension",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "unbuilt",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Unbuilt rail hexes have no function.",
+        "scope": "Railroad construction and repair",
+        "actor": [
+          "Both Players"
+        ],
+        "timing": "Until built",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-7": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          276,
+          395,
+          299
+        ],
+        "verbatim": "[24.7] CONSTRUCTING AIR FACILITIES (Air Game Only)",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "module",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Air facility construction applies only in the Air Game.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Air Game Players"
+        ],
+        "timing": "When using the Air Game",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 keeps the item undergoing construction or demolition secret."
+      },
+      {
+        "target": "rule-24-11",
+        "relation": "context",
+        "reason": "General timing and completion at the start of a succeeding Construction Segment."
+      },
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62",
+      "addendum-24-79"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-71": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          298,
+          395,
+          328
+        ],
+        "verbatim": "[24.71] Air facilities include airfields, air landing strips, flying boat basins, and flying boat alighting areas. The use of these is covered in the Air Rules.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "types",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "The Air Rules govern airfields, air landing strips, flying boat basins and flying boat alighting areas.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Air Game Players"
+        ],
+        "timing": "When identifying facilities",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-36-0",
+        "relation": "context",
+        "reason": "Air facility types and use."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-72": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          327,
+          395,
+          377
+        ],
+        "verbatim": "[24.72] Airfields and flying boat basins may be constructed only by Engineer battalions. Air landing strips and flying boat alighting areas may be constructed by Engineer battalions, Engineer companies, or Squadron Ground Support Units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "large",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "The original case reserves construction of airfields and flying boat basins to Engineer battalions.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Engineer battalion"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Airfield or flying boat basin"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "September 1979 §24.72 adds builders for these two types. See the unresolved qualifier."
+        ],
+        "confidence": "medium"
+      },
+      {
+        "id": "small",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build air landing strips or flying boat alighting areas.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Engineer battalion",
+          "Engineer company",
+          "Squadron Ground Support Unit"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Air landing strip",
+          "Flying boat alighting area"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      }
+    ],
+    "addenda": [
+      "addendum-24-79"
+    ],
+    "discrepancies": [
+      "September scan p. 2, col. 1, sep1979-057 reads “[24.72] (addition) Commonwealth SGSU’s and HQ’s with Engineer capability may also construct Airfields and basins.” PDF p. 104 lists EBn or CSGSU for each, defining CSGSU as Allied Squadron Ground Support Unit, without an HQ entry."
+    ],
+    "issues": [
+      {
+        "id": "qualification",
+        "reading": "text",
+        "description": "September §24.72 adds builders. Which nouns do Commonwealth and with Engineer capability modify?",
+        "alternatives": [
+          "Commonwealth SGSUs and Commonwealth engineer-capable HQs.",
+          "Both Commonwealth unit types must have Engineer capability.",
+          "Commonwealth SGSUs plus engineer-capable HQs of either side."
+        ],
+        "proposed": null,
+        "impact": "Determines additional eligibility for airfields and basins only. The printed §24.79 concerns limits and upgrades.",
+        "addenda": [
+          "addendum-24-79"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-73": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          376,
+          395,
+          433
+        ],
+        "verbatim": "[24.73] Air fields or strips may be constructed in clear terrain, rough, major cities, desert or sand/gravel hexes. They may not be constructed in an Enemy-controlled hex. Flying boat facilities may be constructed only in coastal hexes, regardless of the terrain.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "ground",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build airfields or strips in eligible terrain.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Outside Enemy control"
+        ],
+        "legal_choices": [
+          "Clear",
+          "Rough",
+          "Major city",
+          "Desert",
+          "Sand/gravel"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "enemy",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "No airfield or strip may be constructed in an Enemy-controlled hex.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Enemy control"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "coast",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Flying boat facilities require coastal hexes regardless of terrain.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Flying boat facility"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "No terrain-type restriction within coastal hexes"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      },
+      {
+        "target": "rule-24-46",
+        "relation": "context",
+        "reason": "Compare the ban on concurrent fortification work with the p. 104 exception for flying boat facilities."
+      }
+    ],
+    "addenda": [
+      "addendum-24-79"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "rough",
+        "reading": "text",
+        "description": "The chart omits rough in the Airfield row and applies that list to strips.",
+        "alternatives": [
+          "Permit rough under the case.",
+          "Exclude rough under the p. 104 list."
+        ],
+        "proposed": null,
+        "impact": "Changes eligible airfield and strip hexes.",
+        "addenda": [
+          "addendum-24-79"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-74": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          432,
+          395,
+          473
+        ],
+        "verbatim": "[24.74] Airfields and Flying Boat Basins require three Construction Segments to complete, while air landing strips and flying boat alighting areas require one Construction Segment to complete.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "large",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Airfields and flying boat basins require three Construction Segments.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Three Construction Segments",
+        "preconditions": [
+          "Airfield or flying boat basin"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "small",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Air landing strips and flying boat alighting areas require one Construction Segment.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "One Construction Segment",
+        "preconditions": [
+          "Air landing strip or flying boat alighting area"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      }
+    ],
+    "addenda": [
+      "addendum-24-79"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-75": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          472,
+          395,
+          503
+        ],
+        "verbatim": "[24.75] The supply requirements for building new air facilities are listed on the Construction Chart (24.17).",
+        "confidence": "high"
+      },
+      {
+        "id": "field",
+        "page": 104,
+        "column": 4,
+        "box_pt": [
+          319,
+          338,
+          333,
+          418
+        ],
+        "verbatim": "50 Fuel + 100 Stores",
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "page": 104,
+        "column": 4,
+        "box_pt": [
+          344,
+          338,
+          358,
+          418
+        ],
+        "verbatim": "10 Fuel + 20 Stores",
+        "confidence": "high"
+      },
+      {
+        "id": "basin",
+        "page": 104,
+        "column": 4,
+        "box_pt": [
+          359,
+          338,
+          374,
+          418
+        ],
+        "verbatim": "25 Fuel + 50 Stores",
+        "confidence": "high"
+      },
+      {
+        "id": "area",
+        "page": 104,
+        "column": 4,
+        "box_pt": [
+          376,
+          338,
+          391,
+          418
+        ],
+        "verbatim": "10 Fuel + 10 Stores",
+        "confidence": "high"
+      },
+      {
+        "id": "weather",
+        "page": 104,
+        "column": 1,
+        "box_pt": [
+          548,
+          170,
+          569,
+          622
+        ],
+        "verbatim": "* = If the hex is affected by Hot Weather, an additional 10 Water Points are required for each item, other than a Supply Dump, under construction.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "chart",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Use the Construction Chart for new air facility supplies.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New facility"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "field",
+        "readings": [
+          "text",
+          "field"
+        ],
+        "modality": "requirement",
+        "normalized": "PDF p. 104 requires 50 Fuel and 100 Stores for a new airfield.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New airfield"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "50",
+            "unit": "Point",
+            "per": "new airfield"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "100",
+            "unit": "Point",
+            "per": "new airfield"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "readings": [
+          "text",
+          "strip"
+        ],
+        "modality": "requirement",
+        "normalized": "PDF p. 104 requires 10 Fuel and 20 Stores for a new air landing strip.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New air landing strip"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "10",
+            "unit": "Point",
+            "per": "new air landing strip"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "20",
+            "unit": "Point",
+            "per": "new air landing strip"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "basin",
+        "readings": [
+          "text",
+          "basin"
+        ],
+        "modality": "requirement",
+        "normalized": "PDF p. 104 requires 25 Fuel and 50 Stores for a new flying boat basin.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New flying boat basin"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "25",
+            "unit": "Point",
+            "per": "new flying boat basin"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "50",
+            "unit": "Point",
+            "per": "new flying boat basin"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "area",
+        "readings": [
+          "text",
+          "area"
+        ],
+        "modality": "requirement",
+        "normalized": "PDF p. 104 requires 10 Fuel and 10 Stores for a new flying boat alighting area.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "New flying boat alighting area"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "10",
+            "unit": "Point",
+            "per": "new flying boat alighting area"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "10",
+            "unit": "Point",
+            "per": "new flying boat alighting area"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "weather",
+        "readings": [
+          "text",
+          "weather"
+        ],
+        "modality": "requirement",
+        "normalized": "The chart footnote adds ten Water Points per item under construction in Hot Weather.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Hex affected by Hot Weather"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Water",
+            "quantity": "10",
+            "unit": "Point",
+            "per": "air facility under construction"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      },
+      {
+        "target": "rule-24-17",
+        "relation": "explicit",
+        "reason": "Supply schedule for new facilities"
+      },
+      {
+        "target": "rule-24-21",
+        "relation": "context",
+        "reason": "Compare per-site Hot Weather wording with the chart’s per-item note."
+      }
+    ],
+    "addenda": [
+      "addendum-24-79"
+    ],
+    "discrepancies": [
+      "Chart boxes use the displayed PDF orientation. Read the chart clockwise. The fourth column contains supply amounts, with shared cells for the strip and airfield repair and for the alighting area and basin repair."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-76": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          502,
+          395,
+          594
+        ],
+        "verbatim": "[24.76] Air facilities may lose their effectiveness — or rather their capacity to maintain squadrons — or be destroyed entirely through bombing. Air landing strips, and flying boat facilities (both) must be built from scratch if destroyed. Airfields are rebuilt Capacity Level by Capacity Level (see Air Rules, Case 36.12). The cost and time to rebuilt one Capacity Level of an airfield is the same as it costs to build an air landing strip. Only one Level may be rebuilt at a time.",
+        "confidence": "high"
+      },
+      {
+        "id": "counters",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          595,
+          395,
+          638
+        ],
+        "verbatim": "6 T | 1 C | ⚓ 3 HH | ⚓ 1 R",
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "page": 104,
+        "column": 4,
+        "box_pt": [
+          344,
+          338,
+          358,
+          418
+        ],
+        "verbatim": "10 Fuel + 20 Stores",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "damage",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Bombing may reduce squadron maintenance capacity or destroy the facility.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Air facility"
+        ],
+        "timing": "On bombing",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reduced capacity",
+          "Destruction"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "restart",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Reconstruct destroyed strips and both types of destroyed flying boat facility from scratch.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Destroyed landing strip, flying boat basin or alighting area"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Full new construction required"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "level",
+        "readings": [
+          "text",
+          "strip"
+        ],
+        "modality": "requirement",
+        "normalized": "Rebuild airfields one Capacity Level at a time at the cost and duration of building a strip.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "One Construction Segment per level under §24.74",
+        "preconditions": [
+          "Damaged airfield"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Fuel",
+            "quantity": "10",
+            "unit": "Point",
+            "per": "airfield Capacity Level under p. 104"
+          },
+          {
+            "resource": "Stores",
+            "quantity": "20",
+            "unit": "Point",
+            "per": "airfield Capacity Level under p. 104"
+          }
+        ],
+        "effects": [
+          "Restore one Capacity Level"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "samples",
+        "readings": [
+          "counters"
+        ],
+        "modality": "example",
+        "normalized": "The illustrated counters pair T with 6, C with 1, HH with anchor and 3, and R with anchor and 1.",
+        "scope": "Air Game air facilities",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "rule-24-18",
+        "relation": "context",
+        "reason": "Compare Demolition Chart methods and restrictions on PDF p. 105."
+      },
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      },
+      {
+        "target": "rule-36-12",
+        "relation": "explicit",
+        "reason": "Airfield capacity"
+      },
+      {
+        "target": "rule-24-74",
+        "relation": "context",
+        "reason": "Time for a new strip."
+      }
+    ],
+    "addenda": [
+      "addendum-24-79"
+    ],
+    "discrepancies": [
+      "The reading copy groups the numbers and letters in separate rows. Here the symbols are grouped by counter, left to right, with ⚓ representing the printed anchor and bars separating counters."
+    ],
+    "issues": [
+      {
+        "id": "basin",
+        "reading": "text",
+        "description": "PDF p. 104 includes a one-level basin rebuild at 10 Fuel and 10 Stores. The prose requires a fresh start after destruction.",
+        "alternatives": [
+          "Allow level repair of damaged basins only, restarting destroyed basins.",
+          "Apply chart level repair even after total capacity loss."
+        ],
+        "proposed": null,
+        "impact": "Changes time and supplies for destroyed basins.",
+        "addenda": [
+          "addendum-24-79"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "airfield",
+        "reading": "text",
+        "description": "The p. 105 Air Facility row allows reduction but not destruction of airfields by desert raiders. Compare the general bombing sentence.",
+        "alternatives": [
+          "Limit the protection to desert raiders.",
+          "Read the protection as extending to other attacks."
+        ],
+        "proposed": null,
+        "impact": "Changes whether airfields can be completely destroyed by bombing.",
+        "addenda": [
+          "addendum-24-79"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-77": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          641,
+          395,
+          717
+        ],
+        "verbatim": "[24.77] Air facilities are represented by counters, each of which is lettered for identification purposes. When an air facility is constructed, the Player simply puts the corresponding counter on the game-map. There are no hexes in which air facilities are printed (except for Case 24.78); they must all be constructed, unless provided by the initial set-up for a scenario.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "place",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Place the corresponding lettered identification counter on the map when the facility is constructed.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "On construction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Facility represented by its counter"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "§24.78 facilities need no counter."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "initial",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Construct facilities that are not already provided.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Scenario setup and later construction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Scenario initial provision",
+          "Facilities treated as printed under §24.78"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-24-79",
+        "relation": "addendum",
+        "reason": "Printed addition on per-hex limits and upgrades, separate from September §24.72."
+      },
+      {
+        "target": "rule-24-78",
+        "relation": "explicit",
+        "reason": "Counter exceptions"
+      }
+    ],
+    "addenda": [
+      "addendum-24-79"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-78": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 2,
+        "box_pt": [
+          218,
+          716,
+          395,
+          763
+        ],
+        "verbatim": "[24.78] A number of air facilities are, in essence, printed on the game-map. Such facilities do not need air facility counters. Each hex in Cairo is considered an airfield. In addition, air facilities for Malta are printed on the Malta map. There are",
+        "confidence": "high"
+      },
+      {
+        "id": "bases",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          37,
+          580,
+          84
+        ],
+        "verbatim": "also air facilities in the Tripoli-Tunis boxes, Commonwealth off-map bases (such as Deversoir; see map E), Crete, Italy, and Sicily. The use of these facilities is covered in various sections of the Air Rules.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "printed",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "Treat every Cairo hex as an airfield. Malta facilities appear on the Malta map. These facilities need no air facility counters.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Air Game Players"
+        ],
+        "timing": "Map identification",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "other",
+        "readings": [
+          "text",
+          "bases"
+        ],
+        "modality": "definition",
+        "normalized": "Also include Tripoli–Tunis boxes, Commonwealth off-map bases such as Deversoir on map E, Crete, Italy and Sicily. Consult the Air Rules for use.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Air Game Players"
+        ],
+        "timing": "Map identification",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-8": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          87,
+          580,
+          110
+        ],
+        "verbatim": "[24.8] CONSTRUCTING REPAIR FACILITIES",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "heading",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "This case groups construction rules for repair facilities.",
+        "scope": "Repair facilities",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 keeps the item undergoing construction or demolition secret."
+      },
+      {
+        "target": "rule-24-11",
+        "relation": "context",
+        "reason": "General timing and completion at the start of a succeeding Construction Segment."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-81": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          109,
+          580,
+          194
+        ],
+        "verbatim": "[24.81] Only temporary repair facilities may be constructed as new; all major repair facilities are already in existence (see Case 22.31). Both temporary and major repair facilities may have their effectiveness reduced or neutralized by air bombardment and/or artillery barrage. Temporary facilities may be destroyed by the presence of Enemy units; major facilities may not be so destroyed.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "new",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Only temporary facilities can be built new. Major facilities already exist.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "New construction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Major facilities may be rebuilt under §24.82."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "fire",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Air bombardment, artillery barrage or both can reduce or neutralize either class.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Temporary and major repair facilities"
+        ],
+        "timing": "Under bombardment or barrage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Reduced or neutralized effectiveness"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "presence",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Enemy presence can destroy temporary facilities.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Enemy units"
+        ],
+        "timing": "While present",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Possible destruction"
+        ],
+        "visibility": null,
+        "exceptions": [
+          "Major facilities cannot be destroyed by presence."
+        ],
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-18",
+        "relation": "context",
+        "reason": "Compare Demolition Chart methods and restrictions on PDF p. 105."
+      },
+      {
+        "target": "rule-22-31",
+        "relation": "explicit",
+        "reason": "Existing major facilities"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-82": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          193,
+          580,
+          224
+        ],
+        "verbatim": "[24.82] All Engineer units — including HQ’s — may build, rebuild or dismantle temporary repair facilities or rebuild major facilities.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "temporary",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "All Engineer units including HQs may work on temporary repair facilities.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Engineer units including HQs"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Build",
+          "Rebuild",
+          "Dismantle"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "major",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Engineer units including HQs may rebuild major repair facilities.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Engineer units including HQs"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Rebuild"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-83": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          223,
+          580,
+          299
+        ],
+        "verbatim": "[24.83] Construction of a new temporary repair facility entails the presence of one Engineer unit of any size for three Construction Segments, along with the expenditure of 250 Store Points and 150 Fuel Points (most of which represent machinery, lubricants, etc.). All supplies must be present at the start of construction and are expended immediately.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "duration",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Keep one Engineer unit of any size present for three Construction Segments.",
+        "scope": "Repair facilities",
+        "actor": [
+          "One Engineer unit of any size"
+        ],
+        "timing": "Three Construction Segments",
+        "preconditions": [
+          "New temporary facility"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "payment",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Have all supplies present and spend them immediately. Fuel represents chiefly machinery, lubricants and similar items.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Start of construction",
+        "preconditions": [
+          "All required supplies present"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "250",
+            "unit": "Point",
+            "per": "new temporary repair facility"
+          },
+          {
+            "resource": "Fuel",
+            "quantity": "150",
+            "unit": "Point",
+            "per": "new temporary repair facility"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "build",
+        "reading": "text",
+        "description": "PDF p. 104 Temporary Repair Facility differs in Fuel and duration.",
+        "alternatives": [
+          "250 Stores and 150 Fuel over three Construction Segments, paid immediately.",
+          "250 Stores and 50 Fuel with one OpStage on the chart."
+        ],
+        "proposed": null,
+        "impact": "Changes fuel expenditure and completion time.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-84": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          298,
+          580,
+          365
+        ],
+        "verbatim": "[24.84] Repair facilities in major cities that have had their City Levels reduced by bombardment (see Case 22.35) may be rebuilt by first rebuilding the Level of the city (see Case 24.4) and then expending 50 Stores Points and 30 Fuel Points, along with the presence of an Engineer unit spending one Construction Segment in the hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "city",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Restore the city Level before rebuilding its repair facility.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Before facility work",
+        "preconditions": [
+          "Bombardment reduced the major city’s City Level"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "City Level restored first"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "facility",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Then rebuild the repair facility with one Engineer unit spending a segment in the hex and the specified supplies.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Engineer unit"
+        ],
+        "timing": "One Construction Segment",
+        "preconditions": [
+          "City Level restored first",
+          "Engineer in the hex"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "50",
+            "unit": "Point",
+            "per": "repair facility rebuilding after city restoration"
+          },
+          {
+            "resource": "Fuel",
+            "quantity": "30",
+            "unit": "Point",
+            "per": "repair facility rebuilding after city restoration"
+          }
+        ],
+        "effects": [
+          "Repair facility rebuilt"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "rule-22-35",
+        "relation": "explicit",
+        "reason": "Bombardment damage"
+      },
+      {
+        "target": "rule-24-4",
+        "relation": "explicit",
+        "reason": "City Level restoration"
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "fuel",
+        "reading": "text",
+        "description": "Compare the p. 104 Repair Facility Rebuild 1 Level row.",
+        "alternatives": [
+          "Spend 50 Stores and 30 Fuel after city repair.",
+          "Spend 50 Stores and 10 Fuel per level as charted."
+        ],
+        "proposed": null,
+        "impact": "Changes Fuel and potentially the unit of payment.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-85": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          364,
+          580,
+          405
+        ],
+        "verbatim": "[24.85] A temporary repair facility may be built in any major city hex or in any village hex. However, no Player may ever have more than two temporary repair facilities at any one time.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "site",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Build a temporary repair facility in a major city or village hex.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": null,
+        "legal_choices": [
+          "Major city hex",
+          "Village hex"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cap",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Each Player may have at most two temporary repair facilities simultaneously.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "town",
+        "reading": "text",
+        "description": "The chart lists Village/Town where the case says village.",
+        "alternatives": [
+          "Include towns with villages.",
+          "Limit non-city sites to villages only."
+        ],
+        "proposed": null,
+        "impact": "Changes eligible sites if the map distinguishes these terms.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-86": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          404,
+          580,
+          479
+        ],
+        "verbatim": "[24.86] Temporary repair facilities may be dismantled. It takes one unit with Engineering capability one Construction Segment to dismantle a temporary repair facility. When the facility is dismantled, the Player has 120 Store Points and 25 Fuel Points in that hex. The dismantled facility exists no more, and if a new one is to be built, it must be started from scratch.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "dismantle",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "One unit with Engineering capability can dismantle a temporary repair facility in one segment.",
+        "scope": "Repair facilities",
+        "actor": [
+          "One unit with Engineering capability"
+        ],
+        "timing": "One Construction Segment",
+        "preconditions": [
+          "Temporary repair facility"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Facility ceases to exist"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "salvage",
+        "readings": [
+          "text"
+        ],
+        "modality": "consequence",
+        "normalized": "Leave 120 Store Points and 25 Fuel Points for the Player in that hex.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "When dismantling finishes",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "120 Store Points in that hex",
+          "25 Fuel Points in that hex"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "replacement",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Start any replacement from scratch.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Subsequent replacement",
+        "preconditions": [
+          "Previous facility dismantled"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-18",
+        "relation": "context",
+        "reason": "Compare Demolition Chart methods and restrictions on PDF p. 105."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-87": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          478,
+          580,
+          518
+        ],
+        "verbatim": "[24.87] Temporary repair facilities may not be Constructed in an Enemy-controlled hex. However, all Repair Facilities may be rebuilt or dismantled in an Enemy-controlled hex.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "new",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not construct new temporary repair facilities under Enemy control.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Enemy-controlled hex"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "existing",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Enemy control does not bar rebuilding or dismantling existing Repair Facilities.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Enemy-controlled hex"
+        ],
+        "legal_choices": [
+          "Rebuild",
+          "Dismantle"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-82",
+        "relation": "context",
+        "reason": "Only temporary facilities expressly receive dismantling authority there."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "major",
+        "reading": "text",
+        "description": "Does all Repair Facilities broaden §24.82 or only relax control restrictions?",
+        "alternatives": [
+          "Allow major facility dismantling under Enemy control.",
+          "Keep dismantling limited to temporary facilities."
+        ],
+        "proposed": null,
+        "impact": "Changes legal actions on major facilities.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-24-88": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          517,
+          580,
+          548
+        ],
+        "verbatim": "[24.88] A temporary repair facility that is in the process of being dismantled may not be used..",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "closure",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not use a temporary repair facility during dismantling.",
+        "scope": "Repair facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "While dismantling is in progress",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  },
+  "rule-24-9": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          547,
+          580,
+          678
+        ],
+        "verbatim": "[24.9] CONSTRUCTING SUPPLY DUMPS AND DUMMY SUPPLY DUMPS A supply dump is a place where supplies (in the Land Game, ammo and fuel only) are stored in a quasi-organized fashion (see Case 54.1). A supply dump may be constructed by having any one TOE Strength Point of any type expend three Capability Points and 20 Store Points (Logistics Game only) in a hex. A dummy supply dump may be constructed in a hex with an expenditure of three Capability Points only. That hex may then be designated a supply dump (dummy or not as appropriate).",
+        "confidence": "high"
+      },
+      {
+        "id": "note",
+        "page": 37,
+        "column": 3,
+        "box_pt": [
+          404,
+          680,
+          580,
+          763
+        ],
+        "verbatim": "Note: Supplies may be placed in a hex not containing a constructed supply dump. The only restriction on the use of such supplies is that trucks “in convoy” may not load such supplies. Players should keep track (obviously) of the presence of supplies in a hex with no supply dump. However, there are restrictions on the maximum number of points that may be so deployed—see the Logistics Game.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "storage",
+        "readings": [
+          "text"
+        ],
+        "modality": "definition",
+        "normalized": "A dump stores supplies in a quasi-organized fashion.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Storage",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Land Game covers ammunition and fuel only."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "real",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "One TOE Strength Point of any type may construct a real dump in a hex for three CP.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Any one TOE Strength Point"
+        ],
+        "timing": "During dump construction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "real dump"
+          }
+        ],
+        "effects": [
+          "Real dump may be designated"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "logistics",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Pay the additional Stores cost in the Logistics Game.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Constructing unit"
+        ],
+        "timing": "During dump construction",
+        "preconditions": [
+          "Logistics Game",
+          "Real dump"
+        ],
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Stores",
+            "quantity": "20",
+            "unit": "Point",
+            "per": "real dump in Logistics Game"
+          }
+        ],
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "dummy",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Construct a dummy dump in a hex by spending only three CP.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Player"
+        ],
+        "timing": "During dump construction",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": [
+          {
+            "resource": "Capability",
+            "quantity": "3",
+            "unit": "CP",
+            "per": "dummy dump"
+          }
+        ],
+        "effects": [
+          "Dummy dump may be designated"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "designation",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Designate the hex according to the type actually constructed.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Player"
+        ],
+        "timing": "After expenditure",
+        "preconditions": null,
+        "legal_choices": [
+          "Real dump if real",
+          "Dummy dump if dummy"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "loose",
+        "readings": [
+          "note"
+        ],
+        "modality": "permission",
+        "normalized": "Store supplies outside a constructed dump, subject to Logistics maximum quantities.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Supply placement",
+        "preconditions": [
+          "Hex without a constructed dump"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Logistics limits maximum points so deployed."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "loading",
+        "readings": [
+          "note"
+        ],
+        "modality": "prohibition",
+        "normalized": "Trucks in convoy may not load supplies left outside a constructed dump.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Trucks in convoy"
+        ],
+        "timing": "Loading",
+        "preconditions": [
+          "Supply hex lacks a constructed dump"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "records",
+        "readings": [
+          "note"
+        ],
+        "modality": "guidance",
+        "normalized": "Keep track of supplies in hexes without dumps.",
+        "scope": "Supply dumps",
+        "actor": [
+          "Players"
+        ],
+        "timing": "While supplies remain outside dumps",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "addendum-3-62",
+        "relation": "addendum",
+        "reason": "PDF p. 45 keeps the item undergoing construction or demolition secret."
+      },
+      {
+        "target": "rule-24-11",
+        "relation": "context",
+        "reason": "General timing and completion at the start of a succeeding Construction Segment."
+      },
+      {
+        "target": "rule-24-17",
+        "relation": "context",
+        "reason": "Compare the corresponding Construction Chart rows, key and notes on PDF p. 104."
+      },
+      {
+        "target": "rule-24-18",
+        "relation": "context",
+        "reason": "Compare Demolition Chart methods and restrictions on PDF p. 105."
+      },
+      {
+        "target": "rule-54-1",
+        "relation": "explicit",
+        "reason": "Supply dump rules"
+      },
+      {
+        "target": "rule-54-12",
+        "relation": "context",
+        "reason": "Dummy contents, revelation and removal."
+      },
+      {
+        "target": "rule-24-12",
+        "relation": "context",
+        "reason": "General CP restriction during construction."
+      },
+      {
+        "target": "rule-24-21",
+        "relation": "context",
+        "reason": "General Hot Weather requirement."
+      }
+    ],
+    "addenda": [
+      "addendum-3-62"
+    ],
+    "discrepancies": [],
+    "issues": [
+      {
+        "id": "stores",
+        "reading": "text",
+        "description": "The p. 104 Real Supply Dump row lists 10 Stores and three CP with no module qualifier.",
+        "alternatives": [
+          "20 Stores in Logistics only, three CP.",
+          "10 Stores as charted, three CP."
+        ],
+        "proposed": null,
+        "impact": "Changes real dump cost and module scope.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "dummy",
+        "reading": "text",
+        "description": "The chart requires a unit with 1+ TOE, no supplies and two CP, and bars fake dumps if their count is or would exceed 50% of real dumps in play.",
+        "alternatives": [
+          "Three CP only under §24.9, no express ratio or actor in the dummy sentence.",
+          "Two CP, chart eligibility and ratio restriction."
+        ],
+        "proposed": null,
+        "impact": "Changes dummy cost and availability.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "points",
+        "reading": "text",
+        "description": "Dump construction expressly consumes CP, while §24.12 halts construction on CP expenditure.",
+        "alternatives": [
+          "Treat dump expenditure as a special procedure.",
+          "Apply general stoppage as well."
+        ],
+        "proposed": null,
+        "impact": "Affects whether spent CP halt the project.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "weather",
+        "reading": "text",
+        "description": "The chart exempts Supply Dumps from extra Hot Weather water. §24.21 says each site.",
+        "alternatives": [
+          "Exclude dumps under the chart.",
+          "Require 10 Water per site in Hot Weather."
+        ],
+        "proposed": null,
+        "impact": "Changes water cost.",
+        "addenda": [
+          "addendum-3-62"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "addendum-24-79": {
+    "author": "s11-infrastructure-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "text",
+        "page": 45,
+        "column": 3,
+        "box_pt": [
+          405,
+          363,
+          581,
+          437
+        ],
+        "verbatim": "[24.79] (addition) A maximum of one flying boat facility and one non-flying boat facility may be built in any hex. Air landing strips and flying boat alighting areas may be upgraded to airfield and flying boat basin status respectively. However, the facility may not be used while the upgrading is underway and no benefit in reduction of construction is applied.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "limit",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "In any one hex build at most one flying boat facility and one non-flying boat facility.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Count the two facility categories separately"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "upgrades",
+        "readings": [
+          "text"
+        ],
+        "modality": "permission",
+        "normalized": "Upgrade within the corresponding facility class.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Construction Segment",
+        "preconditions": [
+          "Existing strip or alighting area"
+        ],
+        "legal_choices": [
+          "Air landing strip to airfield",
+          "Flying boat alighting area to flying boat basin"
+        ],
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "closure",
+        "readings": [
+          "text"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not use the facility during upgrading.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "Throughout upgrading",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Facility unavailable"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "full",
+        "readings": [
+          "text"
+        ],
+        "modality": "requirement",
+        "normalized": "Apply no reduction in construction for an upgrade.",
+        "scope": "Air Game air facilities",
+        "actor": [
+          "Player"
+        ],
+        "timing": "When assessing upgrade requirements",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "No credit for original construction"
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-24-7",
+        "relation": "context",
+        "reason": "At-press addition to air facility construction. September §24.72 concerns builders separately."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [],
+    "issues": [],
+    "review": null
+  }
+}
