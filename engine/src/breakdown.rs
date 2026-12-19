@@ -118,6 +118,14 @@ impl Stop {
     /// Host dice follow §§21.31, 21.34 and p. 102 provisionally, despite the
     /// overview's sum (rule-21-0/dice, rule-21-31/dice, rule-21-34/dice).
     pub fn resolve(self, dice: Option<[u8; 2]>) -> Result<Outcome, Error> {
+        self.resolve_with_percent(dice).map(|(outcome, _)| outcome)
+    }
+
+    /// Preserve the chart cell before the singleton exception for host audit.
+    pub(crate) fn resolve_with_percent(
+        self,
+        dice: Option<[u8; 2]>,
+    ) -> Result<(Outcome, u8), Error> {
         let percent = match (self.roll_column, dice) {
             (None, None) => 0,
             (None, Some(_)) => return Err(Error::UnexpectedDice),
@@ -139,7 +147,7 @@ impl Stop {
         }
         let broken = broken as u32; // rate <= 75%, so bounded by mobile
         next.mobile -= broken;
-        Ok(Outcome { broken, next })
+        Ok((Outcome { broken, next }, percent as u8))
     }
 }
 

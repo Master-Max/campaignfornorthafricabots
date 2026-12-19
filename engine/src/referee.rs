@@ -3,7 +3,7 @@
 use crate::breakdown::{Stage, Vehicle, Weather};
 use crate::movement;
 use crate::protocol::{Move, Receipt, Reject, View, MAX_ID_BYTES, MAX_PATH_HEXES};
-use crate::protocol::{StopReceipt, StopView, Tank};
+use crate::protocol::{RepairEntry, StopReceipt, StopView, Tank};
 use crate::route::Board;
 
 const STRENGTH: u32 = 1;
@@ -314,9 +314,13 @@ impl Record {
 
 /// Trusted fixture for one eligible non-HQ tank (§21.11, p. 45 addendum).
 /// Normal weather, profile BAR, no prior movement or checks this stage.
+/// The host guarantees no enemy (§21.41 origin exception excluded).
+/// No trucks/cargo (§21.43), stacks, capture, towing or repair resolution.
+/// Marker IDs are local to this one-stop scenario, not a campaign pool.
 #[derive(Clone)]
 pub struct StopScenario {
     movement: Scenario,
+    marker_id: String,
     dice: [u8; 2],
 }
 
@@ -325,9 +329,26 @@ impl StopScenario {
         if !dice.iter().all(|face| (1..=6).contains(face)) {
             return Err(crate::breakdown::Error::InvalidDie);
         }
-        Ok(Self { movement, dice })
+        // One possible marker. Reserve its number, with no placement until loss.
+        Ok(Self {
+            movement,
+            dice,
+            marker_id: "01".into(),
+        })
+    }
+
+    /// Use the host's numbered counter instead. Preserve leading zeroes.
+    pub fn with_marker_id(mut self, id: &str) -> Result<Self, InvalidMarkerId> {
+        if !valid_id(id) || !id.bytes().all(|b| b.is_ascii_digit()) {
+            return Err(InvalidMarkerId);
+        }
+        self.marker_id = id.to_owned();
+        Ok(self)
     }
 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct InvalidMarkerId;
 
 /// Host-only evidence. Keep the scripted pair independently for replay.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -335,7 +356,11 @@ pub struct StopRecord {
     pub profile: TankProfile,
     pub movement: Record,
     pub dice: [u8; 2],
+    /// Number of ordered pairs consumed, not individual faces.
+    pub draw_count: u8,
     pub column: u8,
+    pub raw_percent: u8,
+    pub repair: Option<RepairEntry>,
     pub tank: Tank,
 }
 
@@ -373,6 +398,13 @@ impl StopReferee {
         })
     }
 
+    /// Only the authenticated owner can inspect marker contents. The marker
+    /// and sheet share a single entry in the committed record (§§21.41–42).
+    pub fn repair(&self, authenticated_seat: &str) -> Result<Option<RepairEntry>, Reject> {
+        self.setup.movement.authorize(authenticated_seat)?;
+        Ok(self.committed.as_ref().and_then(|r| r.repair.clone()))
+    }
+
     /// Trusted audit access only. A pair is spent exactly when a record exists.
     pub fn history(&self) -> &[StopRecord] {
         self.committed.as_slice()
@@ -395,7 +427,9 @@ impl StopReferee {
             .map_err(|_| Reject::InvalidCost)?;
         let column = stop.roll_column().ok_or(Reject::InvalidCost)?;
         let dice = self.setup.dice;
-        let result = stop.resolve(Some(dice)).map_err(|_| Reject::InvalidCost)?;
+        let (result, raw_percent) = stop
+            .resolve_with_percent(Some(dice))
+            .map_err(|_| Reject::InvalidCost)?;
         let tank = Tank {
             cumulative_half_bp: result.next.half_bp(),
             mobile: result.next.mobile(),
@@ -405,7 +439,18 @@ impl StopReferee {
             movement: movement.receipt.clone(),
             tank,
         };
+        // Place at cessation only, after §21.35 ignores singleton 10%.
+        let repair = (tank.broken != 0).then(|| RepairEntry {
+            marker_id: self.setup.marker_id.clone(),
+            location: movement.receipt.after.hex.clone(),
+            vehicle_type: "Tank",
+            state: "Broken down",
+            broken_toe_points: tank.broken,
+        });
         self.committed = Some(StopRecord {
+            repair,
+            raw_percent,
+            draw_count: 1,
             profile,
             movement,
             dice,
