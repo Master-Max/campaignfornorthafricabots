@@ -8,38 +8,38 @@
 
 #### [8.37] Terrain Effects Chart
 
-    terrain                     non_motorized_cp       motorized_cp           breakdown  barrage         anti_armor      close_assault   stacking  notes
-    Clear                       2                      2                      4          -               -               -               6         1
-    Gravel                      2                      2                      6          -               -               -               6         1
-    Salt Marsh                  3                      2                      6          -               -               R1              6         1 2
-    Heavy Vegetation            3                      3                      3          -               L1              L1              6         1
-    Rough                       3                      4                      8          L1              L1              L2              6         1
-    Mountain                    4                      6                      12         L2              L2              L3              3         1
-    Delta                       2                      4                      2          -               -               -               6         1
-    Desert                      3                      4                      24         -               -               -               6         1 3
-    Major City                  1                      1/2                    1/2        fortifications  fortifications  fortifications  8         1
-    Swamp                       road or railroad only  road or railroad only             -               -               -               6         1 4
-    Village/Bir/Oasis           terrain                terrain                terrain    terrain         terrain         terrain         terrain
-    Railroad                    terrain                terrain                terrain    terrain         terrain         terrain         terrain   5
-    Road                        1                      1/2                    1/2        -               -               -               5         6 7
-    Track                       1                      1                      -          -               -               -               5         7 8
+    Terrain Type                non-Mot                Mot              Breakdown Value  Barrage         Anti Armor      Close Assault   Stacking[1] Limit
+    Clear                       2                      2                      4          -               -               -               6
+    Gravel                      2                      2                      6          -               -               -               6
+    Salt Marsh[2]               3                      2                      6          -               -               R1              6
+    Heavy Vegetation            3                      3                      3          -               L1              L1              6
+    Rough                       3                      4                      8          L1              L1              L2              6
+    Mountain                    4                      6                      12         L2              L2              L3              3
+    Delta                       2                      4                      2          -               -               -               6
+    Desert                      3                      4[3]                   24         -               -               -               6
+    Major City                  1                      1/2                    1/2        See Fortifications                              8
+    Swamp[4]                    May enter only on road or railroad                       -               -               -               6
+    Village/Bir/Oasis           Same as terrain in hex for all purposes
+    Railroad[5]                 Same as terrain in hex for all purposes
+    Road                        1[6]                   1/2[6]                 1/2[6]     -               -               -               5[7]
+    Track                       1[8]                   1[8]                   -[8]       -               -               -               5[7]
     Ridge                       +2                     +4                     2          -               L2              L2              -
     Up Slope                    +2                     +4                     2          -               L1              L2              -
     Down Slope                  +1                     +2                     2          -               L1              R1              -
     Up Escarpment               +6                     P                      -          -               P               L3              -
-    Down Escarpment             +4                     +8                     +6         -               L2              R1              -         9
-    Wadi                        +1                     +4                     +8         -               -               L1              -         10
-    Major River                 +8                     P                      -          -               -               L6              -         11
+    Down Escarpment             +4                     +8[9]                  +6         -               L2              R1              -
+    Wadi                        +1[10]                 +4[10]                 +8         -               -               L1              -
+    Major River                 +8                     P[11]                  -          -               -               L6              -
     Minor River                 +3                     +6                     +1         -               -               L2              -
-    Fortifications Level One    terrain                terrain                           L1              L1              L2              -         12
-    Fortifications Level Two    terrain                terrain                           L2              L2              L3              -         12
-    Fortifications Level Three  terrain                terrain                           L2              L2              L4              -         12
-    Friendly Minefield          +1                     +4                     0          -               L1              L1              -         13
-    Enemy Minefield             +4                     +CPA                   +2         -               -               -               -         13
+    Fortifications Level One    Same as terrain in hex                                   L1[12]          L1              L2              -
+    Fortifications Level Two    Same as terrain in hex                                   L2[12]          L2              L3              -
+    Fortifications Level Three  Same as terrain in hex                                   L2[12]          L2              L4              -
+    Friendly Minefield[13]      +1                     +4                     0          -               L1              L1              -
+    Enemy Minefield[13]         +4                     +CPA                   +2         -               -               -               -
 
-CP = Capability Point. Mot = Motorized. Non-Mot = non-Motorized. P = Prohibited. L or R = Column Shift(s) to left or right, respectively.
+CP = Capability Point; Mot = Motorized; non-Mot = non-Motorized; P = Prohibited; L or R = Column Shift(s) to left or right, respectively.
 
-1. A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anti-aircraft units may occupy a Major City hex at zero stacking space. Three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anti-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.
+1. A garrison unit in its assigned hex occupies zero stacking space. In addition, an unlimited number of anit-aircraft units may occupy a Major City hex at zero stacking space; three anti-aircraft units may occupy an Airfield hex at zero stacking space while one anit-aircraft unit may occupy an Air Landing Strip hex at zero stacking space.
 
 2. Vehicles other than Light Trucks, Recce-type units, and motorcycle infantry may only enter/leave the hex on a track. Motorized units may not engage in combat into/out of a Salt Marsh (Case 8.44).
 
@@ -71,14 +71,14 @@ CP = Capability Point. Mot = Motorized. Non-Mot = non-Motorized. P = Prohibited.
 
 #### [36.53] Allied Off-Map Air Facilities Chart
 
-    Entry/Exit hex  Air facility    Distance to hex  Maximum squadrons
-    E4033           Port Said*            12              3
-    E3433           Abu Seier              7              9
-    E3433           Ismailia               9              9
-    E1833           Fayid                 11              9
-    E1833           Deversoir             12              9
-    E1833           Kabrit                13              9
-    E0127           Ethiopia†             60              Unlimited
+    Entry/Exit Hex  Air Facility  Distance to Entry/Exit Hex  Maximum Squadrons
+    E4033           Port Said*                12                     3
+    E3433           Abu Seier                  7                     9
+    E3433           Ismailia                   9                     9
+    E1833           Fayid                     11                     9
+    E1833           Deversoir                 12                     9
+    E1833           Kabrit                    13                     9
+    E0127           Ethiopia†                 60                     Unlimited
 
 *Flying Boat Basin. †No planes may be based here until the first OpStage of Game-Turn 35.
 
@@ -93,7 +93,7 @@ CP = Capability Point. Mot = Motorized. Non-Mot = non-Motorized. P = Prohibited.
     Tripolitania   3/4/11  2/2/6    1/1/3        -
     Nofilia        4/5/14  3/3/9    2/2/6      1/1/3
 
-Numbers represent number of Operations Stages of continuous movement required for a unit to complete its movement between indicated places. Numbers refer respectively to units with a CPA of 25 or more / 15 to 20 / less than 15. Note that a unit may not exceed its Basic CPA during off-map movement.
+Numbers represent number of Operations Stages of continuous movement required for a unit to complete its movement between indicated places. Number refer respectively to units with a CPA of 25 or more / 15 to 20 / less than 15. Note that a unit may not exceed its Basic CPA during off-map movement.
 
 <a id="chart-37-4"></a>
 
@@ -122,7 +122,7 @@ B. N. Mediterranean Off-Map Areas
     Mersa Matruh     66       P        P       P
     Alexandria       84       P        P       P
 
-All distances are in hexes. P = Prohibited. It is not possible to traverse air distance directly between indicated points.
+All distances are in hexes. P = Prohibited; not possible to traverse air distance directly between indicated points.
 
 <a id="chart-56-26"></a>
 
@@ -143,11 +143,11 @@ All distances are in hexes. P = Prohibited. It is not possible to traverse air d
 
 Determining Shortest Distance
 
-The shortest distance (not the actual flight path) in hexes between any two map locations is determined as follows: Choose one hex to be the origin hex and the other to be the destination hex. Trace a path of hexes through the origin hex along any of the three 60° hex axes (i.e., east-west, northeast-southwest, or northwest-southeast) and trace a similar path using a different hex axis through the destination hex. At some point, these two paths will converge at a 60° or 120° angle. Count the number of hexes from the hex of origin to the hex in which the convergence occurs to determine the shortest distance.
+The shortest distance (not the actual flight path) in hexes between any two map locations is determined as follows: Choose one hex to be the origin hex and the other to be the destination hex. Trace a path of hexes through the origin hex along any of the three 60° hex axes (i.e., east-west, northeast-southwest, or northwest-southeast) and trace a similar path using a different hex axis through the destination hex. At some point, these two paths will converge at a 60° not 120° angle. Count the number of hexes from the hex of origin to the hex in which the convergence occurs to determine the shortest distance.
 
 Example 1: Tobruk to Ben Gania. Either 31 hexes west to hex B4809 or 31 hexes southwest to hex B1725 as Ben Gania lies along the northwest-southeast axis that intersects both paths.
 
-Example 2: Agedabia to Ismailia (Allied off-map airfield). East 33 hexes to B2629 + 33 hexes to C2629 + 33 hexes to D2629 + 33 hexes to E2629 + zero hexes northwest to E3425 + 8 hexes to E3433 + 9 hexes east to Ismailia. Total distance is 149 hexes.
+Example 2: Agedabia to Ismailia (Allied off-map airfield). East 33 hexes to B2629 + 33 hexes to C2629 + 33 hexes to D 2629 + 33 hexes to E2629 + zero hexes northwest to E3425 + 8 hexes to E3433 + 9 hexes east to Ismailia. Total distance is 149 hexes.
 
 ## [PDF page 72](../../source/CampaignNorthAfrica.pdf#page=72)
 
@@ -184,7 +184,7 @@ Example 2: Agedabia to Ismailia (Allied off-map airfield). East 33 hexes to B262
 
 #### [56.18] Axis Naval Convoy Air Distance Chart
 
-    Nr. Shipping lane           Sicily  Italy  Crete  Malta  Benghazi  Derna  Tobruk
+    Nr. Shipping Lane           Sicily  Italy  Crete  Malta  Benghazi  Derna  Tobruk
      1  West Sicily to Bizerta    20     56      -     42      126      145    165
      2  West Sicily to Tripoli    45     82    134     35      100      135    160
      3  Italy to Benghazi         41     79     80     50       51       57     80
@@ -198,7 +198,7 @@ Nr. = The Axis Convoy Lane’s description number. Sicily, Italy, Crete = Airpla
 
 Summary of Important Locations
 
-    place           hexes                          major_city  port  assigned_garrison  victory_condition
+    Place           Location                       Major City  Port  Assigned Garrison  Victory Condition
     Aboukir         E3815                          0           1     0                  0
     Agadabia        A2629                          0           0     0                  1
     Alexandria      E3613 E3714                    1           1     0                  1
@@ -206,7 +206,7 @@ Summary of Important Locations
     Benghazi        A4827                          1           1     0                  1
     Benina          A4829                          0           0     1                  0
     Bir Scheferzen  C3419                          0           0     1                  0
-    Bizerta                                        0           1     0                  0
+    Bizerta         off map                        0           1     0                  0
     Cairo           E1730 E1829 E1830 E1930 E1931  1           0     0                  1
     Derna           B5925                          0           1     1                  1
     el Agheila      A1816                          0           0     0                  1

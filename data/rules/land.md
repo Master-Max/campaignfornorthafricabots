@@ -48,7 +48,7 @@ There are two basic — and vital — prerequisites for playing CNA: time and pe
 
 Preparing to play a game of CNA will take a great deal of effort. Indeed, this game cannot be played without considerable preparation, both in preparing the parts of the game for play and also in planning strategies and organizing a workable division of labor and logistics system.
 
-Basically, there are very few counters representing units in play on the map at any one time. However, unlike many other SPI games, the counter on the map does not include all of the information about the unit it represents is necessary to play CNA. Au contraire!! In order to play CNA, the Players are required to keep track, on paper, of a myriad of details concerning the status of their units, including (but not limited to) the current strength of that unit, subsidiary units attached to that unit, the unit’s current morale level and its supply status, and numerous concomitant factors. (For example, under the category “supply status,” a current record of how many trucks one must keep carrying water, fuel, ammo and stores are attached toa given unit.) Setting up the game involves compiling the information pertaining to each unit needed in the scenario. Provided with the game are three TOE Log Sheets; these forms are designed to store all such necessary information. Each of the three types of TOE Log Sheets is designed for a specific type or size of unit. In order to play CNA, it will be necessary for the Players to manufacture additional Log Sheets; they may wish to design their own or simply copy those provided. Most of the information that must be written on the Log Sheets will be found on the Organization/ Arrival Chart (4.45) and within the Scenario Rules Section itself. One Log Sheet will be required for each counter on the map.
+Basically, there are very few counters representing units in play on the map at any one time. However, unlike many other SPI games, the counter on the map does not include all of the information about the unit it represents is necessary to play CNA. Au contraire!! In order to play CNA, the Players are required to keep track, on paper, of a myriad of details concerning the status of their units, including (but not limited to) the current strength of that unit, subsidiary units attached to that unit, the unit’s current morale level and its supply status, and numerous concomitant factors. (For example, under the category “supply status,” a current record of how many trucks one must keep carrying water, fuel, ammo and stores are attached to a given unit.) Setting up the game involves compiling the information pertaining to each unit needed in the scenario. Provided with the game are three TOE Log Sheets; these forms are designed to store all such necessary information. Each of the three types of TOE Log Sheets is designed for a specific type or size of unit. In order to play CNA, it will be necessary for the Players to manufacture additional Log Sheets; they may wish to design their own or simply copy those provided. Most of the information that must be written on the Log Sheets will be found on the Organization/Arrival Chart (4.45) and within the Scenario Rules Section itself. One Log Sheet will be required for each counter on the map.
 
 Aside from getting all the components set up and all the TOE and supply sheets filled out, Players should be aware that they will need a goodly number of pencils (with erasers) and a hefty supply of scratch paper. A large supply of stamina might also come in handy.
 
@@ -62,11 +62,11 @@ Do not be fazed by the sheer weight of the game; play actually flows quite smoot
 
 CNA is a logistically-oriented game, and its play requires not only a lot of attention to logistics, but, if you will, a logistically sound methodology.
 
-Two years’ worth of playtesting experience has left us with the consensus that the optimum number of players for a game of CNA is between eight and ten —- four to five per side. Fewer than four and there is too much work for somebody to do efficiently; more than five and it takes too long to reach a consensus whenever a decision requires everyone’s input.
+Two years’ worth of playtesting experience has left us with the consensus that the optimum number of players for a game of CNA is between eight and ten — four to five per side. Fewer than four and there is too much work for somebody to do efficiently; more than five and it takes too long to reach a consensus whenever a decision requires everyone’s input.
 
 How the Players divide the functions and responsibilities is critical. Playtesting proved conclusively that the team that communicated the best all the way up and down the line generally prevailed over a team of individuals technically proficient but poorly coordinated. Basically, here is the division of labor that became the norm in our playtesting:
 
-Commander-in-Chief: In charge of all intelligence:
+Commander-in-Chief: In charge of all intelligence
 
 gathering and cataloging and dissemination of all information about the Enemy. Includes responsibility for Raids on Rommel and other dirty tricks. Basic responsibility to make strategic decisions and settle any intra-team disputes.
 
@@ -84,7 +84,7 @@ Front-Line Commander: Responsible for executing all attacks or coordinating defe
 
 In order for a team to play well, everyone must
 
-    take his task seriously and perform it competently.          7
+take his task seriously and perform it competently.
 
 The Logistics Commander must plan to have Tank Replacements available when needed; the Rear Area Commander must warn the Air Commander of a Fuel shortage in time to avert disaster; the Commander-in-Chief must act decisively and forthrightly to resolve disputes among team members and devise and supervise the execution of a workable overall plan; et cetera.
 
@@ -96,7 +96,7 @@ To play the entire course of Campaign for North Africa will take at least twelve
 
 ## [PDF page 5](../../source/CampaignNorthAfrica.pdf#page=5)
 
-two hours, but that was because both sides were logistically exhausted). This is a long game. It ‘takes a lot of involvement to play, but we feel that the involvement will be worthwhile because CNA allows the players to make a// the operational and strategic decisions that the original commanders had to make.
+two hours, but that was because both sides were logistically exhausted). This is a long game. It takes a lot of involvement to play, but we feel that the involvement will be worthwhile because CNA allows the players to make all the operational and strategic decisions that the original commanders had to make.
 
 <a id="rule-3-0"></a>
 
@@ -118,9 +118,9 @@ Armored Vehicle: Any fighting vehicle including tanks, tank destroyers, armored 
 
 Assault: Ground combat in which the combatants are visible to each other (as opposed to Barrage). A Probe is an Assault in which the attacker uses minimal forces. An Assault consists of two parts:
 
-Anti-Armor Combat (14.0), and then Close _ Assault Combat (15.0).
+Anti-Armor Combat (14.0), and then Close Assault Combat (15.0).
 
-Assigned: A smailer unit is considered assigned to a larger (parent) unit if the smaller unit is in an organizational sense part of the parent unit. The number of smaller units which may be assigned to any one parent unit is limited; assignments of units (and their realignment) in CNA is more or less inflexible, depending upon the nationality in question. If a smaller unit is assigned to a parent unit, it is considered a constituent part of the parent unit, even if the parent unit is in one hex and the assigned unit is in another hex.
+Assigned: A smaller unit is considered assigned to a larger (parent) unit if the smaller unit is in an organizational sense part of the parent unit. The number of smaller units which may be assigned to any one parent unit is limited; assignments of units (and their realignment) in CNA is more or less inflexible, depending upon the nationality in question. If a smaller unit is assigned to a parent unit, it is considered a constituent part of the parent unit, even if the parent unit is in one hex and the assigned unit is in another hex.
 
 Attached: A smaller unit is considered attached to a larger (parent) unit if both are in the same hex and the smaller unit is represented on the game map by the parent unit’s counter. Note: It is possible for a smaller unit to be either assigned or attached (not necessarily both) to a parent unit; it is possible for a smaller unit to be assigned to one parent unit and simultaneously attached to another.
 
@@ -128,11 +128,11 @@ Battle Group: A Brigade-equivalent headquarters capable of attaching a wide vari
 
 Breakdown: All types of vehicles, with minor exceptions, are subject to the possibility of being rendered unusable due to Breakdown (throwing a track, flat tire, busted axle, etc.). The probability of a vehicle breaking down is a function of its type and of the terrain and distance it is moved through.
 
-Breaking Off: Units that are involved in combat become ‘“‘locked together.” If the combat is relatively light, the units are considered In Contact; if the combat is heavy, they are considered Engaged. The act of disengaging from the enemy is termed Breaking Off.
+Breaking Off: Units that are involved in combat become “locked together.” If the combat is relatively light, the units are considered In Contact; if the combat is heavy, they are considered Engaged. The act of disengaging from the enemy is termed Breaking Off.
 
 Capability Point: A measure of the relative time needed to perform an action. Each unit possesses a Capability Point Allowance indicating how much a unit can do in one Operations Stage.
 
-a a OLIN ALC a Aa SO SEES SSE TB OETA SPENCERS RICCO ITS Cohesion Level: How combat effective the unit is at that point in time. The Cohesion Level is affected by acquiring Reorganization Points and Disorganization Points.
+Cohesion Level: How combat effective the unit is at that point in time. The Cohesion Level is affected by acquiring Reorganization Points and Disorganization Points.
 
 Combat Air Patrol (abbr. CAP): Offensive CAP involves sarching for intruder aircraft. Defensive CAP involves escorting other Friendly aircraft.
 
@@ -140,11 +140,11 @@ Combat Unit: Any unit capable of engaging other units and/or aircraft in combat.
 
 Combined Arms Attack: Tanks engaging in Close Assault must be supported by at least an equal number of infantry or the tank combat values are reduced. The tanks are considered performing a Combined Arms Attack.
 
-Desert Raider: A company-size group of men in jeeps. It is a special “unit’? capable of limited types of attacks and is normally permitted to be moved on the game-map unobserved by the opposing Player.
+Desert Raider: A company-size group of men in jeeps. It is a special “unit” capable of limited types of attacks and is normally permitted to be moved on the game-map unobserved by the opposing Player.
 
 Efficiency Level: A port’s ability to embark/disembark troops, equipment, and supplies and to withstand damage.
 
-Engineering Capability; A measure of the capability of a Headquarters to be used to construct/demolish various game items.
+Engineering Capability: A measure of the capability of a Headquarters to be used to construct/demolish various game items.
 
 Gun: Includes all types of Artillery, Anti-Tank and Anti-Aircraft units.
 
@@ -154,7 +154,7 @@ Holding-Off Barrage: A Barrage directed against an Enemy unit which negates the 
 
 Initiative: The Player (Axis or Allies) with Initiative decides which Player is the first Player in each of the three Operations Stages of that Game-Turn.
 
-Involuntary Movement: What a unit that incurs a “‘Retreat” result from a Close Assault has to do (.e., retreat).
+Involuntary Movement: What a unit that incurs a “Retreat” result from a Close Assault has to do (i.e., retreat).
 
 Log Sheet: Piece of paper designed to ease recording of a specific type of information and/or status.
 
@@ -162,7 +162,7 @@ Players may alter the Log Sheets to suit their purpose. The TOE Log Sheets are s
 
 Maneuver Element: Those forces within a division (or brigade) normally involved in carrying out offensive operations against the enemy; i.e., the main ground combat units (tank and infantry).
 
-Morale: The ability and willingness of the men to fight. All combat units possess a Basic Morale Rating. Certain Commonwealth units begin witha lower Morale rating and may be Trained up to their Basic rating. Basic Morale may be exceeded by the unit being successful in battle.
+Morale: The ability and willingness of the men to fight. All combat units possess a Basic Morale Rating. Certain Commonwealth units begin with a lower Morale rating and may be Trained up to their Basic rating. Basic Morale may be exceeded by the unit being successful in battle.
 
 Motorized Unit: A unit whose movement is produced by wheeled and/or tracked vehicles. Certain units are always considered motorized and certain units may be motorized if “on foot,” or vice versa.
 
@@ -172,9 +172,9 @@ Organization at Arrival Chart (Abbr. OA Chart):
 
 A chart which lists the date of arrival, original composition and strength of each unit involved in the game at its time of arrival.
 
-Parent Unit: A counter representing a unit comprised of subsidiary units that may be represented by independent counters that could be moved about separately. A Parent Unit may itself belong toa Parent Unit.
+Parent Unit: A counter representing a unit comprised of subsidiary units that may be represented by independent counters that could be moved about separately. A Parent Unit may itself belong to a Parent Unit.
 
-Pinned: A possible result of Air Bombardment or Barrage. A Pinned unit may not voluntarily move for the remainder of that sub-Phase of the Movement and Combat Phase and may not engage in i combat (as opposed to having its combat ratings reduced to zero). In addition, a unit of Player A pinned by Air Bombardment is placed in Reserve 1, Note that a unit pinned by Air Bombardment is affected for the entire first sub-Phase of the first Movement and Combat Phase of the Operations Stage (see Case 41.9).
+Pinned: A possible result of Air Bombardment or Barrage. A Pinned unit may not voluntarily move for the remainder of that sub-Phase of the Movement and Combat Phase and may not engage in combat (as opposed to having its combat ratings reduced to zero). In addition, a unit of Player A pinned by Air Bombardment is placed in Reserve 1. Note that a unit pinned by Air Bombardment is affected for the entire first sub-Phase of the first Movement and Combat Phase of the Operations Stage (see Case 41.9).
 
 Reaction: The ability of a unit to evade combat.
 
@@ -214,7 +214,7 @@ Zone of Control (abbr. ZOC): The area of effect surrounding certain units, exten
 
 **[3.21]**
 
-Units are differentiated into the following categories: Infantry-Type, Tank-Type, - Recce-Type, Artillery-Type, Anti-Tank-Type, Anti-Aircraft-Type, Headquarters, Engineers, Tank Recovery Squadrons, Squadron Ground Support Units, Dummy Tank Formations, and Trucks.
+Units are differentiated into the following categories: Infantry-Type, Tank-Type, Recce-Type, Artillery-Type, Anti-Tank-Type, Anti-Aircraft-Type, Headquarters, Engineers, Tank Recovery Squadrons, Squadron Ground Support Units, Dummy Tank Formations, and Trucks.
 
 The counters comprising each type are indicated in the Counter Manifest (4.22) with the exception of Dummy Tank Formations, which do not possess a counter.
 
@@ -234,7 +234,7 @@ Gun-class: All Artillery-Type, Anti-aircraft-Type and Anti-tank-Type units compr
 
 Truck-class: All Trucks.
 
-Note: Any Artillery or Anti-tank unit that is comprised of weapons (TOE Strength Points) with an Armor Protection Rating and of weapons without one are considered ¢wo units for target purposes.
+Note: Any Artillery or Anti-tank unit that is comprised of weapons (TOE Strength Points) with an Armor Protection Rating and of weapons without one are considered two units for target purposes.
 
 <a id="rule-3-23"></a>
 
@@ -270,7 +270,7 @@ The Stacking Points printed on the HQ are those of a full complement of units. T
 
 **[3.34]**
 
-Certain HQ units, mostly with the Italian Army, have artillery assigned to regimental HQ’s (guns directly under command of the HQ). These HQ’s may use their combat strengths, and losses for the guns are taken as regular losses. However, when ail gun TOE Strength Points are eliminated, the HQ is not destroyed: it reverts to the status of a non-combat HQ.
+Certain HQ units, mostly with the Italian Army, have artillery assigned to regimental HQ’s (guns directly under command of the HQ). These HQ’s may use their combat strengths, and losses for the guns are taken as regular losses. However, when all gun TOE Strength Points are eliminated, the HQ is not destroyed: it reverts to the status of a non-combat HQ.
 
 <a id="rule-3-35"></a>
 
@@ -284,7 +284,7 @@ Tanks assigned to HQ’s may not be transferred to combat units, regardless of t
 
 **[3.36]**
 
-An HQ unit that has no combat values, either with or without parentheses, is captured instantly if it is in a hex without any combat units and an Enemy combat unit places the HQ in its Zone of Control. There is no Capability Point ex-Be penditure required for such a capture, and the HQ is treated as one Prisoner Point.
+An HQ unit that has no combat values, either with or without parentheses, is captured instantly if it is in a hex without any combat units and an Enemy combat unit places the HQ in its Zone of Control. There is no Capability Point expenditure required for such a capture, and the HQ is treated as one Prisoner Point.
 
 <a id="rule-3-4"></a>
 
@@ -312,13 +312,13 @@ Airborne Infantry: These are treated as normal infantry, unless they are capable
 
 Armored Recce and Armored Car units: Recce units usually comprise light armored cars (Bren Carriers, Autoblindas, etc.), while the Armored Car units have some tanks (Stuarts, PzII’s, etc.) and heavier cars. The sole difference is the fact that Armored Car units are virtually light Tank Battalions. (The British considered Recce as infantry, but Armored Car as Armored units.) Recce and AC units have remarkable mobility and are best used to probe and freeze (Pin) small enemy formations.
 
-Artillery: The Artillery units in the game comprise a wide variety of weapons, from 65mm Infantry guns up to 21cm German howitzers and British 5.5" howitzers. Some of the minor guns have been ignored or combined into one “piece”’ with similar ratings. Italian mortar companies have been melded into the regimental HQ’s and ad hoc artillery units. Ratings for guns and howitzers were based on Range and Penetration effect, as well as rate of fire and type of shell. Unless stated otherwise on the Arrival Sheet, all Artillery has its own intrinsic (built-in) transport, transport which may never be stripped (unless you wish to abandon the guns).
+Artillery: The Artillery units in the game comprise a wide variety of weapons, from 65mm Infantry guns up to 21cm German howitzers and British 5.5" howitzers. Some of the minor guns have been ignored or combined into one “piece” with similar ratings. Italian mortar companies have been melded into the regimental HQ’s and ad hoc artillery units. Ratings for guns and howitzers were based on Range and Penetration effect, as well as rate of fire and type of shell. Unless stated otherwise on the Arrival Sheet, all Artillery has its own intrinsic (built-in) transport, transport which may never be stripped (unless you wish to abandon the guns).
 
 Artillery units use Fuel (when moving) as well as Water. However, they are not subject to Breakdown. Players will also note that certain Artillery units have more than one type of gun (e.g., the 221st Artillery Regt. of the German 90th Light Division). All guns belong to the same unit and they are treated as one unit.
 
 Self-Propelled Artillery: These are guns mounted on Tank or quasi-tank chassis. They fire like guns and have Vulnerability Ratings, but they also may be destroyed by Anti-Tank Fire. Their advantage is in increased mobility and Assault value. SP Artillery consumes Fuel and Water and suffers Breakdown.
 
-Coastal Defense Guns: These artillery units always have a CPA of 10 for combat purposes only, unless they have printed CPAs of greater than ten, They may not be moved unless Trucks are attached and assigned to that purpose. Guns with a ‘0’ (not ‘0+-’) CPA are emplaced and may never be moved. Emplaced Guns do not possess a Vulnerability Rating and may be destroyed only by Barrage, Capture or Air Bombardment. Cost Defense Artillery that is motorized is subject to Breakdown.
+Coastal Defense Guns: These artillery units always have a CPA of 10 for combat purposes only, unless they have printed CPAs of greater than ten. They may not be moved unless Trucks are attached and assigned to that purpose. Guns with a ‘0’ (not ‘0+’) CPA are emplaced and may never be moved. Emplaced Guns do not possess a Vulnerability Rating and may be destroyed only by Barrage, Capture or Air Bombardment. Cost Defense Artillery that is motorized is subject to Breakdown.
 
 Anti-Tank Units: These have “guns” with the ability to pierce armor, thus destroying tanks and other armored units. There are certain TOE Strength Points, not specifically anti-tank, that also have this ability: British 25-pdrs., the famous German 88mm Flak units, Italian 75mm and 90mm AA/Flak units, etc. British Heavy Anti-aircraft units, with 3.7” guns, theoretically had the capability to fire as anti-tank weapons. However, British doctrine was such that they were never (well, hardly ever) used in this role. (“If they were meant to be used as anti-tank guns they would have been called anti-tank guns.” Apocryphal, but true.) Unless self-propelled, anti-tank units are not armored.
 
@@ -336,17 +336,17 @@ Units with Parenthesized Strengths: Certain combat units — and certain non-com
 
 Each counter comprises a number of TOE Strength Points. The unit’s abilities are those of the TOE Strength Points comprising it (certain counters may exist if there are no TOE Strength Points in them; these possess only a Capability Point Allowance). The following is a brief explanation of the units’ characteristics:
 
-Capability Point Allowance (abbr. CPA): The unit’s ability to execute movement and combat, stated numerically, Barrage Rating: A combat strength expressing the relative capability of that unit to inflict damage when firing as an artillery piece (i.e., indirect fire).
+Capability Point Allowance (abbr. CPA): The unit’s ability to execute movement and combat, stated numerically. Barrage Rating: A combat strength expressing the relative capability of that unit to inflict damage when firing as an artillery piece (i.e., indirect fire).
 
 Vulnerability: A numerical expression of a gun’s susceptibility to being destroyed or captured when in a Forward Position (see Case 12.1). It is based mostly on the gun’s range and tactical usage doctrine.
 
 Anti-armor Strength: A numerical expression of a unit’s ability to destroy armored vehicles.
 
-Armor Protection Rating: The ability of an ar- -mored vehicle to withstand enemy anti-armor fire.
+Armor Protection Rating: The ability of an armored vehicle to withstand enemy anti-armor fire.
 
 This is based on the vehicle’s armor thickness and excellence of construction.
 
-Offensive Close Assault Rating: The ability, stated numerically, of a unit to engage enemy forces in “‘*hand-to-hand”’ (i.e., Close Assault) combat.
+Offensive Close Assault Rating: The ability, stated numerically, of a unit to engage enemy forces in “hand-to-hand” (i.e., Close Assault) combat.
 
 Defensive Assault Rating: The ability, stated numerically, of a unit to defend against a Close Assault.
 
@@ -356,7 +356,7 @@ Maximum TOE Strength: This is, all things considered, the most important number 
 
 The infantry manpower figures are based roughly on anywhere from 100 to 200 men, depending on the combat function of the individual and his use within the unit. The tank platoons are calculated in groups of five to eight vehicles. The gun batteries are calculated in groups of four guns.
 
-Basic Morale Rating: A numerical (and somewhat subjective) expression of a unit’s training, combat experience, and esprit d’corps, on a scale of +3 (excellent) to — 3 (armed rabble with minimal interest in anything harmful). Certain Commonwealth units must be Trained in order to reach their listed Basic Morale.
+Basic Morale Rating: A numerical (and somewhat subjective) expression of a unit’s training, combat experience, and esprit d’corps, on a scale of +3 (excellent) to −3 (armed rabble with minimal interest in anything harmful). Certain Commonwealth units must be Trained in order to reach their listed Basic Morale.
 
 Fuel Rate: A simplified reduction of the vehicle’s miles per gallon efficiency.
 
@@ -392,21 +392,21 @@ There are actually few counters in play at any one given time. However, each div
 
 **[4.21]**
 
-Sample Units Headquarters unit. Engineering capability, garrison indicator, HQ indicator and stacking point value, organization size, unit type, designation, parent formation (garrison location).
+Sample Units Headquarters unit. Engineering capability E, garrison indicator G, HQ indicator and stacking point value (2), organization size III, unit type, designation 31 GaF, parent formation (garrison location) Tobruk.
 
-Combat unit. Organization size, stacking point value, unit type, designation, parent formation.
+Combat unit. Organization size II, stacking point value 1, unit type, designation III/1LbM, parent formation Maletti.
 
-Axis coastal shipping unit. Naval transport capacity and designation.
+Axis coastal shipping unit. Naval transport capacity 1000 ton and designation B.
 
-Commonwealth warship. Warship type, barrage/anti-air strength and designation.
+Commonwealth warship. Warship type BB, barrage/anti-air strength 6/12 and designation QnElizabeth.
 
-Squadron ground support unit. Designation and capability point allowance.
+Squadron ground support unit. SGSU, designation 2nd and capability point allowance 20.
 
-Air facility marker. Facility type, capacity level (squadrons) and designation.
+Air facility marker. Facility type, capacity level (squadrons) 6 and designation A.
 
-Fortification marker. Level of fortification.
+Fortification marker. Level of fortification 1.
 
-Airplane class marker. (Sub-) class of airplane.
+Airplane class marker. (Sub-) class of airplane BOMBER.
 
 <a id="rule-4-22"></a>
 
@@ -420,7 +420,7 @@ Motorized Machinegun, Motorized Heavy Weapons, Motorized Marines, Infantry, Comm
 
 Tank-Type. Tank.
 
-Recce-Type. Camel Recon, Recon, Motorcycle Recon, Armored Recon, Armored Car.
+Recce-Type. Camel Recon (C), Recon, Motorcycle Recon, Armored Recon, Armored Car.
 
 Artillery-Type. Artillery, Airborne Artillery, Self-propelled Artillery, Coast Defense Artillery.
 
@@ -428,7 +428,7 @@ Anti-tank-Type. Anti-tank, Tank Destroyer, Anti-tank/Anti-aircraft.
 
 Anti-air-Type. Anti-air, Heavy Anti-air.
 
-Engineer-Type. Engineer, Railroad Engineer, Road Construction.
+Engineer-Type. Engineer, Railroad Engineer (RR), Road Construction.
 
 Organization Size. I = Coy, Bty; II = Bn; III = Regt; X = Bde; XX = Div; BG = Battlegroup.
 
@@ -438,25 +438,25 @@ Parent Formation Line. Italics indicate garrison; “-” indicates independent 
 
 **[4.23]**
 
-Counter Summary Front / back labels. Trucks in Convoy (unattached, 2nd/3rd line), German Squadron Ground Support Unit, Commonwealth/Italian Squadron Ground Support Unit, Tank Delivery (CW)/Tank Recovery (Gm) Squadron.
+Counter Summary Front / back labels. Trucks in Convoy (unattached, 2nd/3rd line) (1), German Squadron Ground Support Unit (SGSU 8/III JG 53 25), Commonwealth/Italian Squadron Ground Support Unit (SGSU 127RAF 25), Tank Delivery (CW)/Tank Recovery (Gm) Squadron (TNKDEL A).
 
-Axis POW’s / CW POW’s. Axis Prisoner Guards / CW Prisoner Guards.
+Axis POW’s (POW 1) / CW POW’s (POW 1). Axis Prisoner Guards (PRISON GUARD 1) / CW Prisoner Guards (PRISON GUARD 1).
 
-Desert Raider, Commonwealth Warship, Axis Coastal Shipping, Infantry Replacement Points, Gun Replacement Points, Tank Replacement Points.
+Desert Raider (LRDG 1), Commonwealth Warship (CA 4/8 York), Axis Coastal Shipping (1000 ton A), Infantry Replacement Points (INF REPL A), Gun Replacement Points (GUN REPL C), Tank Replacement Points (D).
 
 <a id="rule-4-24"></a>
 
 **[4.24]**
 
-Informational Marker Summary Game-Turn, Operations Stage, Initiative, Rain Storm / Sand Storm, Construction Underway, Supply Dump, Airfield, Air Landing Strip, Flying Boat Basin, Flying Boat Alighting Area, Temporary Repair Facility.
+Informational Marker Summary Game-Turn, Operations Stage (Op Stage), Initiative, Rain Storm / Sand Storm, Construction Underway, Supply Dump (1), Airfield (6 L), Air Landing Strip (1 A), Flying Boat Basin (3 GG), Flying Boat Alighting Area (1 S), Temporary Repair Facility (Temp Repair Facility).
 
 Minefield (status unknown) / Real Minefield, Minefield (status unknown) / Dummy Minefield, Fortification Level 1 / Fortification Level 0, Fortification Level 1 / Fortification Level 2, Pinned / Road Ends, Construction Underway / Destroyed Road, Railhead, Blocked Harbor / Destroyed Railroad.
 
 ## [PDF page 9](../../source/CampaignNorthAfrica.pdf#page=9)
 
-Repair Facility Damaged / Destroyed Road, Italian Fighter (single-wing), CW/German Fighter, Italian Fighter (biplane), Bomber, Flying Boat, Dive Bomber, Transport, Mined Harbor, Axis POW Camp / CW POW Camp, Destroyed Tank, Broken Down Vehicle, Abandoned Vehicle, Short of Stores and/or Water, Destroyed Pipeline / Off Road/Track, Air Bombardment/Artillery Barrage Impact.
+Repair Facility Damaged (Repair Facility Damagd) / Destroyed Road, Italian Fighter (single-wing) (FIGHTER Monoplane), CW/German Fighter (FIGHTER), Italian Fighter (biplane) (FIGHTER Biplane), Bomber, Flying Boat, Dive Bomber, Transport, Mined Harbor, Axis POW Camp (PRISON CAMP 3) / CW POW Camp (PRISON CAMP 3), Destroyed Tank (A), Broken Down Vehicle (1), Abandoned Vehicle (A), Short of Stores and/or Water (Short of Stores/Water), Destroyed Pipeline / Off Road/Track (Off Road), Air Bombardment/Artillery Barrage Impact.
 
-Destroyed Pipeline / In Training, Reserve 1 / Reserve 2, Town/Village Well Depleted, Engaged / In Contact.
+Destroyed Pipeline / In Training, Reserve 1 / Reserve 2, Town/Village Well Depleted (Depl), Engaged (Eng) / In Contact (Contact).
 
 <a id="rule-4-25"></a>
 
@@ -464,13 +464,13 @@ Destroyed Pipeline / In Training, Reserve 1 / Reserve 2, Town/Village Well Deple
 
 Counter Deployment A unit attached to another unit is not represented by a counter on the game map.
 
-For example: The First Greek Infantry Brigade Group is comprised of the Ist Greek Brigade HQ counter, the Ist Greek Field Artillery Regiment counter and the Ist Greek Infantry, 2nd Greek Infantry and 3rd Greek Infantry Battalions counters. If the three infantry battalions and the artillery regiment were attached to the headquarters unit, the entire brigade would be represented on the game map by the headquarters counter. Unless specifically stated, all assigned units beginning a scenario in the same hex as their parent unit are attached to that parent unit. The counters representing said units are therefore not deployed on the game-map.
+For example: The First Greek Infantry Brigade Group is comprised of the 1st Greek Brigade HQ counter, the 1st Greek Field Artillery Regiment counter and the 1st Greek Infantry, 2nd Greek Infantry and 3rd Greek Infantry Battalions counters. If the three infantry battalions and the artillery regiment were attached to the headquarters unit, the entire brigade would be represented on the game map by the headquarters counter. Unless specifically stated, all assigned units beginning a scenario in the same hex as their parent unit are attached to that parent unit. The counters representing said units are therefore not deployed on the game-map.
 
 <a id="rule-4-26"></a>
 
 **[4.26]**
 
-Holding Boxes Certain hexes on the game-map “‘attract”’ a large number of counters. These hexes are represented by Holding Boxes which are nothing more than large spaces for deploying all of the counters which are actually located in the hex the Holding Box is representing.
+Holding Boxes Certain hexes on the game-map “attract” a large number of counters. These hexes are represented by Holding Boxes which are nothing more than large spaces for deploying all of the counters which are actually located in the hex the Holding Box is representing.
 
 <a id="rule-4-3"></a>
 
@@ -488,9 +488,9 @@ In any given scenario, the Players receive units via the Initial Deployment (giv
 
 **[4.41]**
 
-There are three types of charts which the Player will refer to in order to gain information on his units. These are the Characteristics Charts, which show what capabilities and characteristics each unit or unit-type has (in terms of. ratings and numbers), the “OA” Sheets, which list the organization of units and arrival dates for each parent unit (usually division), and the Reinforcement Schedules, which list the names and dates of all newly arriving land units. Air units have separate reinforcement charts and tables which determine their arrival.
+There are three types of charts which the Player will refer to in order to gain information on his units. These are the Characteristics Charts, which show what capabilities and characteristics each unit or unit-type has (in terms of ratings and numbers), the “OA” Sheets, which list the organization of units and arrival dates for each parent unit (usually division), and the Reinforcement Schedules, which list the names and dates of all newly arriving land units. Air units have separate reinforcement charts and tables which determine their arrival.
 
-9
+
 
 <a id="rule-4-42"></a>
 
@@ -500,7 +500,7 @@ The following procedure is used to determine which units arrive during a Game-Tu
 
 Players should then draw up a TOE Sheet for each such Parent Formation (and its lesser units). To more clearly understand the above procedure, Players should at this time run through a sample turn of Reinforcements, using any turn on the Track. Such a brief examination will quickly show how this process operates.
 
-Note: The Player is provided with an inter-locking series of charts and tables, each dependent on the other for information. Although there are a lot of tables and the profusion may seem confusing, just a brief scanning of these tables and tracks will be enough to show how they work. Remember, each different table or track provides a piece of information, and the tables and tracks often contain information found on the other such tracks or tables for purposes of cross-checking. Example: The Reinforcement Schedule shows the arrival of the 18th Australian Brigade. The Commonwealth Player, noting that, looks forthe OA Sheet for the 18th Australian Brigade. The OA Sheet also gives the Arrival Date, which is a cross-check with the Reinforcement Schedule. The Player now notes the units within the brigade, their Characteristic Code Letters, and consults the Unit Characteristics Charts for those units to determine what their capabilities are. This information is then placed on the TOE Sheet for the 18th Brigade, along with any other information needed or desired.
+Note: The Player is provided with an inter-locking series of charts and tables, each dependent on the other for information. Although there are a lot of tables and the profusion may seem confusing, just a brief scanning of these tables and tracks will be enough to show how they work. Remember, each different table or track provides a piece of information, and the tables and tracks often contain information found on the other such tracks or tables for purposes of cross-checking. Example: The Reinforcement Schedule shows the arrival of the 18th Australian Brigade. The Commonwealth Player, noting that, looks for the OA Sheet for the 18th Australian Brigade. The OA Sheet also gives the Arrival Date, which is a cross-check with the Reinforcement Schedule. The Player now notes the units within the brigade, their Characteristic Code Letters, and consults the Unit Characteristics Charts for those units to determine what their capabilities are. This information is then placed on the TOE Sheet for the 18th Brigade, along with any other information needed or desired.
 
 <a id="rule-4-43"></a>
 
@@ -514,7 +514,7 @@ Reinforcement Schedules (see Charts and Tables)
 
 Aircraft Characteristics Charts There are two identically organized Aircraft Characteristics Charts — one for each Player.
 
-Within each nationality the planes are grouped into those needing pilots and those not requiring pilots. Each plane is listed individually. Certain bear two or more rows of information. With these planes the owning Player may freely choose which line of characteristics and capabilities he will assign that plane every time he readies it. The explanation of the various ratings is discussed in Case 34.1 of the Air Game. °
+Within each nationality the planes are grouped into those needing pilots and those not requiring pilots. Each plane is listed individually. Certain bear two or more rows of information. With these planes the owning Player may freely choose which line of characteristics and capabilities he will assign that plane every time he readies it. The explanation of the various ratings is discussed in Case 34.1 of the Air Game.
 
 <a id="rule-4-45"></a>
 
@@ -534,23 +534,23 @@ Counter Abbreviation: The type as it appears on the counter.
 
 ID Code: One, two, or three letters which summarize the unit’s characteristics. The unit’s ratings for a particular ID Code are listed on the Unit Characteristics Chart for that nationality.
 
-TOE and Weapons Systems: A unit comprised of a single type of weapons system (i.e., TOE Strength Points with identical cHaracteristics) bears an N(ormal), U(nderstrength), or. O(verstrength) indicator. If the unit is normal, it arrives (or begins deployed) at its maximum possible TOE Strength.
+TOE and Weapons Systems: A unit comprised of a single type of weapons system (i.e., TOE Strength Points with identical characteristics) bears an N(ormal), U(nderstrength), or O(verstrength) indicator. If the unit is normal, it arrives (or begins deployed) at its maximum possible TOE Strength.
 
-If the unit arrives understrength or overstrength its TOE Strength at arrival will follow the U or O. If, on arrival, a unit comprises tank, artillery, or anti-tank TOE Strength Points, the number and then the type of the different TOE Strength Points will be listed.’ Arrives: The Operation Stage/Game-Turn on which the unit arrives. If the unit beings the first scenario already deployed on the map, it is noted as a D. This column is a check on the Reinforcement Schedule.
+If the unit arrives understrength or overstrength its TOE Strength at arrival will follow the U or O. If, on arrival, a unit comprises tank, artillery, or anti-tank TOE Strength Points, the number and then the type of the different TOE Strength Points will be listed. Arrives: The Operation Stage/Game-Turn on which the unit arrives. If the unit beings the first scenario already deployed on the map, it is noted as a D. This column is a check on the Reinforcement Schedule.
 
 The OA Sheets are needed for a purpose other than pure numerical information. The OA Sheets list the units originally assigned to a Parent unit.
 
 This is important, as units assigned to a Parent unit may stack and unstack, attach and detach themselves quite freely compared to other units being attached to that same Parent unit. The OA Sheets also, on occasion, list units that were historically attached to a Parent Formation at certain times during the Campaign.
 
-There are numerous units that are not assigned toa division. These may be brigades (the Commonwealth Player has many of these) or simply solitary battalions, artillery regiments, etc. These units are grouped on OA Sheets according to their most important assignment characteristics (i.e., all of the British unassigned anti-air units are on a single OA Sheet).
+There are numerous units that are not assigned to a division. These may be brigades (the Commonwealth Player has many of these) or simply solitary battalions, artillery regiments, etc. These units are grouped on OA Sheets according to their most important assignment characteristics (i.e., all of the British unassigned anti-air units are on a single OA Sheet).
 
-The designers of CNA have chosen the division/brigade/battalion terminology system because it was (1) the basic system of a majority of the units in the campaign, and (2) the system with which they were most familiar. In many places it does not reflect the actual organizational levels of a unit. This is further exacerbated by the maddening British desire to calleverything a regiment or a brigade when, in fact, it is a battalion. Thus, the 7th Rifle Brigade is, in game terms, a battalion (actually the 7th Battalion, the Rifle Brigade) and bm is TT Se ET ITE most of the “Tank Regiments”’ are battalion-size units. Most Players familiar with the campaign should have little trouble with items such as these (few people will think that the 1st King’s Royal Rifle Corps is, in fact, an actual Corps).
+The designers of CNA have chosen the division/brigade/battalion terminology system because it was (1) the basic system of a majority of the units in the campaign, and (2) the system with which they were most familiar. In many places it does not reflect the actual organizational levels of a unit. This is further exacerbated by the maddening British desire to call everything a regiment or a brigade when, in fact, it is a battalion. Thus, the 7th Rifle Brigade is, in game terms, a battalion (actually the 7th Battalion, the Rifle Brigade) and most of the “Tank Regiments” are battalion-size units. Most Players familiar with the campaign should have little trouble with items such as these (few people will think that the 1st King’s Royal Rifle Corps is, in fact, an actual Corps).
 
 <a id="rule-4-46"></a>
 
 **[4.46]**
 
-Unit Characteristics Charts There are three identically organized Unit Characteristics charts, one for Allied units, one for German units and one for Italian units. The Unit Characteristics Chart lists each ID Code’s maximum TOE Strength Points and its values for the various Ratings. Unless otherwise indicated on the chart, all tank, artillery, anti-tank, and certain HQ units may comprise any combination of the variety of the weapons systems listed. These units take on the characteristics of the assigned TOE Strength Points (weapons systems). A unit comprising multiple weapons systems is a single unit for all purposes. However, all actions are undertaken using the ratings of the individual TOE Strength Points (e.g., an artillery unit comprising two TOE Strength Points of eighteen pounder guns and four TOE Strength Points of twenty-five pounder guns engaging in Barrage will fire at two times the eighteen pounder gun Barrage Rating plus four times the twenty-five pounder gun Barrage Rating). Note that a unit comprising different TOE Strength Points normally possess a CPA of that of the slowest TOE Strength Point. The characteristics of the individiual weapons systems are listed on the appropriate nationality’s Tank and Gun Characteristics’ Chart. Certain unit posses parenthesized combat ratings. These units are discussed in Case 3.4. Certain headquarters units’ maximum limit in assigned TOE Strength Points are enclosed in parentheses. Any weapons system TOE Strength Points assigned to such a unit operate with parenthesized combat values.
+Unit Characteristics Charts There are three identically organized Unit Characteristics charts, one for Allied units, one for German units and one for Italian units. The Unit Characteristics Chart lists each ID Code’s maximum TOE Strength Points and its values for the various Ratings. Unless otherwise indicated on the chart, all tank, artillery, anti-tank, and certain HQ units may comprise any combination of the variety of the weapons systems listed. These units take on the characteristics of the assigned TOE Strength Points (weapons systems). A unit comprising multiple weapons systems is a single unit for all purposes. However, all actions are undertaken using the ratings of the individual TOE Strength Points (e.g., an artillery unit comprising two TOE Strength Points of eighteen pounder guns and four TOE Strength Points of twenty-five pounder guns engaging in Barrage will fire at two times the eighteen pounder gun Barrage Rating plus four times the twenty-five pounder gun Barrage Rating). Note that a unit comprising different TOE Strength Points normally possess a CPA of that of the slowest TOE Strength Point. The characteristics of the individiual weapons systems are listed on the appropriate nationality’s Tank and Gun Characteristics Chart. Certain unit posses parenthesized combat ratings. These units are discussed in Case 3.4. Certain headquarters units’ maximum limit in assigned TOE Strength Points are enclosed in parentheses. Any weapons system TOE Strength Points assigned to such a unit operate with parenthesized combat values.
 
 Players should note that the maximum number of assigned TOE Strength Points for British Tank Regiments (battalion-equivalents) changes slightly in early 1942, with the influx of the first American tanks. Tank regiments with only American tanks (Grants and/or Shermans and/or Stuarts) now have a maximum of 9 TOE Strength Points, not ten. The reason for this decision is not clear; the allotment of tanks to a regiment, however, was dropped from 52 to 44 when the tanks were American. This was readjusted later on.
 
@@ -580,7 +580,7 @@ Because of the enormous amount of information provided with CNA, and because of 
 
 The playing counters themselves have little combat information other than the unit designations and Stacking Points, and there are few “tracks” by which the Players can keep visual record of various supply levels. The reasons for this are many: the desire of the designer to include as much information as possible; the problem of keeping vital information secret from other Players; the fact that the game-map itself is so large that having a plethora of charts and tracks would make it necessary to rent The Hearst Estate at San Simeon to play it, etc. Therefore, players will keep track of virtually all the information they need — which is quite extensive — on the various sheets. The following sections describe these sheets, although we hope that they have been so designed that their utilization becomes self-evident. Players should feel free to devise any other sheets or methods they feel necessary to ease the flow of the game; most of the sheets in CNA were “designed” by the playtesters.
 
-One copy of each type of Log Sheet is provided with CNA. Players should therefore produce as many copies of each form as they need, The designers suggest you use pencils and write lightly to make complete erasures easy.
+One copy of each type of Log Sheet is provided with CNA. Players should therefore produce as many copies of each form as they need. The designers suggest you use pencils and write lightly to make complete erasures easy.
 
 <a id="rule-4-51"></a>
 
@@ -606,7 +606,7 @@ F. Combat Information: Boxes for recording (usually the maximum) number of actua
 
 D. Augmentation: This is for recording the attachment of units over that formation’s
 
-ST
+
 
 ## [PDF page 11](../../source/CampaignNorthAfrica.pdf#page=11)
 
@@ -614,11 +614,11 @@ organization structure. (See Section on Unit Organization, 19.0). The method of 
 
 G. Notes: Anything appropriate, ranging from which units are out of ammo or supplies to the amount of Water required by the elements comprising the counter every Operations Stage.
 
-C, Divisional Assets/Support Units: Applies to those units attached directly to the division and not under a Brigade-Eq HQ (unless in a Commonwealth Armored Division). The boxes are filled in.
+C. Divisional Assets/Support Units: Applies to those units attached directly to the division and not under a Brigade-Eq HQ (unless in a Commonwealth Armored Division). The boxes are filled in
 
 the same manner as Maneuver section.
 
-B. Maneuver Elements: These boxes -are the heart of the Log Sheet. They are where the information for the main combat forces comprising the counter is recorded. Basically, each box is used to record a single counter (i.e., attached unit). The information to be recorded consists of the unit’s type, CPA, Fuel and Breakdown Rates (if any), current TOE Strength, name, and its ratings for barrage, anti-armor, vulnerability, armorprotection, offensive close assault, defensive close assault and anti-aircraft. Information concerning whether the unit is simply attached to the unit without being assigned, and/or is assigned to another parent unit or is a garrison unit, etc., is best recorded in the notes section. A tank or gun unit that is comprised of more than one weapons system (i.¢e., type of TOE Strength Point) will require more than one box to represent the unit (as many boxes as there are weapons systems). A unit assigned but not at present attached to the unit whose Log Sheet you are handling still occupies space within the formation’s organization. This space may not be filled by attaching other units in its place. For ease of play, fill in ‘“‘detached”’ in the box of sucha unit.
+B. Maneuver Elements: These boxes are the heart of the Log Sheet. They are where the information for the main combat forces comprising the counter is recorded. Basically, each box is used to record a single counter (i.e., attached unit). The information to be recorded consists of the unit’s type, CPA, Fuel and Breakdown Rates (if any), current TOE Strength, name, and its ratings for barrage, anti-armor, vulnerability, armor-protection, offensive close assault, defensive close assault and anti-aircraft. Information concerning whether the unit is simply attached to the unit without being assigned, and/or is assigned to another parent unit or is a garrison unit, etc., is best recorded in the notes section. A tank or gun unit that is comprised of more than one weapons system (i.e., type of TOE Strength Point) will require more than one box to represent the unit (as many boxes as there are weapons systems). A unit assigned but not at present attached to the unit whose Log Sheet you are handling still occupies space within the formation’s organization. This space may not be filled by attaching other units in its place. For ease of play, fill in “detached” in the box of such a unit.
 
 The recorded information may be written in or adjacent to the unit’s box in any manner the Player desires as long as he and the other Player’s have no problems in reading it.
 
@@ -632,11 +632,11 @@ Allied and Italian Armored and German Division TOE Log Sheets This is free form 
 
 **[4.53]**
 
-Rear Area Commander’s Group This group belongs to the Player in charge of construction, demolition, mopping up operations, and other rear area jobs having nothing to do with supplies. (The Player will usually have a Trucks and Major End Items Control Sheet as he wil! normally be assigned some trucks in order to handle routine operations without bothering the Logistics Commander).
+Rear Area Commander’s Group This group belongs to the Player in charge of construction, demolition, mopping up operations, and other rear area jobs having nothing to do with supplies. (The Player will usually have a Trucks and Major End Items Control Sheet as he will normally be assigned some trucks in order to handle routine operations without bothering the Logistics Commander).
 
 Vehicle Repair Control Sheet: Permits the Player to handle all broken down vehicle, destroyed tanks and abandoned vehicle counters.
 
-Naval Convoy Log Sheet: While designed primarily for Axis strategic Naval convoys it is also used for either Player’s tactical shipping. The sheet per- ‘mits keeping track of naval transport, its location, destination, transit, what is being transported, etc.
+Naval Convoy Log Sheet: While designed primarily for Axis strategic Naval convoys it is also used for either Player’s tactical shipping. The sheet permits keeping track of naval transport, its location, destination, transit, what is being transported, etc.
 
 POW Control Sheet: Designed to handle all POW’s, their Capability Points expended, location and inhabitation of the POW Camps, and the TOE Strength and infantry-type of their Guards.
 
@@ -660,9 +660,9 @@ Trucks and Major End Items Control Sheet: Used for the Player’s Truck Convoys.
 
 Supply Dumps Control Sheet: Enables the Player to keep track of the supplies and location of each of his supply dumps. It is strongly suggested that the Logistics Commander determine which of his dumps will be actively or constantly used and those which are not and separate them into different sheets, as the actual supply dump counter ID number has no effect.
 
-General Supply Net Sheet: The .Logistics Commander’s chief headaches are how much supply does he have, how much is coming in, and how much of that supply is likely to be used in the near future. This sheet is set up to help prevent him from running out of a supply by accident, as it were, either locally or strategically.
+General Supply Net Sheet: The Logistics Commander’s chief headaches are how much supply does he have, how much is coming in, and how much of that supply is likely to be used in the near future. This sheet is set up to help prevent him from running out of a supply by accident, as it were, either locally or strategically.
 
-Supply Requisition Form; The Logistics Commander is in charge of disbursing these to the various Field Commanders and Air Marshals.
+Supply Requisition Form: The Logistics Commander is in charge of disbursing these to the various Field Commanders and Air Marshals.
 
 This may seem humorous at this point, but the form proved quite helpful in maintaining good supply organization, and it sure beats yelling at the top of your voice for 100 gallons of fuel.
 
@@ -670,11 +670,11 @@ This may seem humorous at this point, but the form proved quite helpful in maint
 
 #### [4.6] Inventory of Game Parts
 
-One Game-Map (five sections) Nine sheets of 200 die-cut counters (1800 total) One Land Game Rules Booklet One Air & Logistics Game Rules Booklet Two Charts & Tables Booklets One 5/8” and one 3/8” plastic die One Game Box assembly One 22’? x 34” log sheet One Historical Article Booklet 11 If any parts are missing or damaged, write, fill out the enclosed Complaint Card and return to SPI for replacement. Note: The process used to manufacture counters sometimes results in images being slightly off-center or in colors spilling along the edges of differently colored counters. Counters displaying such minor imperfections cannot be replaced by SPI. Only in cases where the counters are not legible can SPI supply replacement parts.
+One Game-Map (five sections) Nine sheets of 200 die-cut counters (1800 total) One Land Game Rules Booklet One Air & Logistics Game Rules Booklet Two Charts & Tables Booklets One 5/8” and one 3/8” plastic die One Game Box assembly One 22” × 34” log sheet One Historical Article Booklet If any parts are missing or damaged, write, fill out the enclosed Complaint Card and return to SPI for replacement. Note: The process used to manufacture counters sometimes results in images being slightly off-center or in colors spilling along the edges of differently colored counters. Counters displaying such minor imperfections cannot be replaced by SPI. Only in cases where the counters are not legible can SPI supply replacement parts.
 
 In the Land Game, the Players deal with the fine distinctions of terrain and local and variable weather encountered by the actual combatants.
 
-The interlocking and detailed movement and combat systems permit the Players to recreate real time and space “continuous”? movement and combat.
+The interlocking and detailed movement and combat systems permit the Players to recreate real time and space “continuous” movement and combat.
 
 The organization and equipment rules create voluminous options, allowing the Players to deploy and maneuver company level and larger forces with equal ease while at the same time differentiating between raw, poorly motivated, or badly armed units and veteran, well motivated, well equipped forces as well as changes in the same unit from one state to the other.
 
@@ -700,7 +700,7 @@ This Sequence of Play applies when playing the Land Game without the Air and Log
 
 I. INITIATIVE DETERMINATION STAGE
 
-The Players determine who will have the Initiative for the coming Game-Turn (Section 7.0). The Player going first within an Operations Stage (below) is known as Player “A”; the other as Player “B.”’
+The Players determine who will have the Initiative for the coming Game-Turn (Section 7.0). The Player going first within an Operations Stage (below) is known as Player “A”; the other as Player “B.”
 
 II. NAVAL CONVOY STAGE
 
@@ -712,7 +712,7 @@ B. Tactical Shipping Phase Both Players plan the transport of cargo between Afri
 
 III. FIRST OPERATIONS STAGE
 
-A. Initiative Declaration Phase The Player who gained the Initiative in Stage I now states whether he will be Player “A” or Player “*B” for this particular Operations Stage.
+A. Initiative Declaration Phase The Player who gained the Initiative in Stage I now states whether he will be Player “A” or Player “B” for this particular Operations Stage.
 
 B. Weather Determination Phase The Player with Initiative rolls for Weather (29.0).
 
@@ -746,7 +746,7 @@ E. Commonwealth Fleet Phase
 
 F. Reserve Designation Phase Player “A” designates which of his units he is placing in Reserve Status, indicating such with a Reserve I marker (see Section 18.0).
 
-G. The Movement and Combat Phase The following four Segments comprise the Movement and Combat Phase. Player “A” may if heso wishes, repeat Segments | through 4 as many times as he desires within the restrictions of the Continual Movement Rules (8.2). Each repetition must include all four segments.
+G. The Movement and Combat Phase The following four Segments comprise the Movement and Combat Phase. Player “A” may if he so wishes, repeat Segments 1 through 4 as many times as he desires within the restrictions of the Continual Movement Rules (8.2). Each repetition must include all four segments.
 
 1. Movement Segment: All units, except unattached Trucks and Tank Recovery Squadrons, not in Reserve and capable of being moved may be moved. Non-Phasing (Player “B”) units may React if permitted and Player “B” wishes to do so.
 
@@ -754,11 +754,11 @@ G. The Movement and Combat Phase The following four Segments comprise the Moveme
 
 3. Combat Segment: (Combat is resolved as follows see Sections 11.0 through 15.0).
 
-a. Position Determination Step: Both Players determine the “position”? of all Gun-and Armor-class units.
+a. Position Determination Step: Both Players determine the “position” of all Gun-and Armor-class units.
 
 b. Barrage Step: Both Players secretly plot and then execute any Barrages.
 
-c. Retreat Before Assault Step: Player “B”’ may Retreat Before Assault any of his units permitted to doso.
+c. Retreat Before Assault Step: Player “B” may Retreat Before Assault any of his units permitted to do so.
 
 d. Force Assignment Step: Both Players secretly assign TOE Strength Points to Anti-Armor or Close Assault. Player “A” determines which Assaults will be Probes (although he need not reveal this decision) and which TOE Strength Points will be withheld from Assault.
 
@@ -768,19 +768,19 @@ f. Close Assault Step: Close Assaults are resolved in any order that Player “A
 
 4. Reserve Release Segment: Player “A” may release any of his Reserves that he wishes.
 
-H. Truck Convoy Movement Phase Player “A”? may move his Second and Third Line Trucks (unattached) and any POW’s and Guards.
+H. Truck Convoy Movement Phase Player “A” may move his Second and Third Line Trucks (unattached) and any POW’s and Guards.
 
 J. Commonwealth Rail Movement Phase If Player “A” is the Commonwealth Player he may utilize Rail Movement (8.7) for units and/or Supplies.
 
 K. Repair Phase
 
-1. Towing Segment: Player “A”’ may tow Broken down and Recovered vehicles.
+1. Towing Segment: Player “A” may tow Broken down and Recovered vehicles.
 
 2. Maintenance Segment: Player “A” may attempt to Repair Broken down or destroyed vehicles which were not towed in this Phase.
 
 L. Patrol Phase If the Phasing Player has not engaged in Assault, he may use Patrols for reconnaissance purposes.
 
-At this point Player “B” undertakes Phases F through L, replacing any references to “A”’ with “Band oopee with ay. | an
+At this point Player “B” undertakes Phases F through L, replacing any references to “A” with “B” and “B” with “A”.
 
 IV. SECOND OPERATIONS STAGE
 
@@ -788,11 +788,11 @@ Both Players repeat all facets of the First Operations Stage.
 
 V. THIRD OPERATIONS STAGE
 
-Both Players repeat ail facets of the First Operations Stage.
+Both Players repeat all facets of the First Operations Stage.
 
 VI. END OF GAME-TURN
 
-You have now completed one Game-Turn, a full week of the real campaign. Take a breather, havea beer and a sandwich, contact your loved ones to let them know you’re still alive, and return for another Game-Turn.
+You have now completed one Game-Turn, a full week of the real campaign. Take a breather, have a beer and a sandwich, contact your loved ones to let them know you’re still alive, and return for another Game-Turn.
 
 <a id="rule-6-0"></a>
 
@@ -828,37 +828,37 @@ The costs of each such function are listed on the Capability Point Cost Table, S
 
 **[6.13]**
 
-The CPA for a given unit refers to the number of Capability Poins that unit may use ina given Operations Stage without earning Disorganization Points (See 6.2). Thus, a Tank Battalion with a CPA of ‘25’ could use 25 CP’s in an Operations Stage without garnering any Disorganization Points.
+The CPA for a given unit refers to the number of Capability Poins that unit may use in a given Operations Stage without earning Disorganization Points (See 6.2). Thus, a Tank Battalion with a CPA of ‘25’ could use 25 CP’s in an Operations Stage without garnering any Disorganization Points.
 
 <a id="rule-6-14"></a>
 
 **[6.14]**
 
-The allotment of CP’s for an Operations Stage refers to both Players’ portions of that Operations Stage. Thus, if the Axis Player goes ‘ast’? in a given Operations Stage any CP’s used by his units in Retreating, Reacting, etc., during the Commonwealth portion of that Operations Stage are counted against those units’ CPA’s for that Operations Stage. As the Operations Stage progresses, Players should keep track of CP’s expended by units on either the TOE Sheet for that unit or on the Field Commander Control Sheet.
+The allotment of CP’s for an Operations Stage refers to both Players’ portions of that Operations Stage. Thus, if the Axis Player goes “last” in a given Operations Stage any CP’s used by his units in Retreating, Reacting, etc., during the Commonwealth portion of that Operations Stage are counted against those units’ CPA’s for that Operations Stage. As the Operations Stage progresses, Players should keep track of CP’s expended by units on either the TOE Sheet for that unit or on the Field Commander Control Sheet.
 
-Example: At the beginning of the first Operations Stage of the September III, 1940 Game-Turn (Game-Turn 1), the First Royal Northumberland Fusiliers (a non-motorized, Machinegun battalion at this point) has a CPA of eight. To start the game, the Italians move and attack the Ist RNF.
+Example: At the beginning of the first Operations Stage of the September III, 1940 Game-Turn (Game-Turn 1), the First Royal Northumberland Fusiliers (a non-motorized Machinegun battalion at this point) has a CPA of eight. To start the game, the Italians move and attack the 1st RNF.
 
-They have no artillery and do not barrage. The Allied Player decides to Retreat Before Assault three hexes at a cost of six CP’s. The Ist RNF did not use any CP’s to defend, and the Italians did not expend any CP’s to Close Assault, as the Allied unit retreated before any could be expended. Thus when the Commonwealth Player begins his portion of that Operations Stage the Ist RNF battalion will have only two CP’s remaining before it exceeds its CPA and earns Disorganization Points.
+They have no artillery and do not barrage. The Allied Player decides to Retreat Before Assault three hexes at a cost of six CP’s. The 1st RNF did not use any CP’s to defend, and the Italians did not expend any CP’s to Close Assault, as the Allied unit retreated before any could be expended. Thus when the Commonwealth Player begins his portion of that Operations Stage the 1st RNF battalion will have only two CP’s remaining before it exceeds its CPA and earns Disorganization Points.
 
 <a id="rule-6-15"></a>
 
 **[6.15]**
 
-The CPA of a “Parent Formation”’ (e.g., division, brigade, etc.) is that of the /owest CPA of the units comprising that parent formation, regardless of the CPA of any higher-CPA units. If the British 7th Armored Division was to move as an entity (consult the OA Sheet for the 7th Arm.
+The CPA of a “Parent Formation” (e.g., division, brigade, etc.) is that of the lowest CPA of the units comprising that parent formation, regardless of the CPA of any higher-CPA units. If the British 7th Armored Division was to move as an entity (consult the OA Sheet for the 7th Arm.
 
-Div) it would move with a CPA of ‘10’, or that of its lowest-CPA unit — the Ist KRRC (without trucks).
+Div) it would move with a CPA of ‘10’, or that of its lowest-CPA unit — the 1st KRRC (without trucks).
 
 <a id="rule-6-16"></a>
 
 **[6.16]**
 
-A unit does not have to use all of its CP’s in a single Operations Stage. However, CP’s not used in one Operations Stage do not carry over into the next Operations Stage (unlike Cohesion Levels, which do). They are not transferrable from one unit to another (although an infantry unit may assume the CPA ofa truck if it is motorized; see 6.17).
+A unit does not have to use all of its CP’s in a single Operations Stage. However, CP’s not used in one Operations Stage do not carry over into the next Operations Stage (unlike Cohesion Levels, which do). They are not transferrable from one unit to another (although an infantry unit may assume the CPA of a truck if it is motorized; see 6.17).
 
 <a id="rule-6-17"></a>
 
 **[6.17]**
 
-Certain units may become “motorized” during the game: i.e., Infantry units (those units witha basic CPA of 10 or less) may use Truck units to transport them. Infantry units being thus transported by Truck units assume the CPA of the Truck unit carrying them. Thus, if the Ist RNF were to be motorized by Medium Trucks it would now have a CPA of ‘20’, instead of ‘8’. (See also Section 8.9). Anti-air units with listed CPAs of sccm iii cE tS TEC
+Certain units may become “motorized” during the game: i.e., Infantry units (those units with a basic CPA of 10 or less) may use Truck units to transport them. Infantry units being thus transported by Truck units assume the CPA of the Truck unit carrying them. Thus, if the 1st RNF were to be motorized by Medium Trucks it would now have a CPA of ‘20’, instead of ‘8’. (See also Section 8.9). Anti-air units with listed CPAs of
 
 ## [PDF page 13](../../source/CampaignNorthAfrica.pdf#page=13)
 
@@ -868,21 +868,21 @@ Certain units may become “motorized” during the game: i.e., Infantry units (
 
 #### [6.2] Cohesion
 
-Cohesion represents a unit’s state of exhaustion and disintegration (Disorganization) or elation (Reorganization). A unit with a Cohesion Level of “‘Q’? is its normal self. A unit in Disorganization, with a minus Cohesion Level, has probably been exerting itself beyond the normal call of duty, while a unit with a plus Cohesion Level (Reorganization) has been winning battles. The Cohesion Level of a unit affects its Morale Level at the instant of combat, which in turn will affect its performance in that battle. (See Section 17.0).
+Cohesion represents a unit’s state of exhaustion and disintegration (Disorganization) or elation (Reorganization). A unit with a Cohesion Level of “0” is its normal self. A unit in Disorganization, with a minus Cohesion Level, has probably been exerting itself beyond the normal call of duty, while a unit with a plus Cohesion Level (Reorganization) has been winning battles. The Cohesion Level of a unit affects its Morale Level at the instant of combat, which in turn will affect its performance in that battle. (See Section 17.0).
 
 <a id="rule-6-21"></a>
 
 **[6.21]**
 
-Whenever a unit exceeds its CPA within a given Operations Stage it earns Disorganization Points (DP’s). For each Capability Point that a unit uses over its CPA it earns one Disorganization Point. Thus, a unit with a CPA of ‘15° that uses 18 CP’s in an Operations Stage earns three DP’s. [A unit may also earn DP’s as a result of combat.] Ifa unit (Parent Formation as well as all units in that formation) suffers losses of 30% or greater in any one Close Assault it earns three DP’s. (See also 15.29b).
+Whenever a unit exceeds its CPA within a given Operations Stage it earns Disorganization Points (DP’s). For each Capability Point that a unit uses over its CPA it earns one Disorganization Point. Thus, a unit with a CPA of ‘15’ that uses 18 CP’s in an Operations Stage earns three DP’s. [A unit may also earn DP’s as a result of combat.] If a unit (Parent Formation as well as all units in that formation) suffers losses of 30% or greater in any one Close Assault it earns three DP’s. (See also 15.29b).
 
 <a id="rule-6-22"></a>
 
 **[6.22]**
 
-DP’s are used to decrease the Cohesion Level of a unit. Thus a unit with a Cohesion Level of —1 that earns three DP’s now has a Cohesion Level of — 4. DP’s accumulate from Segment to Segment; they may be negated only by certain actions on the part of the unit (See 6.23). Furthermore, DP’s are credited immediately — not at the end of an Operations Stage. Example: the Ist RNF, with a CPA of ‘8’ and a Cohesion Level of — 2 has expended five CP’s in a Movement Segment. It then assaults an Italian unit, expending the five CP’s necessary to do so. The Ist RNF has thus exceeded its CPA by two, earning 2 DP’s and reducing its Cohesion Level by that two to —4.
+DP’s are used to decrease the Cohesion Level of a unit. Thus a unit with a Cohesion Level of —1 that earns three DP’s now has a Cohesion Level of — 4. DP’s accumulate from Segment to Segment; they may be negated only by certain actions on the part of the unit (See 6.23). Furthermore, DP’s are credited immediately — not at the end of an Operations Stage. Example: the 1st RNF, with a CPA of ‘8’ and a Cohesion Level of — 2 has expended five CP’s in a Movement Segment. It then assaults an Italian unit, expending the five CP’s necessary to do so. The 1st RNF has thus exceeded its CPA by two, earning 2 DP’s and reducing its Cohesion Level by that two to —4.
 
-The decrease in the Cohesion Level takes place before the Close Assault is resolved and the Ist RNF uses its new Cohesion Level of —4 in computing any changes to Morale.
+The decrease in the Cohesion Level takes place before the Close Assault is resolved and the 1st RNF uses its new Cohesion Level of —4 in computing any changes to Morale.
 
 <a id="rule-6-23"></a>
 
@@ -894,11 +894,11 @@ A unit’s Cohesion Level may be increased by earning Reorganization Points (RP�
 
 **[6.24]**
 
-RP’s are earned under the following cir- | - cumstances:
+RP’s are earned under the following circumstances:
 
-1. For each Operations Stage in which a unit uses absolutely no CP’s (except for a unit undergoing Training or conducting Training; see 18.3) that unit earns five RP’s. However, no unit may ever increase his Cohesion Level above’ ‘0’ by this method. Thus, a unit with a Cohesion Level of —1 that uses no CP’s for an entire Stage would have a Cohesion Level of ‘0’ at the end of that Stage (not +4),
+1. For each Operations Stage in which a unit uses absolutely no CP’s (except for a unit undergoing Training or conducting Training; see 18.3) that unit earns five RP’s. However, no unit may ever increase his Cohesion Level above ‘0’ by this method. Thus, a unit with a Cohesion Level of —1 that uses no CP’s for an entire Stage would have a Cohesion Level of ‘0’ at the end of that Stage (not +4).
 
-2. For each Close Assault in which a unit participates where the defending upit vacates its hex completely as a direct result of that Close Assault (not Reaction or Retreat Before Assault) that unit (victorious) earns fhree RP’s.
+2. For each Close Assault in which a unit participates where the defending unit vacates its hex completely as a direct result of that Close Assault (not Reaction or Retreat Before Assault) that unit (victorious) earns three RP’s.
 
 <a id="rule-6-25"></a>
 
@@ -910,9 +910,9 @@ A unit with a positive Cohesion Level (e.g., +3) may have its Basic Morale incre
 
 **[6.26]**
 
-A unit with a Cohesion Level of ~26 (or worse) may not move, attack, or defend. If an enemy combat unit moves adjacent to it it Surrenders, regardless of the size of the enemy unit.
+A unit with a Cohesion Level of —26 (or worse) may not move, attack, or defend. If an enemy combat unit moves adjacent to it it Surrenders, regardless of the size of the enemy unit.
 
-Such “disorganized” units may, however, refuel, and they do consume Stores and Water. (Note, that a unit may get a level of worse than ~— 26 if it performs a sing/e action, such as an attack that would jump it past the — 26 level.)
+Such “disorganized” units may, however, refuel, and they do consume Stores and Water. (Note, that a unit may get a level of worse than —26 if it performs a single action, such as an attack that would jump it past the — 26 level.)
 
 <a id="rule-6-27"></a>
 
@@ -920,9 +920,9 @@ Such “disorganized” units may, however, refuel, and they do consume Stores a
 
 If a Player has more than one unit (or individual combat counter) in a given Close Assault, and those individual units have different Cohesion Levels, then the Cohesion Level of the largest (in terms of type: division, brigade, etc.) unit prevails.
 
-(Use the Stacking Points to determine the “Jargest” unit.) When determining any adjustments to Morale through Cohesion Level, if there is more than one ‘“‘largest unit”, then the Cohesion Levels of all “largest units’? are added together and divided by the number of contributing counters.
+(Use the Stacking Points to determine the “largest” unit.) When determining any adjustments to Morale through Cohesion Level, if there is more than one “largest unit”, then the Cohesion Levels of all “largest units” are added together and divided by the number of contributing counters.
 
-Example: Three brigades are assaulting an enemy unit. The Cohesion Level of the Brigades is — 4, —1 and +3, respectively. The Player adds the three together (—4 + (—)1 + 3 = —2, and then divides by three (—2 + 3 = —1, rounding to the nearest whole number). The Cohesion Level for that battle is thus — 1.
+Example: Three brigades are assaulting an enemy unit. The Cohesion Level of the Brigades is — 4, —1 and +3, respectively. The Player adds the three together (—4 + (—)1 + 3 = —2, and then divides by three (—2 ÷ 3 = —1, rounding to the nearest whole number). The Cohesion Level for that battle is thus — 1.
 
 <a id="rule-6-28"></a>
 
@@ -1006,7 +1006,7 @@ This chart lists the Axis and CW initiative ratings for all units at any given p
 
 GENERAL RULE:
 
-In CNA, Land Movementis a function of the CPA of a unit. Most Movement occurs during the Movement Segment of the Movement/Combat Phase. During the Movement Segment, the Phasing Player (i.e., the Player who is in the process of moving) may move as many or as few of his units as he wishes. They may be moved in any direction or combination of directions, limited only by their CPA’s, enemy Zones of Control, Terrain restrictions and, in the case of motorized units, Fuel consumption and Breakdown. Under certain conditions (Reaction and Retreat Before Assault) the non-Phasing Player may move his units.
+In CNA, Land Movement is a function of the CPA of a unit. Most Movement occurs during the Movement Segment of the Movement/Combat Phase. During the Movement Segment, the Phasing Player (i.e., the Player who is in the process of moving) may move as many or as few of his units as he wishes. They may be moved in any direction or combination of directions, limited only by their CPA’s, enemy Zones of Control, Terrain restrictions and, in the case of motorized units, Fuel consumption and Breakdown. Under certain conditions (Reaction and Retreat Before Assault) the non-Phasing Player may move his units.
 
 PROCEDURE:
 
@@ -1134,7 +1134,7 @@ A Friendly unit may attack a given Enemy unit more than once in a given Operatio
 
 **[8.31]**
 
-Units expend a varying number of CP’s to enter hexes or cross certain hexsides, depending upon the type of unit and/or what type of hex or hexside is involved. The costs range from ½ CP for roads (for motorized units) to + 8 for a vehicle to move down an escarpment via a track or an infantry-type unit to cross The Nile without a “‘bridge”. See the Terrain Effects Chart for all effects (8.9).
+Units expend a varying number of CP’s to enter hexes or cross certain hexsides, depending upon the type of unit and/or what type of hex or hexside is involved. The costs range from ½ CP for roads (for motorized units) to + 8 for a vehicle to move down an escarpment via a track or an infantry-type unit to cross The Nile without a “bridge”. See the Terrain Effects Chart for all effects (8.9).
 
 <a id="rule-8-32"></a>
 
@@ -1244,7 +1244,7 @@ Specific later scenarios will list the hexes that have been constructed by that 
 
 **[8.48]**
 
-Oases do not affect movement, But it might be worthwhile to point out here that Oases are considered to be nondiminishing Supply Dumps for Water and Stores.
+Oases do not affect movement. But it might be worthwhile to point out here that Oases are considered to be nondiminishing Supply Dumps for Water and Stores.
 
 <a id="rule-8-49"></a>
 
@@ -1256,7 +1256,7 @@ All of these terrain types also affect combat. However, such effects are discuss
 
 #### [8.5] Reaction
 
-Reaction is the capability of a unit to “get out of the way” of an attacking unit or units before the enemy can launch an attack against the reacting unit. Reaction is movement conducted by the non-Phasing Player — as defender — in the opposing Player’s Movement/Combat Phase, A unit’s ability to react is limited to certain specific situations.
+Reaction is the capability of a unit to “get out of the way” of an attacking unit or units before the enemy can launch an attack against the reacting unit. Reaction is movement conducted by the non-Phasing Player — as defender — in the opposing Player’s Movement/Combat Phase. A unit’s ability to react is limited to certain specific situations.
 
 Reaction expends CP’s.
 
@@ -1306,7 +1306,7 @@ Otherwise, Reaction is undertaken like normal movement, with no limit as to how 
 
 **[8.56]**
 
-A unit may react, within the restrictions listed in 8.53 above, even if it is attached to a parent formation. In this case, the CP is expended for detachment and the unit may then react. A brigade HQ may not be detached from a division unless all of the units at present attached to the brigade HQ are also detached. In addition, the 15 detachment of units may not be performed such that the parent unit is vow “‘pinned”’ as a result of its becoming a shell and having Case 8.54 now apply. Attached trucks may be freely divided amongst the parent unit and its detaching and reacting units. Note that this rule does nor permit a parent unit to detach low CPA units in order for the parent unit to now be able to react.
+A unit may react, within the restrictions listed in 8.53 above, even if it is attached to a parent formation. In this case, the CP is expended for detachment and the unit may then react. A brigade HQ may not be detached from a division unless all of the units at present attached to the brigade HQ are also detached. In addition, the detachment of units may not be performed such that the parent unit is now “pinned” as a result of its becoming a shell and having Case 8.54 now apply. Attached trucks may be freely divided amongst the parent unit and its detaching and reacting units. Note that this rule does not permit a parent unit to detach low CPA units in order for the parent unit to now be able to react.
 
 <a id="rule-8-6"></a>
 
@@ -1324,7 +1324,7 @@ Breaking Off is a function of Movement that occurs when a unit beings a Friendly
 
 **[8.62]**
 
-Units are in Conract if they are inan Enemy Zone of Control at the beginning of a Movement Segment.
+Units are in Contact if they are in an Enemy Zone of Control at the beginning of a Movement Segment.
 
 <a id="rule-8-63"></a>
 
@@ -1336,7 +1336,7 @@ Units are Engaged directly as a result of Close Assault; Engaged is a combat res
 
 **[8.64]**
 
-A unit in Contact or Engaged with an Enemy combat unit at the beginning of a Movement Segment or a Retreat Before Assault (not Reaction) may not move until it has paid a cost in CP’s to break off such contact. In addition, First Line Trucks wishing to detach from an Engaged or Contacted parent unit must expend the necessary CP’s to so detach. Second/Third Line Trucks wishing to attach as First Line Trucks to Engaged or Contacted units do not expend additional CP’s tosoattach.
+A unit in Contact or Engaged with an Enemy combat unit at the beginning of a Movement Segment or a Retreat Before Assault (not Reaction) may not move until it has paid a cost in CP’s to break off such contact. In addition, First Line Trucks wishing to detach from an Engaged or Contacted parent unit must expend the necessary CP’s to so detach. Second/Third Line Trucks wishing to attach as First Line Trucks to Engaged or Contacted units do not expend additional CP’s to so attach.
 
 <a id="rule-8-65"></a>
 
@@ -1376,13 +1376,13 @@ There are two rail lines in the game. The Alexandria-Mersa Matruh line is an act
 
 **[8.72]**
 
-The Commonwealth Player may use Rail Movement once per Operations Stage, in the Commonwealth Rail Movement Phase. He may transport units and/or supplies, and he may move one “stack” of these any distance along the rail line in each direction. Thus, a unit may be moved west from Alexandria to any rail hex along a finished rail line as far as (eventually) Tobruk, and supplies in Tobruk may be moved eas/to Matruh.
+The Commonwealth Player may use Rail Movement once per Operations Stage, in the Commonwealth Rail Movement Phase. He may transport units and/or supplies, and he may move one “stack” of these any distance along the rail line in each direction. Thus, a unit may be moved west from Alexandria to any rail hex along a finished rail line as far as (eventually) Tobruk, and supplies in Tobruk may be moved east to Matruh.
 
 <a id="rule-8-73"></a>
 
 **[8.73]**
 
-To use Rail Movement a unit must start the Operations Stage ona rail hex, it may not have expended any CP’s for any other reason during that Operations Stage, and it may not be in an Enemy ZOC. The unit is then moved to the desired point along the line where it stops. It may not enter an Enemy ZOC or Enemy-occupied hex at any time while using Rail Movement.
+To use Rail Movement a unit must start the Operations Stage on a rail hex, it may not have expended any CP’s for any other reason during that Operations Stage, and it may not be in an Enemy ZOC. The unit is then moved to the desired point along the line where it stops. It may not enter an Enemy ZOC or Enemy-occupied hex at any time while using Rail Movement.
 
 ## [PDF page 16](../../source/CampaignNorthAfrica.pdf#page=16)
 
@@ -1398,7 +1398,7 @@ The Commonwealth Player may use his railroad lines once in each direction. I.e.,
 
 The maximum number of Stacking Points that may be carried by Rail Movement is two.
 
-(Thus large Brigades must be broken down for Rail Movement). For supply maximums, see Section 49,3.
+(Thus large Brigades must be broken down for Rail Movement). For supply maximums, see Section 49.3.
 
 <a id="rule-8-76"></a>
 
@@ -1446,13 +1446,13 @@ Air movement to/from the area is performed as per the standard Air Rules, with t
 
 **[8.84]**
 
-The number of Operation Stages of movement required by a specific unit in order to traverse the distance between the various Tripoli/Tunisia boxes and the map depends upon it Capability Point Allowance. The movement “rates” for units in the off-map region is listed in the Off-Map Land Unit Movement Distance Chart (8.89). A unit being moved from one Tripoli/Tunisia box (or hex A 2802, see Case 8.85) to another that can traverse the distance in a single Operations Stage is simply placed in its new location and the required fuel is expended. If the unit cannot cover the distance ina single Operations Stage of movement, it is moved one In Transit box for each Operations State it is moved until the required number of Operations Stages of movement have been completed. Note that a unit In Transit is not required to be moved each Operation Stage and that such a unit may reverse its direction, returning to its original starting location.
+The number of Operation Stages of movement required by a specific unit in order to traverse the distance between the various Tripoli/Tunisia boxes and the map depends upon it Capability Point Allowance. The movement “rates” for units in the off-map region is listed in the Off-Map Land Unit Movement Distance Chart (8.89). A unit being moved from one Tripoli/Tunisia box (or hex A 2802, see Case 8.85) to another that can traverse the distance in a single Operations Stage is simply placed in its new location and the required fuel is expended. If the unit cannot cover the distance in a single Operations Stage of movement, it is moved one In Transit box for each Operations State it is moved until the required number of Operations Stages of movement have been completed. Note that a unit In Transit is not required to be moved each Operation Stage and that such a unit may reverse its direction, returning to its original starting location.
 
 <a id="rule-8-85"></a>
 
 **[8.85]**
 
-For a unit to be moved off the game map towards Tripolitania it must sfart that Operations Stage in hex A2802. A unit entering the game-map from the off-map region 1s simply placed in the © Road hex closest to the Tripolitania box. If there are more than five Stacking Points that are to be brought onto the map, they may be strung out on the Road in consecutive hexes (road) from the Tripolitania box; e.g., 5 points in hex 2802, 5.
+For a unit to be moved off the game map towards Tripolitania it must start that Operations Stage in hex A2802. A unit entering the game-map from the off-map region is simply placed in the Road hex closest to the Tripolitania box. If there are more than five Stacking Points that are to be brought onto the map, they may be strung out on the Road in consecutive hexes (road) from the Tripolitania box; e.g., 5 points in hex 2802, 5
 
 points in 2803, and 3 points in 2804.
 
@@ -1466,7 +1466,7 @@ Reinforcements and replacements arriving in Tunis or Tripoli may not be moved fr
 
 **[8.87]**
 
-There are no stacking restrictions and unlimited Water in the Tripoli/Tunisia boxes and the In Transit boxes. In addition, the Tripoli/Tunisia boxes are considered to contain air facilities, mon-transferrable supplies and maintenance crews sufficient for every plane the Axis Player has.
+There are no stacking restrictions and unlimited Water in the Tripoli/Tunisia boxes and the In Transit boxes. In addition, the Tripoli/Tunisia boxes are considered to contain air facilities, non-transferrable supplies and maintenance crews sufficient for every plane the Axis Player has.
 
 <a id="rule-8-88"></a>
 
@@ -1506,19 +1506,19 @@ When being transported by trucks, a non-motorized unit’s CPA becomes that of t
 
 Certain non-motorized infantry units are designated as being historically normally supplied with enough vehicles to motorize the entire unit.
 
-These infantry units are so indicated by a ‘“‘+”’ symbol after their CPA on the Unit Characteristics Chart. These units’ characteristics differ only slightly with respect to their historically non-motorized brothers (see Cases 19.9 and 32.54).
+These infantry units are so indicated by a “+” symbol after their CPA on the Unit Characteristics Chart. These units’ characteristics differ only slightly with respect to their historically non-motorized brothers (see Cases 19.9 and 32.54).
 
 <a id="rule-8-94"></a>
 
 **[8.94]**
 
-A motorized unit maintains its CPA even if it is performing an action which is impossible while actually in a vehicle. Examples: A towed (inherently) motorized artillery unit Barraging, an infantry unit receiving defensive benefits from fortifications, a motorized infantry unit assaulting intoa salt marsh hex.
+A motorized unit maintains its CPA even if it is performing an action which is impossible while actually in a vehicle. Examples: A towed (inherently) motorized artillery unit Barraging, an infantry unit receiving defensive benefits from fortifications, a motorized infantry unit assaulting into a salt marsh hex.
 
 <a id="rule-8-95"></a>
 
 **[8.95]**
 
-Truck Points may be used to transport TOE Strength Points or supplies. Truck Points represented by a counter (for example: all of the Truck Points attached to an infantry division which is represented on the game map by its HQ counter) are assigned transportation duties individually,
+Truck Points may be used to transport TOE Strength Points or supplies. Truck Points represented by a counter (for example: all of the Truck Points attached to an infantry division which is represented on the game map by its HQ counter) are assigned transportation duties individually.
 
 Example: An infantry Battalion of six TOE Strength Points with 10 light, 10 Medium and 10 Heavy Truck Points attached might assign 4 light, two medium and one heavy Truck Points to the infantry in order to completely motorize the unit (this is inefficient, but variations on this theme will inevitably occur). Note that Truck Points are never required to transport anything, they may move around empty.
 
@@ -1534,7 +1534,7 @@ However, trucks are automatically under the control of the highest (largest) ran
 
 **[8.97]**
 
-Trucks may be attached to a unit bearing a historical designation only during the Organization Phase of an Operations Stage (unless during the Operations State that unit is attached to a Parent Unit). Trucks may be detached from sucha unit only during the Organization Phase of an Operations Stage unless that unit is a Parent Unit and detaches any of its attached subsidiary units during a Movement and Combat Phase. In sucha case any portion of the total number of attached trucks to that newly detached unit. No unit witha Cohesion Level of minus five or worse may detach trucks completely from a unit bearing a historical designation.
+Trucks may be attached to a unit bearing a historical designation only during the Organization Phase of an Operations Stage (unless during the Operations State that unit is attached to a Parent Unit). Trucks may be detached from such a unit only during the Organization Phase of an Operations Stage unless that unit is a Parent Unit and detaches any of its attached subsidiary units during a Movement and Combat Phase. In such a case any portion of the total number of attached trucks to that newly detached unit. No unit with a Cohesion Level of minus five or worse may detach trucks completely from a unit bearing a historical designation.
 
 <a id="rule-8-98"></a>
 
@@ -1556,7 +1556,7 @@ The marker may be used to represent any Replacement Points or repaired vehicles 
 
 GENERAL RULE:
 
-Stacking refers to the process of placing more than one unit in a hex. Each unit is worth a certain number of Stacking Points, generally as printed on the counter, and each hex, according to the type of terrain it encompasses, has a maximum number of points that may bein that hex.
+Stacking refers to the process of placing more than one unit in a hex. Each unit is worth a certain number of Stacking Points, generally as printed on the counter, and each hex, according to the type of terrain it encompasses, has a maximum number of points that may be in that hex.
 
 <a id="rule-9-1"></a>
 
@@ -1604,7 +1604,7 @@ Informational markers and air units of all types do not have any Stacking Point 
 
 There are three specific types of units that, on certain occasions, ignore Stacking restrictions:
 
-a. Garrison units (those units with a ‘““G” above their Stacking Point number) stack freely in the city/village to which they are assigned as a Garrison. E.g., the Italian Heavy Weapons battalion assigned as garrison to Fort Maddalenna would have ‘0’ Stacking Points in that village but ‘1’ point anywhere else.
+a. Garrison units (those units with a “G” above their Stacking Point number) stack freely in the city/village to which they are assigned as a Garrison. E.g., the Italian Heavy Weapons battalion assigned as garrison to Fort Maddalenna would have ‘0’ Stacking Points in that village but ‘1’ point anywhere else.
 
 b. Pure anti-aircraft units (those units with the identification symbol for AA/Flak) stack freely in Major Cities. In addition, one AA/Flak unit may stack freely with any air landing strip and three in any airfield.
 
@@ -1624,9 +1624,9 @@ A Division is considered to represent all units assigned and attached to (not si
 
 **[9.22]**
 
-The next lowest level of unit organization in CNA is the Brigade Equivalent. Now, because of the peculiarities of the individual countries involved, not all units which are called “brigades”’ are brigade equivalents. The Italians used a Regimental designation as their next lowest organizational level (see any Italian infantry division).
+The next lowest level of unit organization in CNA is the Brigade Equivalent. Now, because of the peculiarities of the individual countries involved, not all units which are called “brigades” are brigade equivalents. The Italians used a Regimental designation as their next lowest organizational level (see any Italian infantry division).
 
-Such a Regiment is considered to be a Brigade equivalent for game purposes. Furthermore, the British had a propensity for using the terms “‘brigade” and “regiment” for a whole host of lesser-sized units, usually battalions. (E.g., the 7th Rifle Brigade is really a battalion-sized infantry unit while the 7th Motor Brigade is a Brigade).
+Such a Regiment is considered to be a Brigade equivalent for game purposes. Furthermore, the British had a propensity for using the terms “brigade” and “regiment” for a whole host of lesser-sized units, usually battalions. (E.g., the 7th Rifle Brigade is really a battalion-sized infantry unit while the 7th Motor Brigade is a Brigade).
 
 Players should be guided through this maze not by the unit designation on the counter or the unit’s name but rather through the printed Stacking Point value. This number, cross-referenced with Section 9.4, will reveal the organizatioinal level of the unit (for game purposes).
 
@@ -1634,31 +1634,31 @@ Players should be guided through this maze not by the unit designation on the co
 
 **[9.23]**
 
-The basic combat unit in the game is the infantry and tank battalion (“battalion equivalent”). As noted, some battalion-sized units (actual battalion equivalents) may be called “regiments’? or some such. Check the Stacking Point value when in doubt.
+The basic combat unit in the game is the infantry and tank battalion (“battalion equivalent”). As noted, some battalion-sized units (actual battalion equivalents) may be called “regiments” or some such. Check the Stacking Point value when in doubt.
 
 <a id="rule-9-24"></a>
 
 **[9.24]**
 
-Regardless of its organizational designation, every artillery unit in the game, with the exception of certain scattered batteries, has a Stacking Point value of ‘1”. (The rare Artillery HQ unit may have a larger Stacking Point value).
+Regardless of its organizational designation, every artillery unit in the game, with the exception of certain scattered batteries, has a Stacking Point value of “1”. (The rare Artillery HQ unit may have a larger Stacking Point value).
 
 <a id="rule-9-25"></a>
 
 **[9.25]**
 
-There are a number of companies and batteries in the game with a Stacking Point value of “?’, due to the miniscule number of men and combat impact those units had. Nevertheless, unless directly attached or assigned to a parent unit, no more than five such companies or batteries may ever be stacked in any one hex, in addition to whatever else is in that hex. Exception: there is no limit to the number of such units which may be placed in a Major City hex. Note: an HQ unit that has no combat units attached to it has a Stacking Point value of “0”.
+There are a number of companies and batteries in the game with a Stacking Point value of “0”, due to the miniscule number of men and combat impact those units had. Nevertheless, unless directly attached or assigned to a parent unit, no more than five such companies or batteries may ever be stacked in any one hex, in addition to whatever else is in that hex. Exception: there is no limit to the number of such units which may be placed in a Major City hex. Note: an HQ unit that has no combat units attached to it has a Stacking Point value of “0”.
 
 <a id="rule-9-26"></a>
 
 **[9.26]**
 
-A Division is considered a “shell” (see Case 3.1) when 50% or less of the total number of brigade-equivalents that may be assigned to it are attached to it. E.g., if a division which may have a maximum of two brigades assigned currently has only one brigade attached to it (ignore any independent battalions or whatever), the division is considered a shell. A brigade is considered to be a shell if less than 2/3rds of the total number of battalions (combat units) that may be assigned to it are attached to it. Exception: a brigade to which a maximum of two battalions may be assigned is not considered a shell if two battalions are attached to it and at least one of them is not itself a shell. A battalion is considered to be a shell when less than 50% of its maximum TOE Strength Points are attached to it, unless it is an Artillery battalion (or regiment or whatever); an artillery unit must be less than 25% of TOE strength to bea shell.
+A Division is considered a “shell” (see Case 3.1) when 50% or less of the total number of brigade-equivalents that may be assigned to it are attached to it. E.g., if a division which may have a maximum of two brigades assigned currently has only one brigade attached to it (ignore any independent battalions or whatever), the division is considered a shell. A brigade is considered to be a shell if less than 2/3rds of the total number of battalions (combat units) that may be assigned to it are attached to it. Exception: a brigade to which a maximum of two battalions may be assigned is not considered a shell if two battalions are attached to it and at least one of them is not itself a shell. A battalion is considered to be a shell when less than 50% of its maximum TOE Strength Points are attached to it, unless it is an Artillery battalion (or regiment or whatever); an artillery unit must be less than 25% of TOE strength to be a shell.
 
 <a id="rule-9-27"></a>
 
 **[9.27]**
 
-If a unit attached to a parent formation is a shell, it does not count as one of the pre-requisite lower level units necessary to allow the parent unit to qualify as a full-strength unit. For example, a division to which a maximum of three brigades may be assigned has three brigades attached to it, but two of the brigades are shells. The division itself is thus considered to bea shell.
+If a unit attached to a parent formation is a shell, it does not count as one of the pre-requisite lower level units necessary to allow the parent unit to qualify as a full-strength unit. For example, a division to which a maximum of three brigades may be assigned has three brigades attached to it, but two of the brigades are shells. The division itself is thus considered to be a shell.
 
 <a id="rule-9-28"></a>
 
@@ -1672,7 +1672,7 @@ Thus, a division shell would be considered a brigade equivalent, a brigade shell
 
 **[9.29]**
 
-First line (attached) Trucks do not count in any way towards unit organizational size or for road space stacking limits. Furthermore, Truck Convoys (unattached, see Case 9.3) that are ina hex do not count against any stacking limits, except those concerning road space, for which they do count.
+First line (attached) Trucks do not count in any way towards unit organizational size or for road space stacking limits. Furthermore, Truck Convoys (unattached, see Case 9.3) that are in a hex do not count against any stacking limits, except those concerning road space, for which they do count.
 
 <a id="rule-9-3"></a>
 
@@ -1698,7 +1698,7 @@ However, see 9.33 and 9.35.
 
 **[9.33]**
 
-A motorized unit (tank, truck, artillery, motorcycle, etc.) using a Road or Track to facilitate movement may not exceed the five point 7 Road or Track Stacking Limit by moving through a Friendly unit or units on that Track or Road. Ifa unit using a Road or Track would create such a situation it must “‘move around”’ the non-moving units, entering that hex without the Road or Track benefit. Note: some terrain is prohibited to motorized units and such units could not move off a road to “go around”? in such terrain. A unit ending its movement in a hex that it entered along a Road or Track counts against the Road/Track Stacking limit for any other motorized unit(s) using that Road/Track. For this rule, Trucks in Convoy are treated separately. See Case 9.29. Note:
+A motorized unit (tank, truck, artillery, motorcycle, etc.) using a Road or Track to facilitate movement may not exceed the five point Road or Track Stacking Limit by moving through a Friendly unit or units on that Track or Road. If a unit using a Road or Track would create such a situation it must “move around” the non-moving units, entering that hex without the Road or Track benefit. Note: some terrain is prohibited to motorized units and such units could not move off a road to “go around” in such terrain. A unit ending its movement in a hex that it entered along a Road or Track counts against the Road/Track Stacking limit for any other motorized unit(s) using that Road/Track. For this rule, Trucks in Convoy are treated separately. See Case 9.29. Note:
 
 Off-road markers are provided with the game.
 
@@ -1708,19 +1708,19 @@ They may be used to indicate units moved into a road hex without using the Road 
 
 **[9.34]**
 
-Players are not permitted to “break up” a unit in order to avoid exceeding the limits of 9.33; i.e, moving through an occupied Road/Track hex a sub-unit at a time and then recombining the subunits into the original unit. (Players should note that 9.33 and 9.34 operate to prohibit certain units from crossing escarpments by tracks if either side of that escarpment is occupied by Friendly units that would block passage as per Case 9.33).
+Players are not permitted to “break up” a unit in order to avoid exceeding the limits of 9.33; i.e., moving through an occupied Road/Track hex a sub-unit at a time and then recombining the sub-units into the original unit. (Players should note that 9.33 and 9.34 operate to prohibit certain units from crossing escarpments by tracks if either side of that escarpment is occupied by Friendly units that would block passage as per Case 9.33).
 
 <a id="rule-9-35"></a>
 
 **[9.35]**
 
-Stacking restrictions do apply during involuntary Retreats (those retreats mandated by the Close Assault CRT). A unit or stack of units may not retreat through a hex involuntarily in violation of Stacking Restrictions. However, in involuntary retreats, a stack of units (or parent formation) may be split up and retreated into different hexes (not through the same hex, though). Any portion of a unit forcéd to retreat that cannot so retreat because of Stacking Restrictions is required to ““Stand” and receive additional losses (see Case 15.82).
+Stacking restrictions do apply during involuntary Retreats (those retreats mandated by the Close Assault CRT). A unit or stack of units may not retreat through a hex involuntarily in violation of Stacking Restrictions. However, in involuntary retreats, a stack of units (or parent formation) may be split up and retreated into different hexes (not through the same hex, though). Any portion of a unit forced to retreat that cannot so retreat because of Stacking Restrictions is required to “Stand” and receive additional losses (see Case 15.82).
 
 <a id="rule-9-4"></a>
 
 #### [9.4] Unit Basic Stacking Point Values
 
-(see separate sheet) :
+(see separate sheet)
 
 <a id="rule-10-0"></a>
 
@@ -1728,7 +1728,7 @@ Stacking restrictions do apply during involuntary Retreats (those retreats manda
 
 GENERAL RULE:
 
-The six hexagons immediately surrounding a hex constitute the Zone of Control (ZOC) of any unit in that hex. However, only certain types and sizes of units exert ZOC’s. Hexes upon which a unit exerts a ZOC are called controlled hexes, and these inhibit movement of Enemy units. All units must cease movement upon entering an Enemycontrolled hex.
+The six hexagons immediately surrounding a hex constitute the Zone of Control (ZOC) of any unit in that hex. However, only certain types and sizes of units exert ZOC’s. Hexes upon which a unit exerts a ZOC are called controlled hexes, and these inhibit movement of Enemy units. All units must cease movement upon entering an Enemy-controlled hex.
 
 <a id="rule-10-1"></a>
 
@@ -1738,7 +1738,7 @@ The six hexagons immediately surrounding a hex constitute the Zone of Control (Z
 
 **[10.11]**
 
-All combat units above battalionequivalent (i.e. with more than one Stacking Point) exert a Zone of Control. In addition, if there is more than one Stacking Point in a hex even if no larger-than-battalion unit is present, the units in that hex also exert a ZOC. Truck Convoys never exert a ZOC, nor do HQ units that have fo attached combat units.
+All combat units above battalion-equivalent (i.e. with more than one Stacking Point) exert a Zone of Control. In addition, if there is more than one Stacking Point in a hex even if no larger-than-battalion unit is present, the units in that hex also exert a ZOC. Truck Convoys never exert a ZOC, nor do HQ units that have no attached combat units.
 
 <a id="rule-10-12"></a>
 
@@ -1772,7 +1772,7 @@ Assault Points do not exert a ZOC, whatever the organizational size of the unit.
 
 **[10.16]**
 
-The non-Phasing Player must inform the Phasing Player whether or nota particular unit exerts a Zone of Control if that unit could exert a Zone into a hex and a unit belonging to the Phasing Player either begins a Movement Segment in that hex or is moved into that hex.
+The non-Phasing Player must inform the Phasing Player whether or not a particular unit exerts a Zone of Control if that unit could exert a Zone into a hex and a unit belonging to the Phasing Player either begins a Movement Segment in that hex or is moved into that hex.
 
 <a id="rule-10-2"></a>
 
@@ -1800,7 +1800,7 @@ There is no cost in CP’s to enter an Enemy ZOC. However, see Section 10.3.
 
 **[10.23]**
 
-A unit must cease movement upon entering an Enemy-controlled hex. The moving unit may not exit that Enemy-controlled hex until the next Movement Segment (within that Operations Stage or in the next Operations Stage). If a unit begins a Movement Segment in an Enemycontrolled hex it may leave that ZOC, at a cost in CP’s to Break Off (8.7). Units may not be retreated into a hex in an Enemy ZOC (exception:
+A unit must cease movement upon entering an Enemy-controlled hex. The moving unit may not exit that Enemy-controlled hex until the next Movement Segment (within that Operations Stage or in the next Operations Stage). If a unit begins a Movement Segment in an Enemy-controlled hex it may leave that ZOC, at a cost in CP’s to Break Off (8.7). Units may not be retreated into a hex in an Enemy ZOC (exception:
 
 see Case 10.26).
 
@@ -1808,7 +1808,7 @@ see Case 10.26).
 
 **[10.24]**
 
-No units may be moved directly from one Enemy-controlled hex into another Enemycontrolled hex. However, terrain permitting, a unit may always “advance’”’ into an adjacent hex vacated by an Enemy unit as a result of Combat, Retreat Before Assault, or Reaction. Such advance is taken as part of movement in the ensuing Movement Segment and costs CP’s. (There is no literal Advance After Combat rule in CNA; this rule is simply an exception to the no-movementinto-Enemy-ZOC’s rule).
+No units may be moved directly from one Enemy-controlled hex into another Enemy-controlled hex. However, terrain permitting, a unit may always “advance” into an adjacent hex vacated by an Enemy unit as a result of Combat, Retreat Before Assault, or Reaction. Such advance is taken as part of movement in the ensuing Movement Segment and costs CP’s. (There is no literal Advance After Combat rule in CNA; this rule is simply an exception to the no-movement-into-Enemy-ZOC’s rule).
 
 <a id="rule-10-25"></a>
 
@@ -1820,7 +1820,7 @@ Friendly units may move through hexes adjacent to an Enemy combat unit that are 
 
 **[10.26]**
 
-For al/ movement purposes, the presence of a Friendly combat unit in a hex negates the effect of an Enemy ZOC. Friendly ZOC’s never affect Friendly units.
+For all movement purposes, the presence of a Friendly combat unit in a hex negates the effect of an Enemy ZOC. Friendly ZOC’s never affect Friendly units.
 
 <a id="rule-10-27"></a>
 
@@ -1870,7 +1870,7 @@ Players may use a special “Holding Off” Artillery Barrage to satisfy the req
 
 **[10.34]**
 
-To perform a Holding Off Barrage, a Friendly Player must Barrage an Enemy hex with at least as many Actual Barrage Strength Points (i.e., Barrage Rating x TOE Strength + 10) as there are individual non-Gun (i.e., Artillery, Anti-Tank or AA units) Enemy battalion-equivalent combat units (units with /ess than 1 Stacking Point and Gun units do not count) in that hex.
+To perform a Holding Off Barrage, a Friendly Player must Barrage an Enemy hex with at least as many Actual Barrage Strength Points (i.e., Barrage Rating × TOE Strength ÷ 10) as there are individual non-Gun (i.e., Artillery, Anti-Tank or AA units) Enemy battalion-equivalent combat units (units with less than 1 Stacking Point and Gun units do not count) in that hex.
 
 Remember, an Enemy Division may consist of, say, eleven battalion-equivalent units, so the Friendly Barraging Player would need 11 Actual Barrage Points to perform a Holding Off action against such a Division.
 
@@ -1896,7 +1896,7 @@ COMMENTARY:
 
 CNA is an operational-level simulation, and it has been the history of operational games to have combat systems of a generally simple level (cf.
 
-Panzergruppe Guderian, Battle of the Bulge, even War in Europe). However, the combat system in CNA is a multi-layered sequence consisting of several steps, all of which have been designed to take into effect not only the characteristics of the individual types of weapons (small arms fire vis a vis indirect artillery fire, etc.) but also the uniqueness of desert warfare. This imparts a tactical flavor to combat without resort to actual play-outs of combat on a tactical level. Much has been abstracted (the major abstraction being artillery ranges), but there is still a wealth of information available as to relative strengths, compositions and capabilities of the different units. Above all, we have attempted to instill a “combined arms” imperative in the combat system, with the result that unit composition is as important as actual strength. The CNA combat system requires some mathematical dexterity, but most of all it requires a good sense of organization and planning. Most Players will enter combat “‘blind,” knowing little about the Enemy. Knowing what to hold back and where to assign guns and tanks is all important.
+Panzergruppe Guderian, Battle of the Bulge, even War in Europe). However, the combat system in CNA is a multi-layered sequence consisting of several steps, all of which have been designed to take into effect not only the characteristics of the individual types of weapons (small arms fire vis a vis indirect artillery fire, etc.) but also the uniqueness of desert warfare. This imparts a tactical flavor to combat without resort to actual play-outs of combat on a tactical level. Much has been abstracted (the major abstraction being artillery ranges), but there is still a wealth of information available as to relative strengths, compositions and capabilities of the different units. Above all, we have attempted to instill a “combined arms” imperative in the combat system, with the result that unit composition is as important as actual strength. The CNA combat system requires some mathematical dexterity, but most of all it requires a good sense of organization and planning. Most Players will enter combat “blind,” knowing little about the Enemy. Knowing what to hold back and where to assign guns and tanks is all important.
 
 The Combat System may appear complex, but it is simply a matter of following the sequence and making the necessary calculations as you progress.
 
@@ -1916,7 +1916,7 @@ Combat resolution for each type of activity is discussed specifically in Section
 
 PROCEDURE:
 
-Once all movement has ceased (i.e., the Phasing Player’s movement and the non-Phasing Player’s reactions), combat may occur. During a Combat Segment, the Phasing Player must attack all Enemy-occupied hexes which have units exerting Zones of Control upon Friendly units (see Case 10.3). Any other Enemy units in hexes adjacent to Friendly units may be attacked subject to terrain restrictions on combat. After determining which units are undergoing combat, each Player decides which Gun-class units in hexes adjacent to Enemy units will be placed in a Forward position and which will be considered in a Back position (see Case 12.1). This is done “secretly,” each Player simply noting on either the TOE sheets or some other piece of paper the appropriate positions of his guns. Gun units remain in their specified positions throughout that Combat Segment. Players now engage in Barrage. Each Player decides which of his units will Barrage which Enemy hexes (see Case 12.2), noting the targets secretly on a piece of paper. Any adjacent hex containing Enemy units may be barraged. Both Players now Barrage individually, hex by hex, but casualties and Pinned results are taken after a// Barrages have been completed. Players should note here any Barrages undertaken as Holding Off actions to satisfy ZOC combat requirements (see Case 10.3).
+Once all movement has ceased (i.e., the Phasing Player’s movement and the non-Phasing Player’s reactions), combat may occur. During a Combat Segment, the Phasing Player must attack all Enemy-occupied hexes which have units exerting Zones of Control upon Friendly units (see Case 10.3). Any other Enemy units in hexes adjacent to Friendly units may be attacked subject to terrain restrictions on combat. After determining which units are undergoing combat, each Player decides which Gun-class units in hexes adjacent to Enemy units will be placed in a Forward position and which will be considered in a Back position (see Case 12.1). This is done “secretly,” each Player simply noting on either the TOE sheets or some other piece of paper the appropriate positions of his guns. Gun units remain in their specified positions throughout that Combat Segment. Players now engage in Barrage. Each Player decides which of his units will Barrage which Enemy hexes (see Case 12.2), noting the targets secretly on a piece of paper. Any adjacent hex containing Enemy units may be barraged. Both Players now Barrage individually, hex by hex, but casualties and Pinned results are taken after all Barrages have been completed. Players should note here any Barrages undertaken as Holding Off actions to satisfy ZOC combat requirements (see Case 10.3).
 
 The non-Phasing Player may now Retreat Before Assault with any of his units that were not Pinned during Barrage.
 
@@ -1926,9 +1926,9 @@ Both Players now (and secretly, again) assign their units (including forward Gun
 
 pinned Armor or Gun-class units out of combat (for whatever reason they so desire; usually ammunition costs). The strengths of these units is not considered; see Cases 15.29 and 15.8.
 
-Both sides now engage in Anti-Armor Fire, each side firing at the other’s “armor”, All results from Anti-Armor Fire are taken before proceeding to Close Assault. All Armor units assigned to Anti-Armor or Close Assault are subject to Anti-Armor Fire. Withheld armor units are not subject to such fire. Thus, tanks assigned to Close Assault roles may be destroyed during Anti-Armor Fire.
+Both sides now engage in Anti-Armor Fire, each side firing at the other’s “armor”. All results from Anti-Armor Fire are taken before proceeding to Close Assault. All Armor units assigned to Anti-Armor or Close Assault are subject to Anti-Armor Fire. Withheld armor units are not subject to such fire. Thus, tanks assigned to Close Assault roles may be destroyed during Anti-Armor Fire.
 
-After assessing losses from Anti-Armor Fire the Phasing Player engages in Close Assault against the non-Phasing Player. Only units assigned to Close Assault are used to determine the Assault Differential (however, see Case 14.26). Remember to adjust Close Assault Strengths for losses incurred from Anti-Armor Fire. Players now take casualties from Close Assault, place ‘“‘“Engaged” markers as needed and conduct any Retreats mandated by the Close Assault CRT. This concludes the Combat Segment, and the Phasing Player may now release any reserves he wishes and proceeds back to his Movement Segment (if he so desires).
+After assessing losses from Anti-Armor Fire the Phasing Player engages in Close Assault against the non-Phasing Player. Only units assigned to Close Assault are used to determine the Assault Differential (however, see Case 14.26). Remember to adjust Close Assault Strengths for losses incurred from Anti-Armor Fire. Players now take casualties from Close Assault, place “Engaged” markers as needed and conduct any Retreats mandated by the Close Assault CRT. This concludes the Combat Segment, and the Phasing Player may now release any reserves he wishes and proceeds back to his Movement Segment (if he so desires).
 
 The above sequence is general. For a complete description of all activities, consult Sections 12.0 through 15.0
 
@@ -1990,7 +1990,7 @@ A non-Phasing unit expends three CP’s if it undergoes an attack. Exception: se
 
 This will occur under the following circumstances:
 
-a. Ifit Barrages an Enemy (Phasing) unit; or
+a. If it Barrages an Enemy (Phasing) unit; or
 
 b. If it undergoes any form of Assault (Anti-Tank, Close) except Probe (2 CP’s). This includes the situation where a unit Retreats Before Assault into a Friendly hex that is later assaulted.
 
@@ -2020,13 +2020,13 @@ A Phasing unit expends fewer than 5 CP’s under the following circumstances:
 
 **[11.24]**
 
-A non-Phasing unit never expends more than fhree CP’s in combat in a given Combat Segment, regardless of what happens to it in that Segment. A Phasing unit never expends more than five CP’s in a given Combat Segment. See Case 11.27.
+A non-Phasing unit never expends more than three CP’s in combat in a given Combat Segment, regardless of what happens to it in that Segment. A Phasing unit never expends more than five CP’s in a given Combat Segment. See Case 11.27.
 
 <a id="rule-11-25"></a>
 
 **[11.25]**
 
-CP expenditures apply to a@// units in a hex, even if certain units did not participate in combat in any way. This applies to Phasing and non-Phasing units. Thus, if the Commonwealth Player Close Assaults with his entire 7th Armored Division, but chooses to withhold the Ist KRRC, the entire division expends five CP’s, including the non-participating Ist KRRC. Concurrently, if the Artillery units of the 7th Armored Division had barraged Enemy units and then the 7th Armored did nothing else, the entire division (if it were all in the same hex) would still expend 5 CP’s.
+CP expenditures apply to all units in a hex, even if certain units did not participate in combat in any way. This applies to Phasing and non-Phasing units. Thus, if the Commonwealth Player Close Assaults with his entire 7th Armored Division, but chooses to withhold the 1st KRRC, the entire division expends five CP’s, including the non-participating 1st KRRC. Concurrently, if the Artillery units of the 7th Armored Division had barraged Enemy units and then the 7th Armored did nothing else, the entire division (if it were all in the same hex) would still expend 5 CP’s.
 
 <a id="rule-11-26"></a>
 
@@ -2044,13 +2044,13 @@ A unit defending against a full (non-Probe) Close Assault in which the final Ass
 
 #### [11.3] Calculation of Combat Strengths
 
-The Combat Strengths of a unit for a given function (Assault, Anti-Tank, etc.) are stated in Actual Strength Points, which are arrived at by multiplying the TOE Strength by the Combat Rating for that particular function and then dividing this Raw Strength by fen (except for A.A). This does not apply to a unit’s Armor Protection or Vulnerability Ratings, which remain constant and are applied and used differently.
+The Combat Strengths of a unit for a given function (Assault, Anti-Tank, etc.) are stated in Actual Strength Points, which are arrived at by multiplying the TOE Strength by the Combat Rating for that particular function and then dividing this Raw Strength by ten (except for A.A). This does not apply to a unit’s Armor Protection or Vulnerability Ratings, which remain constant and are applied and used differently.
 
 <a id="rule-11-31"></a>
 
 **[11.31]**
 
-The relative strength value of units during combat (with some exceptions noted’ below) is expressed in Actual Stength Points. These Actual Points are either applied directly to a hex or unit (as in Barrage or Anti-Armor) or compared with the Enemy forces (as in Close Assauit or Probe).
+The relative strength value of units during combat (with some exceptions noted’ below) is expressed in Actual Stength Points. These Actual Points are either applied directly to a hex or unit (as in Barrage or Anti-Armor) or compared with the Enemy forces (as in Close Assault or Probe).
 
 Case 12.54 is a minor exception to this rule.
 
@@ -2058,7 +2058,7 @@ Case 12.54 is a minor exception to this rule.
 
 **[11.32]**
 
-The formula for arriving at the Actual Strength of a unit is as follows: Combat Rating x TOE Strength used + 10 = Actual Strength Points. Players should round any decimals to the nearest whole number: 11.4 = 11, 11.5 = 12.
+The formula for arriving at the Actual Strength of a unit is as follows: Combat Rating × TOE Strength used + 10 = Actual Strength Points. Players should round any decimals to the nearest whole number: 11.4 = 11, 11.5 = 12.
 
 <a id="rule-11-33"></a>
 
@@ -2066,7 +2066,7 @@ The formula for arriving at the Actual Strength of a unit is as follows: Combat 
 
 A unit that has less than .5 Actual Points (or, to state it differently, has only four or less Raw Points) has an Actual Strength of zero (0).
 
-19 However, if both sides of a Close Assault or Probe have less than fen Raw Points Players should use the Raw Points as if they were Actual Points. See also Case 15.51. Raw Points are the numbers arrived at by multiplying the Combat Rating by the TOE Strength.
+However, if both sides of a Close Assault or Probe have less than ten Raw Points Players should use the Raw Points as if they were Actual Points. See also Case 15.51. Raw Points are the numbers arrived at by multiplying the Combat Rating by the TOE Strength.
 
 <a id="rule-11-34"></a>
 
@@ -2082,9 +2082,9 @@ As an example, we will demonstrate how to determine a variety of combat strength
 
 The Axis Player wishes to use the Artillery in the 90th to Barrage the enemy; it has the 361 Artillery Battalion and the 190th Artillery Rgt. to do this.
 
-The 361 has 3 TOE points of 9-rating Barrage, or 27 Raw Points. The 190 has 3 TOE of 18 Rating Barrage plus 3 TOE points of 9-Rating Barrage, for a total of 81 Raw points (27 + 54 = 81). Thus a combined total of 108 Raw Barrage Points is available, which equals 11 Actual Barrage Points (108 + 10 = 10.8, rounded up to 11). The 90th may now Barrage with those 11 Actual Points against the enemy. The Axis Player could also split up its TOE Strength if he wishes, using 2 TOE points of the 361st (or 2 Actual Points) against one unit and the other TOE point against a different unit. There are restrictions involved, and the Section on Barrage (12.0) covers them all.
+The 361 has 3 TOE points of 9-rating Barrage, or 27 Raw Points. The 190 has 3 TOE of 18 Rating Barrage plus 3 TOE points of 9-Rating Barrage, for a total of 81 Raw points (27 + 54 = 81). Thus a combined total of 108 Raw Barrage Points is available, which equals 11 Actual Barrage Points (108 ÷ 10 = 10.8, rounded up to 11). The 90th may now Barrage with those 11 Actual Points against the enemy. The Axis Player could also split up its TOE Strength if he wishes, using 2 TOE points of the 361st (or 2 Actual Points) against one unit and the other TOE point against a different unit. There are restrictions involved, and the Section on Barrage (12.0) covers them all.
 
-Skipping to Close Assault — for demonstration purposes — we see that the 90th Leichte has seven Infantry Battalions: the entire 155th Schutzen Regt. (3 battalions), the two battalions of thé 361st Afrika Regt plus the III/225 and the III/347 Battalions. The 155th provides 42 Raw Points, the 361st provides 9 Raw Points (it would provide 18 on defense) and the two odd battalions an additional 14, for a grand total of 65 Raw Offensive Close Assault Points (excluding any Artillery firing in Assault), or 7 Actual Points (6.5 rounded up). As above, these points could be split, by dividing the TOE points, or assigning different battalions to assault different hexes, etc. Each separate Close Assault is determined individually.
+Skipping to Close Assault — for demonstration purposes — we see that the 90th Leichte has seven Infantry Battalions: the entire 155th Schutzen Regt. (3 battalions), the two battalions of the 361st Afrika Regt plus the III/225 and the III/347 Battalions. The 155th provides 42 Raw Points, the 361st provides 9 Raw Points (it would provide 18 on defense) and the two odd battalions an additional 14, for a grand total of 65 Raw Offensive Close Assault Points (excluding any Artillery firing in Assault), or 7 Actual Points (6.5 rounded up). As above, these points could be split, by dividing the TOE points, or assigning different battalions to assault different hexes, etc. Each separate Close Assault is determined individually.
 
 <a id="rule-11-36"></a>
 
@@ -2096,13 +2096,13 @@ It will behoove the Players to keep a running track of all Raw and Actual Point 
 
 **[11.37]**
 
-AA/Flak Actual Points are calculated the same as other strengths, with one major difference. As with anti-armor, close assault, and barrage calculations, multiply the TOE Strength by the AA Rating. But do not divide by ten; the raw AA Points are the Actual AA Points. Thus, an AA unit with a rating of 4 and a strength of 2 would have8 AA Points. -
+AA/Flak Actual Points are calculated the same as other strengths, with one major difference. As with anti-armor, close assault, and barrage calculations, multiply the TOE Strength by the AA Rating. But do not divide by ten; the raw AA Points are the Actual AA Points. Thus, an AA unit with a rating of 4 and a strength of 2 would have 8 AA Points.
 
 <a id="rule-11-38"></a>
 
 **[11.38]**
 
-The only combat ratings that do not use the above formula (multiplying by TOE Strength, etc.) are the Vulnerability and Armor Protection ‘ratings. These ratings are used to determine the number of gun and armor losses and are discussed in Cases 14.42 and 15.85.
+The only combat ratings that do not use the above formula (multiplying by TOE Strength, etc.) are the Vulnerability and Armor Protection ratings. These ratings are used to determine the number of gun and armor losses and are discussed in Cases 14.42 and 15.85.
 
 <a id="rule-12-0"></a>
 
@@ -2122,11 +2122,11 @@ Forward or Back. The position of a gun unit dictates whether it may coordinate f
 
 PROCEDURE:
 
-After all Targets have been designated and Barrage Points assigned to those Targets (see Case 12.23), Barrage is resolved. The effects of Barrage are simultaneous, in that all results are applied after all Barrages are completed, but each individual Target is barraged separately, in any order the Players desire. To resolve a Barrage, the Barraging Player states his Target (either by type or number, as explained in Case 12.24, or by specific unit I.D., if he has that information), states the number of Actual Barrage Points (see Case 11.32) directed at that Target and then consults the Barrage Results Table (12.6), selecting the appropriate portion depending on the type of unit being fired at (Gun, Armor, or Infantry), He then rolls two dice, combining the results such that the larger die’s result is stated first and the small die’s second (e.g., a “27’/*5’”’ is considered a “25”).
+After all Targets have been designated and Barrage Points assigned to those Targets (see Case 12.23), Barrage is resolved. The effects of Barrage are simultaneous, in that all results are applied after all Barrages are completed, but each individual Target is barraged separately, in any order the Players desire. To resolve a Barrage, the Barraging Player states his Target (either by type or number, as explained in Case 12.24, or by specific unit I.D., if he has that information), states the number of Actual Barrage Points (see Case 11.32) directed at that Target and then consults the Barrage Results Table (12.6), selecting the appropriate portion depending on the type of unit being fired at (Gun, Armor, or Infantry). He then rolls two dice, combining the results such that the larger die’s result is stated first and the small die’s second (e.g., a “2”/“5” is considered a “25”).
 
 The result is cross referenced with the Target type and the Actual Barrage Points expended. The Player then repeats the process to determine whether any trucks in the hex are affected. Results are noted, and applied at the end of the Barrage Step. The firing Player also subtracts ammunition expended as his guns are fired.
 
-Note: “Holding-off” Barrages are resolved in the same fashion as normal] Barrage (see Case 10.3).
+Note: “Holding-off” Barrages are resolved in the same fashion as normal Barrage (see Case 10.3).
 
 <a id="rule-12-1"></a>
 
@@ -2158,7 +2158,7 @@ i.e., they may combine its Barrage Strength with that of other units directed at
 
 **[12.14]**
 
-fralian units in a Forward position may co-ordinate Barrage fire only with units within the same hex.
+Italian units in a Forward position may co-ordinate Barrage fire only with units within the same hex.
 
 <a id="rule-12-15"></a>
 
@@ -2182,7 +2182,7 @@ All non-Phasing Players’ Guns in a Forward position are subject to losses from
 
 **[12.18]**
 
-Artillery placed in a Forward position may participate in Anti-Tank or Close Assault in that same Combat Segment, providing they have the necessary Ratings and Ammunition. However, Artillery participating in an Offensive Close Assault has its Vulnerability rating reduced by 50% (%) rounded up. Thus a unit with a 7 Vulnerability Rating would have a 4 Vulnerability Rating if it chose to participate in Offensive Close Assault. Note: the higher a unit’s Vulnerability Rating, the /ess vulnerable it is.
+Artillery placed in a Forward position may participate in Anti-Tank or Close Assault in that same Combat Segment, providing they have the necessary Ratings and Ammunition. However, Artillery participating in an Offensive Close Assault has its Vulnerability rating reduced by 50% (½) rounded up. Thus a unit with a 7 Vulnerability Rating would have a 4 Vulnerability Rating if it chose to participate in Offensive Close Assault. Note: the higher a unit’s Vulnerability Rating, the less vulnerable it is.
 
 <a id="rule-12-19"></a>
 
@@ -2226,19 +2226,19 @@ Except as stated in the last sentence of 12.23 the Barraging Player fires “bli
 
 **[12.31]**
 
-Artillery units may Barrage Enemy targets in any adjacent hex, regardless of terrain. Artillery units may not Barrage non-occupied hexes (however, see Case 12.5),
+Artillery units may Barrage Enemy targets in any adjacent hex, regardless of terrain. Artillery units may not Barrage non-occupied hexes (however, see Case 12.5).
 
 <a id="rule-12-32"></a>
 
 **[12.32]**
 
-No target may be barraged more than once in a Combat Segment from each adjacent enemy occupied hex. Of course, Artillery units ina Forward position may combine Barrage strengths in one Barrage against a given Target.
+No target may be barraged more than once in a Combat Segment from each adjacent enemy occupied hex. Of course, Artillery units in a Forward position may combine Barrage strengths in one Barrage against a given Target.
 
 <a id="rule-12-33"></a>
 
 **[12.33]**
 
-Certain terrain affects artillery fire in that if a Target unit is in that terrain the Column (Barrage Points) used to resolve Barrage for that unit is shifted a specific number of rows “left,”, benefitting the defender. Thus, if a towed artillery unit were being Barraged as a target in a Level Two Fortified position (Clear Terrain) by twelve Barrage Points (the 11-12 column on the Barrage CRT) the Barrage would be resolved on the 7-8 column, oe er a TT aS TT Te Ta EE because a Level Two Fortification benefits the defender two column shifts.
+Certain terrain affects artillery fire in that if a Target unit is in that terrain the Column (Barrage Points) used to resolve Barrage for that unit is shifted a specific number of rows “left,”, benefitting the defender. Thus, if a towed artillery unit were being Barraged as a target in a Level Two Fortified position (Clear Terrain) by twelve Barrage Points (the 11-12 column on the Barrage CRT) the Barrage would be resolved on the 7-8 column, because a Level Two Fortification benefits the defender two column shifts.
 
 <a id="rule-12-34"></a>
 
@@ -2260,25 +2260,25 @@ There are no Line of Sight restrictions in CNA regarding Artillery. Artillery un
 
 **[12.41]**
 
-The Artillery Barrage Table (12.6) is a CRT that covers artillery fire against personnel, Armor, Artillery and concurrent effects on Trucks. Regardless of the target (see Case 12.5) the Player will use the Artillery Barrage Table for his results,
+The Artillery Barrage Table (12.6) is a CRT that covers artillery fire against personnel, Armor, Artillery and concurrent effects on Trucks. Regardless of the target (see Case 12.5) the Player will use the Artillery Barrage Table for his results.
 
 <a id="rule-12-42"></a>
 
 **[12.42]**
 
-The Artillery Barrage Table uses a two-dice sequential read-out; i.e., a ‘3’ anda ‘4’ are 34, reading the larget die first. These die rolls comprise the columns of the Table, while the total Barrage Points applied to the Target comprise the rows of the table. The “meat” of the table — the center portion — is the results, divided according to target type.
+The Artillery Barrage Table uses a two-dice sequential read-out; i.e., a ‘3’ and a ‘4’ are 34, reading the larget die first. These die rolls comprise the columns of the Table, while the total Barrage Points applied to the Target comprise the rows of the table. The “meat” of the table — the center portion — is the results, divided according to target type.
 
 <a id="rule-12-43"></a>
 
 **[12.43]**
 
-The Player notes the number of Barrage Points being fired, adjusts the column left if necessary and rolls the two dice. He then crossreferences those two numbers under the correct target type (personnel, tanks, or artillery) and obtains the result.
+The Player notes the number of Barrage Points being fired, adjusts the column left if necessary and rolls the two dice. He then cross-references those two numbers under the correct target type (personnel, tanks, or artillery) and obtains the result.
 
 <a id="rule-12-44"></a>
 
 **[12.44]**
 
-If a result of “P” is obtained, the entire target unit is “Pinned”, Pinned units may not move for the remainder of that Combat Segment, nor may they engage in Anti-Armor Fire or Close Assault. Pinned units are subject to casualties(see Case 15.12). Place a Pinned marker on all Pinned units; remove the marker at the end of the Combat Segment. “Pin” results from Barrage do not occur againstGun-class units or Artillery HQ units.
+If a result of “P” is obtained, the entire target unit is “Pinned”. Pinned units may not move for the remainder of that Combat Segment, nor may they engage in Anti-Armor Fire or Close Assault. Pinned units are subject to casualties(see Case 15.12). Place a Pinned marker on all Pinned units; remove the marker at the end of the Combat Segment. “Pin” results from Barrage do not occur againstGun-class units or Artillery HQ units.
 
 <a id="rule-12-45"></a>
 
@@ -2316,7 +2316,7 @@ Barrage against Facilities follows all the rules of normal Barrage, with the exc
 
 **[12.53]**
 
-In barrages directed against any Facility other than a Supply Dump or Air Facility the Players use Air Bombardment Table (41.5), with the exception that they refer to thé Artillery Barrage Points column in determining the effect of the Barrage. See Case 41.3.
+In barrages directed against any Facility other than a Supply Dump or Air Facility the Players use Air Bombardment Table (41.5), with the exception that they refer to the Artillery Barrage Points column in determining the effect of the Barrage. See Case 41.3.
 
 <a id="rule-12-54"></a>
 
@@ -2352,7 +2352,7 @@ Retreat Before Assault is movement and consumes CP’s; it should not be confuse
 
 #### [13.1] Which Units May Retreat Before Assault
 
-Any non-Phasing Unit that is not Pinned may Retreat Before Assault. Units with a Cohesion Level of ~26 or worse may not Retreat Before Assault.
+Any non-Phasing Unit that is not Pinned may Retreat Before Assault. Units with a Cohesion Level of −26 or worse may not Retreat Before Assault.
 
 <a id="rule-13-2"></a>
 
@@ -2480,7 +2480,7 @@ No hex may be attacked by Anti-Armor fire more than once in a Combat Segment, bu
 
 **[14.23]**
 
-The Player directing the fire may not know whether the opposing Player actually has any armor in a hex; that is his problem to determine. If the “defending” Player has no units with Armor Protection Ratings in a hex being fired on by Anti-Armor the “attacking/firing” Player may reassign up to % (rounded down) of those Anti-Armor points to Close Assault for that Combat Segment. Only when there are no defending Armor units in a Target hex may this occur.
+The Player directing the fire may not know whether the opposing Player actually has any armor in a hex; that is his problem to determine. If the “defending” Player has no units with Armor Protection Ratings in a hex being fired on by Anti-Armor the “attacking/firing” Player may reassign up to ½ (rounded down) of those Anti-Armor points to Close Assault for that Combat Segment. Only when there are no defending Armor units in a Target hex may this occur.
 
 <a id="rule-14-24"></a>
 
@@ -2530,13 +2530,13 @@ No Anti-Armor fire may be directed from or against Phasing TOE Strength Points a
 
 ## [PDF page 22](../../source/CampaignNorthAfrica.pdf#page=22)
 
-Road or Track, or down an Escarpment uncrossed bya Track.
+Road or Track, or down an Escarpment uncrossed by a Track.
 
 <a id="rule-14-35"></a>
 
 **[14.35]**
 
-If a terrain effect shifts the Anti-Armor Strength Point Row /ower than ‘1’, use the “0” Tow.
+If a terrain effect shifts the Anti-Armor Strength Point Row lower than ‘1’, use the “0” row.
 
 <a id="rule-14-4"></a>
 
@@ -2546,25 +2546,25 @@ If a terrain effect shifts the Anti-Armor Strength Point Row /ower than ‘1’,
 
 **[14.41]**
 
-All results on the Anti-Armor CRT (see Case 14.6) are in Damage Points. Damage Points are applied to the Armor Protection Ratings of any Armor TOE Strength Points in the hex being fired upon,
+All results on the Anti-Armor CRT (see Case 14.6) are in Damage Points. Damage Points are applied to the Armor Protection Ratings of any Armor TOE Strength Points in the hex being fired upon.
 
 <a id="rule-14-42"></a>
 
 **[14.42]**
 
-The Armor Protection Rating is ,the number of Damage Points that Point can absorb before it is destroyed. All units comprising Points with an Armor Protection Rating may be affected by anti-tank fire and thus take losses because of it.
+The Armor Protection Rating is the number of Damage Points that Point can absorb before it is destroyed. All units comprising Points with an Armor Protection Rating may be affected by anti-tank fire and thus take losses because of it.
 
 <a id="rule-14-43"></a>
 
 **[14.43]**
 
-The Player undergoing Anti-Armor fire must remove at /eastas many TOE Strength Points as are affected by absorbing Damage Points.
+The Player undergoing Anti-Armor fire must remove at least as many TOE Strength Points as are affected by absorbing Damage Points.
 
 Thus, armor units with higher Armor Protection Ratings can absorb more Damage Points and are thus harder to destroy.
 
 Example: The Commonwealth Player fires five Actual Anti-Armor Strength Points into a hex containing six TOE Points of Italian M/11’s and three TOE Points of M/13’s. The Commonwealth Player rolls a 35 on the dice and earns seven Damage Points. The Axis Player must remove enough TOE Strength Points to absorb at least seven Damage Points. He therefore destroys one TOE point of M/13 (3 Armor Protection Rating) and two M/11’s, (2 Armor Protection times 2 = 4) to cover the necessary seven point absorbtion.
 
-i it tl i | i2laner | | XKM) | Wav ff 13ailittono
+II 1 12Lancr 1Spt/1 | II 1 XI(M) 133/Littorio
 
 <a id="rule-14-44"></a>
 
@@ -2576,7 +2576,7 @@ Armor losses may be taken from any units with an Armor Protection Rating in the 
 
 **[14.45]**
 
-Damage Points in excess of those necessary to destroy a//l armor units in a hex are ignored.
+Damage Points in excess of those necessary to destroy all armor units in a hex are ignored.
 
 <a id="rule-14-46"></a>
 
@@ -2694,7 +2694,7 @@ However, as in Case 15.12, such units are considered when determining percentage
 
 **[15.16]**
 
-A given Phasing unit may split its TOE Strength Points and make one Close Assault with some Points and another with the rest, or simply withhold a portion from any Offensive Close Assault. A non-Phasing Player may withhoid individual TOE Strength Points, too, but, unlike Phasing units, these Points are considered in determining percentage losses. Note: The same hex may never be Close Assaulted more than once per Combat Segment.
+A given Phasing unit may split its TOE Strength Points and make one Close Assault with some Points and another with the rest, or simply withhold a portion from any Offensive Close Assault. A non-Phasing Player may withhold individual TOE Strength Points, too, but, unlike Phasing units, these Points are considered in determining percentage losses. Note: The same hex may never be Close Assaulted more than once per Combat Segment.
 
 <a id="rule-15-17"></a>
 
@@ -2702,7 +2702,7 @@ A given Phasing unit may split its TOE Strength Points and make one Close Assaul
 
 Units with Close Assault Ratings in parentheses may use those ratings in combat only if they occupy a hex that is unoccupied by combat units.
 
-Such units do not include their TOE Strength for determining losses when they occupy a hex with combat units un/ess the “losing” Player so wishes.
+Such units do not include their TOE Strength for determining losses when they occupy a hex with combat units unless the “losing” Player so wishes.
 
 In such a case, units with parenthesized ratings may be used to absorb losses but may not absorb more than 25% of such losses. Note that if a Phasing unit Close Assaults two hexes in the same Close Assault at the same time, and one of the hexes contains solely a unit with parenthesized Defensive Close Assault Rating, that defending unit may use its parenthesized rating in that combat.
 
@@ -2712,7 +2712,7 @@ In such a case, units with parenthesized ratings may be used to absorb losses bu
 
 In a Close Assault involving only non-Phasing units with only parenthesized Close Assault Ratings, if the attacking force has a Raw Offensive Close Assault strength at least three times the defending parenthesized units’ Raw Defensive Close Assault strength the following two effects apply:
 
-® The attacking (Enemy) force ignores the first 20% losses it receives from the Close Assault; and; e If the defending parenthesized units receive a Close Assault result of Casualties of 20% or greater, any TOE Strength Points remaining after losses are assessed are captured (if the Enemy forces survive).
+• The attacking (Enemy) force ignores the first 20% losses it receives from the Close Assault; and; • If the defending parenthesized units receive a Close Assault result of Casualties of 20% or greater, any TOE Strength Points remaining after losses are assessed are captured (if the Enemy forces survive).
 
 Thus, an AA/Flak unit, for example, may be able
 
@@ -2728,13 +2728,13 @@ to hold off a small Enemy detachment, but it will most likely be overrun by anyt
 
 **[15.21]**
 
-Phasing units with Offensive Close Assault Ratings may Close Assault any Enemy units in adjacent hexes, unless Assault is prohibited by terrain (see Case 15.3). Units assigned to Anti-Armor may aot participate in Close Assault (however, see Case 14.23).
+Phasing units with Offensive Close Assault Ratings may Close Assault any Enemy units in adjacent hexes, unless Assault is prohibited by terrain (see Case 15.3). Units assigned to Anti-Armor may not participate in Close Assault (however, see Case 14.23).
 
 <a id="rule-15-22"></a>
 
 **[15.22]**
 
-The Phasing Player announces which hexes he is assaulting, and both Players determine their respective total Points, The Phasing Player states whether his attack constitutes a Close Assault or a Probe (see Case 15.9), and then each individual assault is resolved sequentially, with results being taken as they occur.
+The Phasing Player announces which hexes he is assaulting, and both Players determine their respective total Points. The Phasing Player states whether his attack constitutes a Close Assault or a Probe (see Case 15.9), and then each individual assault is resolved sequentially, with results being taken as they occur.
 
 <a id="rule-15-23"></a>
 
@@ -2754,21 +2754,21 @@ As many units from as many hexes as are adjacent to an Enemy-occupied hex may at
 
 Any number of TOE Strength Points from a unit may be assigned to a given Close Assault (see Case 15.16); however, if the units making a given Close Assault have committed less than 50% of their available TOE Strength Points, that Close Assault is automatically considered a Probe and not a Close Assault. You must Close Assault with 50% or more of your available strength (although some of those Points may be directed elsewhere) to attack with a normal Close Assault (see Section 16.0).
 
-Example: A unit with a TOE Strength of 7 uses 2 Points to assault Hex A and | Point to assault Hex B, withholding the other Point because of ammunition problems. Neither assault is a full Close Assault; both are Probes. If he used 3 Points against Hex A instead of 2, both would be considered Full Assaults, as he would have used at least 50% of his available strength somewhere.
+Example: A unit with a TOE Strength of 7 uses 2 Points to assault Hex A and 1 Point to assault Hex B, withholding the other Point because of ammunition problems. Neither assault is a full Close Assault; both are Probes. If he used 3 Points against Hex A instead of 2, both would be considered Full Assaults, as he would have used at least 50% of his available strength somewhere.
 
 <a id="rule-15-26"></a>
 
 **[15.26]**
 
-Each Player determines which of his units are participating in a given Close Assault. Each Player then determines his Actual Close Assault Strength Points, as stated in Case 15.4. The defending, non-Phasing Player now subtracts his total from that of the attacking, Phasing Player to achieve the Basic Assault Differential. Thus, if the Attacker has 6 points and the Defender eight, the Basic Assault Differential would be — 2.
+Each Player determines which of his units are participating in a given Close Assault. Each Player then determines his Actual Close Assault Strength Points, as stated in Case 15.4. The defending, non-Phasing Player now subtracts his total from that of the attacking, Phasing Player to achieve the Basic Assault Differential. Thus, if the Attacker has 6 points and the Defender eight, the Basic Assault Differential would be −2.
 
 <a id="rule-15-27"></a>
 
 **[15.27]**
 
-The Basic Assault Differential is now adjusted, where necessary, for Terrain Effects (Case 15.3), Morale (Case 15.6), or Units Size Differential (Case 15.5). These effects result in an adjustment of the Differential Co/umn (not the Differential number) either one way or the other, and the cumulative effect of all these upon the Assault Differential produces an Adjusted Assault Differential, which is then used to determine the results of the Assault. Consult the Procedure, Section 15.0.
+The Basic Assault Differential is now adjusted, where necessary, for Terrain Effects (Case 15.3), Morale (Case 15.6), or Units Size Differential (Case 15.5). These effects result in an adjustment of the Differential Column (not the Differential number) either one way or the other, and the cumulative effect of all these upon the Assault Differential produces an Adjusted Assault Differential, which is then used to determine the results of the Assault. Consult the Procedure, Section 15.0.
 
-Remember, the two dice are read sequentially (6 and 2= 62) not mathematically (6 and 2 = 8) in Assault Combat.
+Remember, the two dice are read sequentially (6 and 2 = 62) not mathematically (6 and 2 = 8) in Assault Combat.
 
 <a id="rule-15-28"></a>
 
@@ -2782,9 +2782,9 @@ In Close Assault (and Probe) only, if one Player has fewer than 5 Raw Assault Po
 
 There is a possibility that one or both Players do not allocate any units to Assault. In such cases the following occurs:
 
-° If the Defender/Non-Phasing Player, for any reason, allocates no units to an Assault ail his units in that hex automatically retreat three hexes and earn three Disorganization Points (as if it had taken 30% losses) in addition to any DP’s earned by the move.
+• If the Defender/Non-Phasing Player, for any reason, allocates no units to an Assault all his units in that hex automatically retreat three hexes and earn three Disorganization Points (as if it had taken 30% losses) in addition to any DP’s earned by the move.
 
-® If the Attacker/Phasing Player does not allocate any units to Assault there is no Assault; it is ignored. This can occur only under Case 10.31 et seq;
+• If the Attacker/Phasing Player does not allocate any units to Assault there is no Assault; it is ignored. This can occur only under Case 10.31 et seq;
 
 <a id="rule-15-3"></a>
 
@@ -2794,19 +2794,19 @@ There is a possibility that one or both Players do not allocate any units to Ass
 
 **[15.31]**
 
-The terrain which a defending unit occupies, or which an attacking unit has to cross, may increase or decrease the differential in favor of the attacker/Phasing Player. Players should consult the Terrain Effects Chart (Case 8.37) fora complete list of all effects on Assault combat.
+The terrain which a defending unit occupies, or which an attacking unit has to cross, may increase or decrease the differential in favor of the attacker/Phasing Player. Players should consult the Terrain Effects Chart (Case 8.37) for a complete list of all effects on Assault combat.
 
 <a id="rule-15-32"></a>
 
 **[15.32]**
 
-The terrain in a hex occupied by a unit is defending against full Close Assault or Probe either has vo effect on the Differential (e.g., Clear Terrain or Sand/Gravel Terrain) or it will decrease the Differential vis a vir the Attacker by a specific number of columns on. the Assault Differential Combat Results Table. Thus a unit defending ina Mountain hex against a Close Assault in which the Basic Assault Differential is + 4 will be Assaulted in the + 1 column, because there is a three column shift in favor of the Defender. (Players should note that a unit defending in a Salt Marsh hex shifts the column one in favor of the Attacker.)
+The terrain in a hex occupied by a unit is defending against full Close Assault or Probe either has no effect on the Differential (e.g., Clear Terrain or Sand/Gravel Terrain) or it will decrease the Differential vis a vir the Attacker by a specific number of columns on. the Assault Differential Combat Results Table. Thus a unit defending in a Mountain hex against a Close Assault in which the Basic Assault Differential is + 4 will be Assaulted in the + 1 column, because there is a three column shift in favor of the Defender. (Players should note that a unit defending in a Salt Marsh hex shifts the column one in favor of the Attacker.)
 
 <a id="rule-15-33"></a>
 
 **[15.33]**
 
-Assaults across certain types of hexsides also decrease or increase the Differential vis a vis the Attacker/Phasing Player; e.g., a unit attacking through a Wadi hexside has its Attack Differential decreased by one, in addition to any changes for the hex the defender is in. If any units are attacking through a given hexside, the Differential is adjusted as if a// units were attacking through that hexside.
+Assaults across certain types of hexsides also decrease or increase the Differential vis a vis the Attacker/Phasing Player; e.g., a unit attacking through a Wadi hexside has its Attack Differential decreased by one, in addition to any changes for the hex the defender is in. If any units are attacking through a given hexside, the Differential is adjusted as if all units were attacking through that hexside.
 
 <a id="rule-15-34"></a>
 
@@ -2820,25 +2820,25 @@ Motorized units may never assault up an Escarpment, even if it is crossed by a T
 
 **[15.35]**
 
-Terrain effects on Close Assault are cumulataive, with one exception. The defender may benefit from only one type of hexside (15.33) unless a unit is actually assaulting through a hexside which contains two types of terrain. The latter is quite rare, occurring mostly down in the southern areas of the game-map where some of the wadis run along slope’ hexsides. (See
+Terrain effects on Close Assault are cumulataive, with one exception. The defender may benefit from only one type of hexside (15.33) unless a unit is actually assaulting through a hexside which contains two types of terrain. The latter is quite rare, occurring mostly down in the southern areas of the game-map where some of the wadis run along slope hexsides. (See
 
 B5810-B5809).
 
-Example: A unit in a Level Two Fortification ina 23 Rough Terrain hex being assaulted through a Ridge hexside would shift the Assault Differential six columns in favor of the Defender: two for the Fortification, two for the Rough Terrain, and two for the Ridge hexside. (This is obviously a good position, one that should be assaulted only after being softened up by Barrage and Air Bombardment).
+Example: A unit in a Level Two Fortification in a Rough Terrain hex being assaulted through a Ridge hexside would shift the Assault Differential six columns in favor of the Defender: two for the Fortification, two for the Rough Terrain, and two for the Ridge hexside. (This is obviously a good position, one that should be assaulted only after being softened up by Barrage and Air Bombardment).
 
 <a id="rule-15-36"></a>
 
 **[15.36]**
 
-Assaults down slopes or down escarpments benefit the attacker. (See Case 8.37, Terrain Effects Chart). If a unit is being attacked through both an up slope and a down slope hexside (this is quite possible in some areas of the game-map), the benefit to the attacker is offset by the benefit to the defender. Thus a unit defending in a hex that is assaulted through a down slope hex (+1) and an up-Escarpment hex (~3) would have an adjustment of —2 (~3 +1 = ~2) in favor of the defender.
+Assaults down slopes or down escarpments benefit the attacker. (See Case 8.37, Terrain Effects Chart). If a unit is being attacked through both an up slope and a down slope hexside (this is quite possible in some areas of the game-map), the benefit to the attacker is offset by the benefit to the defender. Thus a unit defending in a hex that is assaulted through a down slope hex (+1) and an up-Escarpment hex (−3) would have an adjustment of −2 (−3 +1 = −2) in favor of the defender.
 
 <a id="rule-15-4"></a>
 
 #### [15.4] Combined Arms Effect on Assault
 
-The term “Combined Arms”? is used to describe the mutual support of tanks and infantry. Tanks (and tanks only — not recce or self-propelled artillery, etc.) must be supported by an equal number of infantry to be completely effective.
+The term “Combined Arms” is used to describe the mutual support of tanks and infantry. Tanks (and tanks only — not recce or self-propelled artillery, etc.) must be supported by an equal number of infantry to be completely effective.
 
-Thus, for each TOE Strength Point of tanks engaging in Close Assault, there must be an equal number of TOE Strength Point of infantry, machinegun, or heavy weapons units engaging in that Close Assault from the same hex. For every one to three TOE Strength Points of unsupported tanks, the Actual Close Assault Strength of the tanks is reduced by one, Thus, if two TOE Points of tanks, each with a Close Assault rating of 7 are assaulting unsupported, the Actual Close Assault Strength is reduced to zero. If there were four unsupported tank TOE Strength Points, their Actual Close Assault Strength would be reduced to two.
+Thus, for each TOE Strength Point of tanks engaging in Close Assault, there must be an equal number of TOE Strength Point of infantry, machinegun, or heavy weapons units engaging in that Close Assault from the same hex. For every one to three TOE Strength Points of unsupported tanks, the Actual Close Assault Strength of the tanks is reduced by one. Thus, if two TOE Points of tanks, each with a Close Assault rating of 7 are assaulting unsupported, the Actual Close Assault Strength is reduced to zero. If there were four unsupported tank TOE Strength Points, their Actual Close Assault Strength would be reduced to two.
 
 In no case may the reduction be more than four Actual Assault Points. This applies both offensively and defensively.
 
@@ -2854,13 +2854,13 @@ Regardless of the Basic Assault Differential, the organizational size (battalion
 
 If, regardless of the Basic Close Assault Differential, one side has at least twice the number of Raw Close Assault Strength Points as the other, the superior side adjusts the Assault Differential on the Combat Results Table two columns (not numbers) in its favor.
 
-Example: 24 Raw Close Assault Strength Points (2 Actual) assaults 12 Raw Close Assault Strength Points (or 1 Actual}. Normally, the differential (not taking into account any other effects) would be +1. However, because the attacker has twice the Raw strength of the defender, he would assault on the +3 Column. This adjustment always applies, regardless of any other adjustment to the differential (exception: Case 15.54).
+Example: 24 Raw Close Assault Strength Points (2 Actual) assaults 12 Raw Close Assault Strength Points (or 1 Actual). Normally, the differential (not taking into account any other effects) would be +1. However, because the attacker has twice the Raw strength of the defender, he would assault on the +3 Column. This adjustment always applies, regardless of any other adjustment to the differential (exception: Case 15.54).
 
 <a id="rule-15-52"></a>
 
 **[15.52]**
 
-If the /argest (regardless of number of units involved) unit in terms of organization of one side in an assault is bigger than the largest unit organization on the other side there will be a column shift benefitting the side with the larger unit.
+If the largest (regardless of number of units involved) unit in terms of organization of one side in an assault is bigger than the largest unit organization on the other side there will be a column shift benefitting the side with the larger unit.
 
 Unit equivalents apply here (see Case 9.2).
 
@@ -2886,7 +2886,7 @@ Brigade
 
     Division         Battalion        4
     Division         Company       8
-    Any Brigade _ Battalion        2
+    Any Brigade   Battalion        2
     Any Brigade    Company        4
     Battalion        Company       2
 
@@ -2916,19 +2916,19 @@ A complete discussion of Morale is to be found in Section 17.0.
 
 **[15.61]**
 
-Players first determine their individual Adjusted Morale Rating for that assault (Case 17.2). The Phasing/Assaulting Player then subtracts the Adjusted Morale Rating of the non-Phasing/ Defending units from that of the Phasing units. This Final Adjusted Morale number is the number by which the Assault Differential Column will be adjusted. (See Case 15.64).
+Players first determine their individual Adjusted Morale Rating for that assault (Case 17.2). The Phasing/Assaulting Player then subtracts the Adjusted Morale Rating of the non-Phasing/Defending units from that of the Phasing units. This Final Adjusted Morale number is the number by which the Assault Differential Column will be adjusted. (See Case 15.64).
 
 <a id="rule-15-62"></a>
 
 **[15.62]**
 
-A positive (+) Final Adjusted Morale Rating adjusts the Assault Differential that number of columns to the right (in favor of the Phasing Player/Attacker). A negative (—) Final Adjusted Morale Rating adjusts the Assault Differential that number of columns to the left (in favor of the non-Phasing/ Defending Player).
+A positive (+) Final Adjusted Morale Rating adjusts the Assault Differential that number of columns to the right (in favor of the Phasing Player/Attacker). A negative (−) Final Adjusted Morale Rating adjusts the Assault Differential that number of columns to the left (in favor of the non-Phasing/Defending Player).
 
 <a id="rule-15-63"></a>
 
 **[15.63]**
 
-Players should use the “largest unit”’ rule, as espoused in Case 6.27, to determine Morale Ratings for units with different Morale in the same assault.
+Players should use the “largest unit” rule, as espoused in Case 6.27, to determine Morale Ratings for units with different Morale in the same assault.
 
 <a id="rule-15-64"></a>
 
@@ -2936,15 +2936,15 @@ Players should use the “largest unit”’ rule, as espoused in Case 6.27, to 
 
 Following is an extended example of how Morale would affect a given Close Assault:
 
-a. The 15th Panzer Division (Morale of +3) and the Ariete Division (Morale of +1) are.Close Assaulting the
+a. The 15th Panzer Division (Morale of +3) and the Ariete Division (Morale of +1) are Close Assaulting the
 
-b. 2nd New Zealand Division (Morale of +1) with the Ist RNF battalion (Morale of +2) attached.
+b. 2nd New Zealand Division (Morale of +1) with the 1st RNF battalion (Morale of +2) attached.
 
-c. The Axis Divisions both have a Cohesion Level of, say, —4, which will be used to adjust their combined Morale Rating of +2 (both are divisions, so their Morale is combined and divided by the number of divisions, +3 +1 + 2 = 2), The Axis Player now uses his Cohesion Level to adjust his Morale Rating (see Case 17.2). Consulting the Morale Modification Table (17.4), he rolls a 43 at —4 Cohesion Level, obtaining a — 2 adjustment to his Morale. Axis Adjusted Morale is now zero (+2 —2=0).
+c. The Axis Divisions both have a Cohesion Level of, say, −4, which will be used to adjust their combined Morale Rating of +2 (both are divisions, so their Morale is combined and divided by the number of divisions, +3 +1 ÷ 2 = 2). The Axis Player now uses his Cohesion Level to adjust his Morale Rating (see Case 17.2). Consulting the Morale Modification Table (17.4), he rolls a 43 at −4 Cohesion Level, obtaining a −2 adjustment to his Morale. Axis Adjusted Morale is now zero (+2 −2 = 0).
 
 d. The Commonwealth Morale for the assault depends on that of the 2 NZ Division, as that is the largest unit. The 2NZ has a + 1 Morale and, say, a Cohesion Level of +2. The Commonwealth Player rolls a 63 on the Morale Modification Table, so there is no adjustment to the Morale Rating of +1.
 
-e. As the Axis Morale is zero and the Commonwealth Morale is +2, the Final Adjusted Morale Rating is —\ (Attacker minus Defender). Therefore, any assault will be modified (by Morale) one column in favor of the defender.
+e. As the Axis Morale is zero and the Commonwealth Morale is +2, the Final Adjusted Morale Rating is −1 (Attacker minus Defender). Therefore, any assault will be modified (by Morale) one column in favor of the defender.
 
 <a id="rule-15-7"></a>
 
@@ -2972,21 +2972,21 @@ Engaged, Retreat (Defender only), and Captured Possibilities. These are determin
 
 The Close Assault Combat Results Table uses two dice thrown once for each Player to determine all results as follows:
 
-a. To determine his losses, each Player consults the Differential on Ais portion of the Combat Results Table (Attacker or Defender), He then throws two dice, reading the result sequentially, the larger die first. Thus a 2 on the large die anda 5 on the small die would be a 25. The Player would look under the Differential column to find where the 25 would fall, then look to his left to find his percentage of losses. Example: The Attacker is assaulting at +3. He throws a 34 to find his percentage of loss. Looking under the +3 Differential Column in the Attacker’s portion of the Combat Results Table, we see that 34 falls in the 5% loss row. The Attacker would suffer losses of 5% (see Case 15.8).
+a. To determine his losses, each Player consults the Differential on his portion of the Combat Results Table (Attacker or Defender). He then throws two dice, reading the result sequentially, the larger die first. Thus a 2 on the large die and a 5 on the small die would be a 25. The Player would look under the Differential column to find where the 25 would fall, then look to his left to find his percentage of losses. Example: The Attacker is assaulting at +3. He throws a 34 to find his percentage of loss. Looking under the +3 Differential Column in the Attacker’s portion of the Combat Results Table, we see that 34 falls in the 5% loss row. The Attacker would suffer losses of 5% (see Case 15.8).
 
 b. The same diceroll used in (a) is now used to determine Engaged or Retreat results. However, here the dice are added together (3 + 4 = 7).
 
-Engaged results are always found on the Attacker’s portion of the Combat Results Table; Retreats on the Defender’s portion. Thus in the above example, the same 3 and 4 would now be aaded to produce a 7. As Engaged results (see Case 15.8) occur only on throws of 8, 9, 10 or 12 at that Differential, the units are not Engaged. However, if that 3 and 4 were the Defender’s dice roll, the Defender would have to Retreat one hex (or lose an additional 10%) as one-hex Retreats occur on 4,5, 6, and 7 at that Differential.
+Engaged results are always found on the Attacker’s portion of the Combat Results Table; Retreats on the Defender’s portion. Thus in the above example, the same 3 and 4 would now be added to produce a 7. As Engaged results (see Case 15.8) occur only on throws of 8, 9, 10 or 12 at that Differential, the units are not Engaged. However, if that 3 and 4 were the Defender’s dice roll, the Defender would have to Retreat one hex (or lose an additional 10%) as one-hex Retreats occur on 4, 5, 6, and 7 at that Differential.
 
-c. Using the same procedure as in (b) above, adding the dice together, each Player checks (with his individual diceroll) to see if any of his percentage losses have been Captured. Still using the +3 column, there are no Attacking unit Captured possible in the column, but there are in the +3 er eR TT Te SS ES ST Defender Column. However, the 7 would not result in a Defender Captured, as a diceroll of 2 or 3 is needed to produce Captured units.
+c. Using the same procedure as in (b) above, adding the dice together, each Player checks (with his individual diceroll) to see if any of his percentage losses have been Captured. Still using the +3 column, there are no Attacking unit Captured possible in the column, but there are in the +3 Defender Column. However, the 7 would not result in a Defender Captured, as a diceroll of 2 or 3 is needed to produce Captured units.
 
-d. If a Captured does result, this means that a percentage of the losses is captured. Thus if the Defending Player in the example we are using threw a 1 and a2 (12), he would suffer 20% losses, some of which would be Captured (the “3” of 1 + 2 = 3). When a Captured results, the Player throws one more die and consults the Prisoners Captured Results Table (15.89). In this case, if the Defender threw a 4, 50% of all his losses rounded up (the 20% of his force) would have been Captured by the Attacker. i
+d. If a Captured does result, this means that a percentage of the losses is captured. Thus if the Defending Player in the example we are using threw a 1 and a 2 (12), he would suffer 20% losses, some of which would be Captured (the “3” of 1 + 2 = 3). When a Captured results, the Player throws one more die and consults the Prisoners Captured Results Table (15.89). In this case, if the Defender threw a 4, 50% of all his losses rounded up (the 20% of his force) would have been Captured by the Attacker.
 
 <a id="rule-15-74"></a>
 
 **[15.74]**
 
-If, for some reason, botha Retreat and an Engaged result occurs in the same Close Assault, the Retreat takes priority, and the Engaged result is ignored.
+If, for some reason, both a Retreat and an Engaged result occurs in the same Close Assault, the Retreat takes priority, and the Engaged result is ignored.
 
 <a id="rule-15-75"></a>
 
@@ -3048,7 +3048,7 @@ a. The Player affected determines the percentage
 
 loss from the Assault Combat Results Table then
 
-b. Totals all Raw Combat Assault strength Points involved in the assault. The Defending/non-Phasing Player would add to. this total the Raw Assault Strength Points of any Pinned or previously retreated units in the hex. In an Overrun, a/l Defensive units withheld for any reason are added in.
+b. Totals all Raw Combat Assault strength Points involved in the assault. The Defending/non-Phasing Player would add to this total the Raw Assault Strength Points of any Pinned or previously retreated units in the hex. In an Overrun, all Defensive units withheld for any reason are added in.
 
 c. Multiply the percentage of loss times the Total Raw Strength Points. The Attacker rounds up to the nearest whole number, while the Defender rounds down (but see Case 15.77). Thus a 35.1 would be 36 points for the Attacker but 35 for the Defender. In an overrun, 1.1 Defender Points would equal 2. Defenders should remember to add in any loss percentage they must take for hexes not retreated (see Case 15.82).
 
@@ -3066,7 +3066,7 @@ Guns (i.e., Artillery, Anti-Tank units, etc.) take losses in Close Assault under
 
 a. If the Defending units are Overrun all defending guns, whether Forward or Back, add their Defensive Close Assault Points (if any) to the total for determination of percentage lost. Such units may be used to absorb losses as in Case 15.83.
 
-b.. Guns that are Forward are subject to losses, based on their Vulnerability Rating. The affected Player must remove at least 50% as many Vulnerability Points of Forward Guns as he has lost Raw Strength Points in that Assault, with the provision that if at least one Raw Close Assault Point is lost then at least one Vulnerability Point must be removed (see Case 14.42; Vulnerability uses the same mechanics as Armor Protection). AA/Flak units are not affected by this rule.
+b. Guns that are Forward are subject to losses, based on their Vulnerability Rating. The affected Player must remove at least 50% as many Vulnerability Points of Forward Guns as he has lost Raw Strength Points in that Assault, with the provision that if at least one Raw Close Assault Point is lost then at least one Vulnerability Point must be removed (see Case 14.42; Vulnerability uses the same mechanics as Armor Protection). AA/Flak units are not affected by this rule.
 
 c. In addition to (a), if there is an Overrun situation, all defending guns are subject to Vulnerability losses, as in (b). Vulnerability losses are taken after percentage losses (a).
 
@@ -3090,7 +3090,7 @@ b. Take the Captured percentage of those TOE Strength Points (a);
 
 c. Playerse may use any type of TOE Strength Points to satisfy the Captured percentage, remembering that the percentage is taken of Raw Assault Points (either Offensive or Defensive, depending on the situation), not TOE Strength Points (see Case 15.83 for the mechanics of taking losses).
 
-a cA TEI aS SLI SEEN ODO ASSIA SSC Seach
+
 
 d. Captured infantry-type becomes Prisoner Points, one Prisoner Point for each TOE Strength Point. Captured Guns and/or Tanks may be taken and used by the Enemy as they see fit (see Section 28.0, on Prisoners).
 
@@ -3104,7 +3104,7 @@ If any Player’s losses amount to 30% or more of the TOE Strength Points commit
 
 **[15.88]**
 
-A Player may always voluntarily Surrender his units, rather than have them slaughtered. Furthermore, units. out of Ammunition or with a —17 or worse Cohesion Level that are assaulted automatically Surrender (see also Case 17.25).
+A Player may always voluntarily Surrender his units, rather than have them slaughtered. Furthermore, units out of Ammunition or with a —17 or worse Cohesion Level that are assaulted automatically Surrender (see also Case 17.25).
 
 <a id="rule-15-89"></a>
 
@@ -3120,7 +3120,7 @@ Prisoners Captured Results Tables (See Charts and Tables)
 
 **[15.91]**
 
-A Probe is any Close Assault conducted (by the Phasing Player) with less than 50% of his - available TOE Strength Points participating in that — or another — attack (see Case 10.31 and 15.25).
+A Probe is any Close Assault conducted (by the Phasing Player) with less than 50% of his available TOE Strength Points participating in that — or another — attack (see Case 10.31 and 15.25).
 
 <a id="rule-15-92"></a>
 
@@ -3132,7 +3132,7 @@ A Probe may be conducted with any number of units, within the restrictions of Ca
 
 **[15.93]**
 
-All combat results are the same for both sides, with the exception that all Engaged results are ignored, and the units in the Probe — both offense and defense — are notin Contact.
+All combat results are the same for both sides, with the exception that all Engaged results are ignored, and the units in the Probe — both offense and defense — are not in Contact.
 
 <a id="rule-15-94"></a>
 
@@ -3144,7 +3144,7 @@ The “Probing” Player does not have to announce that his assault is a Probe u
 
 **[15.95]**
 
-Ifal/ Probing units are Recce-type units, any losses from Close Assault to the Probing units are reduced by 10%.
+If all Probing units are Recce-type units, any losses from Close Assault to the Probing units are reduced by 10%.
 
 <a id="rule-15-96"></a>
 
@@ -3156,31 +3156,31 @@ AN EXAMPLE OF COMBAT
 
 The following is an extended example of a hypothetical combat. It should clarify much of the preceding sections, which rules, until actually applied, may seem somewhat convoluted and mystical.
 
-The Commonwealth Player, in Hex “A”, has an Armored Brigade Group containing one battalion of Stuarts (TOE Strength of 8), one battalion of Crusader II’s (TOE Strength of 7), one motorized infantry battalion (TOE Strength of 5), an Anti-Tank Regiment of 2-pounders (TOE Strength of 6), and a regiment of 25-pounder Artillery (TOE Strength of 6). The brigade has a Basic Morale of +1 anda Cohesion Level of — 3. The terrain in the hex is Rough.
+The Commonwealth Player, in Hex “A”, has an Armored Brigade Group containing one battalion of Stuarts (TOE Strength of 8), one battalion of Crusader II’s (TOE Strength of 7), one motorized infantry battalion (TOE Strength of 5), an Anti-Tank Regiment of 2-pounders (TOE Strength of 6), and a regiment of 25-pounder Artillery (TOE Strength of 6). The brigade has a Basic Morale of +1 and a Cohesion Level of — 3. The terrain in the hex is Rough.
 
-The Axis Player has two forces, one in Hex “B”’ and one in Hex ‘“‘C”, In Hex “B” is a Kampfgruppe (Brigade) consisting of a battalion of 8 TOE Points of PzIII Specials (Tanks), two battalions of infantry (each with TOE Strength of 7), and a regiment of 105mm Guns (TOE Strength of 6). In the adjacent hex (“C”) is a small force consisting of one infantry battalion (TOE Strength of
+The Axis Player has two forces, one in Hex “B” and one in Hex “C”. In Hex “B” is a Kampfgruppe (Brigade) consisting of a battalion of 8 TOE Points of PzIII Specials (Tanks), two battalions of infantry (each with TOE Strength of 7), and a regiment of 105mm Guns (TOE Strength of 6). In the adjacent hex (“C”) is a small force consisting of one infantry battalion (TOE Strength of
 
 7) and a battery of 105mm Guns (TOE Strength of 4). The Axis Basic Morale is +2, with a Cohesion Level of —2. The Axis Player’s units are all German, and he is the Phasing Player. He attacks.
 
-(Note that the given Cohesion Levels include the Capability Points expended for the at- 25 tack/defense.) The Axis Player, wishing to get full use from his two Artillery units, places both of them in Forward position. The Commonwealth Player, having enough Anti-Tank strength with his two tank battalions and anti-tank regiment, decides not to use his 25-pounders in an Anti-Tank role and places them Back, for protection. Both Players now choose their targets for Barrage. The Axis Player, noting the Commonwealth anti-tank strength (he knows there are two tank battalions and two gun units) decides to direct his full Barrage against one of the Tank Battalions. He thus totals his Barrage Points which can be combined because his Guns are Forward, (ten 105’s — Barrage Rating 9 — at a TOE Strength of 10 = 90 Raw Barrage Points) and finds he has 9 Actual Barrage Points. The Commonwealth Player, with six 25-pounders (Barrage Rating of 8) will use all 5 Actual Barrage Points (6 x 8 = 48, or 5) against one battalion of infantry (as he fears the Assault more than the Anti-Armor fire — a guess, really, as to the Axis intentions — and the Infantry unit is an easier target). Both Barrage simultaneously, adjusting for terrain (the Axis units are all in Clear Terrain.) The Axis Player Barrages, using the “7,8” column on the Barrage Table (adjusting from “9,10”’ because of the Rough Terrain). He needs a roll of 36 or lower to pin the Tank battalion and he throws a 25. The result is that his target, which turns out to be the battalion of Stuarts, is Pinned and may not participate in any further combat.
+(Note that the given Cohesion Levels include the Capability Points expended for the attack/defense.) The Axis Player, wishing to get full use from his two Artillery units, places both of them in Forward position. The Commonwealth Player, having enough Anti-Tank strength with his two tank battalions and anti-tank regiment, decides not to use his 25-pounders in an Anti-Tank role and places them Back, for protection. Both Players now choose their targets for Barrage. The Axis Player, noting the Commonwealth anti-tank strength (he knows there are two tank battalions and two gun units) decides to direct his full Barrage against one of the Tank Battalions. He thus totals his Barrage Points which can be combined because his Guns are Forward, (ten 105’s — Barrage Rating 9 — at a TOE Strength of 10 = 90 Raw Barrage Points) and finds he has 9 Actual Barrage Points. The Commonwealth Player, with six 25-pounders (Barrage Rating of 8) will use all 5 Actual Barrage Points (6 × 8 = 48, or 5) against one battalion of infantry (as he fears the Assault more than the Anti-Armor fire — a guess, really, as to the Axis intentions — and the Infantry unit is an easier target). Both Barrage simultaneously, adjusting for terrain (the Axis units are all in Clear Terrain.) The Axis Player Barrages, using the “7,8” column on the Barrage Table (adjusting from “9,10” because of the Rough Terrain). He needs a roll of 36 or lower to pin the Tank battalion and he throws a 25. The result is that his target, which turns out to be the battalion of Stuarts, is Pinned and may not participate in any further combat.
 
-The Axis Player throws again rolling a “6”. This results in two Truck Points destroyed although the infantry they are transporting is unharmed. The Commonwealth Barrage, on the “5,6”’ row results in No Effect when the Commonwealth Player rolls a 61. Note that no defending trucks are present so no second roll is necessary. Both Players now deduct any Ammunition expended.
+The Axis Player throws again rolling a “6”. This results in two Truck Points destroyed although the infantry they are transporting is unharmed. The Commonwealth Barrage, on the “5,6” row results in No Effect when the Commonwealth Player rolls a 61. Note that no defending trucks are present so no second roll is necessary. Both Players now deduct any Ammunition expended.
 
-The Commonwealth Player decides not to Retreat Before Assault with any of his units, and the Players now assign their units to either Anti-Armor or Close Assault (or nothing). The Axis Player assigns five points (of his 8 available) of his PzIII Specials to Anti-Armor and all three of his infantry battalions to Close Assault. He does not use his Artillery for Assault as he wishes to save ammunition. The Commonwealth Player -assigns his Infantry battalion to Defend against the Assault and puts his Crusaders into that Assault.
+The Commonwealth Player decides not to Retreat Before Assault with any of his units, and the Players now assign their units to either Anti-Armor or Close Assault (or nothing). The Axis Player assigns five points (of his 8 available) of his PzIII Specials to Anti-Armor and all three of his infantry battalions to Close Assault. He does not use his Artillery for Assault as he wishes to save ammunition. The Commonwealth Player assigns his Infantry battalion to Defend against the Assault and puts his Crusaders into that Assault.
 
 His Stuarts are pinned and cannot participate, but he does use his Anti-Tank guns for Anti-Armor Fire. His artillery is Back and may not participate in either Anti-Armor or Close Assault.
 
-The Axis Player has 3 Anti-Armor Points (5 TOE Points of PzI[ISpec. with an Anti-Tank rating of 5 x 6 = 30, or 3 Actual). The Commonwealth Player has only 2 (his 6 TOE Points of 2-pounder Anti-Tank, rating of 4 = 24, or 2 Actual). If his Stuarts had not been Pinned, they could have aided his Anti-Armor effort. Both Players now fire simultaneously. The Axis Player rolls a 51, and the, result on the Anti-Armor CRT is a “4”. This means that the Commonwealth Player must remove enough Crusader TOE Points to absorb 4 Armor Protection Points. (He cannot use his Stuarts as they have been pinned and do not enter into Anti-Armor loss calculation). As Crusader II’s have an Armor Protection Rating of 3, he must remove 2 TOE Points of Crusaders to absorb the loss. Likewise, the Commonwealth Player fire Anti-Armor, rolls a 55, resulting in a 3. Each Pzlill Special has an Armor Rating of 4, so the Axis Player removes 1 TOE of PzIII Specials (taking them from those tanks assigned to Anti-Armor, rather than upset his Assault power.) Both Players now determine their Assault Differentials. The Attacking Axis has 42 Raw Points
+The Axis Player has 3 Anti-Armor Points (5 TOE Points of PzIIISpec. with an Anti-Tank rating of 5 × 6 = 30, or 3 Actual). The Commonwealth Player has only 2 (his 6 TOE Points of 2-pounder Anti-Tank, rating of 4 = 24, or 2 Actual). If his Stuarts had not been Pinned, they could have aided his Anti-Armor effort. Both Players now fire simultaneously. The Axis Player rolls a 51, and the, result on the Anti-Armor CRT is a “4”. This means that the Commonwealth Player must remove enough Crusader TOE Points to absorb 4 Armor Protection Points. (He cannot use his Stuarts as they have been pinned and do not enter into Anti-Armor loss calculation). As Crusader II’s have an Armor Protection Rating of 3, he must remove 2 TOE Points of Crusaders to absorb the loss. Likewise, the Commonwealth Player fire Anti-Armor, rolls a 55, resulting in a 3. Each PzIII Special has an Armor Rating of 4, so the Axis Player removes 1 TOE of PzIII Specials (taking them from those tanks assigned to Anti-Armor, rather than upset his Assault power.) Both Players now determine their Assault Differentials. The Attacking Axis has 42 Raw Points
 
 ## [PDF page 26](../../source/CampaignNorthAfrica.pdf#page=26)
 
-from Infantry (7 x 2 x 3 = 42) and 21 Raw from his tanks (7 x 3 = 21) for a total of 63 Raw Points, or 6 Actual. As he has 21 Infantry TOE Points and only 3 Tank TOE Points, he has no problems with Combined Arms effects on Assault.
+from Infantry (7 × 2 × 3 = 42) and 21 Raw from his tanks (7 × 3 = 21) for a total of 63 Raw Points, or 6 Actual. As he has 21 Infantry TOE Points and only 3 Tank TOE Points, he has no problems with Combined Arms effects on Assault.
 
-The Commonwealth Player has 10 Raw Infantry Points (5 x 2 = 10) plus 28 from his Crusaders (7 x 4 = 28) for a total of 38, for a 4 Actual.
+The Commonwealth Player has 10 Raw Infantry Points (5 × 2 = 10) plus 28 from his Crusaders (7 × 4 = 28) for a total of 38, for a 4 Actual.
 
 However, as he has two more Tank TOE Points than Infantry (7 to 5), he subtracts 1 Actual Point for Combined Arms Effects. The Basic Differential is thus 6 to 3, or +3 for the Axis.
 
-Each Player now checks for his actual Morale at time of Assault. The Axis Player has a +2 Basic Morale with a Cohesion Level of — 2; he consults the Morale Modification Table, throws a 21, and gets a No Change to his Basic Morale. So his Adjusted Morale is +2. The Commonwealth Player has a Basic Morale of + ! with a Cohesion Level of — 3, Using his —3 Cohesion he also consults the Morale Modifier Table, throwing a 53. This results in a modification to his Morale of ~ 2, for an Adjusted Morale of —1. Comparing his Morale to that of the Axis Player shows a Finalf Adjusted Morale of +3 (+2 — [~1] = +3). This +3 means that the Axis Player will adjust the Assault Differential Column three in his favor. However, the Commonwealth units are in Rough Terrain, which is a two-column adjustment in their behalf, so the final column adjustment is +1 for the Axis.
+Each Player now checks for his actual Morale at time of Assault. The Axis Player has a +2 Basic Morale with a Cohesion Level of — 2; he consults the Morale Modification Table, throws a 21, and gets a No Change to his Basic Morale. So his Adjusted Morale is +2. The Commonwealth Player has a Basic Morale of +1 with a Cohesion Level of — 3. Using his —3 Cohesion he also consults the Morale Modifier Table, throwing a 53. This results in a modification to his Morale of —2, for an Adjusted Morale of —1. Comparing his Morale to that of the Axis Player shows a Finalf Adjusted Morale of +3 (+2 — [—1] = +3). This +3 means that the Axis Player will adjust the Assault Differential Column three in his favor. However, the Commonwealth units are in Rough Terrain, which is a two-column adjustment in their behalf, so the final column adjustment is +1 for the Axis.
 
 (There is no question of a unit Size/Organizational Difference here.) Thus, with a Basic Differential of +3, and a one-column adjustment for the Axis, the assault takes place on the +4 Column.
 
@@ -3194,11 +3194,11 @@ This means he has lost 2 Points (Vulnerability) of Artillery. As each 105mm Gun 
 
 The Commonwealth Player now determines his losses. He used 38 Raw Points; but he also has Pinned Stuarts, which must be included in the total.
 
-There are 8 TOE of these, with a Defensive Assault Rating of 4, for a total of 32 Raw, for a Grand Total of 70 Raw Assault Points. His losses are 15%, or 10.5 Raw Points, rounded down to 10. Of these, 33% are captured, or, rounding upwards, 4 Raw Points Captured. The Commonwealth Player has 2 Infantry TOE Points Captured (to absorb the 4), and eliminates | TOE of Stuart Tanks (4 Raw) and 1 more Infantry Point (2 Raw) to satisfy the 10 Points lost. He then Retreats his entire Force one hex, rather than incur additional losses.
+There are 8 TOE of these, with a Defensive Assault Rating of 4, for a total of 32 Raw, for a Grand Total of 70 Raw Assault Points. His losses are 15%, or 10.5 Raw Points, rounded down to 10. Of these, 33% are captured, or, rounding upwards, 4 Raw Points Captured. The Commonwealth Player has 2 Infantry TOE Points Captured (to absorb the 4), and eliminates 1 TOE of Stuart Tanks (4 Raw) and 1 more Infantry Point (2 Raw) to satisfy the 10 Points lost. He then Retreats his entire Force one hex, rather than incur additional losses.
 
 He has had about 150 men killed, about 300 men captured, and lost 5 Stuart and 10 Crusader Tanks. He has also lost his position.
 
-The Commonwealth suffers no additional losses to his Cohesion Level, aside from those earned in moving the one hex (to Retreat), However, the Axis Player earns three Reorganization Points for pushing the Commonwealth Player out of the hex.
+The Commonwealth suffers no additional losses to his Cohesion Level, aside from those earned in moving the one hex (to Retreat). However, the Axis Player earns three Reorganization Points for pushing the Commonwealth Player out of the hex.
 
 <a id="rule-16-0"></a>
 
@@ -3238,7 +3238,7 @@ The Phasing Player subtracts — or rather detaches — TOE Strength Points from
 
 **[16.13]**
 
-No more than 2 TOE Strength Points may be assigned as Patrol Points from any one hex, regardless of the number of units in that hex..
+No more than 2 TOE Strength Points may be assigned as Patrol Points from any one hex, regardless of the number of units in that hex.
 
 <a id="rule-16-14"></a>
 
@@ -3278,7 +3278,7 @@ In any Operations Stage that a Phasing Player does not engage in Anti-Armor Comb
 
 **[16.22]**
 
-Patrol. Points may reconnoiter any Enemy-occupied hex within five hexes of the hex the Patrol Points originate from. The five-hex path may not include any terrain impassable to the units in the patrol (see Case 16.11), nor may they pass through an Enemy-controlled or occupied hex other than a hex in the Zone of Control ofthe unit being reconnoitered.
+Patrol Points may reconnoiter any Enemy-occupied hex within five hexes of the hex the Patrol Points originate from. The five-hex path may not include any terrain impassable to the units in the patrol (see Case 16.11), nor may they pass through an Enemy-controlled or occupied hex other than a hex in the Zone of Control of the unit being reconnoitered.
 
 <a id="rule-16-3"></a>
 
@@ -3288,7 +3288,7 @@ Patrol. Points may reconnoiter any Enemy-occupied hex within five hexes of the h
 
 **[16.31]**
 
-Both Players — the Patroller and the Patrollee — must check for any possible combat losses from Patrol action, However, each Player checks at a different time.
+Both Players — the Patroller and the Patrollee — must check for any possible combat losses from Patrol action. However, each Player checks at a different time.
 
 <a id="rule-16-32"></a>
 
@@ -3302,9 +3302,9 @@ AA/Flak and Engineer units are not combat units for this purposes.
 
 **[16.33]**
 
-The Phasing Player now rolls one die and consults the Patrol Survival Table. If ¢// his Patrol Points are from Recce units he subtracts one from the die roll. Any losses — in TOE Strength/Patrol Points eliminated or captured by the non-Phasing Player (including trucks) — are deducted immediately (Phasing Player’s choice as to unit type), Captured Points become Prisoner Points.
+The Phasing Player now rolls one die and consults the Patrol Survival Table. If all his Patrol Points are from Recce units he subtracts one from the die roll. Any losses — in TOE Strength/Patrol Points eliminated or captured by the non-Phasing Player (including trucks) — are deducted immediately (Phasing Player’s choice as to unit type), Captured Points become Prisoner Points.
 
-Ifno Patrol Points survive, the Phasing Player goes no further; he gets no information.
+If no Patrol Points survive, the Phasing Player goes no further; he gets no information.
 
 <a id="rule-16-34"></a>
 
@@ -3330,7 +3330,7 @@ Each Player may use Dummy Tank Formations. These are the equivalent of Tank batt
 
 **[16.42]**
 
-To bring a Dummy Tank battalion into play, a Player must expend 10 Stores, which must be present in the hex in which the Dummy is “placed.’? Dummy Tank battalions are placed in the Construction Segment. There are no actual counters for Dummy Tanks.
+To bring a Dummy Tank battalion into play, a Player must expend 10 Stores, which must be present in the hex in which the Dummy is “placed.” Dummy Tank battalions are placed in the Construction Segment. There are no actual counters for Dummy Tanks.
 
 <a id="rule-16-43"></a>
 
@@ -3374,13 +3374,13 @@ The Reconnaissance Table (16.7) results are expressed in terms of the number of 
 
 **[16.51]**
 
-The non-Phasing Player must reveal the following information about units: historical designation (e.g., 1/8 Panzer Battalion), type of unit (mechanized infantry, armored cars, etc.), whether the unit is motorized or not, and the exact TOE Strength within two of the actual strength at the time of the Patrol.
+The non-Phasing Player must reveal the following information about units: historical designation (e.g., I/8 Panzer Battalion), type of unit (mechanized infantry, armored cars, etc.), whether the unit is motorized or not, and the exact TOE Strength within two of the actual strength at the time of the Patrol.
 
 <a id="rule-16-52"></a>
 
 **[16.52]**
 
-The non-Phasing Player may choose the ‘units in a hex about which he will reveal the information listed in Case 16.51, if more of his units are in.the hex than he is required to give information about (exceptions: see Case 16.53, 16.54, and 16.55).
+The non-Phasing Player may choose the units in a hex about which he will reveal the information listed in Case 16.51, if more of his units are in the hex than he is required to give information about (exceptions: see Case 16.53, 16.54, and 16.55).
 
 <a id="rule-16-53"></a>
 
@@ -3424,7 +3424,7 @@ The Phasing Player may specifically list units about which he does not wish to r
 
 GENERAL RULE:
 
-The Morale Rule in CNA attempts to quantify a facet of combat that is so. subjective that it virtually defies all such attempts. The result: subjective opinion plays an important part in what is otherwise a highly objective game. In any case, the Morale rules combine the elements of a Basic Morale Rating (representing initial training, fitness, enthusiasm, secondary command capability, etc.), which is a fixed number (with one exception; see Case 17.3), with the effects of constant campaigning and victory or defeat. The Cohesion Level of a unit is used to raise or lower the Morale Rating of a unit at the instant of Close Assault.
+The Morale Rule in CNA attempts to quantify a facet of combat that is so subjective that it virtually defies all such attempts. The result: subjective opinion plays an important part in what is otherwise a highly objective game. In any case, the Morale rules combine the elements of a Basic Morale Rating (representing initial training, fitness, enthusiasm, secondary command capability, etc.), which is a fixed number (with one exception; see Case 17.3), with the effects of constant campaigning and victory or defeat. The Cohesion Level of a unit is used to raise or lower the Morale Rating of a unit at the instant of Close Assault.
 
 This adjusted Morale Rating is then compared with that of the opposing Player to adjust the Assault Differential one way or the other.
 
@@ -3434,7 +3434,7 @@ CASES:
 
 #### [17.1] Unit Basic Morale Ratings
 
-Each unit in the game has a Basic Morale Rating, listed on its OA Sheet, which, with the exception of Training (Case 17.3), never changes (although it may be adjusted by Cohesion for individual assaults). The Morale Ratings run from +3 to —3. The Basic Morale Rating of a battalion (or brigade) is always that of its assigned Parent Formation, unless the unit has been attached to another force or has been out onits own.
+Each unit in the game has a Basic Morale Rating, listed on its OA Sheet, which, with the exception of Training (Case 17.3), never changes (although it may be adjusted by Cohesion for individual assaults). The Morale Ratings run from +3 to —3. The Basic Morale Rating of a battalion (or brigade) is always that of its assigned Parent Formation, unless the unit has been attached to another force or has been out on its own.
 
 <a id="rule-17-2"></a>
 
@@ -3452,21 +3452,21 @@ Every time a unit is involved in a Close Assault (or Probe) its Basic Morale Rat
 
 In order to determine the effect of a unit’s Cohesion Level on its Basic Morale Rating, the Players use the Morale Modification Table (17.4).
 
-This is another table that uses a two-dice sequential read out (11-66), with the diceroll taking up the “‘center” of the Table. In this case, the Cohesion Level of the unit is on the left, comprising the rows of the Table, while the Morale Modifier — the number the Player is rolling for — is on the top of the Table, comprising the columns. Example: A unit has a Basic Morale Rating of +1. It goes into an Assault with a Cohesion Level of —4. The Player consults the Morale Modification Table and throws two dice, getting a 42. Locating the row for —4 Cohesion, the Player reads across until he finds the column in which a diceroll of 42 is located. That roll is in the —2 column, so the Morale Modifier is —2, and the Basic Morale is adjusted by that number (+1 —~2 = —1). The unit’s Adjusted Morale Rating for that Assault is -1.
+This is another table that uses a two-dice sequential read out (11-66), with the diceroll taking up the “center” of the Table. In this case, the Cohesion Level of the unit is on the left, comprising the rows of the Table, while the Morale Modifier — the number the Player is rolling for — is on the top of the Table, comprising the columns. Example: A unit has a Basic Morale Rating of +1. It goes into an Assault with a Cohesion Level of —4. The Player consults the Morale Modification Table and throws two dice, getting a 42. Locating the row for —4 Cohesion, the Player reads across until he finds the column in which a diceroll of 42 is located. That roll is in the —2 column, so the Morale Modifier is —2, and the Basic Morale is adjusted by that number (+1 —2 = —1). The unit’s Adjusted Morale Rating for that Assault is —1.
 
-27
+
 
 <a id="rule-17-23"></a>
 
 **[17.23]**
 
-The maximum Adjusted Morale Rating a unit can ever have is +3, and the minimum — 3, regardless of what mathematical possibilities occur. Thus a unit with a +2 Basic Morale Rating that earns a + 4 modifier does not get an Adjusted Rating of +6, but just +3 (exception: see Case 17,28).
+The maximum Adjusted Morale Rating a unit can ever have is +3, and the minimum — 3, regardless of what mathematical possibilities occur. Thus a unit with a +2 Basic Morale Rating that earns a + 4 modifier does not get an Adjusted Rating of +6, but just +3 (exception: see Case 17.28).
 
 <a id="rule-17-24"></a>
 
 **[17.24]**
 
-Ail Cohesion Levels of ~— 17 or worse use the “- 17 et seq’? row. All Cohesion Levels of +8 or higher use the “ + 8”’ row.
+All Cohesion Levels of —17 or worse use the “—17 et seq” row. All Cohesion Levels of +8 or higher use the “+8” row.
 
 <a id="rule-17-25"></a>
 
@@ -3480,11 +3480,11 @@ The farthest column on the right is the Surrender column. If a combination of Co
 
 If a unit or a Formation with a Basic Morale (individual or combined) of + 1 or better is involved in a Morale Adjustment computation, such unit follows the Morale Adjustment Table normally with one exception: it ignores all Surrenders (treating them as a —4 adjustment).
 
-However, it does not ignore the “Surrender” it one of the following is in effect:
+However, it does not ignore the “Surrender” if one of the following is in effect:
 
-a. The unit has a Cohesion Level of ~11 or worse; or
+a. The unit has a Cohesion Level of —11 or worse; or
 
-b. The Enemy unit(s) has af least 3 times the Strength (Enemy Raw Offensive Assault to Friendly Raw Defensive Strength).
+b. The Enemy unit(s) has at least 3 times the Strength (Enemy Raw Offensive Assault to Friendly Raw Defensive Strength).
 
 <a id="rule-17-27"></a>
 
@@ -3494,11 +3494,11 @@ It is possible that a given Player has units of different Cohesion Levels in the
 
 The method of determining the applicable Cohesion Level is the Largest Unit Rule, discussed in
 
-    Case 6.27,                               re
+Case 6.27.
 
-i XXKX | Rommel
+XXXX 0 Rommel
 
-| DAK
+DAK
 
 <a id="rule-17-28"></a>
 
@@ -3514,7 +3514,7 @@ Several of the Commonwealth units arrived in Egypt ill-prepared to fight a deser
 
 Therefore, their Morale Rating on arrival is lower than their assigned Basic Morale. In order to reach their assigned Basic Morale they must undergo Training.
 
-To forestall questions on the subject, only Commonwealth units must undergo training for a variety of reasons. Most German units had already undergone considerable combat before arriving in Africa, and, although they were no more desertacclimated than any other forces, this previous experience counted for much, in the designers’ minds. As for the Italians, most of these units had served in Africa, had seen, combat, or are of too low a designated morale to bother with training.
+To forestall questions on the subject, only Commonwealth units must undergo training for a variety of reasons. Most German units had already undergone considerable combat before arriving in Africa, and, although they were no more desert-acclimated than any other forces, this previous experience counted for much, in the designers’ minds. As for the Italians, most of these units had served in Africa, had seen combat, or are of too low a designated morale to bother with training.
 
 Those Commonwealth units designated for Training are based on unit descriptions and fitness reports in the various sources.
 
@@ -3522,7 +3522,7 @@ Those Commonwealth units designated for Training are based on unit descriptions 
 
 **[17.31]**
 
-Units that are in need of Training have, on their OA Sheets, two Basic Morale Ratings. The rating in parentheses is the Untrained Rating: the other Rating is the maximum level of Training and Experience that that unit may reach, through Training.
+Units that are in need of Training have, on their OA Sheets, two Basic Morale Ratings. The rating in parentheses is the Untrained Rating; the other Rating is the maximum level of Training and Experience that that unit may reach, through Training.
 
 <a id="rule-17-32"></a>
 
@@ -3532,7 +3532,7 @@ A Commonwealth unit undergoes Training in any one of three areas: Cairo (any one
 
 ## [PDF page 28](../../source/CampaignNorthAfrica.pdf#page=28)
 
-hex), or Amiriya, Abougir or Deghelia.
+hex), or Amiriya, Abouqir or Deghelia.
 
 <a id="rule-17-33"></a>
 
@@ -3552,7 +3552,7 @@ For every six Operations Stages that a unit undergoes Training, it raises its Un
 
 In order for a unit to undergo Training, a combat battalion which has (or has reached) its designated Basic Morale must be present in the hex with the Training unit during each Operations Stage of Training. Infantry divisions or brigades may use an Infantry-type battalion; any unit with tanks must have a Tank battalion present to train.
 
-Such instruction battalions do not count against stacking limitations, and such battalions used for instructional purposes must be at least '4 of their assigned TOE Strength. Each instruction battalion may train as many units as may be stacked in that hex.
+Such instruction battalions do not count against stacking limitations, and such battalions used for instructional purposes must be at least ⅓ of their assigned TOE Strength. Each instruction battalion may train as many units as may be stacked in that hex.
 
 <a id="rule-17-36"></a>
 
@@ -3592,7 +3592,7 @@ The surrendered units are treated as though they were captured or involuntarily 
 
 In order to voluntarily Surrender the following conditions must be met:
 
-A. The event is not occuring during Step “b”’ thru ‘<f?? of a Combat Segment.
+A. The event is not occuring during Step “b” thru “f” of a Combat Segment.
 
 B. All of the units, Replacement Points, etc. in that hex at that instant are being surrendered.
 
@@ -3620,7 +3620,7 @@ The owning Player may attempt to destroy part of the unit’s material at the in
 
 **[17.56]**
 
-The Player may attempt to destroy any portion of his eligible material. Two determinations are made, one for tanks and guns and one for trucks/Motorization Pointr The Player determines how his attempt at destroying tanks and guns has fared by rolling one die, subtracting one from the die roll and then multiplying by 10% (e.g., aroll of 4 results in the destruction of 30% of all designated tank and gun TOE Strength Points).
+The Player may attempt to destroy any portion of his eligible material. Two determinations are made, one for tanks and guns and one for trucks/Motorization Points. The Player determines how his attempt at destroying tanks and guns has fared by rolling one die, subtracting one from the die roll and then multiplying by 10% (e.g., a roll of 4 results in the destruction of 30% of all designated tank and gun TOE Strength Points).
 
 Trucks/Motorization Point destruction is determined in a similar manner except that the modified die roll is multiplied by 20%. Round fractions down.
 
@@ -3664,7 +3664,7 @@ Units assigned to Reserve Status must be so designated in the Reserve Designatio
 
 **[18.13]**
 
-Units still in Reserve during the first Reserve Release Segment of each Movement/Combat Phase, must either be released or have their Reserve I marker flipped over to its Reserve ET side.
+Units still in Reserve during the first Reserve Release Segment of each Movement/Combat Phase, must either be released or have their Reserve I marker flipped over to its Reserve II side.
 
 <a id="rule-18-14"></a>
 
@@ -3686,31 +3686,31 @@ Units may be placed in Reserve only in the Reserve Designation Phase. No unit ma
 
 **[18.21]**
 
-There are two states of Reserve: Reserve I and Reserve IT. The Reserve marker on top of the units indicate their current Reserve Status.
+There are two states of Reserve: Reserve I and Reserve II. The Reserve marker on top of the units indicate their current Reserve Status.
 
 <a id="rule-18-22"></a>
 
 **[18.22]**
 
-In a Movement Segment, units in Reserve I status may move one hex (regardless of Capability Point expenditure) as long as they do not enter an Enemy-controlled hex. Units in Reserve IT status may never move.
+In a Movement Segment, units in Reserve I status may move one hex (regardless of Capability Point expenditure) as long as they do not enter an Enemy-controlled hex. Units in Reserve II status may never move.
 
 <a id="rule-18-23"></a>
 
 **[18.23]**
 
-A unit in Reserve / status may be released from such status in the Reserve Release Segment in Ne LST F ESAS I SEER ES ISITE TST OLLI I RGN Nt CEL OS POC the first Reserve Release Segment in that Operations Stage; i.e., after other units have been moved once. Such a released unit may then move and fight in the ensuing Movement and Combat Segments with the following restrictions:
+A unit in Reserve I status may be released from such status in the Reserve Release Segment in the first Reserve Release Segment in that Operations Stage; i.e., after other units have been moved once. Such a released unit may then move and fight in the ensuing Movement and Combat Segments with the following restrictions:
 
 1. It may not voluntarily exceed its Capability PointAllowance in that Operations Stage; and
 
-2. lt may engage in only one offensive Close Assault in that Operation State.
+2. It may engage in only one offensive Close Assault in that Operation State.
 
 <a id="rule-18-24"></a>
 
 **[18.24]**
 
-A unit in Reserve IT Status may be released in any Reserve Release Segment subsequent to the first Reserve Release Segment of a given Operations Stage. Such a unit may then move and fight with the following restrictions:
+A unit in Reserve II Status may be released in any Reserve Release Segment subsequent to the first Reserve Release Segment of a given Operations Stage. Such a unit may then move and fight with the following restrictions:
 
-1. It may’ not voluntarily exceed one-half its Capability Point Allowance (rounded down) in that Operations Stage. Thus, a non-motorized infantry unit emerging from Reserve II Status would have a CPA of ‘5’ that Operations Stage, which it could not voluntarily exceed; and
+1. It may not voluntarily exceed one-half its Capability Point Allowance (rounded down) in that Operations Stage. Thus, a non-motorized infantry unit emerging from Reserve II Status would have a CPA of ‘5’ that Operations Stage, which it could not voluntarily exceed; and
 
 2. It may engage in only one offensive Close Assault (or Probe), within the restrictions of (1), above, in that Operation Stage; and
 
@@ -3734,7 +3734,7 @@ Placing a unit in and releasing it from Reserve Status does not cost any Capabil
 
 COMMENTARY:
 
-As has been discussed previously in a variety of sections, the Organization of the various units — i.e., which battalions are part of which Brigade, which Brigades and support units form which Division, etc. — is important to the play of the game, particularly as pertains to Stacking. The basic Organizational heirarchy is pyramidical: 2-3 battalions form a brigade, and 2-3 brigades forma Division. This Section discusses which units are Assigned to a Parent Unit and which units may be Attached, how to Attach and Detach units, and when and how units may be built up to maximum strength, Important: Players should be aware that this Section is one that could cause considerable problems unless certain basic tenets are understood. First of all, this Section is an attempt to formulize Organizational Doctrine; the Players are being forced to mold and use their armies in much the same way as the commanders did 30 plus years ago. And if it frustrates the Player not to be able to do things that are clearly beneficial, imagine how it was to those actually fighting this campaign.
+As has been discussed previously in a variety of sections, the Organization of the various units — i.e., which battalions are part of which Brigade, which Brigades and support units form which Division, etc. — is important to the play of the game, particularly as pertains to Stacking. The basic Organizational heirarchy is pyramidical: 2-3 battalions form a brigade, and 2-3 brigades form a Division. This Section discusses which units are Assigned to a Parent Unit and which units may be Attached, how to Attach and Detach units, and when and how units may be built up to maximum strength. Important: Players should be aware that this Section is one that could cause considerable problems unless certain basic tenets are understood. First of all, this Section is an attempt to formulize Organizational Doctrine; the Players are being forced to mold and use their armies in much the same way as the commanders did 30 plus years ago. And if it frustrates the Player not to be able to do things that are clearly beneficial, imagine how it was to those actually fighting this campaign.
 
 Furthermore, these Organizational rules are not, and should not be, considered as strict, rigid proscriptions. Rather, Players will find them easier to use if they attempt to understand the principles underneath them, and then use the accompanying charts and tables as guides. The charts and tables reflect the maximum Attachments and Assignments; anything within those limits can certainly be accomplished. Most of all, this Section should be played with attention to the flavor and meaning of the campaign which is being fought.
 
@@ -3774,9 +3774,9 @@ Of course, a particular unit may be both assigned and attached to the same Paren
 
 **[19.14]**
 
-It is possible for the same unit to be a Parent Formation and to simultaneously be, in turn, assigned and/or attached to another (higher level} Parent Formation. Note that the units attached to a particular Parent Formation may affect whether or not it can be attached in turn to another unit.
+It is possible for the same unit to be a Parent Formation and to simultaneously be, in turn, assigned and/or attached to another (higher level) Parent Formation. Note that the units attached to a particular Parent Formation may affect whether or not it can be attached in turn to another unit.
 
-Example: If the lst Kings Royal Rifle Corps was detached from the 7th Armored Division (its assigned Parent Formation) and sent to support the 2nd New Zealand Division; the Ist KRRC, when absorbed by the 2nd NZ would become attached to one units and assigned to another.
+Example: If the 1st Kings Royal Rifle Corps was detached from the 7th Armored Division (its assigned Parent Formation) and sent to support the 2nd New Zealand Division; the 1st KRRC, when absorbed by the 2nd NZ would become attached to one units and assigned to another.
 
 <a id="rule-19-2"></a>
 
@@ -3812,13 +3812,13 @@ Should an assigned unit be eliminated, the assignment is considered terminated a
 
 The OA Chart (Case 4.45) contains notes concerning historical shifts in assignment relationships for several units. Players are free to either institute or ignore such assignment shifts at their option, within the restrictions of Case 19.21 (see also Case 19.25). Such re-assignments must be accomplished sometime during the month listed on the OA Chart note, or not at all.
 
-Example: When the German 15th Panzer Division arrives it contains the 115th Panzergrenadier (motorized infantry) Regiment, albeit in a somewhat reduced state. At a later date, listed in the notes of the 15th Panzer and S5th/21st Panzer divisions, that the 115th Regiment, originally assigned to the 15th Panzer, becomes part of the 21st (nee’ 5th Light) Panzer Division, taking on some additional units to flesh out its structure. If the Player wishes to switch the 115th to the 21st Panzer Division, the 115th would then be assigned to the 21st Panzer as per this case.
+Example: When the German 15th Panzer Division arrives it contains the 115th Panzergrenadier (motorized infantry) Regiment, albeit in a somewhat reduced state. At a later date, listed in the notes of the 15th Panzer and 5th/21st Panzer divisions, that the 115th Regiment, originally assigned to the 15th Panzer, becomes part of the 21st (nee’ 5th Light) Panzer Division, taking on some additional units to flesh out its structure. If the Player wishes to switch the 115th to the 21st Panzer Division, the 115th would then be assigned to the 21st Panzer as per this case.
 
 <a id="rule-19-25"></a>
 
 **[19.25]**
 
-As indicated on the Formation Organization Chart (19.3), the historical assignment limitations on Commonwealth armored divisions and brigades changed three times. The Commonwealth Player may, at his option, assign available independent units to such Parent Formations when these changes allow additional units to be assigned, The Commonwealth Player must “unassign” excess units whenever new, limitations require him to doso.
+As indicated on the Formation Organization Chart (19.3), the historical assignment limitations on Commonwealth armored divisions and brigades changed three times. The Commonwealth Player may, at his option, assign available independent units to such Parent Formations when these changes allow additional units to be assigned. The Commonwealth Player must “unassign” excess units whenever new limitations require him to do so.
 
 <a id="rule-19-26"></a>
 
@@ -3832,7 +3832,7 @@ Such battalions are then considered assigned to their new Brigade. Battalions ma
 
 **[19.27]**
 
-Some units (designated with an asterisk on their counters) are assigned to Parent Formations 29 that never made it to Africa. Except in accordance with Case 19.26, such units may not be reassigned.
+Some units (designated with an asterisk on their counters) are assigned to Parent Formations that never made it to Africa. Except in accordance with Case 19.26, such units may not be reassigned.
 
 <a id="rule-19-28"></a>
 
@@ -3872,7 +3872,7 @@ German Formation Organization Chart (see Charts and Tables)
 
 #### [19.4] Restrictions on Attachment and Detachment
 
-Any units assigned to a particular Parent Formation may freely be attached to or detached from that Parent Formation. Most Parent Formations may have some number of additional non-assigned units of certain types, over and above their assignment limits, attached to them. These attachment limits are listed on the Maximum Attachments Chart (19.5). Non-assigned units may also be substituted for “missing” assigned units (Case 19.45),
+Any units assigned to a particular Parent Formation may freely be attached to or detached from that Parent Formation. Most Parent Formations may have some number of additional non-assigned units of certain types, over and above their assignment limits, attached to them. These attachment limits are listed on the Maximum Attachments Chart (19.5). Non-assigned units may also be substituted for “missing” assigned units (Case 19.45).
 
 <a id="rule-19-41"></a>
 
@@ -3896,19 +3896,19 @@ A unit assigned and attached to a particular Parent Formation may be detached fr
 
 **[19.44]**
 
-A unit attached but not assigned to a Parent Formation may be detached from that Parent Formation only during the owning Player’s Reorganization Segment or Movement Segment at a cost of one Capability Point each to both units. However, note that units are moved individually or.as a stack, and once stopped, can be
+A unit attached but not assigned to a Parent Formation may be detached from that Parent Formation only during the owning Player’s Reorganization Segment or Movement Segment at a cost of one Capability Point each to both units. However, note that units are moved individually or as a stack, and once stopped, can be
 
 ## [PDF page 30](../../source/CampaignNorthAfrica.pdf#page=30)
 
-moved no further. Thus, jf a unit is detached from a Parent Formation during a Movement Segment, movement of either the detached unit or Parent Formation must cease (unless they are moved on as a stack).
+moved no further. Thus, if a unit is detached from a Parent Formation during a Movement Segment, movement of either the detached unit or Parent Formation must cease (unless they are moved on as a stack).
 
 <a id="rule-19-45"></a>
 
 **[19.45]**
 
-A unit(s) may be attached to a Parent Formation that has fewer units assigned to it than the maximum restrictions listed on the Formation Organization Chart (19.3) as a substitute for the “‘missing” (that is, not in the games, or reassigned as per Case 19.66) unit(s). Such a unit must not exceed, in its own organizational structure, the maximum limits that would apply to the missing assigned unit it is being substituted for.
+A unit(s) may be attached to a Parent Formation that has fewer units assigned to it than the maximum restrictions listed on the Formation Organization Chart (19.3) as a substitute for the “missing” (that is, not in the games, or reassigned as per Case 19.66) unit(s). Such a unit must not exceed, in its own organizational structure, the maximum limits that would apply to the missing assigned unit it is being substituted for.
 
-Example: If one infantry brigade assigned to a Commonwealth infantry division were eliminated, the Commonwealth Player could attach an -independent infantry brigade to that division as a substitute. He could not, however, attach an infantry brigade to which more than three infantry battalions were assigned as a substitute, since that unit would exceed the applicable Formation Organization limits.
+Example: If one infantry brigade assigned to a Commonwealth infantry division were eliminated, the Commonwealth Player could attach an independent infantry brigade to that division as a substitute. He could not, however, attach an infantry brigade to which more than three infantry battalions were assigned as a substitute, since that unit would exceed the applicable Formation Organization limits.
 
 <a id="rule-19-46"></a>
 
@@ -3922,13 +3922,13 @@ A unit attached to a Parent Formation which is itself in turn attached to a larg
 
 Any units currently attached to a Parent Formation may be detached in such a way that they end up attached to one another at a cost of only the Capability Points required for detachment.
 
-For example, the 132nd Regimente Corazzate and the Nizza Cavelleria Regiment are detached fromthe Ariete Division. The N.C. Rgt. may be attached to the 132nd R.C. at this point without any additional expenditures.
+For example, the 132nd Regimente Corazzate and the Nizza Cavelleria Regiment are detached from the Ariete Division. The N.C. Rgt. may be attached to the 132nd R.C. at this point without any additional expenditures.
 
 <a id="rule-19-5"></a>
 
 #### [19.5] Maximum Attachment Chart
 
-(see Charts and Tables) The limits listed on this chart apply to all units of the indicated size and type, regardless of whether or not the unit’s organization is “standard’”’ (i.e., whether it appears on the Formation Organiztion Chart, 19.3) or not.
+(see Charts and Tables) The limits listed on this chart apply to all units of the indicated size and type, regardless of whether or not the unit’s organization is “standard” (i.e., whether it appears on the Formation Organiztion Chart, 19.3) or not.
 
 <a id="rule-19-6"></a>
 
@@ -3950,13 +3950,13 @@ Units that have been depleted (reduced) by combat, attrition, etc., may be augme
 
 **[19.62]**
 
-Units that have been completely eliminated because of attrition on combat—not breakdown (i.e., no TOE Strength Points remaining) may not be rebuilt. However, HQ units that have lost aff their assigned battalions may have new battalions assigned (up to the number listed on the OA Chart) as long as the HQ unit exists asa cadre.
+Units that have been completely eliminated because of attrition on combat—not breakdown (i.e., no TOE Strength Points remaining) may not be rebuilt. However, HQ units that have lost all their assigned battalions may have new battalions assigned (up to the number listed on the OA Chart) as long as the HQ unit exists as a cadre.
 
 <a id="rule-19-63"></a>
 
 **[19.63]**
 
-If a HQ unit (counter) is eliminated, it may not be rebuilt unless at least 50% of its assigned units still exist and are not attached to other units. In such case, two Infantry Replacement Points may be used to revive the HQ, Otherwise it is gone for good.
+If a HQ unit (counter) is eliminated, it may not be rebuilt unless at least 50% of its assigned units still exist and are not attached to other units. In such case, two Infantry Replacement Points may be used to revive the HQ. Otherwise it is gone for good.
 
 <a id="rule-19-64"></a>
 
@@ -3966,9 +3966,9 @@ The use of Replacement Points is covered in Case 20.4. However, the following pr
 
 a. Infantry Replacement Points may be used to rebuild a wide variety of Infantry-type units, as well as HQ and Engineer units;
 
-b. Artillery units may be rebuilt with any type of artillery guns. (Commonwealth Players may want, for historical purposes to limit their Medium Regiments to their Medium Guns and Field Regiments to their Field Guns, etc., but this is not arule.)
+b. Artillery units may be rebuilt with any type of artillery guns. (Commonwealth Players may want, for historical purposes to limit their Medium Regiments to their Medium Guns and Field Regiments to their Field Guns, etc., but this is not a rule.)
 
-c. Tanks may be assigned to any Tank Battalion/ Regiment. (Historically, the Commonwealth used a system of I- or Infantry-tanks, Cruiser Tanks, and Light Tanks. Historians familiar with this might want to follow this system; it is really unimportant on an Operational Level. The Italians used a similar system that is easier to discern.)
+c. Tanks may be assigned to any Tank Battalion/Regiment. (Historically, the Commonwealth used a system of I- or Infantry-tanks, Cruiser Tanks, and Light Tanks. Historians familiar with this might want to follow this system; it is really unimportant on an Operational Level. The Italians used a similar system that is easier to discern.)
 
 d. Creation of Heavy Weapons Points requires the expenditure of Infantry Replacement Points and Gun Replacement Points.
 
@@ -3982,7 +3982,7 @@ Armored Recce and Armored Car units use Recce points, usually, to rebuild. Howev
 
 **[19.66]**
 
-In an instance where a battalion assigned to a Parent Formation has either been eliminated entirely or has, for any reason, been assigned to another Formation, the assigned “space” for that battalion may be taken by another, previously unassigned, battalion. The latter battalion is then considered assigned to the new Parent, although it was not previously so. Example: The 42nd RTR of the Ist Army Tank Brigade is destroyed completely. The Commonwealth Player may assign, say, the 7th RTR to fill its place, even though the 7th RTR would not normally be allowed to be assigned to the Ist Army Tank Brigade. (It would be allowed to “switch” under Case 19.26).
+In an instance where a battalion assigned to a Parent Formation has either been eliminated entirely or has, for any reason, been assigned to another Formation, the assigned “space” for that battalion may be taken by another, previously unassigned, battalion. The latter battalion is then considered assigned to the new Parent, although it was not previously so. Example: The 42nd RTR of the 1st Army Tank Brigade is destroyed completely. The Commonwealth Player may assign, say, the 7th RTR to fill its place, even though the 7th RTR would not normally be allowed to be assigned to the 1st Army Tank Brigade. (It would be allowed to “switch” under Case 19.26).
 
 <a id="rule-19-67"></a>
 
@@ -4004,7 +4004,7 @@ Rebuilding units takes place in the Organization Phase only; it may not take pla
 
 **[19.71]**
 
-The Germans — and to some extent the Italians — have the ability to form Battle Groups (Kampfgruppen) out of ad hoc units or from units from other divisions and brigades. The Germans versa se tT TES TT EE did this quite often, molding individual Battle Groups to fit an occasion. Therefore, at any time during an Organization Phase (and only then), the Axis Player may form Battle Groups with his units. All units must be in the same hex in the Organization Phase, and they must conform to Stacking Restrictions and the limits listed in the following Cases. Battle Group counters are pro- | vided to give HQ support. (These Battle Groups are given historical names, but can be used in any fashion.)
+The Germans — and to some extent the Italians — have the ability to form Battle Groups (Kampfgruppen) out of ad hoc units or from units from other divisions and brigades. The Germans did this quite often, molding individual Battle Groups to fit an occasion. Therefore, at any time during an Organization Phase (and only then), the Axis Player may form Battle Groups with his units. All units must be in the same hex in the Organization Phase, and they must conform to Stacking Restrictions and the limits listed in the following Cases. Battle Group counters are provided to give HQ support. (These Battle Groups are given historical names, but can be used in any fashion.)
 
 <a id="rule-19-72"></a>
 
@@ -4018,12 +4018,12 @@ A German Battle Group can carry a maximum of four battalion sized units of any t
 
 The Italians also formed Battle Groups,
 
-    but on a limited basis. No actual counters are pro-            7
+but on a limited basis. No actual counters are provided,
 
-vided, but the Italian Player, if he wishes, may form Battle Groups using the list of Battle Groups on the Italian OA Sheet. Italian Battle Groups may have a maximum of three battalion-sized units, only two of which may be infantry and only
+but the Italian Player, if he wishes, may form Battle Groups using the list of Battle Groups on the Italian OA Sheet. Italian Battle Groups may have a maximum of three battalion-sized units, only two of which may be infantry and only
 
-    one of which may be armor. One company-sized         2
-    unit may be attached. No more than two Italian         7
+one of which may be armor. One company-sized
+unit may be attached. No more than two Italian
 
 Battle Groups may be in existence at one time.
 
@@ -4031,7 +4031,7 @@ Battle Groups may be in existence at one time.
 
 #### [19.8] Forming Ad Hoc Axis Anti-Tank Batteries
 
-The Axis Player may use his Anti-Tank Gun Replacement Points (his Marders will be especially useful) to form “ad hoc” units; i.e., new units not i in the game. Essentially, he will be forming batteries of from 3 to 6 TOE Strength Points of any one AT gun.
+The Axis Player may use his Anti-Tank Gun Replacement Points (his Marders will be especially useful) to form “ad hoc” units; i.e., new units not in the game. Essentially, he will be forming batteries of from 3 to 6 TOE Strength Points of any one AT gun.
 
 <a id="rule-19-81"></a>
 
@@ -4043,7 +4043,7 @@ The Axis Player’s Brigade-Level HQ units (including Kampfgruppe) bearing an in
 
 **[19.82]**
 
-The Axis Player may augment any Brigade-Level HQ at any point in the game with Anti-tank TOE Strength Points if, at that point in time, all of his anti-tank units on the map (which includes the Tripoli-Tunisia boxes for this purpose) are ai at least 67% of their maximum permitted TOE Strength.
+The Axis Player may augment any Brigade-Level HQ at any point in the game with Anti-tank TOE Strength Points if, at that point in time, all of his anti-tank units on the map (which includes the Tripoli-Tunisia boxes for this purpose) are at at least 67% of their maximum permitted TOE Strength.
 
 <a id="rule-19-83"></a>
 
@@ -4073,7 +4073,7 @@ The Axis Player may only assign a single type of anti-tank guns to a particular 
 
 **[19.87]**
 
-An augmented HQ retains a Stacking Point value of zero regardiess of the number of AT points it currently contains.
+An augmented HQ retains a Stacking Point value of zero regardless of the number of AT points it currently contains.
 
 <a id="rule-19-9"></a>
 
@@ -4089,7 +4089,7 @@ Starting with the 75th Game-Turn (April 1, 1942), the Commonwealth Player may in
 
 **[19.92]**
 
-Only those infantry battalions possessing a CPA Rating of 10 (whether or not they were historically motorized; i.e., CPA Rating of 10+) ee
+Only those infantry battalions possessing a CPA Rating of 10 (whether or not they were historically motorized; i.e., CPA Rating of 10+)
 
 ## [PDF page 31](../../source/CampaignNorthAfrica.pdf#page=31)
 
@@ -4181,13 +4181,13 @@ Returning withdrawn units arrive at Cairo or Alexandria at the Commonwealth Play
 
 **[20.15]**
 
-Ali Axis reinforcements arrive in Tripoli, However, if there are no Commonwealth land combat units west of Mersa Matruh (inclusive) then “the Asis Player may divert forces to Benghazi. The Axis Player may bring in one battalion-equivalent combat unit or two companyequivalent combat units and up to ten Truck (or Motorization) Points assigned to arrive with that unit (or its parent unit). The Axis Player may not divert units to Benghazi if this will exceed stacking restrictions or if Benghazi has worse than a Level three efficiency at that point in time. This use of Benghazi does affect its port capacity for that Operations Stage (see Case 55.1).
+All Axis reinforcements arrive in Tripoli, However, if there are no Commonwealth land combat units west of Mersa Matruh (inclusive) then the Asis Player may divert forces to Benghazi. The Axis Player may bring in one battalion-equivalent combat unit or two company-equivalent combat units and up to ten Truck (or Motorization) Points assigned to arrive with that unit (or its parent unit). The Axis Player may not divert units to Benghazi if this will exceed stacking restrictions or if Benghazi has worse than a Level three efficiency at that point in time. This use of Benghazi does affect its port capacity for that Operations Stage (see Case 55.1).
 
 <a id="rule-20-2"></a>
 
 #### [20.2] Replacement Points
 
-Replacement Points are designated by Class as follows: Infantry Points, Gun Points, Tank Points, and Recce Points. Replacement Points usually enter the game for Axis Replacement Points only — at the option of the Axis Player from the Axis Replacement Points Pool (see Case 20.6),-or — for the Commonwealth Player only — in accordance with the Commonwealth Production System (see Case 20.7). All Replacement Points, regardless of the method in which they enter the game, are covered by the same restrictions as listed in this Case.
+Replacement Points are designated by Class as follows: Infantry Points, Gun Points, Tank Points, and Recce Points. Replacement Points usually enter the game for Axis Replacement Points only — at the option of the Axis Player from the Axis Replacement Points Pool (see Case 20.6), or — for the Commonwealth Player only — in accordance with the Commonwealth Production System (see Case 20.7). All Replacement Points, regardless of the method in which they enter the game, are covered by the same restrictions as listed in this Case.
 
 <a id="rule-20-21"></a>
 
@@ -4201,7 +4201,7 @@ Replacement Points from Commonwealth Production also arrive in particular Stages
 
 **[20.22]**
 
-Commonwealth Replacement Points may be—rarely—listed on the Reinforcement Track.They are designated by type (e.g., the Commonwealth Player will receive “27 points of Matildes,” not merely “27 points of tanks”).
+Commonwealth Replacement Points may be—rarely—listed on the Reinforcement Track. They are designated by type (e.g., the Commonwealth Player will receive “27 points of Matildes,” not merely “27 points of tanks”).
 
 <a id="rule-20-23"></a>
 
@@ -4225,15 +4225,15 @@ Similarly, Replacement Points available according to the Commonwealth Production
 
 #### [20.4] How Replacement Points Are Used
 
-| INF |
+INF
 
-REPL
+REPL B
 
 <a id="rule-20-41"></a>
 
 **[20.41]**
 
-Trained Replacement Points may be assigned to (and absorbed by) a unit any place on the game-map (even in an Enemy Zone of Control). However, the Replacement Point and the receiving unit must be in the same hex. This means that “Mohammed usually goes to the Mountain,”’ rather than the latter. Points must be assigned for eventual delivery to specific units immediately 31 upon arrival. Should the designated unit be eliminated, or withdrawn, such points must be reassigned immediately.
+Trained Replacement Points may be assigned to (and absorbed by) a unit any place on the game-map (even in an Enemy Zone of Control). However, the Replacement Point and the receiving unit must be in the same hex. This means that “Mohammed usually goes to the Mountain,” rather than the latter. Points must be assigned for eventual delivery to specific units immediately upon arrival. Should the designated unit be eliminated, or withdrawn, such points must be reassigned immediately.
 
 <a id="rule-20-42"></a>
 
@@ -4247,15 +4247,15 @@ b. They may never be used in any type of combat other than defending against Clo
 
 c. They all have a Basic Morale of — 3 (in their unabsorbed state);
 
-d. They may never exceed their Capability Point Aliowance (which is that of the unit they are being assigned to); if they ever exceed their CPA — for any reason — they are considered to have a Cohesion Level of — 26.
+d. They may never exceed their Capability Point Allowance (which is that of the unit they are being assigned to); if they ever exceed their CPA — for any reason — they are considered to have a Cohesion Level of — 26.
 
 <a id="rule-20-43"></a>
 
 **[20.43]**
 
-Replacement Points (both Axis and Commonwealth) are required to undergo Training. They must train for a specific number of Operations Stages, which may include the Stage of arrival, Players should consult the rules on Training (17.3) for particulars, as the same rules that apply to Training Reinforcements apply to Replacements. Axis points train in Tripoli or any major city. Commonwealth units train in those locations listed in Case 17.32. When in doubt as to unit size, five Replacement Points equals one battalion. The schedule for Replacement Training is as follows:
+Replacement Points (both Axis and Commonwealth) are required to undergo Training. They must train for a specific number of Operations Stages, which may include the Stage of arrival. Players should consult the rules on Training (17.3) for particulars, as the same rules that apply to Training Reinforcements apply to Replacements. Axis points train in Tripoli or any major city. Commonwealth units train in those locations listed in Case 17.32. When in doubt as to unit size, five Replacement Points equals one battalion. The schedule for Replacement Training is as follows:
 
-Type of Replacement OpStages of Training Point Gun Replacement One (Actually, not Training; more uncrating) Infantry Replacement Three Tank, AC, Recce Six Replacement
+Type of Replacement Point | OpStages of Training ; Gun Replacement | One (Actually, not Training; more uncrating) ; Infantry Replacement | Three ; Tank, AC, Recce Replacement | Six
 
 Note: This has nothing to do with Commonwealth training for Morale.
 
@@ -4287,13 +4287,13 @@ Players should use the Replacement Point Availability and Assignment Sheets for 
 
 **[20.48]**
 
-The cost in Capability Points to attach Replacement Points to units is listed on the Capability Point Cost Summary (6,3) Replacement Point units are considered as Assigned units for this purpose.
+The cost in Capability Points to attach Replacement Points to units is listed on the Capability Point Cost Summary (6.3) Replacement Point units are considered as Assigned units for this purpose.
 
 <a id="rule-20-49"></a>
 
 **[20.49]**
 
-Replacement Points may be absorbed only during the- Reorganization Segment. They then acquire the assigned unit’s cohesion, breakdown and other levels.
+Replacement Points may be absorbed only during the Reorganization Segment. They then acquire the assigned unit’s cohesion, breakdown and other levels.
 
 ## [PDF page 32](../../source/CampaignNorthAfrica.pdf#page=32)
 
@@ -4301,7 +4301,7 @@ Replacement Points may be absorbed only during the- Reorganization Segment. They
 
 #### [20.5] Upgrading Armored Car Effectiveness
 
-At the beginning of the campaign, most Armored Car and Reconnaissance (Recce) units were “‘light”’ in nature, using lightly armored cars, carriers, and AP trucks mostly equipped with anti-personnel weapons. As the war progressed, this equipment was often upgraded with the addition of light tanks and better-armed cars and carriers.
+At the beginning of the campaign, most Armored Car and Reconnaissance (Recce) units were “light” in nature, using lightly armored cars, carriers, and AP trucks mostly equipped with anti-personnel weapons. As the war progressed, this equipment was often upgraded with the addition of light tanks and better-armed cars and carriers.
 
 This rule reflects that increase in effectiveness.
 
@@ -4309,7 +4309,7 @@ This rule reflects that increase in effectiveness.
 
 **[20.51]**
 
-All armored reconnaissance and armored car (i.e., Italian ID Code “ww,”’ German ID Code ‘“go”? and Commonwealth ID Code “hh”’ thru ““tt?? inclusive) units that arrive/deploy with an Anti-armor Rating of zero (even those also possessing an Offensive Close Assault Rating of “*3” — see Case 20.54) may be increased in effectiveness with the following exception. None of the Commonwealth Player’s Recce units assigned to Infantry Divisions (for this purpose, the 18th Brigade of the 7th Australian Division is. considered a division) may be upgraded (i.e., the 51st Recce Regiment of the 51st Highland division could not be upgraded).
+All armored reconnaissance and armored car (i.e., Italian ID Code “ww,” German ID Code “gg” and Commonwealth ID Code “hh” thru “tt” inclusive) units that arrive/deploy with an Anti-armor Rating of zero (even those also possessing an Offensive Close Assault Rating of “3” — see Case 20.54) may be increased in effectiveness with the following exception. None of the Commonwealth Player’s Recce units assigned to Infantry Divisions (for this purpose, the 18th Brigade of the 7th Australian Division is considered a division) may be upgraded (i.e., the 51st Recce Regiment of the 51st Highland division could not be upgraded).
 
 <a id="rule-20-52"></a>
 
@@ -4323,7 +4323,7 @@ Thus, he may add the TOE to replace a lost TOE Point, or he may simply add the T
 
 **[20.53]**
 
-Commonwealth Players may use Stuarts to upgrade their Recce/AC units. German units may be upgraded by adding Pz JJ TOE points.
+Commonwealth Players may use Stuarts to upgrade their Recce/AC units. German units may be upgraded by adding Pz II TOE points.
 
 Italian units may be upgraded by adding M/11 or L6/40 Tank Points, or armored recce/armored car Replacement Points.
 
@@ -4331,7 +4331,7 @@ Italian units may be upgraded by adding M/11 or L6/40 Tank Points, or armored re
 
 **[20.54]**
 
-An “upgraded’”’ Recce or A/C unit’s TOE Strength Point has an Anti-Armor Rating of 1, instead of zero, and an Offensive Close Assault Rating of 3, instead of 2.
+An “upgraded” Recce or A/C unit’s TOE Strength Point has an Anti-Armor Rating of 1, instead of zero, and an Offensive Close Assault Rating of 3, instead of 2.
 
 <a id="rule-20-55"></a>
 
@@ -4343,7 +4343,7 @@ No units may be upgraded until1/39, at the earliest.
 
 #### [20.6] Axis Planned Replacement
 
-Italian and German Replacement Points enter the game from the Axis Replacement Pool (20.66) asa result of direct planning by the Axis Player.
+Italian and German Replacement Points enter the game from the Axis Replacement Pool (20.66) as a result of direct planning by the Axis Player.
 
 <a id="rule-20-61"></a>
 
@@ -4361,13 +4361,13 @@ The Axis Player may bring in any number of Replacement Points of any and all Cla
 
 **[20.63]**
 
-All Axis Replacement Points coming from the Axis Replacement Pool must be Planned for at least two turns in advance. In other words, Axis Planned Replacements for July, 1941 must be determined in the Naval Convoy Arrival Phase of the 1/I1iGame-Turn of June, 1941. Replacement planned in June II] may arrive in any OP Stage Navel Convoy Arrival Phase of July I.
+All Axis Replacement Points coming from the Axis Replacement Pool must be Planned for at least two turns in advance. In other words, Axis Planned Replacements for July, 1941 must be determined in the Naval Convoy Arrival Phase of the 1/IIIGame-Turn of June, 1941. Replacement planned in June III may arrive in any OP Stage Navel Convoy Arrival Phase of July I.
 
 <a id="rule-20-64"></a>
 
 **[20.64]**
 
-Replacement Points have priority in Shipping Space over any type of supplies. The Axis Logistics Commander thus has to keep a close watch (and tight rein) on what he is shipping at what time, as he rarely knows that far in advance exactly how much shipping he will have available (see Section 51.0). Remember, Axis Shipping is subject to Commonwealth air Raid, so keep aneye on Malta and the location of Commonwealth air-fields.
+Replacement Points have priority in Shipping Space over any type of supplies. The Axis Logistics Commander thus has to keep a close watch (and tight rein) on what he is shipping at what time, as he rarely knows that far in advance exactly how much shipping he will have available (see Section 51.0). Remember, Axis Shipping is subject to Commonwealth air Raid, so keep an eye on Malta and the location of Commonwealth air-fields.
 
 <a id="rule-20-65"></a>
 
@@ -4379,7 +4379,7 @@ Replacement Points may not be absorbed by units that have no place for them, so 
 
 **[20.66]**
 
-The Axis Replacement Poo! Table (see Charts and Tables)
+The Axis Replacement Pool Table (see Charts and Tables)
 
 <a id="rule-20-67"></a>
 
@@ -4395,13 +4395,13 @@ Axis Replacement Point Type Limitations Chart (see Charts and Tables)
 
 **[20.71]**
 
-Most Commonwealth units and some of their Replacements arrive via the Reinforcement Track. However, most -Replacements — mostly “‘drafts”? and transport — arrive somewhat randomly as mandated by the Commonwealth Production Tables (20.78).
+Most Commonwealth units and some of their Replacements arrive via the Reinforcement Track. However, most Replacements — mostly “drafts” and transport — arrive somewhat randomly as mandated by the Commonwealth Production Tables (20.78).
 
 <a id="rule-20-72"></a>
 
 **[20.72]**
 
-The Commonwealth Player must plan two months in advance (unless specified in a given Scenario) for the arrival of Replacement Points via Production. Thus, for Points required for August, 1942, the Commonwealth Player must plan — using the Production Systems. — in the first Naval Convoy Schedule Phase of July, 1942. However, the Commonwealth Player always uses the Production Table for the month (one months in the future) in which he wishes his units to arrive — not the month in which he is consulting it.
+The Commonwealth Player must plan two months in advance (unless specified in a given Scenario) for the arrival of Replacement Points via Production. Thus, for Points required for August, 1942, the Commonwealth Player must plan — using the Production Systems — in the first Naval Convoy Schedule Phase of July, 1942. However, the Commonwealth Player always uses the Production Table for the month (one months in the future) in which he wishes his units to arrive — not the month in which he is consulting it.
 
 <a id="rule-20-73"></a>
 
@@ -4431,9 +4431,9 @@ All Planned Replacements arrive in any hex in Cairo or Alexandria. They, like ot
 
 **[20.77]**
 
-The Commonwealth Player may “upgrade”? his Infantry units in much the same fashion as his Recce/AC units. This applies only to infantry units with a 1/2 (Off/Def) Close Assau]t Rating. The Commonwealth Player simply uses one Infantry Replacement Point for each TOE Strength Point in the unit he wishes to upgrade. Furthermore, the Commonwealth Player must upgrade a// TOE Points in that unit at the same time. The Replacement Point used is absorbed to increase the Assault Rating to 2/2; it does not increase the TOE Strength itself. No upgrading may take place before the July 1/1, 1942 Game-Turn, which means they may be “planned”’ in June, 1942. Infantry Replacement Points scheduled for upgrading need not be Trained. Once upgraded additional replacements assigned to that unit only require | Infantry Replacement Point per TOE Point, not 2 (1&1) Infantry Replacement Points.
+The Commonwealth Player may “upgrade” his Infantry units in much the same fashion as his Recce/AC units. This applies only to infantry units with a 1/2 (Off/Def) Close Assault Rating. The Commonwealth Player simply uses one Infantry Replacement Point for each TOE Strength Point in the unit he wishes to upgrade. Furthermore, the Commonwealth Player must upgrade all TOE Points in that unit at the same time. The Replacement Point used is absorbed to increase the Assault Rating to 2/2; it does not increase the TOE Strength itself. No upgrading may take place before the July 1/I, 1942 Game-Turn, which means they may be “planned” in June, 1942. Infantry Replacement Points scheduled for upgrading need not be Trained. Once upgraded additional replacements assigned to that unit only require 1 Infantry Replacement Point per TOE Point, not 2 (1&1) Infantry Replacement Points.
 
-aE ESO SSSR INS AED GOSSAMER aE LUCCA EER PEISELE
+
 
 <a id="rule-20-78"></a>
 
@@ -4453,19 +4453,19 @@ This is reflected in the Commonwealth Reinforcement Schedule, which tells the Co
 
 **[20.81]**
 
-Withdrawals are listed in the Reinforcement Schedule. They are listed as either actual units or as types of units (e.g., “Withdraw any two Armor Brigades”). .
+Withdrawals are listed in the Reinforcement Schedule. They are listed as either actual units or as types of units (e.g., “Withdraw any two Armor Brigades”).
 
 <a id="rule-20-82"></a>
 
 **[20.82]**
 
-When a Withdrawal is listed by type, the unit chosen for Withdraw! must be at 75% maximum TOE Strength (at least), or, if no units are up to that level, the highest TOE Strength-level unit of its type available.
+When a Withdrawal is listed by type, the unit chosen for Withdrawl must be at 75% maximum TOE Strength (at least), or, if no units are up to that level, the highest TOE Strength-level unit of its type available.
 
 <a id="rule-20-83"></a>
 
 **[20.83]**
 
-Units to be Withdrawn must be moved to Cairo or Alexandria on or before the Game-Turn or Stage they are to be withdrawn. If they are not present or at required TOE Strength (20.75) by that time, they are eliminated. (This is a play mechanism to forestall procrastination.) Units so eliminated may not return (as many Withdrawls ' do, later in the game).
+Units to be Withdrawn must be moved to Cairo or Alexandria on or before the Game-Turn or Stage they are to be withdrawn. If they are not present or at required TOE Strength (20.75) by that time, they are eliminated. (This is a play mechanism to forestall procrastination.) Units so eliminated may not return (as many Withdrawls do, later in the game).
 
 <a id="rule-20-84"></a>
 
@@ -4503,7 +4503,7 @@ simple; it is the record-keeping that will tax the imagination (and patience). S
 
 GENERAL RULE:
 
-Essentially, all vehicles, except motorcycles and those vehicles assigned (abstractly) to gun units (Artillery, Anti-Tank, AA/Flak, etc.) are subject to Breakdown. Whether a given unit will break down depends on the distance traveled and the type of terrain encountered in a given Operations Stage. Furthermore, certain types of vehicles break down faster than others, and this is taken into account. In general, each type of terrain has a Breakdown Factor, and for each hex entered during movement the moving vehicle accumulates Breakdown Points. When the unit ceases movement, the Player totals the Breakdown Points accumulated, consults the Breakdown Table, adjusts the Breakdown Point Column for vehicle type, and rolis two dice, adding them together. The result is the percentage of vehicles (of a given type) in that unit that have Broken down. Broken down vehicles may not move, defend or attack. They are represented by Broken down Unit Counters.
+Essentially, all vehicles, except motorcycles and those vehicles assigned (abstractly) to gun units (Artillery, Anti-Tank, AA/Flak, etc.) are subject to Breakdown. Whether a given unit will break down depends on the distance traveled and the type of terrain encountered in a given Operations Stage. Furthermore, certain types of vehicles break down faster than others, and this is taken into account. In general, each type of terrain has a Breakdown Factor, and for each hex entered during movement the moving vehicle accumulates Breakdown Points. When the unit ceases movement, the Player totals the Breakdown Points accumulated, consults the Breakdown Table, adjusts the Breakdown Point Column for vehicle type, and rolls two dice, adding them together. The result is the percentage of vehicles (of a given type) in that unit that have Broken down. Broken down vehicles may not move, defend or attack. They are represented by Broken down Unit Counters.
 
 Broken down units may be captured (by the Enemy) or retrieved (by the owning Player). Either way, Broken down vehicles may be Towed back to a Repair Facility for Maintenance, or they may be Repaired in the Field (see Section 22.0 for Repairs).
 
@@ -4535,11 +4535,11 @@ The Breakdown Adjustment Rating is used to adjust the Breakdown Points column to
 
 **[21.14]**
 
-Breakdown Adjustment Summary Breakdown Adjustment Type of Point Rating
+Breakdown Adjustment Summary — Type of Point | Breakdown Adjustment Rating
 
     All Trucks            2 Left
 
-All Armored Car 1 Left ArmRecce
+All Armored Car ArmRecce | 1 Left
 
     SP Guns            1 Left, 2 Right*
     Tanks               1 Left, 2 Right*
@@ -4568,7 +4568,7 @@ Each hex (or rather the terrain in the hex) possesses a Breakdown Point Value, w
 
 Combat does not cause Breakdown, although any movement (Retreat, Reaction, etc.) does accumulate Breakdown Points.
 
-aS SL cS SS a a
+
 
 <a id="rule-21-23"></a>
 
@@ -4578,7 +4578,7 @@ As a vehicle or motorized unit (see Case 21.11) moves, it accumulates Breakdown 
 
 All of the vehicles/motorized units in a stack or Parent formation accumulate the Breakdown Points for given terrain. Example:
 
-(see bottom of this page)
+(see bottom of this page) 1 II LII(M) — In the above example, the Italian LII (M) Tank Battalion — containing, for example’s sake, all M/13’s — has accumulated 15 Breakdown Points for the illustrated movement: ½ Breakdown Point for each of the two Road hexes (it was using Road Movement), 8 for entering the Rough terrain hex, 2 for crossing the Ridge hexside and 4 for entering the Clear Terrain hex.
 
 <a id="rule-21-24"></a>
 
@@ -4590,7 +4590,7 @@ Whenever a vehicular or motorized unit ceases movement — whether it has finish
 
 **[21.25]**
 
-Ali Breakdown Points garnered by a unit during a given Operations Stage are accumulated until the end of that Stage. Simply because a Player checks for Breakdown for a unit does not mean those Breakdown Points accumulated up to that point are discharged; they continue to accumulate up until the end of the Stage (see Case 21.26). In other words, Breakdown Points are cumulative within an Operations Stage — and they are cumulative and applicable during both Players’ portions of the Operations Stage.
+All Breakdown Points garnered by a unit during a given Operations Stage are accumulated until the end of that Stage. Simply because a Player checks for Breakdown for a unit does not mean those Breakdown Points accumulated up to that point are discharged; they continue to accumulate up until the end of the Stage (see Case 21.26). In other words, Breakdown Points are cumulative within an Operations Stage — and they are cumulative and applicable during both Players’ portions of the Operations Stage.
 
 <a id="rule-21-26"></a>
 
@@ -4598,7 +4598,7 @@ Ali Breakdown Points garnered by a unit during a given Operations Stage are accu
 
 If a unit has had a Breakdown check during an Operations Stage (regardless of whether or not it actually suffered any Breakdown), it is required to check for Breakdown again only if it has accumulated enough Breakdown Points to carry over into the next highest Breakdown Point Column on the Breakdown Table (21.38). Example:
 
-The LII (M) Battalion (in Case 21.23) had accumulated 15 Breakdown Points the first time it moved. During the same Operations Stage it moves again, but it moves only one hex, accumulating 2 more Breakdown Points for a total of 17. As it is still in the same column (21-30; because M/13’s adjust +1 columns _ higher because of their Breakdown Adjustment Rating), it need not check for Breakdown when it stops.
+The LII (M) Battalion (in Case 21.23) had accumulated 15 Breakdown Points the first time it moved. During the same Operations Stage it moves again, but it moves only one hex, accumulating 2 more Breakdown Points for a total of 17. As it is still in the same column (21-30; because M/13’s adjust +1 columns higher because of their Breakdown Adjustment Rating), it need not check for Breakdown when it stops.
 
 However, in the same Operations Stage, but in the opposing Player’s movement, the LII retreats, accumulating 10 more Breakdown Points, for a total of 27. As it is now in a new (higher) column, the unit must check again for Breakdown. A unit does not check for each column; it checks only when it stops, if it is in a higher column. Note: the Breakdown Rate is virtually geometrically progressive — the further you move the worse it gets.
 
@@ -4618,13 +4618,13 @@ Breakdown is determined separately for each type of unit: Trucks, Tanks (includi
 
 Guns), or Armored Recce and A/C vehicles.
 
-Furthermore, if there are tanks and/or Guns Lo Lit eo In the above example, the Italian LI] (M) Tank Battalion — containing, for example’s sake, all M/13’s — has accumulated 15 Breakdown Points for the illustrated movement: % Breakdown Point 33 within a stack/Parent formation with differing Breakdown Adjustment Ratings the Player checks separately for each group of tanks andGuns witha different Rating. A different Breakdown diceroll is used for each separate type.
+Furthermore, if there are tanks and/or Guns within a stack/Parent formation with differing Breakdown Adjustment Ratings the Player checks separately for each group of tanks andGuns with a different Rating. A different Breakdown diceroll is used for each separate type.
 
 <a id="rule-21-29"></a>
 
 **[21.29]**
 
-Important: In addition to Case 21.28, Players must check separately for each type of unit in a stack that is in a different Breakdown Point column. Example: A Recce unit moves and accumulates 15 Breakdown Points, entering.a hex with a second Recce unit (which has not moved), ’ Recce #1 continues to move along with Recce #2, both units picking up 23 more Breakdown Points.
+Important: In addition to Case 21.28, Players must check separately for each type of unit in a stack that is in a different Breakdown Point column. Example: A Recce unit moves and accumulates 15 Breakdown Points, entering a hex with a second Recce unit (which has not moved), Recce #1 continues to move along with Recce #2, both units picking up 23 more Breakdown Points.
 
 Recce #1 has accumulated 38 Breakdown Points, Recce #2, 23. Recce #1 and Recce #2 determine their Breakdown separately, because they are using different Breakdown Point columns.
 
@@ -4636,13 +4636,13 @@ Recce #1 has accumulated 38 Breakdown Points, Recce #2, 23. Recce #1 and Recce #
 
 **[21.31]**
 
-To determine Breakdown, the Breakdown Table (21.38) is used. Each column on the Breakdown Table corresponds to a Range of Breakdown Points accumulated. Thus 31-40 means anywhere from 31 to 40 Breakdown Points accumulated at the time of Breakdown check (all fractions are rounded up: 20.5 = 21). The Breakdown Table uses two dice, read sequentially. :
+To determine Breakdown, the Breakdown Table (21.38) is used. Each column on the Breakdown Table corresponds to a Range of Breakdown Points accumulated. Thus 31-40 means anywhere from 31 to 40 Breakdown Points accumulated at the time of Breakdown check (all fractions are rounded up: 20.5 = 21). The Breakdown Table uses two dice, read sequentially.
 
 <a id="rule-21-32"></a>
 
 **[21.32]**
 
-After the Player checking for Breakdown notes the Breakdown Points accumulated for a given unit, he takes into effect any Breakdown Adjustment Rating (21.13) as well as any adjustments to Breakdown Rates because of Weather (see Case 21.37). These two are cumulative: a 2 column left Breakdown Adjustment Rating plus a_ one-column-higher shift for Weather makes for a final adjustment of one column lower.
+After the Player checking for Breakdown notes the Breakdown Points accumulated for a given unit, he takes into effect any Breakdown Adjustment Rating (21.13) as well as any adjustments to Breakdown Rates because of Weather (see Case 21.37). These two are cumulative: a 2 column left Breakdown Adjustment Rating plus a one-column-higher shift for Weather makes for a final adjustment of one column lower.
 
 <a id="rule-21-33"></a>
 
@@ -4650,7 +4650,7 @@ After the Player checking for Breakdown notes the Breakdown Points accumulated f
 
 Units accumulating more than 71 Breakdown Points use the 71+ column. You cannot adjust higher than that column, and that column is considered as one column for purposes of adjustment. Units that have their column adjusted lower than the 4-10 column do not suffer Breakdown.
 
-Remember the adjustments are in columns, no? in points accumulated.
+Remember the adjustments are in columns, not in points accumulated.
 
 <a id="rule-21-34"></a>
 
@@ -4658,7 +4658,7 @@ Remember the adjustments are in columns, no? in points accumulated.
 
 Having determined the Breakdown Column, the Player throws two dice, reading sequentially , and cross-referencing that diceroll with the Breakdown Column. The result is the percentage of TOE Strength Points Broken down within the units for which the Player is rolling (remember Cases 21.28 and 21.29). Each Truck Point is equivalent to a TOE Strength Point for this purpose. (Remember that it is the TOE Strength Points that break down, not the units.) Example:
 
-A stack with 30 Truck Points and 20 TOE Strength Points of Crusader I’s accumulates 35 Breakdown Points and stops. The Player checks for Breakdown. The Trucks have a Breakdown Adjustment oo 2 H é oo jeune baeanaanas | aS=> Ww ~ r j for each of the two Road hexes (it was using Road Movement), 8 for entering the Rough terrain hex, 2 for crossing the Ridge hexside and 4 for entering the Clear Terrain hex.
+A stack with 30 Truck Points and 20 TOE Strength Points of Crusader I’s accumulates 35 Breakdown Points and stops. The Player checks for Breakdown. The Trucks have a Breakdown Adjustment
 
 ## [PDF page 34](../../source/CampaignNorthAfrica.pdf#page=34)
 
@@ -4674,7 +4674,7 @@ All Breakdown fractions are rounded up, (as the 6.7 Tank TOE Strength Points in 
 
 **[21.36]**
 
-All breakdowns must be distributed as evenly as possible amongst types of vehicles as well as different units. Thus, if two German Panzer battalions, each with different types of tanks (all German tanks have a Breakdown Adjustment Rating of zero) suffers 25% Breakdown, the Breakdown must be distributed proportionally as to all types of tanks and between the different Panzer battalions. °
+All breakdowns must be distributed as evenly as possible amongst types of vehicles as well as different units. Thus, if two German Panzer battalions, each with different types of tanks (all German tanks have a Breakdown Adjustment Rating of zero) suffers 25% Breakdown, the Breakdown must be distributed proportionally as to all types of tanks and between the different Panzer battalions.
 
 <a id="rule-21-37"></a>
 
@@ -4688,7 +4688,7 @@ b. Hot Weather: For each Breakdown check, adjust one column higher (1R).
 
 c. Rainstorms: All Road Breakdown Point Values are treated as Track Breakdown Point Values.
 
-d. Sandstorms: If at least 50% of a unit’s Movement (calculated in Capability Points expended) in a particular Movement Phases, Retreat, Reaction, etc., is on a game-map with Sandstorms ‘adjust the Breakdown column one higher (1R).
+d. Sandstorms: If at least 50% of a unit’s Movement (calculated in Capability Points expended) in a particular Movement Phases, Retreat, Reaction, etc., is on a game-map with Sandstorms adjust the Breakdown column one higher (1R).
 
 <a id="rule-21-38"></a>
 
@@ -4700,13 +4700,13 @@ Breakdown Table (see Charts and Tables)
 
 #### [21.4] Broken Down Vehicles
 
-| 16 | ) ae
+16
 
 <a id="rule-21-41"></a>
 
 **[21.41]**
 
-Breakdown occurs (for the sake of simplicity) in the hex in which the units checking for Breakdown have ceased movement. However, if a unit checking for Breakdown started its movement within two hexes (with no Friendly units, Friendly ZOC’s; or impassable intervening terrain) of an Enemy combat unit /arger than a single battalion, then at least 50% of all TOE Strength Points that Break down must be placed in the hex in which that unit began movement.
+Breakdown occurs (for the sake of simplicity) in the hex in which the units checking for Breakdown have ceased movement. However, if a unit checking for Breakdown started its movement within two hexes (with no Friendly units, Friendly ZOC’s; or impassable intervening terrain) of an Enemy combat unit larger than a single battalion, then at least 50% of all TOE Strength Points that Break down must be placed in the hex in which that unit began movement.
 
 <a id="rule-21-42"></a>
 
@@ -4718,7 +4718,7 @@ When Breakdown occurs, the Player places a Broken Down Vehicle marker in the hex
 
 **[21.43]**
 
-When a Truck Breaks down, its cargo stays with it, unless there are sufficient empty Trucks to pick up the slack. Players will note that a Motorized Infantry battalion that loses even one Truck Point that it cannot replace will become “‘un-motorized” because of the rule that the entire battalion (all TOE Strength Points) must be in trucks for the unit to be considered motorized.
+When a Truck Breaks down, its cargo stays with it, unless there are sufficient empty Trucks to pick up the slack. Players will note that a Motorized Infantry battalion that loses even one Truck Point that it cannot replace will become “un-motorized” because of the rule that the entire battalion (all TOE Strength Points) must be in trucks for the unit to be considered motorized.
 
 <a id="rule-21-44"></a>
 
@@ -4730,7 +4730,7 @@ Broken down vehicles have no Capability Point Allowance, nor may they participat
 
 **[21.45]**
 
-Supplies on broken down Trucks may be transferred to working Trucks in the same hex at the time of Breakdown at a cost of 2 Capability Points (the same as to load/unload). Infantry TOE Strength Points in broken down trucks may ‘dismount’? (1 CP) from the trucks and start walking. Any Capability Points they have accumulated while in a Truck count against their non-motorized Allowance of 10 (or 8), with the exception that if they have used more than 10 (or 8) while motorized they are considered to have used only that 10 (or 8) — not more. If the men and/or supplies are to be picked up by Truck Points that were not attached to the unit which broke down at the time of Breakdown, there is a Capability Point cost for Loading.
+Supplies on broken down Trucks may be transferred to working Trucks in the same hex at the time of Breakdown at a cost of 2 Capability Points (the same as to load/unload). Infantry TOE Strength Points in broken down trucks may “dismount” (1 CP) from the trucks and start walking. Any Capability Points they have accumulated while in a Truck count against their non-motorized Allowance of 10 (or 8), with the exception that if they have used more than 10 (or 8) while motorized they are considered to have used only that 10 (or 8) — not more. If the men and/or supplies are to be picked up by Truck Points that were not attached to the unit which broke down at the time of Breakdown, there is a Capability Point cost for Loading.
 
 <a id="rule-21-5"></a>
 
@@ -4792,7 +4792,7 @@ There are no towing vehicles (however, see 22.6 and 22.7). Rather, each Broken D
 
 **[21.64]**
 
-No vehicle may ever be towed if it is in an Enemy-controlled hex with the exception of towing at the instant of capture (see Cases 21.55 and 14,53). This restriction applies at all times during the Repair Phase. Friendly units negate Enemy Zones of Control.
+No vehicle may ever be towed if it is in an Enemy-controlled hex with the exception of towing at the instant of capture (see Cases 21.55 and 14.53). This restriction applies at all times during the Repair Phase. Friendly units negate Enemy Zones of Control.
 
 <a id="rule-21-65"></a>
 
@@ -4800,19 +4800,19 @@ No vehicle may ever be towed if it is in an Enemy-controlled hex with the except
 
 Towing incurs no costs for Fuel, Stores or Water. Towed vehicles do not undergo Breakdown.
 
-pee Te st Oe Te NTT SET EST ST EN TT TL eT SO
+
 
 <a id="rule-21-66"></a>
 
 **[21.66]**
 
-A Broken down vehicle that unsuccess- i fully undergoes Field Repairs may not be Towed in that Repair Phase.
+A Broken down vehicle that unsuccessfully undergoes Field Repairs may not be Towed in that Repair Phase.
 
 <a id="rule-21-67"></a>
 
 **[21.67]**
 
-Broken down vehicles and destroyed “tanks must be towed towards the nearest Temporary or Major Repair Facility, if they are being i towed.
+Broken down vehicles and destroyed tanks must be towed towards the nearest Temporary or Major Repair Facility, if they are being towed.
 
 <a id="rule-22-0"></a>
 
@@ -4820,15 +4820,15 @@ Broken down vehicles and destroyed “tanks must be towed towards the nearest Te
 
 GENERAL RULE:
 
-Broken down vehicles and destroyed tanks may be Repaired and returned to action. Repairs may be undertaken in the field or at Temporary or Major ' Repair Facilities. Vehicle repair expends supplies.
+Broken down vehicles and destroyed tanks may be Repaired and returned to action. Repairs may be undertaken in the field or at Temporary or Major Repair Facilities. Vehicle repair expends supplies.
 
 PROCEDURE:
 
 Vehicles may undergo Repair in the Repair Phase of the Operations Stage. The Phasing Player rolls one die for each type of vehicle he wishes to Repair and checks the variety of Repair Schedules, dependent upon the type of unit, the type of Repair (Breakdown or Destroyed Tanks) and the type of Facility. The dieroll results in the number of TOE Strength Points repaired (Field Repairs) or a percentage of the units which are successfully
 
-    repaired (Facility Repairs). As Repairs are attemp-                2
+repaired (Facility Repairs). As Repairs are attempted,
 
-ted, supplies are expended, whether the repairs are successful or not. Repaired vehicles are returned to play in the form of Truck Points or Replacement Points — for Tanks and Recce units — (see Case 20.2).
+supplies are expended, whether the repairs are successful or not. Repaired vehicles are returned to play in the form of Truck Points or Replacement Points — for Tanks and Recce units — (see Case 20.2).
 
 CASES:
 
@@ -4856,9 +4856,9 @@ All repairs are undertaken in the Repair Phase of each Operations Stage. Only th
 
 Repairs may not take place under the following circumstances:
 
-a. If the vehicles to be Repaired are in an Enemycontrolled hex, regardless of the presence of Friendly units in the hex. The only exception to this is if the vehicles are in a Major Repair Facility, in which case the presence of an Enemy Zone of Control has no effect; or
+a. If the vehicles to be Repaired are in an Enemy-controlled hex, regardless of the presence of Friendly units in the hex. The only exception to this is if the vehicles are in a Major Repair Facility, in which case the presence of an Enemy Zone of Control has no effect; or
 
-b. If there are no supplies available for Repairs (see Cases 22.2 and 22.3); or ¢. The vehicles have been towed during the Repair Phase; or
+b. If there are no supplies available for Repairs (see Cases 22.2 and 22.3); or c. The vehicles have been towed during the Repair Phase; or
 
 d. The Weather is Rainstorm or Sandstorm for that hex. This does not apply to Major Repair Facilities.
 
@@ -4876,13 +4876,13 @@ The Commonwealth Player may repair all his vehicles together (within the further
 
 **[22.21]**
 
-Players may attempt to repair Broken down vehicles in the field. Destroyed tanks may not be repaired in the field; they must be towed toa Facility (exceptions: see Cases 22.6 and 22.7).
+Players may attempt to repair Broken down vehicles in the field. Destroyed tanks may not be repaired in the field; they must be towed to a Facility (exceptions: see Cases 22.6 and 22.7).
 
 <a id="rule-22-22"></a>
 
 **[22.22]**
 
-Field Repairs may take place in any hex in which there is a Broken down vehicle stacked with a Friendly unit of any type, even a Squadron Ground Support Unit (see Case 22.13a). Field Ne eee
+Field Repairs may take place in any hex in which there is a Broken down vehicle stacked with a Friendly unit of any type, even a Squadron Ground Support Unit (see Case 22.13a). Field
 
 ## [PDF page 35](../../source/CampaignNorthAfrica.pdf#page=35)
 
@@ -4898,7 +4898,7 @@ To repair trucks in the field, the Player rolls one die for Broken down trucks i
 
 **[22.24]**
 
-To field repair armored cars and/or Recce TOE Strength Points, the Player rolls one die for all the A/C’s and Recce points in the hex. If he rolls a ] he may repair one such TOE Strength Point. No supply expenditure is required for field repair of Armored Recce or Armored car points.
+To field repair armored cars and/or Recce TOE Strength Points, the Player rolls one die for all the A/C’s and Recce points in the hex. If he rolls a 1 he may repair one such TOE Strength Point. No supply expenditure is required for field repair of Armored Recce or Armored car points.
 
 <a id="rule-22-25"></a>
 
@@ -4956,7 +4956,7 @@ For each type of Brokendown vehicle the Player rolls one die and consults the Br
 
 The result of the dieroll is the percentage of that type of vehicle that may be Repaired (see Case 22.25 for details). See Case 22.4 for Destroyed Tanks.
 
-a. If the Repair Facility is in a Major City and the Enemy Player succeeds in reducing the Fortifica- : tion Level of that City by one (see Air Bombardment Table) add one to the dieroll. If the level is reduced by two or three add two to the dieroll SARA Rare rh ER LAL AOA HR LL LL eA ce lS (whether reduced by Air Bombardment and/or Barrage).
+a. If the Repair Facility is in a Major City and the Enemy Player succeeds in reducing the Fortification Level of that City by one (see Air Bombardment Table) add one to the dieroll. If the level is reduced by two or three add two to the dieroll (whether reduced by Air Bombardment and/or Barrage).
 
 b. If the Repair Facility is not in a Major City and the Enemy Player delivers enough Air Bombs or Artillery Barrage that, when/if using Air Bombardment Table, to reduce a Fortification one Level, that Repair Facility is neutralized for that OpStage. It may not repair any vehicles.
 
@@ -4964,7 +4964,7 @@ b. If the Repair Facility is not in a Major City and the Enemy Player delivers e
 
 **[22.35]**
 
-For each Truck Point, Gun or Tank TOE Strength Point undergoing repair the Player must have present in that hex and expend (before rolling for Repairs) one Store Point-and one Fuel Point.
+For each Truck Point, Gun or Tank TOE Strength Point undergoing repair the Player must have present in that hex and expend (before rolling for Repairs) one Store Point and one Fuel Point.
 
 He may attempt to repair only those points he has expended supplies for.
 
@@ -4990,7 +4990,7 @@ See Case 24.8 for how to construct a Temporary Facility.
 
 #### [22.4] Repairing Destroyed Tanks
 
-Destroyed tanks — represented by Destroyed Tank markers — may be repaired and put back into service. Players may repair any destroyed tanks — theirs or the other player’s — that they can get toa Repair Facility. See Case 14.5.
+Destroyed tanks — represented by Destroyed Tank markers — may be repaired and put back into service. Players may repair any destroyed tanks — theirs or the other player’s — that they can get to a Repair Facility. See Case 14.5.
 
 <a id="rule-22-41"></a>
 
@@ -5002,9 +5002,9 @@ Destroyed tanks may be repaired only in Repair Facilities. Destroyed tanks may n
 
 **[22.42]**
 
-For each and every destroyed tank TOE Strength Point a Player wishes to attempt to repair, he must expend two Stores and two Fuel Points (Logistics Game only). These supplies must be present in the hex and a// such supplies must be expended before any repair attempts are resolved.
+For each and every destroyed tank TOE Strength Point a Player wishes to attempt to repair, he must expend two Stores and two Fuel Points (Logistics Game only). These supplies must be present in the hex and all such supplies must be expended before any repair attempts are resolved.
 
-le., before rolling the die for any repair attempts, the Player must decide how many attempts he will make and “pre-pay” for them. Supplies must be expended for all attempts regardless of whether they are successful or not. (Note that this is not the case with repairing aircraft.)
+I.e., before rolling the die for any repair attempts, the Player must decide how many attempts he will make and “pre-pay” for them. Supplies must be expended for all attempts regardless of whether they are successful or not. (Note that this is not the case with repairing aircraft.)
 
 <a id="rule-22-43"></a>
 
@@ -5036,15 +5036,15 @@ The Commonwealth had special Tank Delivery Squadrons which were used to speed up
 
 The Commonwealth Player receives, over the course of the game, three Tank Delivery Squadrons, which comprise the Desert Tank Delivery Organization (a name, not a HQ unit).
 
-35
 
-TNKDEL |
+
+TNKDEL B
 
 <a id="rule-22-62"></a>
 
 **[22.62]**
 
-Each Tank Delivery Squadron counter isa sort of “advanced” Field Repair Facility. If-a Brokendown Tank is in the same hex as a Tank Delivery Squadron the Commonwealth Player may subtract one from his dieroll for Field Repair (22.2). For Destroyed Commonwealth Tanks, TDS’s repair on a die roll of “1”. They do not ‘junk’? and they may not repair Enemy tanks.
+Each Tank Delivery Squadron counter is a sort of “advanced” Field Repair Facility. If a Brokendown Tank is in the same hex as a Tank Delivery Squadron the Commonwealth Player may subtract one from his dieroll for Field Repair (22.2). For Destroyed Commonwealth Tanks, TDS’s repair on a die roll of “1”. They do not “junk” and they may not repair Enemy tanks.
 
 <a id="rule-22-63"></a>
 
@@ -5062,7 +5062,7 @@ Each TDS may hold up to three TOE Strength Points of Tanks as Reserves and still
 
 **[22.65]**
 
-In addition to the above capabilities, DTS’s may Tow Brokendown or Destroyed Tanks back to a Facility at a movement rate of 20 CP’s’ (as opposed to the normal 10 for towing). DTS’s may tow up to three TOEB’s of tanks (in addition to any Reserves); it still has a Stacking Point Value of “0”. DTS’s may not attempt Field Repair in a turn in which they tow.
+In addition to the above capabilities, DTS’s may Tow Brokendown or Destroyed Tanks back to a Facility at a movement rate of 20 CP’s’ (as opposed to the normal 10 for towing). DTS’s may tow up to three TOE’s of tanks (in addition to any Reserves); it still has a Stacking Point Value of “0”. DTS’s may not attempt Field Repair in a turn in which they tow.
 
 <a id="rule-22-66"></a>
 
@@ -5122,7 +5122,7 @@ Engineer units may be replaced even if eliminated. Engineer units are rebuilt ac
 
 **[23.13]**
 
-The Commonwealth has two units of the New Zealand RR Construction Battalion. These are used so/ely for the construction and repair of Railroads. The 18.A. Road Construction unit is used solely for Road work.
+The Commonwealth has two units of the New Zealand RR Construction Battalion. These are used solely for the construction and repair of Railroads. The 1S.A. Road Construction unit is used solely for Road work.
 
 <a id="rule-23-14"></a>
 
@@ -5144,7 +5144,7 @@ The cost for a unit that is stacked with any Engineer unit (or HQ unit with Engi
 
 **[23.22]**
 
-If an.Engineer unit or a HQ with Engineer capability remains in an Enemy Minefield hex for an entire Operations Stage without expending any CP’s, that Minefield is removed at the end of the Operations Stage.
+If an Engineer unit or a HQ with Engineer capability remains in an Enemy Minefield hex for an entire Operations Stage without expending any CP’s, that Minefield is removed at the end of the Operations Stage.
 
 <a id="rule-23-23"></a>
 
@@ -5178,7 +5178,7 @@ Engineer units may not build or destroy ‘bridges’ (i.e., River/wadi crossing
 
 GENERAL RULE:
 
-Fortifications, minefields, air facilities, repair facilities, roads, railroads and supply dumps all come into existence (for the most part), through construction. Construction entails the use of manpower under the leadership of Engineers, along with the expenditure of time and supplies. Construction occurs in the Construction Segment of the Organization Phase (within the Operations Stage), and it may be affected by weather. Units involved in construction may not expend any Capability Points during an Operations Stage; otherwise that construction is halted.
+Fortifications, minefields, air facilities, repair facilities, roads, railroads and supply dumps all come into existence (for the most part) through construction. Construction entails the use of manpower under the leadership of Engineers, along with the expenditure of time and supplies. Construction occurs in the Construction Segment of the Organization Phase (within the Operations Stage), and it may be affected by weather. Units involved in construction may not expend any Capability Points during an Operations Stage; otherwise that construction is halted.
 
 CASES:
 
@@ -5190,7 +5190,7 @@ CASES:
 
 **[24.11]**
 
-Ali construction is initiated and undertaken in the Construction Segment of the Organization Phase within each Operations Stage.
+All construction is initiated and undertaken in the Construction Segment of the Organization Phase within each Operations Stage.
 
 Construction is always completed at the beginning of the Construction Segment of a succeeding Operations Stage, depending on how long the construction takes. The number of Operations Stages required to complete construction are listed on the Construction Chart (24.17). These Operations Stages include the Operations Stage in which construction is started.
 
@@ -5244,7 +5244,7 @@ Demolition Chart (see Charts and Tables)
 
 **[24.21]**
 
-During Hot Weather each construction site requires the expenditure of 10 Water Points in addition to any other requirements. —
+During Hot Weather each construction site requires the expenditure of 10 Water Points in addition to any other requirements.
 
 <a id="rule-24-22"></a>
 
@@ -5256,13 +5256,13 @@ No construction may occur in a hex affected by a sandstorm or a rainstorm. This 
 
 **[24.23]**
 
-Units pinned by artillery fire or air bombardment may not engage in construction. The effects,of this Case are similar to those of Case 24.22.
+Units pinned by artillery fire or air bombardment may not engage in construction. The effects. of this Case are similar to those of Case 24.22.
 
 <a id="rule-24-24"></a>
 
 **[24.24]**
 
-The presence of Friendly units not engaged in construction has no effect on the process of Construction, Remember the stacking limits, however.
+The presence of Friendly units not engaged in construction has no effect on the process of Construction. Remember the stacking limits, however.
 
 <a id="rule-24-3"></a>
 
@@ -5272,7 +5272,7 @@ The presence of Friendly units not engaged in construction has no effect on the 
 
 **[24.31]**
 
-Minefields may be constructed by any Engineering unit (or Commonwealth’ HQ Engineers). Engineers may construct regular minefields and/or dummy minefields. The minefield counters indicate whether the minefield is real or dummy on the reverse sides of the counter.
+Minefields may be constructed by any Engineering unit (or Commonwealth HQ Engineers). Engineers may construct regular minefields and/or dummy minefields. The minefield counters indicate whether the minefield is real or dummy on the reverse sides of the counter.
 
 <a id="rule-24-32"></a>
 
@@ -5292,7 +5292,7 @@ To indicate a minefield under construction, place an Under Construction marker i
 
 **[24.34]**
 
-A dummy minefield is constructed in the same way as a regular minefield, except that the Lt cy TO AT ST Player expends no Ammunition Points and only three Stores Points.
+A dummy minefield is constructed in the same way as a regular minefield, except that the Player expends no Ammunition Points and only three Stores Points.
 
 <a id="rule-24-35"></a>
 
@@ -5304,7 +5304,7 @@ Minefields may be constructed in clear, sand/gravel, or rough hexes. Only one Mi
 
 **[24.36]**
 
-Minefields may not be constructed in Enemy-controlléed hexes,
+Minefields may not be constructed in Enemy-controlled hexes.
 
 <a id="rule-24-37"></a>
 
@@ -5332,7 +5332,7 @@ Fortifications are strongly protected defensive emplacements requiring the layin
 
 **[24.42]**
 
-In order to construct one Level of fortification, a Player needs one unit (of any size) with Engineering capability p/us one Infantry battalion with three or more TOE Strength Points.
+In order to construct one Level of fortification, a Player needs one unit (of any size) with Engineering capability plus one Infantry battalion with three or more TOE Strength Points.
 
 These units must spend three complete Construction Segments in the hex under Construction (indicated by an Under Construction marker) without expending any Capability Points. At the beginning of the fourth Construction Segment, the Fortification Level is complete, and a Fortification Level counter (with the correct level indicated) is placed in the hex.
 
@@ -5352,7 +5352,7 @@ Construction of new fortifications may take place in any hex except mountain, sa
 
 **[24.45]**
 
-Fortification Levels — as well as Levels of major cities — that have been destroyed by air bombardment or artillery barrage may be rebuilt, using the same guidelines as in Cases 24.42 and 24.43, The major difference is that the rebuilding (or repairing) of fortifications may take place in an Enemy Zone of Control.
+Fortification Levels — as well as Levels of major cities — that have been destroyed by air bombardment or artillery barrage may be rebuilt, using the same guidelines as in Cases 24.42 and 24.43. The major difference is that the rebuilding (or repairing) of fortifications may take place in an Enemy Zone of Control.
 
 <a id="rule-24-46"></a>
 
@@ -5370,25 +5370,25 @@ Once emplaced, fortifications may not be voluntarily removed. They may be reduce
 
 **[24.48]**
 
-Fortifications may be built or rebuilt one Level at a time. Levels of a major city may not be built or rebuilt above their original Level of two, with the exception of Alexandria and Cairo, which ‘are Level 3 cities.
+Fortifications may be built or rebuilt one Level at a time. Levels of a major city may not be built or rebuilt above their original Level of two, with the exception of Alexandria and Cairo, which are Level 3 cities.
 
 <a id="rule-24-5"></a>
 
 #### [24.5] Road Construction
 
-The Via Balbia is the major — actually the only — road that runs through North Africa. It provides the sole communications link and is of vital impor- —— ee
+The Via Balbia is the major — actually the only — road that runs through North Africa. It provides the sole communications link and is of vital impor-
 
 ## [PDF page 37](../../source/CampaignNorthAfrica.pdf#page=37)
 
 tance to both Players. At the beginning of the war, several sections of the Via Balbia were incomplete or in such a state of disrepair as to be nonexistent.
 
-Such stretches are noted on the game-map as unfinished roads. In addition, there is a similar stretch on game-map B that avoids the coastal port of Derna. This is the Derna Bypass, built by the Axis to avoid Allied coastal shelling by off-shore bombardment. Finally, the track running between Mersa Matruh and Siwa was tarred over and converted to a road by the Ist SA Road Construction Battalion. All unfinished road sections may be built by construction; any road hexes bombed and destroyed may be rebuilt.
+Such stretches are noted on the game-map as unfinished roads. In addition, there is a similar stretch on game-map B that avoids the coastal port of Derna. This is the Derna Bypass, built by the Axis to avoid Allied coastal shelling by off-shore bombardment. Finally, the track running between Mersa Matruh and Siwa was tarred over and converted to a road by the 1st SA Road Construction Battalion. All unfinished road sections may be built by construction; any road hexes bombed and destroyed may be rebuilt.
 
 <a id="rule-24-51"></a>
 
 **[24.51]**
 
-Only those sections of road that appear as unfinished road hexes (see Terrain Key on map) may be built into actual road hexes, Neither Player may invent new stretches of road. Any road hex (actual) that has been destroyed by bombing may be rebuilt by construction.
+Only those sections of road that appear as unfinished road hexes (see Terrain Key on map) may be built into actual road hexes. Neither Player may invent new stretches of road. Any road hex (actual) that has been destroyed by bombing may be rebuilt by construction.
 
 <a id="rule-24-52"></a>
 
@@ -5404,7 +5404,7 @@ There are several ways to Build or Rebuild Road hexes:
 
 a. Any Infantry Battalion of 3 TOE Strength Points or more may build or rebuild one road hex per Construction Stage; or
 
-b. Any Engineer company or HQ with Engineer ing capability may build or rebuild one road hex per Construction Segment; or
+b. Any Engineer company or HQ with Engineering capability may build or rebuild one road hex per Construction Segment; or
 
 c. Any Engineer battalion alone, or any Engineer company/HQ plus 3 TOE Infantry unit may build or rebuild three road hexes per Construction Segment. The three hexes include the hex the units are in plus any two road hexes adjacent to that hex.
 
@@ -5452,13 +5452,13 @@ One NZRRC company requires two OpStages to build one hex of new track. Two NZRRC
 
 Each Engineer Unit may rebuild three destroyed railroad hexes per Construction Segment. The unit may rebuild the hex it occupies plus any two hexes adjacent to the Engineer unit.
 
-aA ARES RAI LAR A NL Sa LBL BLISS IES ESAS LAGS LLL LAL Ga IS ESRD a OSS DGC BT
+
 
 <a id="rule-24-64"></a>
 
 **[24.64]**
 
-For each Railroad hex to be built or rebuilt there must be present with the Engineer unit —- and actually expended in the Construction Segment — one Store Point.
+For each Railroad hex to be built or rebuilt there must be present with the Engineer unit — and actually expended in the Construction Segment — one Store Point.
 
 <a id="rule-24-65"></a>
 
@@ -5516,23 +5516,23 @@ The supply requirements for building new air facilities are listed on the Constr
 
 **[24.76]**
 
-Air facilities may lose their effectiveness — or rather their capacity to maintain squadrons — or be destroyed entirely through bombing. Air landing strips, and flying boat facilities (both) must be built from scratch if destroyed. Airfields are rebuilt Capacity Level by Capacity Level (see Air Rules, Case 36.12). The cost and time to tebuilt one Capacity Level of an airfield is the same as it costs to build an air landing strip. Only one Level may be rebuilt at a time.
+Air facilities may lose their effectiveness — or rather their capacity to maintain squadrons — or be destroyed entirely through bombing. Air landing strips, and flying boat facilities (both) must be built from scratch if destroyed. Airfields are rebuilt Capacity Level by Capacity Level (see Air Rules, Case 36.12). The cost and time to rebuilt one Capacity Level of an airfield is the same as it costs to build an air landing strip. Only one Level may be rebuilt at a time.
 
-    S 6        yd 1   gg A 3      £ , 1]
+6 | 1 | ⚓ 3 | ⚓ 1
 
-| T Fy oc | HH Fy R |
+T | C | HH | R
 
 <a id="rule-24-77"></a>
 
 **[24.77]**
 
-Air facilities are represented by counters, each of which is lettered for identification purposes. When an air facility is constructed, the Player simply puts the corresponding counter on the game-map,. There are no hexes in which air facilities are printed (except for Case 24.78); they must all be constructed, unless provided by the initial set-up for a scenario.
+Air facilities are represented by counters, each of which is lettered for identification purposes. When an air facility is constructed, the Player simply puts the corresponding counter on the game-map. There are no hexes in which air facilities are printed (except for Case 24.78); they must all be constructed, unless provided by the initial set-up for a scenario.
 
 <a id="rule-24-78"></a>
 
 **[24.78]**
 
-A number of air facilities are, in essence, printed on the game-map. Such facilities do not need air facility counters. Each hex in Cairo is considered an airfield. In addition, air facilities for Malta are printed on the Malta map. There are 37 also air facilities in the Tripoli-Tunis boxes, Commonwealth off-map bases (such as Deversoir; see map BE), Crete, Italy, and Sicily. The use of these facilities is covered in various sections of the Air Rules.
+A number of air facilities are, in essence, printed on the game-map. Such facilities do not need air facility counters. Each hex in Cairo is considered an airfield. In addition, air facilities for Malta are printed on the Malta map. There are also air facilities in the Tripoli-Tunis boxes, Commonwealth off-map bases (such as Deversoir; see map E), Crete, Italy, and Sicily. The use of these facilities is covered in various sections of the Air Rules.
 
 <a id="rule-24-8"></a>
 
@@ -5566,19 +5566,19 @@ Repair facilities in major cities that have had their City Levels reduced by bom
 
 **[24.85]**
 
-A temporary repair facility may be built in any major city hex or in any village hex. However, no Player may ever have mre than two temporary repair facilities at any one time.
+A temporary repair facility may be built in any major city hex or in any village hex. However, no Player may ever have more than two temporary repair facilities at any one time.
 
 <a id="rule-24-86"></a>
 
 **[24.86]**
 
-Temporary repair facilities may be dismantled. It takes one unit with Engineering capability one Construction Segment to dismantle a temporary repair facility. When the facility is dismantled, the Player has 120 Store Points and 25 Fuel Points in that hex. The dismantled facility exists no more, and if a new one is to be built, it must _ be started from scratch.
+Temporary repair facilities may be dismantled. It takes one unit with Engineering capability one Construction Segment to dismantle a temporary repair facility. When the facility is dismantled, the Player has 120 Store Points and 25 Fuel Points in that hex. The dismantled facility exists no more, and if a new one is to be built, it must be started from scratch.
 
 <a id="rule-24-87"></a>
 
 **[24.87]**
 
-Temporary repair facilities may not be Constructed ine an Enemy-controlled hex.
+Temporary repair facilities may not be Constructed in an Enemy-controlled hex.
 
 However, all Repair Facilities may be rebuilt or dismantled in an Enemy-controlled hex.
 
@@ -5592,9 +5592,9 @@ A temporary repair facility that is in the process of being dismantled may not b
 
 #### [24.9] Constructing Supply Dumps and Dummy Supply Dumps
 
-A supply dump is a place where supplies (in the Land Game, ammo and fuel only) are stored ina quasi-organized fashion (see Case 54.1). A supply dump may be constructed by having any one TOE Strength Point of any type expend three Capability Points and 20 Store Points (Logistics Game only) in a hex. A dummy supply dump may be constructed in a hex with an expenditure of three Capability Points only. That hex may then be designated a supply dump (dummy or not as appropriate).
+A supply dump is a place where supplies (in the Land Game, ammo and fuel only) are stored in a quasi-organized fashion (see Case 54.1). A supply dump may be constructed by having any one TOE Strength Point of any type expend three Capability Points and 20 Store Points (Logistics Game only) in a hex. A dummy supply dump may be constructed in a hex with an expenditure of three Capability Points only. That hex may then be designated a supply dump (dummy or not as appropriate).
 
-Note: Supplies may be placed in a hex not containing a constructed supply dump. The only restriction on the use of such supplies is that trucks “in convoy’? may not load such supplies. Players should keep track (obviously) of the presence of supplies in a hex with no supply dump. However, there are restrictions on the maximum number of points that may be so deployed—see the Logistics Game.
+Note: Supplies may be placed in a hex not containing a constructed supply dump. The only restriction on the use of such supplies is that trucks “in convoy” may not load such supplies. Players should keep track (obviously) of the presence of supplies in a hex with no supply dump. However, there are restrictions on the maximum number of points that may be so deployed—see the Logistics Game.
 
 ## [PDF page 38](../../source/CampaignNorthAfrica.pdf#page=38)
 
@@ -5606,7 +5606,7 @@ GENERAL RULE:
 
 All major cities in the game are considered fortifications. In addition, Players may construct fortifications (see Case 24.4). Fortifications are available in levels, reflective of the depth and strength of the fortifications. Most fortifications and cities have two possible levels, but Cairo and Alexandria have three possible levels. Fortifications give defensive benefits to units in that hex.
 
-CASES: ~
+CASES:
 
 <a id="rule-25-1"></a>
 
@@ -5616,19 +5616,19 @@ CASES: ~
 
 **[25.11]**
 
-Each level of *Fortification gives an increasing defensive benefit to units in that hex (see T.E.C., Case 8.37).
+Each level of Fortification gives an increasing defensive benefit to units in that hex (see T.E.C., Case 8.37).
 
 <a id="rule-25-12"></a>
 
 **[25.12]**
 
-Each major city on the game-map is a Level 2 fortification. Cairo and. Alexandria are Level 3 fortifications. Villages are not fortifications.
+Each major city on the game-map is a Level 2 fortification. Cairo and Alexandria are Level 3 fortifications. Villages are not fortifications.
 
 <a id="rule-25-13"></a>
 
 **[25.13]**
 
-Constructed fortifications are tither Level 1 or Level 2. Fortifications can never be constructed higher than Level 2, except in Cario or Alexandria. (Fortification counters have two sides, representing each level.)
+Constructed fortifications are either Level 1 or Level 2. Fortifications can never be constructed higher than Level 2, except in Cario or Alexandria. (Fortification counters have two sides, representing each level.)
 
 <a id="rule-25-14"></a>
 
@@ -5648,7 +5648,7 @@ Reduced Fortification Levels may affect the rate of repair of a repair facility 
 
 Major cities and fortifications may be reduced to a Fortification Level of zero. (Note:
 
-The “zero”’ level has no effect in the Land Game, except to mean that the fortification can be more easily rebuilt. However, see the Strafing Table, Case 40.8).
+The “zero” level has no effect in the Land Game, except to mean that the fortification can be more easily rebuilt. However, see the Strafing Table, Case 40.8).
 
 <a id="rule-25-2"></a>
 
@@ -5678,15 +5678,15 @@ That city must be reduced to Level 2 for air bombardment to have any effect.
 
 **[25.24]**
 
-A/l units in Level 3 cities ignore a// pinned results from any type of combat.
+All units in Level 3 cities ignore all pinned results from any type of combat.
 
-| “av |
+
 
 <a id="rule-26-0"></a>
 
 ### [26.0] MINEFIELDS
 
-; Sar | GENERAL RULE: a in no place did the mine receive more notoriety than in the Libyan/Egyptian desert. Used sparingly in the early part of the war, minefields became a standard defensive feature by 1942. By El Alamein, they were ubiquitous. Minefields were more of a hindrance than a danger, at least on an operational level. (On tactical level it’s a different question.) Therefore, in CNA minefields are obstacles; they rarely cause casualties. Units pay increased Capability Point costs to enter minefields.
+GENERAL RULE: In no place did the mine receive more notoriety than in the Libyan/Egyptian desert. Used sparingly in the early part of the war, minefields became a standard defensive feature by 1942. By El Alamein, they were ubiquitous. Minefields were more of a hindrance than a danger, at least on an operational level. (On tactical level it’s a different question.) Therefore, in CNA minefields are obstacles; they rarely cause casualties. Units pay increased Capability Point costs to enter minefields.
 
 CASES:
 
@@ -5704,7 +5704,7 @@ There are two types of minefields: dummy and real. All minefield counters have t
 
 **[26.12]**
 
-In moving units there is also a difference between Friendly minefields — paths through which are known (hopefully) —.and Enemy minefields.
+In moving units there is also a difference between Friendly minefields — paths through which are known (hopefully) — and Enemy minefields.
 
 <a id="rule-26-13"></a>
 
@@ -5732,7 +5732,7 @@ A Friendly minefield is flipped over to reveal its type (real or dummy) immediat
 
 **[26.21]**
 
-The movement costs to enter a minefield are in the Terrain Effects Chart, 8.37. It should be pointed out that a motorized unit or vehicle entering an Enemy minefield expends Capability Points proportional to its given Capability Point Allowance, Thus, an artillery unit would expend 15 Capability Points to enter an Enemy minefield.
+The movement costs to enter a minefield are in the Terrain Effects Chart, 8.37. It should be pointed out that a motorized unit or vehicle entering an Enemy minefield expends Capability Points proportional to its given Capability Point Allowance. Thus, an artillery unit would expend 15 Capability Points to enter an Enemy minefield.
 
 <a id="rule-26-22"></a>
 
@@ -5746,7 +5746,7 @@ All movement costs are in addition to the terrain in the hex. Note: Units withou
 
 The costs to enter a dummy minefield are the same as those for a real minefield. The only difference is that once a unit enters an Enemy dummy minefield, that minefield is revealed.
 
-However, it is not removed until the end of that Movement Phase of the Operations Stage. Thus, any units that move into that dummy minefield in that Phase of Movement still pay the cost to entera minefield.
+However, it is not removed until the end of that Movement Phase of the Operations Stage. Thus, any units that move into that dummy minefield in that Phase of Movement still pay the cost to enter a minefield.
 
 <a id="rule-26-24"></a>
 
@@ -5758,7 +5758,7 @@ Engineer units and combat units stacked with an Engineer battalion or Commonweal
 
 **[26.25]**
 
-Whenever a vehicle (tank, truck, etc.) enters an Enemy minefield not accompanied by an Engineer battalion, or Commonwealth HQs with Engineering capacity, there is a possibility that the minefield will destroy some of the vehicles. The moving Player rolls one die for each battalionsized (or less) combat unit and/or for all 2nd and 3rd line trucks. If the Player rolls a 5 or 6, the mines have destroyed one TOE Strength Point of tanks or motorized infantry, or one unattached Truck Point.
+Whenever a vehicle (tank, truck, etc.) enters an Enemy minefield not accompanied by an Engineer battalion, or Commonwealth HQs with Engineering capacity, there is a possibility that the minefield will destroy some of the vehicles. The moving Player rolls one die for each battalion-sized (or less) combat unit and/or for all 2nd and 3rd line trucks. If the Player rolls a 5 or 6, the mines have destroyed one TOE Strength Point of tanks or motorized infantry, or one unattached Truck Point.
 
 <a id="rule-26-26"></a>
 
@@ -5766,7 +5766,7 @@ Whenever a vehicle (tank, truck, etc.) enters an Enemy minefield not accompanied
 
 On any anti-tank or close assault combat in which the attacking units are in an Enemy minefield or in which there is a Close Assault against an Enemy unit in an Enemy Minefield, the defending Player adjusts all columns one in his favor. This does not apply to artillery bombardment.
 
-a ET ET TT TTT a
+
 
 <a id="rule-27-0"></a>
 
@@ -5774,7 +5774,7 @@ a ET ET TT TTT a
 
 COMMENTARY:
 
-On an operational level, Desert Raiders (The Long Range Desert Group and Die Sonderkommando Almasy) had little effect on the war. However, the designers felt that they would be missed in a simulation of this magnitude — and they doadda lot of fun to the game. Desert Raiders are useful for “annoyance” raids: blowing supply dumps, attacking convoys, etc. A bit of honesty is required for this rule.
+On an operational level, Desert Raiders (The Long Range Desert Group and Die Sonderkommando Almasy) had little effect on the war. However, the designers felt that they would be missed in a simulation of this magnitude — and they do add a lot of fun to the game. Desert Raiders are useful for “annoyance” raids: blowing supply dumps, attacking convoys, etc. A bit of honesty is required for this rule.
 
 CASES:
 
@@ -5786,7 +5786,7 @@ CASES:
 
 **[27.11]**
 
-The Commonwealth desert raiders consist of two units of the Long Range Desert Group (LRDG). These are represented by two LRDG counters, There may never be more than two LRDG units in play at any one time.
+The Commonwealth desert raiders consist of two units of the Long Range Desert Group (LRDG). These are represented by two LRDG counters. There may never be more than two LRDG units in play at any one time.
 
 <a id="rule-27-12"></a>
 
@@ -5800,7 +5800,7 @@ LRDG units must be formed from other units, already in play, that have reached t
 
 LRDG’s are formed from Recce and Armored Car TOE Strength Points — and only from these type of units. To form an LRDG, the Player, in his Organization Phase, simply removes the TOE Strength Point from the Recce/AC unit and places an LRG unit on the game-map in its place.
 
-Once formed, an LRDG unit may xof return to Recce/AC status.
+Once formed, an LRDG unit may not return to Recce/AC status.
 
 <a id="rule-27-14"></a>
 
@@ -5818,7 +5818,7 @@ There is no cost in Capability Points to form an LRDG unit.
 
 **[27.16]**
 
-If an LRDG unit is eliminated, a new one may be formed (from that eliminated counter) four Game-Turns later. Thus, an LRDG unit eliminated in Operations Stage 2 of the July II Game-Tusn would be formed in the Organization Phase of the 3rd Operations Stage of the August II Game-Turn,
+If an LRDG unit is eliminated, a new one may be formed (from that eliminated counter) four Game-Turns later. Thus, an LRDG unit eliminated in Operations Stage 2 of the July II Game-Turn would be formed in the Organization Phase of the 3rd Operations Stage of the August II Game-Turn.
 
 <a id="rule-27-2"></a>
 
@@ -5828,7 +5828,7 @@ The Axis desert raiders were a small group under the command of Count Laslo von 
 
 a. There may be only one DSA unit in play at any one time.
 
-b. DSA may be formed only from. German (not Italian) Armored Recce/AC units.
+b. DSA may be formed only from German (not Italian) Armored Recce/AC units.
 
 <a id="rule-27-3"></a>
 
@@ -5844,9 +5844,9 @@ Desert raiders are represented by actual counters. However, for the most part, t
 
 **[27.32]**
 
-At the time of initial formation, a desert raider unit is placed on the game-map. After that, its movement is secret: i.e., the owning Player records all movement and location of the unit(s) on a separate piece of paper (against a case of a ‘Matter of Disbelief Between Gentlemen”). The desert raiders follow all the normal rules of Movement (they are vehicle units, Recce type) except that they are usually not on the game-map.
+At the time of initial formation, a desert raider unit is placed on the game-map. After that, its movement is secret: i.e., the owning Player records all movement and location of the unit(s) on a separate piece of paper (against a case of a “Matter of Disbelief Between Gentlemen”). The desert raiders follow all the normal rules of Movement (they are vehicle units, Recce type) except that they are usually not on the game-map.
 
-—— ee
+
 
 ## [PDF page 39](../../source/CampaignNorthAfrica.pdf#page=39)
 
@@ -5872,7 +5872,7 @@ Furthermore, they do not have to stop when entering an Enemy Zone of Control, al
 
 **[27.35]**
 
-Desert raider units need supplies but not the same as normal units. Once a week — during a given Game-Turn (not Operations Stage) — they must pass through a Friendly supply dump, oasis or bir (well), As it passes through the supply dump, it picks up (and expends) from the supply dump one Ammunition Point and two Fuel Points. If such supply is not available, the desert raider unit must wait until it becomes available. It may not travel without those two Fuel Points per Game-Turn. Water is taken on in the same way, but can come from any oasis or bir. If a desert raider has not drawn water by the end of a given Game-Turn, it is eliminated. (Players will note that they can go 5 Operations Stages without resupplying, by getting supplies in Stage 1 of a Game-Turn, then resupplying in Stage 3 of the following Game-Turn,
+Desert raider units need supplies but not the same as normal units. Once a week — during a given Game-Turn (not Operations Stage) — they must pass through a Friendly supply dump, oasis or bir (well). As it passes through the supply dump, it picks up (and expends) from the supply dump one Ammunition Point and two Fuel Points. If such supply is not available, the desert raider unit must wait until it becomes available. It may not travel without those two Fuel Points per Game-Turn. Water is taken on in the same way, but can come from any oasis or bir. If a desert raider has not drawn water by the end of a given Game-Turn, it is eliminated. (Players will note that they can go 5 Operations Stages without resupplying, by getting supplies in Stage 1 of a Game-Turn, then resupplying in Stage 3 of the following Game-Turn.
 
 <a id="rule-27-36"></a>
 
@@ -5906,7 +5906,7 @@ At any time a desert raider enters an Enemy-controlled hex, or at any time an En
 
 **[27.42]**
 
-Desert raiders may never enter Enemyoccupied hexes unless they are going to raid.
+Desert raiders may never enter Enemy-occupied hexes unless they are going to raid.
 
 <a id="rule-27-43"></a>
 
@@ -5918,7 +5918,7 @@ If a Raider performs either action listed in Case 27.41, the raider Player must 
 
 **[27.44]**
 
-If an Enemy unit is moving (and enters the raider hex) it must expend 1 Capability Point to try to spot the raider, even though the Enemy Player knows that the raider is there. In other words, the moving Enemy Player may choose not to go after the raider. A Phasing unit may. only try to spot a raider once per Operations Stage.
+If an Enemy unit is moving (and enters the raider hex) it must expend 1 Capability Point to try to spot the raider, even though the Enemy Player knows that the raider is there. In other words, the moving Enemy Player may choose not to go after the raider. A Phasing unit may only try to spot a raider once per Operations Stage.
 
 <a id="rule-27-5"></a>
 
@@ -5928,19 +5928,19 @@ If an Enemy unit is moving (and enters the raider hex) it must expend 1 Capabili
 
 **[27.51]**
 
-The type of raid a desert raider may perform usually depends on the objective. Most raids are “harassment”’ in nature, as they can cause little real damage (except for Case 27.6). They invariably take place behind Enemy lines.
+The type of raid a desert raider may perform usually depends on the objective. Most raids are “harassment” in nature, as they can cause little real damage (except for Case 27.6). They invariably take place behind Enemy lines.
 
 <a id="rule-27-52"></a>
 
 **[27.52]**
 
-Desert raiders may be used to blow up a water pipeline. If a desert raider enters a hex witha water pipeline, and there are no Enemy combat units in that hex the raider may attempt to blow the pipeline. The Player announces the raid, places the raider on the game-map, and rolls one die. If he rolls a 1-4, the pipe is blown; a 5-6 the pipeline is safe. Such a raid may be attempted only once in an Operations Stage. It occurs during Movement and expends five Capability Points (the unit may, of course, move after the raid — away from harm).
+Desert raiders may be used to blow up a water pipeline. If a desert raider enters a hex with a water pipeline, and there are no Enemy combat units in that hex the raider may attempt to blow the pipeline. The Player announces the raid, places the raider on the game-map, and rolls one die. If he rolls a 1-4, the pipe is blown; a 5-6 the pipeline is safe. Such a raid may be attempted only once in an Operations Stage. It occurs during Movement and expends five Capability Points (the unit may, of course, move after the raid — away from harm).
 
 <a id="rule-27-53"></a>
 
 **[27.53]**
 
-Desert Raiders may attempt to destroy air-fields. (Air landing strips are immune from raids; they are simply not the type of facility that can be rendered ineffective by desert raiders). If an Enemy airfield has no Enemy combat units in that hex, the desert raider may enter the airfield hex, reveal itself, and attempt to cripple the field. The Player rolls one die. If he rolls a 1 or 2, the capacity of the airfield is reduced by one level (see Case 36.00). On a dieroll of 3-6, nothing happens. The cost of the Raid is five Capability Points, and no casualties are suffered (as there are no Enemy combat units present). The raid may not take place if there are Enemy combat units present.
+Desert Raiders may attempt to destroy airfields. (Air landing strips are immune from raids; they are simply not the type of facility that can be rendered ineffective by desert raiders). If an Enemy airfield has no Enemy combat units in that hex, the desert raider may enter the airfield hex, reveal itself, and attempt to cripple the field. The Player rolls one die. If he rolls a 1 or 2, the capacity of the airfield is reduced by one level (see Case 36.00). On a dieroll of 3-6, nothing happens. The cost of the Raid is five Capability Points, and no casualties are suffered (as there are no Enemy combat units present). The raid may not take place if there are Enemy combat units present.
 
 (Squadron Ground Support Units of any type are not combat units for this purpose.) An airfield destruction raid may be attempted only once per airfield per Game-Turn. However, it may be combined with a plane destruction raid (see Case 27.54). Airfields in major cities may not be raided.
 
@@ -5950,7 +5950,7 @@ Desert Raiders may attempt to destroy air-fields. (Air landing strips are immune
 
 Desert raiders may attempt to destroy Enemy airplanes that are on the ground. The planes may be in airfields or air landing strips.
 
-(Raiders can have no effect on flying boats or their facilities.) Planes in air facilities that have Enemy combat units in the hex or are in major cities may not be so raided, The raider unit enters the hex, reveals itself and expends five Capability Points.
+(Raiders can have no effect on flying boats or their facilities.) Planes in air facilities that have Enemy combat units in the hex or are in major cities may not be so raided. The raider unit enters the hex, reveals itself and expends five Capability Points.
 
 The Player rolls one die. If the result is a 1 or 2, 10% (at least) of all planes in the hex are destroyed, the choice of planes being up to the raiding player. If a 3-6 is rolled, the raid fails.
 
@@ -5966,19 +5966,19 @@ a. The Dump has no Enemy combat units: The Player rolls one die. If he rolls a 1
 
 b. The Dump is guarded by Enemy combat units:
 
-The raiding player rolls two dice, adding them together. If the total is Aigher than the Raw Defensive Assault Strength of the units guarding the dump, the raid is on, and the Player proceeds as in (a) above. However, unlike (a) above, if he rolls a 6, the unit is eliminated. If the total of both dice is not higher than the Raw Defensive Strength of the guards, the raider is simply eliminated.
+The raiding player rolls two dice, adding them together. If the total is higher than the Raw Defensive Assault Strength of the units guarding the dump, the raid is on, and the Player proceeds as in (a) above. However, unlike (a) above, if he rolls a 6, the unit is eliminated. If the total of both dice is not higher than the Raw Defensive Strength of the guards, the raider is simply eliminated.
 
 <a id="rule-27-56"></a>
 
 **[27.56]**
 
-After any raiders-guards conflict is resolved, if any raiders survive, and the dump is a dummy that fact must be revealed immediately. The raid is then off, in terms of destroying supplies, but all other results (for guards and elimination) stillapply.
+After any raiders-guards conflict is resolved, if any raiders survive, and the dump is a dummy that fact must be revealed immediately. The raid is then off, in terms of destroying supplies, but all other results (for guards and elimination) still apply.
 
 <a id="rule-27-57"></a>
 
 **[27.57]**
 
-Desert raiders may attack unescorted truck convoys in order to destroy trucks and supplies. This may be ddne in one of two ways:
+Desert raiders may attack unescorted truck convoys in order to destroy trucks and supplies. This may be done in one of two ways:
 
 a. The Raider enters a hex that has a truck convoy; or
 
@@ -5988,13 +5988,13 @@ b. The raider uses interception (see Case 27.59) during the opposing Player’s 
 
 **[27.58]**
 
-The mechanics of a truck convoy raid are the same regardless of the way it is initiated. The raider expends five Capability Points, enters the hex, and the Player rolls one die. If the dierollis a 1 or 2, one Truck TOE Point (plus cargo) is destroyed. The type of truck (heavy, medium, or light) is up to the “defender;” the type of cargo is 39 then up to the raider. If the dieroll is 3-6, the raid fails. If any one of the trucks is carrying Replacement Points, the raider adds one to the dieroll, and a 6 will result in the elimination of the raider. If a// the trucks are carrying Replacernent Points, the Raider is automatically eliminated, and there are % no Truck losses.
+The mechanics of a truck convoy raid are the same regardless of the way it is initiated. The raider expends five Capability Points, enters the hex, and the Player rolls one die. If the dieroll is a 1 or 2, one Truck TOE Point (plus cargo) is destroyed. The type of truck (heavy, medium, or light) is up to the “defender;” the type of cargo is then up to the raider. If the dieroll is 3-6, the raid fails. If any one of the trucks is carrying Replacement Points, the raider adds one to the dieroll, and a 6 will result in the elimination of the raider. If all the trucks are carrying Replacement Points, the Raider is automatically eliminated, and there are no Truck losses.
 
 <a id="rule-27-59"></a>
 
 **[27.59]**
 
-Raiders may use interception to attack truck convoys. If, during a Truck Convoy Movement Phase, a truck convoy passes within four Movement Capability Points of a desert raider, the Player who has the raider may halt the convoy and attack it, using the above rules. In such a case the convoy uses five Capability-Points (but is not required to exceed its CPA) as does the raider. The raider may then expend up to five additional Capability Points.to leave the hex. (Remember, the Raider pays for all Capability Points he uses.)
+Raiders may use interception to attack truck convoys. If, during a Truck Convoy Movement Phase, a truck convoy passes within four Movement Capability Points of a desert raider, the Player who has the raider may halt the convoy and attack it, using the above rules. In such a case the convoy uses five Capability Points (but is not required to exceed its CPA) as does the raider. The raider may then expend up to five additional Capability Points to leave the hex. (Remember, the Raider pays for all Capability Points he uses.)
 
 <a id="rule-27-6"></a>
 
@@ -6042,7 +6042,7 @@ If the Commonwealth Player is related to Alistair McLean, Richard Burton, Franch
 
 **[27.71]**
 
-One of the Commando units in the game is: ‘A’? Battalion of the Special Service Brigade (Commonwealth), also known as Layforce because of its Commander: Lt. Col. R.E. Laycock, of the Royal Horse Guards.
+One of the Commando units in the game is: “A” Battalion of the Special Service Brigade (Commonwealth), also known as Layforce because of its Commander: Lt. Col. R.E. Laycock, of the Royal Horse Guards.
 
 <a id="rule-27-72"></a>
 
@@ -6060,7 +6060,7 @@ Layforce “A” Battalion must spend one full Game-Turn in Alexandria before it
 
 **[27.74]**
 
-Layforce “A” Battalion needs no supplies for the first “Aree Operations Stages after its landing, including the Stage in which it lands. After that, it must be supplied like any other unit.
+Layforce “A” Battalion needs no supplies for the first three Operations Stages after its landing, including the Stage in which it lands. After that, it must be supplied like any other unit.
 
 <a id="rule-27-75"></a>
 
@@ -6074,7 +6074,7 @@ If Layforce “A” Battalion is being used for a Commando raid, trucks may not 
 
 **[27.76]**
 
-Layforce “A”? may take Replacement Points. To replace one lost point requires three Infantry Replacement Points trained for 12 Op-Stages with the Lay Force unit in Alexandria.
+Layforce “A” may take Replacement Points. To replace one lost point requires three Infantry Replacement Points trained for 12 OpStages with the Lay Force unit in Alexandria.
 
 <a id="rule-27-77"></a>
 
@@ -6092,7 +6092,7 @@ The Commonwealth Special Air Service Brigade (SAS) was a specially-trained unit 
 
 **[27.81]**
 
-The Special Air Service Brigade is a “battalion-size” infantry unit with a_ basic Capability Point Allowance of 15 (see the OA Sheets Section 04.46). It may be motorized; however, if being used ona raid where it is transported by air or sea it may not be motorized. The SAS Brigade may operate as a normal infantry unit (a waste) or asa Commando unit.
+The Special Air Service Brigade is a “battalion-size” infantry unit with a basic Capability Point Allowance of 15 (see the OA Sheets Section 04.46). It may be motorized; however, if being used on a raid where it is transported by air or sea it may not be motorized. The SAS Brigade may operate as a normal infantry unit (a waste) or as a Commando unit.
 
 <a id="rule-27-82"></a>
 
@@ -6134,7 +6134,7 @@ Attempting a raid costs the SAS Brigade three Capability Points, in addition to 
 
 **[27.88]**
 
-The SAS Brigade-may move after a raid as far as it wishes, within the parameters of continual movement and cohesion. However, if the Commonwealth Player stacks that SAS Brigade unit with an LRDG unit at any time the SAS Brigade increases its Capability Point Allowance to 30, is removed from “physical sight” (in the fashion of an LRDG unit; see Case 00.00) and moves as an LRDG unit. The LRDG unit must escort the SAS unit to the point where it (the SAS Brigade) is placed on the game-map — i.e., it has returned home.
+The SAS Brigade may move after a raid as far as it wishes, within the parameters of continual movement and cohesion. However, if the Commonwealth Player stacks that SAS Brigade unit with an LRDG unit at any time the SAS Brigade increases its Capability Point Allowance to 30, is removed from “physical sight” (in the fashion of an LRDG unit; see Case 00.00) and moves as an LRDG unit. The LRDG unit must escort the SAS unit to the point where it (the SAS Brigade) is placed on the game-map — i.e., it has returned home.
 
 <a id="rule-27-89"></a>
 
@@ -6170,7 +6170,7 @@ Special Air Service Brigade Raid Table (see Charts and Tables)
 
 ### [28.0] PRISONERS
 
-GENERAL RULE:                      L      —
+GENERAL RULE:                      POW 5
 
 At any time that a unit surrenders, it becomes a prisoner. Every infantry TOE Strength Point becomes one Prisoner Point. Prisoners must be fed, kept in detention, and eventually herded to aDeparture Point for shipment elsewhere. For the latter purposes, guard units may be formed.
 
@@ -6186,13 +6186,13 @@ CASES:
 
 **[28.11]**
 
-Each Infantry TOE Strength Point that Surrenders — not tanks or guns —- becomes a Prisoner Point. Prisoner Points are represented by counters, which may be used like “change.” They are available as needed.
+Each Infantry TOE Strength Point that Surrenders — not tanks or guns — becomes a Prisoner Point. Prisoner Points are represented by counters, which may be used like “change.” They are available as needed.
 
 <a id="rule-28-12"></a>
 
 **[28.12]**
 
-Immediately upon surrendering, all Prisoner Points may be moved up to three hexes in any direction by the capturing Player. They may not enter an Enemy-controlled or Enemyoccupied hex or enter or pass through impassable terrain during that “free’? movernent.
+Immediately upon surrendering, all Prisoner Points may be moved up to three hexes in any direction by the capturing Player. They may not enter an Enemy-controlled or Enemy-occupied hex or enter or pass through impassable terrain during that “free” movement.
 
 <a id="rule-28-13"></a>
 
@@ -6216,7 +6216,7 @@ For every five Prisoner Points in a hex, the capturing Player must expend one St
 
 **[28.16]**
 
-Prisoners can be dealt with by captors in any fashion they wish, as long as they are fed and kept alive. The best course, however, is to get them off the game-map. To do this they are marched to Departure Points. The Axis Departure Point is the Sirte box on game-map A; for the Commonwealth, the Departure Point for their prisoners is either Alexandria or Cairo. As soon as Prisoner Points enter their Point of Departure they are removed from the game —- permanently. (They will not be used in factories to promote your war effort.)
+Prisoners can be dealt with by captors in any fashion they wish, as long as they are fed and kept alive. The best course, however, is to get them off the game-map. To do this they are marched to Departure Points. The Axis Departure Point is the Sirte box on game-map A; for the Commonwealth, the Departure Point for their prisoners is either Alexandria or Cairo. As soon as Prisoner Points enter their Point of Departure they are removed from the game — permanently. (They will not be used in factories to promote your war effort.)
 
 <a id="rule-28-17"></a>
 
@@ -6246,9 +6246,9 @@ Guards are needed to watch and escort prisoners.
 
 **[28.22]**
 
-Guards may be formed from any infantrytype unit. Simply subtract a TOE Strength Point from the combat unit and replace it with a guard counter, Each Guard Point is an infantry unit worth one TOE Strength Point, with assault ratings of 0/1. Guards have a Capability Point Allowance of 10, but they are usually moving at a rate of 8, the same as their prisoners. Guards are capable of combat, reaction, etc. Players should note that if
+Guards may be formed from any infantry-type unit. Simply subtract a TOE Strength Point from the combat unit and replace it with a guard counter. Each Guard Point is an infantry unit worth one TOE Strength Point, with assault ratings of 0/1. Guards have a Capability Point Allowance of 10, but they are usually moving at a rate of 8, the same as their prisoners. Guards are capable of combat, reaction, etc. Players should note that if
 
-    guards react or retreat before combat, their           2
+guards react or retreat before combat, their
 
 prisoners do not. Unused Guard Points may be returned to their unit of origin.
 
@@ -6272,7 +6272,7 @@ Escapees have no combat values at all.
 
 However, they may never be attacked in any way.
 
-Escaped prisoners are automatically recaptured if an Enemy unit is moved into‘a hex containing just them.
+Escaped prisoners are automatically recaptured if an Enemy unit is moved into a hex containing just them.
 
 <a id="rule-28-26"></a>
 
@@ -6294,7 +6294,7 @@ Note that captured equipment, unlike prisoners, may be used against their former
 
 GENERAL RULE:
 
-“Whether there’s weather or no, we must have weather, you know,” In any case, weather is determined for each individual Operations Stage. There are four types of weather: normal, hot, sandstorms, and rainstorms. The probability of a given type of weather occuring depends on the season and the area of the game-map. Weather affects movement and breakdown.
+“Whether there’s weather or no, we must have weather, you know.” In any case, weather is determined for each individual Operations Stage. There are four types of weather: normal, hot, sandstorms, and rainstorms. The probability of a given type of weather occuring depends on the season and the area of the game-map. Weather affects movement and breakdown.
 
 CASES:
 
@@ -6306,7 +6306,7 @@ The Player with initiative rolls two dice and consults the Weather Table (29.6),
 
 The Seasons are as follows:
 
-Season Starts Ends (inclusive) Spring March III June II Summer June III September IT Fall September III December II Winter December III March II If a “sandstorm”’ or “rainstorm”’ result is obtained, the Player consults the Foul Weather Location Table (29.7) and rolls one die. This determines the map sections affected. Unaffected map sections have normal weather. Note: Weather never affects Malta, Italy, Sicily, Crete, or Tunesia-Tripoli.
+Season Starts Ends (inclusive) Spring March III June II Summer June III September II Fall September III December II Winter December III March II If a “sandstorm” or “rainstorm” result is obtained, the Player consults the Foul Weather Location Table (29.7) and rolls one die. This determines the map sections affected. Unaffected map sections have normal weather. Note: Weather never affects Malta, Italy, Sicily, Crete, or Tunesia-Tripoli.
 
 Weather effects on map E do affect Allied off-map airfields.
 
@@ -6324,7 +6324,7 @@ Normal weather in North Africa means hot during the day and cold at night. But, 
 
 **[29.31]**
 
-When hot weather occurs, it occurs on ail sections of all game-maps.
+When hot weather occurs, it occurs on all sections of all game-maps.
 
 <a id="rule-29-32"></a>
 
@@ -6336,25 +6336,25 @@ When undergoing construction, the sites, exclusive of the requirements of units 
 
 **[29.33]**
 
-When determining Breakdown during hot weather, adjust the. Breakdown Column one column higher (to the right), see Case 21.37.
+When determining Breakdown during hot weather, adjust the Breakdown Column one column higher (to the right), see Case 21.37.
 
 <a id="rule-29-34"></a>
 
 **[29.34]**
 
-If the weather is hot, a// Fuel and Water-Levels (not including water in wells or oases) are reduced by five per-cent (5%). This includes water and fuel in dumps as well as in trucks. However, do not count the water/gas actually being consumed by a unit (in the radiators and gas tanks, as it were.) This is done during the Weather Determination Phase.
+If the weather is hot, all Fuel and Water Levels (not including water in wells or oases) are reduced by five per-cent (5%). This includes water and fuel in dumps as well as in trucks. However, do not count the water/gas actually being consumed by a unit (in the radiators and gas tanks, as it were.) This is done during the Weather Determination Phase.
 
 <a id="rule-29-35"></a>
 
 **[29.35]**
 
-During hot weather, water requirements for all units are doubled. re “]
+During hot weather, water requirements for all units are doubled.
 
 SAND
 
-STORM i
+STORM
 
-ES
+
 
 <a id="rule-29-4"></a>
 
@@ -6368,7 +6368,7 @@ Sandstorms are whirling maelstroms of grit and dust, blinding personnel and clog
 
 Sandstorms occur only on certain sections of the game-map, as per the Weather Table (29.6).
 
-Regardless of where a sandstorm occurs, it mever occurs over delfa hexes (Game-Map E). The Weather for game-maps on which there is no sandstorm is normal.
+Regardless of where a sandstorm occurs, it never occurs over delta hexes (Game-Map E). The Weather for game-maps on which there is no sandstorm is normal.
 
 <a id="rule-29-42"></a>
 
@@ -6386,7 +6386,7 @@ No aircraft may fly into or out of a hex with a sandstorm.
 
 **[29.44]**
 
-A// movement costs for hexes with a sandstorm are doubled.
+All movement costs for hexes with a sandstorm are doubled.
 
 <a id="rule-29-45"></a>
 
@@ -6404,9 +6404,9 @@ Sandstorms do not extend out into the Mediterranean (they stop in the coastal he
 
 **[29.47]**
 
-Sandstorms may damage Grounded Air-
+Sandstorms may damage Grounded Aircraft
 
-    craft (see Case 38.5)                             ——]
+(see Case 38.5)
 
 <a id="rule-29-5"></a>
 
@@ -6424,7 +6424,7 @@ Rainstorms occur only on certain game-maps; see the Weather Table (29.6). Any ga
 
 **[29.52]**
 
-No aircraft may fly into or out of a rainstorm hex. Note: Rainstorms do extend to the northern edge of the map; i.e., into the Mediterranean,
+No aircraft may fly into or out of a rainstorm hex. Note: Rainstorms do extend to the northern edge of the map; i.e., into the Mediterranean.
 
 <a id="rule-29-53"></a>
 
@@ -6462,7 +6462,7 @@ All river hexsides not crossed by roads or railroads are impassable.
 
 **[29.58]**
 
-No vehicle or motorized unit may enter a delta hex, unless it is on a road or railroad. Units in a delta hex at the start of a rainstorm must remain there for that Operations Stage, unless they are on aroad or railroad.
+No vehicle or motorized unit may enter a delta hex, unless it is on a road or railroad. Units in a delta hex at the start of a rainstorm must remain there for that Operations Stage, unless they are on a road or railroad.
 
 <a id="rule-29-6"></a>
 
@@ -6482,7 +6482,7 @@ No vehicle or motorized unit may enter a delta hex, unless it is on a road or ra
 
 GENERAL RULE:
 
-The Commonwealth Player is supplied with a number of battleships, cruisers and destroyers, which he may use for barrage and anti-aircraft purposes, They may not engage in naval combat (as there is none in the game). The ships — and their usage — are somewhat abstracted, as Naval movement by the British Fleet was extensive and erratic, and records of such are often inaccurate and misleading. Each ship has a Barrage Strength which is equivalent to Actual (not Raw) Barrage Aj Points. They may be used to bombard. Ships may be subject to air attack as well as fire from land units. The Axis Player may try to cripple the British fleet with a daring Italian ‘“‘Chariot”’ raid.
+The Commonwealth Player is supplied with a number of battleships, cruisers and destroyers, which he may use for barrage and anti-aircraft purposes. They may not engage in naval combat (as there is none in the game). The ships — and their usage — are somewhat abstracted, as Naval movement by the British Fleet was extensive and erratic, and records of such are often inaccurate and misleading. Each ship has a Barrage Strength which is equivalent to Actual (not Raw) Barrage Points. They may be used to bombard. Ships may be subject to air attack as well as fire from land units. The Axis Player may try to cripple the British fleet with a daring Italian “Chariot” raid.
 
 The Italian Navy does not appear in this game; its actions are abstracted into the Axis Convoy Rules (see Section 51.0).
 
@@ -6502,7 +6502,7 @@ Commonwealth naval units are, in essence, abstracted battleships, cruisers and d
 
 **[30.12]**
 
-The naval counters have two strength numbers: their Gun Rating and'their AA Rating.
+The naval counters have two strength numbers: their Gun Rating and their AA Rating.
 
 The Naval Gun Rating is equivalent to Actual Barrage Strength Points. The unit’s AA/Flak rating is actual AA Points. Thus, the Queen Elizabeth, a battleship, has an (initial) Barrage Strength of 6 and an Anti-aircraft strength of 12 AA points.
 
@@ -6542,7 +6542,7 @@ The Italians do have a ship: The San Giorgio. Unfortunately, it has been partial
 
 Commonwealth ships may be moved to and from the port of Valetta (Malta). No more than five ships may be in Valetta at any one time.
 
-Valetta is a port (like Alexandria) for “recovery”’ purposes. Ships in Valletta may be moved only to Alexandria. Movement between these ports takes one Op-Stage; it is not considered a turn“at-sea” for purposes of refit.
+Valetta is a port (like Alexandria) for “recovery” purposes. Ships in Valletta may be moved only to Alexandria. Movement between these ports takes one Op-Stage; it is not considered a turn“at-sea” for purposes of refit.
 
 <a id="rule-30-2"></a>
 
@@ -6568,7 +6568,7 @@ were Artillery units in determining the effect of the naval guns, with one excep
 
 **[30.23]**
 
-To use ships for Off-Shore Bombardment, the Commonwealth Player simply moves the ship frem its home Port (which is usually Alexandria) to any hex within Movement Range it wishes to barrage from. Example: The British Player wishes to use the Valiant (a BB) and the Ajax (Heavy Cruiser) to bombard Derna. He places both ships in the Derna hex (00000) in the Commonwealth Fleet Assignment Segment; in any one Barrage Step of that Operations Stage they may bombard Derna and any hexes ajdacent to it.
+To use ships for Off-Shore Bombardment, the Commonwealth Player simply moves the ship from its home Port (which is usually Alexandria) to any hex within Movement Range it wishes to barrage from. Example: The British Player wishes to use the Valiant (a BB) and the Ajax (Heavy Cruiser) to bombard Derna. He places both ships in the Derna hex (00000) in the Commonwealth Fleet Assignment Segment; in any one Barrage Step of that Operations Stage they may bombard Derna and any hexes ajdacent to it.
 
 <a id="rule-30-24"></a>
 
@@ -6634,7 +6634,7 @@ To repair one Gun Rating level, a Ship must stay in Alexandria for six consecuti
 
 **[30.38]**
 
-Ships may a@/ways fire as anti-aircraft guns regardless of where they are or what else they are doing — even repair.
+Ships may always fire as anti-aircraft guns regardless of where they are or what else they are doing — even repair.
 
 <a id="rule-30-39"></a>
 
@@ -6646,13 +6646,13 @@ The San Giorgio may fire at Commonwealth ships using its gun rating as Bombardme
 
 #### [30.4] The Italian 10th Light Flotilla Chariot Raids
 
-In one of the most daring raids of the war, six men of the Italian 10th Light Flotilla, piloting slowspeed torpedoes called “Chariots” (or, affectionately, “Pigs”), slipped through the defense nets of Alexandria harbor on the night of 18 December, 1941 and extensively damaged the Valiant, the Queen Elizabeth and two other ships, thoroughly crippling the British Fleet in the Eastern Mediterranean. The following rule simulates this remarkable feat of, daring and courage.
+In one of the most daring raids of the war, six men of the Italian 10th Light Flotilla, piloting slow-speed torpedoes called “Chariots” (or, affectionately, “Pigs”), slipped through the defense nets of Alexandria harbor on the night of 18 December, 1941 and extensively damaged the Valiant, the Queen Elizabeth and two other ships, thoroughly crippling the British Fleet in the Eastern Mediterranean. The following rule simulates this remarkable feat of daring and courage.
 
 <a id="rule-30-41"></a>
 
 **[30.41]**
 
-Starting in July of 1941, the Axis Player may attempt a “chariot”’ raid on Alexandria. His object: to damage Commonwealth shipping.
+Starting in July of 1941, the Axis Player may attempt a “chariot” raid on Alexandria. His object: to damage Commonwealth shipping.
 
 <a id="rule-30-42"></a>
 
@@ -6670,7 +6670,7 @@ The raid takes place in the Air Mission Completion Segment of the Land Support A
 
 **[30.44]**
 
-The Axis Player announces the Frogman Raid and rolls one die, consulting the “Chariot”’ Table (30.46). The results on that table are self-explanatory.
+The Axis Player announces the Frogman Raid and rolls one die, consulting the “Chariot” Table (30.46). The results on that table are self-explanatory.
 
 <a id="rule-30-45"></a>
 
@@ -6690,13 +6690,13 @@ The Chariot Table (see Charts and Tables)
 
 #### [30.5] Naval Transport of Troops
 
-Only the Commonwealth has the ability to transport troops by sea; the Axis had little viable coastal shipping in North Africa. What they had was used for supplies. This section applies only to personnel; transporting of supplies by sea is covered-in Case 00.00.
+Only the Commonwealth has the ability to transport troops by sea; the Axis had little viable coastal shipping in North Africa. What they had was used for supplies. This section applies only to personnel; transporting of supplies by sea is covered in Case 00.00.
 
 <a id="rule-30-51"></a>
 
 **[30.51]**
 
-The Commonwealth may transfer unitsfrom one port to another, dependent on the personnel capacity of the port. Furthermore, ports may be incapacitated as a result of Enemy Air Bombardment (Case 39.3), in which event they are incapable of receiving or shipping out any personnel.
+The Commonwealth may transfer units from one port to another, dependent on the personnel capacity of the port. Furthermore, ports may be incapacitated as a result of Enemy Air Bombardment (Case 39.3), in which event they are incapable of receiving or shipping out any personnel.
 
 <a id="rule-30-52"></a>
 
@@ -6716,11 +6716,11 @@ All transfer of personnel from one port to another may affect any shipments of s
 
 **[30.54]**
 
-The number of troops that may be debarked or embarked at a given port is dependent on the Port Personnel Capacity. The Port Personnel Capacity is the number of Sfacking Points that that port can take in or send out in a given Opera-
+The number of troops that may be debarked or embarked at a given port is dependent on the Port Personnel Capacity. The Port Personnel Capacity is the number of Stacking Points that that port can take in or send out in a given Operations Stage.
 
-TT STS TST TTT
 
-tions Stage. Understandably, the capacity of the transfer will be limited by the port with the smallest capacity, be it the port of embarkation or debarkation.
+
+Understandably, the capacity of the transfer will be limited by the port with the smallest capacity, be it the port of embarkation or debarkation.
 
 <a id="rule-30-55"></a>
 
@@ -6740,13 +6740,13 @@ Transfers may not take place between ports when one is incapacitated because of 
 
 **[30.57]**
 
-Whenever a Player transports troops by way of a port, the ability of that port to handle ‘supplies is reduced by the percentage listed in Case 30.59. Thus, if Benghazi brought in any troops, its supply transport capacity (reduced or maximum level) is reduced by 25% for that Operations Stage.
+Whenever a Player transports troops by way of a port, the ability of that port to handle supplies is reduced by the percentage listed in Case 30.59. Thus, if Benghazi brought in any troops, its supply transport capacity (reduced or maximum level) is reduced by 25% for that Operations Stage.
 
 <a id="rule-30-58"></a>
 
 **[30.58]**
 
-Ports may be blocked by mines, etc. (see Case 50.2). This does not affect a port’s capacity to receive personnel (as above) until and unless that port is reduced to /ess than 2/3 (67%) capacity, rounded up. In such case, the port may not receive or send any personnel. Any port that is totally incapacitated by bombing may not, of course, receive or send personnel.
+Ports may be blocked by mines, etc. (see Case 50.2). This does not affect a port’s capacity to receive personnel (as above) until and unless that port is reduced to less than 2/3 (67%) capacity, rounded up. In such case, the port may not receive or send any personnel. Any port that is totally incapacitated by bombing may not, of course, receive or send personnel.
 
 <a id="rule-30-59"></a>
 
@@ -6770,7 +6770,7 @@ The Axis Player receives a counter representing General Rommel. The Rommel count
 
 He has no combat ratings.
 
-2. Rommel! may react and retreat before assault when approached by any unit except an LRDG.
+2. Rommel may react and retreat before assault when approached by any unit except an LRDG.
 
 He may Retreat through an Enemy Zone of Control with impunity.
 
@@ -6780,9 +6780,9 @@ He may Retreat through an Enemy Zone of Control with impunity.
 
 In addition to the above, there is a chance that Rommel has been called back to Berlin or has flown to Germany for health reasons. At the beginning of each Game-Turn that Rommel is present the Axis Player rolls two dice. If he rolls a 12 Rommel is in Germany, and the Axis Initiative falls to 3 for that Game-Turn. Rommel returns the next Game-Turn (unless the Player throws another 12).
 
-A brief Designer’s Note: The inclusion of Rommel as a counter (without using other specific commanders) was a pure design decision. While Rommel did have a great affect on tactical operations ' and decisions, including only him in the game is a Design Affectation, pure and simple. However, the effect of the Rommel counter /s historical.
+A brief Designer’s Note: The inclusion of Rommel as a counter (without using other specific commanders) was a pure design decision. While Rommel did have a great affect on tactical operations and decisions, including only him in the game is a Design Affectation, pure and simple. However, the effect of the Rommel counter is historical.
 
-ELL EE IEEE EI ELE SEIISESSS IEEE
+
 
 ## [PDF page 43](../../source/CampaignNorthAfrica.pdf#page=43)
 
@@ -6800,7 +6800,7 @@ GENERAL RULE:
 
 This Section applies if the Players are playing the Land Game without the Air and Logistics Games.
 
-All supply expenditures in the Land and Air ‘Games rules are ignored and are replaced by those Ammo andFuel costs listed in this section. Players will not receive any trucks but rather receive Motorization Points which may beused to increase the CPA of non-motorized units or to transport “Supply Units.” Supply Units contain Ammo and Fuel Points which must be expended in order for units to move and fight. Supply units are received in lieu of and, with some adjustments, in the same manner as standard supplies.
+All supply expenditures in the Land and Air Games rules are ignored and are replaced by those Ammo andFuel costs listed in this section. Players will not receive any trucks but rather receive Motorization Points which may beused to increase the CPA of non-motorized units or to transport “Supply Units.” Supply Units contain Ammo and Fuel Points which must be expended in order for units to move and fight. Supply units are received in lieu of and, with some adjustments, in the same manner as standard supplies.
 
 <a id="rule-32-1"></a>
 
@@ -6812,7 +6812,7 @@ All supply expenditures in the Land and Air ‘Games rules are ignored and are r
 
 The Players ignore all references to usage and expenditure of Ammo, Fuel, Stores and Water. (Thus, no unit will ever suffer attrition from lack of Stores, etc.). Only those rules for supply given below apply.
 
-O|
+◐
 
 9
 
@@ -6842,19 +6842,19 @@ The boxes of the Tripoli/Tunisia region may contain an unlimited number of Suppl
 
 **[32.15]**
 
-A Supply Unit initially contains and may never contain more than 40 Ammo Points and 60 Fuel Points. Expenditures will reduce these numbers, When both Ammo and Fuel Points are at zero, the Supply Unit is removed. Supplies may be rearranged (at no cost) among Supply Units occupying the same hex during the Organization Phase. Movement and combat supply _requirements may be satisfied by any Friendly Supply Unit within range.
+A Supply Unit initially contains and may never contain more than 40 Ammo Points and 60 Fuel Points. Expenditures will reduce these numbers. When both Ammo and Fuel Points are at zero, the Supply Unit is removed. Supplies may be rearranged (at no cost) among Supply Units occupying the same hex during the Organization Phase. Movement and combat supply requirements may be satisfied by any Friendly Supply Unit within range.
 
 <a id="rule-32-16"></a>
 
 **[32.16]**
 
-A Supply Unit may be drawn upon by any Friendly combat unit if it is within one-half (1/2) of that combat unit’s CPA. Thus, a non-motorized infantry unit would have to be within 5 CP’s of a Supply Unit, while a heavy weapons unit ni ma Lr a AE ia SE ILE CE LIA HR being transported by Motorization Points would have to be within 10 CP’s and a typical recce unit unit within 23 CP’s. The distance is calculated from the unit to the Supply Unit as though it is being traversed by a medium Truck unless the unit is a non-motorized infantry unit in which case it is traced as infantry movement. The supply line may not be traced thru impassable terrain or enemy ZOC’s unoccupied by Friendly units.
+A Supply Unit may be drawn upon by any Friendly combat unit if it is within one-half (1/2) of that combat unit’s CPA. Thus, a non-motorized infantry unit would have to be within 5 CP’s of a Supply Unit, while a heavy weapons unit being transported by Motorization Points would have to be within 10 CP’s and a typical recce unit unit within 23 CP’s. The distance is calculated from the unit to the Supply Unit as though it is being traversed by a medium Truck unless the unit is a non-motorized infantry unit in which case it is traced as infantry movement. The supply line may not be traced thru impassable terrain or enemy ZOC’s unoccupied by Friendly units.
 
 <a id="rule-32-17"></a>
 
 **[32.17]**
 
-Players may attempt to destroy Supply Units they are with. To do.so the Player expends one-half of the CPA of all units in the hex (rounding upwards) and rolls one die for each Supply Unit in the hex. If he rolls a 1, 2 or 3 the Supply Unit is destroyed, any other result and it is unaffected. If the sum of the Stacking Points in the hex during the attempt is one or less, add one to the die roll. Attempting destruction of Supply Unit(s) occurs prior to any movement in a given sub-segment of a Movement/Combat Segment. Only one attempt may be made per Supply Unit per sub-Segment.
+Players may attempt to destroy Supply Units they are with. To do so the Player expends one-half of the CPA of all units in the hex (rounding upwards) and rolls one die for each Supply Unit in the hex. If he rolls a 1, 2 or 3 the Supply Unit is destroyed, any other result and it is unaffected. If the sum of the Stacking Points in the hex during the attempt is one or less, add one to the die roll. Attempting destruction of Supply Unit(s) occurs prior to any movement in a given sub-segment of a Movement/Combat Segment. Only one attempt may be made per Supply Unit per sub-Segment.
 
 <a id="rule-32-18"></a>
 
@@ -6866,7 +6866,7 @@ Players may use dummy Supply Units to confuse their opponent(s). For every three
 
 #### [32.2] Supply Expenditures
 
-The Players will be required to keep track of the number of Ammo and Fuel Points in each supply unit. The Supply Dump, Truck Convoy and TOE Log Sheets may be used for this purpose. Note that for this Case’s purposes, the Commonwealth Fleet and TOE Strength Points being used to Patrot do not require supplies.
+The Players will be required to keep track of the number of Ammo and Fuel Points in each supply unit. The Supply Dump, Truck Convoy and TOE Log Sheets may be used for this purpose. Note that for this Case’s purposes, the Commonwealth Fleet and TOE Strength Points being used to Patrol do not require supplies.
 
 <a id="rule-32-21"></a>
 
@@ -6890,7 +6890,7 @@ Fuel Points are expended per Operations State. Basically, each battalion-equival
 
 **[32.24]**
 
-Each tank battalion equivalent requires two fuel points for movement. Each tank Company-Eq requires one fuel point to move, All Gun-Class and Recce-type (excluding camel reconnaissance) battalion-equivalents require one Fuel Point to move. Any Motorization Points transporting infantry units (not Replacement Points) or gun unit battalion-equivalents or a real Supply Unit require one Fuel Point. (Companyequivalents or Motorization Points used for purposes other than listed above do not require Fuel Points).
+Each tank battalion equivalent requires two fuel points for movement. Each tank Company-Eq requires one fuel point to move. All Gun-Class and Recce-type (excluding camel reconnaissance) battalion-equivalents require one Fuel Point to move. Any Motorization Points transporting infantry units (not Replacement Points) or gun unit battalion-equivalents or a real Supply Unit require one Fuel Point. (Company-equivalents or Motorization Points used for purposes other than listed above do not require Fuel Points).
 
 <a id="rule-32-25"></a>
 
@@ -6906,7 +6906,7 @@ Patrolling does not require supply expenditure.
 
 **[32.31]**
 
-Supply Units may be moved by land, -rail, _ 43 sea, and air. A Supply Unit may be moved by land or rail during the OpStage in which it arrives.
+Supply Units may be moved by land, rail, sea, and air. A Supply Unit may be moved by land or rail during the OpStage in which it arrives.
 
 <a id="rule-32-32"></a>
 
@@ -6958,7 +6958,7 @@ At the start of each scenario the Players receive a specified number of Supply U
 
 **[32.42]**
 
-Supply Units for the Axis Player arrive as per convoy, see 32.6 Commonwealth Supply Units are placed in Cairo unless more than three are received in a single Game-Turn. In sucha case, one Supply Unit for every three received may be placed in Alexandria.
+Supply Units for the Axis Player arrive as per convoy, see 32.6 Commonwealth Supply Units are placed in Cairo unless more than three are received in a single Game-Turn. In such a case, one Supply Unit for every three received may be placed in Alexandria.
 
 ## [PDF page 44](../../source/CampaignNorthAfrica.pdf#page=44)
 
@@ -6974,7 +6974,7 @@ The Axis Player plans two Game-Turns in advance, the Commonwealth four Game Turn
 
 **[32.44]**
 
-The Axis Player plans his supply using the following procedure. He consults the Axis Naval Convoy (00.00) and determines the appropriate Availability Chart Tonnage Availability Letter for the month in which he is planning (not the month in which it is arriving). He then consults the Axis Simplified Supply Availability Table. He rolls one die and cross indixes the roll with the column matching the letter. The result is the number ‘of Real Supply Units he may bring in on Axis Naval Convoys two Game-Turns from then.
+The Axis Player plans his supply using the following procedure. He consults the Axis Naval Convoy (00.00) and determines the appropriate Availability Chart Tonnage Availability Letter for the month in which he is planning (not the month in which it is arriving). He then consults the Axis Simplified Supply Availability Table. He rolls one die and cross indixes the roll with the column matching the letter. The result is the number of Real Supply Units he may bring in on Axis Naval Convoys two Game-Turns from then.
 
 <a id="rule-32-45"></a>
 
@@ -7058,7 +7058,7 @@ Motorization Points transporting a supply unit have the following attributes:
 
 A. They possess a CPA of 15.
 
-B.If forced to exceed their CPA for any reason, they must be returned to the last hex in which they had not exceeded their CPA.
+B. If forced to exceed their CPA for any reason, they must be returned to the last hex in which they had not exceeded their CPA.
 
 C. Are not required to expend CP’s if stacked with combat units participating in combat.
 
@@ -7104,15 +7104,15 @@ Each attack is carried out as follows: The Commonwealth Player consults the Simp
 
 **[32.65]**
 
-The result obtained above on the Axis Naval ‘Convoy is modified as follows:
+The result obtained above on the Axis Naval Convoy is modified as follows:
 
 A.A result of 10% applies only to Motorization Points and Replacement Points, rounding fractions down for the former and rounding fractiongs up for the latter.
 
 B.A result of 20% or greater applies to all items being conveyed, rounding fractions down. However, at least one point of each and Supply Unit is always eliminated.
 
-Losses of tanks and guns, within each nationality, are in percentages of the total, not the individual rt Es ET oT TST Ta ST TT types. For example, a convoy carrying one point
+Losses of tanks and guns, within each nationality, are in percentages of the total, not the individual types. For example, a convoy carrying one point
 
-    of CV 33’s, two points of PzII’s, two points of        2
+of CV 33’s, two points of PzII’s, two points of
 
 PzIIIJ’s and two points of PzIVH’s that suffers a 10% loss only has the CV 33 and one German tank point eliminated (the Axis Player’s choice).
 
@@ -7142,7 +7142,7 @@ The Axis Player determines the number of such attacks he is permitted to make in
 
 **[32.73]**
 
-The Axis Player may only perform one such attack per Operations Stage. Each attack must be plotted secretly during the’ Commonwealth Fleet Assignment Segment of an Operations Stage. Once planned, it occurs in the Tactical Naval Movement Segment of that Operations Stage.
+The Axis Player may only perform one such attack per Operations Stage. Each attack must be plotted secretly during the Commonwealth Fleet Assignment Segment of an Operations Stage. Once planned, it occurs in the Tactical Naval Movement Segment of that Operations Stage.
 
 <a id="rule-32-74"></a>
 
@@ -7174,7 +7174,7 @@ The Commonwealth Player removes all Anti-air units and all Light and Heavy Anti-
 
 **[32.82]**
 
-The Axis Player removes all German anti-air units with ID Codes of “z,”’ and “bb” from play. All assigned light anti-air TOE Strength Points and Replacement Points are removed from play. Heavy anti-air TOE Strength Points and Replacement Points are unaffected.
+The Axis Player removes all German anti-air units with ID Codes of “z,” and “bb” from play. All assigned light anti-air TOE Strength Points and Replacement Points are removed from play. Heavy anti-air TOE Strength Points and Replacement Points are unaffected.
 
 <a id="rule-32-83"></a>
 
@@ -7182,13 +7182,13 @@ The Axis Player removes all German anti-air units with ID Codes of “z,”’ a
 
 The Axis Player’s Italian forces are affected as follows:
 
-1. All anti-air units (.e., those with ID Codes of “ss,’? “tt? and “uu”) are removed from play.
+1. All anti-air units (i.e., those with ID Codes of “ss,” “tt” and “uu”) are removed from play.
 
 2. All anti-air TOE Strength Points assigned to emplaced gun units (ID Code “pp”) are removed from play (just the AA points);
 
 3. Artillery units that may be assigned anti-air points (ID Code “kk”) lose all assigned Heavy anti-air TOE Strength Points.
 
-ESS TE STIS SSS SST TE
+
 
 ## [PDF page 45](../../source/CampaignNorthAfrica.pdf#page=45)
 
@@ -7222,11 +7222,11 @@ The following addenda to the rules and counters of Campaign for North Africa are
 
 (clarification) Coast Defense Guns. There are three types of coast defense guns in CNA:
 
-A. Inname only: A number of units possess the title of Coastal Defense Artillery that are nothing of the sort. These may be distinguished by. the fact that their guns possess CPA’s of 15. They were simply artillery units (theoretically) assigned to a coastal defense role. They may contain any type of artillery.
+A. In name only: A number of units possess the title of Coastal Defense Artillery that are nothing of the sort. These may be distinguished by the fact that their guns possess CPA’s of 15. They were simply artillery units (theoretically) assigned to a coastal defense role. They may contain any type of artillery.
 
-B. Sited Guns: These units and/or TOE Strength Points possess a CPA of ‘0+.” This indicates that while the guns did not possess organic transport, had transport been available, the guns could have been moved with little trouble.
+B. Sited Guns: These units and/or TOE Strength Points possess a CPA of “0+.” This indicates that while the guns did not possess organic transport, had transport been available, the guns could have been moved with little trouble.
 
-C. Emplaced Guns: The units and/or TOE Strength Points possess a CPA of “0.’? This indicates that the guns have been “fixed” in revetments and may never be moved. Note that there were emplaced guns at Benghazi that are not represented in CNA due to their inability to fire at shoreward targets coupled with the game restriction as to how far west Commonwealth warships may operate.
+C. Emplaced Guns: The units and/or TOE Strength Points possess a CPA of “0.” This indicates that the guns have been “fixed” in revetments and may never be moved. Note that there were emplaced guns at Benghazi that are not represented in CNA due to their inability to fire at shoreward targets coupled with the game restriction as to how far west Commonwealth warships may operate.
 
 <a id="addendum-3-6"></a>
 
@@ -7262,7 +7262,7 @@ Broken down vehicles/destroyed tanks/abandoned vehicles. The contents of the mar
 
 POW’s/POW Camps/Guards. The numbers (and nationality, if Axis) are secret.
 
-Construction, The item undergoing construction/demolition is secret.
+Construction. The item undergoing construction/demolition is secret.
 
 Trucks & Replacement Points. The numbers, types, etc., are secret.
 
@@ -7310,19 +7310,19 @@ Planes. The Players are entitled to know the exact makes of opposing planes enga
 
 **[16.51] Addendum**
 
-(clarification) Note that the Patrolling Player does not identify the types of TOE Strength Points comprising the unit. Example: A tank battalion comprising four Shermans, two Stuarts, and two Mark VI Lights (8 TOE Points) can be simply reported as a tank battalion of six points (8 + 2 points).
+(clarification) Note that the Patrolling Player does not identify the types of TOE Strength Points comprising the unit. Example: A tank battalion comprising four Shermans, two Stuarts, and two Mark VI Lights (8 TOE Points) can be simply reported as a tank battalion of six points (8 ± 2 points).
 
 <a id="addendum-19-62"></a>
 
 **[19.62] Addendum**
 
-(addition} Any eliminated unit whose maximum TOE Limit is one or two TOE Strength Points. If the unit’s assigned spot has been taken by the time it is recreated, it is treated as an independent unit.
+(addition) Any eliminated unit whose maximum TOE Limit is one or two TOE Strength Points. If the unit’s assigned spot has been taken by the time it is recreated, it is treated as an independent unit.
 
 <a id="addendum-20-63"></a>
 
 **[20.63] Addendum**
 
-The Axis Player is required to schedule at least two weeks in advance, those Replacement Points (from his Axis Replacement Pool) he is sen- 45 ding to North Africa via the Axis naval convoys.
+The Axis Player is required to schedule at least two weeks in advance, those Replacement Points (from his Axis Replacement Pool) he is sending to NorthAfrica via the Axis naval convoys.
 
 Replacement Points may be scheduled to arrive during any OpStage of a Game-Turn, as per the naval convoy rules. For example, Replacement Points arriving during the third week of August, 1941 must be scheduled for Axis naval convoys in the first week of August’s Naval Convoy Schedule Phase. (Players should note that the maximum tonnage that the Axis naval convoys of the third week of August is determined during the second week of August!)
 
@@ -7348,7 +7348,7 @@ Replacement Points may be scheduled to arrive during any OpStage of a Game-Turn,
 
 **[23.15] Addendum**
 
-(addition) The Commonwealth Player receives, via the Reinforcement Track, two tank battalions completely refitted (re-equipped) with Scorpion tanks (historically the 42nd and 44th Royal Tank Regiments). These two battalions are engineer units but possess only anti-minefield capabilities. Each battalion is considered to possess engineer unit status while it contains at least six Scorpion TOE Strength Points. Note that the points may not be transferred to other units for any reason, including the elimination of the “*tank” battalion.
+(addition) The Commonwealth Player receives, via the Reinforcement Track, two tank battalions completely refitted (re-equipped) with Scorpion tanks (historically the 42nd and 44th Royal Tank Regiments). These two battalions are engineer units but possess only anti-minefield capabilities. Each battalion is considered to possess engineer unit status while it contains at least six Scorpion TOE Strength Points. Note that the points may not be transferred to other units for any reason, including the elimination of the “tank” battalion.
 
 <a id="addendum-24-79"></a>
 
@@ -7376,11 +7376,11 @@ A. The following headquarters units are missing their identifying stripe: 63 Cir
 
 136 GGFF.
 
-B. The 101st Trieste Division’s divisional and regimental headquarters counters (i.e., 102 Tst, 65, and 66) should show a motorized infantry instead of mechanized infantry symbols. -
+B. The 101st Trieste Division’s divisional and regimental headquarters counters (i.e., 102 Tst, 65, and 66) should show a motorized infantry instead of mechanized infantry symbols.
 
-C. The 2/8Brs (Ariete) Anti-tank Battalion is assigned directly to the Ariete’s divisional headquarters and should bear a counter abbreviation and parent formation indicator of “‘2 (Ariete).” It is correctly listed on the Ariete’s OA Sheet.
+C. The 2/8Brs (Ariete) Anti-tank Battalion is assigned directly to the Ariete’s divisional headquarters and should bear a counter abbreviation and parent formation indicator of “2 (Ariete).” It is correctly listed on the Ariete’s OA Sheet.
 
-D. 141st Regiment of the 64th Catanzaro Division is missing its organization size indicator of “‘IIf.”
+D. 141st Regiment of the 64th Catanzaro Division is missing its organization size indicator of “III.”
 
 E. The IV/66 (101st Trieste) Company should show Heavy Weapons and not an Anti-tank symbol.
 
@@ -7394,7 +7394,7 @@ B. The headquarters counter for the 10th Bersaglieri Regiment (10 Brs) should sh
 
 C. The 5th and 23rd Desert Patrol (5 DPtl and 23 DPtl) units should show recon instead of motorized infantry symbols.
 
-D. The Sth, 6th, and 7th Artillery Regiments of the Tobruk Garrison should show counter abbreviations and Parent Unit indicators of, respectively, V/31 (Tobruk), VI/31 (Tobruk), and VII/31 (Tobruk). The counter abbreviations on the Tobruk Garrison’s OA Sheet are also incorrect.
+D. The 5th, 6th, and 7th Artillery Regiments of the Tobruk Garrison should show counter abbreviations and Parent Unit indicators of, respectively, V/31 (Tobruk), VI/31 (Tobruk), and VII/31 (Tobruk). The counter abbreviations on the Tobruk Garrison’s OA Sheet are also incorrect.
 
 Counter Section Nr. 3
 
@@ -7422,14 +7422,14 @@ A. The 65th Anti-tank Regiment should show an Anti-tank instead of an Artillery 
 
 B. The 14 (14/70) Anti-tank Company should show an Anti-tank instead of an Artillery symbol.
 
-C. The 61st Heavy AA counter is missing its 1” Stacking Point indicator.
+C. The 61st Heavy AA counter is missing its “1” Stacking Point indicator.
 
 Counter Section Nr. 8
 
-A. The 13th DCL Armored Car Regiment is attached and not assigned to the 18th Indian Brigade and should show a dash (—) instead of “18 In X”’ as its Parent Formation indicator.
+A. The 13th DCL Armored Car Regiment is attached and not assigned to the 18th Indian Brigade and should show a dash (—) instead of “18 In X” as its Parent Formation indicator.
 
-B. The 9th Australian Division’s headquarters counter should not show an Engineering Capability (BE) indicator.
+B. The 9th Australian Division’s headquarters counter should not show an Engineering Capability (E) indicator.
 
 Counter Section Nr, 9 (back and front)
 
-A. The Minefield, POW, Guard, and POW Camp counters should be labelled as ‘“‘Commonwealth” and not “Allies.”’ ee
+A. The Minefield, POW, Guard, and POW Camp counters should be labelled as “Commonwealth” and not “Allies.”

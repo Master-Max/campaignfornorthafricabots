@@ -12,7 +12,7 @@ Tank Replacement Points available for the game, but he uses only 18, he gains 17
 
 The final type of Victory Points apply solely to the Commonwealth Player: Withdrawal Points. (Unit, not Drug). These apply to battalions withdrawn from the game, other than those Withdrawn via The Reinforcement Track. These are voluntary withdrawals, not mandatory withdrawals. They are earned as follows:
 
-A. For every combat battalion (not company) or battalion-equivalent of infantry, armour, artillery or anti-tank guns (not AA) that is at least 75% TOE Strength that is Withdrawn from the game the Player receives 4 point for each week that unit is gone, to a maximum of three points per unit. To be Withdrawn a unit must start the Stage in Alexandria or Cairo.
+A. For every combat battalion (not company) or battalion-equivalent of infantry, armour, artillery or anti-tank guns (not AA) that is at least 75% TOE Strength that is Withdrawn from the game the Player receives ½ point for each week that unit is gone, to a maximum of three points per unit. To be Withdrawn a unit must start the Stage in Alexandria or Cairo.
 
 B. Every time that a battalion withdrawn under
 
@@ -26,9 +26,9 @@ The levels of Victory are as follows.
 
 Again, anyone who actually finishes this game can consider himself a winner (much as the soldier who fights two-three years does when he survives.) Questions about the balance of the campaign scenario received before 1981 will be considered with the seriousness which they deserve. The following schedule is consulted after both sides total their points, comparing the totals as a ratio of most to least.
 
-Ratio Result Even (1 to 1) Draw (My God, what a waste of time!) Better than 1-1, up to1%-1 Marginal Victory Better than 1%-1 up to2%2-1 Decisive Victory Better than
+Ratio Result Even (1 to 1) Draw (My God, what a waste of time!) Better than 1-1, up to 1½-1 Marginal Victory Better than 1½-1 up to 2½-1 Decisive Victory Better than
 
-    2-1              A Smashing Victory
+    2½-1              A Smashing Victory
 
 <a id="rule-65-0"></a>
 
@@ -44,7 +44,7 @@ I’ll simply try to cover a few subjects generally.
 
 The general research was done mostly by me; the specifics were done by a host of others. The task was divided into areas — Italian OB, German air, logistics, etc. It was done over a period of two years, and provided many hours of confusion and some laughter. (We felt that being provided with a complete OB for German bakery companies was a bit much...although the temptation to use them was great.) The scale of the game was decided by its scope and size — and the map configuration. The sources are listed in the bibliography, and suffice to say the game-maps are borrowed from several conficting sources. Often the designer had to make difficult decisions as to which tracks existed and which simply filled in the blank spaces on an Italian map.
 
-The tracks proved most difficult — I don’t think there are two maps that agree — but defining things-such as sand-gravel, rough, and salt marsh was equally taxing. The map of the game is as accurate as we could get it on the scale presented.
+The tracks proved most difficult — I don’t think there are two maps that agree — but defining things such as sand-gravel, rough, and salt marsh was equally taxing. The map of the game is as accurate as we could get it on the scale presented.
 
 The greatest liberties, or shall we say, abstractions, are with ridges, slopes, and escarpments. Again the effort was, at the scale given, to present effect rather than strict geographical accuracy.
 
@@ -60,25 +60,25 @@ The idea was to provide a tactical feel with an operational game. (The system fo
 
 Logistics is the subject, and trucks are the thesis.
 
-And from the very beginning that is what I concentrated on. Most of the design work went into making the logistics system work. Hundreds of computations on breakdown rates, fuel consumption, tonnage capacities, etc., were done using available statistics and charts. One of the hardest jobs was the Replacement Charts. It is one thing to determine how much a man weighs, and thus a battalion; it is another to determine how much ship space he takes up. The same can be said for guns and other equipment. We had a fairly accurate picture of Axis shipping tonnage, but there was little information available as to wkat was shipped on what and how. The real problem was not coming up with all this information, it was integrating it so that everything meshed. Luckily, the logistics
+And from the very beginning that is what I concentrated on. Most of the design work went into making the logistics system work. Hundreds of computations on breakdown rates, fuel consumption, tonnage capacities, etc., were done using available statistics and charts. One of the hardest jobs was the Replacement Charts. It is one thing to determine how much a man weighs, and thus a battalion; it is another to determine how much ship space he takes up. The same can be said for guns and other equipment. We had a fairly accurate picture of Axis shipping tonnage, but there was little information available as to what was shipped on what and how. The real problem was not coming up with all this information, it was integrating it so that everything meshed. Luckily, the logistics
 
-    system proved to be relatively trouble-free.                            7
+    system proved to be relatively trouble-free.
 
-Not so for the air system. That was hell. We were working with individual planes — a conceit of the designer, admittedly — and thus the combat system had to be. tactical. However, this was an operational game and I had no desire to get involved in an African version of Air War. It took a long evening of fiddling with a calculator to come up with the complicated series of computations that we used to arrive at our air strengths. This was possible only when I came up with a combat system. If you ask me, the whole thing is a bit much — but then you could say that of the entire game. I would have scrapped the whole shebang had not the playtesters enjoyed it so much. As it is, the air system is a game within itself, with all its logistical problems and planning. Oh, yes — having the air commander roll for refit for each plane individually is a good way of passing time while the land game is on.
+Not so for the air system. That was hell. We were working with individual planes — a conceit of the designer, admittedly — and thus the combat system had to be tactical. However, this was an operational game and I had no desire to get involved in an African version of Air War. It took a long evening of fiddling with a calculator to come up with the complicated series of computations that we used to arrive at our air strengths. This was possible only when I came up with a combat system. If you ask me, the whole thing is a bit much — but then you could say that of the entire game. I would have scrapped the whole shebang had not the playtesters enjoyed it so much. As it is, the air system is a game within itself, with all its logistical problems and planning. Oh, yes — having the air commander roll for refit for each plane individually is a good way of passing time while the land game is on.
 
 The main question with CNA is, “Why?” The answer, superficially, is because that’s what the
 
-    feedback said you wanted. But that’s a cop-out. I           2
+    feedback said you wanted. But that’s a cop-out. I
 
 did CNA as a definitive and informationally overpowering simulation because I wanted to see how far I could take simulation gaming and still survive. CNA is virtually unplayable — as a game. It is, for the most part, a source of information. Yet, if it is approached from the point of view of an experience, a lesson in history, then CNA can provide remarkable insights into a fascinating campaign. One does not “play” CNA, one immerses himself in it. Some of you will, no doubt, drown; most will just tread water. But a few of you will find the swim refreshing.
 
 A word as to the accuracy of all this information.
 
-Let’s face it, I am not the definitive scholar on North Africa — it’s not even my main area of interest. There are bound to be some mistakes, some all-too-subjective assumptions, and some pure baloney. But all of it is based on hard research. As I have said elsewhere, if you have better informa- ) tion, use it. (And let me know, too....) This is a system for your enjoyment; it is not an ironclad contract between gamer and designer. One thing I do know, from all the research we did, this — CNA —is the first commerically available source to publish a complete battalion-level Order of Battle for all sides at all times during Africa. Just think how many games you can devise from that alone!
+Let’s face it, I am not the definitive scholar on North Africa — it’s not even my main area of interest. There are bound to be some mistakes, some all-too-subjective assumptions, and some pure baloney. But all of it is based on hard research. As I have said elsewhere, if you have better information, use it. (And let me know, too....) This is a system for your enjoyment; it is not an ironclad contract between gamer and designer. One thing I do know, from all the research we did, this — CNA —is the first commerically available source to publish a complete battalion-level Order of Battle for all sides at all times during Africa. Just think how many games you can devise from that alone!
 
 Some brief words of thanks to those involved.
 
-CNA took a long time (as those who ordered the game two years ago will no doubt attest to). Along the way many people gave freely (and not-sofreely) of their time and energy. To Redmond Simonsen goes the credit for coming up with the idea for this game — and he knows how I feel about that brainstorm. To our fearless leader, Jim Dunnigan, a devotee of the Torquemada School of Persuasion, goes some dubious thanks for assigning me to this project. An honest vote of thanks to my very good friend Howard Barasch, for spending many hours with his voluminous notes on the campaign. And to my two OB researchers —
+CNA took a long time (as those who ordered the game two years ago will no doubt attest to). Along the way many people gave freely (and not-so-freely) of their time and energy. To Redmond Simonsen goes the credit for coming up with the idea for this game — and he knows how I feel about that brainstorm. To our fearless leader, Jim Dunnigan, a devotee of the Torquemada School of Persuasion, goes some dubious thanks for assigning me to this project. An honest vote of thanks to my very good friend Howard Barasch, for spending many hours with his voluminous notes on the campaign. And to my two OB researchers —
 
 ## [PDF page 90](../../source/CampaignNorthAfrica.pdf#page=90)
 
@@ -90,7 +90,7 @@ BIBLIOGRAPHY FOR CNA
 
 A Brief Note The books and references listed here are not an extensive or complete list of all works consulted.
 
-Some works were too general to be of use, and while they provided interesting background you could not say they were used as a source. Other works are not listed simply because, in the long delay in putting the game together, we just lost track of the exact title (the book having been returned to its owner, etc.) Other works, such as the Commonwealth histories — including New Zealand, Australian, Indian, and South African — were definitely used but can usually be found in any standard work on the subject. The same can be said for the famous Playfair volumes, the fourbook work on the British effort in the Mediterranean. Playfair is an incredible work, but it is flawed. It is difficult to read, having been written by committee, as it were, and there is much information that is missing, as well as some that is wrong.
+Some works were too general to be of use, and while they provided interesting background you could not say they were used as a source. Other works are not listed simply because, in the long delay in putting the game together, we just lost track of the exact title (the book having been returned to its owner, etc.) Other works, such as the Commonwealth histories — including New Zealand, Australian, Indian, and South African — were definitely used but can usually be found in any standard work on the subject. The same can be said for the famous Playfair volumes, the four-book work on the British effort in the Mediterranean. Playfair is an incredible work, but it is flawed. It is difficult to read, having been written by committee, as it were, and there is much information that is missing, as well as some that is wrong.
 
 Altogether, however, it is still the single most important source.
 
@@ -114,15 +114,15 @@ Italian Armor in the Desert, Jon Jeffrey Kelger.
 
 (See previous entry.) A Short History of the Italian Medium Tank, Bruno Benvenuti. (Another photocopied magazine article.) The Vulnerability of the Manned Airborne Weapon System, Peter Bogart. International Defense Review, 1977.
 
-AFY-G2, Baron Publishing Company, California. (A series of magazines, from which several articles were consulted.) Uniforms, Organization, and History of the Afrika Korps, by Roger J. Bender and Richard
+AFV-G2, Baron Publishing Company, California. (A series of magazines, from which several articles were consulted.) Uniforms, Organization, and History of the Afrika Korps, by Roger J. Bender and Richard
 
 D. Law. Bender Publishing, 1973.
 
 The Sidi-Rezeg Battles, 1941, by Agar-Hamilton and Turner, Capetown, Oxford University Press, 1957.
 
-39 Armour Camouflage and Markings: North Africa, 1940-1943, Ontario, Canada. Published privately, 1971.
+Armour Camouflage and Markings: North Africa, 1940-1943.Ontario, Canada. Published privately, 1971.
 
-Panzer Battles, by Maj, Gen. von Mellenthin.
+Panzer Battles, by Maj.Gen. von Mellenthin.
 
 Harman, University of Oklahoma, 1955.
 
@@ -130,15 +130,15 @@ I Paracadutisti, by Nino Arena. S.T.E.M., Mucchi, 1972.
 
 Stato Maggiore Dell’Escercito Ufficio Storio (The Italian Official Histories). Eight volumes.
 
-    Desert Tracks, Baron Publishing Co., 1978.                 '
+    Desert Tracks, Baron Publishing Co., 1978.
 
 Verbande und Truppen der deutsches Wehrmacht und Waffen SS in Zweiten Weltkrieg, by Georg Tessin. (The standard German Order of Battle work.) Frankfurt, date unknown.
 
-German Tanks of World War IT, by F. M. von ' Senger undEtterlin. New York, Galahad Books, 1969.
+German Tanks of World War II, by F. M. von Senger undEtterlin. New York, Galahad Books, 1969.
 
 Artillery of the Second World War, by Emil Franzi. Tucson, Arizona, Whitehouse Press, 1978.
 
-Orders of Battle, by H. Joslin, HMSO, London (British Orders of Battle — the standard } reference.) Commonwealth Armoured Formations of World War IT, by Duncan Crow. Profile Publications, England.
+Orders of Battle, by H. Joslin, HMSO, London (British Orders of Battle — the standard reference.) Commonwealth Armoured Formations of World War II, by Duncan Crow. Profile Publications, England.
 
 Map Sources Sonderangabe I, 1941. 1:400,000 Cyrenaika Sonderangabe II, 1941. 1:2,000,000 Libyen Geographical Section, General Staff No 4076.
 

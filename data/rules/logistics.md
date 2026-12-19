@@ -12,7 +12,7 @@ COMMENTARY:
 
 It is possible to use the Logistics rules in concert with the Land Game and omit the Air Game rules.
 
-If that is the desire of the players, they should ignore all part of the following Sequence marked “Air Game Only.”’
+If that is the desire of the players, they should ignore all part of the following Sequence marked “Air Game Only.”
 
 GENERAL RULE:
 
@@ -24,7 +24,7 @@ The Players determine who will have the initiative for the coming Game Turn. (Se
 
 B.”
 
-Il. STRATEGIC AIR PLANNING STAGE (Air Game Only)
+II. STRATEGIC AIR PLANNING STAGE (Air Game Only)
 
 A. Designation Phase:
 
@@ -34,7 +34,7 @@ B. Axis Malta Availability Determination Phase The Axis Player determines the am
 
 C. Strategic Mission Assignment Phase Planes designated as flying Strategic missions are assigned. The Axis Player assigns his planes to Raids on Malta or naval convoy protection. The Commonwealth Player assigns his planes to naval missions or Bombing Reserve.
 
-D. Malta Raid Phase The Axis Player resolves flak suppression, anti-aircraft fire and bombing missions against Maltese air facilities (Note that Commonwealth warships stationed at Valetta may only be attacked by Land Support Missions.) Ill. NAVAL CONVOY STAGE
+D. Malta Raid Phase The Axis Player resolves flak suppression, anti-aircraft fire and bombing missions against Maltese air facilities (Note that Commonwealth warships stationed at Valetta may only be attacked by Land Support Missions.) III. NAVAL CONVOY STAGE
 
 A. Naval Convoy Schedule Phase The Axis Player refers to the Axis Naval Convoy Level Chart and then to the Axis Convoy Capacity Table and rolls one die to determine the total tonnage available for the next Game-Turn. He then plans what specific cargoes the convoys will carry and their routes.
 
@@ -48,11 +48,11 @@ B. Convoy Resolution Phase (Segments 1 & 2: Air Game Only)
 
 IV. STORES EXPENDITURE STAGE
 
-Both Players distribute and expend stores (Section 51.0) to eligible units requiring them. Units not receiving required stores are noted. Players also adjust fuel and water storage levels for any losses as aresult of spillage or evaporation.
+Both Players distribute and expend stores (Section 51.0) to eligible units requiring them. Units not receiving required stores are noted. Players also adjust fuel and water storage levels for any losses as a result of spillage or evaporation.
 
 V. FIRST OPERATIONS STAGE
 
-A. Initiative Declaration Phase The Player who gained the initiative in Stage I now states whether he will be “Player A” or “Player B”’ for this particular Operations Stage.
+A. Initiative Declaration Phase The Player who gained the initiative in Stage I now states whether he will be “Player A” or “Player B” for this particular Operations Stage.
 
 B. Weather Determination Phase The player with initiative rolls for weather (Section 29.0), All adjustments for unusual weather are made at this time, including any additional evaporation of fuel or water from hot weather.
 
@@ -92,7 +92,7 @@ E. Commonwealth Fleet Phase:
 
 1. Fleet Assignemts Segment: The Commonwealth Player assigns his ships to any sea or coastal hexes for bombardment purposes.
 
-2.-Fleet Repair Segment: Any repair work on ships is undertaken at this time.
+2. Fleet Repair Segment: Any repair work on ships is undertaken at this time.
 
 F. Land Support Air Phase (Air Game only):
 
@@ -102,7 +102,7 @@ Only those planes assigned to land support missions may be used in this Phase.
 
 2. Mission Deployment Segment: Counters representing each type of plane assigned a mission are placed in their hex of assignment.
 
-3. Air-to-air Combat Resolution Segment: Combat between opposing aircraft, including any caused by scramble and interception, is resolved. Mis- 19 sion aborts may take place before combat resolution.
+3. Air-to-air Combat Resolution Segment: Combat between opposing aircraft, including any caused by scramble and interception, is resolved. Mission aborts may take place before combat resolution.
 
 4. Flak Resolution Segment: Aircraft in the same hex as Enemy anti-aircraft units undergo flak fire.
 
@@ -112,11 +112,11 @@ Only those planes assigned to land support missions may be used in this Phase.
 
 7. Tactical Maintenance Segment: Both Players may attempt to ready all planes eligible to fly land support missions.
 
-| Reserve | p 1 |
+| Reserve | 1 |
 
 G. Reserve Designation Phase:
 
-Player “A” designates which of his units he is placing in reserve status, indicating that with a ‘reserve marker. (See Section 18.0.)
+Player “A” designates which of his units he is placing in reserve status, indicating that with a reserve marker. (See Section 18.0.)
 
 H. Movement And Combat Phase The following four Segments comprise the Movement and Combat Phase. Player “A” may, if he so wishes, repeat Segments 1 through 4 as many times as he desires within the restrictions of the continual movement rules (8.2). Each repetition must include all four segment.
 
@@ -132,13 +132,13 @@ b. Barrage Step: Both Players secretly plot and then execute any barrages.
 
 c. Retreat Before Assault Step: Player “B” may retreat before assault any of his units eligible to be so moved.
 
-d. Force Assignment Step: Both Players secretly assign TOE Strength Points to anti-armor or close assault. Player “‘A”’ determines which assaults will be probes (although he need not reveal this decision) and which TOE Strength Points will be withheld from assault.
+d. Force Assignment Step: Both Players secretly assign TOE Strength Points to anti-armor or close assault. Player “A” determines which assaults will be probes (although he need not reveal this decision) and which TOE Strength Points will be withheld from assault.
 
-e. Anti-Armor Step: Both Players simultaneously resolve any anti-armor fire, extracting any casualties. Destroyed tank markers are deployed as required. °
+e. Anti-Armor Step: Both Players simultaneously resolve any anti-armor fire, extracting any casualties. Destroyed tank markers are deployed as required.
 
 f. Close Assault Step: Close assaults are resolved in any order determined by Player “A”. He announces which of them are actually probes, after each is resolved.
 
-4. Reserve Release. Segment: Player “A” may release any of his reserves that he wishes to.
+4. Reserve Release Segment: Player “A” may release any of his reserves that he wishes to.
 
 J. Truck Convoy Movement Phase: Player “A” may move his Second and Third Line (unattached) Trucks, and any POW’s and Guards.
 
@@ -148,7 +148,7 @@ L. Repair Phase:
 
 1. Towing Segment: Player “A” may tow brokendown and recovered vehicles.
 
-2. Maintenance Segment; Player “A” may at-
+2. Maintenance Segment: Player “A” may at-
 
 ## [PDF page 67](../../source/CampaignNorthAfrica.pdf#page=67)
 
@@ -166,7 +166,7 @@ VIII. Strategic Air Recovery Stage (Air Game Only)
 
 A. Return to Base Phase: All surviving planes from missions flown in Stage II are returned to their base of origin if possible.
 
-B. Aircraft Mainterance Phase: Both Players attempt to ready planes that have flown missions during the Strategic Air Stage.
+B. Aircraft Maintenance Phase: Both Players attempt to ready planes that have flown missions during the Strategic Air Stage.
 
 IX. End of Game-Turn You have now completed one full game-turn, replete with airplanes fuel sandstorms and the lot!
 
@@ -178,7 +178,7 @@ Congratulations. You may put in for a transfer, but before doing so, keep in min
 
 GENERAL RULE:
 
-Almost every vehicle in the game consumes fuel when moving. Players wiil consider a vehicle to consume fuel unless it specifically states somewhere in the rules that it does not. Fuel is consumed at a consumption rate dependent on the vehicle and on the distance travelled. Fuel may also be consumed in certain types of construction.
+Almost every vehicle in the game consumes fuel when moving. Players will consider a vehicle to consume fuel unless it specifically states somewhere in the rules that it does not. Fuel is consumed at a consumption rate dependent on the vehicle and on the distance travelled. Fuel may also be consumed in certain types of construction.
 
 Players should consult the Section on Construction for the rates.
 
@@ -194,7 +194,7 @@ Fuel being transported by truck convoys will be noted on the Truck Convoy Sheet.
 
 **[49.11]**
 
-All Fuel is considered in terms of Fuel Points. The Fuel Point is the basic unit of consumption. A Fuel Point is roughly equivalent to 250 pounds or 35 gallons of gasoline and auxiliary petroleum products: (This rate does not apply to the Air Game, where fuel usage has been abstracted because of the decrease in the true number of sorties flown.)
+All Fuel is considered in terms of Fuel Points. The Fuel Point is the basic unit of consumption. A Fuel Point is roughly equivalent to 250 pounds or 35 gallons of gasoline and auxiliary petroleum products. (This rate does not apply to the Air Game, where fuel usage has been abstracted because of the decrease in the true number of sorties flown.)
 
 <a id="rule-49-12"></a>
 
@@ -210,21 +210,21 @@ Every vehicle in the game consumes fuel when it moves, except where specifically
 
 Every TOE Strength Point of vehicles has a fuel consumption rate and a fuel capability rating. The fuel consumption factor is the number of Fuel Points consumed for every five Capability Points (or fraction thereof) expended by the TOE Strength Point for movement (or any type). Note:
 
-Fuel is not consumed when CP’s are expended for combat or any other action that does not involve actual movement from one hex to another. Example: One TOE Strength Point of tanks with a fuel consumption rate of “4” that moved in such a way that expends 12 Capability Points would consume 12 Fuel Points—“4”, the fuel consumption rate multiplied by ‘’3”, the number of groups of 5 CP’s expended.
+Fuel is not consumed when CP’s are expended for combat or any other action that does not involve actual movement from one hex to another. Example: One TOE Strength Point of tanks with a fuel consumption rate of “4” that moved in such a way that expends 12 Capability Points would consume 12 Fuel Points—“4”, the fuel consumption rate multiplied by “3”, the number of groups of 5 CP’s expended.
 
 <a id="rule-49-14"></a>
 
 **[49.14]**
 
-The fuel capacity rating is the number of be eee Fuel Points a TOE Strength Point may have, so to speak, in its gas tanks. All vehicles’ fuel capacity ratings are determined according to the following formula:
+The fuel capacity rating is the number of Fuel Points a TOE Strength Point may have, so to speak, in its gas tanks. All vehicles’ fuel capacity ratings are determined according to the following formula:
 
-Fuel capacity rating = CPA x 1/5 x fuel consumption rate Players will note that a TOE Strength Point always has a fuel capacity rating exactly sufficient to allow allits CPA to be expended on movement.
+Fuel capacity rating = CPA x 1/5 x fuel consumption rate Players will note that a TOE Strength Point always has a fuel capacity rating exactly sufficient to allow all its CPA to be expended on movement.
 
 <a id="rule-49-15"></a>
 
 **[49.15]**
 
-For fuel to be consumed, it must be present in the same hex with the consuming unit/TOE Strength Point. Generally, movement of a unit will be “counted against’? its fuel capacity rating—i.e., the fuel in the unit’s gas tanks, which by definition is in the same hex at all times—and players will have to record how far each land unit has been moved since the last time its fuel supply was replenished. See also Case 49.16.
+For fuel to be consumed, it must be present in the same hex with the consuming unit/TOE Strength Point. Generally, movement of a unit will be “counted against” its fuel capacity rating—i.e., the fuel in the unit’s gas tanks, which by definition is in the same hex at all times—and players will have to record how far each land unit has been moved since the last time its fuel supply was replenished. See also Case 49.16.
 
 <a id="rule-49-16"></a>
 
@@ -254,13 +254,13 @@ Fuel is non-denominational. It can be used by either player, making a supply dum
 
 #### [49.2] Transportation of Fuel
 
-Fuel may be transported from one place to another by trucks, trains and, in some cases, planes. Fuel may never be “transported” by tanks or other such vehicles. Walking infantry may never transport fuel. (How would you like to cross the desert carrying a 20 pound jerry-can filled with gasoline?) See the Truck Characteristics Chart for the amount of Fuel Points that can be carried ona truck and Aircraft Characteristics Chart for the transport tonnage capacity of planes.
+Fuel may be transported from one place to another by trucks, trains and, in some cases, planes. Fuel may never be “transported” by tanks or other such vehicles. Walking infantry may never transport fuel. (How would you like to cross the desert carrying a 20 pound jerry-can filled with gasoline?) See the Truck Characteristics Chart for the amount of Fuel Points that can be carried on a truck and Aircraft Characteristics Chart for the transport tonnage capacity of planes.
 
 <a id="rule-49-3"></a>
 
 #### [49.3] Evaporation and Spillage
 
-Fuel is subject to loss through evaporation and spillage, regardless of where it is kept. During the Stores Expenditure Stage of each game-turn,-each Player reduces a// fuel levels on the game-map (not in convoys at sea) by six percent (6%), rounded down. In addition, if the weather for an operations stage is ‘“‘hot weather”, an additional reduction of five per-cent (5%) is taken as soon as the hot weather is determined. There is one exception to these rates: from Sept., 1940 until the last Game-Turn (inclusive) in August, 1941, the Commonwealth spillage and evaporation rate is mime percent (9%) per Game-turn. This is due to the poorly constructed containers used by the British; it wasn’t until the British copied that German ‘erry can” that their rate was reduced (This rule also applies to certain sources of water, see 52.44.)
+Fuel is subject to loss through evaporation and spillage, regardless of where it is kept. During the Stores Expenditure Stage of each game-turn, each Player reduces all fuel levels on the game-map (not in convoys at sea) by six percent (6%), rounded down. In addition, if the weather for an operations stage is “hot weather”, an additional reduction of five per-cent (5%) is taken as soon as the hot weather is determined. There is one exception to these rates: from Sept., 1940 until the last Game-Turn (inclusive) in August, 1941, the Commonwealth spillage and evaporation rate is nine percent (9%) per Game-turn. This is due to the poorly constructed containers used by the British; it wasn’t until the British copied that German “jerry can” that their rate was reduced (This rule also applies to certain sources of water, see 52.44.)
 
 <a id="rule-50-0"></a>
 
@@ -270,7 +270,7 @@ GENERAL RULE:
 
 Land units that use their TOE Strength Points in combat expend ammunition, as do planes that carry bombs and/or engage in air-to-air combat.
 
-Ammunition is consumed in terms of Ammunition Points at rates of consumption dependent on the weapon-type firing. A unit without ammunition is useless in terms of combat. Players must keep track of the ammo supply of each TOE Strength Point. Each TOE Strerigth Point may carry (i.e., transport by itself without trucks) only enough ammo to fire once. However, units may always use ammo present in the hex (either in attached trucks orinasupply dump).
+Ammunition is consumed in terms of Ammunition Points at rates of consumption dependent on the weapon-type firing. A unit without ammunition is useless in terms of combat. Players must keep track of the ammo supply of each TOE Strength Point. Each TOE Strength Point may carry (i.e., transport by itself without trucks) only enough ammo to fire once. However, units may always use ammo present in the hex (either in attached trucks or in a supply dump).
 
 CASES:
 
@@ -300,7 +300,7 @@ Each combat function has an ammunition consumption rate, listed in 50.2. Units, 
 
 **[50.14]**
 
-The ammunition consumption rate is the number of Ammunition Points expended for each’ TOE Strength Point being used in combat. Ammunition is expended by guns barraging (or firing flak), anti-armour fire, or offensive and defensive assault: Thus, four TOE Strength Points of German 150mm guns would expend 16 Ammunition Points (4 TOE times the artillery consumption rate of 4 = 16), regardless of how many Actual Barrage Points are being applied. Thus, a Player may choose to conserve ammunition by only firing, say, 3 out of 6 available TOE Strength Points.
+The ammunition consumption rate is the number of Ammunition Points expended for each TOE Strength Point being used in combat. Ammunition is expended by guns barraging (or firing flak), anti-armour fire, or offensive and defensive assault. Thus, four TOE Strength Points of German 150mm guns would expend 16 Ammunition Points (4 TOE times the artillery consumption rate of 4 = 16), regardless of how many Actual Barrage Points are being applied. Thus, a Player may choose to conserve ammunition by only firing, say, 3 out of 6 available TOE Strength Points.
 
 <a id="rule-50-15"></a>
 
@@ -336,7 +336,7 @@ be used until off-loaded. Combat units may carry enough ammo to fire once.
 
 GENERAL RULE:
 
-The term “stores’? encompasses everything that isn’t fuel, ammunition or water. This includes food (which is what most playtesters ended up calling stores), paper, uniforms, and whatever else was used and needed to keep going. Stores are different from other types of supply in that they are distributed at the beginning of the Game-Turn, rather than during each Operation Stage, and that units may get along without them, albeit with limited effectiveness and with the possibility of attrition.
+The term “stores” encompasses everything that isn’t fuel, ammunition or water. This includes food (which is what most playtesters ended up calling stores), paper, uniforms, and whatever else was used and needed to keep going. Stores are different from other types of supply in that they are distributed at the beginning of the Game-Turn, rather than during each Operation Stage, and that units may get along without them, albeit with limited effectiveness and with the possibility of attrition.
 
 CASES:
 
@@ -348,13 +348,13 @@ CASES:
 
 **[51.11]**
 
-Every TOE Strength Point in play requires four Stores Points per Game-Turn, except as noted below. ee | Pow | } wo |
+Every TOE Strength Point in play requires four Stores Points per Game-Turn, except as noted below. | POW | 10 |
 
 <a id="rule-51-12"></a>
 
 **[51.12]**
 
-Prisoners use stores, at a rate of one Stores Point per five Prisoner Points per Operations Stage. (See 28.15). Prisoners must be supplied with Stores before any other units. For this purpose only, if there are no Stores in the hex, Stores may be deducted from the nearest supply dump, regardless of how far away itis.
+Prisoners use stores, at a rate of one Stores Point per five Prisoner Points per Operations Stage. (See 28.15). Prisoners must be supplied with Stores before any other units. For this purpose only, if there are no Stores in the hex, Stores may be deducted from the nearest supply dump, regardless of how far away it is.
 
 <a id="rule-51-13"></a>
 
@@ -410,11 +410,11 @@ A Player in desperate straits may place units on half rations. He cuts his store
 
 1. No half-ration unit may voluntarily exceed its CPA;
 
-2. Ahalf-ration unit may not voluntarily enter an Enemy Zone of Control.
+2. A half-ration unit may not voluntarily enter an Enemy Zone of Control.
 
 Players may not use this case to “save” Stores.
 
-This is used only if there are not enough to go around,
+This is used only if there are not enough to go around.
 
 <a id="rule-52-0"></a>
 
@@ -424,7 +424,7 @@ GENERAL RULE:
 
 A somewhat ironic fact of the Desert Campaign was that, although water is the single most important item in the desert, it was never really a decisive factor, operationally. Players should find that they rarely run out of water, but that it is a nuisance as it is absolutely necessary. Water comes from wells (called “birs” in North Africa; hence, the expression “Hey, Cold Bir Heah” was first heard at an inter-divisional Soccer Match.) Most wells are located close to the coast, and thus most of the water supply is away from the inland areas.
 
-Wells may be “poisoned” or depleted through usage. Depleted wells are replenished by rains, and poisoned wells may be ‘’sweetened.” Players may construct water pipelines from major sources to facilitate water usage and availability.
+Wells may be “poisoned” or depleted through usage. Depleted wells are replenished by rains, and poisoned wells may be “sweetened.” Players may construct water pipelines from major sources to facilitate water usage and availability.
 
 CASES:
 
@@ -470,15 +470,15 @@ Depleted wells remain depleted until a rainstorm occurs. All depleted wells on a
 
 **[52.16]**
 
-Wells in villages and birs (not in major cities or oases) may be ‘“‘poisoned”. Actually, poisoning is a fanciful term. No one actually dropped fifty pounds of arsenic down a well; the folks in Geneva looked askance at that sort of thing.
+Wells in villages and birs (not in major cities or oases) may be “poisoned”. Actually, poisoning is a fanciful term. No one actually dropped fifty pounds of arsenic down a well; the folks in Geneva looked askance at that sort of thing.
 
-Rather, the wells could be salted, as there was plenty of salt around. To poison a well, therefore, any unit in a hex (village/bir) with a well may expend one CP and roll one die. If the dieroll is a ‘1’, the well is poisoned. If the dieroll is 2-6 the attempt fails (for any number of reasons) and no further attempt on that well may be made that Operations Stage. Poisoned wells may be kept secret as in $2.14.
+Rather, the wells could be salted, as there was plenty of salt around. To poison a well, therefore, any unit in a hex (village/bir) with a well may expend one CP and roll one die. If the dieroll is a ‘1’, the well is poisoned. If the dieroll is 2-6 the attempt fails (for any number of reasons) and no further attempt on that well may be made that Operations Stage. Poisoned wells may be kept secret as in 52.14.
 
 <a id="rule-52-17"></a>
 
 **[52.17]**
 
-Poisoned wells may be sweetened (unpoisoned) by having any land unit expend 5 CP’s 21 and roll a die. If the result is a 1, 2, or 3 the well is OK. Any number of attempts—at 5 CP’s a shot—may be undertaken, except that a unit may not exceed its CPA trying to sweeten wells.
+Poisoned wells may be sweetened (unpoisoned) by having any land unit expend 5 CP’s and roll a die. If the result is a 1, 2, or 3 the well is OK. Any number of attempts—at 5 CP’s a shot—may be undertaken, except that a unit may not exceed its CPA trying to sweeten wells.
 
 <a id="rule-52-2"></a>
 
@@ -498,7 +498,7 @@ Pipelines extend from a specific source of water—only wells in major cities.
 
 Water pipelines may extend from any well in a major city any length the Player desires.
 
-The Commonwealth Player may consider any operating Railroad hex to be a pipeline for water, and he may construct pipelines from any railroad hex. The Axis Player may pot use the defunct Barce-Benghzai railroad for this purpose.
+The Commonwealth Player may consider any operating Railroad hex to be a pipeline for water, and he may construct pipelines from any railroad hex. The Axis Player may not use the defunct Barce-Benghzai railroad for this purpose.
 
 <a id="rule-52-23"></a>
 
@@ -522,13 +522,13 @@ Water Pipelines are susceptible to enemy attacks. Pipelines—except for railroa
 
 Railroad pipelines are destroyed if the railroad is destroyed. If a pipeline is destroyed, water may be drawn only from the farthest connected hex.
 
-Pipelines are repaired in the same fashion and cost as they are built. Pipeline and destroyed pipeline counters are provided,
+Pipelines are repaired in the same fashion and cost as they are built. Pipeline and destroyed pipeline counters are provided.
 
 <a id="rule-52-3"></a>
 
 #### [52.3] Oases
 
-Oases are treated the same as the terrain of the hex they are in, with one major exception: oases are “‘natural” supply dumps for water and stores (in terms of food). Oases wells are never depleted and have an endless supply; they may not be poisoned.
+Oases are treated the same as the terrain of the hex they are in, with one major exception: oases are “natural” supply dumps for water and stores (in terms of food). Oases wells are never depleted and have an endless supply; they may not be poisoned.
 
 Furthermore, oases provide as many stores as needed to supply units with non-construction stores (or stores to maintain normal levels; 51.1) Units sitting in Oases have all the stores and water they need to last them the entire game. Pipelines cannot be built from Oases.
 
@@ -622,7 +622,7 @@ Trucks are the game; without a well-organized and efficient truck convoy system 
 
 GENERAL RULE:
 
-Trucks are used for one of two purposes: carrying supplies or transporting men (motorizing infantrytype units). Each one “point”? of trucks is equivalent to ten actual trucks. Heavy Trucks are those of the (approximately) three ton or heavier variety, including heavy-duty lorries and partiallytracked vehicles. Medium trucks are the equivalent of all transport vehicles of around 30 cw. Light trucks are all transport lighter than the 30 cw limit.
+Trucks are used for one of two purposes: carrying supplies or transporting men (motorizing infantry-type units). Each one “point” of trucks is equivalent to ten actual trucks. Heavy Trucks are those of the (approximately) three ton or heavier variety, including heavy-duty lorries and partially-tracked vehicles. Medium trucks are the equivalent of all transport vehicles of around 30 cw. Light trucks are all transport lighter than the 30 cw limit.
 
 Trucks consume fuel and water when they move, and they suffer breakdown.
 
@@ -632,31 +632,31 @@ CASES:
 
 #### [53.1] First, Second, and Third-Line Trucks
 
-. There are three truck formations: First, Second, and Third Line Trucks. These formations (or rather definitions) delineate what the Trucks in that formation are doing and where they belong.
+There are three truck formations: First, Second, and Third Line Trucks. These formations (or rather definitions) delineate what the Trucks in that formation are doing and where they belong.
 
-These definitions are provided not so much in the form of rigid rules but rather as a system—based on one actually used in the campaign—so that the player may better visualize what he can accomplish and what he has to doit with.
+These definitions are provided not so much in the form of rigid rules but rather as a system—based on one actually used in the campaign—so that the player may better visualize what he can accomplish and what he has to do it with.
 
 <a id="rule-53-11"></a>
 
 **[53.11]**
 
-First Line Trucks . These are trucks attached directly to the parent combat unit (division, brigade, battalion, etc.).
+First Line Trucks These are trucks attached directly to the parent combat unit (division, brigade, battalion, etc.).
 
 They are used to carry men and/or supplies of that parent combat unit. First line trucks are not represented by counters; the Player notes on his TOE Sheet for a parent combat unit the number and type of truck attached as first line and assigns men or supplies to each truck unit. First line trucks may be detached (in the Organization Phase), in which case they will be represented by a counter and are no longer considered to be first line trucks.
 
-Boe BC
 
-    4     10 |
+
+    10
 
 <a id="rule-53-12"></a>
 
 **[53.12]**
 
-Second Line Trucks a These truck units essentially operate between combat units and the forward supply dumps from which they are retrieving supplies. These trucks are not limited to carrying supplies; they may, like all trucks, carry anything not specifically forbidden.
+Second Line Trucks These truck units essentially operate between combat units and the forward supply dumps from which they are retrieving supplies. These trucks are not limited to carrying supplies; they may, like all trucks, carry anything not specifically forbidden.
 
 Second line trucks are represented by counters.
 
-Players keep track of all second line trucks on their truck and Major End Items sheets. They move during the Truck Convoy Movement Segment of the Operations Stage, as they are not attached toa regular unit.
+Players keep track of all second line trucks on their truck and Major End Items sheets. They move during the Truck Convoy Movement Segment of the Operations Stage, as they are not attached to a regular unit.
 
 <a id="rule-53-13"></a>
 
@@ -678,13 +678,13 @@ Three Tier Organization: The most efficient system for hauling supplies and rein
 
 **[53.21]**
 
-Trucks acting as convoys may move only in the Truck Convoy Movement Segment (See 8.18). This applies only to trucks not attached toa combat unit or HQ. Thus, truck counters on the game maps are, by definition, convoys and will move only in the Truck Convoy Movement Segment.
+Trucks acting as convoys may move only in the Truck Convoy Movement Segment (See 8.18). This applies only to trucks not attached to a combat unit or HQ. Thus, truck counters on the game maps are, by definition, convoys and will move only in the Truck Convoy Movement Segment.
 
 <a id="rule-53-22"></a>
 
 **[53.22]**
 
-Trucks moving in a Convoy Movement Segment have an extended CPA: heavy and medium trucks havea CPA of thirty (30), and light trucks have a CPA of forty (40). However, Trucks moving in a Truck Convoy Movement Segment may never, under any circumstances, exceed their extended CPA. If, for some reason, they are forced to exceed their extended .CPA they are considered to have suffered breakdown (21.0) at the instant they exceed their extended CPA. First line trucks use their basic CPA (20 or 25) and may exceed their CPA as their parent unit does (See 6.1).
+Trucks moving in a Convoy Movement Segment have an extended CPA: heavy and medium trucks have a CPA of thirty (30), and light trucks have a CPA of forty (40). However, Trucks moving in a Truck Convoy Movement Segment may never, under any circumstances, exceed their extended CPA. If, for some reason, they are forced to exceed their extended .CPA they are considered to have suffered breakdown (21.0) at the instant they exceed their extended CPA. First line trucks use their basic CPA (20 or 25) and may exceed their CPA as their parent unit does (See 6.1).
 
 <a id="rule-53-23"></a>
 
@@ -728,7 +728,7 @@ Abandoned vehicles and guns may be recovered by any unit in an adjacent non-salt
 
 COMMENTARY:
 
-Many of the rules in this Section are covered elsewhere, but they are spread throughout the rules booklet. This Section is provided to consolidate an important facet of the game: coordinating your supply effort and logistics system.
+Many of the rules in this Section are covered elsewhere, but they are spread throughout the rules booklet. This Section is provided to consolidate an important facet of the game: co-ordinating your supply effort and logistics system.
 
 This involves the rules needed for setting up a supply network of dumps and trucks and maintaining the network so that whatever supplies you do have flow smoothly.
 

@@ -228,7 +228,7 @@
 {"page":9,"text":409,"kind":"rule","number":"4.26","anchor":"rule-4-26","section":"4","end":411,"ocr":79,"column":2}
 {"page":9,"text":413,"kind":"rule","number":"4.3","anchor":"rule-4-3","section":"4","end":415,"ocr":88,"column":2}
 {"page":9,"text":417,"kind":"rule","number":"4.4","anchor":"rule-4-4","section":"4","end":419,"ocr":95,"column":2}
-{"page":9,"text":421,"kind":"rule","number":"4.41","anchor":"rule-4-41","section":"4","end":425,"ocr":108,"column":2}
+{"page":9,"text":421,"kind":"rule","number":"4.41","anchor":"rule-4-41","section":"4","end":423,"ocr":108,"column":2}
 {"page":9,"text":427,"kind":"rule","number":"4.42","anchor":"rule-4-42","section":"4","end":433,"note":[429,433],"example":[433],"ocr":122,"column":3}
 {"page":9,"text":435,"kind":"rule","number":"4.43","anchor":"rule-4-43","section":"4","end":437,"ocr":172,"column":3}
 {"page":9,"text":439,"kind":"rule","number":"4.44","anchor":"rule-4-44","section":"4","end":443,"ocr":174,"column":3}
@@ -240,7 +240,7 @@
 {"page":10,"text":487,"kind":"rule","number":"4.49","anchor":"rule-4-49","section":"4","end":489,"ocr":182,"column":2}
 {"page":10,"text":491,"kind":"rule","number":"4.5","anchor":"rule-4-5","section":"4","end":497,"ocr":185,"column":2}
 {"page":10,"text":499,"kind":"rule","number":"4.51","anchor":"rule-4-51","section":"4","end":501,"ocr":218,"column":3}
-{"page":10,"text":503,"kind":"rule","number":"4.52","anchor":"rule-4-52","section":"4","end":519,"note":[507],"ocr":222,"column":3}
+{"page":10,"text":503,"kind":"rule","number":"4.52","anchor":"rule-4-52","section":"4","end":517,"note":[507],"ocr":222,"column":3}
 {"page":11,"text":523,"kind":"lead","after":"rule-4-52","section":"4","end":539,"note":[525,531,535]}
 {"page":11,"text":541,"kind":"rule","number":"4.53","anchor":"rule-4-53","section":"4","end":549,"ocr":97,"column":1}
 {"page":11,"text":551,"kind":"rule","number":"4.54","anchor":"rule-4-54","section":"4","end":557,"ocr":120,"column":2}
@@ -633,7 +633,7 @@
 {"page":27,"text":2595,"kind":"rule","number":"17.1","anchor":"rule-17-1","section":"17","end":2597,"ocr":156,"column":2}
 {"page":27,"text":2599,"kind":"rule","number":"17.2","anchor":"rule-17-2","section":"17","end":2599,"ocr":166,"column":2}
 {"page":27,"text":2601,"kind":"rule","number":"17.21","anchor":"rule-17-21","section":"17","end":2603,"ocr":169,"column":2}
-{"page":27,"text":2605,"kind":"rule","number":"17.22","anchor":"rule-17-22","section":"17","end":2611,"example":[2609],"ocr":174,"column":2}
+{"page":27,"text":2605,"kind":"rule","number":"17.22","anchor":"rule-17-22","section":"17","end":2609,"example":[2609],"ocr":174,"column":2}
 {"page":27,"text":2613,"kind":"rule","number":"17.23","anchor":"rule-17-23","section":"17","end":2615,"ocr":198,"column":3}
 {"page":27,"text":2617,"kind":"rule","number":"17.24","anchor":"rule-17-24","section":"17","end":2619,"ocr":205,"column":3}
 {"page":27,"text":2621,"kind":"rule","number":"17.25","anchor":"rule-17-25","section":"17","end":2623,"ocr":208,"column":3}
@@ -777,7 +777,7 @@
 {"page":32,"text":3294,"kind":"rule","number":"20.74","anchor":"rule-20-74","section":"20","end":3296,"ocr":129,"column":2}
 {"page":32,"text":3298,"kind":"rule","number":"20.75","anchor":"rule-20-75","section":"20","end":3300,"ocr":135,"column":2}
 {"page":32,"text":3302,"kind":"rule","number":"20.76","anchor":"rule-20-76","section":"20","end":3304,"ocr":140,"column":2}
-{"page":32,"text":3306,"kind":"rule","number":"20.77","anchor":"rule-20-77","section":"20","end":3310,"ocr":144,"column":2}
+{"page":32,"text":3306,"kind":"rule","number":"20.77","anchor":"rule-20-77","section":"20","end":3308,"ocr":144,"column":2}
 {"page":32,"text":3312,"kind":"rule","number":"20.78","anchor":"rule-20-78","section":"20","end":3314,"ocr":167,"column":3}
 {"page":32,"text":3316,"kind":"rule","number":"20.8","anchor":"rule-20-8","section":"20","end":3320,"ocr":169,"column":3}
 {"page":32,"text":3322,"kind":"rule","number":"20.81","anchor":"rule-20-81","section":"20","end":3324,"ocr":178,"column":3}
@@ -796,13 +796,13 @@
 {"page":33,"text":3395,"kind":"rule","number":"21.15","anchor":"rule-21-15","section":"21","end":3397,"ocr":61,"column":1}
 {"page":33,"text":3399,"kind":"rule","number":"21.2","anchor":"rule-21-2","section":"21","end":3399,"ocr":64,"column":1}
 {"page":33,"text":3401,"kind":"rule","number":"21.21","anchor":"rule-21-21","section":"21","end":3403,"ocr":65,"column":1}
-{"page":33,"text":3405,"kind":"rule","number":"21.22","anchor":"rule-21-22","section":"21","end":3409,"ocr":76,"column":1}
-{"page":33,"text":3411,"kind":"rule","number":"21.23","anchor":"rule-21-23","section":"21","end":3417,"example":[3415],"ocr":81,"column":2}
+{"page":33,"text":3405,"kind":"rule","number":"21.22","anchor":"rule-21-22","section":"21","end":3407,"ocr":76,"column":1}
+{"page":33,"text":3411,"kind":"rule","number":"21.23","anchor":"rule-21-23","section":"21","end":3417,"example":[3415,3417],"ocr":81,"column":2}
 {"page":33,"text":3419,"kind":"rule","number":"21.24","anchor":"rule-21-24","section":"21","end":3421,"ocr":88,"column":2}
 {"page":33,"text":3423,"kind":"rule","number":"21.25","anchor":"rule-21-25","section":"21","end":3425,"ocr":94,"column":2}
 {"page":33,"text":3427,"kind":"rule","number":"21.26","anchor":"rule-21-26","section":"21","end":3435,"example":[3429],"note":[3433],"ocr":105,"column":2}
 {"page":33,"text":3437,"kind":"rule","number":"21.27","anchor":"rule-21-27","section":"21","end":3439,"ocr":132,"column":2}
-{"page":33,"text":3441,"kind":"rule","number":"21.28","anchor":"rule-21-28","section":"21","end":3447,"example":[3447],"ocr":136,"column":2}
+{"page":33,"text":3441,"kind":"rule","number":"21.28","anchor":"rule-21-28","section":"21","end":3447,"ocr":136,"column":2}
 {"page":33,"text":3449,"kind":"rule","number":"21.29","anchor":"rule-21-29","section":"21","end":3453,"example":[3451],"ocr":153,"column":3}
 {"page":33,"text":3455,"kind":"rule","number":"21.3","anchor":"rule-21-3","section":"21","end":3455,"ocr":166,"column":3}
 {"page":33,"text":3457,"kind":"rule","number":"21.31","anchor":"rule-21-31","section":"21","end":3459,"ocr":169,"column":3}
@@ -831,7 +831,7 @@
 {"page":34,"text":3557,"kind":"rule","number":"21.62","anchor":"rule-21-62","section":"21","end":3559,"ocr":178,"column":2}
 {"page":34,"text":3561,"kind":"rule","number":"21.63","anchor":"rule-21-63","section":"21","end":3563,"ocr":182,"column":2}
 {"page":34,"text":3565,"kind":"rule","number":"21.64","anchor":"rule-21-64","section":"21","end":3567,"ocr":189,"column":2}
-{"page":34,"text":3569,"kind":"rule","number":"21.65","anchor":"rule-21-65","section":"21","end":3573,"ocr":195,"column":2}
+{"page":34,"text":3569,"kind":"rule","number":"21.65","anchor":"rule-21-65","section":"21","end":3571,"ocr":195,"column":2}
 {"page":34,"text":3575,"kind":"rule","number":"21.66","anchor":"rule-21-66","section":"21","end":3577,"ocr":200,"column":3}
 {"page":34,"text":3579,"kind":"rule","number":"21.67","anchor":"rule-21-67","section":"21","end":3581,"ocr":203,"column":3}
 {"page":34,"text":3583,"kind":"rule","number":"22.0","anchor":"rule-22-0","section":"22","end":3597,"ocr":207,"column":3}
@@ -931,7 +931,7 @@
 {"page":37,"text":4011,"kind":"rule","number":"24.6","anchor":"rule-24-6","section":"24","end":4013,"ocr":73,"column":1}
 {"page":37,"text":4015,"kind":"rule","number":"24.61","anchor":"rule-24-61","section":"24","end":4019,"ocr":90,"column":1}
 {"page":37,"text":4021,"kind":"rule","number":"24.62","anchor":"rule-24-62","section":"24","end":4023,"ocr":107,"column":1}
-{"page":37,"text":4025,"kind":"rule","number":"24.63","anchor":"rule-24-63","section":"24","end":4029,"ocr":115,"column":1}
+{"page":37,"text":4025,"kind":"rule","number":"24.63","anchor":"rule-24-63","section":"24","end":4027,"ocr":115,"column":1}
 {"page":37,"text":4031,"kind":"rule","number":"24.64","anchor":"rule-24-64","section":"24","end":4033,"ocr":123,"column":2}
 {"page":37,"text":4035,"kind":"rule","number":"24.65","anchor":"rule-24-65","section":"24","end":4037,"ocr":127,"column":2}
 {"page":37,"text":4039,"kind":"rule","number":"24.66","anchor":"rule-24-66","section":"24","end":4041,"ocr":129,"column":2}
@@ -967,7 +967,7 @@
 {"page":38,"text":4167,"kind":"rule","number":"25.21","anchor":"rule-25-21","section":"25","end":4169,"ocr":41,"column":1}
 {"page":38,"text":4171,"kind":"rule","number":"25.22","anchor":"rule-25-22","section":"25","end":4173,"ocr":43,"column":1}
 {"page":38,"text":4175,"kind":"rule","number":"25.23","anchor":"rule-25-23","section":"25","end":4179,"ocr":46,"column":1}
-{"page":38,"text":4181,"kind":"rule","number":"25.24","anchor":"rule-25-24","section":"25","end":4185,"ocr":54,"column":1}
+{"page":38,"text":4181,"kind":"rule","number":"25.24","anchor":"rule-25-24","section":"25","end":4183,"ocr":54,"column":1}
 {"page":38,"text":4187,"kind":"rule","number":"26.0","anchor":"rule-26-0","section":"26","end":4191,"ocr":57,"column":1}
 {"page":38,"text":4193,"kind":"rule","number":"26.1","anchor":"rule-26-1","section":"26","end":4193,"ocr":73,"column":2}
 {"page":38,"text":4195,"kind":"rule","number":"26.11","anchor":"rule-26-11","section":"26","end":4197,"ocr":75,"column":2}
@@ -981,7 +981,7 @@
 {"page":38,"text":4225,"kind":"rule","number":"26.23","anchor":"rule-26-23","section":"26","end":4229,"ocr":116,"column":2}
 {"page":38,"text":4231,"kind":"rule","number":"26.24","anchor":"rule-26-24","section":"26","end":4233,"ocr":126,"column":2}
 {"page":38,"text":4235,"kind":"rule","number":"26.25","anchor":"rule-26-25","section":"26","end":4237,"ocr":135,"column":2}
-{"page":38,"text":4239,"kind":"rule","number":"26.26","anchor":"rule-26-26","section":"26","end":4243,"ocr":147,"column":2}
+{"page":38,"text":4239,"kind":"rule","number":"26.26","anchor":"rule-26-26","section":"26","end":4241,"ocr":147,"column":2}
 {"page":38,"text":4245,"kind":"rule","number":"27.0","anchor":"rule-27-0","section":"27","end":4251,"ocr":155,"column":3}
 {"page":38,"text":4253,"kind":"rule","number":"27.1","anchor":"rule-27-1","section":"27","end":4253,"ocr":168,"column":3}
 {"page":38,"text":4255,"kind":"rule","number":"27.11","anchor":"rule-27-11","section":"27","end":4257,"ocr":170,"column":3}
@@ -993,7 +993,7 @@
 {"page":38,"text":4281,"kind":"rule","number":"27.2","anchor":"rule-27-2","section":"27","end":4287,"ocr":201,"column":3}
 {"page":38,"text":4289,"kind":"rule","number":"27.3","anchor":"rule-27-3","section":"27","end":4289,"ocr":211,"column":3}
 {"page":38,"text":4291,"kind":"rule","number":"27.31","anchor":"rule-27-31","section":"27","end":4293,"ocr":213,"column":3}
-{"page":38,"text":4295,"kind":"rule","number":"27.32","anchor":"rule-27-32","section":"27","end":4299,"ocr":216,"column":3}
+{"page":38,"text":4295,"kind":"rule","number":"27.32","anchor":"rule-27-32","section":"27","end":4297,"ocr":216,"column":3}
 {"page":39,"text":4303,"kind":"rule","number":"27.33","anchor":"rule-27-33","section":"27","end":4309,"ocr":2,"column":1}
 {"page":39,"text":4311,"kind":"rule","number":"27.34","anchor":"rule-27-34","section":"27","end":4315,"ocr":9,"column":1}
 {"page":39,"text":4317,"kind":"rule","number":"27.35","anchor":"rule-27-35","section":"27","end":4319,"note":[4319],"ocr":15,"column":1}
@@ -1069,7 +1069,7 @@
 {"page":41,"text":4635,"kind":"rule","number":"29.32","anchor":"rule-29-32","section":"29","end":4637,"ocr":43,"column":1}
 {"page":41,"text":4639,"kind":"rule","number":"29.33","anchor":"rule-29-33","section":"29","end":4641,"ocr":47,"column":1}
 {"page":41,"text":4643,"kind":"rule","number":"29.34","anchor":"rule-29-34","section":"29","end":4645,"ocr":50,"column":1}
-{"page":41,"text":4647,"kind":"rule","number":"29.35","anchor":"rule-29-35","section":"29","end":4655,"ocr":58,"column":1}
+{"page":41,"text":4647,"kind":"rule","number":"29.35","anchor":"rule-29-35","section":"29","end":4653,"ocr":58,"column":1}
 {"page":41,"text":4657,"kind":"rule","number":"29.4","anchor":"rule-29-4","section":"29","end":4659,"ocr":63,"column":1}
 {"page":41,"text":4661,"kind":"rule","number":"29.41","anchor":"rule-29-41","section":"29","end":4665,"ocr":69,"column":1}
 {"page":41,"text":4667,"kind":"rule","number":"29.42","anchor":"rule-29-42","section":"29","end":4669,"ocr":76,"column":2}
@@ -1134,7 +1134,7 @@
 {"page":42,"text":4923,"kind":"rule","number":"30.58","anchor":"rule-30-58","section":"30","end":4925,"ocr":185,"column":3}
 {"page":42,"text":4927,"kind":"rule","number":"30.59","anchor":"rule-30-59","section":"30","end":4929,"ocr":193,"column":3}
 {"page":42,"text":4931,"kind":"rule","number":"30.6","anchor":"rule-30-6","section":"30","end":4931,"ocr":195,"column":3}
-{"page":42,"text":4933,"kind":"rule","number":"31.0","anchor":"rule-31-0","section":"31","end":4955,"note":[4953],"ocr":198,"column":3}
+{"page":42,"text":4933,"kind":"rule","number":"31.0","anchor":"rule-31-0","section":"31","end":4953,"note":[4953],"ocr":198,"column":3}
 {"page":43,"text":4959,"kind":"rule","number":"32.0","anchor":"rule-32-0","section":"32","end":4971,"ocr":2,"column":1}
 {"page":43,"text":4973,"kind":"rule","number":"32.1","anchor":"rule-32-1","section":"32","end":4973,"ocr":39,"column":1}
 {"page":43,"text":4975,"kind":"rule","number":"32.11","anchor":"rule-32-11","section":"32","end":4981,"ocr":40,"column":1}
@@ -1193,7 +1193,7 @@
 {"page":44,"text":5223,"kind":"rule","number":"32.8","anchor":"rule-32-8","section":"32","end":5223,"ocr":267,"column":3}
 {"page":44,"text":5225,"kind":"rule","number":"32.81","anchor":"rule-32-81","section":"32","end":5227,"ocr":268,"column":3}
 {"page":44,"text":5229,"kind":"rule","number":"32.82","anchor":"rule-32-82","section":"32","end":5231,"ocr":275,"column":3}
-{"page":44,"text":5233,"kind":"rule","number":"32.83","anchor":"rule-32-83","section":"32","end":5243,"ocr":281,"column":3}
+{"page":44,"text":5233,"kind":"rule","number":"32.83","anchor":"rule-32-83","section":"32","end":5241,"ocr":281,"column":3}
 {"page":45,"text":5247,"kind":"lead","after":"rule-32-83","section":"32","end":5249}
 {"page":45,"text":5251,"kind":"rule","number":"32.84","anchor":"rule-32-84","section":"32","end":5253,"ocr":9,"column":1}
 {"page":45,"text":5255,"kind":"rule","number":"32.9","anchor":"rule-32-9","section":"32","end":5257,"ocr":15,"column":1}
@@ -1445,7 +1445,7 @@
 {"page":51,"text":267,"kind":"rule","number":"34.36","anchor":"rule-34-36","section":"34","end":271,"ocr":194,"column":3}
 {"page":51,"text":273,"kind":"rule","number":"34.4","anchor":"rule-34-4","section":"34","end":277,"ocr":197,"column":3}
 {"page":51,"text":279,"kind":"rule","number":"34.5","anchor":"rule-34-5","section":"34","end":279,"ocr":205,"column":3}
-{"page":51,"text":281,"kind":"rule","number":"34.51","anchor":"rule-34-51","section":"34","end":285,"ocr":206,"column":3}
+{"page":51,"text":281,"kind":"rule","number":"34.51","anchor":"rule-34-51","section":"34","end":283,"ocr":206,"column":3}
 {"page":52,"text":289,"kind":"rule","number":"34.52","anchor":"rule-34-52","section":"34","end":291,"ocr":2,"column":1}
 {"page":52,"text":293,"kind":"rule","number":"34.53","anchor":"rule-34-53","section":"34","end":295,"ocr":9,"column":1}
 {"page":52,"text":297,"kind":"rule","number":"34.6","anchor":"rule-34-6","section":"34","end":299,"ocr":14,"column":1}
@@ -1615,7 +1615,7 @@
 {"page":57,"text":1146,"kind":"rule","number":"40.63","anchor":"rule-40-63","section":"40","end":1148,"ocr":171,"column":3}
 {"page":57,"text":1150,"kind":"rule","number":"40.64","anchor":"rule-40-64","section":"40","end":1152,"ocr":181,"column":3}
 {"page":57,"text":1154,"kind":"rule","number":"40.65","anchor":"rule-40-65","section":"40","end":1158,"ocr":185,"column":3}
-{"page":57,"text":1160,"kind":"rule","number":"40.66","anchor":"rule-40-66","section":"40","end":1164,"ocr":198,"column":3}
+{"page":57,"text":1160,"kind":"rule","number":"40.66","anchor":"rule-40-66","section":"40","end":1162,"ocr":198,"column":3}
 {"page":57,"text":1166,"kind":"rule","number":"40.67","anchor":"rule-40-67","section":"40","end":1168,"ocr":206,"column":3}
 {"page":57,"text":1170,"kind":"rule","number":"40.7","anchor":"rule-40-7","section":"40","end":1170,"ocr":213,"column":3}
 {"page":57,"text":1172,"kind":"rule","number":"40.71","anchor":"rule-40-71","section":"40","end":1174,"ocr":214,"column":3}
@@ -1691,7 +1691,7 @@
 {"page":59,"text":1502,"kind":"rule","number":"41.85","anchor":"rule-41-85","section":"41","end":1504,"ocr":220,"column":3}
 {"page":59,"text":1506,"kind":"rule","number":"41.86","anchor":"rule-41-86","section":"41","end":1508,"ocr":226,"column":3}
 {"page":59,"text":1510,"kind":"rule","number":"41.9","anchor":"rule-41-9","section":"41","end":1512,"ocr":229,"column":3}
-{"page":59,"text":1514,"kind":"rule","number":"41.91","anchor":"rule-41-91","section":"41","end":1526,"ocr":240,"column":3}
+{"page":59,"text":1514,"kind":"rule","number":"41.91","anchor":"rule-41-91","section":"41","end":1524,"ocr":240,"column":3}
 {"page":60,"text":1530,"kind":"lead","after":"rule-41-91","section":"41","end":1530}
 {"page":60,"text":1532,"kind":"rule","number":"41.92","anchor":"rule-41-92","section":"41","end":1534,"ocr":5,"column":1}
 {"page":60,"text":1536,"kind":"rule","number":"42.0","anchor":"rule-42-0","section":"42","end":1536,"ocr":17,"column":1}
@@ -1951,7 +1951,7 @@
 {"page":69,"text":577,"kind":"rule","number":"54.12","anchor":"rule-54-12","section":"54","end":581,"ocr":229,"column":3}
 {"page":69,"text":583,"kind":"rule","number":"54.13","anchor":"rule-54-13","section":"54","end":585,"ocr":234,"column":3}
 {"page":69,"text":587,"kind":"rule","number":"54.14","anchor":"rule-54-14","section":"54","end":589,"ocr":237,"column":3}
-{"page":70,"text":5,"kind":"chart","number":"8.37","anchor":"chart-8-37","section":"8","end":62,"note":[7]}
+{"page":70,"text":5,"kind":"chart","number":"8.37","anchor":"chart-8-37","section":"8","end":62}
 {"page":71,"text":66,"kind":"chart","number":"36.53","anchor":"chart-36-53","section":"36","end":77,"ocr":1,"column":1}
 {"page":71,"text":79,"kind":"chart","number":"8.89","anchor":"chart-8-89","section":"8","end":88,"note":[88],"ocr":47,"column":1,"raw_number":"8.89","reordered":true}
 {"page":71,"text":90,"kind":"chart","number":"37.4","anchor":"chart-37-4","section":"37","end":115,"ocr":18,"column":1}
@@ -2130,7 +2130,7 @@
 {"page":82,"text":1029,"kind":"rule","number":"62.1","anchor":"rule-62-1","section":"62","end":1031,"ocr":82,"column":1}
 {"page":82,"text":1033,"kind":"rule","number":"62.2","anchor":"rule-62-2","section":"62","end":1037,"ocr":97,"column":1}
 {"page":82,"text":1039,"kind":"rule","number":"62.3","anchor":"rule-62-3","section":"62","end":1039,"ocr":111,"column":1}
-{"page":82,"text":1041,"kind":"rule","number":"62.31","anchor":"rule-62-31","section":"62","end":1089,"ocr":113,"column":1}
+{"page":82,"text":1041,"kind":"rule","number":"62.31","anchor":"rule-62-31","section":"62","end":1087,"ocr":113,"column":1}
 {"page":82,"text":1091,"kind":"rule","number":"62.32","anchor":"rule-62-32","section":"62","end":1101,"ocr":244,"column":3}
 {"page":82,"text":1103,"kind":"rule","number":"62.33","anchor":"rule-62-33","section":"62","end":1130,"ocr":292,"column":3}
 {"page":83,"text":1134,"kind":"rule","number":"62.34","anchor":"rule-62-34","section":"62","end":1146,"ocr":4,"column":1}
@@ -2205,7 +2205,7 @@
 {"page":88,"text":2124,"kind":"rule","number":"64.51","anchor":"rule-64-51","section":"64","end":2126,"ocr":102,"column":2}
 {"page":88,"text":2128,"kind":"rule","number":"64.52","anchor":"rule-64-52","section":"64","end":2130,"ocr":106,"column":2}
 {"page":88,"text":2132,"kind":"rule","number":"64.53","anchor":"rule-64-53","section":"64","end":2140,"ocr":110,"column":2}
-{"page":88,"text":2142,"kind":"rule","number":"64.54","anchor":"rule-64-54","section":"64","end":2166,"ocr":123,"column":2}
+{"page":88,"text":2142,"kind":"rule","number":"64.54","anchor":"rule-64-54","section":"64","end":2164,"ocr":123,"column":2}
 {"page":88,"text":2168,"kind":"rule","number":"64.6","anchor":"rule-64-6","section":"64","end":2172,"ocr":146,"column":3}
 {"page":88,"text":2174,"kind":"rule","number":"64.7","anchor":"rule-64-7","section":"64","end":2178,"ocr":155,"column":3}
 {"page":88,"text":2180,"kind":"rule","number":"64.71","anchor":"rule-64-71","section":"64","end":2182,"ocr":175,"column":3}

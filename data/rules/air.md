@@ -32,9 +32,9 @@ A. Designation Phase:
 
 The Players assign their airplanes to fly Land Support or Strategic missions.
 
-B. Axis Malta Availability Determination Phase The Axis Player determines the amount of support he’ will receive from his abstracted N. African Theatre airforce for Raids on Malta.
+B. Axis Malta Availability Determination Phase The Axis Player determines the amount of support he will receive from his abstracted N. African Theatre airforce for Raids on Malta.
 
-C. Strategic Mission Assignment Phase Planes designated as flying. Strategic missions are assigned. The Axis Player assigns his planes to Raids on Malta or naval convoy protection. The Commonwealth Player assigns his planes to naval Recon missions or Bombing Reserve.
+C. Strategic Mission Assignment Phase Planes designated as flying Strategic missions are assigned. The Axis Player assigns his planes to Raids on Malta or naval convoy protection. The Commonwealth Player assigns his planes to naval Recon missions or Bombing Reserve.
 
 D. Malta Raid Phase The Axis Player resolves flak suppression, anti-aircraft fire and bombing missions against Maltese air facilities (Note that Commonwealth warships stationed at Valetta may only be attacked by Land Support Missions).
 
@@ -42,17 +42,17 @@ III. NAVAL CONVOY STAGE
 
 A. Naval Convoy Schedule Phase The Axis Player refers to the Axis Naval Convoy Level Chart and then to the Axis Convoy Capacity Table and rolls one die to determine the total tonnage available for the next Game-Turn. He then plans what specific cargoes the convoys will carry and their routes.
 
-B. Convoy Resolution Phase 1, Naval Convoy Reconnaissance Segment: The Allied Player resolves Strategic Convoy Reconnaissance missions.
+B. Convoy Resolution Phase 1. Naval Convoy Reconnaissance Segment: The Allied Player resolves Strategic Convoy Reconnaissance missions.
 
-2, Convoy Lane Assignment Segment: Axis convoy protection aircraft are assigned CAP missions in specific Convoy Lanes. Commonwealth Bombing Reserve aircraft are assigned CAP, Flak Suppression or Convoy Bombing missions in specific convoy lanes.
+2. Convoy Lane Assignment Segment: Axis convoy protection aircraft are assigned CAP missions in specific Convoy Lanes. Commonwealth Bombing Reserve aircraft are assigned CAP, Flak Suppression or Convoy Bombing missions in specific convoy lanes.
 
-3. Convoy Bombing Segment, All air-to-air combat, Flak Suppression, anti-aircraft, and convoy bombing is carried out.
+3. Convoy Bombing Segment: All air-to-air combat, Flak Suppression, anti-aircraft, and convoy bombing is carried out.
 
 IV. FIRST OPERATIONS STAGE
 
 A. Initiative Declaration Phase The Player who gained the initiative in Stage I now states whether he will be “Player A” or “Player B” for this particular Operations Stage.
 
-B. Weather Determination Phase The Player with initiative rolls for weather (see Section 29,0). All adjustments for unusual weather are made at this time, including any additional evaporation of Fuel/Water from “Hot Weather.”
+B. Weather Determination Phase The Player with initiative rolls for weather (see Section 29.0). All adjustments for unusual weather are made at this time, including any additional evaporation of Fuel/Water from “Hot Weather.”
 
 C. Organization Phase (The following Segments are undertaken in any order desired).
 
@@ -72,27 +72,27 @@ a. Training Completion Step: Units and Replacement Points completing a level of 
 
 b. Training Initiation/Continuation Step: Any units beginning or continuing training are noted. They may not be moved (voluntarily) in the remainder of the Operations Stage (exception: Reaction).
 
-4. Supply Distribution Segment: Supplies in the same.hex as land units may be redistributed at this time, subject to the maximum innate capacity of the unit(s) and the hex. Trucks may be loaded/unloaded:
+4. Supply Distribution Segment: Supplies in the same hex as land units may be redistributed at this time, subject to the maximum innate capacity of the unit(s) and the hex. Trucks may be loaded/unloaded: [Truck 34]
 
-5. Tactical Shipping Strength; Both Players execute the transport of cargo between African ports. Note: Axis coastal ships are represented in the game by counters. Allied coastal shipping is not represented by counters, and is limited only by the port capacities.
+5. Tactical Shipping Strength: Both Players execute the transport of cargo between African ports. Note: Axis coastal ships are represented in the game by counters. Allied coastal shipping is not represented by counters, and is limited only by the port capacities.
 
-D. Naval Convoy Arrival Phase All land and air reinforcements, Replacement Points, and Supplies scheduled for arrival (and actually arriving) appear in their designated ports of arrival or entrance hexes. Check Reinforcement Tables and Convoy Rules. The Axis Player plans for the arrival of future Replacement Points from the Axis Replacement Points Pool, if he is the phasing Player. In his first Naval Convoy Arrival 3 Phase of each month, the Commonwealth Player i consults the Commonwealth Production Table i and determines how many Replacement Points he will receive one morith hence and plans for their ' arrival.
+D. Naval Convoy Arrival Phase All land and air reinforcements, Replacement Points, and Supplies scheduled for arrival (and actually arriving) appear in their designated ports of arrival or entrance hexes. Check Reinforcement Tables and Convoy Rules. The Axis Player plans for the arrival of future Replacement Points from the Axis Replacement Points Pool, if he is the phasing Player. In his first Naval Convoy Arrival Phase of each month, the Commonwealth Player consults the Commonwealth Production Table and determines how many Replacement Points he will receive one month hence and plans for their arrival.
 
 E. Commonweaith Fleet Phase L
 
-1. Fleet Assignment Segment: The Commonwealth Player assigns his Ships to any Sea or ' Coastal hexes for Bombardment purposes.
+1. Fleet Assignment Segment: The Commonwealth Player assigns his Ships to any Sea or Coastal hexes for Bombardment purposes.
 
 2. Fleet Repair Segment: Any Repair work on ships is undertaken at this time.
 
-F. Land Support Air Phase (Only those planes assigned to Land Support Mis- i sions may be used in this Phase.) I, Mission Assignment Segment: All planes that are fueled may be assigned Missions by the Player.
+F. Land Support Air Phase (Only those planes assigned to Land Support Missions may be used in this Phase.) 1. Mission Assignment Segment: All planes that are fueled may be assigned Missions by the Player.
 
-2, Mission Deployment Segment: Counters representing each type of plane assigned a Mission ' are placed in their hex of assignment.
+2. Mission Deployment Segment: Counters representing each type of plane assigned a Mission are placed in their hex of assignment.
 
 3. Air-to-Air Combat Resolution Segment: Combat between opposing aircraft, including any caused by Scramble and Interception, is resolved. Mission aborts may take place before combat resolution.
 
-4, Flak Resolution Segment: Aircraft in the same hex as enemy anti-aircraft units undergo Flak fire.
+4. Flak Resolution Segment: Aircraft in the same hex as enemy anti-aircraft units undergo Flak fire.
 
-3. Mission Completion Segment: All missions that can be completed (e.g., bombing, strafing, etc.) are completed. Aborts may take place here, too.
+5. Mission Completion Segment: All missions that can be completed (e.g., bombing, strafing, etc.) are completed. Aborts may take place here, too.
 
 6. Return to Base Segment: All surviving aircraft are returned to their base of origin (excepting those on transfer missions and some other rare occasions).
 
@@ -100,9 +100,9 @@ F. Land Support Air Phase (Only those planes assigned to Land Support Mis- i sio
 
 G. Reserve Designation Phase Player “A” designates which of his units he is placing in Reserve Status, indicating that with a Reserve marker (see Section 18.0).
 
-H. Movement and Combat Phase The following four Segments comprise the Movement and Combat Phase. Player “A”’ may, if he so wishes, repeat Segments 1 through 4 as many times as he desires within the restrictions of the Continual Movement rules (8.2). Each repetition must include all four Segments.
+H. Movement and Combat Phase The following four Segments comprise the Movement and Combat Phase. Player “A” may, if he so wishes, repeat Segments 1 through 4 as many times as he desires within the restrictions of the Continual Movement rules (8.2). Each repetition must include all four Segments.
 
-1, Movement Segment: All units except unattached trucks and tank recovery squadrons not in reserve and eligible to be moved may be moved.
+1. Movement Segment: All units except unattached trucks and tank recovery squadrons not in reserve and eligible to be moved may be moved.
 
 Non-Phasing Player (“B”) may move units in accordance with the Reaction movement rules (see Case 8.6).
 
@@ -110,11 +110,11 @@ Non-Phasing Player (“B”) may move units in accordance with the Reaction move
 
 3. Combat Segment:
 
-a. Position Determination Step: Both Players determine the “position” (Front or Back) of all Gun and Armor class units. °
+a. Position Determination Step: Both Players determine the “position” (Front or Back) of all Gun and Armor class units.
 
 b. Barrage Step: Players secretly plot and then execute any barrages.
 
-c. Retreat Before Assault Step: Player “B”’ may retreat before assault any of his units eligible to be so moved (see Section 13.0).
+c. Retreat Before Assault Step: Player “B” may retreat before assault any of his units eligible to be so moved (see Section 13.0).
 
 d. Force Assignment Step: Both Players secretly assign TOE Strength Points to anti-armor or close assault. Player “A” determines which assaults will be probes (although he need not reveal this decision) and which TOE Strength Points will be withheld from assault.
 
@@ -128,9 +128,9 @@ f. Close Assault Step: Close Assaults are resolved in any order as determined by
 
 He announces which of them are actually probes after each is resolved.
 
-4, Reserve Release Segment: Player “A” may release any of his reserves that he wishes to. ~
+4. Reserve Release Segment: Player “A” may release any of his reserves that he wishes to.
 
-J. Truck Convoy Movement Phase Player ‘“‘A”. may move his Second and Third Line (unattached) Trucks, replacement points and any POW’s and Guards.
+J. Truck Convoy Movement Phase Player “A” may move his Second and Third Line (unattached) Trucks, replacement points and any POW’s and Guards.
 
 K. Commonwealth Rail Movement Phase If Player “A” is the Commonwealth Player, he may utilize rail movement (see Case 8.7) to move land units or supplies. Otherwise this Phase is omitted.
 
@@ -142,7 +142,7 @@ L. Repair Phase
 
 M. Patrol Phase If the Phasing Player has not engaged in Assault, he may use patrols for reconnaissance purposes.
 
-At this point, Phases G, H, J, K, L, and M are repeated, except that for “Player ‘A’”’ read “Player ‘B”’,
+At this point, Phases G, H, J, K, L, and M are repeated, except that for “Player ‘A’” read “Player ‘B’”.
 
 V¥. SECOND OPERATIONS STAGE
 
@@ -154,7 +154,7 @@ Both Players repeat all facets of the First Operations Stage.
 
 VIL. STRATEGIC AIR RECOVERY STAGE
 
-A. Return to Base Phase All surviving planes from missions flown in Stage Il are returned to their base or origin if possible.
+A. Return to Base Phase All surviving planes from missions flown in Stage II are returned to their base or origin if possible.
 
 B. Aircraft Maintenance Phase Both Players may attempt to ready planes that have flown missions during the Strategic Air Stage.
 
@@ -186,7 +186,7 @@ CASES:
 
 **[34.11]**
 
-Range A Plane’s range is the maximum distance, in hexes, that it may be flown fo a hex io perform a mission. It is also the maximum distance from which it may return to a base from a mission. There is one exception to this: planes flying a transfer mission (simply moving from one air facility to the next) may be flown a distance equal to twice that of their listed range. Example: An Mel09E based on a Landing Strip in hex C3101 may fly to hex C3133 for a strafing mission — a distance of 32 hexes, within its Range of 41 — and then fly back to its squadron base at C3101. The Mel09E could not be flown from the mission hex to an Axis airfield in A0915 for two reasons: it is too far away and, generally, all planes must return to their Base of origin. Planes may not save hexes not flown (within a plane’s Range) going out and use them coming back (e.g., the Me109E flies only 10 hexes to a Mission; it still has a Range of 41 on its Return, not 41 + 31 — the hexes not used flying fo the Mission hex.
+Range A Plane’s range is the maximum distance, in hexes, that it may be flown to a hex to perform a mission. It is also the maximum distance from which it may return to a base from a mission. There is one exception to this: planes flying a transfer mission (simply moving from one air facility to the next) may be flown a distance equal to twice that of their listed range. Example: An Me109E based on a Landing Strip in hex C3101 may fly to hex C3133 for a strafing mission — a distance of 32 hexes, within its Range of 41 — and then fly back to its squadron base at C3101. The Me109E could not be flown from the mission hex to an Axis airfield in A0915 for two reasons: it is too far away and, generally, all planes must return to their Base of origin. Planes may not save hexes not flown (within a plane’s Range) going out and use them coming back (e.g., the Me109E flies only 10 hexes to a Mission; it still has a Range of 41 on its Return, not 41 + 31 — the hexes not used flying to the Mission hex.
 
 <a id="rule-34-12"></a>
 
@@ -236,11 +236,11 @@ Mission Capability These are the types of missions that the plane can undertake.
 
 **[34.19]**
 
-All aircraft Ratings are listed on the Alrcraft Characteristics Chart, 34.6. No aircraft counter contains any numbers; players keep track of all ratings on their various sheets. , [ricrer | | richter | | Fichter | | FIGHTER |
+All aircraft Ratings are listed on the Aircraft Characteristics Chart, 34.6. No aircraft counter contains any numbers; players keep track of all ratings on their various sheets.
 
-    : |        1 | Monoplane |} 4 = Biplane |
+FIGHTER | FIGHTER
 
-| t (pry rl.
+FIGHTER Monoplane | FIGHTER Biplane
 
 <a id="rule-34-2"></a>
 
@@ -272,9 +272,9 @@ Every fighter and fighter-bomber is assigned a pilot (see Case 40.1). Pilots aff
 
 **[34.24]**
 
-Certain fighters/fighter-bombers may fly reconnaissance misssions. Fighters and fighterbombers flying recon may not initiate air-to-air and may not bomb.
+Certain fighters/fighter-bombers may fly reconnaissance misssions. Fighters and fighter-bombers flying recon may not initiate air-to-air and may not bomb.
 
-| BOMBER | | somBER | | _DIVE | Bomber |
+BOMBER | BOMBER | DIVE Bomber
 
 <a id="rule-34-3"></a>
 
@@ -290,7 +290,7 @@ Bombers, as a class of plane, includes bombers, dive-bombers and fighter-bombers
 
 **[34.32]**
 
-Most Bombing Missions are concerned with dropping bombs (air bombardment) on targets in order to destroy, reduce or otherwise incapacitate them. Different bombers have varied capabilities ds regards this.
+Most Bombing Missions are concerned with dropping bombs (air bombardment) on targets in order to destroy, reduce or otherwise incapacitate them. Different bombers have varied capabilities as regards this.
 
 <a id="rule-34-33"></a>
 
@@ -318,7 +318,7 @@ However, bombers may increase their TacAir Ratings if they fly in large formatio
 
 Certain bombers are capable of transporting (TT) personnel or supplies.
 
-| BOAT |    BOAT |
+FLYING BOAT | FLYING BOAT
 
 <a id="rule-34-4"></a>
 
@@ -326,7 +326,7 @@ Certain bombers are capable of transporting (TT) personnel or supplies.
 
 Several planes in the game are flying boats, or seaplanes (FlyBt). These aircraft have all the normal range of capabilities that other planes have, with one exception: they may not be based in, take off from, or land in airfields or air landing strips.
 
-They must use flying boat basins or flying boat alighting areas.
+They must use flying boat basins or flying boat alighting areas. [TRANSPRT]
 
 <a id="rule-34-5"></a>
 
@@ -338,7 +338,7 @@ They must use flying boat basins or flying boat alighting areas.
 
 Both sides are given planes of minimal combat value that are used for transporting (TT) personnel and/or supplies.
 
-ee EE TE tT Creo
+
 
 ## [PDF page 52](../../source/CampaignNorthAfrica.pdf#page=52)
 
@@ -346,7 +346,7 @@ ee EE TE tT Creo
 
 **[34.52]**
 
-Transports are given a Transport Capacity, expressed in TOE strength points or Supply tons they can carry. Thus, a Ju52 can carry up to 2% tons (or 20 Points) of Fuel or 1 TOE point of infantry. Transports can never transport vehicles or motorized units of any type (except motorcycle units).
+Transports are given a Transport Capacity, expressed in TOE strength points or Supply tons they can carry. Thus, a Ju52 can carry up to 2½ tons (or 20 Points) of Fuel or 1 TOE point of infantry. Transports can never transport vehicles or motorized units of any type (except motorcycle units).
 
 <a id="rule-34-53"></a>
 
@@ -426,9 +426,9 @@ Both Players: An SGSU lost through enemy action may not be replaced for one comp
 
 Commonwealth Player: A/U.S. Army Airforce SGSU’s (i.e., those with “USAAF” historical designations and CPA’s of 30) may not be brought in until August, 1942 (1/91 Game-Turn).
 
-B/The Commonwealth Player may never have more SGSU’s in play than the total number of his planes at on-mapfacilties divided by twelve, plus two. E.g., if the Commonwealth Player has 438 planes at on-map facilities he may have 39 GSU’s 438 + 12=36%4 +2=39 (rounded up).
+B/The Commonwealth Player may never have more SGSU’s in play than the total number of his planes at on-mapfacilties divided by twelve, plus two. E.g., if the Commonwealth Player has 438 planes at on-map facilities he may have 39 GSU’s 438 ÷ 12 = 36½ + 2 = 39 (rounded up).
 
-C/ The Commonwealth Player may, because of a counter shortage, find that he is somewhat short of SGSU’s (there are enough commonwealth counters to hold approximately 1,200 planes). The Commonwealth Player may create additional SGSU counters only if he has the maximum number of planes possibly based at Commonwealth N. Africa off map air facilities (i.c., calculate the number from the base’s printed rather than current capacity). In such a case, he may create SGSU counters but is still bound by “B”’ above. These counters may not be U.S.
+C/ The Commonwealth Player may, because of a counter shortage, find that he is somewhat short of SGSU’s (there are enough commonwealth counters to hold approximately 1,200 planes). The Commonwealth Player may create additional SGSU counters only if he has the maximum number of planes possibly based at Commonwealth N. Africa off map air facilities (i.e., calculate the number from the base’s printed rather than current capacity). In such a case, he may create SGSU counters but is still bound by “B” above. These counters may not be U.S.
 
 SGSU’s.
 
@@ -450,35 +450,35 @@ African and/or Meditteranean) air facilities. This percentage is of total planes
 
 One-to Six-Rated Pilot reinforcements arrive during the Naval Convoy Arrival Phase of the First Op Stage of each month. The Players always possess as many zero-rated pilots as needed for any situation (including emergency flight).
 
-The Players determine the number and rating of pilot reinforcements once a month, at the instant of their arrival. The owning player consults the ap- .
+The Players determine the number and rating of pilot reinforcements once a month, at the instant of their arrival. The owning player consults the ap-
 
-propriate Pilot Arrival Table (Case 34.88 or 34.89) and if pilots are available, makes a single roll of two dice (although separate rolls for the German and Italian pilots). The Player adds the dice together and cross indexes the result under: all of the columns to determine the number of pilots of that nationality of each rating that he receives for that month (note that Hauptmann Hans-Joachim Marseille arrives automatically.)
+propriate Pilot Arrival Table (Case 34.88 or 34.89) and if pilots are available, makes a single roll of two dice (although separate rolls for the German and Italian pilots). The Player adds the dice together and cross indexes the result under all of the columns to determine the number of pilots of that nationality of each rating that he receives for that month (note that Hauptmann Hans-Joachim Marseille arrives automatically.)
 
 <a id="rule-34-84"></a>
 
 **[34.84]**
 
-Airplane reinforcements arrive. in the Naval Convoy Arrival Phase. The reinforcements are listed as to the total of each type of plane arriving during that month (the beginning of the campaign has arrivals during certain specific game-turns instead of months). The planes must be divided amongst the weeks as evenly as possible and all of the planes arriving during a game-turn may arrive in the First Op Stage of that game-turn at the owning Player’s choice (i.e., the Players need only divide the total by four, not twelve). The 5 | individual planes arriving are determined freely by
+Airplane reinforcements arrive in the Naval Convoy Arrival Phase. The reinforcements are listed as to the total of each type of plane arriving during that month (the beginning of the campaign has arrivals during certain specific game-turns instead of months). The planes must be divided amongst the weeks as evenly as possible and all of the planes arriving during a game-turn may arrive in the First Op Stage of that game-turn at the owning Player’s choice (i.e., the Players need only divide the total by four, not twelve). The individual planes arriving are determined freely by
 
-    the owning Player. E.g., in January of 1941 the           '
+the owning Player. E.g., in January of 1941 the
 
 Commonwealth Player receives a total of 59
 
-    planes (44 Hurricanes, 12 Blenheims, 2 Well-           L
+planes (44 Hurricanes, 12 Blenheims, 2 Well-
 
 ingtons and 1 Maryland). The Commonwealth Player could have 15 Hurricanes arrive the first
 
-    game-turn; 10 Hurricanes, 2 Blenheims, the            E
+game-turn; 10 Hurricanes, 2 Blenheims, the
 
-Maryland and both Wellingtons arrive the second E game-turn; 15 Hurricanes arrive the third game-turn and 10 Blenheims and 4 Hurricanes arrive the fourth game-turn.
+Maryland and both Wellingtons arrive the second game-turn; 15 Hurricanes arrive the third game-turn and 10 Blenheims and 4 Hurricanes arrive the fourth game-turn.
 
 <a id="rule-34-85"></a>
 
 **[34.85]**
 
-The Commonwealth Player is required to L withdraw certain squadrons during the course of the game. The dates, squadron types and plane re- [ quirements are listed in the Commonwealth Airplane Reinforcement and Squadron Withdrawl [ Schedule (Case 34.86). Squadron withdrawls are performed at the beginning of the month indicated. Squadrons may be withdrawn from any air facility on Malta or game map section “‘E”.
+The Commonwealth Player is required to withdraw certain squadrons during the course of the game. The dates, squadron types and plane requirements are listed in the Commonwealth Airplane Reinforcement and Squadron Withdrawl Schedule (Case 34.86). Squadron withdrawls are performed at the beginning of the month indicated. Squadrons may be withdrawn from any air facility on Malta or game map section “E”.
 
-The Commonwealth Player simply removes from play all of the planes and pilots assigned to that squadron. :
+The Commonwealth Player simply removes from play all of the planes and pilots assigned to that squadron.
 
 SGSU’s are not removed unless they now exceed the limit determined in Case 34.82.
 
@@ -520,7 +520,7 @@ All planes are attached to a specific squadron, and each squadron is represented
 
 GENERAL RULE:
 
-Squadrons — specifically the SGSU’s — are used to maintain and supply the ‘aircraft assigned to them. Each SGSU may contain only one class of airplane, and it is limited-as to the number of planes it may handle effectively. The SGSU counters are considered vehicles (medium trucks) and have their own Capability Point Allowance printed on the counter. They have no combat values.
+Squadrons — specifically the SGSU’s — are used to maintain and supply the aircraft assigned to them. Each SGSU may contain only one class of airplane, and it is limited as to the number of planes it may handle effectively. The SGSU counters are considered vehicles (medium trucks) and have their own Capability Point Allowance printed on the counter. They have no combat values.
 
 <a id="rule-35-1"></a>
 
@@ -588,7 +588,7 @@ The United States Army Air Force (USAF on the counters) SGSU’s may not be used
 
 **[35.21]**
 
-Each Squadron must contain the same class of aircraft: i.e., bomber, fighter or transport (recon planes may be assigned anywhere). Fighterbombers may go into either. Furthermore, it is recommended (but nota rule) that only one type of plane (e.g., Hurricane IIC or Ju87D, etc.) be assigned to a squadron. The latter is for ease in handling and supervision. The composition of each squadron is noted on the squadron’s Composition Sheet.
+Each Squadron must contain the same class of aircraft: i.e., bomber, fighter or transport (recon planes may be assigned anywhere). Fighter-bombers may go into either. Furthermore, it is recommended (but not a rule) that only one type of plane (e.g., Hurricane IIC or Ju87D, etc.) be assigned to a squadron. The latter is for ease in handling and supervision. The composition of each squadron is noted on the squadron’s Composition Sheet.
 
 <a id="rule-35-22"></a>
 
@@ -608,9 +608,9 @@ Planes reassigned to a new squadron are given a transfer mission (to fly to thei
 
 **[35.23]**
 
-The number of planes that may be assigned to a squadron is limited and dependent on the nationality of the squadron. Each squadron’s limit is the maximum number of ready planes it can handle; a squadron can always keep 4 more in reserve (whether ready or not). Thus, a squadron with a capacity of 12 may contain 16 planes: 12 ready to fly, and 4 (4 of 12) in reserve (and incapable of performing a mission). The capacities are as follows:
+The number of planes that may be assigned to a squadron is limited and dependent on the nationality of the squadron. Each squadron’s limit is the maximum number of ready planes it can handle; a squadron can always keep ⅓ more in reserve (whether ready or not). Thus, a squadron with a capacity of 12 may contain 16 planes: 12 ready to fly, and 4 (⅓ of 12) in reserve (and incapable of performing a mission). The capacities are as follows:
 
-Ready Reserve Nationality Capacity Capacity
+Nationality | Ready Capacity | Reserve Capacity
 
     Italian Squadriglia          9        3 (12 total)
     German Staffel             12         4 (16 total)
@@ -647,13 +647,13 @@ As noted, each squadron may keep a certain number of planes in reserve. These pl
 
 **[35.27]**
 
-If an SGSU is eliminated (see Case 35.12) and there are planes on the ground with the SGSU, the plaries are captured. They may be used by the opposing Player one Game-Turn later or destroyed as he sees fit.
+If an SGSU is eliminated (see Case 35.12) and there are planes on the ground with the SGSU, the planes are captured. They may be used by the opposing Player one Game-Turn later or destroyed as he sees fit.
 
 <a id="rule-35-28"></a>
 
 **[35.28]**
 
-Italian and German planes may not coexist in the same squadron. They require separate maintenance. However, Italian squadrons may consist entirely of German planes (but ot vice versa).
+Italian and German planes may not coexist in the same squadron. They require separate maintenance. However, Italian squadrons may consist entirely of German planes (but not vice versa).
 
 <a id="rule-35-29"></a>
 
@@ -669,7 +669,7 @@ GENERAL RULE:
 
 Air facilities include airfields, air landing strips, flying boat basins and flying boat alighting areas.
 
-These facilities are differentiated by the type and number of planes they can handle in terms of flight and maintenance. Air facilities are constructed (see Case 24.7), and counters are provided for that purpose for each type of air facility. Some air facilities exist at the start of each Scenario; these are noted in the instructions for that Scenario. Air facilities may be damaged and/or destroyed by Enemy bombardment. The number of SGSU’s and airplaines which can use an air facility is ’ dependent upon its current capacity level. Thus take-off, recovery, and maintenance are limited.
+These facilities are differentiated by the type and number of planes they can handle in terms of flight and maintenance. Air facilities are constructed (see Case 24.7), and counters are provided for that purpose for each type of air facility. Some air facilities exist at the start of each Scenario; these are noted in the instructions for that Scenario. Air facilities may be damaged and/or destroyed by Enemy bombardment. The number of SGSU’s and airplaines which can use an air facility is dependent upon its current capacity level. Thus take-off, recovery, and maintenance are limited. [Airfield 6 EE]
 
 <a id="rule-36-1"></a>
 
@@ -685,7 +685,7 @@ Airfields are fully-equipped and engineered air facilities, with repair shops, f
 
 **[36.12]**
 
-Each Airfield has a capacity level of six (maximum). This means that it may handle a maximum of six squadrons (regardless of squadron size) at any one time. There may never be more ' than six SGSU’s in a given airfield hex. However, see Case 36.5.
+Each Airfield has a capacity level of six (maximum). This means that it may handle a maximum of six squadrons (regardless of squadron size) at any one time. There may never be more than six SGSU’s in a given airfield hex. However, see Case 36.5.
 
 <a id="rule-36-13"></a>
 
@@ -699,7 +699,7 @@ Such excess planes must seek other fields or strips at which to land. Likewise, 
 
 **[36.14]**
 
-The capacity of an airfield (its levels) may be reduced by enemy bombardment (air or artillery). Players should keep track of the capacity level of an airfield. Thus, if bombing has reduced the capacity of an airfield from six to three, that airfield may handle only three squadrons at a time, until it is built back up to six. Note that, regardless of the capacity of anairfield, each airfield may still have six SGSU’s with it, even though some may not be able to function because of a reduced capacity level. If an airfield is reduced to zero capacity, it is considered destroyed for all ‘purposes.
+The capacity of an airfield (its levels) may be reduced by enemy bombardment (air or artillery). Players should keep track of the capacity level of an airfield. Thus, if bombing has reduced the capacity of an airfield from six to three, that airfield may handle only three squadrons at a time, until it is built back up to six. Note that, regardless of the capacity of an airfield, each airfield may still have six SGSU’s with it, even though some may not be able to function because of a reduced capacity level. If an airfield is reduced to zero capacity, it is considered destroyed for all purposes.
 
 <a id="rule-36-15"></a>
 
@@ -717,7 +717,7 @@ Players should keep in mind that, while it is the airfield that has the capacity
 
 **[36.17]**
 
-An airfield is a supply dump for supplies to be used by the SGSU’s on that airfield. Fuel, ammunition, stores, etc., may be stored at an air-field as if it were a dump. Land units may no? use airfield supply dumps unless it is an emergency.
+An airfield is a supply dump for supplies to be used by the SGSU’s on that airfield. Fuel, ammunition, stores, etc., may be stored at an airfield as if it were a dump. Land units may not use airfield supply dumps unless it is an emergency.
 
 (Exactly what constitutes an emergency is left to the Player.) Any SGSU at an airfield may make use of the supplies there to maintain and ready its planes.
 
@@ -731,25 +731,25 @@ Airfields have an intrinsic anti-aircraft Strength Point of one (in addition to 
 
 #### [36.2] Air Landing Strips
 
-Air landing strips are simply locations cleared and leveled for take-offs and landings, with only minimal maintenance facilities. They are 2 LE ee
+[Air landing strip 1 H] Air landing strips are simply locations cleared and leveled for take-offs and landings, with only minimal maintenance facilities. They are
 
 ## [PDF page 54](../../source/CampaignNorthAfrica.pdf#page=54)
 
-represented by air landing strip counters, and they are treated exactly as airfields except that each air landing strip has a maximum squadron capacity of one. If that capacity level is destroyed, the strip is eliminated and removed from the game-map (see Case 24.7 for construction details, and Case 36.1 for capacity details). ———y
+represented by air landing strip counters, and they are treated exactly as airfields except that each air landing strip has a maximum squadron capacity of one. If that capacity level is destroyed, the strip is eliminated and removed from the game-map (see Case 24.7 for construction details, and Case 36.1 for capacity details). [⚓ 3 II]
 
 <a id="rule-36-3"></a>
 
 #### [36.3] Flying Boat Basins
 
-Flying boat basins are “airfields” for flying boat seaplanes. All flying boats must use a flying boat basin (or alighting area) for landing and maintenance. They may not use airfields or landing strips. Basins have the same features as an air-field, with the exception that their Capacity is three Squadrons. Construction details are in Case 24.7. Players should note that they can bring supplies to a flying boat basin simply by bringing trucks into the hex; they need no other transport.
+Flying boat basins are “airfields” for flying boat seaplanes. All flying boats must use a flying boat basin (or alighting area) for landing and maintenance. They may not use airfields or landing strips. Basins have the same features as an airfield, with the exception that their Capacity is three Squadrons. Construction details are in Case 24.7. Players should note that they can bring supplies to a flying boat basin simply by bringing trucks into the hex; they need no other transport.
 
 Flying boat basins are placed in any coastal hex.
 
 As with airfields, flying boat basins have one intrinsic Strength Point of anti-air (see Case 36.18).
 
-Flying boat basins may not be used for normal air-craft.
+Flying boat basins may not be used for normal aircraft.
 
-) 224 |
+⚓ 1 T
 
 <a id="rule-36-4"></a>
 
@@ -827,7 +827,7 @@ Furthermore, other than units flying transfer missions, no plane may fly unless 
 
 **[37.16]**
 
-If a plane that has been fueled flies any distance it uses a// its Fuel and must be refueled to fly again.
+If a plane that has been fueled flies any distance it uses all its Fuel and must be refueled to fly again.
 
 <a id="rule-37-17"></a>
 
@@ -873,7 +873,7 @@ No planes may fly in excess of the air facility’s capability level. Moreover, 
 
 **[37.31]**
 
-Ifan Enemy land combat unit moves adjacent to a Friendly air facility that has readied planes on the ground, and those planes are in danger of being destroyed or captured by that Enemy unit, the readied planes may attempt an emergency flight to escape such danger. Emergency flight is a transfer mission 7
+If an Enemy land combat unit moves adjacent to a Friendly air facility that has readied planes on the ground, and those planes are in danger of being destroyed or captured by that Enemy unit, the readied planes may attempt an emergency flight to escape such danger. Emergency flight is a transfer mission
 
 <a id="rule-37-32"></a>
 
@@ -905,7 +905,7 @@ The Player must exercise this option immediately. If an Enemy unit moves adjacen
 
 #### [37.4] Distance Charts
 
-(see Charts and Tables) The Air Distance Table is provided as a handy reference to determining distances in hexes between major points. Considering the size of the game-map, counting hexes can bea chore.
+(see Charts and Tables) The Air Distance Table is provided as a handy reference to determining distances in hexes between major points. Considering the size of the game-map, counting hexes can be a chore.
 
 <a id="rule-38-0"></a>
 
@@ -961,7 +961,7 @@ An SGSU may refuel planes from any squadron. However, it may never refuel more p
 
 **[38.24]**
 
-To refuel a plane the necessary fuel must be in the hex containing the air facility (which usually acts as a supply dump for its planes). The fuel is subtracted from the total supply in the air facility, and the plane is marked as refueled on the Squadron Composition Sheet. This is done. for each plane that a Player wishes to refuel. Refueling takes place in the Tactical Maintenance Segment or the Strategic Maintenance Phase, depending on the class of mission assigned.
+To refuel a plane the necessary fuel must be in the hex containing the air facility (which usually acts as a supply dump for its planes). The fuel is subtracted from the total supply in the air facility, and the plane is marked as refueled on the Squadron Composition Sheet. This is done for each plane that a Player wishes to refuel. Refueling takes place in the Tactical Maintenance Segment or the Strategic Maintenance Phase, depending on the class of mission assigned.
 
 <a id="rule-38-25"></a>
 
@@ -991,17 +991,17 @@ At the start of a Scenario, all planes are considered refitted, unless otherwise
 
 **[38.32]**
 
-Refitting takes place in the Tactical Maintenance Segment, for planes assigned tactical missions, and in the Strategic Mainteriance Phase, ‘for planes assigned strategic missions.
+Refitting takes place in the Tactical Maintenance Segment, for planes assigned tactical missions, and in the Strategic Maintenance Phase, for planes assigned strategic missions.
 
 <a id="rule-38-33"></a>
 
 **[38.33]**
 
-Planes are refitted at air facilities by their SGSUs. It is the capacity of the SGSU that counts; the air facility only limits the number of SGSUs allowed. Each SGSU can refit up to the maximum planes the SGSU can contain (Ready plus Reserve). An SGSU can Refit planes from other squadrons; however, when doing so, the Player must add one to his refit dieroll if the plane being refitted is not assigned to the SGSU doing the work. Fr =—
+Planes are refitted at air facilities by their SGSUs. It is the capacity of the SGSU that counts; the air facility only limits the number of SGSUs allowed. Each SGSU can refit up to the maximum planes the SGSU can contain (Ready plus Reserve). An SGSU can Refit planes from other squadrons; however, when doing so, the Player must add one to his refit dieroll if the plane being refitted is not assigned to the SGSU doing the work.
 
-SGSU |
+SGSU
 
-| 274RAF |
+274RAF
 
 25
 
@@ -1009,7 +1009,7 @@ SGSU |
 
 **[38.34]**
 
-Refitting is not a guaranteed process, like refueling. Players must roll for each squadron undergoing refit. If planes not belonging to that squadron undergo,a refit attempt, they are rolled for separately from the rest of the squadron. The Player simply determines the number of aircraft in the squadron undergoing refit and throws one die, making any adjustments (see Case 38.35) and consulting the Aircraft Refit Table (38.38). The table gives him the percentage of planes successfully refitted. (Round all fractions up.)
+Refitting is not a guaranteed process, like refueling. Players must roll for each squadron undergoing refit. If planes not belonging to that squadron undergo a refit attempt, they are rolled for separately from the rest of the squadron. The Player simply determines the number of aircraft in the squadron undergoing refit and throws one die, making any adjustments (see Case 38.35) and consulting the Aircraft Refit Table (38.38). The table gives him the percentage of planes successfully refitted. (Round all fractions up.)
 
 <a id="rule-38-35"></a>
 
@@ -1039,9 +1039,9 @@ Aircraft Refit Table (see Charts and Tables)
 
 **[38.39]**
 
-Players wishing to use a more painstaking if (slightly) more accurate, method of refitting planes may roll for each plane individually. The Player, in this case, rolls two dice. The Commonwealth Player refits a plane on a roll of 2 through 8; the Axis Player refits German planes on a roll of 2-7, the Italian planes on 2-6. The effects of Case” 38.35 are increased to adding two to the diceroll to account for the “wrong” squadron.
+Players wishing to use a more painstaking if (slightly) more accurate, method of refitting planes may roll for each plane individually. The Player, in this case, rolls two dice. The Commonwealth Player refits a plane on a roll of 2 through 8; the Axis Player refits German planes on a roll of 2-7, the Italian planes on 2-6. The effects of Case 38.35 are increased to adding two to the diceroll to account for the “wrong” squadron.
 
-(This was, with some minor variations, the method used by the Playtesters. I can’t truthfully say they lovedit...).
+(This was, with some minor variations, the method used by the Playtesters. I can’t truthfully say they loved it . . .).
 
 <a id="rule-38-4"></a>
 
@@ -1097,9 +1097,9 @@ The cost in Ammo Points to load a bomber with mines (see Case 41.39) or torpedoe
 
 GENERAL RULE:
 
-No plane may fly without being given.a specific mission. A mission is a one or two word description of the undertaking, the reason the plane is flying and what it is supposed to do. Generally, no plane may perform more than one mission at any one time. Theré are a large variety of missions, and they are all dependent on the class of plane and the target. The various missions and their descriptions are covered in a series of Cases following 39.1, which is general in nature. Missions may be aborted, or discontinued before completion.
+No plane may fly without being given a specific mission. A mission is a one or two word description of the undertaking, the reason the plane is flying and what it is supposed to do. Generally, no plane may perform more than one mission at any one time. There are a large variety of missions, and they are all dependent on the class of plane and the target. The various missions and their descriptions are covered in a series of Cases following 39.1, which is general in nature. Missions may be aborted, or discontinued before completion.
 
-Note: Often players may not know precisely what is in a hex, but will have to assign missions “blindly,’? and only find out what target are present when the planes arrive.
+Note: Often players may not know precisely what is in a hex, but will have to assign missions “blindly,” and only find out what target are present when the planes arrive.
 
 PROCEDURE:
 
@@ -1113,13 +1113,13 @@ b. Resolve all interception and scramble.
 
 c. Any air-to-air combat between fighters is resolved.
 
-d. Fighters on CAP that sutvive air-to-air may, under certain circumstances, attack Enemy non-fighter planes.
+d. Fighters on CAP that survive air-to-air may, under certain circumstances, attack Enemy non-fighter planes.
 
 e. Any planes remaining in hex after air-to-air undergo flak fire if there are Enemy AA/Flak units in that hex.
 
 f. Each mission is run in any order the Player wishes, the opposing Player noting and taking any damage inflicted.
 
-g. Allsurviving planes return to base.
+g. All surviving planes return to base.
 
 CASES:
 
@@ -1171,7 +1171,7 @@ Planes from different squadrons may be assigned to the same mission (or even tar
 
 **[39.17]**
 
-There is no limit to the number of the type of missions that may occur in (or rather over) a given hex (limited, of course, by what is in that hex ee
+There is no limit to the number of the type of missions that may occur in (or rather over) a given hex (limited, of course, by what is in that hex
 
 ## [PDF page 56](../../source/CampaignNorthAfrica.pdf#page=56)
 
@@ -1187,7 +1187,7 @@ There are basically five “types” of missions: fighter, bomber, transport rec
 
 **[39.19]**
 
-Generally, a plane may fly only one mission per Operations Stage or Strategic Phase (with the exception of certain fighters and dive bombers; Case 39.2). A plane flying a mission in an Operations Stage may not fly in the Strategic Phase of that Game-Turn and Vice versa.
+Generally, a plane may fly only one mission per Operations Stage or Strategic Phase (with the exception of certain fighters and dive bombers; Case 39.2). A plane flying a mission in an Operations Stage may not fly in the Strategic Phase of that Game-Turn and vice versa.
 
 <a id="rule-39-2"></a>
 
@@ -1239,13 +1239,13 @@ Non-fighters flying with a sufficient fighter Screen (Friendly fighters flying C
 
 **[39.37]**
 
-A sufficient fighter screen is defined as a number of Friendly fighters (simply counting numbers of planes, not ratings) equivalent to at least 25% of the number of Enemy Fighters flying CAP in that hex. Thus a bomber raid with 12 fighters as escort encountering 40 Enemy fighters on CAP could be aborted; if there were 50 Enemy planes flying CAP, the bomber mission could not be aborted. Fighters acting as such a screen may not abort if they act as a screen. Fighters cannot screen fighters,
+A sufficient fighter screen is defined as a number of Friendly fighters (simply counting numbers of planes, not ratings) equivalent to at least 25% of the number of Enemy Fighters flying CAP in that hex. Thus a bomber raid with 12 fighters as escort encountering 40 Enemy fighters on CAP could be aborted; if there were 50 Enemy planes flying CAP, the bomber mission could not be aborted. Fighters acting as such a screen may not abort if they act as a screen. Fighters cannot screen fighters.
 
 <a id="rule-39-38"></a>
 
 **[39.38]**
 
-Aircraft may also abort involuntarily; e.g., as aresult of AA/flak fire (see Case 46.3 and 45.14).
+Aircraft may also abort involuntarily; e.g., as a result of AA/flak fire (see Case 46.3 and 45.14).
 
 <a id="rule-39-4"></a>
 
@@ -1325,7 +1325,7 @@ Pilots may be reassigned to different squadrons at any time. A pilot is reassign
 
 **[40.14]**
 
-If a pilot is reassigned to a squadron that contains planes of a different type than for which he was trained, the pilot must be trained to fly those new planes. It requires one full Game-Turn (or three Operations Stages) to train a pilot. Thus a pilot switching from a squadron of Hurricanes toa squadron of Beaufighters may not fly for three Operations Stages.
+If a pilot is reassigned to a squadron that contains planes of a different type than for which he was trained, the pilot must be trained to fly those new planes. It requires one full Game-Turn (or three Operations Stages) to train a pilot. Thus a pilot switching from a squadron of Hurricanes to a squadron of Beaufighters may not fly for three Operations Stages.
 
 <a id="rule-40-15"></a>
 
@@ -1351,7 +1351,7 @@ He is returned to his squadron of assignment.
 
 **[40.18]**
 
-There is an Optional Rule available for Players who are attempting a full campaign game and wish to create their own Aces. In such a case, all pilots start the game with a zero Rating; there is no need to bring in Reinforcement Pilots (ignore any Reinforcement Pilots). However, for each five ‘kills’? a pilot gets, he increases his Rating by one.
+There is an Optional Rule available for Players who are attempting a full campaign game and wish to create their own Aces. In such a case, all pilots start the game with a zero Rating; there is no need to bring in Reinforcement Pilots (ignore any Reinforcement Pilots). However, for each five “kills” a pilot gets, he increases his Rating by one.
 
 A kill is any Enemy plane destroyed in air-to-air combat. There is no limit how high a rating a pilot may get. This should not be used for the shorter Scenarios.
 
@@ -1393,9 +1393,9 @@ against Axis Naval Convoys only. Axis planes based in Italy, Sicily, and Crete m
 
 **[40.25]**
 
-Example of CAP Missions The Axis Player wishes to bomb Tobruk. He sends two squadrons of Ju88’s to accomplish this. He also sends to the same target hex (Tobruk) as escort/screen two squadrons of ME Bf109B’s and a squadron of Italian CR. 42’s. (They could have come from any air facility within range.) The Commonwealth Player has placed on defensive CAP above Tobruk two squadrons of Hurricanes.
+Example of CAP Missions The Axis Player wishes to bomb Tobruk. He sends two squadrons of Ju88’s to accomplish this. He also sends to the same target hex (Tobruk) as escort/screen two squadrons of ME Bf109E’s and a squadron of Italian CR. 42’s. (They could have come from any air facility within range.) The Commonwealth Player has placed on defensive CAP above Tobruk two squadrons of Hurricanes.
 
-The Commonwealth Hurricanes and Axis MEB’s and CR 42’s engage in air-to-air to see whether the bombers can get through to complete their mission.
+The Commonwealth Hurricanes and Axis ME’s and CR 42’s engage in air-to-air to see whether the bombers can get through to complete their mission.
 
 <a id="rule-40-26"></a>
 
@@ -1419,7 +1419,7 @@ Fighters flying Offensive CAP may intercept Enemy planes whose paths of flight e
 
 #### [40.3] Scramble
 
-There may be a time when a Player wishes to either conserve fuel or, perhaps, retain some flexibility with his fighter force. Scramble gives him the ability to do that. Planes assigned to scramble missions are planes that stay on the ground until Enemy air-craft come within range. They may then, under certain circumstances, take-off and engage the Enemy in air-to-air combat.
+There may be a time when a Player wishes to either conserve fuel or, perhaps, retain some flexibility with his fighter force. Scramble gives him the ability to do that. Planes assigned to scramble missions are planes that stay on the ground until Enemy aircraft come within range. They may then, under certain circumstances, take-off and engage the Enemy in air-to-air combat.
 
 <a id="rule-40-31"></a>
 
@@ -1471,13 +1471,13 @@ Dive-bombers have the capability to both Strafe and Bomb a given target. Strafin
 
 **[40.52]**
 
-Planes ona strafing mission are assigned a target hex and a specific type of. target (Case 40.54). This would be listed as, say, STR/C1234/dump. Strafing missions follow the general course of all missions (39.0).
+Planes on a strafing mission are assigned a target hex and a specific type of target (Case 40.54). This would be listed as, say, STR/C1234/dump. Strafing missions follow the general course of all missions (39.0).
 
 <a id="rule-40-53"></a>
 
 **[40.53]**
 
-Each individual plane may strafe only one target in a hex, regardless of how many different types or number of target of a single type there are in that hex. Furthermore, strafing is resolved as a single attack against a target; it is not a repeated series of attacks against, say, each truck in a convoy. Note: a group of fighters assigned to strafe, for example, “infantry-type units’? may attack each of two battalions attached to a Brigade in a target hex, so long as no one plane attacks more than one battalion.
+Each individual plane may strafe only one target in a hex, regardless of how many different types or number of target of a single type there are in that hex. Furthermore, strafing is resolved as a single attack against a target; it is not a repeated series of attacks against, say, each truck in a convoy. Note: a group of fighters assigned to strafe, for example, “infantry-type units” may attack each of two battalions attached to a Brigade in a target hex, so long as no one plane attacks more than one battalion.
 
 <a id="rule-40-54"></a>
 
@@ -1489,13 +1489,13 @@ a. Infantry-type types of units
 
 b. Trucks in Convoy
 
-e. First Line Trucks (attached)
+c. First Line Trucks (attached)
 
 d. Supply Dumps
 
 e. Grounded Aircraft
 
-f. Tanks (only Hurricaine II D’s) g-. Ports
+f. Tanks (only Hurricaine II D’s) g. Ports
 
 h. Water Pipeline
 
@@ -1503,7 +1503,7 @@ h. Water Pipeline
 
 **[40.55]**
 
-Strafing may not occuein major city hexes.
+Strafing may not occur in major city hexes.
 
 <a id="rule-40-6"></a>
 
@@ -1531,13 +1531,13 @@ Grounded Aircraft Treated similarly to Case 40.61, with the target being planes 
 
 **[40.64]**
 
-Supply Dumps: The mechanics are the same as 40.62, the results are in the percentage of all supplies in that dump destroyed. Thus a result of Lequals 10%, 2 equals 20%, etc.
+Supply Dumps: The mechanics are the same as 40.62, the results are in the percentage of all supplies in that dump destroyed. Thus a result of 1 equals 10%, 2 equals 20%, etc.
 
 <a id="rule-40-65"></a>
 
 **[40.65]**
 
-Tanks: Strafing of enemy tanks by planes was done only towards the end of the campaign, and only by certain planes equipped with heavyenough cannon to pierce the tank’s armour. The commonwealth Hurricane Mark JID’s were the only planes so equipped (with Vickers 40mm cannon). Strafing Tanks is accomplished much the same as strafing planes, with the second die or dice-roll producing the minimum number of Armour Protection Points that must be removed.
+Tanks: Strafing of enemy tanks by planes was done only towards the end of the campaign, and only by certain planes equipped with heavy-enough cannon to pierce the tank’s armour. The commonwealth Hurricane Mark IID’s were the only planes so equipped (with Vickers 40mm cannon). Strafing Tanks is accomplished much the same as strafing planes, with the second die or dice-roll producing the minimum number of Armour Protection Points that must be removed.
 
 Anything with an armour protection rating may be strafed. Any dummy tank counter strafed is automatically removed from play.
 
@@ -1547,13 +1547,13 @@ Anything with an armour protection rating may be strafed. Any dummy tank counter
 
 Ports. Strafing of ports is combined — and is considered part of — a bombing raid on the port. The Player adds his Strafing TacAir Points then halves them, rounding down. He adds this to the total bombload delivered on the target (the port), and consults the Air Bombardment Table (See 41.5)
 
-OR
+
 
 <a id="rule-40-67"></a>
 
 **[40.67]**
 
-Water Pipelime. Planes may strafe an Enemy pipeline in order to render it useless. The Player assigns the fighters a mission to strafe the pipeline in a given hex, uses-the Strafing Table, and rolls the dice. If he obtains any result of 2 or more, the pipeline is destroyed. (This is not a “cost efficient’? way of destroying a pipeline.)
+Water Pipeline. Planes may strafe an Enemy pipeline in order to render it useless. The Player assigns the fighters a mission to strafe the pipeline in a given hex, uses the Strafing Table, and rolls the dice. If he obtains any result of 2 or more, the pipeline is destroyed. (This is not a “cost efficient” way of destroying a pipeline.)
 
 <a id="rule-40-7"></a>
 
@@ -1563,7 +1563,7 @@ Water Pipelime. Planes may strafe an Enemy pipeline in order to render it useles
 
 **[40.71]**
 
-Fighters may use their TacAir Strength to “*suppress” enemy anti-aircraft fire before it is used against Friendly planes.
+Fighters may use their TacAir Strength to “suppress” enemy anti-aircraft fire before it is used against Friendly planes.
 
 <a id="rule-40-72"></a>
 
@@ -1571,7 +1571,7 @@ Fighters may use their TacAir Strength to “*suppress” enemy anti-aircraft fi
 
 Fighter flack suppression does not produce any losses on either side. Rather the fighters divert the flak fire and cover for the other planes.
 
-However, any unsuppressed flak may fire at any planes in the hex, including any fighters on a flak suppression mission, Flak suppression is a mission.
+However, any unsuppressed flak may fire at any planes in the hex, including any fighters on a flak suppression mission. Flak suppression is a mission.
 
 <a id="rule-40-73"></a>
 
@@ -1583,7 +1583,7 @@ Fighter flak suppression is flown after air-to-air is resolved but before any fl
 
 **[40.74]**
 
-For every three fighters (individual planes) that fly flak suppression, ove point of anti-aircraft/flak fire is neutralized and may not be used that Operations Stage. Only light AA points ee:
+For every three fighters (individual planes) that fly flak suppression, one point of anti-aircraft/flak fire is neutralized and may not be used that Operations Stage. Only light AA points
 
 ## [PDF page 58](../../source/CampaignNorthAfrica.pdf#page=58)
 
@@ -1623,7 +1623,7 @@ Planes may strafe ships to suppress flak, as a regular flak suppression run. The
 
 **[40.91]**
 
-Night fighters (so indicated on the Air-craft Characteristics Chart) have all the characteristics or regular fighters, with one exception: night fighters may scramble against a night bombing mission, but when they do, the Player rolling for scramble adds two to the die roll.
+Night fighters (so indicated on the Aircraft Characteristics Chart) have all the characteristics or regular fighters, with one exception: night fighters may scramble against a night bombing mission, but when they do, the Player rolling for scramble adds two to the die roll.
 
 <a id="rule-40-92"></a>
 
@@ -1649,11 +1649,11 @@ Any CAP must be designated as being flown at night, and such CAP/Escort has no e
 
 GENERAL RULE:
 
-Any plane with a Bombload Capacity greater than “zero”? may engage in a bombing mission. There are many varieties of bombing missions, delineated by the target type. In addition, certain planes have the capability of engaging in night bombing missions, which decrease the chances of getting attacked by enemy CAP, while lessening the likelihood of damage to a target. Certain planes can engage in bombing missions while strafing. See 39.2. To determine the effect of a bombing mission the Player simply totals the Bombload Points (Tons) delivered to the target and consults the Air Bombardment CRT corresponding to the target type to see what damage, if any, has resulted.
+Any plane with a Bombload Capacity greater than “zero” may engage in a bombing mission. There are many varieties of bombing missions, delineated by the target type. In addition, certain planes have the capability of engaging in night bombing missions, which decrease the chances of getting attacked by enemy CAP, while lessening the likelihood of damage to a target. Certain planes can engage in bombing missions while strafing. See 39.2. To determine the effect of a bombing mission the Player simply totals the Bombload Points (Tons) delivered to the target and consults the Air Bombardment CRT corresponding to the target type to see what damage, if any, has resulted.
 
 PROCEDURE:
 
-During the Strategic Air Planning Stage of each Game-Turn, the Players must assign any bombers that they wish to use in that Game-Turn either to land support missions, (not specifying what missions each plane or squadron will perform, but just assigning them to general.land support missions for that Game-Turn), or to strategic convoy reconnaissance and/or bombing missions (commonwealth player only). All such assignments should be in writing. Any Malta bombing missions are resolved immediately, in the Strategic Air Planning Stage, and any bombers assigned to such a mission may not be reassigned or used again until the next Game-Turn. Any convoy missions are resolved during the appropriate Segments of the Convoy Resolution Phase of the Naval Convoy Stage of each Game-Turm; any bombers assigned a convoy mission may not be reassigned or used until the following Game-Turn. During each Land Support Air Phase (there are three in each Game-Turn, one in each Operations Stage), both Players may assign any eligible bombers assigned to “land support missions” to specific missions and after air-to-air combat and flak fire are resolved, the missions themselves are resolved.
+During the Strategic Air Planning Stage of each Game-Turn, the Players must assign any bombers that they wish to use in that Game-Turn either to land support missions, (not specifying what missions each plane or squadron will perform, but just assigning them to general land support missions for that Game-Turn), or to strategic convoy reconnaissance and/or bombing missions (commonwealth player only). All such assignments should be in writing. Any Malta bombing missions are resolved immediately, in the Strategic Air Planning Stage, and any bombers assigned to such a mission may not be reassigned or used again until the next Game-Turn. Any convoy missions are resolved during the appropriate Segments of the Convoy Resolution Phase of the Naval Convoy Stage of each Game-Turn; any bombers assigned a convoy mission may not be reassigned or used until the following Game-Turn. During each Land Support Air Phase (there are three in each Game-Turn, one in each Operations Stage), both Players may assign any eligible bombers assigned to “land support missions” to specific missions and after air-to-air combat and flak fire are resolved, the missions themselves are resolved.
 
 <a id="rule-41-1"></a>
 
@@ -1715,7 +1715,7 @@ Torpedoes may be used only against ships and ports.
 
 Land support missions are concerned with bombing land installations, ports, personnel and equipment in furtherance of operations on land.
 
-Bombers assigned to land support missions for a Game-Turn are assigned a specific mission in a specific hex during the Mission Assignment Segment of a Land Support Air Phase. Thus, to assign a squadron of Wellingtons to bomb the port facilities at Tobruk, the Commonwealth Player would write “B-PF/Tobruk’”’? (or any other reasonable representation of that intent). A counter representing all of the bombers of each type assigned to a particular mission in a hex is placed in that target hex (players will have to keep track on paper of which bombers are represented by each counter), unless they are intercepted en route by Enemy CAP (see Case 40.27). (That is why it is important for a Player to be aware of the path of flight; if it passes through an enemy offensive CAP Air ZOC, the Enemy fighters may attack the bombers). Bombers may also be intercepted by Enemy fighters assigned to scramble missions.
+Bombers assigned to land support missions for a Game-Turn are assigned a specific mission in a specific hex during the Mission Assignment Segment of a Land Support Air Phase. Thus, to assign a squadron of Wellingtons to bomb the port facilities at Tobruk, the Commonwealth Player would write “B-PF/Tobruk” (or any other reasonable representation of that intent). A counter representing all of the bombers of each type assigned to a particular mission in a hex is placed in that target hex (players will have to keep track on paper of which bombers are represented by each counter), unless they are intercepted en route by Enemy CAP (see Case 40.27). (That is why it is important for a Player to be aware of the path of flight; if it passes through an enemy offensive CAP Air ZOC, the Enemy fighters may attack the bombers). Bombers may also be intercepted by Enemy fighters assigned to scramble missions.
 
 <a id="rule-41-22"></a>
 
@@ -1723,7 +1723,7 @@ Bombers assigned to land support missions for a Game-Turn are assigned a specifi
 
 Once a bomber has reached the target hex, any air-to-air combat is resolved. Then any flak fire is resolved. Then, after any losses are subtracted, any remaining bombers may drop their bombload, and the opposing Player determines the effects of same. He does this by totaling the number of bomb tons delivered against the particular target and referencing the proper portion of the Air Bombardment and Secondary Barrage Target Combat Results Table (41.5). He then rolls two dice reading sequentially and applies any results. Any surviving planes are then returned to base (subject to Enemy CAP interception on the way).
 
-EEE EE
+
 
 11
 
@@ -1737,7 +1737,7 @@ All Land Support bombing missions except “mining harbors” are resolved using
 
 **[41.31]**
 
-Bombing Personnel (B-CU): The effect of the anti-personnel bombing mission is to Pin a number of units (battalion-equivalent) in the target hex; see Case 41.9 for the explanation of Air bombardment pins. The Player totals his bomb total and consults the Air Bombardment CRT. He rolls two dice, reads the results sequentially, and cross-references that diceroll with the bombload tonnage. The result is the number of battalionequivalent units Pinned. However,for this purpose, each tank or gun (artillery/anti-tank) unit is worth fwo units (AA/Flak units may be pinned in the way). The choice of units to be Pinned is determined the same as an artillery barrage (See 12.2).
+Bombing Personnel (B-CU): The effect of the anti-personnel bombing mission is to Pin a number of units (battalion-equivalent) in the target hex; see Case 41.9 for the explanation of Air bombardment pins. The Player totals his bomb total and consults the Air Bombardment CRT. He rolls two dice, reads the results sequentially, and cross-references that diceroll with the bombload tonnage. The result is the number of battalion-equivalent units Pinned. However,for this purpose, each tank or gun (artillery/anti-tank) unit is worth two units (AA/Flak units may be pinned in the way). The choice of units to be Pinned is determined the same as an artillery barrage (See 12.2).
 
 There is one exception to this section: Units in Major Cities may not be bombed unless and until the fortification level of the city is reduced to one (1) or less.
 
@@ -1745,7 +1745,7 @@ There is one exception to this section: Units in Major Cities may not be bombed 
 
 **[41.32]**
 
-Bombing Truck Convoys (B-TC): The results are given in the number of truck units destroyed. The defending Player must divide the losses as evenly as possible amongst type of trucks and types of cargo. Trucks in major cities may not be bombed by air until the city is reduced to zero (‘0’). In addition, first line trucks (attached) may be bombed in similar fashion, except that first line trucks may be bombed only by planes with a ‘“‘D”’ capability. The method and results are the same, however.
+Bombing Truck Convoys (B-TC): The results are given in the number of truck units destroyed. The defending Player must divide the losses as evenly as possible amongst type of trucks and types of cargo. Trucks in major cities may not be bombed by air until the city is reduced to zero (‘0’). In addition, first line trucks (attached) may be bombed in similar fashion, except that first line trucks may be bombed only by planes with a “D” capability. The method and results are the same, however.
 
 <a id="rule-41-33"></a>
 
@@ -1801,7 +1801,7 @@ A. Mining Harbors (B-MH): Players use the Harbor Mining Table, with the Player r
 
 The capacity column refers to the average bombload for all six planes (Not this total of six).
 
-B. Bombing Ports (B-P): The Purpose of this mission is to reduce the efficiency level (55.1) of the port. Players .total, bombload and _ strafing delivered to the hex and consult the Air Bombardment Table. The number result is the loss in efficiency rating for that port. (See Case 41.8 for bombing Tripoli, etc.) Torpedoes may be used against ports.
+B. Bombing Ports (B-P): The Purpose of this mission is to reduce the efficiency level (55.1) of the port. Players total bombload and strafing delivered to the hex and consult the Air Bombardment Table. The number result is the loss in efficiency rating for that port. (See Case 41.8 for bombing Tripoli, etc.) Torpedoes may be used against ports.
 
 <a id="rule-41-4"></a>
 
@@ -1813,7 +1813,7 @@ B. Bombing Ports (B-P): The Purpose of this mission is to reduce the efficiency 
 
 Certain bombers may fly night missions.
 
-Bombers capable of flying and bombing at night have a capability code of “N” or “O”’ in their capability column.
+Bombers capable of flying and bombing at night have a capability code of “N” or “O” in their capability column.
 
 <a id="rule-41-42"></a>
 
@@ -1833,13 +1833,13 @@ B-P(N). See the Air Mission Summary (Case 39.5) for a list of which missions may
 
 **[41.44]**
 
-All regular missions are resolved before night missions, and the “defending” Player must be informed if a given mission is a night mission prior to ali resolving of missions, scramble, etc.
+All regular missions are resolved before night missions, and the “defending” Player must be informed if a given mission is a night mission prior to all resolving of missions, scramble, etc.
 
 <a id="rule-41-45"></a>
 
 **[41.45]**
 
-Bombers flying night missions have their bombload tonnage halved, rounded .down.
+Bombers flying night missions have their bombload tonnage halved, rounded down.
 
 Torpedoes may not be used at night.
 
@@ -1895,13 +1895,13 @@ Mining Harbors by Plane Table
 
 **[41.61]**
 
-The Axis Player uses the convoy shipping lanes to place his arriving convoys of supplies and Lo personnel (see 55.1). Each of these convoy shipping lanes has distances in hexes from certain key cities listed in the lane. This is the airflight distance from that city (see 56.18).
+The Axis Player uses the convoy shipping lanes to place his arriving convoys of supplies and personnel (see 55.1). Each of these convoy shipping lanes has distances in hexes from certain key cities listed in the lane. This is the airflight distance from that city (see 56.18).
 
 <a id="rule-41-62"></a>
 
 **[41.62]**
 
-Commonwealth bombers assigned to the Strategic Air Phase may fly bombing missions against Axis naval convoys. This includes Africabased bombers as well as those based on Malta.
+Commonwealth bombers assigned to the Strategic Air Phase may fly bombing missions against Axis naval convoys. This includes Africa-based bombers as well as those based on Malta.
 
 The only requirement is that the distance flown is within that plane’s range. In tracing the range from Africa-based air facilities, the planes must fly to one of the cities listed in the lane and then fly to the lane from that point. The two distances are added to obtain the full distance.
 
@@ -1929,7 +1929,7 @@ A. The Players divide their planes between those assigned to Land Support and th
 
 B. The Commonwealth Player performs his naval recon missions. Note that the planes may not be attracted by air-to-air combat or anti-aircraft fire.
 
-C. The Axi Player assigns his c6nvoy protection aircraft CAP missions in specific Convoy Lanes.
+C. The Axi Player assigns his cónvoy protection aircraft CAP missions in specific Convoy Lanes.
 
 The Commonwealth Player assigns his planes to a CAP, flak suppression, or bombing mission in any convoy lane in which a convoy has been located (remember range restrictions). If no convoys have been located, the planes never take off and therefore do not have to undergo readying.
 
@@ -2041,15 +2041,15 @@ Night missions may be flown against the port of Tripoli.
 
 #### [41.9] Pinned by Bombing
 
-The effect of a Pinned result inflicted on a unit by Air Bombardment is different from an artillery barrage pinned. (This rules Section supercedes the somewhat incorrect definition of Pinned given in Case 3.1; in essence this case is an early errata.) The Pinned by Bombing result depends on whether the “pinned” unit belongs to the “A”’ Player or the “B” Player.
+The effect of a Pinned result inflicted on a unit by Air Bombardment is different from an artillery barrage pinned. (This rules Section supercedes the somewhat incorrect definition of Pinned given in Case 3.1; in essence this case is an early errata.) The Pinned by Bombing result depends on whether the “pinned” unit belongs to the “A” Player or the “B” Player.
 
 <a id="rule-41-91"></a>
 
 **[41.91]**
 
-Pinned Unit: ‘“‘A” Player The following results occur from a Pin to a unit belonging to the A Player for that OpStage:
+Pinned Unit: “A” Player The following results occur from a Pin to a unit belonging to the A Player for that OpStage:
 
-1. The unit may voluntarily use only “% (roundeddown) of its CPA; and
+1. The unit may voluntarily use only ½ (rounded-down) of its CPA; and
 
 2. Such unit may not voluntarily enter an Enemy ZOC; and
 
@@ -2057,7 +2057,7 @@ Pinned Unit: ‘“‘A” Player The following results occur from a Pin to a un
 
 4. Such unit may not voluntarily engage in combat; i.e., it may not barrage or use Offensive Close Assault or Anti-Armour.
 
-TT
+
 
 ## [PDF page 60](../../source/CampaignNorthAfrica.pdf#page=60)
 
@@ -2067,7 +2067,7 @@ As soon as the OpStage switches to the B Player these results are no longer in e
 
 **[41.92]**
 
-Pinned Unit: “B” Player The following results occur from’a Pin to a unit belonging to the B Player for that OpStage: such unit may not move voluntarily or engage in combat voluntarily during A OpStage. As soon as it is B’s turn, the effects of Section 41.91 apply. The unit becomes unpinned at the end of that OpStage.
+Pinned Unit: “B” Player The following results occur from a Pin to a unit belonging to the B Player for that OpStage: such unit may not move voluntarily or engage in combat voluntarily during A OpStage. As soon as it is B’s turn, the effects of Section 41.91 apply. The unit becomes unpinned at the end of that OpStage.
 
 <a id="rule-42-0"></a>
 
@@ -2105,7 +2105,7 @@ Planes flying transfer need not be refitted to fly. However, a plane completing 
 
 **[42.15]**
 
-To assign a plane a transfer mission, write ‘*Transfer to” and the hex of destination in the mission box of the Squadron Control Sheet.
+To assign a plane a transfer mission, write “Transfer to” and the hex of destination in the mission box of the Squadron Control Sheet.
 
 The plane is then placed in the new hex. Transfers are flown only in Tactical Land Support Phases of the Operations Stage.
 
@@ -2119,7 +2119,7 @@ The plane is then placed in the new hex. Transfers are flown only in Tactical La
 
 Reconnaissance (Recon) missions may be flown by any plane with a Recon Capability
 
-(‘ ‘R ).
+(“R”).
 
 <a id="rule-42-22"></a>
 
@@ -2143,13 +2143,13 @@ For each battalion-sized unit the player flying Recon can learn about, the oppos
 
 a. All tank units (including dummy tank units, which are considered to have a TOE Strength of “three” for this purpose) revealed first, then infantry, then artillery.
 
-b. The opposing player must give the TOE strength, but may “lie” in either direction to a deviation of ‘2’. Thus, fora unit witha TOE of ‘3’ he could say it had ‘1’ or ‘5’ or any number in between.
+b. The opposing player must give the TOE strength, but may “lie” in either direction to a deviation of ‘2’. Thus, for a unit with a TOE of ‘3’ he could say it had ‘1’ or ‘5’ or any number in between.
 
 <a id="rule-42-25"></a>
 
 **[42.25]**
 
-No Recon mission may be flown in a hex that is undergoing air bombardment,
+No Recon mission may be flown in a hex that is undergoing air bombardment.
 
 <a id="rule-42-26"></a>
 
@@ -2179,7 +2179,7 @@ Certain planes with transport capability may transport personnel or supplies by 
 
 **[42.32]**
 
-For a Transport to carry a TOE Strength Point or supplies to a given hex, that “cargo’”’ must start the Operations Stage in the hex with the transport. The transport may then fly one type of transport mission:
+For a Transport to carry a TOE Strength Point or supplies to a given hex, that “cargo” must start the Operations Stage in the hex with the transport. The transport may then fly one type of transport mission:
 
 a. The Transport flies to the target hex, lands the cargo, and flies back; or
 
@@ -2199,7 +2199,7 @@ Supplies and personnel may be airdropped under special circumstances (See 42.4)
 
 Personnel transported by air may not voluntarily move in the Operations Stage they are transported in, having used their allotted CPA.
 
-‘Personnel may be flown into a hex in an Enemy Zone of Control; however, such units may not be used for any attacks. That is, they may not voluntarily expend CP’s on combat. They may defend.
+Personnel may be flown into a hex in an Enemy Zone of Control; however, such units may not be used for any attacks. That is, they may not voluntarily expend CP’s on combat. They may defend.
 
 Personnel air-transported may never voluntarily exceed their basic CPA, through reaction or retreat before assault.
 
@@ -2219,19 +2219,19 @@ Transport missions may be flown only in Operations Stages. Planes require refitt
 
 **[42.37]**
 
-Only infantry (without trucks), motorcycle infantry/recce units, and airborne units may be transported by air. Exception: dead camels may be transported by air. Live camels may nor be transported by air.
+Only infantry (without trucks), motorcycle infantry/recce units, and airborne units may be transported by air. Exception: dead camels may be transported by air. Live camels may not be transported by air.
 
 <a id="rule-42-4"></a>
 
 #### [42.4] Airdrop Missions (Paratroops)
 
-Although there were several airborne units in the desert campaign (The Ramcke Brigade and the Folgore Division), there were no major airborne missions. The following rules are, in. essence, hypothetical.
+Although there were several airborne units in the desert campaign (The Ramcke Brigade and the Folgore Division), there were no major airborne missions. The following rules are, in essence, hypothetical.
 
 <a id="rule-42-41"></a>
 
 **[42.41]**
 
-Units capable of being airdropped are so noted on the OA Sheets. Such units may be air-dropped by transport planes during a tactical land support Air Phase, under certain circumstances.
+Units capable of being airdropped are so noted on the OA Sheets. Such units may be airdropped by transport planes during a tactical land support Air Phase, under certain circumstances.
 
 <a id="rule-42-42"></a>
 
@@ -2247,7 +2247,7 @@ However, they must start from a Friendly air facility.
 
 Units may be airdropped into any clear, gravel or desert hex. They may not be airdropped into major cities and they may not be airdropped into hexes occupied by Enemy units or hexes in an Enemy Zone of Control. Units may be airdropped into a Friendly occupied hex, within stacking restrictions, as long as such hex is not in an Enemy ZOC. In addition, the drop-zone hex may not be more than two hexes from a recognizable land feature (42.44).
 
-OB
+
 
 13
 
@@ -2269,7 +2269,7 @@ Airdrops may not occur in sandstorms or rainstorms. However, there is no drift; 
 
 Airdropped units require and use supplies the same as any unit: they are not commandos.
 
-Thus, only certain types of supplies may be air-dropped: ammunition and stores may be airdropped (using the precepts of 42.42 and 42.43). Supplies may be airdropped into a Friendly-occupied hex even if it is in an Enemy Zone of Control. In the latter case, there is no need to use the recognizable land feature provision of the airdrop rule. Airdropped supplies may be used as soon as they arrive, unlike transported supplies (42.35).
+Thus, only certain types of supplies may be airdropped: ammunition and stores may be airdropped (using the precepts of 42.42 and 42.43). Supplies may be airdropped into a Friendly-occupied hex even if it is in an Enemy Zone of Control. In the latter case, there is no need to use the recognizable land feature provision of the airdrop rule. Airdropped supplies may be used as soon as they arrive, unlike transported supplies (42.35).
 
 <a id="rule-42-47"></a>
 
@@ -2297,7 +2297,7 @@ The Commonwealth Player may fly reconnaissance missions in Convoy Lanes to deter
 
 **[42.52]**
 
-The Commonwealth Player must assign each reconnoitering plane to a specific Convoy Lane. A plane may only be assigned to a naval recon mission if it posses Recon capability (R). A ' plane may be assigned to any Lane within its range. The distances to the convoy lanes are listed in the Axis Naval Convoy Air Distance Chart (Case 56.18). A plane flying a recon mission from North Africa must possess a range.at least equal to the distance from its air facility to one of the key cities listed on the chart plus the distance from that city to the Lane.
+The Commonwealth Player must assign each reconnoitering plane to a specific Convoy Lane. A plane may only be assigned to a naval recon mission if it posses Recon capability (R). A plane may be assigned to any Lane within its range. The distances to the convoy lanes are listed in the Axis Naval Convoy Air Distance Chart (Case 56.18). A plane flying a recon mission from North Africa must possess a range at least equal to the distance from its air facility to one of the key cities listed on the chart plus the distance from that city to the Lane.
 
 <a id="rule-42-53"></a>
 
@@ -2347,7 +2347,7 @@ therefore, required to base a certain percentage of his Bombers in either Italy,
 
 **[43.11]**
 
-At least 75% of all German He 111’s, Ju88D’s and FW220’s must be based in Mediterranean Basés.
+At least 75% of all German He 111’s, Ju88D’s and FW220’s must be based in Mediterranean Bases.
 
 <a id="rule-43-12"></a>
 
@@ -2359,7 +2359,7 @@ Until 1/35 Game-Turn 1941, 75% of all German bombers must be based in Italy/Sici
 
 **[43.13]**
 
-From June 1/35 Game-Turn 1941 to the end of the game at least 50% of all Helll’s, Ju88’s, and FW220’s must be based in Crete; the remaining 25% may be based in Sicily/Italy or in Crete.
+From June I/35 Game-Turn 1941 to the end of the game at least 50% of all He111’s, Ju88’s, and FW220’s must be based in Crete; the remaining 25% may be based in Sicily/Italy or in Crete.
 
 <a id="rule-43-14"></a>
 
@@ -2387,7 +2387,7 @@ When refitting planes as per 38.37 (per Squadron), the Axis Player should divide
 
 **[43.23]**
 
-Bombers based in Crete must be used to attempt to raid the Suez Canal area (not on the game-maps) each month. This is handled abstractly in that during four OpStages within a given month there may be zo bombing missions flown from Crete . There is no effect on the game of such missions (as they had little effect operationally on the Commonwealth, other than harrassment and extended work hours). There are also no losses.
+Bombers based in Crete must be used to attempt to raid the Suez Canal area (not on the game-maps) each month. This is handled abstractly in that during four OpStages within a given month there may be no bombing missions flown from Crete . There is no effect on the game of such missions (as they had little effect operationally on the Commonwealth, other than harrassment and extended work hours). There are also no losses.
 
 <a id="rule-43-24"></a>
 
@@ -2427,7 +2427,7 @@ The Commonwealth has several air facilities on Malta on which he may base planes
 
 **[44.11]**
 
-The map of Malta represented on Game-Map “A”’ is not in the samé scale as the African portions of the game-maps, nor is it in scale in terms of geographic location vis-a-vis the African coast. The air distances to key points in Africa are listed in the Malta Box. The map-of Malta itself shows different terrain and cities, mostly for historical purposes. The only items of importance on the Malta map are the air facilities and the port of Valetta.
+The map of Malta represented on Game-Map “A” is not in the same scale as the African portions of the game-maps, nor is it in scale in terms of geographic location vis-a-vis the African coast. The air distances to key points in Africa are listed in the Malta Box. The map-of Malta itself shows different terrain and cities, mostly for historical purposes. The only items of importance on the Malta map are the air facilities and the port of Valetta.
 
 <a id="rule-44-12"></a>
 
@@ -2447,7 +2447,7 @@ No supplies need be expended.
 
 **[44.14]**
 
-The Commonwealth Player does not need—nor does he use—SGSU’s on Malta. Each “‘level” of air facility can handle up to 18 planes of any type. Thus an airfield operating at maximum capacity (6 levels) could handle 108 planes.
+The Commonwealth Player does not need—nor does he use—SGSU’s on Malta. Each “level” of air facility can handle up to 18 planes of any type. Thus an airfield operating at maximum capacity (6 levels) could handle 108 planes.
 
 However, for the sake of play ease, the Commonwealth Player should group his planes as if they were squadrons.
 
@@ -2455,13 +2455,13 @@ However, for the sake of play ease, the Commonwealth Player should group his pla
 
 **[44.15]**
 
-Planes on Malta may be moved from one field to another without flying. Such a movement is not considered a mission and happens “outside”’ the play sequence. In essence, the Commonwealth Player simply moves his squadrons or planes from one field to the other at the beginning of the OpStage, noting such movement on his squadron sheets, prior to any missions being flown. The Axis Player need not be informed of such moves.
+Planes on Malta may be moved from one field to another without flying. Such a movement is not considered a mission and happens “outside” the play sequence. In essence, the Commonwealth Player simply moves his squadrons or planes from one field to the other at the beginning of the OpStage, noting such movement on his squadron sheets, prior to any missions being flown. The Axis Player need not be informed of such moves.
 
 <a id="rule-44-16"></a>
 
 **[44.16]**
 
-Planes based on Malta do not need fuel or ammo; they are automatically refueled and rearmed each Stage. However, they must be refit like ail other planes, using the same method as all other planes.
+Planes based on Malta do not need fuel or ammo; they are automatically refueled and rearmed each Stage. However, they must be refit like all other planes, using the same method as all other planes.
 
 <a id="rule-44-17"></a>
 
@@ -2473,7 +2473,7 @@ Commonwealth planes may transfer to and from Malta and the African fields, provi
 
 **[44.18]**
 
-The Commonwealth Player may divert AA/Flak points (Replacements) to Malta. For each light AA Flak point he diverts to Malta he receives one AA Point on Malta; for each heavy AA point he diverts he receives four AA points on Malta. These points: come from the Commonwealth Replacement Pool for AA points. No more than one AA Replacement Point (Light or Heavy) may be diverted to Malta per Month, and the maximum AA point capacity of Malta is 48 AA points.
+The Commonwealth Player may divert AA/Flak points (Replacements) to Malta. For each light AA Flak point he diverts to Malta he receives one AA Point on Malta; for each heavy AA point he diverts he receives four AA points on Malta. These points come from the Commonwealth Replacement Pool for AA points. No more than one AA Replacement Point (Light or Heavy) may be diverted to Malta per Month, and the maximum AA point capacity of Malta is 48 AA points.
 
 No flak counters are placed on the Malta map; the Commonwealth Player simply notes which bases have how many Flak Points. Any losses from bombing are noted as they occur. Flak points may move between airfields/strips as planes do in 44.15 but flak/AA units may not be moved between Malta and the mainland.
 
@@ -2497,13 +2497,13 @@ In addition, to 44.21 the Axis may draw on Italian and German aircraft based per
 
 **[44.23]**
 
-There are four Axis Malta Availability Levels, representing the levels of Axis commitment to Malta. Each level gives the number of Game-Turns during the Campaign Game that that portion may be used. Each shorter scenario has separate listings. No Availability Level may ever be used more Game-Turns than it is listed as available. It is up to the Axis Player to plan his raids according to what he wants to accomplish and when he want to doit.
+There are four Axis Malta Availability Levels, representing the levels of Axis commitment to Malta. Each level gives the number of Game-Turns during the Campaign Game that that portion may be used. Each shorter scenario has separate listings. No Availability Level may ever be used more Game-Turns than it is listed as available. It is up to the Axis Player to plan his raids according to what he wants to accomplish and when he want to do it.
 
 <a id="rule-44-24"></a>
 
 **[44.24]**
 
-Axis Raids on Malta take place in the Strategic Air Phase of the Game-Turn, and thus occur only once per Game-Turn. (This is, admittedly, somewhat abstract—and the various Malta tables reflect this abstraction.) The Axis Player chooses the planes in the game he wishes to bomb Malta with by consulting the portion of the Malta Availability Table of his choice (44.23). He assigns each squadron to a-specific airfield in Malta and conducts each bombing and/or strafing raid normally—including air-to-air and AA/flak.
+Axis Raids on Malta take place in the Strategic Air Phase of the Game-Turn, and thus occur only once per Game-Turn. (This is, admittedly, somewhat abstract—and the various Malta tables reflect this abstraction.) The Axis Player chooses the planes in the game he wishes to bomb Malta with by consulting the portion of the Malta Availability Table of his choice (44.23). He assigns each squadron to a specific airfield in Malta and conducts each bombing and/or strafing raid normally—including air-to-air and AA/flak.
 
 <a id="rule-44-25"></a>
 
@@ -2515,7 +2515,7 @@ To compute how many — and what types — of planes he may use, the Axis Player
 
 **[44.26]**
 
-In using the Axis Malta Availability Tables, the Axis Player always assigns his mapbased planes after determining how many planes he will get from the tables.
+In using the Axis Malta Availability Tables, the Axis Player always assigns his map-based planes after determining how many planes he will get from the tables.
 
 <a id="rule-44-27"></a>
 
@@ -2531,13 +2531,13 @@ Example: The Axis Player decides to launch a Level III raid on Malta. He has, ba
 
 To determine what losses are are absorbed by planes actually in play — as opposed to those taken by planes that are used only for Malta bombing as per 44.4 — the player must obtain a ratio between the planes he uses that come from (1) Africa, plus (2) the percentage to the left of the slash on the Table, and compare that total to the planes he uses from the percentage to the right of the slash on the table (i.e., those planes not really in the game but available for bombing Malta).
 
-This ratio is used to obtain an Actual Loss Percentage, which is then applied to any total losses (from the CRTf’s), rounding up. The Axis Player applies this revised (and usually lower) loss a
+This ratio is used to obtain an Actual Loss Percentage, which is then applied to any total losses (from the CRTf’s), rounding up. The Axis Player applies this revised (and usually lower) loss
 
 ## [PDF page 62](../../source/CampaignNorthAfrica.pdf#page=62)
 
 number to those planes he actually has in the game. Planes not actually in play never take losses; they are an applied constant.
 
-Example: The Axis Player has one squadron of Ju88A’s from Benina and two squadrons of Ju88A’s from the Malta Availability Table. All squadrons have 12 planes, for a total of 33% of the total comes from Benina. The three squadrons attempt to bomb Lugqa airfield. The squadrons lose 6 planes to air-to-air and 2 to flak. In addition, 2 are forced to abort, a factor not considered—simply noted—when determining who takes losses. 33%, rounded up, of 8 means 3 bombers from Benina have been shot down. The number of bombers lost in Italy/Sicily from the Availability Table is not considered.
+Example: The Axis Player has one squadron of Ju88A’s from Benina and two squadrons of Ju88A’s from the Malta Availability Table. All squadrons have 12 planes, for a total of 33% of the total comes from Benina. The three squadrons attempt to bomb Luqa airfield. The squadrons lose 6 planes to air-to-air and 2 to flak. In addition, 2 are forced to abort, a factor not considered—simply noted—when determining who takes losses. 33%, rounded up, of 8 means 3 bombers from Benina have been shot down. The number of bombers lost in Italy/Sicily from the Availability Table is not considered.
 
 <a id="rule-44-29"></a>
 
@@ -2591,7 +2591,7 @@ Essentially, only fighters with non-parenthesized tacair ratings my initiate air
 
 PROCEDURE:
 
-The Players first determine which planes in the hex will be engaging in air-to-air. This means all scrambles must be performed first. Each Player then declares whether or not he wishes to initiate air-to-air, with any player having planes on offensive CAP forced to initiate. Fighter vs fighter (or screen) combat takes’place before fighters may attack any Enemy bombers/transports, etc. (unless they are unescorted).
+The Players first determine which planes in the hex will be engaging in air-to-air. This means all scrambles must be performed first. Each Player then declares whether or not he wishes to initiate air-to-air, with any player having planes on offensive CAP forced to initiate. Fighter vs fighter (or screen) combat takes place before fighters may attack any Enemy bombers/transports, etc. (unless they are unescorted).
 
 Having determined the planes involved, the Players now decide who will be the Attacker (see Case 45.16). (Remember, all Missions are flown simultaneous). The defender places all his planes being attacked down on a flat surface,using available aircraft counters (see 34.75). The attacker now allocates his attacking fighters against the defending planes. Each individual air-to-air combat is now resolved, using the Air-to-Air Combat Tables. After attacking fighters have attacked escorts/screens they may, if possible, now attack the bombers/transports. After all air-to-air is resolved, players complete their missions (after, of course, undergoing flak/AA fire.) All opposing planes involved in air-to-air combat are individually “matched up”, (see Case 45.2).
 
@@ -2599,17 +2599,17 @@ The Players now determine each airplane’s tacair differential. In order to do 
 
 a) For each fighter, the owning Player adds the rating of the pilot to that of his plane.
 
-b) For each bomber, add to the tacair rating . any applicable formation flying bonus: if 6-17 bombers are on the mission, add one to each bomber’s tacair rating; if 18 or more bombers are on the mission, add two to each plane’s tacair rating. (Note: Dive bombers are not eligible for formation flying bonuses.) Each Player now subtracts the adjusted tacair rating of the Enemy plane from his own plane’s adjusted rating. This is the tacair differential. The tacair differential is now adjusted for each plane to account for the relative difference in manueverability of the planes. The manueverability rating of the less manueverable plane (the lower rating) is subtracted from that of the higher, and the Maneuver Adjustment Chart is consulted to obtain the appropriate maneuver adjustmenr.
+b) For each bomber, add to the tacair rating any applicable formation flying bonus: if 6-17 bombers are on the mission, add one to each bomber’s tacair rating; if 18 or more bombers are on the mission, add two to each plane’s tacair rating. (Note: Dive bombers are not eligible for formation flying bonuses.) Each Player now subtracts the adjusted tacair rating of the Enemy plane from his own plane’s adjusted rating. This is the tacair differential. The tacair differential is now adjusted for each plane to account for the relative difference in manueverability of the planes. The manueverability rating of the less manueverable plane (the lower rating) is subtracted from that of the higher, and the Maneuver Adjustment Chart is consulted to obtain the appropriate maneuver adjustmenr.
 
-This Maneuver Adjustment number is added to the tacair differential of the plane with the higher maneuverability rating and subtracted from the tacair rating of the plane with the lower maneuverability rating. (Note: If the maneuver ratings are equal, no such adjustment is possible.) Thus, if prior to the adjustment for maneuver ratings one plane had a tacair differential of -3 and the other +3, but the plane with the lower tacair differential had a maneuver rating 16 points higher than the second plane, then the tacair differentials would be adjusted, respectively, from -3 to +1 and from +3 to -1, since the Manuever Adjustment Chart calls for an adjustment of “4’”’ in favor of the plane with the higher manuever rating.
+This Maneuver Adjustment number is added to the tacair differential of the plane with the higher maneuverability rating and subtracted from the tacair rating of the plane with the lower maneuverability rating. (Note: If the maneuver ratings are equal, no such adjustment is possible.) Thus, if prior to the adjustment for maneuver ratings one plane had a tacair differential of -3 and the other +3, but the plane with the lower tacair differential had a maneuver rating 16 points higher than the second plane, then the tacair differentials would be adjusted, respectively, from -3 to +1 and from +3 to -1, since the Manuever Adjustment Chart calls for an adjustment of “4” in favor of the plane with the higher manuever rating.
 
 In fighter vs. fighter match-ups, the fire of the plane with the “minus” tacair differential is resolved first. (For “0” differentials, the plane with the highest rated pilot is considered to fire first, or if that is a tie, the attacking Player’s plane.) If there is more than one fighter attacking one Enemy Fighter, the lone fighter fires first. In fighter vs. non-fighter, the non-fighter plane’s attack is always resolved first.
 
-Using the final adjusted tacair differentials, the Players refer to the tacair Kill Table (45.5), and the Player firing first rolls two dice and combines the results sequentially to obtain a result (e.g., “2”’, “4? equals ‘*24’°). If the result falls within the kill nnn 15 range given on the table corresponding to the ap propriate tac air differential, the opposing plane has been shot down. Otherwise, the opposing Player with the aircraft with the positive tacair dif ferential gets to fire. If his dice roll result falls within the kill range as delineated on the TacAir Kili Table, the first plane is shot down; if not, then there is no result. (Note: Non-fighters fire in dividually at each Enemy fighter that is matched against them; fighters may never fire at more than one plane, even if attacked by more than one.) Figure A:
+Using the final adjusted tacair differentials, the Players refer to the tacair Kill Table (45.5), and the Player firing first rolls two dice and combines the results sequentially to obtain a result (e.g., “2”, “4” equals “24”). If the result falls within the kill range given on the table corresponding to the appropriate tac air differential, the opposing plane has been shot down. Otherwise, the opposing Player with the aircraft with the positive tacair differential gets to fire. If his dice roll result falls within the kill range as delineated on the TacAir Kill Table, the first plane is shot down; if not, then there is no result. (Note: Non-fighters fire individually at each Enemy fighter that is matched against them; fighters may never fire at more than one plane, even if attacked by more than one.) Figure A:
 
-PLAYER A                      }
+PLAYER A
 
-a yr ¢ y S Plane Nr./Type gx & +
+    Plane Nr./Type        Pilot    TacAir    Maneuver
 
     1 Gladiator MkII         1         2       27
     2 Gladiator MkII         0        2       27
@@ -2623,32 +2623,32 @@ a yr ¢ y S Plane Nr./Type gx & +
 
 Figure B:
 
-    PLAYER B                      4
+    PLAYER B
 
-RB
 
-s ¢ § Plane Nr./Type es +
 
-    Fiat C. R. 42 Falco      i     3       28
-    Fiat C. R. 42 Falco      0 3       28
-    Cc     Messerschmitt Bf.100 2 5     32
-    Me Bf 110                 1     5        32
-    E     MeBf 110              a)      32
-    Me Bf 109 E             2 6       34
-    Me Bf 109 E             1     6       34
-    Me Bf 109 F              0 6       39
+    Plane Nr./Type              Pilot  TacAir  Maneuver
+
+    A  Fiat C. R. 42 Falco        1      3       28
+    B  Fiat C. R. 42 Falco        0      3       28
+    C  Messerschmitt Bf. 100      2      5       32
+    D  Me Bf 110                  1      5       32
+    E  MeBf 110                   0      5       32
+    J  Me Bf 109 E                2      6       34
+    K  Me Bf 109 E                1      6       34
+    L  Me Bf 109 F                0      6       39
 
 Figure C:
 
 PLAYER A’S PLANES
 
-    1     2 3 4 5 6 7     8 9
+    1  2  3  4  5  6  7  8  9
 
-D E G H I     JI K L B
+    D  E  G  H  I  J  K  L  B
 
-A Cc M
+    A  C              M
 
-F
+       F
 
 PLAYER B’S PLANES
 
@@ -2744,13 +2744,13 @@ In resolving air-to-air combat between fighters (planes with nonparenthesized ta
 
 **[45.22]**
 
-The Defender places his fighters down on a flat surface, using the aircraft counters. He then states what type of plane (e.g. Mel09F, CR42, etc.) each fighter counter represents. He does not reveal the rating of his pilot at this time.
+The Defender places his fighters down on a flat surface, using the aircraft counters. He then states what type of plane (e.g. Me109F, CR42, etc.) each fighter counter represents. He does not reveal the rating of his pilot at this time.
 
 <a id="rule-45-23"></a>
 
 **[45.23]**
 
-The attacker must now assign at least one fighter to every fighter the defender has placed down. Once every defending fighter is “covered”, the attacker may assign more than one fighter toa defending fighter. There is no limit to the number of attacking fighters that may engage a solitary defending fighter, as long as all the defending fighters are attacked.
+The attacker must now assign at least one fighter to every fighter the defender has placed down. Once every defending fighter is “covered”, the attacker may assign more than one fighter to a defending fighter. There is no limit to the number of attacking fighters that may engage a solitary defending fighter, as long as all the defending fighters are attacked.
 
 <a id="rule-45-24"></a>
 
@@ -2778,13 +2778,13 @@ When all fighter vs fighter combat has been finished, Friendly fighters remainin
 
 **[45.32]**
 
-If the Player wishing to attack screened planes has more fighters remaining (after fighter vs. fighter combat) in the hex than does the Enemy Player, he may attack the screened planes with the excess number of fighters; e.g., the Axis Player sends a squadron of Helll’s escorted by 6 Me Bfl09F’s to a Target. The Commonwealth Player scrambles two squadrons of Hurricane JIC’s. The Hurricanes attack the Messerschmitts, and, after fighter vs fighter combat, there are 19 Hurricanes remaining along with 5 Messerschmitts. The Commonwealth Player may now take any of his 14 excess Hurricanes (19-5=14) and attack the Heinkels. The 14 Hurricanes are now engaging ina second round of air-to-air.
+If the Player wishing to attack screened planes has more fighters remaining (after fighter vs. fighter combat) in the hex than does the Enemy Player, he may attack the screened planes with the excess number of fighters; e.g., the Axis Player sends a squadron of He111’s escorted by 6 Me Bf109F’s to a Target. The Commonwealth Player scrambles two squadrons of Hurricane IIC’s. The Hurricanes attack the Messerschmitts, and, after fighter vs fighter combat, there are 19 Hurricanes remaining along with 5 Messerschmitts. The Commonwealth Player may now take any of his 14 excess Hurricanes (19-5=14) and attack the Heinkels. The 14 Hurricanes are now engaging in a second round of air-to-air.
 
 <a id="rule-45-33"></a>
 
 **[45.33]**
 
-The Defender is automatically the Player with the screened planes. He places his planes down as in 45.22. The attacker may now assign his fighters in amy way he sees fit; he does not have to cover all the defender’s planes, as in 45.23. He may take, using the above example, all 14 Hurricanes and attack one of the Henkels, or he may divide them amongst the 12 Henkels. The choice is the attacker's.
+The Defender is automatically the Player with the screened planes. He places his planes down as in 45.22. The attacker may now assign his fighters in any way he sees fit; he does not have to cover all the defender’s planes, as in 45.23. He may take, using the above example, all 14 Hurricanes and attack one of the Henkels, or he may divide them amongst the 12 Henkels. The choice is the attacker’s.
 
 <a id="rule-45-34"></a>
 
@@ -2796,7 +2796,7 @@ Air-to-air fighter vs non-fighter is resolved in the same way as fighter vs figh
 
 **[45.35]**
 
-Any screened planes that survive may now proceed to the flak/AA fire portion of the mission Tun.
+Any screened planes that survive may now proceed to the flak/AA fire portion of the mission run.
 
 <a id="rule-45-36"></a>
 
@@ -2806,15 +2806,15 @@ Bombers flying in formation receive a bonus: if 6-17 bombers are on the mission,
 
 Examples of Air-to-Air Combat Resolution:
 
-a. ACR 42anda Hurricane I engage in air-to-air.
+a. A CR 42 and a Hurricane I engage in air-to-air.
 
-The CR 42 has a ‘3’ pilot for a total tacair of ‘6’ (34+3=6), while the Hurricane has a ‘2’ pilot for a total of ‘6’ (4+ 2=6). But the Maneuver Rating of the Hurricane is four better than that of the CR 42 (32 to 28), so this gives an adjustment of 2 tacair points in favor of the Hurricane. The final tacair differential is +2 forthe Hurricane, — 2 for the CR 42. The CR 42 fires first at ~2, needing an 11 or 12 for a kill. He rolls a 25 and misses. (Had he rolled a ‘12’ the combat would have been over.) Now the Hurricane rolls, needing an 11-22 to get a kill. If both miss, there is no more rolling.
+The CR 42 has a ‘3’ pilot for a total tacair of ‘6’ (3 + 3 = 6), while the Hurricane has a ‘2’ pilot for a total of ‘6’ (4 + 2 = 6). But the Maneuver Rating of the Hurricane is four better than that of the CR 42 (32 to 28), so this gives an adjustment of 2 tacair points in favor of the Hurricane. The final tacair differential is +2 for the Hurricane, −2 for the CR 42. The CR 42 fires first at −2, needing an 11 or 12 for a kill. He rolls a 25 and misses. (Had he rolled a ‘12’ the combat would have been over.) Now the Hurricane rolls, needing an 11-22 to get a kill. If both miss, there is no more rolling.
 
-b. Three Hurricane HB’s attack a Junker Ju88D, flying in a formation of 12. Each Hurricane has a ‘2’ pilot. The Hurricane has a tacair of ‘6’, plus ‘2’ for the pilot. The Ju88 has a tacair of ‘5’, plus one more for formation flying.
+b. Three Hurricane IIB’s attack a Junker Ju88D, flying in a formation of 12. Each Hurricane has a ‘2’ pilot. The Hurricane has a tacair of ‘6’, plus ‘2’ for the pilot. The Ju88 has a tacair of ‘5’, plus one more for formation flying.
 
 That gives the Hurricane a differential of +2.
 
-However, the Hurricanes have an 11 point maneuver advantage, for a further adjustment of 3 points, making the final differential for each Hurricane + 5. The Junker 88 fires first at each Hurricane. If he rolls an 11 he scores a kill. Then each Hurricane fires at the Ju88, needing an 11-26 fora kill.
+However, the Hurricanes have an 11 point maneuver advantage, for a further adjustment of 3 points, making the final differential for each Hurricane + 5. The Junker 88 fires first at each Hurricane. If he rolls an 11 he scores a kill. Then each Hurricane fires at the Ju88, needing an 11-26 for a kill.
 
 <a id="rule-45-4"></a>
 
@@ -2832,7 +2832,7 @@ However, the Hurricanes have an 11 point maneuver advantage, for a further adjus
 
 #### [45.6] Plane and Pilot Recovery
 
-RECOVERY (see Charts and Tables)
+(see Charts and Tables)
 
 <a id="rule-45-61"></a>
 
@@ -2844,13 +2844,13 @@ In certain cases fighters shot down during air-to-air, as well as planes strafed
 
 **[45.62]**
 
-For planes strafed on the ground, the Player expends 1 Stores Point and 1 Fuel Point for every plane he wishes to attempt to repair. He then throws one die; if die roll is “1” or “2”, the plane is repaired. Any other number and the plane is permanently destroyed. In this case supplies are expended only if the repairs are succesful! For the plane to be repaired, the supplies must be expended, Any strafed plane may be repaired in this fashion, and once repaired that plane may fly one full Game-Turn later.
+For planes strafed on the ground, the Player expends 1 Stores Point and 1 Fuel Point for every plane he wishes to attempt to repair. He then throws one die; if die roll is “1” or “2”, the plane is repaired. Any other number and the plane is permanently destroyed. In this case supplies are expended only if the repairs are succesful! For the plane to be repaired, the supplies must be expended. Any strafed plane may be repaired in this fashion, and once repaired that plane may fly one full Game-Turn later.
 
 <a id="rule-45-63"></a>
 
 **[45.63]**
 
-For fighters (only) shot down (by either Enemy planes or flak) the Player rolls only one die. In this case, a roll of ‘1’ means the fighter actually was not shot down and has managed to limp back to base. (This roll is the same used for recovery of the pilot (45.66); thus if a ‘1’ is thrown, both the pilot and fighter return. On a 2, only the pilot makes it back.) i TEE
+For fighters (only) shot down (by either Enemy planes or flak) the Player rolls only one die. In this case, a roll of ‘1’ means the fighter actually was not shot down and has managed to limp back to base. (This roll is the same used for recovery of the pilot (45.66); thus if a ‘1’ is thrown, both the pilot and fighter return. On a 2, only the pilot makes it back.)
 
 ## [PDF page 64](../../source/CampaignNorthAfrica.pdf#page=64)
 
@@ -2870,7 +2870,7 @@ Fighters recovered and repaired in this fashion are not “kills” for the purp
 
 **[45.66]**
 
-If a plane is shot down, the pilot may bail out and survive. For each fighter that is shot down, the owning Player rolls one die. If a ‘*1”’ or “2”? is obtained, the pilot survives and is recovered, regardless of where the plane was shot down. He is ready for action three Operations Stages later. Otherwise, the pilot is killed.
+If a plane is shot down, the pilot may bail out and survive. For each fighter that is shot down, the owning Player rolls one die. If a “1” or “2” is obtained, the pilot survives and is recovered, regardless of where the plane was shot down. He is ready for action three Operations Stages later. Otherwise, the pilot is killed.
 
 <a id="rule-45-7"></a>
 
@@ -2882,11 +2882,11 @@ Certain aircraft have more than one maneuver rating. Such an aircraft must utili
 
 ### [46.0] ANTI-AIRCRAFT (Flak)
 
-    (FLAK)       | _ "7 a               ili - ]
-    | 1AN|       1A
-    | 74 HAA |      52 LAA |
+       III          III
+    1            1
+    74 HAA       52 LAA
 
-GENERAL RULE: re Planes flying missions in a given hex must undergo anti-aircraft fire, if there are Enemy units capable of such in that hex. Generally, AA fire is conducted ‘before a mission is undertaken and any casualties taken before determining the effects of that mission. AA fire is given in points, based on capabilities of light or heavy AA (or flak) guns.
+GENERAL RULE: Planes flying missions in a given hex must undergo anti-aircraft fire, if there are Enemy units capable of such in that hex. Generally, AA fire is conducted before a mission is undertaken and any casualties taken before determining the effects of that mission. AA fire is given in points, based on capabilities of light or heavy AA (or flak) guns.
 
 The number of AA points for each unit is determined by multiplying the TOE strength by the AA rating. All AA units have Flak Points, and some other HQ, artillery and heavy weapons units also have flak/AA capability. A unit’s flak/AA rating is listed in that unit’s Characteristics Chart Table under the AA column. AA/flak fire consumes ammunition.
 
@@ -2916,7 +2916,7 @@ The firing Player rolls two dice twice using the same column, once to determine 
 
 A large number of units have AA/Flak capability; that is, they may fire at enemy planes.
 
-A unit that has an AA Rating may so fire (however, see Case 46.22). Most of these units are called AA or Flak units, and are so delineated by their unit symbol on the counter. However, many other types of units have AA Ratings. These AA Ratings are multiplied by the TOE Strength of the unit to determine the Actual AA. Points that can fire. (There is mo dividing by 10, as with other strengths.) Any unit with an AA symbol on its counter is called a Pure Flak unit (See 46.17.).
+A unit that has an AA Rating may so fire however, see Case 46.22). Most of these units are called AA or Flak units, and are so delineated by their unit symbol on the counter. However, many other types of units have AA Ratings. These AA Ratings are multiplied by the TOE Strength of the unit to determine the Actual AA. Points that can fire. (There is no dividing by 10, as with other strengths.) Any unit with an AA symbol on its counter is called a Pure Flak unit (See 46.17.).
 
 <a id="rule-46-12"></a>
 
@@ -2994,7 +2994,7 @@ Opposing planes flying missions in a hex must be grouped into target groups for 
 
 The target groups are as follows:
 
-a) Ali Enemy planes not assigned to fighter-type missions and flying (normal) daytime missions by each mission,
+a) All Enemy planes not assigned to fighter-type missions and flying (normal) daytime missions by each mission.
 
 b) All Enemy planes not assigned to fighter-type missions and flying night missions by each mission.
 
@@ -3042,19 +3042,19 @@ The Players use the Abstract Logistics and Air Rules (Section 32.0) except as mo
 
 **[47.11]**
 
-Alloff-map (N. African and Mediterranean) air facilities possess unlimited supplies for aircraft maintenance.
+All off-map (N. African and Mediterranean) air facilities possess unlimited supplies for aircraft maintenance.
 
 <a id="rule-47-12"></a>
 
 **[47.12]**
 
-Cairo and Alexandria have unlimited supplies for Commonwealth aircraft maintenance for any-SGSU occupying a Cairo/Alexandria hex or within supply range (see Case 47.13).
+Cairo and Alexandria have unlimited supplies for Commonwealth aircraft maintenance for any SGSU occupying a Cairo/Alexandria hex or within supply range (see Case 47.13).
 
 <a id="rule-47-13"></a>
 
 **[47.13]**
 
-An SGSU may draw supplies from any friendly supply unit per Case 32.16 (or Cairo/ Alexandria) that is within 15 Capability Points.
+An SGSU may draw supplies from any friendly supply unit per Case 32.16 (or Cairo/Alexandria) that is within 15 Capability Points.
 
 <a id="rule-47-14"></a>
 
@@ -3076,7 +3076,7 @@ no more than 60 Fuel Points, at which time it is treated as a regular supply uni
 
 **[47.21]**
 
-Only Gun-class units are required to expend ammo in order to fire at enemy aircraft. A gun-class unit must expend | Ammo Point in order to perform anti-aircraft fire against a target group.
+Only Gun-class units are required to expend ammo in order to fire at enemy aircraft. A gun-class unit must expend 1 Ammo Point in order to perform anti-aircraft fire against a target group.
 
 <a id="rule-47-22"></a>
 
@@ -3112,7 +3112,7 @@ A depot may only be transported in the Truck Convoy Movement Phase (i.e., it may
 
 **[47.33]**
 
-A depot counts as two supply units if being transported by rail. The Commonwealth Player'may not transport a depot by sea.
+A depot counts as two supply units if being transported by rail. The Commonwealth Player may not transport a depot by sea.
 
 <a id="rule-47-34"></a>
 
@@ -3152,7 +3152,7 @@ During time period III he receives three Depots per game-turn.
 
 **[47.51]**
 
-Cases 32.57 and 32.59 are ignored and Case 32.56 is modified as follows: Motorization [Sa perpen Points may be attacked (and destroyed) as though they are trucks as per the Strafing (Cases 40.5 and 40.6) and Land Support Bombing (Cases 41.2, 41.3 and 41.5) rules in the Air Game.
+Cases 32.57 and 32.59 are ignored and Case 32.56 is modified as follows: Motorization Points may be attacked (and destroyed) as though they are trucks as per the Strafing (Cases 40.5 and 40.6) and Land Support Bombing (Cases 41.2, 41.3 and 41.5) rules in the Air Game.
 
 <a id="rule-47-52"></a>
 
@@ -3190,7 +3190,7 @@ Note that the Axis Player is limited by the Replacement Pool as to the maximum n
 
 **[47.63]**
 
-If the Commonwealth Player successfully performs a Axis Naval Convoy reconnaissance mission, he is informed as to the composition of the convoy in total'number of: Regular supply units, depot supply units, motorization points, tank replacement points, infantry replacement points, gun replacement points and armored recce/armored car replacement points.
+If the Commonwealth Player successfully performs a Axis Naval Convoy reconnaissance mission, he is informed as to the composition of the convoy in total number of: Regular supply units, depot supply units, motorization points, tank replacement points, infantry replacement points, gun replacement points and armored recce/armored car replacement points.
 
 <a id="rule-47-64"></a>
 
@@ -3210,7 +3210,7 @@ B/A result of 20% applies to all items except Depoit supply units, rounding frac
 
 However, at least one regular supply unit at one point of each class of replacement point is always eliminated.
 
-C/A result of 30% or greater is applied as “B”’ above with the modification that at least one supply unit of any type must be eliminated (supply units are considered as a total for loss determination).
+C/A result of 30% or greater is applied as “B” above with the modification that at least one supply unit of any type must be eliminated (supply units are considered as a total for loss determination).
 
 <a id="rule-47-7"></a>
 
@@ -3240,10 +3240,10 @@ The Logistics Game requires that players keep track of the amount of each of the
 
 The Logistics Game constitutes the heart and soul of Campaign for North Africa. The entire design emphasis is on recreating the difficulties of supply in desert warfare. Overall commanders will soon find out that their most important weapon is not their tanks or their 88’s or their long-range bombers; it is their Trucks.
 
-Over a year of intensive testing has proven at least one thing: no one can do well in this game if he does not have a definitive grasp of the logistical situation and, moreover, a far-sighted plan on how to handle it. This goes double for the Axis Player, who is often so far away from his base of supply that it will seem to take forever just to “‘feed”’ his troops. Players should learn to‘use the three-tiered ‘“‘Line” system for their trucks, and they must set up a system whereby trucks and the shipment of supplies is handled with a maximum of efficiency and speed. Any Stage in which supplies are not constantly being moved forward is a wasted three days (game-time). The thoughtful use of Supply Dumps is an absolute must.
+Over a year of intensive testing has proven at least one thing: no one can do well in this game if he does not have a definitive grasp of the logistical situation and, moreover, a far-sighted plan on how to handle it. This goes double for the Axis Player, who is often so far away from his base of supply that it will seem to take forever just to “feed” his troops. Players should learn to use the three-tiered “Line” system for their trucks, and they must set up a system whereby trucks and the shipment of supplies is handled with a maximum of efficiency and speed. Any Stage in which supplies are not constantly being moved forward is a wasted three days (game-time). The thoughtful use of Supply Dumps is an absolute must.
 
-The general feeling that players will get throughout the game, vis a vis the logistics,is frustration (albeit more so on the part of the Axis Player. than the Allied Player). The Axis Player will have countless opportunities to smash weaklyheld Allied positions, only to find he has neither the fuel the ammunition to carry out his plans; they are somewhere on trucks 200-300 miles to his rear. The player who best minimizes this problem will most often be the winner.
+The general feeling that players will get throughout the game, vis a vis the logistics,is frustration (albeit more so on the part of the Axis Player than the Allied Player). The Axis Player will have countless opportunities to smash weakly-held Allied positions, only to find he has neither the fuel the ammunition to carry out his plans; they are somewhere on trucks 200-300 miles to his rear. The player who best minimizes this problem will most often be the winner.
 
-Much research was done on the logistics portion of the game. Statistics are available, but not in a form that is easily translatable to game terms. The supply needs, in terms of the points consumed and needed, are based on basic computations using weights and consumption figures (where available). These figures were then extrapolated to cover usage over the time scale in the game. This was especially important when determining ratios for fuel and ammunition for aircraft. Furthermore, complete information on fuel consumption was not available on a goodly number of the bigger planes. Another problem area was ammunition usage. But the biggest prou.cm area, and the area that is most abstracted for game purposes, is the correlation between supplies used and weight of supplies convoyed (by the Axis). Exact figures here are rare, and much testing was spent on seeing whether the numbers we came up with were satisfactory.
+Much research was done on the logistics portion of the game. Statistics are available, but not in a form that is easily translatable to game terms. The supply needs, in terms of the points consumed and needed, are based on basic computations using weights and consumption figures (where available). These figures were then extrapolated to cover usage over the time scale in the game. This was especially important when determining ratios for fuel and ammunition for aircraft. Furthermore, complete information on fuel consumption was not available on a goodly number of the bigger planes. Another problem area was ammunition usage. But the biggest problem area, and the area that is most abstracted for game purposes, is the correlation between supplies used and weight of supplies convoyed (by the Axis). Exact figures here are rare, and much testing was spent on seeing whether the numbers we came up with were satisfactory.
 
 All of the above is by way of giving the players a little background on the logistics game. The supply problem in CNA is extensive, and the work needed to run it—in terms of the game—is just as extensive. It is highly recommended that one player from each side be assigned to this area, and this area alone. Testing proved that rare was the player who could handle military matters, strategy, tactics, etc., and also coordinate supply for his troops.
