@@ -3,7 +3,7 @@
 //! the typed intent (including revision and exact string bytes), with no wire
 //! encoding, normalization or persistent storage implied.
 
-use crate::protocol::{Move, Reject, StopReceipt, StopView, MAX_ID_BYTES};
+use crate::protocol::{Move, Reject, RepairEntry, StopReceipt, StopView, MAX_ID_BYTES};
 use crate::referee::{ReplayError, StopRecord, StopReferee, StopScenario};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -131,6 +131,11 @@ impl Seat<'_> {
         self.session.referee.view(self.actor)
     }
 
+    /// The owner's numbered breakdown marker and partial repair sheet entry.
+    pub fn repair(&self) -> Result<Option<RepairEntry>, Reject> {
+        self.session.referee.repair(self.actor)
+    }
+
     pub fn submit(&mut self, request: Request<'_>) -> Result<StopReceipt, OrderError> {
         if request.id.is_empty() || request.id.len() > MAX_ID_BYTES {
             return Err(OrderError::InvalidRequestId);
@@ -215,6 +220,81 @@ mod tests {
         }
         assert_eq!(seat.view().unwrap(), after);
         assert_eq!(session.history(), journal);
+    }
+
+    #[test]
+    fn broken_stop_retries_preserve_the_owners_marker_before_and_after_recovery() {
+        // fixtures/movement-stop.md: one Clear entry, 4 BP, ordered 65 breaks the tank.
+        let setup = StopScenario::new(Scenario::example(OWNER).unwrap(), [6, 5])
+            .unwrap()
+            .with_marker_id("016")
+            .unwrap();
+        let mut session = Session::new(setup.clone());
+        let req = request("001", 0, &["B1219", "B1220"]);
+        assert_eq!(session.seat("1").err(), Some(Reject::WrongSeat));
+        let mut seat = session.seat(OWNER).unwrap();
+        assert_eq!(seat.repair(), Ok(None));
+        let receipt = seat.submit(req).unwrap();
+        assert_eq!(receipt.movement.after.remaining_half_cp, 26);
+        assert_eq!(receipt.usable_half_cp(), 0);
+        let marker = RepairEntry {
+            marker_id: "016".into(),
+            location: "B1220".into(),
+            vehicle_type: "Tank",
+            state: "Broken down",
+            broken_toe_points: 1,
+        };
+        let checkpoint = session.checkpoint();
+        let journal = session.history();
+        assert_eq!(journal.len(), 1);
+        assert_eq!(journal[0].stop.draw_count, 1);
+        assert_eq!(journal[0].stop.dice, [6, 5]);
+        assert_eq!(journal[0].stop.repair.as_ref(), Some(&marker));
+        let check_retry = |session: &mut Session| {
+            assert_eq!(session.seat("1").err(), Some(Reject::WrongSeat));
+            let mut seat = session.seat(OWNER).unwrap();
+            let before = seat.view().unwrap();
+            assert_eq!(before.usable_half_cp(), 0);
+            assert_eq!(seat.repair().unwrap().as_ref(), Some(&marker));
+            assert_eq!(seat.submit(req).unwrap(), receipt);
+            assert_eq!(seat.view().unwrap(), before);
+            assert_eq!(seat.repair().unwrap().as_ref(), Some(&marker));
+            assert_eq!(session.history(), journal);
+            assert!(session.checkpoint() == checkpoint);
+        };
+        check_retry(&mut session);
+        let mut restored = Session::recover(setup, &checkpoint, &journal).unwrap();
+        check_retry(&mut restored);
+    }
+
+    #[test]
+    fn stationary_step_and_fuel_shortfall_leave_the_entire_session_open() {
+        // Six Clear entries cost 12 CP and 12 grouped Fuel. Start with all
+        // 15 CP but only 8 Fuel, enough for the five-entry prefix.
+        let path = Board::example_path();
+        let movement = Scenario::new(Board::example(), OWNER, path[0], 30, 8).unwrap();
+        let mut session = Session::new(StopScenario::new(movement, [6, 6]).unwrap());
+        let checkpoint = session.checkpoint();
+        let before = session.seat(OWNER).unwrap().view().unwrap();
+        for (attempt, reason) in [
+            (
+                request("001", 0, &["B1219", "B1220", "B1220"]),
+                Reject::UnsupportedEdge,
+            ),
+            (request("001", 0, path), Reject::InsufficientFuel),
+        ] {
+            let mut seat = session.seat(OWNER).unwrap();
+            assert_eq!(seat.submit(attempt), Err(OrderError::Rejected(reason)));
+            assert_eq!(seat.view().unwrap(), before);
+            assert_eq!(seat.repair(), Ok(None));
+            assert!(session.history().is_empty());
+            assert!(session.checkpoint() == checkpoint);
+        }
+        let mut seat = session.seat(OWNER).unwrap();
+        let receipt = seat.submit(request("001", 0, &path[..6])).unwrap();
+        assert_eq!(receipt.movement.after.onboard_fuel, 0);
+        assert_eq!(session.history().len(), 1);
+        assert_eq!(session.history()[0].stop.draw_count, 1);
     }
 
     #[test]
