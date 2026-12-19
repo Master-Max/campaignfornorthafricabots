@@ -1,6 +1,6 @@
 # Evidence by section
 
-1765 indexed items · 189 independently reviewed · 209 open issues in the annotated subset.
+1765 indexed items · 211 independently reviewed · 264 open issues in the annotated subset.
 
 Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states, headings and source anchors. Use `show rule-52-6` for one full record. [Status guide](evidence.md) · [Coverage](../data/evidence/coverage.json)
 
@@ -9,7 +9,7 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [1 · INTRODUCTION](../data/rules/land.md#rule-1-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 1 | 0 | 0 | 1 |
 | [2 · HOW TO PLAY THE GAME](../data/rules/land.md#rule-2-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 5 | 0 | 0 | 5 |
 | [3 · GLOSSARY AND UNIT DEFINITIONS](../data/rules/land.md#rule-3-0) | [5](../source/CampaignNorthAfrica.pdf#page=5) | 20 | 0 | 7 | 13 |
-| [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 0 | 11 | 16 |
+| [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 1 | 10 | 16 |
 | [5 · THE SEQUENCE OF PLAY (Land Game)](../data/rules/land.md#rule-5-0) | [11](../source/CampaignNorthAfrica.pdf#page=11) | 3 | 0 | 1 | 2 |
 | [6 · THE CAPABILITY POINT SYSTEM](../data/rules/land.md#rule-6-0) | [12](../source/CampaignNorthAfrica.pdf#page=12) | 20 | 0 | 8 | 12 |
 | [7 · INITIATIVE](../data/rules/land.md#rule-7-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 9 | 0 | 1 | 8 |
@@ -19,11 +19,11 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [11 · THE COMBAT SYSTEM](../data/rules/land.md#rule-11-0) | [18](../source/CampaignNorthAfrica.pdf#page=18) | 25 | 0 | 9 | 16 |
 | [12 · BARRAGE (Artillery Combat)](../data/rules/land.md#rule-12-0) | [19](../source/CampaignNorthAfrica.pdf#page=19) | 39 | 29 | 10 | 0 |
 | [13 · RETREAT BEFORE ASSAULT](../data/rules/land.md#rule-13-0) | [21](../source/CampaignNorthAfrica.pdf#page=21) | 11 | 0 | 5 | 6 |
-| [14 · ANTI-ARMOR COMBAT](../data/rules/land.md#rule-14-0) | [21](../source/CampaignNorthAfrica.pdf#page=21) | 38 | 23 | 15 | 0 |
-| [15 · CLOSE ASSAULT](../data/rules/land.md#rule-15-0) | [22](../source/CampaignNorthAfrica.pdf#page=22) | 66 | 0 | 0 | 0 |
-| [16 · PATROLS AND RECONNAISSANCE](../data/rules/land.md#rule-16-0) | [26](../source/CampaignNorthAfrica.pdf#page=26) | 35 | 0 | 0 | 0 |
-| [17 · MORALE](../data/rules/land.md#rule-17-0) | [27](../source/CampaignNorthAfrica.pdf#page=27) | 28 | 0 | 0 | 0 |
-| [18 · RESERVE STATUS](../data/rules/land.md#rule-18-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 14 | 0 | 0 | 0 |
+| [14 · ANTI-ARMOR COMBAT](../data/rules/land.md#rule-14-0) | [21](../source/CampaignNorthAfrica.pdf#page=21) | 38 | 0 | 16 | 22 |
+| [15 · CLOSE ASSAULT](../data/rules/land.md#rule-15-0) | [22](../source/CampaignNorthAfrica.pdf#page=22) | 66 | 43 | 23 | 0 |
+| [16 · PATROLS AND RECONNAISSANCE](../data/rules/land.md#rule-16-0) | [26](../source/CampaignNorthAfrica.pdf#page=26) | 35 | 26 | 9 | 0 |
+| [17 · MORALE](../data/rules/land.md#rule-17-0) | [27](../source/CampaignNorthAfrica.pdf#page=27) | 28 | 22 | 6 | 0 |
+| [18 · RESERVE STATUS](../data/rules/land.md#rule-18-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 14 | 10 | 4 | 0 |
 | [19 · ORGANIZATION AND REORGANIZATION](../data/rules/land.md#rule-19-0) | [28](../source/CampaignNorthAfrica.pdf#page=28) | 59 | 0 | 0 | 0 |
 | [20 · REINFORCEMENTS, REPLACEMENTS, AND COMMONWEALTH WITHDRAWALS](../data/rules/land.md#rule-20-0) | [31](../source/CampaignNorthAfrica.pdf#page=31) | 54 | 0 | 0 | 0 |
 | [21 · BREAKDOWN](../data/rules/land.md#rule-21-0) | [32](../source/CampaignNorthAfrica.pdf#page=32) | 49 | 0 | 0 | 0 |
