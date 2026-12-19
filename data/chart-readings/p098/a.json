@@ -414,8 +414,7 @@
       ],
       "notes": [
         "*Only if 1...4 Raw Anti-Armor Points (before any terrain effects). Nr = Number of Armor Protection Points that must be lost.",
-        "Modifiers:",
-        "Phasing Player decreases his dice roll by one row (an 11 or 12 is unaffected).",
+        "Modifiers: Phasing Player decreases his dice roll by one row (an 11 or 12 is unaffected).",
         "Terrain: Shift left one column if the non-Phasing Player’s units are in Level 1 Fortification, Rough or Heavy Vegetation. Shift left two columns if the non-Phasing Player’s units are in a Level two or three Fortification or Mountain hex. In addition, shift left one column if all of the attacking forces are attacking through a slope hexside, or Shift left two columns if all of the attacking forces are attacking through a ridge hexside, or the attacker only shifts two columns left if attacking down an escarpment hexside (his forces may not be harmed). A shift to less than zero is treated as zero Anti-Armor Points."
       ],
       "uncertainties": []
