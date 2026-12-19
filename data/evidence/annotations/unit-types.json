@@ -1,0 +1,1738 @@
+{
+  "rule-3-4": {
+    "author": "unit-types-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "overview",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          47,
+          398,
+          168
+        ],
+        "verbatim": "[3.4] COMBAT UNITS\nCNA has a great variety of combat units — more than 25 different types, not including aircraft. Although the structure of the game is operational, there has been an attempt to inject a “tactical” flavor into the game by differentiating between the functions of the various units. However, players should keep in mind that this is an operational game, and that many purely tactical functions have been abstracted or ignored. Below is a brief resume of the various types of units, noting any exceptions. Some of the completely familiar units have been omitted.",
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          170,
+          398,
+          243
+        ],
+        "verbatim": "Motorized Infantry: These are infantry units that are usually transported in Trucks. (The British often called their units Lorried infantry.) Motorized Infantry units must actually have Trucks in order to use their Motorized CPA (i.e., that of the Truck). Otherwise they are regular “foot” Infantry. Units that were usually motorized are so indicated on the units’ Characteristics Charts.",
+        "confidence": "high"
+      },
+      {
+        "id": "mechanized",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          255,
+          398,
+          309
+        ],
+        "verbatim": "Mechanized Infantry: Primarily, these units were not only motorized but also usually supplied with some Armored Cars, half-tracks, armored Personnel carriers, etc. Unless there is a terrible and total emergency, Mechanized Infantry should remain motorized at all times.",
+        "confidence": "high"
+      },
+      {
+        "id": "cycles",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          312,
+          398,
+          411
+        ],
+        "verbatim": "Motorcycle Infantry/Reconnaissance: These are mostly Italian Bersaglierei mitraglieri (motorcycle) units (plus two German battalions of Kradschutzen). The equipment is the popular two-man cycle, plus a few jeeps, Armored Cars, etc. Weaponry was pretty good, with a high percentage of machineguns; thus their relatively high firepower. Cycles may not enter hexes prohibited to Light Trucks. Moreover, even though motorcycles are vehicles, they do not use Fuel nor do they suffer Breakdown.",
+        "confidence": "high"
+      },
+      {
+        "id": "heavy",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          423,
+          398,
+          477
+        ],
+        "verbatim": "Heavy Weapons Units: There are several of these units, such as the German Schwerste-Infanteriegeschutz units. Equipment varied, but often included machineguns, mortars, some light artillery and anti-tank guns, perhaps a light AA battery. It varies from unit to unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "garrison",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          480,
+          398,
+          624
+        ],
+        "verbatim": "Garrison Infantry: These units are virtually the sole property of the Italians — and they are usually welcome to them. Most Italian Garrison Infantry came from the GaF Settore di Coperture Regiments, comprised of over-age Italians living in Libya. Their training was minimal, their spirits low, their performance poor. However, units labeled as garrison units (with a G on the counter — and this includes all types of garrison units) stack free in the city or town which they were originally assigned to garrison. E.g., the 30th GaF infantry units have zero Stacking Poins when in Bardia. There is one Commonwealth unit which is considered a Garrison: The Matruh Garrison. The OA Sheet gives specific instructions on this unit. unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "airborne",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          627,
+          398,
+          663
+        ],
+        "verbatim": "Airborne Infantry: These are treated as normal infantry, unless they are capable of being paradropped, which capability is listed on the Arrival Sheet for that unit. See Case 40.4.",
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "page": 6,
+        "column": 2,
+        "box_pt": [
+          221,
+          666,
+          398,
+          749
+        ],
+        "verbatim": "Armored Recce and Armored Car units: Recce units usually comprise light armored cars (Bren Carriers, Autoblindas, etc.), while the Armored Car units have some tanks (Stuarts, PzII’s, etc.) and heavier cars. The sole difference is the fact that Armored Car units are virtually light Tank Battalions. (The British considered Recce as infantry, but Armored Car as Armored units.) Recce and AC units have remarkable mobility and are",
+        "confidence": "high"
+      },
+      {
+        "id": "recce-end",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          22,
+          585,
+          40
+        ],
+        "verbatim": "best used to probe and freeze (Pin) small enemy formations.",
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          43,
+          585,
+          224
+        ],
+        "verbatim": "Artillery: The Artillery units in the game comprise a wide variety of weapons, from 65mm Infantry guns up to 21cm German howitzers and British 5.5″ howitzers. Some of the minor guns have been ignored or combined into one “piece” with similar ratings. Italian mortar companies have been melded into the regimental HQ’s and ad hoc artillery units. Ratings for guns and howitzers were based on Range and Penetration effect, as well as rate of fire and type of shell. Unless stated otherwise on the Arrival Sheet, all Artillery has its own intrinsic (built-in) transport, transport which may never be stripped (unless you wish to abandon the guns). Artillery units use Fuel (when moving) as well as Water. However, they are not subject to Breakdown. Players will also note that certain Artillery units have more than one type of gun (e.g., the 221st Artillery Regt. of the German 90th Light Division). All guns belong to the same unit and they are treated as one unit.",
+        "confidence": "high"
+      },
+      {
+        "id": "sp",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          227,
+          585,
+          290
+        ],
+        "verbatim": "Self-Propelled Artillery: These are guns mounted on Tank or quasi-tank chassis. They fire like guns and have Vulnerability Ratings, but they also may be destroyed by Anti-Tank Fire. Their advantage is in increased mobility and Assault value. SP Artillery consumes Fuel and Water and suffers Breakdown.",
+        "confidence": "high"
+      },
+      {
+        "id": "coast",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          296,
+          585,
+          395
+        ],
+        "verbatim": "Coastal Defense Guns: These artillery units always have a CPA of 10 for combat purposes only, unless they have printed CPAs of greater than ten. They may not be moved unless Trucks are attached and assigned to that purpose. Guns with a ‘0’ (not ‘0+’) CPA are emplaced and may never be moved. Emplaced Guns do not possess a Vulnerability Rating and may be destroyed only by Barrage, Capture or Air Bombardment. Cost Defense Artillery that is motorized is subject to Breakdown.",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-tank",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          398,
+          585,
+          534
+        ],
+        "verbatim": "Anti-Tank Units: These have “guns” with the ability to pierce armor, thus destroying tanks and other armored units. There are certain TOE Strength Points, not specifically anti-tank, that also have this ability: British 25-pdrs., the famous German 88mm Flak units, Italian 75mm and 90mm AA/Flak units, etc. British Heavy Anti-aircraft units, with 3.7″ guns, theoretically had the capability to fire as anti-tank weapons. However, British doctrine was such that they were never (well, hardly ever) used in this role. (“If they were meant to be used as anti-tank guns they would have been called anti-tank guns.” Apocryphal, but true.) Unless self-propelled, anti-tank units are not armored.",
+        "confidence": "high"
+      },
+      {
+        "id": "flak",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          537,
+          585,
+          690
+        ],
+        "verbatim": "Anti-Aircraft/Flak Units: Of all the units in the game, AA/Flak unis suffered the most liberties in terms of design. The myriad and voluminous AA/Flak batteries spread over Africa were often combined into larger regiments and battalions, making the historical battalions/regiments seem larger than they perhaps were. AA/Flak units comprise a fairly wide section of weapons: British 40mm, as well as the ill-used 3.7″s, German 20 and 88mm’s, plus Italian 20mm’s, 75’s and 90mm’s. Many of these guns had other tactical uses, apart from shooting down planes. Thus AA/Flak units are given a variety of ratings, most of them parenthesized. Some units, especially German 88’s, can be used in many roles. These decisions were not based on innate capabilities, but rather on tactical doctrine and actual usage.",
+        "confidence": "high"
+      },
+      {
+        "id": "parentheses",
+        "page": 6,
+        "column": 3,
+        "box_pt": [
+          407,
+          693,
+          585,
+          748
+        ],
+        "verbatim": "Units with Parenthesized Strengths: Certain combat units — and certain non-combat units — have parenthesized Combat Ratings. These ratings may be used only if such a unit is in a hex not occupied by Friendly combat units with appropriate non-parenthesized ratings is attacked by Enemy units.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "overview",
+        "readings": [
+          "overview"
+        ],
+        "modality": "commentary",
+        "normalized": "Over 25 combat unit types exclude aircraft from the count. Functional distinctions give tactical flavor to an operational game that abstracts or omits many tactical functions and leaves familiar types out of this list.",
+        "scope": "Coverage of the list",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "motorized",
+        "readings": [
+          "motorized"
+        ],
+        "modality": "requirement",
+        "normalized": "The British often called these Lorried infantry. Characteristics Charts identify usual motorization. Actual Trucks are required to use the Truck CPA.",
+        "scope": "Motorized Infantry",
+        "actor": [
+          "Motorized Infantry"
+        ],
+        "timing": "Determining CPA",
+        "preconditions": [
+          "Using motorized CPA"
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Without Trucks treat the unit as regular foot Infantry."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "mechanized",
+        "readings": [
+          "mechanized"
+        ],
+        "modality": "guidance",
+        "normalized": "These motorized units usually also had Armored Cars, half-tracks or armored personnel carriers. They should remain motorized.",
+        "scope": "Mechanized Infantry",
+        "actor": [
+          "Mechanized Infantry"
+        ],
+        "timing": "At all times",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "A terrible and total emergency."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "cycles",
+        "readings": [
+          "cycles"
+        ],
+        "modality": "commentary",
+        "normalized": "Mostly Italian Bersaglierei mitraglieri plus two German Kradschutzen battalions used two-man cycles and a few jeeps, Armored Cars and similar equipment. Numerous machineguns explain relatively high firepower.",
+        "scope": "Motorcycle Infantry/Reconnaissance",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cycle-entry",
+        "readings": [
+          "cycles"
+        ],
+        "modality": "prohibition",
+        "normalized": "Cycles cannot enter hexes forbidden to Light Trucks.",
+        "scope": "Motorcycle movement",
+        "actor": [
+          "Cycles"
+        ],
+        "timing": "Hex entry",
+        "preconditions": [
+          "Light Truck entry prohibited."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cycle-upkeep",
+        "readings": [
+          "cycles"
+        ],
+        "modality": "consequence",
+        "normalized": "Motorcycles use no Fuel and suffer no Breakdown despite vehicle status.",
+        "scope": "Motorcycles as vehicles",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Exempt from Fuel use and Breakdown."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "heavy",
+        "readings": [
+          "heavy"
+        ],
+        "modality": "commentary",
+        "normalized": "Equipment varies, often including machineguns, mortars, light artillery, anti-tank guns and possibly a light AA battery. German Schwerste-Infanteriegeschutz units are an example.",
+        "scope": "Heavy Weapons Units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "garrison",
+        "readings": [
+          "garrison"
+        ],
+        "modality": "commentary",
+        "normalized": "Largely Italian, most Italian garrison infantry came from GaF Settore di Coperture regiments of older Italians living in Libya. The account describes limited training, low spirits and poor performance.",
+        "scope": "Garrison Infantry",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "free-stack",
+        "readings": [
+          "garrison"
+        ],
+        "modality": "consequence",
+        "normalized": "A G-marked unit stacks free in its originally assigned city or town.",
+        "scope": "All garrison types",
+        "actor": [
+          "G-marked units"
+        ],
+        "timing": "Stacking",
+        "preconditions": [
+          "In the original garrison city or town."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Zero Stacking Points there."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "bardia",
+        "readings": [
+          "garrison"
+        ],
+        "modality": "example",
+        "normalized": "The 30th GaF infantry units count zero Stacking Points in Bardia.",
+        "scope": "Garrison stacking",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "matruh",
+        "readings": [
+          "garrison"
+        ],
+        "modality": "definition",
+        "normalized": "Matruh Garrison is the single Commonwealth garrison. Its OA Sheet provides specific instructions.",
+        "scope": "Commonwealth garrisons",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "airborne",
+        "readings": [
+          "airborne"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat as ordinary infantry unless the unit’s Arrival Sheet indicates paradrop capability.",
+        "scope": "Airborne Infantry",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Paradrop-capable units listed on the Arrival Sheet."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "recce",
+        "readings": [
+          "recce"
+        ],
+        "modality": "definition",
+        "normalized": "Recce usually has light cars such as Bren Carriers and Autoblindas. Armored Car units have heavier cars and some tanks such as Stuarts or PzII’s, making them virtually light Tank Battalions. The British classed Recce as infantry and Armored Car as armored.",
+        "scope": "Armored Recce and Armored Car units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "probe",
+        "readings": [
+          "recce",
+          "recce-end"
+        ],
+        "modality": "guidance",
+        "normalized": "Use the mobility of both types to probe and freeze (Pin) small enemy formations.",
+        "scope": "Mobile reconnaissance",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "artillery",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "commentary",
+        "normalized": "Weapons include 65mm Infantry guns, German 21cm and British 5.5-inch howitzers. Minor guns may be omitted or grouped by similar ratings. Italian mortar companies are folded into regimental HQs and ad hoc artillery. Range, penetration effect, rate of fire and shell type inform gun and howitzer ratings.",
+        "scope": "Artillery representation",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "transport",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "definition",
+        "normalized": "Artillery has intrinsic transport unless the Arrival Sheet specifies otherwise.",
+        "scope": "Artillery transport",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Contrary Arrival Sheet entry."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "strip",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "prohibition",
+        "normalized": "Do not strip built-in transport unless abandoning the guns.",
+        "scope": "Intrinsic transport",
+        "actor": [
+          "Players"
+        ],
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Abandoning the guns."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "upkeep",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "consequence",
+        "normalized": "Artillery uses Water and uses Fuel when moving. It is exempt from Breakdown.",
+        "scope": "Artillery",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Consume Water and movement Fuel."
+        ],
+        "visibility": null,
+        "exceptions": [
+          "See separate Breakdown provisions for SP and motorized coast defense artillery."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "mixed",
+        "readings": [
+          "artillery"
+        ],
+        "modality": "requirement",
+        "normalized": "Treat all guns of a mixed artillery unit as one unit, as in the 221st Artillery Regt. of the German 90th Light Division.",
+        "scope": "Multiple gun types",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Several gun types in one unit."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sp",
+        "readings": [
+          "sp"
+        ],
+        "modality": "definition",
+        "normalized": "Guns on tank or quasi-tank chassis fire like guns and have Vulnerability Ratings, increased mobility and Assault value. Anti-Tank Fire can also destroy them.",
+        "scope": "Self-Propelled Artillery",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Subject to destruction by Anti-Tank Fire."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sp-upkeep",
+        "readings": [
+          "sp"
+        ],
+        "modality": "consequence",
+        "normalized": "SP Artillery consumes Fuel and Water and suffers Breakdown.",
+        "scope": "Self-Propelled Artillery",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Apply Fuel, Water and Breakdown rules."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "coast",
+        "readings": [
+          "coast"
+        ],
+        "modality": "definition",
+        "normalized": "CPA 10 applies for combat only unless the printed CPA exceeds ten.",
+        "scope": "Coastal Defense Guns",
+        "actor": null,
+        "timing": "Combat",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Printed CPA above 10."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "coast-move",
+        "readings": [
+          "coast"
+        ],
+        "modality": "requirement",
+        "normalized": "Movement requires Trucks both attached and assigned for this purpose.",
+        "scope": "Coastal Defense Guns",
+        "actor": [
+          "Coastal Defense Guns"
+        ],
+        "timing": "Movement",
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Emplaced guns can never move."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "fixed",
+        "readings": [
+          "coast"
+        ],
+        "modality": "prohibition",
+        "normalized": "CPA 0 identifies emplaced guns. They may never move.",
+        "scope": "Emplaced Guns",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "CPA 0, distinct from 0+."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Immobile even with Trucks."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fixed-loss",
+        "readings": [
+          "coast"
+        ],
+        "modality": "consequence",
+        "normalized": "These guns lack a Vulnerability Rating. Only Barrage, Capture or Air Bombardment may destroy them.",
+        "scope": "Emplaced Guns",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Restrict destruction to the three listed causes."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "coast-breakdown",
+        "readings": [
+          "coast"
+        ],
+        "modality": "consequence",
+        "normalized": "Motorized coast defense artillery is subject to Breakdown.",
+        "scope": "Motorized coast defense artillery",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Motorized."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Breakdown applies."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-tank",
+        "readings": [
+          "anti-tank"
+        ],
+        "modality": "definition",
+        "normalized": "Armor penetration can destroy tanks and other armored units. Some other TOE Strength Points share this ability, including British 25-pdrs., German 88mm Flak and Italian 75mm and 90mm AA/Flak.",
+        "scope": "Anti-Tank Units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "british-aa",
+        "readings": [
+          "anti-tank"
+        ],
+        "modality": "commentary",
+        "normalized": "British 3.7-inch guns theoretically could fire against armor. Doctrine meant they hardly ever did. The passage gives an apocryphal explanation.",
+        "scope": "British Heavy Anti-aircraft",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "at-armor",
+        "readings": [
+          "anti-tank"
+        ],
+        "modality": "definition",
+        "normalized": "Anti-tank units lack armor unless self-propelled.",
+        "scope": "Anti-tank armor status",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Self-propelled anti-tank units."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "flak",
+        "readings": [
+          "flak"
+        ],
+        "modality": "commentary",
+        "normalized": "Combining batteries into battalions and regiments may exaggerate formation sizes. Examples include British 40mm and 3.7-inch, German 20mm and 88mm and Italian 20mm, 75mm and 90mm guns.",
+        "scope": "Anti-Aircraft/Flak Units",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "flak-use",
+        "readings": [
+          "flak"
+        ],
+        "modality": "commentary",
+        "normalized": "Most ratings are parenthesized. Multiple roles, especially for German 88s, reflect doctrine and actual use beyond firing at aircraft.",
+        "scope": "AA/Flak ratings",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "parentheses",
+        "readings": [
+          "parentheses"
+        ],
+        "modality": "requirement",
+        "normalized": "Some combat and non-combat units carry these ratings. The printed sentence links use to Enemy attack and absence of Friendly combat units with appropriate non-parenthesized ratings. Its syntax is defective.",
+        "scope": "Parenthesized Combat Ratings",
+        "actor": [
+          "Units with parenthesized ratings"
+        ],
+        "timing": "Under Enemy attack",
+        "preconditions": [
+          "Apparent condition in base text is no Friendly combat unit in the hex with appropriate non-parenthesized ratings."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "medium"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-40-4",
+        "relation": "explicit",
+        "reason": "The Airborne Infantry paragraph prints Case 40.4. The indexed title is Scramble Table."
+      },
+      {
+        "target": "rule-42-4",
+        "relation": "context",
+        "reason": "Airdrop Missions (Paratroops) is a possible intended destination."
+      },
+      {
+        "target": "rule-4-41",
+        "relation": "context",
+        "reason": "Distinguishes the named Characteristics Charts, OA Sheets and arrival schedules."
+      },
+      {
+        "target": "rule-4-42",
+        "relation": "context",
+        "reason": "Arrival and OA lookup procedure for individual unit capabilities."
+      },
+      {
+        "target": "rule-4-46",
+        "relation": "incoming",
+        "reason": "The Unit Characteristics Charts discussion directs parenthesized ratings here and explains mixed weapons systems."
+      },
+      {
+        "target": "rule-4-21",
+        "relation": "context",
+        "reason": "The sample HQ identifies the garrison mark and location."
+      },
+      {
+        "target": "rule-6-17",
+        "relation": "context",
+        "reason": "Truck CPA for transported infantry and separate 0+ anti-air motorization."
+      },
+      {
+        "target": "rule-9-16",
+        "relation": "context",
+        "reason": "Garrison stacking uses city/village there. It also covers unmotorized 0+ guns."
+      },
+      {
+        "target": "rule-3-36",
+        "relation": "context",
+        "reason": "HQ combat and capture context. September sep1979-003, p. 1 left, distinguishes parenthesized defense from no combat values."
+      },
+      {
+        "target": "rule-15-17",
+        "relation": "context",
+        "reason": "Close Assault eligibility, loss allocation and the two-hex case."
+      },
+      {
+        "target": "rule-23-11",
+        "relation": "context",
+        "reason": "The original engineer stacking condition is reversed by September sep1979-055, p. 2 left, which requires no Friendly combat unit stacked for parenthesized strength."
+      },
+      {
+        "target": "addendum-14-15",
+        "relation": "addendum",
+        "reason": "Specific anti-armor test concerns TOE Strength Points with non-parenthesized ratings and excludes replacement points from the test."
+      },
+      {
+        "target": "addendum-3-4",
+        "relation": "addendum",
+        "reason": "At-press clarification distinguishes nominal, sited and emplaced coast defense guns."
+      },
+      {
+        "target": "rule-30-35",
+        "relation": "context",
+        "reason": "Emplaced guns firing on ships."
+      },
+      {
+        "target": "rule-3-5",
+        "relation": "context",
+        "reason": "CPA, Vulnerability and weapon rating definitions."
+      }
+    ],
+    "addenda": [
+      "addendum-3-4",
+      "addendum-14-15"
+    ],
+    "discrepancies": [
+      "The scan prints “Stacking Poins”, a repeated “unit.” after the Matruh instructions, “Cost Defense” and “AA/Flak unis”. The Recce sentence continues at the top of column 3. Inch marks are represented by ″.",
+      "September 1979 printed addenda, sep1979-004, p. 1 left, box_pt [31, 354, 207, 400], inspected separately from the supplied PDF. “[3.4] (clarification of definition of Units with Parenthesized Strengths) Parenthesized strengths are used only if the unit is attacked while alone in a hex, or with other units having only parenthesized strengths.” This external reading has no local addendum anchor.",
+      "September sep1979-010, p. 1 left, item 2 under 4.44b, assigns the Commonwealth 1st Buffs and 1st Hampshires to Matruh Garrison at the start of the campaign and Italian scenarios. This is scenario context, separate from garrison status."
+    ],
+    "issues": [
+      {
+        "id": "airborne-link",
+        "reading": "airborne",
+        "description": "The printed reference leads to a Scramble Table.",
+        "alternatives": [
+          "Follow 40.4 literally.",
+          "Consult 42.4 on paratroop airdrops as the intended reference."
+        ],
+        "proposed": null,
+        "impact": "Changes where to check the exception to ordinary infantry treatment.",
+        "addenda": [],
+        "disposition": null
+      },
+      {
+        "id": "rating-scope",
+        "reading": "parentheses",
+        "description": "The base sentence contains “is in a hex ... is attacked”. September sep1979-004 clarifies the attack condition but its stack wording differs from the base qualification and specific combat provisions.",
+        "alternatives": [
+          "Test for appropriate non-parenthesized Friendly combat ratings in the hex, by combat function.",
+          "Require the attacked unit to be alone or stacked exclusively with units having only parenthesized strengths, subject to any controlling special cases."
+        ],
+        "proposed": null,
+        "impact": "Changes defensive eligibility in mixed stacks, including units with an unrelated non-parenthesized strength. Compare §§15.17 and 23.11 and September items 003 and 055.",
+        "addenda": [
+          "addendum-14-15"
+        ],
+        "disposition": null
+      },
+      {
+        "id": "garrison-place",
+        "reading": "garrison",
+        "description": "Section 3.4 names the original city or town. Section 9.16 uses assigned city/village and gives a village example.",
+        "alternatives": [
+          "Restrict this wording to the original city or town.",
+          "Read the assignment as also covering the village example in 9.16."
+        ],
+        "proposed": null,
+        "impact": "Determines which garrison locations qualify for zero Stacking Points.",
+        "addenda": [],
+        "disposition": null
+      }
+    ],
+    "review": null
+  },
+  "rule-3-5": {
+    "author": "unit-types-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "composition",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          31,
+          202,
+          107
+        ],
+        "verbatim": "[3.5] UNIT CHARACTERISTICS\nEach counter comprises a number of TOE Strength Points. The unit’s abilities are those of the TOE Strength Points comprising it (certain counters may exist if there are no TOE Strength Points in them; these possess only a Capability Point Allowance). The following is a brief explanation of the units’ characteristics:",
+        "confidence": "high"
+      },
+      {
+        "id": "cpa",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          110,
+          202,
+          137
+        ],
+        "verbatim": "Capability Point Allowance (abbr. CPA): The unit’s ability to execute movement and combat, stated numerically.",
+        "confidence": "high"
+      },
+      {
+        "id": "barrage",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          140,
+          202,
+          168
+        ],
+        "verbatim": "Barrage Rating: A combat strength expressing the relative capability of that unit to inflict damage when firing as an artillery piece (i.e., indirect fire).",
+        "confidence": "high"
+      },
+      {
+        "id": "vulnerability",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          170,
+          202,
+          215
+        ],
+        "verbatim": "Vulnerability: A numerical expression of a gun’s susceptibility to being destroyed or captured when in a Forward Position (see Case 12.1). It is based mostly on the gun’s range and tactical usage doctrine.",
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          218,
+          202,
+          237
+        ],
+        "verbatim": "Anti-armor Strength: A numerical expression of a unit’s ability to destroy armored vehicles.",
+        "confidence": "high"
+      },
+      {
+        "id": "protection",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          239,
+          202,
+          275
+        ],
+        "verbatim": "Armor Protection Rating: The ability of an armored vehicle to withstand enemy anti-armor fire. This is based on the vehicle’s armor thickness and excellence of construction.",
+        "confidence": "high"
+      },
+      {
+        "id": "offense",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          278,
+          202,
+          306
+        ],
+        "verbatim": "Offensive Close Assault Rating: The ability, stated numerically, of a unit to engage enemy forces in “hand-to-hand” (i.e., Close Assault) combat.",
+        "confidence": "high"
+      },
+      {
+        "id": "defense",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          309,
+          202,
+          336
+        ],
+        "verbatim": "Defensive Assault Rating: The ability, stated numerically, of a unit to defend against a Close Assault.",
+        "confidence": "high"
+      },
+      {
+        "id": "aa",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          339,
+          202,
+          375
+        ],
+        "verbatim": "Anti-aircraft Rating: A numerical expression of a unit’s ability to shoot down aircraft (this ability occurs, aside from anti-aircraft units, only in a few headquarters, tanks, and other units).",
+        "confidence": "high"
+      },
+      {
+        "id": "maximum",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          378,
+          202,
+          477
+        ],
+        "verbatim": "Maximum TOE Strength: This is, all things considered, the most important number on the sheet (see Case 4.46). It is the numerical expression of the manpower (for infantry), tank platoons (for armored units), or batteries (for guns) in that unit. The infantry manpower figures are based roughly on anywhere from 100 to 200 men, depending on the combat function of the individual and his use within the unit. The tank platoons are calculated in groups of five to eight vehicles. The gun batteries are calculated in groups of four guns.",
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          480,
+          202,
+          543
+        ],
+        "verbatim": "Basic Morale Rating: A numerical (and somewhat subjective) expression of a unit’s training, combat experience, and esprit d’corps, on a scale of +3 (excellent) to −3 (armed rabble with minimal interest in anything harmful). Certain Commonwealth units must be Trained in order to reach their listed Basic Morale.",
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          546,
+          202,
+          565
+        ],
+        "verbatim": "Fuel Rate: A simplified reduction of the vehicle’s miles per gallon efficiency.",
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "page": 7,
+        "column": 1,
+        "box_pt": [
+          26,
+          568,
+          202,
+          613
+        ],
+        "verbatim": "Breakdown Adjustment Rating: An expression, stated numerically, of the general construction and ease of maintenance of a vehicle coupled with the level of mechanical competence of the unit performing the maintenance.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "composition",
+        "readings": [
+          "composition"
+        ],
+        "modality": "definition",
+        "normalized": "A unit derives its abilities from the TOE Strength Points comprising its counter.",
+        "scope": "Counter abilities",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": [
+          "Certain counters can exist without TOE Strength Points."
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "empty",
+        "readings": [
+          "composition"
+        ],
+        "modality": "consequence",
+        "normalized": "Such counters possess only a Capability Point Allowance.",
+        "scope": "Counters that can exist empty",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "No TOE Strength Points remain and the counter can exist without them."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Only CPA remains."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "cpa",
+        "readings": [
+          "cpa"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical ability to execute movement and combat.",
+        "scope": "Capability Point Allowance (CPA)",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "barrage",
+        "readings": [
+          "barrage"
+        ],
+        "modality": "definition",
+        "normalized": "Relative damage capability when firing as artillery by indirect fire.",
+        "scope": "Barrage Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "vulnerability",
+        "readings": [
+          "vulnerability"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical susceptibility of a gun to destruction or capture in a Forward Position, based chiefly on range and tactical usage doctrine.",
+        "scope": "Vulnerability",
+        "actor": null,
+        "timing": null,
+        "preconditions": [
+          "Gun in a Forward Position."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "anti-armor",
+        "readings": [
+          "anti-armor"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical ability to destroy armored vehicles.",
+        "scope": "Anti-armor Strength",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "protection",
+        "readings": [
+          "protection"
+        ],
+        "modality": "definition",
+        "normalized": "Resistance to enemy anti-armor fire depends on vehicle armor thickness and construction quality.",
+        "scope": "Armor Protection Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "offense",
+        "readings": [
+          "offense"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical ability to engage enemy forces in hand-to-hand Close Assault.",
+        "scope": "Offensive Close Assault Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "defense",
+        "readings": [
+          "defense"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical ability to defend against Close Assault.",
+        "scope": "Defensive Assault Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "aa",
+        "readings": [
+          "aa"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical ability to shoot down aircraft. Outside anti-aircraft units it occurs only in a few headquarters, tanks and other units.",
+        "scope": "Anti-aircraft Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "maximum",
+        "readings": [
+          "maximum"
+        ],
+        "modality": "definition",
+        "normalized": "The text calls this the most important number on the sheet. It measures infantry manpower, armored unit tank platoons or gun batteries.",
+        "scope": "Maximum TOE Strength",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "manpower",
+        "readings": [
+          "maximum"
+        ],
+        "modality": "definition",
+        "normalized": "Roughly 100 to 200 men, depending on individual combat function and use within the unit.",
+        "scope": "Infantry TOE scale",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "platoon",
+        "readings": [
+          "maximum"
+        ],
+        "modality": "definition",
+        "normalized": "Count five to eight vehicles per platoon.",
+        "scope": "Tank platoon scale",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "battery",
+        "readings": [
+          "maximum"
+        ],
+        "modality": "definition",
+        "normalized": "Count four guns per battery.",
+        "scope": "Gun battery scale",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "morale",
+        "readings": [
+          "morale"
+        ],
+        "modality": "definition",
+        "normalized": "Somewhat subjective numerical assessment of training, combat experience and esprit d’corps from +3 (excellent) to −3 (armed rabble with minimal interest in harm).",
+        "scope": "Basic Morale Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "training",
+        "readings": [
+          "morale"
+        ],
+        "modality": "requirement",
+        "normalized": "Certain Commonwealth units must be Trained to reach their listed Basic Morale.",
+        "scope": "Listed Basic Morale",
+        "actor": [
+          "Certain Commonwealth units"
+        ],
+        "timing": "Attaining listed Basic Morale",
+        "preconditions": [
+          "Training required."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "fuel",
+        "readings": [
+          "fuel"
+        ],
+        "modality": "definition",
+        "normalized": "Simplified representation of vehicle efficiency in miles per gallon.",
+        "scope": "Fuel Rate",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "breakdown",
+        "readings": [
+          "breakdown"
+        ],
+        "modality": "definition",
+        "normalized": "Numerical expression of vehicle construction and ease of maintenance together with the maintaining unit’s mechanical competence.",
+        "scope": "Breakdown Adjustment Rating",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-12-1",
+        "relation": "explicit",
+        "reason": "Forward Position context for gun Vulnerability."
+      },
+      {
+        "target": "rule-4-46",
+        "relation": "explicit",
+        "reason": "Maximum TOE Strength and Unit Characteristics Charts."
+      },
+      {
+        "target": "rule-4-47",
+        "relation": "incoming",
+        "reason": "The Commonwealth Tank and Gun Characteristics Chart directs readers here for definitions."
+      },
+      {
+        "target": "rule-11-1",
+        "relation": "incoming",
+        "reason": "The seven Land Unit Combat characteristics are referred here."
+      },
+      {
+        "target": "rule-3-4",
+        "relation": "context",
+        "reason": "Individual types qualify the general characteristics, including emplaced guns without Vulnerability."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The reading copy runs CPA and Barrage together. The scan starts a separate italic label for Barrage Rating. The scan continues Armor Protection and Maximum TOE Strength across the reading copy’s paragraph breaks. No separate September §3.5 entry follows the §3.4 clarification before §4.3."
+    ],
+    "issues": [],
+    "review": null
+  },
+  "addendum-3-4": {
+    "author": "unit-types-source-reader",
+    "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+    "readings": [
+      {
+        "id": "clarification",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          409,
+          210,
+          428
+        ],
+        "verbatim": "[3.4] (clarification) Coast Defense Guns. There are three types of coast defense guns in CNA:",
+        "confidence": "high"
+      },
+      {
+        "id": "nominal",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          431,
+          210,
+          493
+        ],
+        "verbatim": "A. In name only: A number of units possess the title of Coastal Defense Artillery that are nothing of the sort. These may be distinguished by the fact that their guns possess CPA’s of 15. They were simply artillery units (theoretically) assigned to a coastal defense role. They may contain any type of artillery.",
+        "confidence": "high"
+      },
+      {
+        "id": "sited",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          497,
+          210,
+          542
+        ],
+        "verbatim": "B. Sited Guns: These units and/or TOE Strength Points possess a CPA of “0+.” This indicates that while the guns did not possess organic transport, had transport been available, the guns could have been moved with little trouble.",
+        "confidence": "high"
+      },
+      {
+        "id": "emplaced",
+        "page": 45,
+        "column": 1,
+        "box_pt": [
+          36,
+          545,
+          210,
+          626
+        ],
+        "verbatim": "C. Emplaced Guns: The units and/or TOE Strength Points possess a CPA of “0.” This indicates that the guns have been “fixed” in revetments and may never be moved. Note that there were emplaced guns at Benghazi that are not represented in CNA due to their inability to fire at shoreward targets coupled with the game restriction as to how far west Commonwealth warships may operate.",
+        "confidence": "high"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "clarification",
+        "readings": [
+          "clarification"
+        ],
+        "modality": "definition",
+        "normalized": "Distinguish three types of coast defense guns in CNA.",
+        "scope": "At-press clarification of Coast Defense Guns",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "nominal",
+        "readings": [
+          "nominal"
+        ],
+        "modality": "definition",
+        "normalized": "Guns with CPA 15 identify ordinary artillery theoretically assigned a coastal role. Units bearing this title may contain any type of artillery.",
+        "scope": "A. In name only",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "sited",
+        "readings": [
+          "sited"
+        ],
+        "modality": "definition",
+        "normalized": "CPA 0+ on units and/or TOE Strength Points marks guns without organic transport. They could have moved with little trouble had transport been available.",
+        "scope": "B. Sited Guns",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "emplaced",
+        "readings": [
+          "emplaced"
+        ],
+        "modality": "definition",
+        "normalized": "CPA 0 on units and/or TOE Strength Points marks guns fixed in revetments.",
+        "scope": "C. Emplaced Guns",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "immobile",
+        "readings": [
+          "emplaced"
+        ],
+        "modality": "prohibition",
+        "normalized": "Emplaced guns can never move.",
+        "scope": "Emplaced Guns",
+        "actor": [
+          "Emplaced Guns"
+        ],
+        "timing": "Movement",
+        "preconditions": [
+          "CPA 0."
+        ],
+        "legal_choices": null,
+        "costs": null,
+        "effects": [
+          "Fixed in place."
+        ],
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      },
+      {
+        "id": "benghazi",
+        "readings": [
+          "emplaced"
+        ],
+        "modality": "commentary",
+        "normalized": "Some emplaced guns at Benghazi are omitted because they could not fire at shoreward targets and Commonwealth warships have a western operating limit.",
+        "scope": "Omitted Benghazi emplacements",
+        "actor": null,
+        "timing": null,
+        "preconditions": null,
+        "legal_choices": null,
+        "costs": null,
+        "effects": null,
+        "visibility": null,
+        "exceptions": null,
+        "confidence": "high"
+      }
+    ],
+    "cross_references": [
+      {
+        "target": "rule-3-4",
+        "relation": "explicit",
+        "reason": "The heading explicitly clarifies the Coastal Defense Guns paragraph."
+      },
+      {
+        "target": "rule-9-16",
+        "relation": "context",
+        "reason": "Stacking context for 0+ guns without current motorization."
+      },
+      {
+        "target": "rule-30-35",
+        "relation": "context",
+        "reason": "Emplaced guns and fire against ships."
+      },
+      {
+        "target": "rule-32-53",
+        "relation": "context",
+        "reason": "Motorization Points for 0+ guns in the separate §32 system."
+      }
+    ],
+    "addenda": [],
+    "discrepancies": [
+      "The printed heading reads “[3.4] (clarification) Coast Defense Guns.” The reading copy supplies an Addendum heading. The September §3.4 clarification concerns parenthesized strengths, a different passage."
+    ],
+    "issues": [
+      {
+        "id": "nominal-transport",
+        "reading": "nominal",
+        "description": "The clarification calls CPA 15 units ordinary artillery in a nominal coastal role without expressly restating the movement or Breakdown rules.",
+        "alternatives": [
+          "Apply ordinary artillery transport and Breakdown provisions to nominal units.",
+          "Apply the coastal Truck requirement and motorized Breakdown provision by designation even to CPA 15 units."
+        ],
+        "proposed": null,
+        "impact": "Determines transport and Breakdown treatment for nominal coastal units. Compare the Artillery and Coastal Defense Guns readings in rule-3-4.",
+        "addenda": [
+          "addendum-3-4"
+        ],
+        "disposition": null
+      }
+    ],
+    "review": null
+  }
+}
