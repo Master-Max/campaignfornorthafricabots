@@ -1,0 +1,106 @@
+{
+  "checked": "2026-12-19",
+  "scope": "The Campaign for North Africa, SPI 1979. Discovery and comparison only. No source accepted.",
+  "sources": [
+    {
+      "id": "spi-sep1979",
+      "role": "publisher-errata-transcription",
+      "url": "https://www.spigames.net/db_pages/ERR_CampaignforNorthAfrica.pdf",
+      "version": "September 1979, Russell Gifford PDF metadata dated 2015-08-02",
+      "sha256": "5db539e1fac4aea3ef152370fb732f1938307fe4b2d47ad93eb605db0a09f0fb",
+      "access": "Retrieved four text pages",
+      "layers": ["rules", "map", "charts", "scenarios", "units"],
+      "limits": "Later retyping of the corrections, distinct from at-press material. Verify against the printed errata before acceptance.",
+      "license": "No reuse grant established"
+    },
+    {
+      "id": "ia-cna",
+      "role": "same-scan-ocr",
+      "url": "https://archive.org/details/campaign-for-north-africa",
+      "version": "2021 upload, 192 pages",
+      "original_sha1": "7e82d39c6af2d1dead48f2dc7d238d56b299a487",
+      "files": [
+        {"url": "https://archive.org/download/campaign-for-north-africa/The%20Campaign%20for%20North%20Africa_djvu.xml", "sha1": "721aa3c794a0a4625de8031518526dbef12b972f"},
+        {"url": "https://archive.org/download/campaign-for-north-africa/The%20Campaign%20for%20North%20Africa_text.pdf", "sha1": "d783b7a8f751b8a8b8d021d24f37f7d666991720"}
+      ],
+      "access": "Both derivatives retrieved and matched archive metadata",
+      "layers": ["OCR", "word coordinates", "confidence"],
+      "limits": "Original matches local SHA-1. Scale coordinates per page. Recognition is fallible.",
+      "license": "No reuse grant established"
+    },
+    {
+      "id": "spigames-v10",
+      "role": "same-scan-booklets",
+      "url": "https://www.spigames.net/PDFv10/CNA_LandGameRules.pdf",
+      "version": "PDFv10",
+      "files": [
+        {"url": "https://www.spigames.net/PDFv10/CNA_LandGameRules.pdf", "sha256": "b362870368b9fb8abe6918195fdcf878d4a8041c557b835b9a1bdde3c8b76e99", "local_pages": [1,47]},
+        {"url": "https://www.spigames.net/PDFv10/CNA_AirGameRules.pdf", "sha256": "9e11678e26269525c25fd276a760e827a7cc738b987b39e89fe14295a7164cf4", "local_pages": [48,95]}
+      ],
+      "access": "Both retrieved",
+      "layers": ["rules", "counter guides"],
+      "limits": "No text layer. Corresponding page renders matched at 36 dpi grayscale.",
+      "license": "No reuse grant established"
+    },
+    {
+      "id": "tonicebrian",
+      "role": "community-ocr",
+      "url": "https://github.com/tonicebrian/TheCampaignForNorthAfrica/tree/75a037f27346a7cd920a765a2f3cae965b1e07a3/sections",
+      "version": "75a037f27346a7cd920a765a2f3cae965b1e07a3",
+      "sample": "https://raw.githubusercontent.com/tonicebrian/TheCampaignForNorthAfrica/75a037f27346a7cd920a765a2f3cae965b1e07a3/sections/section-52.adoc",
+      "access": "Tree and section 52 inspected",
+      "layers": ["numbered text", "cross-references"],
+      "limits": "Author cites SPI Games PDFv2 OCR. The same revision is used by Living Rules.",
+      "license": "No license file found at this revision"
+    },
+    {
+      "id": "cna-living-rules",
+      "role": "community-data-and-rulings",
+      "url": "https://github.com/basmith7/cna/tree/c8769224721feb252cef530a2099cb44efbd6f28/data",
+      "version": "c8769224721feb252cef530a2099cb44efbd6f28",
+      "site": "https://basmith.net/cna/",
+      "limitations_url": "https://github.com/basmith7/cna/issues/200",
+      "provenance": "https://github.com/basmith7/cna/blob/c8769224721feb252cef530a2099cb44efbd6f28/tools/sources.json",
+      "dependencies": ["ia-cna", "tonicebrian", "spi-sep1979", "vassal-cna"],
+      "access": "Public repository archived 2026-11-12, last commit 2026-11-09",
+      "layers": ["case IDs", "tables", "errata overlays", "map", "organization and arrival", "scenarios", "community rulings"],
+      "limits": "Derived data with open reading questions. Errata index covers applied changes only. Map shares VASSAL lineage.",
+      "license": "Declared CC0-1.0 for data, CC BY-SA 4.0 for rules, rulings and docs, MIT for code, only to extent of contributor rights"
+    },
+    {
+      "id": "vassal-cna",
+      "role": "community-corrected-edition",
+      "url": "https://vassalengine.org/library/projects/The_Campaign_for_North_Africa_The_Desert_War_1940-43",
+      "version": "2.1.0, published 2025-08-24",
+      "download": "https://obj.vassalengine.org/gls/9/4/CNAv2.1.0.vmod",
+      "sha256": "94a4c686840e31d76dc4408382aceb8724092d60554e75f92a03936552cc626a",
+      "members": [
+        {"name": "Rules_Land_07-2021.pdf", "sha256": "78256d7dd4327216d75aaae0ce8b6980c052ceb81e04706bf1036f6d6546e270", "text_pages": 48, "pages": 48},
+        {"name": "Rules_Air&Logistics_07-2021.pdf", "sha256": "af662fee906210c04c8b41a3d47f10139848b7b13f464b976c5ce74d9563959f", "text_pages": 28, "pages": 28},
+        {"name": "Rules_Scenarios_07-2021.pdf", "sha256": "bf805da22221f10dcdb89cbbe9dda5ff862ccafdfe291f3a6bdb43b9d26940f6", "text_pages": 12, "pages": 18}
+      ],
+      "access": "Retrieved and checked release digest. ZIP contents inspected without execution.",
+      "layers": ["corrected rules", "scenario book", "redrawn map", "counters", "charts"],
+      "limits": "Integrates changes. Covers dated July 2021. Library lists game year 1978. Identify by title, publisher and BGG 4815.",
+      "license": "No module content reuse grant established"
+    },
+    {
+      "id": "friend-or-foe",
+      "role": "community-forms-and-house-rules",
+      "url": "https://friendorfoe.com/war/cfna/",
+      "version": "Master 6.2 and live scenario sheets",
+      "corrected_directory": "https://friendorfoe.com/d/CfNA/",
+      "sheets": {
+        "master": "https://docs.google.com/spreadsheets/d/1urmt8acXCOZq9WuXBI8-4RxK3NPG2Tg_A5wWUFHzIzE/edit?usp=sharing",
+        "campaign_allies": "https://docs.google.com/spreadsheets/d/1c7FoyY8qjqFw_oa3iaT94BZl2XFhjegHxGLh7t1Xj2s/edit?usp=sharing",
+        "campaign_axis": "https://docs.google.com/spreadsheets/d/12u5HLB_FNOj2mykVmyTIqWnUmQN4hwBWktG3_PwXFYI/edit?usp=sharing",
+        "crusader_allies": "https://docs.google.com/spreadsheets/d/1eJ1qO-AgJ4b3PvOgVxNA2v803Ou_j-Ex85w1YaGLEhY/edit?usp=sharing",
+        "crusader_axis": "https://docs.google.com/spreadsheets/d/1MGQy_O_WikzOm1c7BSsgKQ2xq5Ue3Nm_NF8RgyTOrM4/edit?usp=sharing"
+      },
+      "access": "Landing page and five sheet titles verified. Corrected PDF directory inaccessible during check.",
+      "layers": ["log forms", "scenario starts", "house rules"],
+      "limits": "Cells and formulas not validated. Harman also updated VASSAL 2.1.",
+      "license": "Site states CC BY-SA 4.0 except where noted. External file rights unverified."
+    }
+  ]
+}
