@@ -1,0 +1,106 @@
+{
+  "reader": "b",
+  "page": 97,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "43699c78d13ce5e95bd3342e3153692ce26f4f5e3f613c3debc50b28c0749000",
+  "charts": {
+    "7.2": {
+      "title": "[7.2] INITIATIVE RATINGS CHART",
+      "groups": [],
+      "columns": [
+        "Player",
+        "Situation",
+        "Initiative Rating"
+      ],
+      "rows": [
+        [
+          "Commonwealth",
+          "Game-Turns 1 thru 42 incl.",
+          "3"
+        ],
+        [
+          "Commonwealth",
+          "Game-Turns 43 thru 90 incl.",
+          "4"
+        ],
+        [
+          "Commonwealth",
+          "Game-Turns 91 thru 111 incl.",
+          "5"
+        ],
+        [
+          "Axis",
+          "Rommel counter on the Game-Maps*",
+          "6"
+        ],
+        [
+          "Axis",
+          "German land combat units but no Rommel counter on the Game-Maps*",
+          "3"
+        ],
+        [
+          "Axis",
+          "No German combat units or Rommel counter on the Game-Maps*",
+          "1"
+        ]
+      ],
+      "notes": [
+        "*The Holding Boxes on Game-Map A for Tripoli/Tunisia region are not part of the Game-Maps for this purpose."
+      ],
+      "uncertainties": []
+    },
+    "9.4": {
+      "title": "[9.4] STACKING POINT VALUES",
+      "groups": [
+        "Unit Equivalent"
+      ],
+      "columns": [
+        "Full",
+        "Shell",
+        "Stacking Point Value"
+      ],
+      "rows": [
+        [
+          "Division",
+          "-",
+          "5"
+        ],
+        [
+          "Super* Brigade",
+          "Division",
+          "3"
+        ],
+        [
+          "(Standard) Brigade, Battle Group",
+          "-",
+          "2"
+        ],
+        [
+          "Battalion",
+          "Any Brigade Battle-Group",
+          "1"
+        ],
+        [
+          "Company",
+          "Battalion, HQ any attached units",
+          "0"
+        ],
+        [
+          "Truck Points in Convoy",
+          "-",
+          "½ for ea. 5 or fraction thereof†"
+        ],
+        [
+          "Replacement Points",
+          "-",
+          "1 for ea. 5 or fraction thereof"
+        ]
+      ],
+      "notes": [
+        "*Term coined in order to distinguish those brigades which were in effect, infantry-light divisions from ‘standard’ brigades.",
+        "†Only comes into play when determining Road/Track CP movement cost applicability."
+      ],
+      "uncertainties": []
+    }
+  }
+}
