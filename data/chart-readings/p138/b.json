@@ -1,0 +1,438 @@
+{
+  "reader": "b",
+  "page": 138,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "2edc1b08eb3a9f2bd8affac326211b354061a5881d94da802f7784340afd653d",
+  "charts": {
+    "4.47": {
+      "title": "COMMONWEALTH TANK AND GUN CHARACTERISTICS CHART",
+      "groups": [
+        {
+          "label": "Tank Weapon Systems",
+          "first_row": 1,
+          "last_row": 14
+        },
+        {
+          "label": "Artillery",
+          "first_row": 15,
+          "last_row": 26
+        },
+        {
+          "label": "Anti-tank",
+          "first_row": 27,
+          "last_row": 30
+        },
+        {
+          "label": "Anti-air",
+          "first_row": 31,
+          "last_row": 32
+        }
+      ],
+      "columns": [
+        "Type",
+        "CPA",
+        "AA",
+        "Barrage",
+        "Anti-Armor",
+        "Vul",
+        "Armor Prtctn",
+        "Close Assault Off/Def",
+        "Fuel Rate",
+        "BAR*"
+      ],
+      "rows": [
+        [
+          "A9 Cruiser",
+          "25",
+          "1",
+          "–",
+          "3",
+          "–",
+          "1",
+          "3/3",
+          "2",
+          "1R"
+        ],
+        [
+          "A10 Cruiser",
+          "15",
+          "1",
+          "–",
+          "3",
+          "–",
+          "2",
+          "3/3",
+          "2",
+          "1R"
+        ],
+        [
+          "A13 Cruiser",
+          "30",
+          "0",
+          "–",
+          "3",
+          "–",
+          "2",
+          "2/3",
+          "2",
+          "1R"
+        ],
+        [
+          "Churchill II",
+          "15",
+          "1",
+          "–",
+          "6",
+          "–",
+          "7",
+          "5/6",
+          "7",
+          "0"
+        ],
+        [
+          "Crusader Mk.I",
+          "25",
+          "1",
+          "–",
+          "3",
+          "–",
+          "3",
+          "3/4",
+          "3",
+          "1R"
+        ],
+        [
+          "Crusader Mk.II",
+          "25",
+          "1",
+          "–",
+          "3",
+          "–",
+          "4",
+          "4/4",
+          "3",
+          "1R"
+        ],
+        [
+          "Crusader Mk.III",
+          "25",
+          "1",
+          "–",
+          "6",
+          "–",
+          "4",
+          "4/5",
+          "3",
+          "1R"
+        ],
+        [
+          "Grant M3*",
+          "20",
+          "1",
+          "–",
+          "7",
+          "–",
+          "4",
+          "6/5",
+          "7",
+          "0"
+        ],
+        [
+          "Mark VI Light",
+          "35",
+          "1",
+          "–",
+          "0",
+          "–",
+          "1",
+          "2/2",
+          "1",
+          "0"
+        ],
+        [
+          "Matilda Mk.II",
+          "15",
+          "0",
+          "–",
+          "3",
+          "–",
+          "6",
+          "3/4",
+          "3",
+          "1R"
+        ],
+        [
+          "Sherman*",
+          "20",
+          "1",
+          "–",
+          "6",
+          "–",
+          "6",
+          "5/5",
+          "6",
+          "0"
+        ],
+        [
+          "Stuart M3*",
+          "35",
+          "1",
+          "–",
+          "4",
+          "–",
+          "3",
+          "4/4",
+          "4",
+          "0"
+        ],
+        [
+          "Valentine Mk.II",
+          "15",
+          "0",
+          "–",
+          "3",
+          "–",
+          "5",
+          "3/4",
+          "3",
+          "0"
+        ],
+        [
+          "Scorpion†",
+          "25",
+          "0",
+          "–",
+          "0",
+          "–",
+          "7",
+          "0/(2)",
+          "3",
+          "1L"
+        ],
+        [
+          "18-pounder Gun",
+          "15",
+          "–",
+          "7",
+          "(2)",
+          "4",
+          "–",
+          "0/1",
+          "1",
+          "–"
+        ],
+        [
+          "18/25-pounder Gun",
+          "15",
+          "–",
+          "8",
+          "2",
+          "5",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "25-pounder Gun",
+          "15",
+          "–",
+          "8",
+          "5",
+          "6",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "4.5” Gun",
+          "15",
+          "–",
+          "11",
+          "1",
+          "9",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "5.5” Gun/Howitzer",
+          "15",
+          "–",
+          "15",
+          "1",
+          "7",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "60-pounder Gun",
+          "15",
+          "–",
+          "12",
+          "1",
+          "7",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "SP 25-pounder Gun‡",
+          "15",
+          "–",
+          "8",
+          "4",
+          "3",
+          "5",
+          "2/1",
+          "3",
+          "2R"
+        ],
+        [
+          "3.7” Howitzer",
+          "15",
+          "–",
+          "7",
+          "0",
+          "3",
+          "–",
+          "0/0",
+          "1",
+          "–"
+        ],
+        [
+          "4.5” Howitzer",
+          "15",
+          "–",
+          "9",
+          "0",
+          "3",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "6” Howitzer",
+          "15",
+          "–",
+          "15",
+          "1",
+          "5",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "155mm Howitzer",
+          "15",
+          "–",
+          "15",
+          "1",
+          "6",
+          "–",
+          "1/0",
+          "1",
+          "–"
+        ],
+        [
+          "105mm SP Howitzer‡",
+          "20",
+          "1",
+          "9",
+          "2",
+          "4",
+          "4",
+          "2/3",
+          "3",
+          "0"
+        ],
+        [
+          "2-pounder",
+          "15",
+          "–",
+          "–",
+          "4",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "6-pounder",
+          "15",
+          "–",
+          "–",
+          "7",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "17-pounder",
+          "15",
+          "–",
+          "–",
+          "13",
+          "2",
+          "–",
+          "1/1",
+          "1",
+          "–"
+        ],
+        [
+          "SP 6-pounder‡",
+          "20",
+          "–",
+          "–",
+          "7",
+          "2",
+          "1",
+          "2/2",
+          "1",
+          "1L"
+        ],
+        [
+          "Light AA (Bofors 40mm)",
+          "15",
+          "1",
+          "–",
+          "(1)",
+          "2",
+          "–",
+          "(1)/(1)",
+          "1",
+          "–"
+        ],
+        [
+          "Heavy AA (3.7”)",
+          "15",
+          "4",
+          "–",
+          "(7)",
+          "2",
+          "–",
+          "(1)/(1)",
+          "1",
+          "–"
+        ]
+      ],
+      "notes": [
+        "CPA = Capability Point Allowance. AA = Anti-air Rating in points. Barrage = Barrage Rating in points. Anti-armor = Anti-armor Rating in points. Vul = Vulnerability Rating in points. Armor Protection = Armor Protection Rating in points. Close Assault Off/Def = Respectively, the Offensive and Defensive Close Assault Ratings in points. Fuel Rate = In points. BAR = Breakdown Adjustment Rating in number of column shifts to the left (L) or right (R) or none (0) when determining breakdown for these vehicles. – = Not applicable or zero. ( ) = May not use this rating if there are any units in the hex that possess Ammo and non-parenthesized numbers for that rating. Note that replacement points do not prevent the unit from using this rating.",
+        "*US tank. This affects solely the number of tanks that may be contained by a Commonwealth tank battalion-equivalent.",
+        "† = These are mineclearing tanks based on a modified Valentine chassis. They are treated as engineer units for all entering and clearing of minefields purposes. (see Section 26.0). They do not arrive via the Commonwealth Production schedule but rather as the complement of two tank battalions returning (from refitting) in October of 1942 (the tanks start with these units in the El Alamein scenarios, Section 63.0). The British also developed the Baron (based on a Matilda chassis) and finally the Crab (based on a Sherman chassis) as minefield clearing tanks. The current British Scorpion is a tracked armored reconnaissance vehicle that bears no resemblence to its namesake.",
+        "‡ = This self-propelled 25-pounder was also known as the “Bishop” (the British fielded a later design for a self-propelled 25-pounder that was known as the “Sexton”). The self-propelled 105mm Howitzer was also known as the “Priest” (the term apparently stemming from its pulpit-shaped anti-aircraft machinegun mount). The self-propelled 6-pounder was also known as the “Deacon”."
+      ],
+      "uncertainties": []
+    }
+  }
+}
