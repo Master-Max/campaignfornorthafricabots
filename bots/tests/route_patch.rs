@@ -1,7 +1,7 @@
 #[path = "../examples/route_patch.rs"]
 mod host;
 
-use cna_bots::Intent;
+use cna_bots::{stop_status::StopStatus, Intent};
 use cna_engine::{
     protocol::Reject,
     referee::{
@@ -144,6 +144,7 @@ fn hidden_dice_change_breakdown_only_after_identical_authorized_orders() {
         let (scenario, patch) = setup(A10Cruiser, "B1219", 30, 6, dice);
         let mut game = StopReferee::new(scenario.clone());
         assert_eq!(game.view("other"), Err(Reject::WrongSeat));
+        assert_eq!(host::observe(&game, "other"), Err(Reject::WrongSeat));
         let before = game.view(OWNER).unwrap();
         let intent = patch.plan(&before.movement, "B1225");
         if let Some((view, plan)) = &first {
@@ -175,6 +176,20 @@ fn hidden_dice_change_breakdown_only_after_identical_authorized_orders() {
         assert_eq!(game.history().len(), 1);
         let replay = StopReferee::replay(scenario, game.history(), 1).unwrap();
         assert_eq!(replay.view(OWNER).unwrap(), after);
+        for settled in [&game, &replay] {
+            assert_eq!(host::observe(settled, "other"), Err(Reject::WrongSeat));
+            assert_eq!(
+                host::observe(settled, OWNER),
+                Ok(StopStatus {
+                    hex: "B1225".into(),
+                    mobile: 1 - broken,
+                    broken,
+                    remaining_half_cp: 6,
+                    usable_half_cp: if broken == 0 { 6 } else { 0 },
+                    segment_closed: true,
+                })
+            );
+        }
         first = Some((before, intent));
     }
 }

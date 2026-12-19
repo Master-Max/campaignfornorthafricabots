@@ -85,6 +85,22 @@ impl PublicPatch {
     }
 }
 
+/// Project only the authenticated seat's view into the bot's input.
+pub fn observe(
+    game: &StopReferee,
+    seat: &str,
+) -> Result<cna_bots::stop_status::StopStatus, Reject> {
+    let view = game.view(seat)?;
+    Ok(cna_bots::stop_status::StopStatus {
+        usable_half_cp: view.usable_half_cp(),
+        remaining_half_cp: view.movement.remaining_half_cp,
+        mobile: view.tank.mobile,
+        broken: view.tank.broken,
+        segment_closed: view.movement.segment_closed,
+        hex: view.movement.hex,
+    })
+}
+
 pub fn submit(
     game: &mut StopReferee,
     seat: &str,
@@ -122,8 +138,10 @@ pub fn main() {
             let replay =
                 StopReferee::replay(scenario, game.history(), after.movement.revision).unwrap();
             assert_eq!(replay.view(OWNER).unwrap(), after);
+            let status = observe(&game, OWNER).unwrap();
+            assert_eq!(observe(&replay, OWNER).unwrap(), status);
             println!(
-                "{profile:?} {intent:?} spent {} fuel, replay matched",
+                "{profile:?} {intent:?} spent {} fuel, {status:?}, replay matched",
                 receipt.movement.spent_fuel
             );
         } else {

@@ -1,7 +1,7 @@
 #[path = "../examples/support/stop.rs"]
 mod host;
 
-use cna_bots::Intent;
+use cna_bots::{stop_status::StopStatus, Intent};
 use cna_engine::{
     protocol::{Reject, Tank},
     referee::StopReferee,
@@ -16,6 +16,7 @@ fn identical_decision_straddles_singleton_exception_and_replays() {
     for (pair, broken) in [([5, 5], 0), ([5, 6], 1)] {
         let scenario = setup(pair);
         let mut game = StopReferee::new(scenario.clone());
+        assert_eq!(host::observe(&game, "other"), Err(Reject::WrongSeat));
         let before = game.view(OWNER).unwrap();
         assert_eq!(before, initial);
         assert_eq!(paper(&game, OWNER), Ok(None));
@@ -87,6 +88,21 @@ fn identical_decision_straddles_singleton_exception_and_replays() {
         assert_eq!(game.history(), committed);
         let replay = StopReferee::replay(scenario, game.history(), 1).unwrap();
         assert_eq!(replay.view(OWNER).unwrap(), after);
+        for settled in [&game, &replay] {
+            assert_eq!(paper(settled, OWNER), paper(&game, OWNER));
+            assert_eq!(host::observe(settled, "other"), Err(Reject::WrongSeat));
+            assert_eq!(
+                host::observe(settled, OWNER),
+                Ok(StopStatus {
+                    hex: "B1225".into(),
+                    mobile: 1 - broken,
+                    broken,
+                    remaining_half_cp: 6,
+                    usable_half_cp: if broken == 0 { 6 } else { 0 },
+                    segment_closed: true,
+                })
+            );
+        }
         assert_eq!(replay.history(), committed);
     }
 }

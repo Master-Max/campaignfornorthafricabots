@@ -38,6 +38,22 @@ pub fn plan(view: &View, goal: &str) -> Intent<'static> {
     choose(observation, &ClearRoute { hexes, totals }, goal)
 }
 
+/// Project only the authenticated seat's view into the bot's input.
+pub fn observe(
+    game: &StopReferee,
+    seat: &str,
+) -> Result<cna_bots::stop_status::StopStatus, Reject> {
+    let view = game.view(seat)?;
+    Ok(cna_bots::stop_status::StopStatus {
+        usable_half_cp: view.usable_half_cp(),
+        remaining_half_cp: view.movement.remaining_half_cp,
+        mobile: view.tank.mobile,
+        broken: view.tank.broken,
+        segment_closed: view.movement.segment_closed,
+        hex: view.movement.hex,
+    })
+}
+
 pub fn submit(
     game: &mut StopReferee,
     seat: &str,
@@ -63,12 +79,11 @@ pub fn submit(
 /// Only the owner may project the committed breakdown onto a fresh sheet.
 /// The count column measures vehicles. The referee reports TOE points.
 pub fn paper(game: &StopReferee, seat: &str) -> Result<Option<[String; 3]>, Reject> {
-    let view = game.view(seat)?;
-    Ok((view.tank.broken > 0).then(|| {
+    Ok(game.repair(seat)?.map(|entry| {
         [
-            format!("vehicles.01.location={}", view.movement.hex),
-            "vehicles.01.type=Tank".into(),
-            "vehicles.01.state=Broken down".into(),
+            format!("vehicles.01.location={}", entry.location),
+            format!("vehicles.01.type={}", entry.vehicle_type),
+            format!("vehicles.01.state={}", entry.state),
         ]
     }))
 }

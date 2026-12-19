@@ -20,7 +20,7 @@ fn main() {
             assert_eq!(previous_input, &input);
             assert_eq!(previous_intent, &intent);
         }
-        let receipt = submit(&mut game, OWNER, &intent).unwrap().unwrap();
+        submit(&mut game, OWNER, &intent).unwrap().unwrap();
         let after = game.view(OWNER).unwrap();
         assert_eq!(
             submit(&mut game, OWNER, &intent),
@@ -30,6 +30,8 @@ fn main() {
         let replay =
             StopReferee::replay(scenario, game.history(), after.movement.revision).unwrap();
         assert_eq!(replay.view(OWNER).unwrap(), after);
+        let status = host::observe(&game, OWNER).unwrap();
+        assert_eq!(host::observe(&replay, OWNER).unwrap(), status);
         assert!(replay.history() == game.history());
         if paper {
             if let Some(fields) = host::paper(&game, OWNER).unwrap() {
@@ -40,7 +42,7 @@ fn main() {
         } else {
             println!(
                 "{}: {} mobile, {} broken (TOE SP). Duplicate rejected unchanged. Replay matched.",
-                receipt.movement.after.hex, receipt.tank.mobile, receipt.tank.broken
+                status.hex, status.mobile, status.broken
             );
         }
         first = Some((input, intent));
