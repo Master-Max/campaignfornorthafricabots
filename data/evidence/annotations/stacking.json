@@ -76,7 +76,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 16 defines stacking and terrain capacity for hexes. §8.87 on the same page exempts the Tripoli/Tunisia and In Transit boxes. §32.9 and §47.81 (printed 42.81) waive only route restrictions.",
+      "digest": "95ee8638896d76cefcd1ab9914fd07ae789b87ed11925588b7495e27d08a82d4"
+    }
   },
   "rule-9-1": {
     "author": "s09-stacking-first-reader",
@@ -122,7 +128,13 @@
       "The heading is in capitals in print and title case in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 16 column 3 confirms the heading and its scope. No operative rule is added.",
+      "digest": "84ec97579b0be320e69a2d54a8151321a3c647f2803e87718ecc8fc423e0c3bb"
+    }
   },
   "rule-9-11": {
     "author": "s09-stacking-first-reader",
@@ -198,7 +210,13 @@
       "Counter addenda on p. 46, section 7C, supply the missing “1” Stacking Point indicator for the 61st Heavy AA counter."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 16 gives the face value and the 1/8 Panzer Battalion example. P. 46 counter correction 7C supplies the missing 1 on the 61st Heavy AA counter.",
+      "digest": "8b9ceb2553823568ea7e523147d5711417f31afbadc139fab6230b4864774103"
+    }
   },
   "rule-9-12": {
     "author": "s09-stacking-first-reader",
@@ -317,7 +335,13 @@
       "PDF p. 46 counter addenda distinguish the missing closing parenthesis on the 5th Light Panzer Division (4D) from the intentional lack of parentheses on the 5th and 4/10 Army counters (2A)."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "changes_requested",
+      "notes": "The p. 16–17 continuation and three clauses agree. Correct the discrepancy note. P. 46 counter addenda 2A names 54 Ter (Derna) and 4/10 Army as intentionally unparenthesized. The 5th Light Panzer Division in 4D lacks a closing parenthesis.",
+      "digest": "50ac73f264220fb54124adedb4877f8bfe883718e0798fcad2f92fed45ddeae2"
+    }
   },
   "rule-9-13": {
     "author": "s09-stacking-first-reader",
@@ -389,7 +413,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 distinguishes organizational capacity from manpower and gives 5 for a full division even when component values exceed 5. P. 97 row 1 agrees.",
+      "digest": "4e93fd5753817f8b947450cae18abc35f060df13f7f3a2591a5a9efa46ecd433"
+    }
   },
   "rule-9-14": {
     "author": "s09-stacking-first-reader",
@@ -585,7 +615,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 gives informational markers and all air units no value. The clause preserves that distinction from counters bearing a printed zero.",
+      "digest": "34f40fc97802b8e1409a4fb11b6cc407f9fadbae61eec4d00aee517b3ab613a5"
+    }
   },
   "rule-9-16": {
     "author": "s09-stacking-first-reader",
@@ -856,7 +892,13 @@
         "disposition": null
       }
     ],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve the incomplete third paragraph and the September letter correction. Add the competing eligibility tests on p. 64. §46.11 uses the AA symbol as in §9.16, while §46.17 specifies only AA Points. Note 1 on p. 70 uses broader wording. The Major City, strip and airfield allowances agree.",
+      "digest": "7cab5eb7bd6ab669b050b3806a71e40c83beb337bf4c41b2429f5175c2137ee5"
+    }
   },
   "rule-9-2": {
     "author": "s09-stacking-first-reader",
@@ -928,7 +970,13 @@
       "The heading is in capitals in print and title case in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 column 1 confirms the heading. Its scope introduces the equivalents without imposing a size test of its own.",
+      "digest": "716cdf55ceedcfddd2a1a1eb4fa02095e242e7207864032dac50a6ac3c58f164"
+    }
   },
   "rule-9-21": {
     "author": "s09-stacking-first-reader",
@@ -1151,7 +1199,13 @@
       "The unusual spelling “organizatioinal” in the reading copy is visible in the scan."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 confirms the Italian regimental equivalence, contrasting British 7th examples and printed-value lookup against §9.4. The unusual spelling is visible.",
+      "digest": "249e7b49b5c44227954b8997f63480978c39b50cc767466b7f859f184ea394b3"
+    }
   },
   "rule-9-23": {
     "author": "s09-stacking-first-reader",
@@ -1217,7 +1271,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 identifies the infantry and tank battalion equivalent and advises checking the value when titles mislead.",
+      "digest": "2bc30144e0000c7b77e47e3383c2acb022dba97442f7e134dfff464310798bea"
+    }
   },
   "rule-9-24": {
     "author": "s09-stacking-first-reader",
@@ -1462,7 +1522,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "changes_requested",
+      "notes": "Record the timing conflict with §9.32 as an issue. Does “may ever be stacked” bar a sixth qualifying zero-point unit passing through, or only when movement ceases? The combined five, parent exceptions, Major City exception and empty HQ agree with p. 17.",
+      "digest": "97961517bb56781c1f54054d3a118d29ac5edf0cba6e22f356527ffa079fcb19"
+    }
   },
   "rule-9-26": {
     "author": "s09-stacking-first-reader",
@@ -1648,7 +1714,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 supports ≤ 1/2 for divisions, < 2/3 for brigades, < 1/2 for ordinary battalions and < 1/4 for artillery. The two-battalion exception requires both attached and at least one non-shell. Independent battalions do not enter the division example.",
+      "digest": "62e7abe08805065d8b8f019b544d10b9d3876180446371a15417f7c4090ada23"
+    }
   },
   "rule-9-27": {
     "author": "s09-stacking-first-reader",
@@ -1724,7 +1796,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 excludes shells from qualifying subordinates. Only one of three brigades qualifies in the example. The §9.26 two-battalion exception is preserved.",
+      "digest": "7d7ff1ed299761d77c191d5bae1cdd17dcca7242353daa6c92e227475f631d9b"
+    }
   },
   "rule-9-28": {
     "author": "s09-stacking-first-reader",
@@ -1849,7 +1927,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 applies the one-level reduction to Close Assault differentiation and all size tests. All three transitions agree. The separate p. 97 division shell entry gives 3 points.",
+      "digest": "200dc40f1a1f8d37ad017d33315490b9af50a3713fd77aaeaadb31a1173ab616"
+    }
   },
   "rule-9-29": {
     "author": "s09-stacking-first-reader",
@@ -1954,7 +2038,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 excludes first-line attached trucks from size and route space. Unattached convoys count only for road space. The p. 97 dagger limits the rate to route cost eligibility. §32.9 and §47.81 waive route limits under abstract logistics. §3.62 protects numbers and types.",
+      "digest": "b436f53a599d3d61ec54c92338ed420f39a308001fccc390b2a3f426fd79df20"
+    }
   },
   "rule-9-3": {
     "author": "s09-stacking-first-reader",
@@ -2067,7 +2157,13 @@
       "The heading is in capitals in print and title case in the reading copy."
     ],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 confirms both endpoints, motorized route passage and involuntary retreat. P. 45 §32.9 and p. 65 printed §42.81 (indexed §47.81) waive route limits alone in the abstract rules.",
+      "digest": "03c2553730952b4b30bff6ff585f9c2b2b2fa30000424be6ebab56ddc8d404ce"
+    }
   },
   "rule-9-31": {
     "author": "s09-stacking-first-reader",
@@ -2235,7 +2331,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "changes_requested",
+      "notes": "Preserve the two express exceptions, but cross-link the unresolved §9.25 “may ever be stacked” limit on zero-point companies and batteries. The all-stopped test also remains in tension with §9.31. Do not settle transient occupancy by implication.",
+      "digest": "b9b3cdd73d0b858ec83a4f966595f64a7157a3cb810a38f34044a18597c83137"
+    }
   },
   "rule-9-33": {
     "author": "s09-stacking-first-reader",
@@ -2509,7 +2611,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "changes_requested",
+      "notes": "Pp. 17 and 70 support the five-point instantaneous route test, separate convoys, bypass qualification and optional marker. Add the p. 36 conflict. §24.12 excludes construction units from route limits while §24.15 subjects them to all stacking rules. Include the parallel abstract waiver on p. 65, printed §42.81 (indexed §47.81).",
+      "digest": "f22314fddc1f3b48fdb5358b8733124ca726c4060899c964729294d0d97defe3"
+    }
   },
   "rule-9-34": {
     "author": "s09-stacking-first-reader",
@@ -2599,7 +2707,13 @@
     "addenda": [],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 bars splitting and recombining to evade §9.33 and identifies blocking Friendly units on either side of a track crossing. The restriction depends on the route limit, waived under §§32.9 and 47.81.",
+      "digest": "a12edad5d898f078971f4390142fa20d9b34988aba69e11e18b55f482f5dfc05"
+    }
   },
   "rule-9-35": {
     "author": "s09-stacking-first-reader",
@@ -2740,7 +2854,13 @@
     ],
     "discrepancies": [],
     "issues": [],
-    "review": null
+    "review": {
+      "reviewer": "s09-stacking-independent-scan-reader",
+      "at": "2026-12-19T16:07:52-05:00",
+      "outcome": "accepted",
+      "notes": "P. 17 confirms intermediate-hex checks, separate retreat paths and Stand for a blocked mandatory portion. P. 24 §15.82 permits ignoring the result or remainder in a major city and imposes 10% additional loss per unfulfilled mandatory hex.",
+      "digest": "e9a9791dc98c8053abcfa531983d8969111522be25687dc2788dce20fda053fe"
+    }
   },
   "rule-9-4": {
     "author": "s09-stacking-first-reader",
