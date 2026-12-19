@@ -39,6 +39,7 @@ pub mod route;
 pub mod secrets;
 pub mod setup;
 pub mod stacking;
+pub mod supply_plan;
 pub mod trucks;
 pub mod victory;
 pub mod water;
