@@ -1,0 +1,131 @@
+{
+  "sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "chunks": [
+    {
+      "category": "land-contents",
+      "first": 1,
+      "last": 3,
+      "file": "001-land-contents.pdf"
+    },
+    {
+      "category": "land",
+      "first": 4,
+      "last": 46,
+      "file": "004-land.pdf"
+    },
+    {
+      "category": "credits",
+      "first": 47,
+      "last": 47,
+      "file": "047-credits.pdf"
+    },
+    {
+      "category": "air-logistics-contents",
+      "first": 48,
+      "last": 49,
+      "file": "048-air-logistics-contents.pdf"
+    },
+    {
+      "category": "air",
+      "first": 50,
+      "last": 64,
+      "file": "050-air.pdf"
+    },
+    {
+      "category": "logistics",
+      "first": 65,
+      "last": 69,
+      "file": "065-logistics.pdf"
+    },
+    {
+      "category": "reference",
+      "first": 70,
+      "last": 73,
+      "file": "070-reference.pdf"
+    },
+    {
+      "category": "logistics-continued",
+      "first": 74,
+      "last": 75,
+      "file": "074-logistics-continued.pdf"
+    },
+    {
+      "category": "scenarios",
+      "first": 76,
+      "last": 88,
+      "file": "076-scenarios.pdf"
+    },
+    {
+      "category": "campaign-notes",
+      "first": 89,
+      "last": 90,
+      "file": "089-campaign-notes.pdf"
+    },
+    {
+      "category": "counter-guides",
+      "first": 91,
+      "last": 95,
+      "file": "091-counter-guides.pdf"
+    },
+    {
+      "category": "common-charts",
+      "first": 96,
+      "last": 111,
+      "file": "096-common-charts.pdf"
+    },
+    {
+      "category": "commonwealth-charts",
+      "first": 112,
+      "last": 143,
+      "file": "112-commonwealth-charts.pdf"
+    },
+    {
+      "category": "axis-charts",
+      "first": 144,
+      "last": 179,
+      "file": "144-axis-charts.pdf"
+    },
+    {
+      "category": "logs",
+      "first": 180,
+      "last": 181,
+      "file": "180-logs.pdf"
+    },
+    {
+      "category": "counters",
+      "first": 182,
+      "last": 187,
+      "file": "182-counters.pdf"
+    },
+    {
+      "category": "map-a",
+      "first": 188,
+      "last": 188,
+      "file": "188-map-a.pdf"
+    },
+    {
+      "category": "map-b",
+      "first": 189,
+      "last": 189,
+      "file": "189-map-b.pdf"
+    },
+    {
+      "category": "map-c",
+      "first": 190,
+      "last": 190,
+      "file": "190-map-c.pdf"
+    },
+    {
+      "category": "map-d",
+      "first": 191,
+      "last": 191,
+      "file": "191-map-d.pdf"
+    },
+    {
+      "category": "map-e",
+      "first": 192,
+      "last": 192,
+      "file": "192-map-e.pdf"
+    }
+  ]
+}
