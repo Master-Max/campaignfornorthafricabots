@@ -1,7 +1,9 @@
 //! Trusted host API. Never expose the referee or its audit record to a client.
 
+use crate::breakdown::{Stage, Vehicle, Weather};
 use crate::movement;
 use crate::protocol::{Move, Receipt, Reject, View, MAX_ID_BYTES, MAX_PATH_HEXES};
+use crate::protocol::{StopReceipt, StopView, Tank};
 use crate::route::Board;
 
 const BASIC_CPA: u32 = 15;
@@ -74,6 +76,83 @@ impl Scenario {
     }
 }
 
+impl Scenario {
+    fn authorize(&self, seat: &str) -> Result<(), Reject> {
+        if seat != self.owner {
+            return Err(Reject::WrongSeat);
+        }
+        Ok(())
+    }
+
+    fn prepare(
+        &self,
+        before: &View,
+        authenticated_seat: &str,
+        order: Move<'_>,
+    ) -> Result<(Record, u32), Reject> {
+        self.authorize(authenticated_seat)?;
+        if order.expected_revision != before.revision {
+            return Err(Reject::StaleRevision);
+        }
+        if before.segment_closed {
+            return Err(Reject::SegmentClosed);
+        }
+        let path = order.path;
+        if !(2..=MAX_PATH_HEXES).contains(&path.len()) || !path.iter().all(|id| valid_id(id)) {
+            return Err(Reject::InvalidPath);
+        }
+        if path[0] != before.hex {
+            return Err(Reject::WrongOrigin);
+        }
+
+        // §§8.0, 8.13, 8.31–33. Only the board can price a directed step.
+        let mut half_bp = 0_u32;
+        let mut costs = Vec::with_capacity(path.len() - 1);
+        for pair in path.windows(2) {
+            let cost = self
+                .board
+                .crossing(pair[0], pair[1])
+                .filter(|cost| cost.half_cp > 0 && pair[0] != pair[1])
+                .ok_or(Reject::UnsupportedEdge)?;
+            costs.push(cost.half_cp);
+            half_bp = half_bp
+                .checked_add(cost.half_bp)
+                .ok_or(Reject::InvalidCost)?;
+        }
+
+        // §§49.13–16. Quote once for the entire path against starting fuel.
+        let cost = movement::quote(&costs, RATE, STRENGTH).map_err(|_| Reject::InvalidCost)?;
+        let remaining_half_cp = before
+            .remaining_half_cp
+            .checked_sub(cost.half_cp)
+            .ok_or(Reject::OverBudget)?;
+        let onboard_fuel = before
+            .onboard_fuel
+            .checked_sub(cost.fuel)
+            .ok_or(Reject::InsufficientFuel)?;
+        let receipt = Receipt {
+            spent_half_cp: cost.half_cp,
+            spent_fuel: cost.fuel,
+            after: View {
+                revision: 1,
+                hex: path[path.len() - 1].to_owned(),
+                remaining_half_cp,
+                onboard_fuel,
+                segment_closed: true,
+            },
+        };
+        Ok((
+            Record {
+                seat: authenticated_seat.to_owned(),
+                expected_revision: order.expected_revision,
+                path: path.iter().map(|id| (*id).to_owned()).collect(),
+                receipt,
+            },
+            half_bp,
+        ))
+    }
+}
+
 /// Owned audit copy of the accepted intent, authenticated actor and outcome.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Record {
@@ -112,15 +191,8 @@ impl Referee {
             .map_or(&self.setup.initial, |r| &r.receipt.after)
     }
 
-    fn authorize(&self, seat: &str) -> Result<(), Reject> {
-        if seat != self.setup.owner {
-            return Err(Reject::WrongSeat);
-        }
-        Ok(())
-    }
-
     pub fn view(&self, authenticated_seat: &str) -> Result<View, Reject> {
-        self.authorize(authenticated_seat)?;
+        self.setup.authorize(authenticated_seat)?;
         Ok(self.current().clone())
     }
 
@@ -130,61 +202,11 @@ impl Referee {
     }
 
     pub fn submit(&mut self, authenticated_seat: &str, order: Move<'_>) -> Result<Receipt, Reject> {
-        self.authorize(authenticated_seat)?;
-        let before = self.current();
-        if order.expected_revision != before.revision {
-            return Err(Reject::StaleRevision);
-        }
-        if before.segment_closed {
-            return Err(Reject::SegmentClosed);
-        }
-        let path = order.path;
-        if !(2..=MAX_PATH_HEXES).contains(&path.len()) || !path.iter().all(|id| valid_id(id)) {
-            return Err(Reject::InvalidPath);
-        }
-        if path[0] != before.hex {
-            return Err(Reject::WrongOrigin);
-        }
-
-        // §§8.0, 8.13, 8.31–33. Only the board can price a directed step.
-        let mut costs = Vec::with_capacity(path.len() - 1);
-        for pair in path.windows(2) {
-            let cost = self
-                .setup
-                .board
-                .edge_cost(pair[0], pair[1])
-                .filter(|&cost| cost > 0 && pair[0] != pair[1])
-                .ok_or(Reject::UnsupportedEdge)?;
-            costs.push(cost);
-        }
-
-        // §§49.13–16. Quote once for the entire path against starting fuel.
-        let cost = movement::quote(&costs, RATE, STRENGTH).map_err(|_| Reject::InvalidCost)?;
-        let remaining_half_cp = before
-            .remaining_half_cp
-            .checked_sub(cost.half_cp)
-            .ok_or(Reject::OverBudget)?;
-        let onboard_fuel = before
-            .onboard_fuel
-            .checked_sub(cost.fuel)
-            .ok_or(Reject::InsufficientFuel)?;
-        let receipt = Receipt {
-            spent_half_cp: cost.half_cp,
-            spent_fuel: cost.fuel,
-            after: View {
-                revision: 1,
-                hex: path[path.len() - 1].to_owned(),
-                remaining_half_cp,
-                onboard_fuel,
-                segment_closed: true,
-            },
-        };
-        self.committed = Some(Record {
-            seat: authenticated_seat.to_owned(),
-            expected_revision: order.expected_revision,
-            path: path.iter().map(|id| (*id).to_owned()).collect(),
-            receipt: receipt.clone(),
-        });
+        let (record, _) = self
+            .setup
+            .prepare(self.current(), authenticated_seat, order)?;
+        let receipt = record.receipt.clone();
+        self.committed = Some(record);
         Ok(receipt)
     }
 
@@ -195,25 +217,158 @@ impl Referee {
         history: &[Record],
         terminal_revision: u64,
     ) -> Result<Self, ReplayError> {
-        if history.len() > 1 || history.len() as u64 != terminal_revision {
-            return Err(ReplayError::HistoryLength);
-        }
         let mut replay = Self::new(setup);
-        if let [record] = history {
-            if record.path.len() > MAX_PATH_HEXES {
-                return Err(ReplayError::Rejected(Reject::InvalidPath));
+        if let Some(record) = single_record(history, terminal_revision)? {
+            record.resubmit(|seat, order| replay.submit(seat, order))?;
+            if replay.history() != history {
+                return Err(ReplayError::OutcomeMismatch);
             }
-            let path: Vec<_> = record.path.iter().map(String::as_str).collect();
-            let receipt = replay
-                .submit(
-                    &record.seat,
-                    Move {
-                        expected_revision: record.expected_revision,
-                        path: &path,
-                    },
-                )
-                .map_err(ReplayError::Rejected)?;
-            if receipt != record.receipt {
+        }
+        Ok(replay)
+    }
+}
+
+fn single_record<T>(history: &[T], revision: u64) -> Result<Option<&T>, ReplayError> {
+    if history.len() > 1 || history.len() as u64 != revision {
+        return Err(ReplayError::HistoryLength);
+    }
+    Ok(history.first())
+}
+
+impl Record {
+    fn resubmit<T>(
+        &self,
+        submit: impl FnOnce(&str, Move<'_>) -> Result<T, Reject>,
+    ) -> Result<(), ReplayError> {
+        if self.path.len() > MAX_PATH_HEXES {
+            return Err(ReplayError::Rejected(Reject::InvalidPath));
+        }
+        let path: Vec<_> = self.path.iter().map(String::as_str).collect();
+        submit(
+            &self.seat,
+            Move {
+                expected_revision: self.expected_revision,
+                path: &path,
+            },
+        )
+        .map_err(ReplayError::Rejected)?;
+        Ok(())
+    }
+}
+
+/// Trusted fixture for one eligible non-HQ tank (§21.11, p. 45 addendum).
+/// Normal weather, neutral BAR, no prior movement or checks this stage.
+#[derive(Clone)]
+pub struct StopScenario {
+    movement: Scenario,
+    dice: [u8; 2],
+}
+
+impl StopScenario {
+    pub fn new(movement: Scenario, dice: [u8; 2]) -> Result<Self, crate::breakdown::Error> {
+        if !dice.iter().all(|face| (1..=6).contains(face)) {
+            return Err(crate::breakdown::Error::InvalidDie);
+        }
+        Ok(Self { movement, dice })
+    }
+}
+
+/// Host-only evidence. Keep the scripted pair independently for replay.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct StopRecord {
+    pub movement: Record,
+    pub dice: [u8; 2],
+    pub column: u8,
+    pub tank: Tank,
+}
+
+pub struct StopReferee {
+    setup: StopScenario,
+    committed: Option<StopRecord>,
+}
+
+impl StopReferee {
+    pub fn new(setup: StopScenario) -> Self {
+        Self {
+            setup,
+            committed: None,
+        }
+    }
+
+    fn current(&self) -> &View {
+        self.committed
+            .as_ref()
+            .map_or(&self.setup.movement.initial, |r| &r.movement.receipt.after)
+    }
+
+    pub fn view(&self, authenticated_seat: &str) -> Result<StopView, Reject> {
+        self.setup.movement.authorize(authenticated_seat)?;
+        Ok(StopView {
+            movement: self.current().clone(),
+            tank: self.committed.as_ref().map_or(
+                Tank {
+                    cumulative_half_bp: 0,
+                    mobile: STRENGTH,
+                    broken: 0,
+                },
+                |r| r.tank,
+            ),
+        })
+    }
+
+    /// Trusted audit access only. A pair is spent exactly when a record exists.
+    pub fn history(&self) -> &[StopRecord] {
+        self.committed.as_slice()
+    }
+
+    pub fn submit(
+        &mut self,
+        authenticated_seat: &str,
+        order: Move<'_>,
+    ) -> Result<StopReceipt, Reject> {
+        let (movement, half_bp) =
+            self.setup
+                .movement
+                .prepare(self.current(), authenticated_seat, order)?;
+        // §§21.23–27. Even the shortest legal route earns 4 BP, so this
+        // first stop always rolls once. Never roll on an intermediate entry.
+        let stop = Stage::new(Vehicle::TankNeutral, Weather::Normal, STRENGTH)
+            .and_then(|stage| stage.stop(half_bp))
+            .map_err(|_| Reject::InvalidCost)?;
+        let column = stop.roll_column().ok_or(Reject::InvalidCost)?;
+        let dice = self.setup.dice;
+        let result = stop.resolve(Some(dice)).map_err(|_| Reject::InvalidCost)?;
+        let tank = Tank {
+            cumulative_half_bp: result.next.half_bp(),
+            mobile: result.next.mobile(),
+            broken: result.broken,
+        };
+        let receipt = StopReceipt {
+            movement: movement.receipt.clone(),
+            tank,
+        };
+        self.committed = Some(StopRecord {
+            movement,
+            dice,
+            column,
+            tank,
+        });
+        Ok(receipt)
+    }
+
+    /// Recompute from the independently supplied pair, including checks where
+    /// different dice or columns break the same number of strength points.
+    pub fn replay(
+        setup: StopScenario,
+        history: &[StopRecord],
+        terminal_revision: u64,
+    ) -> Result<Self, ReplayError> {
+        let mut replay = Self::new(setup);
+        if let Some(record) = single_record(history, terminal_revision)? {
+            record
+                .movement
+                .resubmit(|seat, order| replay.submit(seat, order))?;
+            if replay.history() != history {
                 return Err(ReplayError::OutcomeMismatch);
             }
         }

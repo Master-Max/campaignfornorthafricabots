@@ -3,7 +3,17 @@
 const PATH: [&str; 7] = [
     "B1219", "B1220", "B1221", "B1222", "B1223", "B1224", "B1225",
 ];
-const CLEAR_HALF_CP: u16 = 4;
+// §8.37 (p. 70), Clear / Mot and Breakdown Value. No hexside surcharge.
+// September §8.37 changes tracks and chart notes, not these cells.
+pub(crate) struct Crossing {
+    pub half_cp: u16,
+    pub half_bp: u32,
+}
+
+const CLEAR: Crossing = Crossing {
+    half_cp: 4,
+    half_bp: 8,
+};
 
 #[derive(Debug, Clone, Eq, PartialEq)]
 pub struct Board {
@@ -24,10 +34,14 @@ impl Board {
 
     /// Cost in half CP. Only the six clear crossings work in both directions.
     pub fn edge_cost(&self, from: &str, to: &str) -> Option<u16> {
+        self.crossing(from, to).map(|edge| edge.half_cp)
+    }
+
+    pub(crate) fn crossing(&self, from: &str, to: &str) -> Option<Crossing> {
         self.path
             .windows(2)
             .any(|edge| edge == [from, to] || edge == [to, from])
-            .then_some(CLEAR_HALF_CP)
+            .then_some(CLEAR)
     }
 
     pub fn contains(&self, id: &str) -> bool {

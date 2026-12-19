@@ -39,3 +39,23 @@ pub enum Reject {
     OverBudget,
     InsufficientFuel,
 }
+
+/// Owner-visible tank state for the first stop of this Operations Stage.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Tank {
+    pub cumulative_half_bp: u32,
+    pub mobile: u32,
+    pub broken: u32,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct StopView {
+    pub movement: View,
+    pub tank: Tank,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct StopReceipt {
+    pub movement: Receipt,
+    pub tank: Tank,
+}
