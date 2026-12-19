@@ -1,0 +1,29 @@
+# S07 independent source review: Field Commander Control Sheet
+
+2026-12-19. Scope: supplied [original PDF p. 181](../../../source/CampaignNorthAfrica.pdf#page=181), panel 103 only. I rendered the original page at 180 dpi and inspected enlarged quadrant crops before comparing the [catalog](../forms.json), [SVG](../../../assets/logs/field-commander.svg), and rule text. This is a source review, not acceptance of S07 or G1. The rulebook remains subject to reconciliation.
+
+## Independent scan reading and comparison
+
+The sideways panel is titled FIELD COMMANDER CONTROL SHEET. At the top is a Stores box: a left open area under Stores and two right areas labeled “Front Line (approx)” and “Other (approx)”, separated by a dotted line. Below is a ruled table with **15 rows**, each with nine columns, left to right: Units; CPA; Capability Points Expended; Cohesion; Breakdown Points; Close Assault Offense; Close Assault Defense; Fuel; Ammo. Below that are **two rows of three unlabeled open boxes**, six in total. No separately captioned Notes box or Barrage column is visible. Thus the print has 3 stores areas, 135 main cells and 6 bottom areas: **144 writable areas**. The scan does not establish a limit on values or number of sheets; §4.5 permits copies.
+
+The catalog has 144 unique text IDs and the SVG contains each ID. Coverage by group and position:
+
+| Printed area | Catalog IDs | Count | Finding |
+|---|---|---:|---|
+| Stores left, upper right, lower right | `stores.total`, `stores.front_line`, `stores.other` | 3 | All areas present; labels qualified below. |
+| 15 rows × 9 columns | `units.01` through `units.15`, each `.unit`, `.cpa`, `.cp_expended`, `.cohesion`, `.breakdown_points`, `.offense`, `.defense`, `.fuel`, `.ammo` | 135 | All rows and columns represented in printed order. |
+| Two rows × left, center, right | `remarks.01.left`, `remarks.01.center`, `remarks.01.right`, `remarks.02.left`, `remarks.02.center`, `remarks.02.right` | 6 | All six spaces represented; “remarks” is an interpretation, not a printed caption. |
+
+No further bounded writable area was observed. The reconstructed SVG reproduces the table, title, stores captions and six bottom spaces, but changes the dotted separator between Stores right areas to a solid line and approximates the typography. Geometry is an approximation, not a pixel certification. The catalog labels `stores.front_line` and `stores.other` omit the printed “(approx)” qualification; the SVG includes it. `stores.total` calls the unlabelled left area “Total”: the print says Stores, but does not say Total, so that semantic assignment is uncertain. `remarks.*` names are consistent with §4.52's description of notes but are not printed labels. The scan has Breakdown Points, represented by `units.01.breakdown_points` through `units.15.breakdown_points`; §4.52 instead describes an actual Barrage points space, for which neither the scan nor catalog has a dedicated column. Preserve this print/rule disagreement; do not silently reinterpret the breakdown fields as Barrage. The absence of a Barrage field is unexpected relative to §4.52, not a missing printed box.
+
+## Meaning and limits of authority
+
+On the supplied rule scan p. 10, §§4.5–4.52 explain that sheets support recording information, may be copied or replaced by player-devised methods, and that the group assignment is presentation only, not an exclusive user rule. The Field Commander group serves players controlling front-line combat units. §4.52 describes one row per controlled map counter, normally division equivalents and some brigade equivalents; it names CPA, CP expenditure, current cohesion, close assault actual points, ammunition and fuel reserves, weekly collective Stores requirements and bottom notes about attached units. The scan's approximate Front Line/Other split is printed, but the rule does not define the calculation of those estimates or establish that the left area is a total.
+
+§§6.11–6.14 describe CPA and tracking expenditure through both players' portions of an Operations Stage, on either this sheet or a TOE sheet. §§21.21, 21.23–21.26 describe terrain-related breakdown accumulation and checks, with points cumulative throughout both players' portions of the stage. These cases support the printed breakdown heading; they do not explain the Barrage discrepancy. §11.36 calls for running TOE actual-point totals and keeping strengths secret from opponents until attack. §4.5 mentions secrecy of vital information generally. This supports caution about disclosure, but neither establishes a complete per-field access matrix or exactly what teammates may see. The form is a player record and coordination aid; §4.5 allows alternative records, and §6.14 permits either form for CP tracking. These citations do not settle precedence between inconsistent copies or establish this file as an authoritative game-state ledger. Exact timing of every other update, allowed knowledge and handoffs remain open pending the relevant rules and adjudication.
+
+The source register distinguishes the supplied book, at-press addenda and later September print/retyping. The local September index search found no explicit §4.5, §4.52 or §6.14 entry; absence from that index is not proof that no correction exists. No later correction has been applied here. Rule interpretations above remain provisional and source conflicts remain open.
+
+## Round-trip check
+
+Using existing `campaign.logs` API and a temporary directory, created a field-commander sheet, saved and loaded `units.01.unit` as the string `001` and `remarks.01.left` as a printed-area note, appended a correction to `002` and a changed printed-area note, saved and reloaded. Current corrected values and both timestamped entry notes survived, with two history entries. Temporary files were removed. This checks persistence and correction history, not visual fit or gameplay authority.
