@@ -990,6 +990,97 @@
         ],
         "verbatim": "[47.63] If the Commonwealth Player successfully performs a Axis Naval Convoy reconnaissance mission, he is informed as to the composition of the convoy in total number of: Regular supply units, depot supply units, motorization points, tank replacement points, infantry replacement points, gun replacement points and armored recce/armored car replacement points.",
         "confidence": "high"
+      },
+      {
+        "id": "context-40-26",
+        "page": 57,
+        "column": 1,
+        "box_pt": [
+          33,
+          198,
+          212,
+          380
+        ],
+        "verbatim": "[40.26] Using the example in Case 40.25 we can best illustrate the differences between offensive and defensive CAP. If the Commonwealth planes were flying defensive CAP they would, first off, have no air Zone of Control (40.23). They would also not automatically initiate air-to-air combat. However, the Axis Squadrons would have to get through the defensive CAP to perform their Mission. If the Hurricanes were flying offensive CAP, they would have an air Zone of Control and they could initiate combat against the Axis planes. There is one additional — and important — difference. If fighters are flying offensive CAP, they would have to attack any Enemy planes entering their hex or any hex in their Zone of Control to perform a mission in that hex; they could not decide to not have combat. Exception: only Enemy planes in one such hex must be attacked. Defensive CAP planes may decline combat and abort; offensive CAP planes may not.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-42-52",
+        "page": 60,
+        "column": 3,
+        "box_pt": [
+          405,
+          367,
+          582,
+          476
+        ],
+        "verbatim": "[42.52] The Commonwealth Player must assign each reconnoitering plane to a specific Convoy Lane. A plane may only be assigned to a naval recon mission if it posses Recon capability (R). A plane may be assigned to any Lane within its range. The distances to the convoy lanes are listed in the Axis Naval Convoy Air Distance Chart (Case 56.18). A plane flying a recon mission from North Africa must possess a range at least equal to the distance from its air facility to one of the key cities listed on the chart plus the distance from that city to the Lane.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-42-53",
+        "page": 60,
+        "column": 3,
+        "box_pt": [
+          405,
+          479,
+          582,
+          534
+        ],
+        "verbatim": "[42.53] Naval recon missions are resolved on the Air Reconnaissance of Axis Naval Convoys Table. If a successful reconnaissance of the convoy lane has been made the Axis Player must indicate whether or not a convoy is assigned to that lane this game-turn; and if so, its approximate tonnage.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-42-54",
+        "page": 60,
+        "column": 3,
+        "box_pt": [
+          405,
+          536,
+          582,
+          563
+        ],
+        "verbatim": "[42.54] Planes flying naval recon missions may not be attacked in air-to-air combat or by anti-aircraft fire.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-42-55",
+        "page": 60,
+        "column": 3,
+        "box_pt": [
+          405,
+          566,
+          582,
+          584
+        ],
+        "verbatim": "[42.55] Naval recon missions are Strategic missions that are flown in the Naval Convoy Stage",
+        "confidence": "high"
+      },
+      {
+        "id": "context-42-56",
+        "page": 60,
+        "column": 3,
+        "box_pt": [
+          405,
+          587,
+          582,
+          650
+        ],
+        "verbatim": "[42.56] Naval convoy recon missions are assigned in the Strategic Mission Assignment Phase of the Strategic Air Planning Stage. An unlimited number of planes may be assigned recon missions in the same convoy lane. Naval recon missions are resolved in the Naval Convoy Reconnaissance Segment of the Convoy Resolution Phase.",
+        "confidence": "high"
+      },
+      {
+        "id": "context-47-6",
+        "page": 65,
+        "column": 2,
+        "box_pt": [
+          219,
+          208,
+          395,
+          237
+        ],
+        "verbatim": "[47.6] SIMPLIFIED AXIS NAVAL CONVOYS These rules replace those listed in Case 32.6.",
+        "confidence": "high"
       }
     ],
     "clauses": [
@@ -1061,7 +1152,9 @@
         "readings": [
           "ii-a",
           "context-39-13",
-          "context-39-16"
+          "context-39-16",
+          "context-42-55",
+          "context-42-56"
         ],
         "modality": "requirement",
         "normalized": "Designate aircraft by mission class.",
@@ -1077,7 +1170,7 @@
         ],
         "costs": null,
         "effects": [
-          "§39.13 places Commonwealth missions against Axis convoys and Axis missions against Malta only in the Strategic Air Phase, once per Game-Turn. §33 separates II.C assignment from III.B convoy resolution."
+          "§39.13 limits Commonwealth convoy and Axis Malta missions to the Strategic Air Phase, once per Game-Turn. §§42.55–56 expressly assign naval recon in II.C but put flight in III and resolution in III.B.1. The scope of “Strategic Air Phase” remains open."
         ],
         "visibility": null,
         "exceptions": [
@@ -1137,7 +1230,9 @@
         "id": "cw-missions",
         "readings": [
           "ii-c",
-          "context-39-15"
+          "context-39-15",
+          "context-42-52",
+          "context-42-56"
         ],
         "modality": "requirement",
         "normalized": "Assign Commonwealth strategic aircraft.",
@@ -1148,12 +1243,14 @@
         "timing": "II.C — strategic assignment",
         "preconditions": [
           "Designated Strategic",
-          "Aircraft type and class have the mission capability (§34.6)."
+          "Aircraft type and class have the mission capability (§34.6).",
+          "For Naval Recon each plane needs Recon capability (R) and a specific lane within range. From North Africa, range must cover the distance from its air facility to a listed key city plus the distance from that city to the lane (§56.18)."
         ],
         "legal_choices": [
           "Naval Recon",
           "Bombing Reserve",
-          "Assign any number of capable planes to a given mission in one hex (§39.15)."
+          "Assign any number of capable planes to a given mission in one hex (§39.15).",
+          "Assign any number of eligible recon planes to the same lane in II.C."
         ],
         "costs": null,
         "effects": null,
@@ -1209,7 +1306,9 @@
         "id": "iii-a",
         "readings": [
           "iii-a",
-          "context-47-61"
+          "context-47-61",
+          "context-47-6",
+          "context-47-62"
         ],
         "modality": "requirement",
         "normalized": "Consult the Axis Naval Convoy Level Chart, then the Axis Convoy Capacity Table and roll one die.",
@@ -1226,7 +1325,7 @@
         ],
         "visibility": null,
         "exceptions": [
-          "§47.61 imposes no tonnage limit in abstract Logistics. §33 still prints the chart consultation and die roll for next turn. Whether to retain the roll is unsettled."
+          "§47.6 replaces §32.6. §47.61 removes tonnage limits. III.A still calls for a next-turn roll. Whether to perform it remains open."
         ],
         "confidence": "high"
       },
@@ -1235,7 +1334,8 @@
         "readings": [
           "iii-a",
           "context-47-61",
-          "context-47-62"
+          "context-47-62",
+          "context-47-6"
         ],
         "modality": "requirement",
         "normalized": "Plan specific convoy cargoes and routes.",
@@ -1243,7 +1343,7 @@
         "actor": [
           "Axis Player"
         ],
-        "timing": "III.A — after determining tonnage",
+        "timing": "III.A — plan next turn’s cargoes and routes after the roll if retained",
         "preconditions": [
           "Per lane per Naval Convoy Stage, at most three regular supply units, three depot supply units and 25 motorization points.",
           "Across all convoys arriving in one Game-Turn, the Replacement Pool limits each replacement type separately."
@@ -1252,7 +1352,9 @@
           "Divide all Supply Units, Motorization Points and Replacement Points for that Game-Turn among available lanes under the assignment rules."
         ],
         "costs": null,
-        "effects": null,
+        "effects": [
+          "Under §47.61 the rolled tonnage cannot cap abstract cargo. If the roll is omitted, plan directly from available cargo and lanes. The §47.62 lane and pool limits apply either way."
+        ],
         "visibility": null,
         "exceptions": null,
         "confidence": "high"
@@ -1262,20 +1364,27 @@
         "readings": [
           "iii-b1",
           "context-47-63",
-          "context-41-65b"
+          "context-41-65b",
+          "context-42-52",
+          "context-42-53",
+          "context-42-54",
+          "context-42-55",
+          "context-42-56"
         ],
         "modality": "requirement",
-        "normalized": "Resolve Strategic Convoy Reconnaissance missions.",
+        "normalized": "Resolve naval recon on the Air Reconnaissance of Axis Naval Convoys Table.",
         "scope": "Land/Air Game without Logistics • III.B.1",
         "actor": [
           "Allied Player"
         ],
-        "timing": "III.B.1 — reconnaissance",
-        "preconditions": null,
+        "timing": "Assign in II.C, fly in III and resolve in III.B.1 before follow-up lane assignment.",
+        "preconditions": [
+          "A Recon-capable plane assigned to a specific lane within range in II.C."
+        ],
         "legal_choices": null,
         "costs": null,
         "effects": null,
-        "visibility": "On successful reconnaissance the Commonwealth learns convoy totals separately for regular and depot supply units, motorization points and tank, infantry, gun and armored recce/armored car replacement points.",
+        "visibility": "On success the Axis must tell the Commonwealth whether a convoy is assigned to that lane this Game-Turn, including a negative answer for an empty lane. If present, §42.53 calls for approximate tonnage. §47.63 requires separate totals for regular and depot supply units, motorization points and tank, infantry, gun and armored recce/armored car replacement points. Whether these totals replace or supplement approximate tonnage remains open.",
         "exceptions": [
           "September 1979 print p. 2 column 2 (§41.65B) corrects “attracted” to “attacked”. Only recon planes receive this protection against air-to-air combat and anti-aircraft fire."
         ],
@@ -1812,7 +1921,9 @@
           "context-39-31",
           "context-39-32",
           "context-39-34",
-          "context-45-14"
+          "context-45-14",
+          "context-40-26",
+          "context-40-33"
         ],
         "modality": "permission",
         "normalized": "Declare a voluntary abort and send qualifying planes back to base.",
@@ -1822,6 +1933,7 @@
         ],
         "timing": "IV.F.3 — before combat resolution",
         "preconditions": [
+          "Exclude offensive CAP before any Maneuver Rating test, even against enemy CAP. A successful scramble puts the fighters on offensive CAP.",
           "Before any action to complete the mission, including air-to-air combat, bombing or strafing.",
           "Apply fighter or non-fighter eligibility under §§39.35–37."
         ],
@@ -1902,7 +2014,9 @@
           "iv-f5",
           "context-39-31",
           "context-39-38",
-          "context-45-14"
+          "context-45-14",
+          "context-40-26",
+          "context-40-33"
         ],
         "modality": "permission",
         "normalized": "IV.F.5 mentions aborts again. It supplies no new voluntary abort right after mission action.",
@@ -1912,6 +2026,7 @@
         ],
         "timing": "IV.F.5 — mission completion",
         "preconditions": [
+          "Exclude offensive CAP before any Maneuver Rating test, even against enemy CAP. A successful scramble puts the fighters on offensive CAP.",
           "Any voluntary abort still requires no prior mission action, including air-to-air combat, and satisfaction of §§39.32–37."
         ],
         "legal_choices": null,
@@ -2534,7 +2649,9 @@
       {
         "id": "vii-a",
         "readings": [
-          "vii-a"
+          "vii-a",
+          "context-41-65g",
+          "context-42-55"
         ],
         "modality": "requirement",
         "normalized": "Return surviving planes from missions flown in Stage II to their “base or origin” if possible.",
@@ -2551,7 +2668,9 @@
         "costs": null,
         "effects": null,
         "visibility": null,
-        "exceptions": null,
+        "exceptions": [
+          "§41.65G directs surviving convoy planes to return in VII even though naval recon flies in III. Whether VII.A’s destination condition extends to those flights remains open."
+        ],
         "confidence": "high"
       },
       {
@@ -2559,7 +2678,10 @@
         "readings": [
           "vii-b",
           "context-41-65c",
-          "context-41-65g"
+          "context-41-65g",
+          "context-39-13",
+          "context-42-55",
+          "context-42-56"
         ],
         "modality": "permission",
         "normalized": "Attempt to ready planes that flew missions during the Strategic Air Stage.",
@@ -2576,7 +2698,7 @@
         "effects": null,
         "visibility": null,
         "exceptions": [
-          "Unlaunched Commonwealth aircraft under §41.65C need no readying. Return under G does not establish whether a flight resolved in III qualifies for VII.B."
+          "§41.65C exempts unlaunched Commonwealth follow-up planes from readying. Recon assigned in II.C flies in III and resolves in III.B.1. Neither strategic classification nor survivor return under G settles VII.B eligibility for those flights."
         ],
         "confidence": "high"
       },
@@ -2605,7 +2727,8 @@
         "readings": [
           "iv-f2",
           "context-40-32",
-          "context-40-33"
+          "context-40-33",
+          "context-40-26"
         ],
         "modality": "permission",
         "normalized": "Choose whether to launch assigned scramble fighters against enemies within interception range.",
@@ -2620,7 +2743,7 @@
         "legal_choices": null,
         "costs": null,
         "effects": [
-          "Note the target hex and use base-to-target distance and one die on §40.4. Success means contact, offensive CAP and attack. Even a failed attempt counts as flight and requires refueling and refitting."
+          "Record the target hex. Use base-to-target distance and one die on §40.4. Success means contact and offensive CAP. Those fighters must attack and cannot abort. Even a failed attempt counts as flight and requires refueling and refitting."
         ],
         "visibility": "Both players decide secretly and reveal all scramble decisions simultaneously at deployment end.",
         "exceptions": null,
@@ -2630,7 +2753,9 @@
         "id": "initiate",
         "readings": [
           "iv-f3",
-          "context-45-14"
+          "context-45-14",
+          "context-40-26",
+          "context-40-33"
         ],
         "modality": "requirement",
         "normalized": "Fighters on offensive CAP automatically initiate combat and must attack all enemy planes in the hex.",
@@ -2643,10 +2768,10 @@
         "legal_choices": null,
         "costs": null,
         "effects": [
-          "Either player choosing combat initiates it. A unilateral abort attempt is subject to §39.3.",
-          "If neither chooses combat, both send their aircraft home and all missions in that hex are cancelled."
+          "Offensive CAP cannot decline combat or abort. Under §40.26 only one qualifying hex must be attacked if enemies enter several such hexes to perform missions.",
+          "Without offensive CAP, either player choosing combat suffices. The other may try to abort under §39.3. If neither chooses combat, both send their planes home and every mission in the hex is cancelled."
         ],
-        "visibility": "If no fighters are on offensive CAP, both players decide secretly whether to initiate and reveal simultaneously.",
+        "visibility": "Only without offensive CAP do both players secretly decide whether to initiate combat and reveal together in IV.F.3. This is separate from the simultaneous scramble reveal at the end of IV.F.2.",
         "exceptions": null,
         "confidence": "high"
       },
@@ -2655,7 +2780,9 @@
         "readings": [
           "iv-f3",
           "context-39-35",
-          "context-39-37"
+          "context-39-37",
+          "context-40-26",
+          "context-40-33"
         ],
         "modality": "permission",
         "normalized": "For a fighter (including fighter-bombers), compare Maneuver Ratings against the highest-rated enemy fighter on CAP in the target hex.",
@@ -2665,6 +2792,7 @@
         ],
         "timing": "IV.F.3 — before combat resolution",
         "preconditions": [
+          "Exclude offensive CAP before any Maneuver Rating test, even against enemy CAP. A successful scramble puts the fighters on offensive CAP.",
           "§39.35 prints enemy CAP rating minus aborting fighter rating and “−10 or better” (−8, −2, +3). Preserve the wording without resolving the sign against the opening comparison."
         ],
         "legal_choices": null,
@@ -2730,7 +2858,9 @@
         "readings": [
           "vii-a",
           "context-41-65g",
-          "iii-b3"
+          "iii-b3",
+          "context-42-55",
+          "context-42-56"
         ],
         "modality": "requirement",
         "normalized": "§41.65G directs all surviving convoy mission planes to return during Strategic Air Recovery.",
@@ -2744,7 +2874,9 @@
         ],
         "legal_choices": null,
         "costs": null,
-        "effects": null,
+        "effects": [
+          "Include surviving naval recon planes flown in III. Shipment landing at convoy completion under September §41.65G precedes aircraft return in VII."
+        ],
         "visibility": null,
         "exceptions": [
           "VII.A expressly names Stage II flights. §41.65G names the recovery stage without prescribing maintenance."
@@ -2972,6 +3104,41 @@
         "target": "rule-47-63",
         "relation": "context",
         "reason": "Convoy totals disclosed on successful reconnaissance."
+      },
+      {
+        "target": "rule-40-26",
+        "relation": "context",
+        "reason": "Offensive CAP must fight and cannot abort."
+      },
+      {
+        "target": "rule-42-52",
+        "relation": "context",
+        "reason": "Recon capability, specific lane and range via a key city."
+      },
+      {
+        "target": "rule-42-53",
+        "relation": "context",
+        "reason": "Recon table, lane presence and approximate tonnage."
+      },
+      {
+        "target": "rule-42-54",
+        "relation": "context",
+        "reason": "Naval recon protection from air and anti-aircraft attacks."
+      },
+      {
+        "target": "rule-42-55",
+        "relation": "context",
+        "reason": "Strategic reconnaissance flown in the Naval Convoy Stage."
+      },
+      {
+        "target": "rule-42-56",
+        "relation": "context",
+        "reason": "Strategic assignment, unlimited planes per lane and convoy resolution."
+      },
+      {
+        "target": "rule-47-6",
+        "relation": "context",
+        "reason": "Simplified convoy rules replace §32.6."
       }
     ],
     "addenda": [
@@ -3059,23 +3226,69 @@
       {
         "id": "strategic-return",
         "reading": "vii-a",
-        "description": "VII.A names Stage II flights. §41.65G explicitly sends surviving convoy planes to Strategic Air Recovery after III.B.3. VII.B uses “Strategic Air Stage” without defining its reach here.",
+        "description": "VII.A names Stage II flights. §§42.55–56 put reconnaissance assignment in II.C, flight in III and resolution in III.B.1. §41.65G requires survivor return in VII. Does VII.A’s destination condition extend to these flights?",
         "alternatives": [
-          "Read VII.A narrowly and use §41.65G as a separate return instruction for convoy survivors. Restrict VII.B to Stage II flights.",
-          "Read strategic flights assigned in II and resolved in III as covered by VII.A and eligible for VII.B maintenance attempts."
+          "Apply VII.A’s destination condition only to Stage II flights and use G separately for convoy survivors.",
+          "Extend VII.A’s destination condition to strategic missions assigned in II and flown in III."
         ],
-        "impact": "Affects the scope of VII.A’s destination condition and VII.B maintenance eligibility. G directs return independently. C excuses readying for planes that never launched.",
+        "impact": "Determines whether returning convoy survivors must use the printed “base or origin” if possible. G requires return under either reading.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      },
+      {
+        "id": "convoy-roll",
+        "reading": "iii-a",
+        "description": "III.A prints a next-turn tonnage roll. §47.6 replaces §32.6 and §47.61 removes tonnage limits.",
+        "alternatives": [
+          "Retain the roll as information only.",
+          "Omit the roll under simplified convoys."
+        ],
+        "impact": "Determines whether to generate a tonnage figure before planning cargoes and routes. Neither reading removes the lane or pool limits.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      },
+      {
+        "id": "convoy-disclosure",
+        "reading": "context-42-53",
+        "description": "After successful reconnaissance of an occupied lane, §42.53 requires approximate tonnage and §47.63 gives seven cargo totals.",
+        "alternatives": [
+          "Give the totals instead of approximate tonnage.",
+          "Give the totals and approximate tonnage."
+        ],
+        "impact": "Determines what the Commonwealth learns about a located convoy. Successful reconnaissance still requires an answer for an empty lane.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      },
+      {
+        "id": "strategic-flight",
+        "reading": "context-42-55",
+        "description": "§39.13 says strategic missions fly only in the Strategic Air Phase. §§42.55–56 explicitly place naval recon flight in III after II.C assignment.",
+        "alternatives": [
+          "Read the phase as spanning strategic assignment and later convoy flight.",
+          "Read the phase narrowly and treat naval recon as a specific exception."
+        ],
+        "impact": "Determines the reach of the general timing restriction. Both readings retain III.B.1 resolution and the once-per-turn limit.",
+        "addenda": [],
+        "proposed": null,
+        "disposition": null
+      },
+      {
+        "id": "strategic-maintenance",
+        "reading": "vii-b",
+        "description": "VII.B permits readying for flights during the Strategic Air Stage. Naval recon assigned in II.C flies in III under §§42.55–56.",
+        "alternatives": [
+          "Limit VII.B attempts to Stage II flights.",
+          "Include strategic flights assigned in II and flown in III."
+        ],
+        "impact": "Determines whether surviving convoy aircraft may attempt maintenance. G requires return separately. Under C unlaunched follow-up aircraft need no readying.",
         "addenda": [],
         "proposed": null,
         "disposition": null
       }
     ],
-    "review": {
-      "reviewer": "s08-air-sequence-context-independent-recheck",
-      "at": "2026-12-19T16:03:30-05:00",
-      "outcome": "changes_requested",
-      "notes": "Compared e22bb27 readings 56–76, changed and added clauses and related references against the scan and September p. 2. Reused 78121e2 for unchanged material. Preserve all six issues. Reconcile §42.53 lane presence and approximate tonnage with §47.63 totals, and §§42.55–56 flight timing with §39.13 and VII.B. Apply §40.26 to offensive CAP even when enemy CAP is present. See docs/air-sequence-review.md.",
-      "digest": "07c01d708036a4662e48dc529e24f63642ad91c65ae5e0e6f1ac5d1e7819138e"
-    }
+    "review": null
   }
 }
