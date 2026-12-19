@@ -1,6 +1,6 @@
 # Evidence by section
 
-1765 indexed items · 70 independently reviewed · 96 open issues in the annotated subset.
+1765 indexed items · 74 independently reviewed · 107 open issues in the annotated subset.
 
 Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states, headings and source anchors. Use `show rule-52-6` for one full record. [Status guide](evidence.md) · [Coverage](../data/evidence/coverage.json)
 
@@ -8,8 +8,8 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 |---|---:|---:|---:|---:|---:|
 | [1 · INTRODUCTION](../data/rules/land.md#rule-1-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 1 | 0 | 0 | 1 |
 | [2 · HOW TO PLAY THE GAME](../data/rules/land.md#rule-2-0) | [4](../source/CampaignNorthAfrica.pdf#page=4) | 5 | 0 | 0 | 5 |
-| [3 · GLOSSARY AND UNIT DEFINITIONS](../data/rules/land.md#rule-3-0) | [5](../source/CampaignNorthAfrica.pdf#page=5) | 20 | 14 | 6 | 0 |
-| [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 0 | 0 | 0 |
+| [3 · GLOSSARY AND UNIT DEFINITIONS](../data/rules/land.md#rule-3-0) | [5](../source/CampaignNorthAfrica.pdf#page=5) | 20 | 9 | 7 | 4 |
+| [4 · GAME EQUIPMENT](../data/rules/land.md#rule-4-0) | [7](../source/CampaignNorthAfrica.pdf#page=7) | 27 | 13 | 5 | 0 |
 | [5 · THE SEQUENCE OF PLAY (Land Game)](../data/rules/land.md#rule-5-0) | [11](../source/CampaignNorthAfrica.pdf#page=11) | 3 | 0 | 1 | 2 |
 | [6 · THE CAPABILITY POINT SYSTEM](../data/rules/land.md#rule-6-0) | [12](../source/CampaignNorthAfrica.pdf#page=12) | 20 | 0 | 0 | 0 |
 | [7 · INITIATIVE](../data/rules/land.md#rule-7-0) | [13](../source/CampaignNorthAfrica.pdf#page=13) | 9 | 0 | 1 | 8 |
@@ -64,7 +64,7 @@ Use `.venv/bin/python -m campaign.evidence section 52` for matching IDs, states,
 | [56 · THE AXIS NAVAL CONVOY SYSTEM](../data/rules/logistics-continued.md#rule-56-0) | [75](../source/CampaignNorthAfrica.pdf#page=75) | 28 | 0 | 0 | 0 |
 | [57 · THE COMMONWEALTH SUPPLY BASE](../data/rules/scenarios.md#rule-57-0) | [76](../source/CampaignNorthAfrica.pdf#page=76) | 1 | 0 | 0 | 0 |
 | [58 · ABSTRACT AIR RULES](../data/rules/scenarios.md#rule-58-0) | [76](../source/CampaignNorthAfrica.pdf#page=76) | 9 | 0 | 0 | 0 |
-| [59 · INTRODUCTION TO SCENARIOS](../data/rules/scenarios.md#rule-59-0) | [76](../source/CampaignNorthAfrica.pdf#page=76) | 30 | 0 | 0 | 0 |
+| [59 · INTRODUCTION TO SCENARIOS](../data/rules/scenarios.md#rule-59-0) | [76](../source/CampaignNorthAfrica.pdf#page=76) | 30 | 25 | 5 | 0 |
 | [60 · SCENARIO GROUP ONE: The Italians](../data/rules/scenarios.md#rule-60-0) | [77](../source/CampaignNorthAfrica.pdf#page=77) | 32 | 0 | 0 | 0 |
 | [61 · SCENARIO GROUP TWO: The Desert Fox](../data/rules/scenarios.md#rule-61-0) | [80](../source/CampaignNorthAfrica.pdf#page=80) | 25 | 0 | 0 | 0 |
 | [62 · SCENARIO GROUP THREE: Operation Crusader](../data/rules/scenarios.md#rule-62-0) | [82](../source/CampaignNorthAfrica.pdf#page=82) | 27 | 0 | 0 | 0 |
