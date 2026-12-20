@@ -1,0 +1,104 @@
+{
+  "page": 148,
+  "clip": [
+    65,
+    533,
+    556,
+    782
+  ],
+  "source_revision": "05102dd8abdfa0512d6062dee5048ecc88407ed5",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "52ceeabff100d7be8042c3246ed29c3b7065743683a1b8722f86326a7d765edc",
+  "readers": {
+    "a": "78b4a75539638a3f8c523a0ebcd05f51b44f76c2c24ab8622ca3f4e5258b00ef",
+    "b": "4dd9b5f0640ce77f0ae1253a0bb145678e72c6304288e153ec7efbc9170dab65"
+  },
+  "reader_tasks": {
+    "a": "pescatori_a",
+    "b": "pescatori_b"
+  },
+  "reader_commits": {
+    "a": "deb409b603f223ac56f0bcc56f296191c0ec95ea",
+    "b": "87572919d040b296dabb44ebd6eb61b119c597e4"
+  },
+  "disposition": "Pescatori only. Both primary readings agree on the title, six headings, morale, attachment note and 63 of 66 body positions. Three weapon cells differ only in spacing. Two uncertainty fields concern the raised E and a dot.",
+  "source_coverage": "The 3× RGB crop covers the 2nd Libyan (Pescatori) Infantry Division panel on p. 148. Compared all captured fields. Inspected the disputed weapon spacings, raised E and isolated dot, and checked OCR differences in the morale sign, II/3L, jj and IX(L) against that crop. No separate visual check of other matching fields, adjacent formations, p. 149, unit ratings or physical counters.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.44b Pescatori",
+      "field": "rows/2/5",
+      "a": "1 × 65/17",
+      "b": "1×65/17",
+      "scan": "1 × 65/17",
+      "reason": "The multiplication sign is separated from both numerals. No Gun follows 65/17."
+    },
+    {
+      "chart": "4.44b Pescatori",
+      "field": "rows/6/5",
+      "a": "1 × 65/17 Gun",
+      "b": "1×65/17 Gun",
+      "scan": "1 × 65/17 Gun",
+      "reason": "The multiplication sign is separated from both numerals. Gun follows 65/17."
+    },
+    {
+      "chart": "4.44b Pescatori",
+      "field": "rows/10/5",
+      "a": "9 × 75/27 Gun, 3 × 100/17 Howitzer",
+      "b": "9×75/27 Gun, 3×100/17 Howitzer",
+      "scan": "9 × 75/27 Gun, 3 × 100/17 Howitzer",
+      "reason": "Spaces separate both multiplication signs from the numerals. Howitzer wraps onto the following line in the same cell."
+    },
+    {
+      "chart": "4.44b Pescatori",
+      "field": "uncertainties",
+      "a": [
+        "Row 1, column 2: superscript E may be a footnote or symbol.",
+        "Row 3, column 5: isolated dot near right edge appears to be a printing artifact and is omitted."
+      ],
+      "b": [
+        "Row 1, column 2: superscript E after HQ is faint."
+      ],
+      "scan": [],
+      "reason": "The raised E is visible immediately after HQ in row 1. The Italian key on p. 147 defines it as engineering capability. In row 3 a small isolated dot lies far to the right of N before the D in Arrives. It does not form part of either value or a keyed note. Preserve both readers’ N and D."
+    }
+  ],
+  "charts": {
+    "4.44b Pescatori": {
+      "printed_case": "4.44b",
+      "shape": [
+        11,
+        6
+      ],
+      "group_spans": [],
+      "markers": {},
+      "note_markers": {
+        "a =": [
+          "notes/2"
+        ]
+      },
+      "unit": "One organization entry per row. The TOE field gives a strength code or counts by weapon type. Arrives uses Operations Stage/Game-Turn or D for deployed.",
+      "cases": [
+        "4.44b Pescatori",
+        "4.44b",
+        "4.45",
+        "4.46",
+        "59.2",
+        "60.31",
+        "64.3"
+      ],
+      "finding": "The Italian OA series on p. 147 uses 4.44b. Section 4.45 explains the OA layout. Each leading space in Unit represents one level of indentation. Rows 3–5 belong to row 2 and rows 7–9 to row 6. Row 10 lists both weapons under one ID, jj. Row 11 note a records an attachment from Libyan Tank Command. Its ID and weapon fields are blank here. All eleven entries show D. N requires the Italian Unit Characteristics Chart for maximum strength.",
+      "ocr_comparison": "The p. 148 search text loses II in II/3L (row 3), reads ij for jj (row 10) and TX(L) for IX(L) in both name and abbreviation (row 11). The scan confirms both descenders in jj. Row 2 omits Gun after 65/17 and row 6 includes it.",
+      "opening": "Sections 64.3 and 60.31 place the 2nd Libyan Division at C3920 with IX(L) attached, 15 Light and 15 Medium Truck Points. Count the battalion once. The Bardia entry detaches IX(L) from its parent. The division sheet prints Basic Morale −2. The separate p. 149 Tank Command extract gives 0. Neither the tank’s effective morale nor physical counter identities are resolved by this panel."
+    }
+  },
+  "amendments": {
+    "addendum-3-1": "PDF p. 45 distinguishes assignment to a parent formation from attachment to a parent unit. The row 11 note describes an opening attachment.",
+    "counter-section-2A": "PDF p. 46 names Libyan among headquarters missing a stripe. It gives no numbered 2 Libyan identity and does not distinguish the two 2 Libyan rows here.",
+    "sep1979-009": "The omitted Italian OA sheets concern Sirte, Cirene and Marmarica. The remaining §4.44b items 010–014 concern other units or aircraft. None changes the Pescatori entries.",
+    "sep1979-046": "September §19.5 distinguishes extra attachments from assigned units and retains chart limits.",
+    "sep1979-110": "September §59.45 addresses optional initial truck loads. It changes no truck count or OA cell.",
+    "sep1979-111": "September §60.31 concerns the repeated XXI Corps Artillery under Anywhere in Libya. It does not revise the C3920 entry."
+  },
+  "reading_sha256": "855bca56767444ed6235ec825cf716f10ec8b840b9ebb8916cc373768bc8a7c9"
+}

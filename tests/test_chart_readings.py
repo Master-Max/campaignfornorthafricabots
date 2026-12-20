@@ -269,6 +269,7 @@ class AdditionalReadings(unittest.TestCase):
         cls.p172 = cr.load(172)
         cls.p173 = cr.load(173)
         cls.p142 = cr.load(142)
+        cls.p148 = cr.load(148)
         cls.p177 = cr.load(177)
         cls.p179 = cr.load(179)
         cls.capacity = cr.load(179, panel="capacity")
@@ -292,6 +293,7 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p172, (1, 21, 210, 5, 3, 5, 0)),
                                  (self.p173, (1, 28, 280, 6, 8, 6, 0)),
                                  (self.p142, (1, 6, 24, 2, 2, 1, 0)),
+                                 (self.p148, (1, 11, 66, 2, 5, 4, 0)),
                                  (self.p177, (1, 6, 48, 1, 1, 1, 0)),
                                  (self.p179, (1, 3, 39, 1, 0, 0, 0)),
                                  (self.capacity, (1, 7, 28, 1, 0, 0, 0)),
@@ -326,7 +328,8 @@ class AdditionalReadings(unittest.TestCase):
                                   ("55.3", 110, "full"), ("4.46a", 133, "full"),
                                   ("4.47", 138, "full"),
                                   ("4.48", 172, "full"), ("4.49", 173, "full"),
-                                  ("32.47", 142, "supply"), ("32.46", 177, "supply"),
+                                  ("32.47", 142, "supply"), ("4.44b Pescatori", 148, "pescatori"),
+                                  ("32.46", 177, "supply"),
                                   ("56.4", 179, "convoy"), ("56.5", 179, "capacity")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
@@ -338,6 +341,8 @@ class AdditionalReadings(unittest.TestCase):
                      {"page": 96, "panel": "lower"}, {"case": "6.30"}, {"page": 99, "panel": "lower"},
                      {"page": 100, "case": "19.5"}, {"page": 101, "panel": "upper"},
                      {"case": "56.4", "panel": "capacity"}, {"case": "56.5", "panel": "convoy"},
+                     {"case": "4.44b"}, {"case": "4.44b Pescatori", "page": 149},
+                     {"case": "4.44b Pescatori", "panel": "full"},
                      {"case": "38.37"}, {"page": 98, "panel": "upper"}, {"page": 97, "case": "16.8"}):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(**args)
@@ -1037,6 +1042,43 @@ class AdditionalReadings(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "row group span"):
             list(cr.fields(bad, chart))
 
+    def test_pescatori_organization_and_attachment(self):
+        case = "4.44b Pescatori"
+        chart = cr.report(*self.p148, case)
+        self.assertEqual(chart["printed_case"], "4.44b")
+        self.assertEqual(chart["source"]["clip"], [65, 533, 556, 782])
+        self.assertEqual(chart["columns"], ["Notes", "Unit", "Counter Abbreviation",
+                                            "ID Code", "TOE & Weapon System(s)", "Arrives"])
+        rows = chart["rows"]
+        self.assertEqual([r[3] for r in rows], ["b", "h", "x", "x", "x", "h", "x", "x", "x", "jj", ""])
+        self.assertEqual([r[5] for r in rows], ["D"] * 11)
+        self.assertEqual([len(r[1]) - len(r[1].lstrip()) for r in rows],
+                         [0, 1, 2, 2, 2, 1, 2, 2, 2, 1, 1])
+        self.assertEqual(rows[0][1:3], ["2nd Libyan Infantry HQᴱ", "2 Libyan"])
+        self.assertEqual(rows[2][2:], ["II/3L", "x", "N", "D"])
+        self.assertEqual([r[4] for r in rows if r[3] in ("b", "x")], ["N"] * 7)
+        self.assertEqual((rows[1][4], rows[5][4]), ("1 × 65/17", "1 × 65/17 Gun"))
+        self.assertEqual(rows[9][2:5], ["2 Libyan", "jj", "9 × 75/27 Gun, 3 × 100/17 Howitzer"])
+        self.assertEqual(rows[10], ["a", " IX(L) Tank Bn", "IX(L)", "", "", "D"])
+        self.assertEqual(chart["notes"][0], "Basic Morale: −2")
+        self.assertIn("a = IX(L) is officially part of the Libyan Tank Command.", chart["notes"][1])
+        self.assertIn("attached to the 2nd Libyan.", chart["notes"][1])
+        self.assertEqual(cr.report(*self.p148, case, 11, 4)["value"], "")
+        self.assertEqual(chart["uncertainties"], [])
+        self.assertEqual({d["field"] for d in chart["reader_differences"]},
+                         {"rows/2/5", "rows/6/5", "rows/10/5", "uncertainties/1", "uncertainties/2"})
+
+    def test_pescatori_preserves_printed_key_and_rejects_shared_ocr_error(self):
+        meta, _ = self.p148
+        folder = (cr.ROOT / meta["assessment"]).parent
+        raw = {r: json.loads((folder / f"{r}.json").read_bytes())["charts"] for r in "ab"}
+        with self.assertRaisesRegex(ValueError, "printed chart identifier"):
+            cr.compare(meta["charts"], {"4.44b Pescatori": raw["a"]["4.44b"]}, raw["b"])
+        for capture in raw.values():
+            capture["4.44b"]["rows"][9][3] = "ij"
+        with self.assertRaisesRegex(ValueError, "changed reading"):
+            cr.reconcile(meta, raw, meta["reader_differences"])
+
     def test_italian_weapon_ratings_and_blank(self):
         cell = cr.report(*self.p172, "4.48", 1, 6)
         self.assertEqual((cell["heading"], cell["value"], cell["row_group_heading"]),
@@ -1140,8 +1182,8 @@ class AdditionalReadings(unittest.TestCase):
 
     def test_scan_decisions_and_frozen_captures(self):
         packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
-                   self.p109, self.p110, self.p133, self.p138, self.p142, self.p172, self.p173, self.p177,
-                   self.p179, self.capacity)
+                   self.p109, self.p110, self.p133, self.p138, self.p142, self.p148, self.p172,
+                   self.p173, self.p177, self.p179, self.capacity)
         for meta, result in packets:
             assessment = cr.ROOT / meta["assessment"]
             prefix = assessment.name.removesuffix("assessment.json")

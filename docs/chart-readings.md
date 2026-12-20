@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query 59 lookup IDs for 57 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96), [pp. 133–134](../source/CampaignNorthAfrica.pdf#page=133), [p. 138](../source/CampaignNorthAfrica.pdf#page=138), [p. 142](../source/CampaignNorthAfrica.pdf#page=142), [pp. 172–173](../source/CampaignNorthAfrica.pdf#page=172), [p. 177](../source/CampaignNorthAfrica.pdf#page=177) and [p. 179](../source/CampaignNorthAfrica.pdf#page=179). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
+Query 60 lookup IDs for 58 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96), [pp. 133–134](../source/CampaignNorthAfrica.pdf#page=133), [p. 138](../source/CampaignNorthAfrica.pdf#page=138), [p. 142](../source/CampaignNorthAfrica.pdf#page=142), [the Pescatori panel on p. 148](../source/CampaignNorthAfrica.pdf#page=148), [pp. 172–173](../source/CampaignNorthAfrica.pdf#page=172), [p. 177](../source/CampaignNorthAfrica.pdf#page=177) and [p. 179](../source/CampaignNorthAfrica.pdf#page=179). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -43,6 +43,8 @@ Query 59 lookup IDs for 57 chart titles on [PDF pp. 96–110](../source/Campaign
 .venv/bin/python -m campaign.chart_readings 4.49 23 8
 .venv/bin/python -m campaign.chart_readings 4.49 26
 .venv/bin/python -m campaign.chart_readings --page 142 --panel supply 32.47 6 4
+.venv/bin/python -m campaign.chart_readings --verify-source --page 148 --panel pescatori
+.venv/bin/python -m campaign.chart_readings '4.44b Pescatori' 10 4
 .venv/bin/python -m campaign.chart_readings 32.46 1 2
 .venv/bin/python -m campaign.chart_readings --page 179 --panel convoy 56.4 1 10
 .venv/bin/python -m campaign.chart_readings --page 179 --panel capacity
@@ -89,12 +91,13 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [133 and key on 134](../data/chart-readings/p133/assessment.json) | 4.46a | 26 | 260 | 8 | 0 |
 | [138](../data/chart-readings/p138/assessment.json) | 4.47 | 32 | 320 | 4 | 1 |
 | [142 supply](../data/chart-readings/p142/assessment.json) | 32.47 | 6 | 24 | 2 | 2 |
+| [148 Pescatori](../data/chart-readings/p148/assessment.json) | 4.44b Pescatori | 11 | 66 | 2 | 5 |
 | [172](../data/chart-readings/p172/assessment.json) | 4.48 | 21 | 210 | 5 | 3 |
 | [173](../data/chart-readings/p173/assessment.json) | 4.49 | 28 | 280 | 6 | 8 |
 | [177 supply](../data/chart-readings/p177/assessment.json) | 32.46 | 6 | 48 | 1 | 1 |
 | [179 convoy](../data/chart-readings/p179/assessment.json) | 56.4 | 3 | 39 | 1 | 0 |
 | [179 capacity](../data/chart-readings/p179/capacity-assessment.json) | 56.5 | 7 | 28 | 1 | 0 |
-| **Total** | **59** | **599** | **4342** | **137** | **230** |
+| **Total** | **60** | **610** | **4408** | **139** | **235** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -252,6 +255,16 @@ The [assessment](../data/chart-readings/p138/assessment.json) compares [reader A
 
 The query keeps the [Scorpion addendum](../data/rules/land.md#addendum-23-15) and September items in `amendments`. The A9 Cruiser has armor protection 1 in the Commonwealth printing. [September item 017](../data/external/sep1979-crosswalk.json) addresses the omission in the separate Axis printing.
 
+## Pescatori on page 148
+
+Use `4.44b Pescatori` for this [2nd Libyan Infantry Division panel](../data/chart-readings/p148/assessment.json). The [Italian organization chart](../data/charts/text/147.txt) shares its printed number with other sheets and aircraft tables. The bare ID `4.44b` selects none of them. [Section 4.45](../data/rules/land.md#rule-4-45) explains the organization sheets. A leading space in the Unit column represents one level of indentation.
+
+[Reader A](../data/chart-readings/p148/a.json) (`deb409b`) and [reader B](../data/chart-readings/p148/b.json) (`8757291`) agree on the title, headings, morale −2, attachment note and 63 body positions. The three weapon cells differ only in spacing around ×. The scan supports A’s spacing. Row 2 prints `1 × 65/17` and row 6 adds `Gun`. Both readers flagged the raised E on the division HQ. Reader A also flagged a dot to the right of row 3’s N. The [key on p. 147](../data/charts/text/147.txt) identifies engineering capability. The isolated dot leaves N and D intact.
+
+The eleven ID cells read `b h x x x h x x x jj` followed by a blank. Checks against the [OCR](../data/charts/text/148.txt) confirm `II/3L`, artillery code `jj` and tank label `IX(L)`. Row 10 lists nine 75/27 guns and three 100/17 howitzers together. Both the division HQ and artillery use the abbreviation `2 Libyan`. This panel does not identify their physical counters.
+
+All eleven rows show D. At [C3920](../data/rules/scenarios.md#rule-60-31), count IX(L) once as an attachment from Libyan Tank Command alongside 15 Light and 15 Medium Truck Points. Note a identifies Libyan Tank Command as the parent. Row 11 leaves the tank’s ID and weapon cells blank. The [opening fixture](../engine/fixtures/libyan-opening.md) draws tank details from the [p. 149 extract](../data/charts/text/149.txt). That sheet, the other p. 148 formations and the [Italian unit ratings](../data/charts/text/136.txt) remain outside this assessment.
+
 ## Page 172
 
 The [Italian assessment](../data/chart-readings/p172/assessment.json) compares [reader A](../data/chart-readings/p172/a.json) and [reader B](../data/chart-readings/p172/b.json) with the [Axis printing of §4.48](../source/CampaignNorthAfrica.pdf#page=172). Both flagged the CV 33 vulnerability entry and typed a dash. The scan shows a blank at row 1, column 6. The L 6/40 directly below has a dash. The heading reads `Close Assasult Off/Def`. The key uses single quotation marks around R and 0. The Semovente note prints “proved to the one”.
@@ -290,6 +303,6 @@ For a source audit, run `.venv/bin/python -m campaign.chart_readings --verify-so
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The second packets on pp. 97 and 179 use the prefixes `lower-` and `capacity-` respectively.
 
-Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Packets on pages 100–110, 133, 138, 142, 172, 173, 177 and 179 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
+Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Packets on pages 100–110, 133, 138, 142, 148, 172, 173, 177 and 179 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
 Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.

@@ -52,6 +52,8 @@ PACKETS = {
                     "583eb530e740409566f8dda8e67923897734ff1176b064bb2b20d7684e4142dd"),
     (142, "supply"): (("32.47",),
                       "99e1cffaea445de6ef3ba971c3cb5d52f091be54b49fbeb834fee84870050c6a"),
+    (148, "pescatori"): (("4.44b Pescatori",),
+                         "336064a45e75e0b6cbbc5a94d5c10cff94dccaf988e5a61688b8723873cea0d1"),
     (172, "full"): (("4.48",),
                     "1612fda4f266bf47d38a586361b19f471b36bf4a75e7f1e290de6d41b6a0766e"),
     (173, "full"): (("4.49",),
@@ -63,7 +65,7 @@ PACKETS = {
     (179, "capacity"): (("56.5",),
                         "ea9fcf0dde72954c70829f7ac3b5943839a0ae2433db559b4826770046211ee4"),
 }
-DEFAULT_PANELS = {97: "upper", 179: "convoy"}
+DEFAULT_PANELS = {97: "upper", 148: "pescatori", 179: "convoy"}
 
 
 def require(condition, message):
@@ -198,8 +200,21 @@ def split_refit(a):
     return parts
 
 
+def qualify_panel(specs, capture):
+    """Give a separately captured sheet its own lookup ID under a shared chart number."""
+    if len(specs) == 1:
+        case, spec = next(iter(specs.items()))
+        if "printed_case" in spec:
+            printed = spec["printed_case"]
+            require(isinstance(capture, dict) and capture.keys() == {printed},
+                    "expected the printed chart identifier")
+            return {case: capture[printed]}
+    return capture
+
+
 def compare(specs, a, b):
     """Retain both raw values for every differing address, including missing notes."""
+    a, b = qualify_panel(specs, a), qualify_panel(specs, b)
     combined = None
     if "38.37 A" in specs:
         require("38.37" in a, "missing combined refit table")
@@ -481,6 +496,7 @@ def reconcile(meta, charts, differences):
     require(meta.get("canonical_reader", "a") == "a", "unsupported canonical reader")
     if "reading_sha256" in meta:
         require(differences == compare(meta["charts"], **charts), "stale differences")
+    charts = {r: qualify_panel(meta["charts"], capture) for r, capture in charts.items()}
     original = charts["a"]
     if "38.37 A" in meta["charts"]:
         charts = dict(charts, a=split_refit(original))
