@@ -1,4 +1,7 @@
 //! §48 V.H.3.d–4 and one repeat. See engine/fixtures/opening-repeat.md.
+#[path = "libyan.rs"]
+mod libyan;
+
 use super::*;
 use cna_engine::{
     opening_move::{

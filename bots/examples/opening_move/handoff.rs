@@ -1,10 +1,13 @@
 //! Host-only join for the two local deployments. Pass policies Observation
 //! or an authenticated engine Seat, never the prefix, journal or host.
-use super::{ammo, fc, libya, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather};
+use super::{
+    ammo, fc, libya, libyan, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather,
+};
 use cna_engine::opening_move::reply::continuation;
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
+    libyan_supply,
     occupancy::Member,
     opening_move::{
         ammunition::{self, Ammunition, Event},
@@ -18,6 +21,7 @@ use cna_engine::{
     },
     stacking::{Occupant, Position, Unit},
 };
+use std::rc::Rc;
 
 /// Findings supplied by the host for this bounded §48 rehearsal. The clock
 /// certifies completion, not effects. Require the same Italian hierarchy,
@@ -54,6 +58,7 @@ pub struct Observation<'a> {
     pub map: Vec<libya::MapStack>,
     pub tanks: Option<&'a tank_command::View<'a>>,
     pub axis: Option<&'a libya::View>,
+    pub division_supply: Option<libyan_supply::View>,
     pub separate_foot: Option<&'a cna_engine::setup::Record>,
     pub commonwealth: Option<View>,
     /// Private H.1 snapshot, never projected onto a later movement cycle.
@@ -65,6 +70,7 @@ pub struct Observation<'a> {
 pub struct Run<'a> {
     opening: &'a Opening,
     start: reply::Start<'a>,
+    closed: Option<Rc<libyan_supply::Closed<'a>>>,
     command: TankCommand<'a>,
     prefix: Prefix,
     initial: FullClock,
@@ -137,26 +143,6 @@ pub struct Saved {
 }
 
 impl<'a> Run<'a> {
-    fn new(
-        opening: &'a Opening,
-        start: reply::Start<'a>,
-        command: TankCommand<'a>,
-        prefix: Prefix,
-        initial: FullClock,
-        movement: OpeningMove<'a>,
-        ammunition: Option<Supply<'a>>,
-    ) -> Self {
-        Self {
-            opening,
-            start,
-            command,
-            prefix,
-            initial,
-            movement,
-            ammunition,
-        }
-    }
-
     /// Initial movement clock. The engine retains its own current clock,
     /// including pending private confirmations, throughout live play.
     pub fn initial_clock(&self) -> FullClock {
@@ -249,6 +235,7 @@ impl<'a> Run<'a> {
             map,
             tanks: self.command.view(authenticated).ok(),
             axis: (authenticated == Axis).then_some(frozen.axis()),
+            division_supply: self.closed.as_ref().and_then(|p| p.view(authenticated)),
             separate_foot: frozen.separate_foot().filter(|_| authenticated == Axis),
             commonwealth: owner.then_some(units),
             first_stop_ammo: self
@@ -289,7 +276,9 @@ impl<'a> Run<'a> {
         if self.save(terminal)? != *saved {
             return None;
         }
-        let (ledger, strength, command) = self.opening.check_setup(&saved.prefix)?;
+        let (ledger, strength, command) = self
+            .opening
+            .check_setup(&saved.prefix, self.closed.as_deref())?;
         if command != self.command {
             return None;
         }
@@ -312,15 +301,16 @@ impl<'a> Run<'a> {
         )
         .ok()?;
         Some((
-            Self::new(
-                self.opening,
-                self.start,
+            Self {
+                opening: self.opening,
+                start: self.start,
+                closed: self.closed.clone(),
                 command,
-                self.prefix.clone(),
-                self.initial,
+                prefix: self.prefix.clone(),
+                initial: self.initial,
                 movement,
                 ammunition,
-            ),
+            },
             clock,
         ))
     }
@@ -340,6 +330,7 @@ impl<'a> Run<'a> {
         Ok(Combat {
             opening: self.opening,
             start: self.start,
+            closed: self.closed,
             position,
             findings,
             facts,
@@ -381,13 +372,19 @@ impl Saved {
     }
 }
 
+// A physical opening cannot also reserve the synthetic foot stock.
+enum Funding {
+    Fixture(Provision),
+    Physical(libyan_supply::Facts, libyan::Goal),
+}
+
 impl Opening {
     /// Start a new rehearsal. Bind the immutable deployment, both assignment
     /// journals, Commonwealth loads and VI's source before any §48 input.
     pub fn open(&self, facts: Facts, provision: Provision) -> Result<Run<'_>, Error> {
         // Some movement-only probes book the spare Lights for passengers.
         // No ammunition evidence is distinct from an explicit zero load.
-        self.begin(facts, provision, None, Axis)
+        self.begin(facts, Funding::Fixture(provision), None, Axis)
     }
 
     pub fn open_with_ammo<'a>(
@@ -399,8 +396,25 @@ impl Opening {
     ) -> Result<Run<'a>, Error> {
         self.begin(
             facts.clone(),
-            provision,
+            Funding::Fixture(provision),
             Some((self.ammo_start(facts), goal)),
+            first_seal,
+        )
+    }
+
+    /// Both owners fund the same historical opening before initiative.
+    pub fn open_funded<'a>(
+        &'a self,
+        facts: &'a Facts,
+        manifest: libyan_supply::Facts,
+        axis: libyan::Goal,
+        commonwealth: ammo::Goal,
+        first_seal: Side,
+    ) -> Result<Run<'a>, Error> {
+        self.begin(
+            facts.clone(),
+            Funding::Physical(manifest, axis),
+            Some((self.ammo_start(facts), commonwealth)),
             first_seal,
         )
     }
@@ -417,7 +431,7 @@ impl Opening {
     fn begin<'a>(
         &'a self,
         facts: Facts,
-        provision: Provision,
+        funding: Funding,
         plan: Option<(ammunition::Start<'a>, ammo::Goal)>,
         first_seal: Side,
     ) -> Result<Run<'a>, Error> {
@@ -438,9 +452,19 @@ impl Opening {
         let deployment = self.division.completed().ok_or(Error::InvalidSetup)?;
         let command = TankCommand::opening(&self.setup, deployment, self.reading)
             .map_err(|_| Error::InvalidSetup)?;
-        if deployment.separate_foot().is_none() && provision != Provision::EMPTY {
-            return Err(Error::InvalidSetup);
-        }
+        let (fixture, mut physical) = match funding {
+            Funding::Fixture(provision) => {
+                if deployment.separate_foot().is_none() && provision != Provision::EMPTY {
+                    return Err(Error::InvalidSetup);
+                }
+                (deployment.separate_foot().map(|_| provision), None)
+            }
+            Funding::Physical(manifest, goal) => {
+                let ledger = libyan_supply::Ledger::open(deployment, rules, manifest)
+                    .map_err(|_| Error::InvalidSetup)?;
+                (None, Some((ledger, goal)))
+            }
+        };
         let mut ammunition = if let Some((start, goal)) = plan {
             let mut live = Ammunition::open(start, &clock)?;
             ammo::act(
@@ -463,13 +487,22 @@ impl Opening {
             continuity: self.continuity,
             grants: self.ledger.journal().to_vec(),
             duties: self.strength.journal().to_vec(),
-            supply: deployment.separate_foot().map(|_| provision.reserve()),
+            supply: fixture.map(Provision::reserve),
+            physical: None,
             rules,
             steps: Vec::new(),
         };
         loop {
             let v = clock.view();
             let mut certify = |input| -> Result<(), Error> {
+                if let (Some((ledger, goal)), Input::Seal(Axis, Work::Supply)) =
+                    (&mut physical, input)
+                {
+                    let seat = ledger
+                        .seat(&clock, &prefix.steps, Axis)
+                        .map_err(|_| Error::InvalidSetup)?;
+                    libyan::act(seat, *goal).map_err(|_| Error::InvalidSetup)?;
+                }
                 if let (Some(supply), Some((_, goal))) = (&mut ammunition, plan) {
                     if input == Input::Seal(Commonwealth, Work::Supply) {
                         ammo::act(
@@ -488,7 +521,9 @@ impl Opening {
                         .map_err(|_| Error::WrongWindow)?;
                 }
                 prefix.steps.push((v.revision, input));
-                if let (Some(evidence), Input::Seal(Axis, work)) = (&mut prefix.supply, input) {
+                if let (Some(provision), Some(evidence), Input::Seal(Axis, work)) =
+                    (fixture, &mut prefix.supply, input)
+                {
                     provision.issue(evidence, v.revision, work);
                 }
                 Ok(())
@@ -510,10 +545,30 @@ impl Opening {
                 unexpected => panic!("{unexpected:?}"),
             }
         }
+        let closed = if let Some((mut ledger, _)) = physical {
+            let closed = ledger
+                .finish(&clock, &prefix.steps)
+                .map_err(|_| Error::InvalidSetup)?;
+            prefix.supply = Some(closed.evidence().map_err(|_| Error::InvalidSetup)?);
+            prefix.physical = Some(Box::new(libyan::Record {
+                journal: ledger.journal().ok_or(Error::InvalidSetup)?.clone(),
+                audit: *closed.audit(),
+            }));
+            Some(Rc::new(closed))
+        } else {
+            None
+        };
         let movement = OpeningMove::open(&self.setup, &clock, &self.ledger, &self.strength, facts)?;
-        Ok(Run::new(
-            self, start, command, prefix, clock, movement, ammunition,
-        ))
+        Ok(Run {
+            opening: self,
+            start,
+            closed,
+            command,
+            prefix,
+            initial: clock,
+            movement,
+            ammunition,
+        })
     }
 
     // Re-execute authenticated setup orders, never the policies. Identical
@@ -521,6 +576,7 @@ impl Opening {
     fn check_setup(
         &self,
         p: &Prefix,
+        closed: Option<&libyan_supply::Closed<'_>>,
     ) -> Option<(FirstLineLedger, OpeningStrength, TankCommand<'_>)> {
         if self.reading != p.reading
             || self.division.journal() != p.deployment
@@ -542,6 +598,13 @@ impl Opening {
             TankCommand::opening(&self.setup, self.division.completed()?, self.reading).ok()?;
         if command != TankCommand::opening(&self.setup, division.completed()?, p.reading).ok()? {
             return None;
+        }
+        match (&p.physical, closed) {
+            (Some(record), Some(original)) => {
+                record.verify(self.division.completed()?, p, original)?
+            }
+            (None, None) => (),
+            _ => return None,
         }
         let ledger = FirstLineLedger::replay(&self.setup, &p.grants).ok()?;
         let strength = OpeningStrength::replay(&self.setup, &ledger, &p.duties).ok()?;
@@ -671,6 +734,7 @@ pub struct Recorded {
 pub struct Combat<'a> {
     opening: &'a Opening,
     start: reply::Start<'a>,
+    closed: Option<Rc<libyan_supply::Closed<'a>>>,
     position: Saved,
     findings: Eligibility,
     facts: reply::Facts,
@@ -687,6 +751,12 @@ impl<'a> Combat<'a> {
         self.live
             .view(&self.clock, authenticated)
             .expect("host clock")
+    }
+
+    /// H.1 balances persist through this quiet reply. VI's location and
+    /// remaining CP come from the live reply view.
+    pub fn division_supply(&self, authenticated: Side) -> Option<libyan_supply::View> {
+        self.closed.as_ref()?.view(authenticated)
     }
 
     pub fn seat(&mut self, authenticated: Side) -> Option<reply::Seat<'_, 'a>> {
@@ -760,7 +830,9 @@ impl<'a> Combat<'a> {
         {
             return None;
         }
-        let (ledger, strength, command) = self.opening.check_setup(&saved.position.prefix)?;
+        let (ledger, strength, command) = self
+            .opening
+            .check_setup(&saved.position.prefix, self.closed.as_deref())?;
         if self
             .findings
             .certify(saved.position.prefix.supply.clone(), &command)
@@ -795,6 +867,7 @@ impl<'a> Combat<'a> {
         (live == self.live).then(|| Self {
             opening: self.opening,
             start: self.start,
+            closed: self.closed.clone(),
             position: self.position.clone(),
             findings: self.findings,
             facts: self.facts.clone(),
@@ -839,6 +912,10 @@ impl<'a> FollowUp<'_, 'a> {
         let own = self.view(authenticated).commonwealth?;
         let archive = &self.combat.position.ammunition.as_ref()?.first_stop;
         ammo::inventory(archive, parent, own.hex(parent)?)
+    }
+
+    pub fn division_supply(&self, authenticated: Side) -> Option<libyan_supply::View> {
+        self.combat.division_supply(authenticated)
     }
 
     pub fn seat(&mut self, authenticated: Side) -> Option<continuation::Seat<'_, 'a>> {

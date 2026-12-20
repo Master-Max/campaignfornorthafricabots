@@ -10,6 +10,8 @@
 pub mod ammo;
 #[path = "opening_move/handoff.rs"]
 pub mod handoff;
+#[path = "opening_move/libyan.rs"]
+pub mod libyan;
 #[allow(dead_code)]
 #[path = "opening_stack.rs"]
 mod stack;
@@ -420,6 +422,7 @@ pub struct Prefix {
     pub grants: Vec<(Side, first_line::Order)>,
     pub duties: Vec<(Side, Duty)>,
     pub supply: Option<foot_supply::Evidence>,
+    pub physical: Option<Box<libyan::Record>>,
     pub rules: fc::Rulings,
     pub steps: Vec<(u64, Input)>,
 }
@@ -498,9 +501,10 @@ fn main() {
     let mut original = facts(Rnf, 11, 6);
     original.loads.fuel.as_mut().unwrap().points = 35;
     let mut host = opening
-        .open_with_ammo(
+        .open_funded(
             &original,
-            handoff::Provision::EMPTY,
+            libyan::STATIONARY,
+            libyan::Goal::Screen,
             ammo::Goal::AntiArmor,
             Commonwealth,
         )
@@ -542,6 +546,9 @@ fn main() {
     println!("Private Commonwealth GT1/1. RNF {:?}, RHA {:?}, {} FP and {} water left. H.2 {:?}. Next {:?}. Replay matched.",
         v.hex(Rnf),v.hex(Rha),v.fuel.unwrap().points,v.water.points,owner.trucks.unwrap(),owner.clock.required);
     let axis = host.observe(&mut clock, Axis).unwrap();
+    let issue = axis.division_supply.unwrap();
+    println!("Private Axis at H.1. {} rounds retained by attached battalions, {} with VI, {:?} on Lights.",
+        issue.retained(), issue.personal[cna_engine::libyan_supply::VI], issue.cargo.ammo);
     use policy::TankFocus::*;
     for goal in [
         Assigned("Aresca"),
@@ -647,6 +654,7 @@ fn main() {
     for side in [Axis, Commonwealth] {
         assert_eq!(host.view(side), resumed.view(side));
     }
+    assert_eq!(resumed.division_supply(Axis), Some(issue));
     println!(
         "Public {:?}. Next {:?}. Replay matched.",
         resumed.view(Commonwealth).counters,
