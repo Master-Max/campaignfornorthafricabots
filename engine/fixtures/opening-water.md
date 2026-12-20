@@ -2,6 +2,12 @@
 
 Blind paper cases for the [full campaign §§64.2–4](../../data/rulebook/rulebook.md#rule-64-2). Run each with Italy choosing A and again B ([§60.6](../../data/rulebook/rulebook.md#rule-60-6), §§7.11–12). Hold weather Normal, positions, actions and local sources fixed. Expect identical water accounting. These are conditional checkpoints, not proof of the prior moves or of a unique legal allocation.
 
+## Conditions for applying the paper cases to the live opening
+
+* Track [Light 2](opening-funding.md) with its actual parent and location. The 20-point load leaves two after one point of loss and 17 issued. For Italy use the actual divisional manifest. The nine-point example below requires a surviving load of nine. Missing evidence cannot establish an empty truck.
+* Apply the [Aresca reading](../../data/chart-readings/p149/assessment.json) chosen at setup. XX(L) and XXI(L) each require nine points if all nine CV33 use CP. Under the empty-HQ reading neither battalion is present at C3919. In every case include the HQ's own CV33 and each of its five Medium and five Heavy trucks that uses CP.
+* The dry VI/3L movement and defense cases assume an otherwise eligible battalion. Under [§6.26](../../data/rulebook/rulebook.md#rule-6-26) disorganization bars movement, attack and defense while water and Stores demand continues. Record natural cohesion, weekly Stores penalties, half rations and [§52.6](../../data/rulebook/rulebook.md#rule-52-6) disorganization separately. Preserve the disputed pasta treatment when Stores were missing.
+
 ## Clock and inputs
 
 [§48 IV, V.A–C and VI](../../data/rulebook/rulebook.md#rule-48-0) repeats the Operations Stage, including Organization for both sides before movement. Use C.6 Supply Distribution first if redistributing locally, then C.1 Water, then C.3 Attrition. Hold attachments fixed. Segments may occur in any order. Record actual order, never retroactively fund C.1 from a later transfer or arrival. If C.3 goes first the text does not say how to reconcile current-stage losses. Require a timing decision for that branch.
