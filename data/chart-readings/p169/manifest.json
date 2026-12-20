@@ -1,0 +1,260 @@
+{
+  "source_revision": "1303e18f6899e8d21c5b1878f7b10aac353e370d",
+  "source": "source/CampaignNorthAfrica.pdf",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "scale": 3,
+  "pages": [
+    {
+      "page": 169,
+      "size_px": [
+        1836,
+        2376
+      ],
+      "rgb_sha256": "fba54177d580709125e88e168ddcbb2d74f54dd7b37a9cb8c6fb9fd82e404874"
+    },
+    {
+      "page": 170,
+      "size_px": [
+        1836,
+        2376
+      ],
+      "rgb_sha256": "bff19596bb9b53d4e9619a229fadcad4a4e97a4f2e0e72ee43c76c39ac0b7e80"
+    }
+  ],
+  "clips": [
+    {
+      "file": "heading1.png",
+      "page": 169,
+      "clip": [
+        94,
+        110,
+        563,
+        149
+      ],
+      "bounds_px": [
+        282,
+        330,
+        1689,
+        447
+      ],
+      "crop_sha256": "20f438f589772a0df82c825ea543dd613782e33d0e4ece377f3eb916c841a0c7",
+      "png_sha256": "d476bce95e7382e4f2d43d8abc28adafe6a7a0c8aeb7212e5cdbafa54de61340"
+    },
+    {
+      "file": "label1.png",
+      "page": 169,
+      "clip": [
+        94,
+        151,
+        156,
+        163
+      ],
+      "bounds_px": [
+        282,
+        453,
+        468,
+        489
+      ],
+      "crop_sha256": "6abc29cb028e8c91892c116dbed438674b2ad7676158b3c00750d84d26e12b61",
+      "png_sha256": "863ece16df4d5f6a4adc6c8131b88f7e7a87b0b56e8733d6c62802b9dd815507"
+    },
+    {
+      "file": "row1.png",
+      "page": 169,
+      "clip": [
+        94,
+        174,
+        542,
+        185
+      ],
+      "bounds_px": [
+        282,
+        522,
+        1626,
+        555
+      ],
+      "crop_sha256": "67ed45008a035fe7ef8b139c7576a3ca4026f1be007a245bb619447dcbc4ea35",
+      "png_sha256": "4b016f402de098b2cb3bae368f38988734cb658483ce7ff38bc8eef7b0030a23"
+    },
+    {
+      "file": "row2.png",
+      "page": 169,
+      "clip": [
+        94,
+        272,
+        542,
+        294
+      ],
+      "bounds_px": [
+        282,
+        816,
+        1626,
+        882
+      ],
+      "crop_sha256": "8cab1a71b3b4d9f6be8cf76d6a9a4d94182a3556c2d1de6b4e5bd66de6b7f49e",
+      "png_sha256": "14a27071f7698c6e3592f707dc9129571954d39fa5302c4f0b235e63fcb84a61"
+    },
+    {
+      "file": "row3.png",
+      "page": 169,
+      "clip": [
+        94,
+        318,
+        542,
+        340
+      ],
+      "bounds_px": [
+        282,
+        954,
+        1626,
+        1020
+      ],
+      "crop_sha256": "3a60deca346a6ff487bbc960be8f24c5dc648d4cb9202fcb39c50c6a1e2427ed",
+      "png_sha256": "28e1efec5e702cd2e29563afbaf624cc8ebe1331ba1d57133278955a9dca3b02"
+    },
+    {
+      "file": "label2.png",
+      "page": 169,
+      "clip": [
+        95,
+        386,
+        164,
+        399
+      ],
+      "bounds_px": [
+        285,
+        1158,
+        492,
+        1197
+      ],
+      "crop_sha256": "47b4ec8399fbd24bb8ec636134a13e599f733453adc2b48f5e199b95e3c3ef4c",
+      "png_sha256": "74063c8dc0096e219fc34353465e30b0696dafae9d24167f783b0f8e4606eff0"
+    },
+    {
+      "file": "row4.png",
+      "page": 169,
+      "clip": [
+        94,
+        513,
+        542,
+        525
+      ],
+      "bounds_px": [
+        282,
+        1539,
+        1626,
+        1575
+      ],
+      "crop_sha256": "3e1719e391f7aec4fd7730bfb2a0da6f6861745c4ac94318476fdd2387401ddd",
+      "png_sha256": "621bf4ec2a721c47c3cfc618f2ca9ab657b854296c07ba8b12c6de3f4bc33cef"
+    },
+    {
+      "file": "heading2-row5.png",
+      "page": 170,
+      "clip": [
+        83,
+        86,
+        552,
+        140
+      ],
+      "bounds_px": [
+        249,
+        258,
+        1656,
+        420
+      ],
+      "crop_sha256": "06127b8fc2b63badfc358ce3d93af1e4c61d8cc00a251b3b94ffa3fc73baa5a2",
+      "png_sha256": "b44e0da3cb6f5c0bf8a35b204d931aca8698f8b78d9f2f20e1b4b12585c5067a"
+    },
+    {
+      "file": "key1.png",
+      "page": 170,
+      "clip": [
+        84,
+        514,
+        315,
+        662
+      ],
+      "bounds_px": [
+        252,
+        1542,
+        945,
+        1986
+      ],
+      "crop_sha256": "d507242e07290a6d7745bd04002ed61f8a934c907770f39763b9214be91c65b9",
+      "png_sha256": "3d5244634752ca26059de18fb394f141b39c1268f3d973e928d197eefdbd296d"
+    },
+    {
+      "file": "key2.png",
+      "page": 170,
+      "clip": [
+        316,
+        514,
+        548,
+        534
+      ],
+      "bounds_px": [
+        948,
+        1542,
+        1644,
+        1602
+      ],
+      "crop_sha256": "4fc5d714c278e873032070fc332d48e7b40ad92f020855afd789edb548562a15",
+      "png_sha256": "93c4149021215c8b8bf629053b1d2057aa10f55340008c2c4624eaecee49469c"
+    },
+    {
+      "file": "note-start.png",
+      "page": 170,
+      "clip": [
+        451,
+        542,
+        548,
+        552
+      ],
+      "bounds_px": [
+        1353,
+        1626,
+        1644,
+        1656
+      ],
+      "crop_sha256": "00f528dbf8d39a40d4b422a7cd91c745b6a4122cf6c39cd6381a0572bcc379f7",
+      "png_sha256": "3a0946943aeeec1d1d5d2205350b1f04705c5defb06c826abd971699226ca962"
+    },
+    {
+      "file": "note-body.png",
+      "page": 170,
+      "clip": [
+        316,
+        552,
+        548,
+        570
+      ],
+      "bounds_px": [
+        948,
+        1656,
+        1644,
+        1710
+      ],
+      "crop_sha256": "3ae44f4d07894b3a6910431ad12fff713d26ce635dedb2501f43ec6083ae4a3a",
+      "png_sha256": "c11202281b3f1e2bf74f811074574cb1d98ee3f0eec3056098d3f230630087c6"
+    },
+    {
+      "file": "note-end.png",
+      "page": 170,
+      "clip": [
+        316,
+        570,
+        341,
+        579
+      ],
+      "bounds_px": [
+        948,
+        1710,
+        1023,
+        1737
+      ],
+      "crop_sha256": "a533ce9932537185c0c99305001d87535b9f0e3af0405731996e54fdd6b0aa2d",
+      "png_sha256": "07e480f532b4010181bb7dc12a7d110ac23a0254b2dadb433aba595e73fde64b"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "page": 169,
+  "source_revision": "1303e18f6899e8d21c5b1878f7b10aac353e370d",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "manifest_sha256": "1af83354f2ae1522fafa9ccda3b63fe0da6af4b80e777688f59f808bf957b87c",
+  "readers": {
+    "a": "d33a0d78d6c99e224e96c9b347f5798bcc4644c87646ec6abd32375d8a8c654f",
+    "b": "4b0139fa4577b31b1e880499c28f6dbd9d1868278fa6744b7e701fa9c27b74b5"
+  },
+  "reader_tasks": {
+    "a": "italian_ratings_a",
+    "b": "italian_ratings_b"
+  },
+  "reader_commits": {
+    "a": "06ec4a40949609bf1586f78e30d1bd32148c3c2e",
+    "b": "1bc4e78e2bbf68435a7984b388e4a2335c6fa9a8"
+  },
+  "disposition": "Selected b, h, k, x and jj rows only. Both primary readings agree on the title, both sets of ten headings, four groups, all 50 body positions, three assignment clauses and every word of the selected notes. Three note fields differ by segmentation only.",
+  "source_coverage": "The manifest binds 13 clips on pp. 169–170. Compared all recorded fields mechanically. OCR conflicts prompted checks of ID, Anti-Armor and Close Assault in heading1.png, the parenthesized maximum in row1.png and the Vulnerability and Armor Prtctn headings and jj code in heading2-row5.png. Checked key1.png and key2.png for the disputed note boundaries. The timing difference with §19.82 prompted a check of note-start.png, note-body.png and note-end.png. No separate visual audit of matching cells, other rows, other numbered notes or p. 136.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.46b C3920",
+      "field": "notes",
+      "a": [
+        "notes/1",
+        "notes/2",
+        "notes/3"
+      ],
+      "b": [
+        "notes/1",
+        "notes/2",
+        "notes/3"
+      ],
+      "scan": "b:notes/1-3",
+      "reason": "The dash and parentheses continue the definitions in the left column. Keep the star and plus as separate entries. The plus definition continues at the top of the right column. Joining A’s first two entries with one space gives B’s first. Joining B’s second and third with one space gives A’s third. Both fourth entries are printed note 2."
+    }
+  ],
+  "charts": {
+    "4.46b C3920": {
+      "printed_case": "4.46b",
+      "cases": [
+        "4.46b C3920",
+        "4.46b",
+        "4.45",
+        "4.46",
+        "4.48",
+        "3.32",
+        "3.34",
+        "6.15",
+        "19.8",
+        "60.31",
+        "64.3"
+      ],
+      "shape": [
+        5,
+        10
+      ],
+      "group_spans": [],
+      "row_group_spans": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "markers": {
+        "*": [
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "note_markers": {
+        "+": [
+          "notes/3"
+        ]
+      },
+      "row_clips": [
+        "row1.png",
+        "row2.png",
+        "row3.png",
+        "row4.png",
+        "heading2-row5.png"
+      ],
+      "assignment_rows": [
+        2,
+        3,
+        5
+      ],
+      "unit": "Selected ID codes only. CPA in Capability Points, maximum TOE in TOE Strength Points and Close Assault in offensive/defensive order. Row numbers are local to this selection.",
+      "finding": "Rows 1–4 come from p. 169 and row 5 from p. 170. Both heading sets match. The shared group labels in label1.png and label2.png supply context for blank Unit Type cells. A newline in columns 3 and 10 preserves the unit-wide assignment clause and its maximum below the ratings. Only h carries the CPA star. The plus key has no matching cell among these five rows.",
+      "opening": {
+        "hex": "C3920",
+        "oa": "4.44b Pescatori",
+        "weapons": "4.48",
+        "b": {
+          "oa_rows": [
+            1
+          ],
+          "finding": "N gives one TOE point. The maximum prints (1), Close Assault 0/(1) and CPA 30. Section 4.46 gives any assigned weapon points parenthesized combat values. This row names no weapon."
+        },
+        "h": {
+          "oa_rows": [
+            2,
+            6
+          ],
+          "weapon_rows": [
+            6
+          ],
+          "finding": "Each regimental HQ has one 65/17. The star preserves CPA 20 despite the gun’s CPA 15. This exception concerns assigned TOE points. Slower attached units can still constrain the parent."
+        },
+        "k": {
+          "oa_rows": [
+            11
+          ],
+          "weapon_rows": [
+            1
+          ],
+          "finding": "Pescatori lists IX(L) as an attachment and leaves ID and weapons blank. The separate p. 149 extract, line 11, gives k and nine CV 33s, matching the nine-point limit. Equipment and identity on that sheet remain outside this capture."
+        },
+        "x": {
+          "oa_rows": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "finding": "Six N battalions at five each give 30 infantry TOE points. Each has CPA 10 on foot and Close Assault 1/1 per point."
+        },
+        "jj": {
+          "oa_rows": [
+            10
+          ],
+          "weapon_rows": [
+            9,
+            10
+          ],
+          "finding": "Both j strokes descend. One unit holds nine 75/27 and three 100/17 points, reaching twelve. Both weapons have CPA 15. Under §4.46 apply their individual ratings."
+        },
+        "parent": "With the listed foot infantry attached and no slower element, the formation moves at CPA 10 under §§3.32 and 6.15. Recheck actual attachments and transport after reorganization."
+      },
+      "interpretations": {
+        "tank_cpa": {
+          "status": "provisional",
+          "path": "rows/3/3",
+          "finding": "Code k prints 30 without a star. A CV 33 prints 25 in §4.48 row 1. Under §4.46 an equipped unit takes the characteristics of its assigned weapon points, so an all-CV 33 battalion uses 25 before formation constraints. At 26 CP it would incur one DP under §6.21.",
+          "alternative": "Reading 30 as the allowance for a uniform battalion and applying the slowest-point sentence only to mixed equipment would incur no excess at 26 CP. This leaves the general inheritance clause and the absence of a star to explain. Neither reading changes the intact foot formation’s CPA.",
+          "id": "chart-4-46b/cv33-cpa"
+        },
+        "parentheses": {
+          "status": "unresolved",
+          "related": [
+            "rule-4-46/parenthesized-use"
+          ],
+          "finding": "The Italian key requires Ammo and an ordinary value for the same rating to block the parenthesized value. Replacement points do not block it. Keep the distinct attack, HQ and anti-armor restrictions separate."
+        },
+        "augmentation": {
+          "status": "unresolved",
+          "path": "notes/4",
+          "related": [
+            "rule-19-82/timing",
+            "rule-19-82/symbol",
+            "rule-3-32/augmented-cpa"
+          ],
+          "finding": "Printed note 2 starts Italian Battle Group and certain HQ augmentation at 1/75. Section 19.82 says any brigade-level HQ at any point subject to a strength test. Section 19.81 specifies infantry symbols. Preserve the chart’s later onset and the broader prose separately. Section 19.85 gives augmented HQs their anti-tank points’ CPA. No such augmentation is assumed for the opening 65/17s.",
+          "id": "chart-4-46b/augmentation-start"
+        }
+      }
+    }
+  },
+  "amendments": {
+    "addendum-14-15": "PDF p. 45 tests non-parenthesized anti-armor ratings without an Ammo qualifier and excludes replacement points.",
+    "addendum-19-62": "PDF p. 45 addresses recreation of eliminated one- and two-point units. It does not change a maximum.",
+    "addendum-21-11": "PDF p. 45 exempts all headquarters TOE points from breakdown.",
+    "sep1979-003": "September §3.36 distinguishes an HQ without combat values from one with parenthesized values. Compare §15.17.",
+    "sep1979-004": "September §3.4 limits parenthesized strengths to attacks on a unit alone or with only similarly parenthesized strengths.",
+    "sep1979-016": "September §4.46 gives no numerical change or CPA ruling.",
+    "sep1979-055": "September §23.11 limits use of engineer parenthesized strengths when stacked with a friendly combat unit. It does not change the printed HQ ratings."
+  },
+  "reading_sha256": "233c89d6837a8247b8e4c5c25515653adc43b8b216b7b5263827ed12df270d6b"
+}
