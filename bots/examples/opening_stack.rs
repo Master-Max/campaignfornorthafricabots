@@ -1,0 +1,268 @@
+//! Private §64.3 September opening survey, NOT a §48 movement window.
+//! One question for the Commonwealth owner: which roster counter merits
+//! further review for the C3721 → C3821 motorized track approach?
+//! No truck assignment, vehicle certification, fuel (§49.12–16), breakdown,
+//! contact, weather, or authority to dispatch. No order leaves this survey.
+
+use cna_engine::{
+    allowance::Allowance,
+    board::CampaignBoard,
+    geography::{EntryCost, Features, Geography},
+    halfaya,
+    occupancy::{self, Entry, Hex, Member, Order},
+    roster::Roster,
+    setup::{FirstLine, Placement, Setup},
+    stacking::{self, AirSite, Occupant, Position, Route, Terrain, Timing, Unit, Usage},
+    Side,
+};
+
+const FROM: &str = "C3721";
+const TO: &str = "C3821";
+
+/// Capacity probes only. Zero additional counters is the printed deployment.
+/// Extra one-point battalions represent hypothetical friendly traffic at TO.
+#[derive(Clone, Copy, Debug, Default, Eq, PartialEq)]
+pub struct Input {
+    pub on_track: u8,
+    pub off_track: u8,
+    pub keep_half_cp: u32,
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Error {
+    WrongSeat,
+    Unsupported,
+    Mismatch,
+}
+
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct View {
+    pub origin: Vec<Member>,
+    pub trucks: FirstLine,
+    pub origin_track: Usage,
+    pub origin_stop: Result<Usage, stacking::Error>,
+    pub candidate: &'static str,
+    pub allowance: Allowance,
+    pub approach: EntryCost,
+    pub destination: Result<Usage, occupancy::Error>,
+}
+
+pub mod policy {
+    use super::View;
+    use cna_engine::allowance::Action;
+
+    /// Nominate for review only. This policy never volunteers excess CP.
+    pub fn choose(view: &View, keep_half_cp: u32) -> Option<&'static str> {
+        view.destination.as_ref().ok()?;
+        let cost = u32::from(view.approach.half_cp);
+        let projected = view.allowance.spend(Action::OwnVoluntaryMove, cost).ok()?;
+        (projected.excess_half_cp() == 0 && projected.remaining_half_cp() >= keep_half_cp)
+            .then_some(view.candidate)
+    }
+}
+
+fn member(id: &str, hex: &str, unit: Unit, position: Position) -> Member {
+    Member {
+        id: id.into(),
+        hex: hex.into(),
+        occupant: Occupant { unit, position },
+    }
+}
+
+pub fn survey(actor: Side, input: Input) -> Result<View, Error> {
+    if actor != Side::Commonwealth {
+        return Err(Error::WrongSeat);
+    }
+    // Only probe initially legal destination loads.
+    if input.on_track > 5 || input.on_track.saturating_add(input.off_track) > 6 {
+        return Err(Error::Unsupported);
+    }
+    let setup = Setup::opening().map_err(|_| Error::Unsupported)?;
+    let seat = setup.seat(actor);
+    let roster = Roster::opening().map_err(|_| Error::Unsupported)?;
+    let private = roster.seat(actor);
+    let board = CampaignBoard::atlas();
+    let map = Geography::atlas();
+    let here = |p| matches!(p, Placement::Hex(FROM | TO));
+    let pools: Vec<_> = seat
+        .first_line()
+        .filter(|p| here(p.location))
+        .copied()
+        .collect();
+    let [trucks] = pools.as_slice() else {
+        return Err(Error::Unsupported);
+    };
+    let points = map.hex(FROM).map_err(|_| Error::Unsupported)?.points();
+    if !matches!(points, Features::Provisional(marks) if marks.iter().any(|m| m.kind == "village_bir"))
+        || trucks.location != Placement::Hex(FROM)
+        || board.adjacent(FROM, TO) != Ok(true)
+        || !matches!(map.side(FROM, TO), Ok(Features::Assessed(s)) if !s.uncertain && s.marks == ["track"])
+    {
+        return Err(Error::Unsupported);
+    }
+    // §§8.33, 8.37, 8.46–47, September 021. The assessed track is
+    // connected. Ignore the unfinished railway. No fallback to Clear cost.
+    let approach = halfaya::quote(&[FROM, TO]).map_err(|_| Error::Unsupported)?;
+
+    // §§4.25, 9.21–24, 9.4, 60.41. OA pp117 (aa), 122 (u), p133.
+    // Model the two full battalion equivalents, not a 7Spt HQ. RNF is
+    // present in Setup but absent from this provisional Roster slice.
+    let mut origin = Vec::new();
+    let mut candidate = None;
+    for r in seat.owned().filter(|r| here(r.placement)) {
+        if r.placement != Placement::Hex(FROM) || r.attached_to.is_some() || r.arrives != "D" {
+            return Err(Error::Unsupported);
+        }
+        let id = r.front().ok_or(Error::Unsupported)?;
+        let unit = match r.label {
+            Some("1 RNF") => Unit::Battalion,
+            Some("3 RHA") => {
+                let selected = private.select(&[id]).map_err(|_| Error::Unsupported)?;
+                let counter = selected[0];
+                if counter.hex != Some(FROM)
+                    || counter.label != "3 RHA"
+                    || counter.parent != r.formation
+                    || counter.toe != r.toe
+                    || r.toe != Some("6 x 2-pounders")
+                {
+                    return Err(Error::Unsupported);
+                }
+                candidate = Some(id);
+                Unit::Artillery
+            }
+            _ => return Err(Error::Unsupported),
+        };
+        // Worst case for departure traffic: both are on the track.
+        origin.push(member(id, FROM, unit, Position::OnRoute));
+    }
+    if origin.len() != 2 || !origin.iter().any(|m| m.occupant.unit == Unit::Battalion) {
+        return Err(Error::Unsupported);
+    }
+    let candidate = candidate.ok_or(Error::Unsupported)?;
+    // §§59.42, 8.18, 9.29. Preserve the unallocated pool separately.
+    // Its eventual first-line distribution adds no points in either count.
+    let mut occupants: Vec<_> = origin.iter().map(|m| m.occupant).collect();
+    occupants.push(Occupant {
+        unit: Unit::FirstLineTrucks,
+        position: Position::OnRoute,
+    });
+    let source = Terrain::VillageBirOasis;
+    let origin_track = stacking::check(
+        source,
+        AirSite::None,
+        Timing::FriendlyTransit,
+        Route::MotorizedTrack,
+        &occupants,
+    )
+    .map_err(|_| Error::Unsupported)?;
+    // §8.37 r11 has no separate printed limit. Retain that dispute rather
+    // than constructing an authoritative Occupancy with a Clear origin.
+    let origin_stop = stacking::check(
+        source,
+        AirSite::None,
+        Timing::AllStopped,
+        Route::NoClaim,
+        &occupants,
+    );
+    let destination = check_stop(&origin, candidate, source, input);
+    // §4.46a aa, §6.14. Fresh basic CPA, neutral practice cohesion.
+    let allowance =
+        Allowance::new(setup.start().stage.into(), 15, 0).map_err(|_| Error::Unsupported)?;
+    Ok(View {
+        origin,
+        trucks: *trucks,
+        origin_track,
+        origin_stop,
+        candidate,
+        allowance,
+        approach,
+        destination,
+    })
+}
+
+fn check_stop(
+    origin: &[Member],
+    candidate: &str,
+    source: Terrain,
+    input: Input,
+) -> Result<Usage, occupancy::Error> {
+    let mut members = origin.to_vec();
+    for i in 0..u16::from(input.on_track) + u16::from(input.off_track) {
+        let position = if i < input.on_track.into() {
+            Position::OnRoute
+        } else {
+            Position::OffRoute
+        };
+        members.push(member(&format!("probe-{i}"), TO, Unit::Battalion, position));
+    }
+    // View::check only evaluates the entered hex. This local shape cannot
+    // be applied to a host and provides no clearance or movement receipt.
+    let patch = occupancy::View {
+        revision: 0,
+        hexes: [(FROM, source), (TO, Terrain::Clear)]
+            .map(|(id, terrain)| Hex {
+                id: id.into(),
+                terrain,
+                site: AirSite::None,
+            })
+            .into(),
+        members,
+    };
+    patch.check(&Order {
+        expected_revision: patch.revision,
+        members: vec![candidate.into()],
+        origin: FROM.into(),
+        entries: vec![Entry {
+            hex: TO.into(),
+            route: Route::MotorizedTrack,
+        }],
+    })
+}
+
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct Record {
+    pub input: Input,
+    pub view: View,
+    pub nomination: Option<&'static str>,
+}
+
+pub fn practice(actor: Side, input: Input) -> Result<Record, Error> {
+    let view = survey(actor, input)?;
+    let nomination = policy::choose(&view, input.keep_half_cp);
+    Ok(Record {
+        input,
+        view,
+        nomination,
+    })
+}
+
+pub fn replay(actor: Side, record: &Record) -> Result<(), Error> {
+    if practice(actor, record.input)? != *record {
+        return Err(Error::Mismatch);
+    }
+    Ok(())
+}
+
+#[cfg(not(test))]
+fn main() {
+    println!("Private Commonwealth survey. Truck allocation and C3721 village stacking remain unresolved.");
+    for on_track in [0, 4, 5] {
+        let record = practice(
+            Side::Commonwealth,
+            Input {
+                on_track,
+                ..Input::default()
+            },
+        )
+        .unwrap();
+        replay(Side::Commonwealth, &record).unwrap();
+        let v = &record.view;
+        println!(
+            "{FROM} → {TO}, +{on_track} track points. Quote {} CP, {} BP. Destination {:?}. Review {}. No movement.",
+            f32::from(v.approach.half_cp) / 2.0,
+            f64::from(v.approach.half_bp) / 2.0,
+            v.destination,
+            record.nomination.unwrap_or("none")
+        );
+    }
+}
