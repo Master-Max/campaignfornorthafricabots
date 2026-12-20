@@ -299,15 +299,27 @@ pub struct Prefix {
 }
 
 pub struct Opening {
-    pub setup: Setup,
+    setup: Setup,
     division: libya::Ledger,
     ledger: FirstLineLedger,
     strength: OpeningStrength,
     prefix: Prefix,
-    pub clock: FullClock,
+    clock: FullClock,
 }
 
 impl Opening {
+    /// A run advances a copy. The starting clock belongs to the sealed prefix.
+    pub fn clock(&self) -> FullClock {
+        self.clock
+    }
+
+    // This rehearsal has no city proposal log. Expose only a read-only
+    // reference seat for comparing the printed roster with the live one.
+    #[cfg(test)]
+    pub fn printed(&self, side: Side) -> cna_engine::setup::Seat<'_> {
+        self.setup.seat(side)
+    }
+
     pub fn prepare(
         rnf: Points,
         duty: DutyGoal,
@@ -455,7 +467,7 @@ impl Opening {
 /// record. No policy or current preferences participate in recovery.
 pub fn replay(prefix: &Prefix, facts: Facts, record: &Record) -> Option<FullClock> {
     let opening = Opening::from_prefix(prefix)?;
-    let mut clock = opening.clock;
+    let mut clock = opening.clock();
     OpeningMove::replay(
         &opening.setup,
         &mut clock,
@@ -485,7 +497,7 @@ fn main() {
     .unwrap();
     let original = facts(Rnf, 11, 6);
     let mut host = opening.open(original.clone()).unwrap();
-    let mut clock = opening.clock;
+    let mut clock = opening.clock();
     println!(
         "Public H.1 {:?}",
         host.observe(&mut clock, Axis).unwrap().map

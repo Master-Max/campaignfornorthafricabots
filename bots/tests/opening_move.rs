@@ -71,7 +71,7 @@ fn deploy(goal: DeploymentGoal) -> (Opening, Prefix) {
 
 // One shot per opportunity, including the cases where the bot abstains.
 fn practice((opening, prefix): &(Opening, Prefix), f: Facts, goal: Goal) -> Option<Record> {
-    let mut clock = opening.clock;
+    let mut clock = opening.clock();
     let mut host = opening.open(f.clone()).unwrap();
     assert!(host.seat(&mut clock, Axis).is_none());
     let seat = host.seat(&mut clock, Commonwealth).unwrap();
@@ -91,7 +91,7 @@ fn practice((opening, prefix): &(Opening, Prefix), f: Facts, goal: Goal) -> Opti
         Some(record.clone())
     } else {
         assert_eq!(seat.view(), &before);
-        assert_eq!(clock, opening.clock);
+        assert_eq!(clock, opening.clock());
         assert!(matches!(
             clock.view().required,
             Required::Host(Work::Movement { .. })
@@ -312,14 +312,14 @@ fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
 fn a_carrier_first_order_fails_atomically_without_retry() {
     let (opening, _) = mounted();
     let mut host = opening.open(facts(Rnf, 11, 6)).unwrap();
-    let mut clock = opening.clock;
+    let mut clock = opening.clock();
     let mut seat = host.seat(&mut clock, Commonwealth).unwrap();
     let before = seat.view().clone();
     let mut wrong = policy::choose(&before, BOTH).unwrap();
     wrong.first = Rnf;
     assert_eq!(seat.submit(wrong), Err(Reject));
     assert_eq!(*seat.view(), before);
-    assert_eq!(clock, opening.clock);
+    assert_eq!(clock, opening.clock());
     assert_no_stop(&mut host, &mut clock);
 }
 
@@ -369,7 +369,7 @@ fn settle(
     goal: Goal,
     first: Side,
 ) -> (Saved, FullClock) {
-    let mut clock = opening.clock;
+    let mut clock = opening.clock();
     let mut host = opening.open(f.clone()).unwrap();
     let mut expected = policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
         .unwrap()
@@ -720,6 +720,35 @@ fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
 }
 
 #[test]
+fn sealed_opening_cannot_be_replaced_by_a_different_clock_or_city_plan() {
+    let (opening, prefix) = deploy(SPLIT);
+    let mut other_rules = prefix.rules;
+    other_rules.reaction = cna_engine::full_clock::Reaction::PrintedA;
+    let mut other_clock = FullClock::replay(other_rules, &prefix.steps).unwrap();
+    let mut run = opening.open(facts(Rnf, 11, 6)).unwrap();
+    assert!(run.seat(&mut other_clock, Commonwealth).is_none());
+    assert!(run.observe(&mut other_clock, Axis).is_none());
+    assert_eq!(
+        opening.clock(),
+        FullClock::replay(prefix.rules, &prefix.steps).unwrap()
+    );
+
+    let mut separate_setup = Setup::opening().unwrap();
+    let id = "s05-r05-c11";
+    separate_setup
+        .city_planner(Commonwealth)
+        .propose(id, "E3613")
+        .unwrap();
+    assert_eq!(
+        separate_setup.seat(Commonwealth).proposed_city(id),
+        Ok(Some("E3613"))
+    );
+    assert_eq!(opening.printed(Commonwealth).proposed_city(id), Ok(None));
+    let restored = Opening::from_prefix(&prefix).unwrap();
+    assert_eq!(restored.printed(Commonwealth).proposed_city(id), Ok(None));
+}
+
+#[test]
 fn both_deployments_follow_the_same_clock_and_only_map_fronts_cross_seats() {
     const DIV: &str = "s02-r03-c05";
     const VI: &str = "s02-r03-c09";
@@ -730,7 +759,7 @@ fn both_deployments_follow_the_same_clock_and_only_map_fronts_cross_seats() {
             let (opening, prefix) = deploy(goal);
             let f = facts(Rnf, 11, 6);
             let mut host = opening.open(f.clone()).unwrap();
-            let mut clock = opening.clock;
+            let mut clock = opening.clock();
             let mut expected = vec![DIV];
             if split {
                 expected.push(VI);
@@ -846,7 +875,7 @@ fn only_vi_changes_attachment_and_aresca_stays_unresolved() {
         let (mut run, _) = restored.restore(f, &saved, &clock).unwrap();
         let seat = run.observe(&mut clock, Axis).unwrap();
         let frozen = seat.axis.unwrap();
-        let axis = restored.setup.seat(Axis);
+        let axis = restored.printed(Axis);
         let source = printed.seat(Axis);
         assert!(axis.first_line().eq(source.first_line()));
         let mut expected = source.owned().cloned().collect::<Vec<_>>();
