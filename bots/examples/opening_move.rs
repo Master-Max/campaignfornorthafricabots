@@ -1,5 +1,6 @@
 //! Private §64 GT1 Stage 1 rehearsal. Italy chooses B. Prior work including
-//! Air is host-certified. Stop at H.3.d or leave H.1 open on abstention.
+//! Air is host-certified. Continue a quiet H.3.d through the choice
+//! of J or one paid repeat to H.2 (opening-repeat.md).
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
 //! libyan-opening.md. Seal §59.2 before §48, then require unchanged
 //! Italian deployments through Position. No §19.43. Choose the §13 order
@@ -189,6 +190,52 @@ pub mod policy {
 
     fn vehicles(parent: Parent, unit: &Unit) -> u16 {
         unit.assigned.light + unit.assigned.medium + if parent == Rha { unit.toe } else { 0 }
+    }
+
+    /// Goal for the single supported repeat via C3721 to C3720.
+    /// None seeks both parents, always sending the visitor first.
+    #[derive(Clone, Copy, Debug)]
+    pub struct RepeatGoal {
+        pub only: Option<Parent>,
+        pub keep_fp: u32,
+    }
+
+    /// Submit just one decision. Re-read the seat even between moves at
+    /// the same clock revision. The first H.1 eligibility flag is stale.
+    pub fn follow(
+        mut seat: reply::continuation::Seat<'_, '_>,
+        goal: RepeatGoal,
+    ) -> Result<reply::continuation::Order, Reject> {
+        use reply::continuation::{Action, Order, ROUTE};
+        let view = seat.view();
+        let own = view.commonwealth.ok_or(Reject)?;
+        let cost = halfaya::quote(&ROUTE).map_err(|_| Reject)?;
+        let mut candidates = [Rnf, Rha];
+        candidates.sort_by_key(|&parent| own.fuel.is_some_and(|f| f.parent == parent));
+        let next = candidates.into_iter().find(|&parent| {
+            if goal.only.is_some_and(|p| p != parent) || !seat.can_move(parent) {
+                return false;
+            }
+            // One fresh segment bill for the entire continuous route.
+            let count = vehicles(parent, own.unit(parent));
+            movement::quote(&[cost.half_cp], 1, count.into())
+                .ok()
+                .and_then(|bill| own.fuel?.points.checked_sub(bill.fuel))
+                .is_some_and(|left| left >= goal.keep_fp)
+        });
+        let action = match view.clock.required {
+            Required::ChooseCycle(Commonwealth) if next.is_some() => Action::Repeat,
+            Required::ChooseCycle(Commonwealth) => Action::Finish,
+            Required::Host(Work::Movement { .. }) => next.map_or(Action::Done, Action::Move),
+            _ => return Err(Reject),
+        };
+        let order = Order {
+            revision: view.clock.revision,
+            occupancy_revision: own.occupancy.revision,
+            action,
+        };
+        seat.submit(order)?;
+        Ok(order)
     }
 
     // Check the friendly load after each arrival. Only an actual vehicle
@@ -407,7 +454,8 @@ fn main() {
         Continuity::UNCHANGED,
     )
     .unwrap();
-    let original = facts(Rnf, 11, 6);
+    let mut original = facts(Rnf, 11, 6);
+    original.loads.fuel.as_mut().unwrap().points = 35;
     let mut host = opening.open(original, handoff::Provision::EMPTY).unwrap();
     let mut clock = host.initial_clock();
     println!(
@@ -486,5 +534,52 @@ fn main() {
     println!(
         "Public H.3.d {:?}. Replay matched.",
         replayed.view(Commonwealth).counters
+    );
+
+    use cna_engine::opening_move::reply::continuation;
+    let mut host = replayed
+        .follow_up(
+            &recorded,
+            continuation::Facts {
+                quiet_and_unchanged: true,
+                clear_route: true,
+            },
+        )
+        .unwrap();
+    for work in [Work::ForceAssignment, Work::AntiArmorFire] {
+        for side in [Axis, Commonwealth] {
+            host.certify((host.clock().revision, Input::Seal(side, work)), true)
+                .unwrap();
+        }
+    }
+    for work in [
+        Work::AntiArmorLosses,
+        Work::CloseAssault,
+        Work::ReserveRelease,
+    ] {
+        host.certify((host.clock().revision, Input::Complete(work)), true)
+            .unwrap();
+    }
+    let goal = policy::RepeatGoal {
+        only: None,
+        keep_fp: 0,
+    };
+    while let Some(seat) = host.seat(Commonwealth) {
+        let order = policy::follow(seat, goal).unwrap();
+        println!("Private Commonwealth {:?}", order.action);
+        host = host.restore(&host.save()).unwrap();
+    }
+    if let fc::Required::Host(work @ Work::Movement { .. }) = host.clock().required {
+        host.certify((host.clock().revision, Input::Complete(work)), true)
+            .unwrap();
+    }
+    let resumed = host.restore(&host.save()).unwrap();
+    for side in [Axis, Commonwealth] {
+        assert_eq!(host.view(side), resumed.view(side));
+    }
+    println!(
+        "Public {:?}. Next {:?}. Replay matched.",
+        resumed.view(Commonwealth).counters,
+        resumed.clock().required
     );
 }

@@ -1,6 +1,7 @@
 //! Host-only join for the two local deployments. Pass policies Observation
 //! or an authenticated engine Seat, never the prefix, journal or host.
 use super::{fc, libya, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather};
+use cna_engine::opening_move::reply::continuation;
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
@@ -524,9 +525,26 @@ impl<'a> Combat<'a> {
         Ok((checked.clock, next))
     }
 
-    /// Bind the full state, including private pending seals, decisions,
-    /// occupancy, supply audit and spending. Resume only a matching replay.
-    pub fn restore(&self, saved: &Recorded) -> Option<Self> {
+    pub fn follow_up(
+        &self,
+        saved: &Recorded,
+        facts: continuation::Facts,
+    ) -> Result<FollowUp<'_, 'a>, Error> {
+        let (clock, live) = self.continue_from(saved, facts)?;
+        Ok(FollowUp {
+            combat: self,
+            facts,
+            clock,
+            live,
+        })
+    }
+
+    // The same original evidence is required for both recovery paths.
+    fn replay<T>(
+        &self,
+        saved: &Recorded,
+        rebuild: impl FnOnce(reply::Replay<'_, 'a>) -> Result<T, Error>,
+    ) -> Option<T> {
         if saved.position != self.position
             || saved.facts != self.facts
             || saved.steps != self.live.history()
@@ -536,7 +554,7 @@ impl<'a> Combat<'a> {
             return None;
         }
         let (ledger, strength) = self.opening.check_setup(&saved.position.prefix)?;
-        let live = reply::Replay {
+        rebuild(reply::Replay {
             start: self.start,
             setup: &self.opening.setup,
             ledger: &ledger,
@@ -546,9 +564,14 @@ impl<'a> Combat<'a> {
             history: &saved.steps,
             effect: saved.effect,
             terminal: &self.clock,
-        }
-        .rebuild()
-        .ok()?;
+        })
+        .ok()
+    }
+
+    /// Bind the full state, including private pending seals, decisions,
+    /// occupancy, supply audit and spending. Resume only a matching replay.
+    pub fn restore(&self, saved: &Recorded) -> Option<Self> {
+        let live = self.replay(saved, |reply| reply.rebuild())?;
         (live == self.live).then(|| Self {
             opening: self.opening,
             start: self.start,
@@ -556,6 +579,75 @@ impl<'a> Combat<'a> {
             facts: self.facts.clone(),
             live,
             clock: self.clock,
+        })
+    }
+}
+
+/// Host-only inputs through any seal or order, including a partial H.1.
+/// The retained continuation independently authenticates every outcome.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct Checkpoint {
+    pub combat: Recorded,
+    pub facts: continuation::Facts,
+    pub commands: Vec<continuation::Command>,
+    pub terminal: FullClock,
+}
+
+pub struct FollowUp<'h, 'a> {
+    combat: &'h Combat<'a>,
+    facts: continuation::Facts,
+    clock: FullClock,
+    live: continuation::Continuation<'a>,
+}
+
+impl<'a> FollowUp<'_, 'a> {
+    pub fn clock(&self) -> fc::View {
+        self.clock.view()
+    }
+
+    pub fn view(&self, authenticated: Side) -> reply::View<'_> {
+        self.live
+            .view(&self.clock, authenticated)
+            .expect("host clock")
+    }
+
+    pub fn seat(&mut self, authenticated: Side) -> Option<continuation::Seat<'_, 'a>> {
+        self.live.seat(&mut self.clock, authenticated)
+    }
+
+    pub fn certify(&mut self, step: (u64, Input), complete: bool) -> Result<(), Error> {
+        self.live.certify(&mut self.clock, step, complete)
+    }
+
+    #[cfg(test)]
+    pub fn audit(&self) -> &continuation::Continuation<'a> {
+        &self.live
+    }
+
+    pub fn save(&self) -> Checkpoint {
+        Checkpoint {
+            combat: self.combat.save(),
+            facts: self.facts,
+            commands: self.live.commands().to_vec(),
+            terminal: self.clock,
+        }
+    }
+
+    pub fn restore(&self, saved: &Checkpoint) -> Option<Self> {
+        let live = self.combat.replay(&saved.combat, |reply| {
+            continuation::Replay {
+                reply,
+                facts: saved.facts,
+                commands: &saved.commands,
+                terminal: &saved.terminal,
+            }
+            .recover(&self.live)
+        })?;
+        Some(Self {
+            combat: self.combat,
+            facts: self.facts,
+            clock: saved.terminal,
+            live,
         })
     }
 }

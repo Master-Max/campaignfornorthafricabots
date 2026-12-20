@@ -1,6 +1,8 @@
 //! Full §64, engine/fixtures/opening-stack.md and opening-funding.md.
 #[path = "../examples/opening_move.rs"]
 mod demo;
+#[path = "opening_move/repeat.rs"]
+mod repeat;
 
 use cna_engine::{
     allowance::{Action, Allowance},
@@ -1018,7 +1020,7 @@ mod reply_host {
         retreat::Decision::{self, Retreated, Stayed},
         setup::first_line::{self, FirstLineLedger},
     };
-    use demo::handoff::{Combat, Eligibility};
+    use demo::handoff::{Combat, Eligibility, Recorded};
     use policy::ReplyGoal;
 
     fn recover<'a>(host: &Combat<'a>) -> Combat<'a> {
@@ -1040,7 +1042,25 @@ mod reply_host {
         first: Side,
         goal: Goal,
     ) -> Combat<'_> {
-        let mut run = opening.open(facts(Rnf, 11, 6), provision).unwrap();
+        window_with_load(
+            opening,
+            provision,
+            eligibility,
+            first,
+            goal,
+            facts(Rnf, 11, 6),
+        )
+    }
+
+    pub(super) fn window_with_load(
+        opening: &Opening,
+        provision: Provision,
+        eligibility: Eligibility,
+        first: Side,
+        goal: Goal,
+        loads: Facts,
+    ) -> Combat<'_> {
+        let mut run = opening.open(loads, provision).unwrap();
         let mut clock = run.initial_clock();
         policy::act(run.seat(&mut clock, Commonwealth).unwrap(), goal)
             .unwrap()
@@ -1522,6 +1542,34 @@ mod reply_host {
         }
     }
 
+    pub(super) fn equivalent_grants(original: &Recorded) -> Recorded {
+        // Two credits to the same front in place of one. The final grant
+        // and legal duty are identical. Even the onward order can match.
+        let mut other = original.clone();
+        let grants = &mut other.position.prefix.grants;
+        let (side, mut credit) = grants[0].clone();
+        let first_line::Action::Assign(shares) = &mut credit.action else {
+            panic!()
+        };
+        shares[0].points = points(1, 1);
+        let first_line::Action::Assign(shares) = &mut grants[0].1.action else {
+            panic!()
+        };
+        shares[0].points = points(4, 4);
+        grants.insert(0, (side, credit));
+        for (i, (_, order)) in grants.iter_mut().enumerate() {
+            order.revision = i;
+        }
+        let setup = Setup::opening().unwrap();
+        let ledger = FirstLineLedger::replay(&setup, grants).unwrap();
+        let prior = FirstLineLedger::replay(&setup, &original.position.prefix.grants).unwrap();
+        assert_eq!(
+            ledger.completed().unwrap().assigned,
+            prior.completed().unwrap().assigned
+        );
+        other
+    }
+
     #[test]
     fn even_consistently_rewritten_journals_must_match_the_retained_run() {
         let opening = deploy(SPLIT);
@@ -1567,30 +1615,7 @@ mod reply_host {
             assert!(host.restore(&other).is_none());
         }
 
-        // Two credits to the same front in place of one. The final grant
-        // and legal duty are identical. Even the onward order can match.
-        let mut other = original.clone();
-        let grants = &mut other.position.prefix.grants;
-        let (side, mut credit) = grants[0].clone();
-        let first_line::Action::Assign(shares) = &mut credit.action else {
-            panic!()
-        };
-        shares[0].points = points(1, 1);
-        let first_line::Action::Assign(shares) = &mut grants[0].1.action else {
-            panic!()
-        };
-        shares[0].points = points(4, 4);
-        grants.insert(0, (side, credit));
-        for (i, (_, order)) in grants.iter_mut().enumerate() {
-            order.revision = i;
-        }
-        let setup = Setup::opening().unwrap();
-        let ledger = FirstLineLedger::replay(&setup, grants).unwrap();
-        let prior = FirstLineLedger::replay(&setup, &original.position.prefix.grants).unwrap();
-        assert_eq!(
-            ledger.completed().unwrap().assigned,
-            prior.completed().unwrap().assigned
-        );
+        let other = equivalent_grants(&original);
         assert!(host.restore(&other).is_none());
         let facts = cna_engine::opening_move::reply::continuation::Facts {
             quiet_and_unchanged: true,
