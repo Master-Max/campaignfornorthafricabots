@@ -1,7 +1,7 @@
 //! Private §64 GT1 Stage 1 rehearsal. Italy chooses B. Prior work including
-//! Air is host-certified. Stop at joint H.2 or leave H.1 open on abstention.
-//! See engine/fixtures/opening-{stack,funding}.md. The load and eligibility
-//! findings are independent of the grant and passenger decisions.
+//! Air is host-certified. Stop at joint H.3.a or leave H.1 open on abstention.
+//! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
+//! libyan-opening.md. Assume the printed C3920 attachments remain intact.
 
 #[allow(dead_code)]
 #[path = "opening_stack.rs"]
@@ -9,7 +9,7 @@ mod stack;
 
 use cna_engine::{
     full_clock::{self as fc, FullClock, Input, Required, Segment, Work},
-    opening_move::{Cargo, Facts, Loads, OpeningMove, Parent, Record},
+    opening_move::{Cargo, Facts, Journal, Loads, OpeningMove, Parent, Record},
     setup::{
         first_line::{self, FirstLineLedger, Points},
         strength::{Duty, OpeningStrength},
@@ -22,6 +22,7 @@ pub use stack::policy::DutyGoal;
 
 pub mod policy {
     use cna_engine::{
+        full_clock::{self, Required, Work},
         halfaya, movement,
         occupancy::{self, Entry},
         opening_move::{
@@ -29,8 +30,54 @@ pub mod policy {
             Parent::{self, Rha, Rnf},
             Receipt, Reject, Seat, Unit, View,
         },
+        setup::{self, Placement},
         stacking::Route,
+        Side::{Axis, Commonwealth},
     };
+
+    #[derive(Clone, Copy, Debug)]
+    pub enum Focus {
+        Independent,
+        InfantryBattalions,
+        Guns,
+        Armor,
+    }
+
+    /// Private inventory at §48 V.H.3.a. Keep both OA assignment and
+    /// attachment on each record (§19.13). A gun-bearing HQ or attached
+    /// battalion is not a separate deployment or an authorized action.
+    pub fn inspect(
+        clock: full_clock::View,
+        seat: setup::Seat<'_>,
+        goal: Focus,
+    ) -> Vec<&setup::Record> {
+        if clock.date.turn() != 1
+            || clock.stage != Some(full_clock::Stage::First)
+            || clock.phasing != Some(Commonwealth)
+            || clock.cycle != Some(1)
+            || clock.required != Required::Joint(Work::Position)
+        {
+            return vec![];
+        }
+        let mut records: Vec<_> = seat
+            .owned()
+            .filter(|r| {
+                r.side == Axis
+                    && r.arrives == "D"
+                    && r.placement == Placement::Hex("C3920")
+                    && r.front().is_some()
+                    && r.deployed_toe.is_some_and(|n| n > 0)
+            })
+            .filter(|r| match goal {
+                Focus::Independent => r.attached_to.is_none(),
+                Focus::InfantryBattalions => r.code == Some("x"),
+                Focus::Guns => matches!(r.code, Some("h" | "jj")),
+                Focus::Armor => r.code == Some("k"),
+            })
+            .collect();
+        records.sort_by_key(|r| r.front());
+        records
+    }
 
     #[derive(Clone, Copy, Debug)]
     pub struct Goal {
@@ -272,16 +319,57 @@ impl Opening {
             facts,
         )
     }
+
+    pub fn from_prefix(prefix: &Prefix) -> Option<Self> {
+        let setup = Setup::opening().ok()?;
+        let ledger = FirstLineLedger::replay(&setup, &prefix.grants).ok()?;
+        let strength = OpeningStrength::replay(&setup, &ledger, &prefix.duties).ok()?;
+        let clock = FullClock::replay(prefix.rules, &prefix.steps).ok()?;
+        Some(Self {
+            setup,
+            ledger,
+            strength,
+            clock,
+        })
+    }
+
+    /// Host only. Keep the terminal clock independently of the journal,
+    /// including its private pending seal. Recovery never calls a policy.
+    pub fn recover(
+        &self,
+        facts: Facts,
+        journal: &Journal,
+        terminal: &FullClock,
+    ) -> Option<(OpeningMove<'_>, FullClock)> {
+        let mut clock = self.clock;
+        let host = OpeningMove::replay_through_breakdown(
+            &self.setup,
+            &mut clock,
+            &self.ledger,
+            &self.strength,
+            facts,
+            journal,
+            terminal,
+        )
+        .ok()?;
+        Some((host, clock))
+    }
 }
 
 /// Host only. Supply original findings independently of the submitted
 /// record. No policy or current preferences participate in recovery.
 pub fn replay(prefix: &Prefix, facts: Facts, record: &Record) -> Option<FullClock> {
-    let setup = Setup::opening().ok()?;
-    let ledger = FirstLineLedger::replay(&setup, &prefix.grants).ok()?;
-    let strength = OpeningStrength::replay(&setup, &ledger, &prefix.duties).ok()?;
-    let mut clock = FullClock::replay(prefix.rules, &prefix.steps).ok()?;
-    OpeningMove::replay(&setup, &mut clock, &ledger, &strength, facts, record).ok()?;
+    let opening = Opening::from_prefix(prefix)?;
+    let mut clock = opening.clock;
+    OpeningMove::replay(
+        &opening.setup,
+        &mut clock,
+        &opening.ledger,
+        &opening.strength,
+        facts,
+        record,
+    )
+    .ok()?;
     Some(clock)
 }
 
@@ -304,12 +392,39 @@ fn main() {
         allow_bypass: true,
         keep_fp: 3,
     };
-    let receipt = policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
+    policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
         .unwrap()
         .unwrap();
-    let record = host.record().unwrap();
-    assert_eq!(replay(&prefix, original, record), Some(clock));
-    let v = receipt.after;
-    println!("Private Commonwealth GT1/1 {:?}. RNF {:?}, RHA {:?}, {} FP and {} water left. Next {:?}. Replay matched.",
-        record.order, v.hex(Rnf),v.hex(Rha),v.fuel.unwrap().points,v.water.points,clock.view().required);
+    assert_eq!(
+        replay(&prefix, original.clone(), host.record().unwrap()),
+        Some(clock)
+    );
+    let revision = clock.view().revision;
+    for side in [Axis, Commonwealth] {
+        host.confirm_breakdown(&mut clock, side, revision, true)
+            .unwrap();
+    }
+    let restored = Opening::from_prefix(&prefix).unwrap();
+    let (recovered, end) = restored
+        .recover(original, host.journal().unwrap(), &clock)
+        .unwrap();
+    for side in [Axis, Commonwealth] {
+        assert_eq!(
+            host.breakdown_view(&clock, side),
+            recovered.breakdown_view(&end, side)
+        );
+    }
+    let owner = host.breakdown_view(&clock, Commonwealth).unwrap();
+    let v = owner.own.unwrap();
+    println!("Private Commonwealth GT1/1. RNF {:?}, RHA {:?}, {} FP and {} water left. H.2 {:?}. Next {:?}. Replay matched.",
+        v.hex(Rnf),v.hex(Rha),v.fuel.unwrap().points,v.water.points,owner.trucks.unwrap(),owner.clock.required);
+    let axis = host.breakdown_view(&clock, Axis).unwrap();
+    use policy::Focus::*;
+    for focus in [Independent, InfantryBattalions, Guns, Armor] {
+        let records = policy::inspect(axis.clock, opening.setup.seat(Axis), focus);
+        println!(
+            "Private Axis C3920 {focus:?} inventory. {:?}",
+            records.iter().map(|r| r.name).collect::<Vec<_>>()
+        );
+    }
 }

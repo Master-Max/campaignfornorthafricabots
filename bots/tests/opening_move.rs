@@ -4,13 +4,13 @@ mod demo;
 
 use cna_engine::{
     allowance::{Action, Allowance},
-    full_clock::{Input, Required, Work},
+    full_clock::{FullClock, Input, Required, Work},
     occupancy::Member,
     opening_move::{
         Approach::{Bypass, Track},
-        Error, Facts,
+        Error, Facts, Journal, NoDraw, OpeningMove,
         Parent::{Rha, Rnf},
-        Record, Reject,
+        Record, Reject, TruckFinding,
     },
     setup::strength::Duty,
     stacking::{
@@ -18,11 +18,12 @@ use cna_engine::{
         Position::{OffRoute, OnRoute},
         Unit,
     },
-    Side::{Axis, Commonwealth},
+    trucks::Truck::{Light, Medium},
+    Side::{self, Axis, Commonwealth},
 };
 use demo::{
     facts, points,
-    policy::{self, Goal},
+    policy::{self, Focus, Goal},
     replay, DutyGoal, Opening, Prefix,
 };
 
@@ -78,7 +79,7 @@ fn practice((opening, prefix): &(Opening, Prefix), f: Facts, goal: Goal) -> Opti
             clock.view().required,
             Required::Host(Work::Movement { .. })
         ));
-        assert!(host.record().is_none());
+        assert_no_stop(&mut host, &mut clock);
         None
     }
 }
@@ -302,7 +303,7 @@ fn a_carrier_first_order_fails_atomically_without_retry() {
     assert_eq!(seat.submit(wrong), Err(Reject));
     assert_eq!(*seat.view(), before);
     assert_eq!(clock, opening.clock);
-    assert!(host.record().is_none());
+    assert_no_stop(&mut host, &mut clock);
 }
 
 #[test]
@@ -328,4 +329,250 @@ fn replay_uses_saved_commands_and_independent_host_evidence() {
     let mut prefix = start.1.clone();
     prefix.steps.pop();
     assert!(replay(&prefix, f, &r).is_none());
+}
+
+fn assert_no_stop(host: &mut OpeningMove<'_>, clock: &mut FullClock) {
+    let before = *clock;
+    for side in [Axis, Commonwealth] {
+        assert!(host.breakdown_view(clock, side).is_none());
+        assert_eq!(
+            host.confirm_breakdown(clock, side, before.view().revision, true),
+            Err(Error::WrongWindow)
+        );
+    }
+    assert_eq!(*clock, before);
+    assert!(host.journal().is_none());
+}
+
+// Opening-response and opening-bypass. Run the actual departure policy
+// afresh for each seal order. Only the host handles confirmations and replay.
+fn settle(
+    (opening, prefix): &(Opening, Prefix),
+    f: Facts,
+    goal: Goal,
+    first: Side,
+) -> (Journal, FullClock) {
+    let mut clock = opening.clock;
+    let mut host = opening.open(f.clone()).unwrap();
+    let mut expected = policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
+        .unwrap()
+        .unwrap()
+        .after;
+    let pending = clock.view();
+    assert_eq!(pending.required, Required::Joint(Work::Breakdown));
+    let revision = pending.revision;
+    let restored = Opening::from_prefix(prefix).unwrap();
+    for count in 0..=2 {
+        let journal = host.journal().unwrap();
+        assert_eq!(journal.seals.len(), count);
+        let (mut recovered, mut end) = restored.recover(f.clone(), journal, &clock).unwrap();
+        assert_eq!(end, clock);
+        for side in [Axis, Commonwealth] {
+            let live = host.breakdown_view(&clock, side).unwrap();
+            assert_eq!(live, recovered.breakdown_view(&end, side).unwrap());
+            assert_eq!(live.clock, clock.view());
+            if side == Axis {
+                assert_eq!((live.own, live.trucks), (None, None));
+                let owned =
+                    policy::inspect(live.clock, opening.setup.seat(Axis), Focus::Independent);
+                assert_eq!(owned.len(), usize::from(count == 2));
+            } else {
+                // H.2 must never charge H.1 a second time, move a truck,
+                // change its duty or consume additional CP, fuel or water.
+                expected.revision = live.clock.revision;
+                assert_eq!(live.own, Some(&expected));
+                assert_eq!(live.trucks.is_some(), count == 2);
+                assert_eq!(
+                    live.trucks,
+                    journal.settlement.as_ref().map(|s| s.trucks.as_slice())
+                );
+                assert_eq!(policy::choose(live.own.unwrap(), BOTH), None);
+            }
+        }
+        if count == 2 {
+            assert_eq!(clock.view().required, Required::Joint(Work::Position));
+            assert_eq!(clock.view().revision, revision + 1);
+            assert_eq!(
+                journal.seals,
+                [first, first.other()].map(|s| (revision, Input::Seal(s, Work::Breakdown)))
+            );
+            break;
+        }
+        assert_eq!(clock.view(), pending);
+        assert!(journal.settlement.is_none());
+        let side = if count == 0 { first } else { first.other() };
+        assert_eq!(
+            recovered.confirm_breakdown(&mut end, side, revision, false),
+            Err(Error::Unconfirmed)
+        );
+        assert_eq!(end, clock);
+        assert_eq!(recovered.journal(), Some(journal));
+        if count == 1 {
+            // Public clocks match even when the private first seal is missing or swapped.
+            let mut changed = journal.clone();
+            changed.seals[0].1 = Input::Seal(side, Work::Breakdown);
+            assert!(restored.recover(f.clone(), &changed, &clock).is_none());
+            changed.seals.clear();
+            assert!(restored.recover(f.clone(), &changed, &clock).is_none());
+            assert_eq!(
+                recovered.confirm_breakdown(&mut end, first, revision, true),
+                Err(Error::WrongWindow)
+            );
+        }
+        recovered
+            .confirm_breakdown(&mut end, side, revision, true)
+            .unwrap();
+        host.confirm_breakdown(&mut clock, side, revision, true)
+            .unwrap();
+        assert_eq!(end, clock);
+        assert_eq!(recovered.journal(), host.journal());
+    }
+    (host.journal().unwrap().clone(), clock)
+}
+
+#[test]
+fn both_seal_orders_preserve_track_and_bypass_balances_without_draws() {
+    let start = mounted();
+    for (route, reason, light, medium) in [
+        (Track, NoDraw::AtMostThree, 6, 4),
+        (Bypass, NoDraw::BelowTable, 10, 8),
+    ] {
+        let mut f = facts(Rnf, 11, 6);
+        if route == Bypass {
+            // Four battalions and ten stationary convoy points fill the track.
+            f.destination = traffic(5);
+            f.destination[4].occupant.unit = Unit::Convoy(10);
+        }
+        let (a, clock) = settle(&start, f.clone(), BOTH, Axis);
+        let (b, other) = settle(&start, f.clone(), BOTH, Commonwealth);
+        assert_eq!(clock, other);
+        assert_ne!(a.seals, b.seals);
+        assert_eq!(a.movement, b.movement);
+        assert_eq!(a.settlement, b.settlement);
+        assert_eq!(a.movement.order.approach, route);
+        assert!(a.movement.order.both);
+        let result = a.settlement.as_ref().unwrap();
+        assert_eq!(
+            result.trucks,
+            [(Light, light), (Medium, medium)].map(|(size, half_bp)| TruckFinding {
+                parent: Rnf,
+                size,
+                points: 5,
+                half_bp,
+                reason,
+            })
+        );
+        assert_eq!(
+            (result.after.fuel.unwrap().points, result.after.water.points),
+            (3, 2)
+        );
+        let restored = Opening::from_prefix(&start.1).unwrap();
+        let mut corrupt = a.clone();
+        corrupt.settlement.as_mut().unwrap().trucks[0].half_bp += 2;
+        assert!(restored.recover(f.clone(), &corrupt, &clock).is_none());
+        let mut corrupt = a;
+        corrupt.settlement.as_mut().unwrap().after.water.points += 1;
+        assert!(restored.recover(f, &corrupt, &clock).is_none());
+    }
+}
+
+#[test]
+fn guns_alone_distinguish_a_settled_empty_report_from_one_empty_light() {
+    for lights in [0, 1] {
+        let start = Opening::prepare(points(5 - lights, 5), DutyGoal::Foot).unwrap();
+        let mut f = facts(Rnf, 11 - lights, 6 + lights);
+        f.destination = traffic(5);
+        let (journal, _) = settle(&start, f, GUNS, Commonwealth);
+        let result = journal.settlement.unwrap();
+        assert_eq!(result.after.rnf, journal.movement.before.rnf);
+        assert_eq!(result.after.rha.spent_fp, u32::from(6 + lights));
+        if lights == 0 {
+            assert!(result.trucks.is_empty());
+        } else {
+            assert_eq!(
+                result.trucks,
+                [TruckFinding {
+                    parent: Rha,
+                    size: Light,
+                    points: 1,
+                    half_bp: 10,
+                    reason: NoDraw::BelowTable,
+                }]
+            );
+        }
+    }
+}
+
+#[test]
+fn position_inventory_keeps_one_counter_nested_parents_and_the_tank_assignment() {
+    use Focus::*;
+    let start = mounted();
+    let f = facts(Rnf, 11, 6);
+    let (journal, terminal) = settle(&start, f.clone(), BOTH, Axis);
+    let restored = Opening::from_prefix(&start.1).unwrap();
+    let (host, clock) = restored.recover(f, &journal, &terminal).unwrap();
+    let public = host.breakdown_view(&clock, Axis).unwrap().clock;
+    let inspect = |goal| policy::inspect(public, restored.setup.seat(Axis), goal);
+    let independent = inspect(Independent);
+    let [division] = independent.as_slice() else {
+        panic!("expected one division")
+    };
+    assert_eq!(division.front(), Some("s02-r03-c05"));
+    assert_eq!(division.attached_to, None);
+    let guns = inspect(Guns);
+    assert_eq!(
+        guns.iter()
+            .map(|r| (r.front().unwrap(), r.deployed_toe.unwrap()))
+            .collect::<Vec<_>>(),
+        [("s02-r03-c06", 1), ("s02-r03-c07", 1), ("s02-r04-c04", 12)]
+    );
+    assert!(guns.iter().all(|r| r.attached_to == Some(division.name)));
+    assert_eq!(division.label, guns[2].label); // "2 Libyan" is not a unique identifier
+    let infantry = inspect(InfantryBattalions);
+    assert_eq!(
+        infantry
+            .iter()
+            .map(|r| r.front().unwrap())
+            .collect::<Vec<_>>(),
+        [
+            "s02-r03-c08",
+            "s02-r03-c09",
+            "s02-r03-c10",
+            "s02-r04-c01",
+            "s02-r04-c02",
+            "s02-r04-c03"
+        ]
+    );
+    for (i, r) in infantry.iter().enumerate() {
+        assert_eq!(r.deployed_toe, Some(5));
+        assert_eq!(r.attached_to, Some(guns[i / 3].name));
+        assert_eq!(r.formation, r.attached_to);
+    }
+    assert_eq!(infantry[1].label, Some("VI/3L")); // still attached
+    let armor = inspect(Armor);
+    assert_eq!(armor.len(), 1);
+    let tank = armor[0];
+    assert_eq!(
+        (tank.front(), tank.deployed_toe),
+        (Some("s02-r06-c10"), Some(9))
+    );
+    assert_eq!(
+        (tank.formation, tank.attached_to),
+        (Some("Trvli/LTC"), Some(division.name))
+    );
+    assert!(tank.source.contains("+catalog+"));
+    let other = restored.setup.seat(Commonwealth);
+    for r in independent
+        .iter()
+        .chain(&guns)
+        .chain(&infantry)
+        .chain(&armor)
+    {
+        let id = r.front().unwrap();
+        assert_ne!(id, "s02-r02-c06"); // Sibille's regimental HQ, not Pescatori
+        assert!(other.find(id).is_err());
+    }
+    assert!(policy::inspect(public, other, Independent).is_empty());
+    assert_eq!(host.journal(), Some(&journal));
+    assert_eq!(clock, terminal);
 }
