@@ -1,21 +1,51 @@
-//! Private one-site rehearsal of engine/fixtures/land-costs.md, §§24.1–4.
-//! Fixed friendly, uncontested virgin site and idle Commonwealth crew. Stock
-//! excludes upkeep. Terrain and weather are fixture facts, not atlas lookups.
-//! §48 V.C.4 and VI–VII, detailed Logistics without Air. Axis goes
-//! first each stage. Fixture choices only: abstract convoy attack at III.B.3,
-//! availability at D, G–M for both sides, one cycle each. No other activity.
-//! Detailed stock is never charged under the Land-only §32.11 abstraction.
-//! The referee supplies elapsed crew reports, not movement or weather rolls.
+//! Private §64 practice after assumed §60 setup, through §48 I–IX of GT1
+//! (and GT2 through C.4 if work remains). One synthetic, friendly virgin
+//! site, Commonwealth crew and dedicated stock after upkeep. Legal stacking,
+//! fixed weather at initiation and no other construction. Assume the crew
+//! leaves a completed mine before §24.38 clearance could apply.
+//! See engine/fixtures/{full-clock,land-costs}.md and §3.62 addendum.
+//!
+//! The host scripts all other certifications, including Malta, convoy and
+//! land-support Air, §59.36, strategic recovery, weekly losses, legal repeat
+//! opportunities, no victory and GT2's §7 result. No dice, air missions,
+//! movement, combat or historical deployment are simulated. Crew reports
+//! include any forced CP or pin. The private tape never goes to a seat.
 use cna_engine::{
-    logistics_clock::{
-        AfterPatrol, Convoy, Decision, Input as Tick, LogisticsClock, Required, Segment, Stage,
+    full_clock::{
+        self as full, ClockError, Decision, FullClock, Input as Tick, Required, Segment, Stage,
         Work as Slot,
     },
     works::{
-        Error, Marker, Project, Role, Site, StageReport, Stock, Terrain, Weather, Work, Worker,
+        self, Marker, Project, Role, Site, StageReport, Stock, Terrain, Weather, Work, Worker,
     },
     Side::{self, Axis, Commonwealth},
 };
+
+// Fixture rulings only. §48 D and the §§5.2/33 role exchange. The
+// production table month is independent of the two-month horizon.
+pub const RULINGS: full::Rulings = full::Rulings {
+    landing: full::Landing::ScheduledStage,
+    axis_planning: full::Planning::Arrival,
+    production: full::Planning::Arrival,
+    horizon: full::Horizon::TwoMonths,
+    table: full::TableDate::PlanningMonth,
+    opening_production: full::OpeningMonth::Due,
+    opening_pilots: full::OpeningMonth::Due,
+    axis_rail: full::AxisRail::AxisTruckConvoy,
+    reaction: full::Reaction::NonPhasing,
+    after_patrol: full::AfterPatrol::ExchangeRoles,
+};
+
+fn segment(window: full::View) -> Option<u32> {
+    Some(
+        3 * u32::from(window.date.turn() - 1)
+            + match window.stage? {
+                Stage::First => 1,
+                Stage::Second => 2,
+                Stage::Third => 3,
+            },
+    )
+}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Setup {
@@ -27,7 +57,6 @@ pub struct Setup {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Owner {
-    pub segment: u32,
     pub site: Setup,
     pub project: Option<Project>,
     pub engineer_busy: bool,
@@ -36,16 +65,39 @@ pub struct Owner {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct View {
+    pub window: full::View,
+    pub may_repeat: bool,
     pub marker: Option<Marker>,
     pub own: Option<Owner>,
 }
 
 pub mod policy {
-    use super::Owner;
+    use super::{segment, Decision, Marker, Required, Slot, View};
     use cna_engine::works::{
         Project::{self, *},
         Terrain, Weather,
     };
+
+    #[derive(Clone, Copy, Debug)]
+    pub struct Tempo {
+        pub wait_for_builders: bool,
+        pub press: bool,
+    }
+
+    // Respond only to the public counter face and the current opportunity.
+    // Waiting to go last can give two consecutive portions (§7.12).
+    pub fn decide(view: View, tempo: Tempo) -> Option<Decision> {
+        let building = view.marker == Some(Marker::UnderConstruction);
+        Some(match view.window.required {
+            Required::ChooseOrder(_) if building && tempo.wait_for_builders => Decision::Second,
+            Required::ChooseOrder(_) => Decision::First,
+            Required::ChooseCycle(_) if building && view.may_repeat && tempo.press => {
+                Decision::Repeat
+            }
+            Required::ChooseCycle(_) => Decision::Finish,
+            _ => return None,
+        })
+    }
 
     #[derive(Clone, Copy, Debug)]
     pub enum Goal {
@@ -57,10 +109,14 @@ pub mod policy {
     // Deadline is the segment at whose opening the work should be effective.
     // Chart §24.17 p104 and §§24.21, 24.32–35, 24.42–44. Only use mine
     // terrain common to both readings. No hot multi-stage water assumption.
-    pub fn choose(view: Owner, goal: Goal, deadline: u32) -> Option<Project> {
+    pub fn choose(view: View, goal: Goal, deadline: u32) -> Option<Project> {
+        if view.window.required != Required::Joint(Slot::ConstructionStartOrContinue) {
+            return None;
+        }
+        let time = deadline.saturating_sub(segment(view.window)?);
+        let view = view.own?;
         let site = view.site;
         let stock = site.stock;
-        let time = deadline.saturating_sub(view.segment);
         if view.project.is_some() || view.engineer_busy || time == 0 {
             return None;
         }
@@ -84,80 +140,91 @@ pub mod policy {
     }
 }
 
+#[derive(Clone, Copy, Debug)]
+pub struct Goals {
+    pub project: policy::Goal,
+    pub deadline: u32,
+    pub axis: policy::Tempo,
+    pub commonwealth: policy::Tempo,
+}
+
+impl Goals {
+    pub fn new(project: policy::Goal, deadline: u32) -> Self {
+        Self {
+            project,
+            deadline,
+            axis: policy::Tempo {
+                wait_for_builders: true,
+                press: true,
+            },
+            commonwealth: policy::Tempo {
+                wait_for_builders: false,
+                press: false,
+            },
+        }
+    }
+}
+
+// Private journal. Side is bound by the trusted dispatcher, never chosen by
+// a policy. Elapsed is the host's report attached to the closing C.4.a seal.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Input {
+    Clock(Tick),
     Order(Side, Option<Project>),
-    Elapsed(StageReport),
+    Elapsed(Side, StageReport),
+}
+
+impl Input {
+    pub fn tick(self) -> Tick {
+        match self {
+            Self::Clock(tick) => tick,
+            Self::Order(side, _) => Tick::Seal(side, Slot::ConstructionStartOrContinue),
+            Self::Elapsed(side, _) => Tick::Seal(side, Slot::ConstructionCompletion),
+        }
+    }
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Record {
-    pub clock: LogisticsClock,
-    pub segment: u32,
+    pub before: full::View,
     pub input: Input,
     pub owner: View,
     pub opponent: View,
 }
 
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Error {
+    Clock(ClockError),
+    Works(works::Error),
+    InvalidContribution,
+}
+
 pub struct Host {
-    clock: LogisticsClock,
-    turn: u32,
-    ticks: Vec<Tick>,
+    clock: FullClock,
     site: Setup,
     work: Option<Work<'static>>,
+    pending: Option<(Work<'static>, Stock)>,
+    first_seal: Option<Side>,
+    done: bool,
 }
 
 const ENGINEER: &str = "ECoy";
 const INFANTRY: &str = "InfBn";
 
-fn opening() -> LogisticsClock {
-    LogisticsClock::new(Convoy::AttackThenStageArrivals, AfterPatrol::ExchangeRoles)
-}
-
 impl Host {
     pub fn new(site: Setup) -> Self {
-        let mut host = Self {
-            clock: opening(),
-            ticks: Vec::new(),
-            turn: 0,
+        Self::with_rulings(site, RULINGS)
+    }
+
+    fn with_rulings(site: Setup, rulings: full::Rulings) -> Self {
+        Self {
+            clock: FullClock::new(rulings),
             site,
             work: None,
-        };
-        host.seek_construction();
-        host
-    }
-
-    fn tick(&mut self, input: Tick) {
-        self.clock.apply(self.clock.revision(), input).unwrap();
-        self.ticks.push(input);
-    }
-
-    fn seek_construction(&mut self) {
-        loop {
-            match self.clock.required() {
-                Required::Host(Slot::ConstructionCompletion) if self.work.is_some() => break,
-                Required::Host(Slot::ConstructionStartOrContinue) => break,
-                Required::DetermineInitiative => self.tick(Tick::Initiative(Axis)),
-                Required::ChooseOrder(side) => self.tick(Tick::Decide(side, Decision::First)),
-                Required::ChooseCycle(side) => self.tick(Tick::Decide(side, Decision::Finish)),
-                Required::ArrangeOrganization => self.tick(Tick::Arrange(Segment::PRINTED)),
-                // Explicitly record all other work, including C.4.a on a virgin site.
-                Required::Host(slot) => self.tick(Tick::Complete(slot)),
-                Required::TurnEnd => {
-                    self.turn += 1;
-                    self.clock = opening();
-                }
-            }
+            pending: None,
+            first_seal: None,
+            done: false,
         }
-    }
-
-    fn segment(&self) -> u32 {
-        self.turn * 3
-            + match self.clock.stage().unwrap() {
-                Stage::First => 1,
-                Stage::Second => 2,
-                Stage::Third => 3,
-            }
     }
 
     // §3.62 addendum and §26.11. No orders, errors, crew locks, balances
@@ -165,10 +232,13 @@ impl Host {
     pub fn view(&self, side: Side) -> View {
         let work = self.work.as_ref();
         let busy = |id| work.is_some_and(|w| w.blocks_voluntary_movement(id));
+        let window = self.clock.view();
         View {
+            window,
+            // Assume an unrelated formation can repeat once per portion.
+            may_repeat: window.required == Required::ChooseCycle(side) && window.cycle == Some(1),
             marker: work.map(Work::marker),
             own: (side == Commonwealth).then(|| Owner {
-                segment: self.segment(),
                 site: self.site,
                 project: work.map(Work::project),
                 engineer_busy: busy(ENGINEER),
@@ -177,7 +247,11 @@ impl Host {
         }
     }
 
-    fn start(&mut self, project: Project) -> Result<(), Error> {
+    fn prepare(
+        &self,
+        stage: u32,
+        project: Project,
+    ) -> Result<(Work<'static>, Stock), works::Error> {
         let site = Site {
             hex: "practice",
             terrain: self.site.terrain,
@@ -205,112 +279,178 @@ impl Host {
                 },
             )
         });
-        self.work = Some(Work::start(
-            self.segment(),
+        let mut stock = self.site.stock;
+        let work = Work::start(
+            stage,
             site,
             project,
             worker(ENGINEER, Role::EngineerCompany),
             infantry,
-            &mut self.site.stock,
-        )?);
-        Ok(())
+            &mut stock,
+        )?;
+        Ok((work, stock))
     }
 
-    // Trusted dispatcher. Bind the authenticated side outside the bot and
-    // keep elapsed reports host-only. Segment numbers span clock resets.
-    pub fn apply(&mut self, segment: u32, input: Input) -> Result<Record, Error> {
-        let clock = self.clock;
-        let slot = match input {
-            Input::Order(..) => Slot::ConstructionStartOrContinue,
-            Input::Elapsed(_) => Slot::ConstructionCompletion,
-        };
-        if clock.required() != Required::Host(slot) || self.segment() != segment {
-            return Err(Error::WrongSegment);
+    fn working(&self) -> bool {
+        self.work
+            .as_ref()
+            .is_some_and(|w| w.marker() == Marker::UnderConstruction)
+    }
+
+    pub fn done(&self) -> bool {
+        self.done
+    }
+
+    // Validate on a copy. Both the clock and the site remain unchanged if
+    // a seal, private order or report fails. The first seal never publishes
+    // the tentative debit, marker or movement locks, even to the owner.
+    pub fn apply(&mut self, revision: u64, input: Input) -> Result<Record, Error> {
+        use Slot::{ConstructionCompletion, ConstructionStartOrContinue};
+        let before = self.clock.view();
+        let mut next = self.clock;
+        let tick = input.tick();
+        match tick {
+            Tick::Decide(side, decision) => next.decide(side, revision, decision),
+            _ => next.apply(revision, tick),
         }
-        match input {
-            Input::Order(Commonwealth, order) if self.work.is_none() => {
-                if let Some(project) = order {
-                    self.start(project)?;
-                }
+        .map_err(Error::Clock)?;
+        if self.done() || matches!(tick, Tick::AutomaticVictory(_)) {
+            return Err(Error::InvalidContribution);
+        }
+        let closed = before.revision != next.view().revision;
+        match tick {
+            Tick::Decide(side, Decision::Repeat) if !self.view(side).may_repeat => {
+                return Err(Error::InvalidContribution)
             }
-            Input::Elapsed(report) => {
+            Tick::Seal(Commonwealth, ConstructionStartOrContinue) if self.work.is_none() => {
+                let Input::Order(_, order) = input else {
+                    return Err(Error::InvalidContribution);
+                };
+                self.pending = order
+                    .map(|p| self.prepare(segment(before).unwrap(), p))
+                    .transpose()
+                    .map_err(Error::Works)?;
+            }
+            Tick::Seal(_, ConstructionCompletion) if closed && self.working() => {
+                let Input::Elapsed(_, report) = input else {
+                    return Err(Error::InvalidContribution);
+                };
                 self.work
                     .as_mut()
-                    .ok_or(Error::WrongSegment)?
-                    .next_segment(segment, report)?;
+                    .unwrap()
+                    .next_segment(segment(before).unwrap(), report)
+                    .map_err(Error::Works)?;
             }
-            _ => return Err(Error::WrongSegment),
+            _ if !matches!(input, Input::Clock(_)) => return Err(Error::InvalidContribution),
+            _ => {}
         }
-        let record = Record {
-            clock,
-            segment,
+        if closed {
+            if let Some((work, stock)) = self.pending.take() {
+                self.work = Some(work);
+                self.site.stock = stock;
+            }
+            // Complete GT1 even if the project ended earlier. A carryover
+            // stops after the first C.4.b with no remaining obligation.
+            self.done = !self.working()
+                && (tick == Tick::Complete(Slot::TurnEnd)
+                    || (before.date.turn() > 1
+                        && before.required == Required::Joint(ConstructionStartOrContinue)));
+            self.first_seal = None;
+        } else if let Tick::Seal(side, _) = tick {
+            self.first_seal = Some(side);
+        }
+        self.clock = next;
+        Ok(Record {
+            before,
             input,
             owner: self.view(Commonwealth),
             opponent: self.view(Axis),
-        };
-        self.tick(Tick::Complete(slot));
-        if slot == Slot::ConstructionCompletion {
-            // Same crew continues if still working. Never start a second project.
-            self.tick(Tick::Complete(Slot::ConstructionStartOrContinue));
-        }
-        if !self.finished() {
-            self.seek_construction();
-        }
-        Ok(record)
+        })
     }
 
-    fn finished(&self) -> bool {
-        self.work
-            .as_ref()
-            .is_some_and(|w| w.marker() != Marker::UnderConstruction)
+    // Script unrelated work. Only the actor's projection and own preference
+    // cross the policy boundary. Reports certify the preceding whole stage.
+    pub fn step(
+        &mut self,
+        goals: Goals,
+        reports: &mut impl Iterator<Item = StageReport>,
+    ) -> Record {
+        let window = self.clock.view();
+        let input = match window.required {
+            Required::DetermineInitiative => {
+                Input::Clock(Tick::Initiative(if window.date.turn() == 1 {
+                    Axis
+                } else {
+                    Commonwealth
+                }))
+            }
+            Required::ChooseOrder(side) | Required::ChooseCycle(side) => {
+                let tempo = if side == Axis {
+                    goals.axis
+                } else {
+                    goals.commonwealth
+                };
+                let decision = policy::decide(self.view(side), tempo).unwrap();
+                Input::Clock(Tick::Decide(side, decision))
+            }
+            Required::ArrangeOrganization => Input::Clock(Tick::Arrange(Segment::PRINTED)),
+            Required::Host(slot) => Input::Clock(Tick::Complete(slot)),
+            Required::Joint(slot) => {
+                let side = self.first_seal.map_or(Commonwealth, Side::other);
+                match slot {
+                    Slot::ConstructionStartOrContinue
+                        if side == Commonwealth && self.work.is_none() =>
+                    {
+                        Input::Order(
+                            side,
+                            policy::choose(self.view(side), goals.project, goals.deadline),
+                        )
+                    }
+                    Slot::ConstructionCompletion if self.first_seal.is_some() && self.working() => {
+                        Input::Elapsed(side, reports.next().expect("missing crew report"))
+                    }
+                    _ => Input::Clock(Tick::Seal(side, slot)),
+                }
+            }
+            _ => unreachable!("practice stops before victory"),
+        };
+        self.apply(window.revision, input).unwrap()
     }
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Tape {
+    pub rulings: full::Rulings,
     pub setup: Setup,
     pub records: Vec<Record>,
-    pub ticks: Vec<Tick>,
 }
 
 impl Tape {
-    // Rebuild from opening facts and recorded orders/reports only. Neither
-    // goals nor policy are needed. Require a complete, single-project run.
+    // Replay directly from the private input stream, without any policy,
+    // preferences or script generator. Verify each seat after every seal.
     pub fn replay(&self) -> bool {
-        let mut host = Host::new(self.setup);
+        let mut host = Host::with_rulings(self.setup, self.rulings);
         for record in &self.records {
-            if host.apply(record.segment, record.input) != Ok(*record) {
+            if host.apply(record.before.revision, record.input) != Ok(*record) {
                 return false;
             }
         }
-        host.finished() && host.ticks == self.ticks
+        host.done()
     }
 }
 
-pub fn play(setup: Setup, goals: &[(policy::Goal, u32)], reports: &[StageReport]) -> Tape {
+pub fn play(setup: Setup, goals: Goals, reports: &[StageReport]) -> Tape {
     let mut host = Host::new(setup);
     let mut records = Vec::new();
-    for &(goal, deadline) in goals {
-        let view = host.view(Commonwealth).own.unwrap();
-        let order = policy::choose(view, goal, deadline);
-        records.push(
-            host.apply(view.segment, Input::Order(Commonwealth, order))
-                .unwrap(),
-        );
-        if order.is_some() {
-            break;
-        }
+    let mut reports = reports.iter().copied();
+    while !host.done() {
+        records.push(host.step(goals, &mut reports));
     }
-    for &report in reports {
-        if host.work.is_none() || host.finished() {
-            break;
-        }
-        records.push(host.apply(host.segment(), Input::Elapsed(report)).unwrap());
-    }
+    assert!(reports.next().is_none());
     Tape {
+        rulings: RULINGS,
         setup,
         records,
-        ticks: host.ticks,
     }
 }
 
@@ -328,24 +468,54 @@ fn main() {
             water: 0,
         },
     };
-    let fort = play(
-        setup,
-        &[(Defend, 5)],
-        &[
-            Uninterrupted,
-            StormOrPinInPlace,
-            Uninterrupted,
-            Uninterrupted,
-        ],
-    );
-    let real = play(setup, &[(Defend, 1), (Screen, 3)], &[Uninterrupted]);
-    let dummy = play(setup, &[(Defend, 1), (Feint, 3)], &[Uninterrupted]);
-    for tape in [fort, real, dummy] {
+    for tape in [
+        play(
+            setup,
+            Goals::new(Defend, 5),
+            &[
+                Uninterrupted,
+                StormOrPinInPlace,
+                Uninterrupted,
+                Uninterrupted,
+            ],
+        ),
+        play(setup, Goals::new(Screen, 2), &[Uninterrupted]),
+        play(
+            Setup {
+                stock: Stock {
+                    ammo: 14,
+                    ..setup.stock
+                },
+                ..setup
+            },
+            Goals::new(Screen, 2),
+            &[Uninterrupted],
+        ),
+        play(setup, Goals::new(Feint, 2), &[SpentCpOrLeft]),
+    ] {
         assert!(tape.replay());
-        for r in tape.records {
-            let own = r.owner.own.unwrap();
-            println!("Private referee | segment {} {:?} {:?} | engineer busy {} infantry busy {} | visible {:?}",
-                r.segment, r.input, own.site.stock, own.engineer_busy, own.infantry_busy, r.opponent.marker);
+        println!(
+            "Private referee | §48 GT1 including scripted Air | {} inputs replayed",
+            tape.records.len()
+        );
+        for record in tape.records {
+            let window = record.before;
+            match record.input.tick() {
+                Tick::Decide(side, decision) => println!(
+                    "GT{} {:?} {side:?} {decision:?}",
+                    window.date.turn(),
+                    window.stage.unwrap()
+                ),
+                Tick::Seal(
+                    _,
+                    slot @ (Slot::ConstructionCompletion | Slot::ConstructionStartOrContinue),
+                ) if window.revision != record.owner.window.revision => {
+                    let own = record.owner.own.unwrap();
+                    println!("segment {} {slot:?} {:?} {:?} | engineer busy {} infantry busy {} | visible {:?}",
+                        segment(window).unwrap(), own.project, own.site.stock, own.engineer_busy, own.infantry_busy, record.opponent.marker);
+                }
+                _ => {}
+            }
         }
     }
 }
