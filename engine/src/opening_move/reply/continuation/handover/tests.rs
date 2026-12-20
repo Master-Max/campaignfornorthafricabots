@@ -1,5 +1,6 @@
 //! §§48, 64. Actual opening orders and receipts through H.3.c.
 //! Fixture adapted from continuation/tests.rs with variable Axis evidence.
+mod split;
 use super::super::handover as h;
 use super::super::*;
 use crate::{
@@ -46,7 +47,10 @@ struct Case {
 
 impl Case {
     fn new() -> Self {
-        let carrier = Rha;
+        Self::with_carrier(Rha)
+    }
+
+    fn with_carrier(carrier: Parent) -> Self {
         let setup = Setup::opening().unwrap();
         let mut libya = deployment::Ledger::opening(&setup).unwrap();
         libya
@@ -67,14 +71,22 @@ impl Case {
             front: "s07-r06-c15".into(),
             points: lift,
         }];
-        shares.push(fl::Share {
-            front: "s07-r04-c08".into(),
-            points: Points {
+        if carrier == Rnf {
+            shares[0].points = Points {
                 light: 5,
-                medium: 2,
+                medium: 5,
                 heavy: 0,
-            },
-        });
+            };
+        } else {
+            shares.push(fl::Share {
+                front: "s07-r04-c08".into(),
+                points: Points {
+                    light: 5,
+                    medium: 2,
+                    heavy: 0,
+                },
+            });
+        }
         for (revision, action) in [fl::Action::Assign(shares), fl::Action::Finalize]
             .into_iter()
             .enumerate()
@@ -112,7 +124,6 @@ impl Case {
 
     fn settled(&self, fuel: u32, decision: Decision) -> (Reply<'_>, FullClock) {
         let mut clock = FullClock::new(self.rules);
-        let start = Start::bind(self.rules, &clock, &self.libya).unwrap();
         let mut receipts = vec![];
         let mut history = vec![];
         loop {
@@ -192,6 +203,29 @@ impl Case {
                 approach: Approach::Track,
             })
             .unwrap();
+        let supply = Evidence {
+            initial_cohesion: self.cohesion,
+            source: Source::DivisionFirstLine(Stock {
+                stores: 20,
+                water: 40,
+                ammo: 5,
+            }),
+            without_stores: WithoutStores::MissPasta,
+            weather: Weather::Normal,
+            receipts,
+        };
+        self.resolve_reply(opening, clock, history, supply, decision)
+    }
+
+    fn resolve_reply<'s>(
+        &'s self,
+        mut opening: OpeningMove<'s>,
+        mut clock: FullClock,
+        mut history: Vec<Step>,
+        supply: Evidence,
+        decision: Decision,
+    ) -> (Reply<'s>, FullClock) {
+        let start = Start::bind(self.rules, &FullClock::new(self.rules), &self.libya).unwrap();
         history.push(opening.record().unwrap().step);
         for side in [Axis, Commonwealth] {
             let rev = clock.view().revision;
@@ -215,17 +249,7 @@ impl Case {
                 pinned: self.pinned,
                 locked: self.locked,
                 permitted: true,
-                supply: Some(Evidence {
-                    initial_cohesion: self.cohesion,
-                    source: Source::DivisionFirstLine(Stock {
-                        stores: 20,
-                        water: 40,
-                        ammo: 5,
-                    }),
-                    without_stores: WithoutStores::MissPasta,
-                    weather: Weather::Normal,
-                    receipts,
-                }),
+                supply: Some(supply),
             },
         )
         .unwrap();
@@ -392,6 +416,10 @@ fn repeat(host: &mut Handover<'_>, clock: &mut FullClock, action: A) {
     }
     sign(host, clock, Input::Complete(BarrageResolution));
     clear(host, clock, C::Retreat { permitted: true });
+    if host.original.split() {
+        denied(host, clock, A::MoveTo(TO));
+        denied(host, clock, A::MoveTo(WEST));
+    }
     assert!(host
         .view(clock, Axis)
         .unwrap()

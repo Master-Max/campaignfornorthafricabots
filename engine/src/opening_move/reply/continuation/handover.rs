@@ -3,6 +3,8 @@
 //! continuation and independent setup, clock and command streams. Give
 //! policies only their authenticated View and Seat. No new local combat,
 //! patrol, reserve, draw, resupply or end-of-stage accounting here.
+//! A split first departure supports only a quiet repeat and ends at
+//! exchanged Italian G, even if both parents later occupy C3821.
 
 pub mod stage;
 
@@ -406,6 +408,11 @@ impl<'s> Handover<'s> {
         if self.clock != *clock || clock.view().revision != revision || self.clearance.is_some() {
             return Err(Error::WrongWindow);
         }
+        // Split-opening evidence ends at the exchange. In particular, do
+        // not pass a reunited pair on to the joint-only stage accounts.
+        if self.original.split() && matches!(clearance, Designate | Movement { .. }) {
+            return Err(Error::WrongWindow);
+        }
         let work = match clearance {
             Retreat { .. } => Work::RetreatBeforeAssault,
             Convoy => Work::TruckConvoy,
@@ -468,7 +475,11 @@ impl<'s> Handover<'s> {
         let Action::MoveTo(stop) = action else {
             return None;
         };
-        if !permitted || self.original.reply.facts.locked || retreat && self.facts.air_pinned {
+        if self.original.split()
+            || !permitted
+            || self.original.reply.facts.locked
+            || retreat && self.facts.air_pinned
+        {
             return None;
         }
         let (foot, board) = project(

@@ -3,7 +3,8 @@
 //! settled reply, both original setup streams, certifications and outcomes.
 //! Bind one game externally. Only View and Seat go to a policy.
 //!
-//! One continuous motorized move via the track, then unmarked Clear.
+//! To C3720 via C3721, or a stationary partner joining at C3821.
+//! See fixtures/split-opening.md for the single-departure cases.
 //! C3721 transit only (disputed village stopping limit). No C3820 order
 //! until directional control, ammunition and Reaction are adjudicated.
 //! No J work, second combat, patrol ruling or general repeat permission.
@@ -30,8 +31,8 @@ pub const ROUTE: [&str; 3] = ["C3821", "C3721", "C3720"];
 pub struct Facts {
     pub quiet_and_unchanged: bool,
     /// No additional traffic or site at C3720 or C3721, no enemies,
-    /// mines, contact, control or Reaction on the approach. Both movers
-    /// remain otherwise eligible. First-line access as in opening-funding.
+    /// mines, contact, control or Reaction on the approach. Preserve each
+    /// parent's original eligibility. First-line access as in opening-funding.
     pub clear_route: bool,
 }
 
@@ -39,8 +40,11 @@ pub struct Facts {
 pub enum Action {
     Repeat,
     Finish,
-    /// One whole parent including its attached points. No intermediate stop.
+    /// One whole parent to C3720 via C3721, including its attached points.
     Move(Parent),
+    /// Follow the first mover along the track from C3721 to C3821.
+    /// Only one local second-segment stop is supported after a split.
+    Join(Parent),
     /// Close local orders. The host still has to certify the rest of H.1.
     Done,
 }
@@ -129,7 +133,8 @@ impl<'s> Continuation<'s> {
         let assigned = &ledger.completed().ok_or(Error::InvalidSetup)?.assigned;
         for (parent, battalion) in [(Parent::Rnf, profile.rnf), (Parent::Rha, profile.rha)] {
             let unit = own.unit(parent);
-            if own.hex(parent) != Some(ROUTE[0])
+            let moved = journal.movement.order.both || journal.movement.order.first == parent;
+            if own.hex(parent) != Some(if moved { ROUTE[0] } else { ROUTE[1] })
                 || !unit.motorized
                 || unit.front != battalion.front
                 || assigned.get(unit.front) != Some(&unit.assigned)
@@ -139,9 +144,23 @@ impl<'s> Continuation<'s> {
                 return Err(Error::InvalidSetup);
             }
         }
-        // §9.33. Both already paid the track entry. The accepted stop
-        // checked all traffic there. Crossing back must not add a new user
-        // at the origin. No bypasses or other local traffic in this packet.
+        // The split packet uses the original M3–5 for passengers. M1–2
+        // and all Lights stay with one carrier (opening-funding.md).
+        let lift = first_line::Points {
+            medium: 3,
+            ..Default::default()
+        };
+        if !journal.movement.order.both
+            && (own.rnf.carrying_rnf != lift
+                || !matches!(
+                    (own.rnf.assigned.medium, own.rnf.assigned.light),
+                    (3, 0) | (5, 5)
+                ))
+        {
+            return Err(Error::InvalidSetup);
+        }
+        // §9.33. Initial traffic includes both parents. Keep any stationary
+        // member on the board for the actual transit or joining check.
         if journal.movement.order.approach != opening::Approach::Track
             || !journal.movement.facts.destination.is_empty()
             || !matches!(
@@ -359,37 +378,66 @@ impl<'s> Continuation<'s> {
         Ok(())
     }
 
-    fn stop(&self, parent: Parent) -> Result<Stop, Reject> {
-        if self.own.hex(parent) != Some(ROUTE[0])
+    fn split(&self) -> bool {
+        !self.reply.movement.movement.order.both
+    }
+
+    fn stop(&self, action: Action) -> Result<Stop, Reject> {
+        let (parent, join) = match action {
+            Action::Move(p) => (p, false),
+            Action::Join(p) => (p, true),
+            _ => return Err(Reject),
+        };
+        // Disputed §8.23 (September 020): even a stationary phasing
+        // counter finishes H.1. Use its own evidence before VI's reply,
+        // never the partner's or a live test. This does not lift a lock,
+        // fund movement or allow a second departure in this same H.1.
+        // After a split, stop short of adjudicating further supply from
+        // a newly joined truck.
+        let origin = self.own.hex(parent).ok_or(Reject)?;
+        if !self.own.unit(parent).eligible
+            || self
+                .stops
+                .iter()
+                .any(|stop| self.split() || stop.parent == parent)
             || !self
                 .finishes
                 .iter()
-                .any(|f| f.parent == parent && !f.enemies.is_empty())
+                .any(|f| f.parent == parent && f.hex == origin && !f.enemies.is_empty())
         {
             return Err(Reject);
         }
+        let path: &[&str] = match (origin, join) {
+            ("C3821", false) => &ROUTE,
+            ("C3721", false) => &ROUTE[1..],
+            ("C3721", true) if self.own.hex(parent.other()) == Some(ROUTE[0]) => {
+                &["C3721", "C3821"]
+            }
+            _ => return Err(Reject),
+        };
         let mut after = self.own.clone();
         let mut unit = *after.unit(parent);
         let order = occupancy::Order {
             expected_revision: after.occupancy.revision,
             members: vec![unit.front.into()],
-            origin: ROUTE[0].into(),
-            entries: vec![
-                occupancy::Entry {
-                    hex: ROUTE[1].into(),
-                    route: Route::MotorizedTrack,
-                },
-                occupancy::Entry {
-                    hex: ROUTE[2].into(),
-                    route: Route::NoClaim,
-                },
-            ],
+            origin: origin.into(),
+            entries: path[1..]
+                .iter()
+                .map(|&hex| occupancy::Entry {
+                    hex: hex.into(),
+                    route: if hex == ROUTE[2] {
+                        Route::NoClaim
+                    } else {
+                        Route::MotorizedTrack
+                    },
+                })
+                .collect(),
         };
         after.occupancy.check(&order).map_err(|_| Reject)?;
         // §§6.17, 8.37 note 8, 49.13–18, 52.42, 53.24. One fresh bill
-        // for both entries. Water already issued for these same users.
-        let mut entries = Vec::with_capacity(ROUTE.len() - 1);
-        let cost = halfaya::price(&ROUTE, |cp| {
+        // for the entire path. Check the actual earlier water issue.
+        let mut entries = Vec::with_capacity(path.len() - 1);
+        let cost = halfaya::price(path, |cp| {
             entries.push(cp);
             Ok(())
         })
@@ -400,7 +448,10 @@ impl<'s> Continuation<'s> {
             .map_err(|_| Reject)?
             .fuel;
         let mut source = after.fuel.ok_or(Reject)?;
-        if after.hex(source.parent) != Some(ROUTE[0]) || unit.water_required > unit.water_issued {
+        // A stationary unit's vehicle requirement first arises here.
+        // Do not reissue water or accumulate the same users per segment.
+        unit.water_required = u16::from(parent == Parent::Rnf) + vehicles;
+        if after.hex(source.parent) != Some(origin) || unit.water_required > unit.water_issued {
             return Err(Reject);
         }
         source.points = source.points.checked_sub(fuel).ok_or(Reject)?;
@@ -420,14 +471,14 @@ impl<'s> Continuation<'s> {
             }
         }
         // §§21.25–27, 54.2 ‡. One check at cessation. truck_stop adds
-        // the Light penalty for the final entry, add the track entry here.
+        // the Light penalty for the final entry. Count transit once too.
         for (size, group) in [
             (Truck::Light, &mut unit.lights),
             (Truck::Medium, &mut unit.mediums),
         ] {
             if let Some(group) = group {
                 let mut base = cost;
-                if size == Truck::Light {
+                if size == Truck::Light && path.len() == 3 {
                     base.half_bp += 2;
                 }
                 let (stage, reason) =
@@ -448,8 +499,12 @@ impl<'s> Continuation<'s> {
             .iter_mut()
             .find(|m| m.id == unit.front)
             .ok_or(Reject)?;
-        member.hex = ROUTE[2].into();
-        member.occupant.position = Position::OffRoute;
+        member.hex = path.last().ok_or(Reject)?.to_string();
+        member.occupant.position = if join {
+            Position::OnRoute
+        } else {
+            Position::OffRoute
+        };
         after.occupancy.revision = after.occupancy.revision.checked_add(1).ok_or(Reject)?;
         match parent {
             Parent::Rnf => after.rnf = unit,
@@ -471,16 +526,25 @@ impl Seat<'_, '_> {
             .expect("exclusive Commonwealth seat")
     }
 
-    /// Owner-only feasibility for the next departure along ROUTE, either
+    /// Owner-only feasibility for the next departure to C3720, either
     /// before deciding to repeat or within that repeat. Recheck after every
     /// move. No other units or enemy eligibility can be queried here.
     pub fn can_move(&self, parent: Parent) -> bool {
+        self.can_depart(Action::Move(parent))
+    }
+
+    /// First-segment stationary partner following the track to C3821.
+    pub fn can_join(&self, parent: Parent) -> bool {
+        self.can_depart(Action::Join(parent))
+    }
+
+    fn can_depart(&self, action: Action) -> bool {
         !self.host.done
             && matches!(
                 self.clock.view().required,
                 Required::ChooseCycle(Commonwealth) | Required::Host(Work::Movement { .. })
             )
-            && self.host.stop(parent).is_ok()
+            && self.host.stop(action).is_ok()
     }
 
     pub fn submit(&mut self, order: Order) -> Result<(), Reject> {
@@ -506,8 +570,8 @@ impl Seat<'_, '_> {
                 host.own.revision = self.clock.view().revision;
                 host.own.closed = order.action == Action::Finish;
             }
-            (Required::Host(Work::Movement { .. }), Action::Move(parent)) => {
-                let stop = host.stop(parent)?;
+            (Required::Host(Work::Movement { .. }), Action::Move(_) | Action::Join(_)) => {
+                let stop = host.stop(order.action)?;
                 host.own = stop.after.clone();
                 host.stops.push(stop);
             }
