@@ -1,5 +1,7 @@
 # Engine work and parallel dispatch
 
+**Dispatch is paused.** Follow the [campaign handoff](handoff.md) on explicit restart. Ready rows show dependencies only.
+
 The only release target is the [§64 full campaign](../data/rules/scenarios.txt) with ten isolated seats. Begin in September III 1940 at GT 1, first Operations Stage. Use §48 with Land, Air and detailed Logistics through GT 111, third Operations Stage, unless victory comes earlier. The §60 opening supplies the initial conditions required by §§64.3–4. Keep historical source evidence and component regressions, including earlier [Land replays](../review/README.md). Alternate starts, standalone scenarios and reduced games have no dispatch or sign-off requirements.
 
 Use this table for the next assignment and the [backlog](backlog.md) for release gates and dated decisions. Each row owns one testable interface. Narrow a large row to its first observable result before dispatch. A partial pass advances only the named slice. Keep the broad row at `build`, give its verified subset a separate ID and add that ID to the broad row’s inputs. Alternatively narrow the original row and add a new `build` row for the remainder. Every consumer needing the remainder must depend on it. For example, `stop` covers one calculation while `stop-record` still needs the owner’s record and usable CP connected to the wider ledgers.

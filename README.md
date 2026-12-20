@@ -2,7 +2,9 @@
 
 # Campaign for North Africa archive and Rust engine
 
-This repository preserves a [192-page scan](source/CampaignNorthAfrica.pdf) and the evidence used to transcribe its rules, charts, forms, counters and maps. **G0 archive integrity was accepted. G1 verification remains open.** Headless Rust development and mechanic tests proceed alongside source review. Gameplay visualization is a separate G3 milestone. Competitive bots require whole-game conformance, privacy and reliability. See the [work queue and decisions](docs/backlog.md).
+**Campaign work is paused.** The [handoff](docs/handoff.md) shows how to replay the opening, where play stops and how to recover the unfinished work after an explicit restart.
+
+This repository preserves a [192-page scan](source/CampaignNorthAfrica.pdf) and the evidence used to transcribe its rules, charts, forms, counters and maps. **G0 archive integrity was accepted. G1 verification remains open.** After restart, headless Rust development and mechanic tests can proceed alongside source review. Gameplay visualization is a separate G3 milestone. Competitive bots require whole-game conformance, privacy and reliability. See the [work queue and decisions](docs/backlog.md).
 
 The engine targets only the [full §64 campaign](docs/backlog.md#campaign-scope) from the Italian opening at Game-Turn 1, Stage 1 through Game-Turn 111, Stage 3 or earlier victory. The campaign combines Land, Air and detailed Logistics under [§48](data/rulebook/rulebook.md#rule-48-0). §§64.3–4 import setup and initiative from §60. Other openings, standalone scenarios and abstract modes remain in the archive and existing component tests only.
 
@@ -21,7 +23,7 @@ The original [source](source/), [data](data/) and [assets](assets/) keep stable 
 
 ## Work on one mechanic
 
-Use the [engine work table](docs/engine-work.md) to pick an assignment. Give implementers, blind outcome designers, independent reviewers and practice bot authors only the relevant extracted rules, corrections, chart cells and data. Withhold proposed results, code and tests during blind design. Write Rust tests for the printed examples, limits and rejected orders. Record unresolved interpretations in the [ambiguity register](docs/ambiguities.md). After the implementer reports what passed and the limits of the claim, [fresh reviewers](docs/review-assignments.md#review-a-rust-mechanic) check test coverage and validity. The first slice covers one Movement Segment with [§8.37 terrain costs](docs/terrain-review.md), [§49.13 on-board fuel](data/rulebook/rulebook.md#rule-49-13), atomic orders and replay. A mechanic can be implemented without a JSON transcription of its prose.
+After restart, the lead reserves assignments in the [engine work table](docs/engine-work.md). Give implementers, blind outcome designers, independent reviewers and practice bot authors only the relevant extracted rules, corrections, chart cells and data. Withhold proposed results, code and tests during blind design. Write Rust tests for the printed examples, limits and rejected orders. Record unresolved interpretations in the [ambiguity register](docs/ambiguities.md). After the implementer reports what passed and the limits of the claim, [fresh reviewers](docs/review-assignments.md#review-a-rust-mechanic) check test coverage and validity. A mechanic can be implemented without a JSON transcription of its prose.
 
 Run the [headless Rust tests](engine/README.md) from the repository root with `cargo test --manifest-path engine/Cargo.toml --locked --offline`.
 

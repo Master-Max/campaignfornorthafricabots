@@ -1,8 +1,12 @@
 # Headless practice bots
 
+For the current §64 opening, see the [campaign handoff](../docs/handoff.md) for commands from the repository root and the stopping point of each run.
+
 Run from this directory with the adjacent engine checkout.
 
 ```sh
+cargo run --locked --offline --example opening_move
+cargo run --locked --offline --example opening_move -- --frontier-reaction
 cargo run --locked --offline --example movement
 cargo run --locked --offline --example land_turn
 cargo run --locked --offline --example land_cycle

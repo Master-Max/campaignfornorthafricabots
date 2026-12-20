@@ -1,5 +1,7 @@
 # Headless Rust engine
 
+For the current §64 rehearsal and its limits, see the [campaign handoff](../docs/handoff.md). The examples below cover earlier component checks.
+
 Run the dependency-free Rust crate from the repository root.
 
 ```sh
