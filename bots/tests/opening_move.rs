@@ -23,10 +23,10 @@ use cna_engine::{
 };
 use demo::{
     facts,
-    handoff::{Continuity, Run, Saved},
+    handoff::{Continuity, Provision, Run, Saved},
     points,
     policy::{self, DeploymentGoal, Focus, Goal},
-    replay, DutyGoal, Opening, Prefix,
+    DutyGoal, Opening,
 };
 
 const BOTH: Goal = Goal {
@@ -53,11 +53,11 @@ const SPLIT: DeploymentGoal = DeploymentGoal {
     seek_foot: true,
 };
 
-fn mounted() -> (Opening, Prefix) {
+fn mounted() -> Opening {
     deploy(KEEP)
 }
 
-fn deploy(goal: DeploymentGoal) -> (Opening, Prefix) {
+fn deploy(goal: DeploymentGoal) -> Opening {
     Opening::prepare(
         points(5, 5),
         DutyGoal::Lift {
@@ -70,9 +70,9 @@ fn deploy(goal: DeploymentGoal) -> (Opening, Prefix) {
 }
 
 // One shot per opportunity, including the cases where the bot abstains.
-fn practice((opening, prefix): &(Opening, Prefix), f: Facts, goal: Goal) -> Option<Record> {
-    let mut clock = opening.clock();
-    let mut host = opening.open(f.clone()).unwrap();
+fn practice(opening: &Opening, f: Facts, goal: Goal) -> Option<Record> {
+    let mut host = opening.open(f.clone(), Provision::NoAccess).unwrap();
+    let mut clock = host.initial_clock();
     assert!(host.seat(&mut clock, Axis).is_none());
     let seat = host.seat(&mut clock, Commonwealth).unwrap();
     let before = seat.view().clone();
@@ -87,11 +87,14 @@ fn practice((opening, prefix): &(Opening, Prefix), f: Facts, goal: Goal) -> Opti
         assert_eq!(record.before, before);
         assert_eq!(record.receipt, receipt);
         assert_eq!(record.departures.len(), 1 + usize::from(record.order.both));
-        assert_eq!(replay(prefix, f, record), Some(clock));
+        assert_eq!(
+            host.restore(&host.save(&clock).unwrap(), &clock).unwrap().1,
+            clock
+        );
         Some(record.clone())
     } else {
         assert_eq!(seat.view(), &before);
-        assert_eq!(clock, opening.clock());
+        assert_eq!(clock, host.initial_clock());
         assert!(matches!(
             clock.view().required,
             Required::Host(Work::Movement { .. })
@@ -118,7 +121,9 @@ fn traffic(count: usize) -> Vec<Member> {
 fn joint_track_stop_charges_every_truck_and_six_guns_once() {
     let start = mounted();
     assert!(start
-        .1
+        .open(facts(Rnf, 11, 6), Provision::NoAccess)
+        .unwrap()
+        .prefix()
         .steps
         .iter()
         .any(|(_, i)| *i == Input::Complete(Work::OpeningMaintenanceProhibited)));
@@ -168,7 +173,7 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
     assert!(Opening::prepare(points(5, 0), lift, KEEP, Continuity::UNCHANGED).is_none());
     let split = Opening::prepare(points(0, 3), lift, KEEP, Continuity::UNCHANGED).unwrap();
     assert_eq!(
-        split.1.duties,
+        split.duties(),
         [(Commonwealth, Duty::CarryRnf(points(0, 3)))]
     );
     let r = practice(&split, facts(Rha, 4, 13), BOTH).unwrap();
@@ -186,11 +191,11 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
     // cannot turn passenger places into extra supply capacity.
     let mixed = Opening::prepare(points(4, 1), lift, KEEP, Continuity::UNCHANGED).unwrap();
     assert_eq!(
-        mixed.1.duties,
+        mixed.duties(),
         [(Commonwealth, Duty::CarryRnf(points(4, 1)))]
     );
     assert!(matches!(
-        mixed.0.open(facts(Rha, 6, 11)),
+        mixed.open(facts(Rha, 6, 11), Provision::NoAccess),
         Err(Error::InvalidSetup)
     ));
 }
@@ -268,7 +273,10 @@ fn issued_water_actual_fuel_and_eligibility_constrain_the_priority_goal() {
     assert!(practice(&start, f, BOTH).is_none());
     let mut blocked = facts(Rnf, 11, 6);
     blocked.clear = false;
-    assert!(matches!(start.0.open(blocked), Err(Error::InvalidSetup)));
+    assert!(matches!(
+        start.open(blocked, Provision::NoAccess),
+        Err(Error::InvalidSetup)
+    ));
 }
 
 #[test]
@@ -310,16 +318,18 @@ fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
 
 #[test]
 fn a_carrier_first_order_fails_atomically_without_retry() {
-    let (opening, _) = mounted();
-    let mut host = opening.open(facts(Rnf, 11, 6)).unwrap();
-    let mut clock = opening.clock();
+    let opening = mounted();
+    let mut host = opening
+        .open(facts(Rnf, 11, 6), Provision::NoAccess)
+        .unwrap();
+    let mut clock = host.initial_clock();
     let mut seat = host.seat(&mut clock, Commonwealth).unwrap();
     let before = seat.view().clone();
     let mut wrong = policy::choose(&before, BOTH).unwrap();
     wrong.first = Rnf;
     assert_eq!(seat.submit(wrong), Err(Reject));
     assert_eq!(*seat.view(), before);
-    assert_eq!(clock, opening.clock());
+    assert_eq!(clock, host.initial_clock());
     assert_no_stop(&mut host, &mut clock);
 }
 
@@ -333,19 +343,27 @@ fn replay_uses_saved_commands_and_independent_host_evidence() {
     assert!(!other.order.both);
     assert_ne!(r.order, other.order);
     assert_eq!(practice(&start, f.clone(), BOTH).unwrap(), r);
-    assert!(replay(&start.1, f.clone(), &r).is_some());
-    let mut different_load = f.clone();
-    different_load.loads.water.points = 21;
-    assert!(replay(&start.1, different_load, &r).is_none());
-    let mut altered = r.clone();
-    altered.facts.rha_eligible = false;
-    assert!(replay(&start.1, f.clone(), &altered).is_none());
-    let mut prefix = start.1.clone();
-    prefix.duties[0].1 = Duty::Empty;
-    assert!(replay(&prefix, f.clone(), &r).is_none());
-    let mut prefix = start.1.clone();
-    prefix.steps.pop();
-    assert!(replay(&prefix, f, &r).is_none());
+    let mut host = start.open(f, Provision::NoAccess).unwrap();
+    let mut clock = host.initial_clock();
+    policy::act(host.seat(&mut clock, Commonwealth).unwrap(), BOTH)
+        .unwrap()
+        .unwrap();
+    let saved = host.save(&clock).unwrap();
+    assert_eq!(saved.journal.movement, r);
+    assert!(host.restore(&saved, &clock).is_some());
+    for change in 0..5 {
+        let mut altered = saved.clone();
+        match change {
+            0 => altered.journal.movement.facts.loads.water.points = 21,
+            1 => altered.journal.movement.facts.rha_eligible = false,
+            2 => altered.prefix.duties[0].1 = Duty::Empty,
+            3 => {
+                altered.prefix.steps.pop();
+            }
+            _ => altered.journal.movement = other.clone(),
+        }
+        assert!(host.restore(&altered, &clock).is_none());
+    }
 }
 
 fn assert_no_stop(host: &mut Run<'_>, clock: &mut FullClock) {
@@ -363,14 +381,9 @@ fn assert_no_stop(host: &mut Run<'_>, clock: &mut FullClock) {
 
 // Opening-response and opening-bypass. Run the actual departure policy
 // afresh for each seal order. Only the host handles confirmations and replay.
-fn settle(
-    (opening, prefix): &(Opening, Prefix),
-    f: Facts,
-    goal: Goal,
-    first: Side,
-) -> (Saved, FullClock) {
-    let mut clock = opening.clock();
-    let mut host = opening.open(f.clone()).unwrap();
+fn settle(opening: &Opening, f: Facts, goal: Goal, first: Side) -> (Saved, FullClock, Run<'_>) {
+    let mut host = opening.open(f.clone(), Provision::NoAccess).unwrap();
+    let mut clock = host.initial_clock();
     let mut expected = policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
         .unwrap()
         .unwrap()
@@ -378,12 +391,12 @@ fn settle(
     let pending = clock.view();
     assert_eq!(pending.required, Required::Joint(Work::Breakdown));
     let revision = pending.revision;
-    let restored = Opening::from_prefix(prefix).unwrap();
+
     for count in 0..=2 {
         let saved = host.save(&clock).unwrap();
         let journal = &saved.journal;
         assert_eq!(journal.seals.len(), count);
-        let (mut recovered, mut end) = restored.restore(f.clone(), &saved, &clock).unwrap();
+        let (mut recovered, mut end) = host.restore(&saved, &clock).unwrap();
         assert_eq!(end, clock);
         for side in [Axis, Commonwealth] {
             let live = host.breakdown_view(&clock, side).unwrap();
@@ -436,9 +449,9 @@ fn settle(
             // Public clocks match even when the private first seal is missing or swapped.
             let mut changed = saved.clone();
             changed.journal.seals[0].1 = Input::Seal(side, Work::Breakdown);
-            assert!(restored.restore(f.clone(), &changed, &clock).is_none());
+            assert!(host.restore(&changed, &clock).is_none());
             changed.journal.seals.clear();
-            assert!(restored.restore(f.clone(), &changed, &clock).is_none());
+            assert!(host.restore(&changed, &clock).is_none());
             assert_eq!(
                 recovered.confirm_breakdown(&mut end, first, revision, true),
                 Err(Error::WrongWindow)
@@ -452,7 +465,7 @@ fn settle(
         assert_eq!(end, clock);
         assert_eq!(recovered.journal(), host.journal());
     }
-    (host.save(&clock).unwrap(), clock)
+    (host.save(&clock).unwrap(), clock, host)
 }
 
 #[test]
@@ -468,9 +481,10 @@ fn both_seal_orders_preserve_track_and_bypass_balances_without_draws() {
             f.destination = traffic(5);
             f.destination[4].occupant.unit = Unit::Convoy(10);
         }
-        let (saved, clock) = settle(&start, f.clone(), BOTH, Axis);
-        let (other_saved, other) = settle(&start, f.clone(), BOTH, Commonwealth);
+        let (saved, clock, retained) = settle(&start, f.clone(), BOTH, Axis);
+        let (other_saved, other, _) = settle(&start, f.clone(), BOTH, Commonwealth);
         assert_eq!(clock, other);
+        assert!(retained.restore(&other_saved, &other).is_none());
         let (a, b) = (&saved.journal, &other_saved.journal);
         assert_ne!(a.seals, b.seals);
         assert_eq!(a.movement, b.movement);
@@ -492,10 +506,10 @@ fn both_seal_orders_preserve_track_and_bypass_balances_without_draws() {
             (result.after.fuel.unwrap().points, result.after.water.points),
             (3, 2)
         );
-        let restored = Opening::from_prefix(&start.1).unwrap();
+
         let mut corrupt = saved.clone();
         corrupt.journal.settlement.as_mut().unwrap().trucks[0].half_bp += 2;
-        assert!(restored.restore(f.clone(), &corrupt, &clock).is_none());
+        assert!(retained.restore(&corrupt, &clock).is_none());
         let mut corrupt = saved;
         corrupt
             .journal
@@ -505,7 +519,7 @@ fn both_seal_orders_preserve_track_and_bypass_balances_without_draws() {
             .after
             .water
             .points += 1;
-        assert!(restored.restore(f, &corrupt, &clock).is_none());
+        assert!(retained.restore(&corrupt, &clock).is_none());
     }
 }
 
@@ -521,7 +535,7 @@ fn guns_alone_distinguish_a_settled_empty_report_from_one_empty_light() {
         .unwrap();
         let mut f = facts(Rnf, 11 - lights, 6 + lights);
         f.destination = traffic(5);
-        let (saved, _) = settle(&start, f, GUNS, Commonwealth);
+        let (saved, _, _) = settle(&start, f, GUNS, Commonwealth);
         let journal = saved.journal;
         let result = journal.settlement.unwrap();
         assert_eq!(result.after.rnf, journal.movement.before.rnf);
@@ -548,9 +562,9 @@ fn position_inventory_keeps_one_counter_nested_parents_and_the_tank_assignment()
     use Focus::*;
     let start = mounted();
     let f = facts(Rnf, 11, 6);
-    let (saved, terminal) = settle(&start, f.clone(), BOTH, Axis);
-    let restored = Opening::from_prefix(&start.1).unwrap();
-    let (mut host, mut clock) = restored.restore(f, &saved, &terminal).unwrap();
+    let (saved, terminal, retained) = settle(&start, f.clone(), BOTH, Axis);
+
+    let (mut host, mut clock) = retained.restore(&saved, &terminal).unwrap();
     let axis = host.observe(&mut clock, Axis).unwrap();
     let inspect = |goal| policy::inspect(&axis, goal);
     let independent = inspect(Independent);
@@ -674,7 +688,9 @@ fn third_regiment_strength_has_priority_over_a_separate_foot_counter() {
 
 #[test]
 fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
-    let (_, prefix) = deploy(SPLIT);
+    let opening = deploy(SPLIT);
+    let (saved, terminal, retained) = settle(&opening, facts(Rnf, 11, 6), BOTH, Axis);
+    let prefix = &saved.prefix;
     for change in 0..9 {
         let mut bad = prefix.clone();
         match change {
@@ -692,7 +708,18 @@ fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
                 .retain(|(_, i)| *i != Input::Complete(Work::MissionCompletion)),
             _ => bad.duties.clear(),
         }
-        assert!(Opening::from_prefix(&bad).is_none(), "change {change}");
+        assert!(
+            retained
+                .restore(
+                    &Saved {
+                        prefix: bad,
+                        ..saved.clone()
+                    },
+                    &terminal
+                )
+                .is_none(),
+            "change {change}"
+        );
     }
     for continuity in [
         Continuity {
@@ -715,21 +742,32 @@ fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
         assert!(Opening::prepare(points(5, 5), DutyGoal::Foot, SPLIT, continuity).is_none());
         let mut bad = prefix.clone();
         bad.continuity = continuity;
-        assert!(Opening::from_prefix(&bad).is_none());
+        assert!(retained
+            .restore(
+                &Saved {
+                    prefix: bad,
+                    ..saved.clone()
+                },
+                &terminal
+            )
+            .is_none());
     }
 }
 
 #[test]
 fn sealed_opening_cannot_be_replaced_by_a_different_clock_or_city_plan() {
-    let (opening, prefix) = deploy(SPLIT);
+    let opening = deploy(SPLIT);
+    let mut run = opening
+        .open(facts(Rnf, 11, 6), Provision::NoAccess)
+        .unwrap();
+    let prefix = run.prefix().clone();
     let mut other_rules = prefix.rules;
     other_rules.reaction = cna_engine::full_clock::Reaction::PrintedA;
     let mut other_clock = FullClock::replay(other_rules, &prefix.steps).unwrap();
-    let mut run = opening.open(facts(Rnf, 11, 6)).unwrap();
     assert!(run.seat(&mut other_clock, Commonwealth).is_none());
     assert!(run.observe(&mut other_clock, Axis).is_none());
     assert_eq!(
-        opening.clock(),
+        run.initial_clock(),
         FullClock::replay(prefix.rules, &prefix.steps).unwrap()
     );
 
@@ -744,8 +782,13 @@ fn sealed_opening_cannot_be_replaced_by_a_different_clock_or_city_plan() {
         Ok(Some("E3613"))
     );
     assert_eq!(opening.printed(Commonwealth).proposed_city(id), Ok(None));
-    let restored = Opening::from_prefix(&prefix).unwrap();
-    assert_eq!(restored.printed(Commonwealth).proposed_city(id), Ok(None));
+    let mut clock = run.initial_clock();
+    policy::act(run.seat(&mut clock, Commonwealth).unwrap(), BOTH)
+        .unwrap()
+        .unwrap();
+    let (restored, _) = run.restore(&run.save(&clock).unwrap(), &clock).unwrap();
+    assert_eq!(restored.prefix(), &prefix);
+    assert_eq!(opening.printed(Commonwealth).proposed_city(id), Ok(None));
 }
 
 #[test]
@@ -756,10 +799,11 @@ fn both_deployments_follow_the_same_clock_and_only_map_fronts_cross_seats() {
     const RHA: &str = "s07-r04-c08";
     for (goal, split) in [(KEEP, false), (SPLIT, true)] {
         for (move_goal, first) in [(GUNS, Commonwealth), (BOTH, Axis)] {
-            let (opening, prefix) = deploy(goal);
+            let opening = deploy(goal);
             let f = facts(Rnf, 11, 6);
-            let mut host = opening.open(f.clone()).unwrap();
-            let mut clock = opening.clock();
+            let mut host = opening.open(f.clone(), Provision::NoAccess).unwrap();
+            let prefix = host.prefix().clone();
+            let mut clock = host.initial_clock();
             let mut expected = vec![DIV];
             if split {
                 expected.push(VI);
@@ -846,8 +890,8 @@ fn both_deployments_follow_the_same_clock_and_only_map_fronts_cross_seats() {
                         clock
                     );
                     assert_eq!(saved.steps.len(), prefix.steps.len() + phase);
-                    let restored = Opening::from_prefix(&prefix).unwrap();
-                    let (mut run, mut end) = restored.restore(f.clone(), &saved, &clock).unwrap();
+
+                    let (mut run, mut end) = host.restore(&saved, &clock).unwrap();
                     for side in [Axis, Commonwealth] {
                         assert_eq!(host.observe(&mut clock, side), run.observe(&mut end, side));
                     }
@@ -870,12 +914,12 @@ fn only_vi_changes_attachment_and_aresca_stays_unresolved() {
     for (goal, split) in [(KEEP, false), (SPLIT, true)] {
         let start = deploy(goal);
         let f = facts(Rnf, 11, 6);
-        let (saved, mut clock) = settle(&start, f.clone(), BOTH, Commonwealth);
-        let restored = Opening::from_prefix(&start.1).unwrap();
-        let (mut run, _) = restored.restore(f, &saved, &clock).unwrap();
+        let (saved, mut clock, retained) = settle(&start, f.clone(), BOTH, Commonwealth);
+
+        let (mut run, _) = retained.restore(&saved, &clock).unwrap();
         let seat = run.observe(&mut clock, Axis).unwrap();
         let frozen = seat.axis.unwrap();
-        let axis = restored.printed(Axis);
+        let axis = start.printed(Axis);
         let source = printed.seat(Axis);
         assert!(axis.first_line().eq(source.first_line()));
         let mut expected = source.owned().cloned().collect::<Vec<_>>();
@@ -920,29 +964,32 @@ fn only_vi_changes_attachment_and_aresca_stays_unresolved() {
 fn recovery_binds_the_frozen_choice_and_ordered_inputs_without_reconsulting_either_bot() {
     let start = deploy(SPLIT);
     let f = facts(Rnf, 11, 6);
-    let (saved, terminal) = settle(&start, f.clone(), BOTH, Axis);
+    let (saved, terminal, retained) = settle(&start, f.clone(), BOTH, Axis);
     let journal = &saved.journal;
     let other = deploy(KEEP);
-    let (different, same_time) = settle(&other, f.clone(), GUNS, Commonwealth);
+    let (different, same_time, other_run) = settle(&other, f.clone(), GUNS, Commonwealth);
     assert_eq!(terminal, same_time);
     assert_ne!(journal.movement.order, different.journal.movement.order);
-    assert_ne!(start.1.deployment, other.1.deployment);
-    assert!(other.0.restore(f.clone(), &saved, &terminal).is_none());
-    let restored = Opening::from_prefix(&start.1).unwrap();
-    let (run, end) = restored.restore(f.clone(), &saved, &terminal).unwrap();
+    assert_ne!(saved.prefix.deployment, different.prefix.deployment);
+    assert!(other_run.restore(&saved, &terminal).is_none());
+
+    let (run, end) = retained.restore(&saved, &terminal).unwrap();
     assert_eq!(run.save(&end).unwrap(), saved);
-    assert_eq!(&saved.steps[..start.1.steps.len()], &start.1.steps);
-    assert_eq!(saved.steps[start.1.steps.len()], journal.movement.step);
-    assert_eq!(&saved.steps[start.1.steps.len() + 1..], &journal.seals);
+    assert_eq!(
+        &saved.steps[..saved.prefix.steps.len()],
+        &saved.prefix.steps
+    );
+    assert_eq!(saved.steps[saved.prefix.steps.len()], journal.movement.step);
+    assert_eq!(&saved.steps[saved.prefix.steps.len() + 1..], &journal.seals);
     for change in 0..6 {
         let mut bad = saved.clone();
         match change {
-            0 => bad.prefix = other.1.clone(),
+            0 => bad.prefix = different.prefix.clone(),
             1 => bad.journal.seals.reverse(),
-            2 => bad.steps[start.1.steps.len() + 1..].reverse(),
+            2 => bad.steps[saved.prefix.steps.len() + 1..].reverse(),
             3 => bad.steps[0].0 += 1,
             4 => {
-                bad.steps.remove(start.1.steps.len());
+                bad.steps.remove(saved.prefix.steps.len());
             }
             _ => {
                 // Both joint orders are legal, and converge to the same
@@ -961,8 +1008,325 @@ fn recovery_binds_the_frozen_choice_and_ordered_inputs_without_reconsulting_eith
             }
         }
         assert!(
-            restored.restore(f.clone(), &bad, &terminal).is_none(),
+            retained.restore(&bad, &terminal).is_none(),
             "change {change}"
         );
+    }
+}
+
+mod reply_host {
+    use super::*;
+    use cna_engine::{
+        opening_move::reply::Order,
+        retreat::Decision::{self, Retreated, Stayed},
+        setup::first_line::{self, FirstLineLedger},
+    };
+    use demo::handoff::{Combat, Eligibility};
+
+    fn recover<'a>(host: &Combat<'a>) -> Combat<'a> {
+        let saved = host.save();
+        let replayed = host.restore(&saved).unwrap();
+        assert_eq!(saved, replayed.save());
+        for side in [Axis, Commonwealth] {
+            assert_eq!(host.view(side), replayed.view(side));
+        }
+        replayed
+    }
+
+    // Resume at each private seal and use the reconstructed state for the
+    // next operation. There are no default Position or Barrage choices.
+    fn window(
+        opening: &Opening,
+        provision: Provision,
+        eligibility: Eligibility,
+        first: Side,
+        goal: Goal,
+    ) -> Combat<'_> {
+        let mut run = opening.open(facts(Rnf, 11, 6), provision).unwrap();
+        let mut clock = run.initial_clock();
+        policy::act(run.seat(&mut clock, Commonwealth).unwrap(), goal)
+            .unwrap()
+            .unwrap();
+        let rev = clock.view().revision;
+        for side in [first, first.other()] {
+            let saved = run.save(&clock).unwrap();
+            let (pending, end) = run.restore(&saved, &clock).unwrap();
+            assert!(matches!(
+                pending.into_reply(end, eligibility),
+                Err(Error::WrongWindow)
+            ));
+            run.confirm_breakdown(&mut clock, side, rev, true).unwrap();
+        }
+        let mut host = run.into_reply(clock, eligibility).unwrap();
+        for work in [Work::Position, Work::BarragePlot] {
+            let before = host.clock();
+            assert_eq!(before.required, Required::Joint(work));
+            assert!(host.seat(Axis).is_none());
+            for side in [first.other(), first] {
+                host = recover(&host);
+                let previous = host.save();
+                assert_eq!(
+                    host.seal(side, before.revision, work, false),
+                    Err(Error::Unconfirmed)
+                );
+                assert_eq!(host.save(), previous);
+                host.seal(side, before.revision, work, true).unwrap();
+                if side != first {
+                    assert_eq!(host.clock(), before);
+                    // Both private pending seals have the same public view.
+                    let mut other = host.save();
+                    other.steps.last_mut().unwrap().1 = Input::Seal(first, work);
+                    other.terminal =
+                        FullClock::replay(other.position.prefix.rules, &other.steps).unwrap();
+                    assert_eq!(other.terminal.view(), before);
+                    assert_ne!(other.terminal, host.save().terminal);
+                    assert!(host.restore(&other).is_none());
+                }
+            }
+        }
+        let mut host = recover(&host);
+        let revision = host.clock().revision;
+        assert_eq!(host.resolve(revision, false), Err(Error::Unconfirmed));
+        host.resolve(revision, true).unwrap();
+        assert_eq!(
+            host.clock().required,
+            Required::Host(Work::RetreatBeforeAssault)
+        );
+        assert!(host.seat(Commonwealth).is_none());
+        recover(&host)
+    }
+
+    fn decide(host: &mut Combat<'_>, decision: Decision) {
+        let mut seat = host.seat(Axis).unwrap();
+        let revision = seat.view().clock.revision;
+        let order = Order { revision, decision };
+        seat.submit(order).unwrap();
+        assert_eq!(seat.submit(order), Err(Reject));
+        assert!(host.seat(Axis).is_none());
+        assert_eq!(
+            host.clock().required,
+            Required::Joint(Work::ForceAssignment)
+        );
+    }
+
+    #[test]
+    fn both_seats_follow_the_live_stop_through_hold_or_one_cp_on_foot() {
+        for (goal, provision, decision, first) in [
+            (KEEP, Provision::NoAccess, Stayed, Axis),
+            (SPLIT, Provision::NoAccess, Stayed, Commonwealth),
+            (SPLIT, Provision::NoAccess, Retreated, Axis),
+            (SPLIT, Provision::DivisionFirstLine, Retreated, Commonwealth),
+        ] {
+            let opening = deploy(goal);
+            let mut host = window(&opening, provision, Eligibility::CLEAR, first, BOTH);
+            let split = goal.minimum_third_toe == 10;
+            let before = host.view(Axis).axis.unwrap();
+            assert_eq!(before.can_retreat, split);
+            assert_eq!(before.foot.is_some(), split);
+            if !split {
+                let saved = host.save();
+                let order = Order {
+                    revision: host.clock().revision,
+                    decision: Retreated,
+                };
+                assert_eq!(host.seat(Axis).unwrap().submit(order), Err(Reject));
+                assert_eq!(host.save(), saved);
+            }
+            decide(&mut host, decision);
+            let host = recover(&host);
+            let cw = host.view(Commonwealth);
+            let axis = host.view(Axis);
+            assert_eq!(cw.counters, axis.counters);
+            assert!(cw.axis.is_none() && axis.commonwealth.is_none());
+            let saved = host.save();
+            assert_eq!(
+                cw.commonwealth,
+                Some(&saved.position.journal.settlement.as_ref().unwrap().after)
+            );
+            let own = axis.axis.unwrap();
+            assert_eq!(own.decision, Some(decision));
+            let moved = decision == Retreated;
+            assert_eq!(own.restriction.is_some(), moved);
+            let effect = saved.effect.unwrap();
+            assert_eq!(effect.actor, Axis);
+            assert_eq!(effect.half_cp, if moved { 2 } else { 0 });
+            assert_eq!(effect.route, moved.then_some(["C3920", "C3919"]));
+            let vi = cw.counters.iter().find(|c| c.front == "s02-r03-c09");
+            assert_eq!(vi.is_some(), split);
+            if let Some(vi) = vi {
+                assert_eq!(vi.hex, if moved { "C3919" } else { "C3920" });
+                let foot = own.foot.unwrap();
+                assert_eq!(
+                    foot.allowance.remaining_half_cp(),
+                    if moved { 18 } else { 20 }
+                );
+                let n = u32::from(provision == Provision::DivisionFirstLine);
+                assert_eq!(
+                    (foot.stores_issued, foot.water_issued, foot.ammo),
+                    (20 * n, n, 5 * n)
+                );
+                assert_eq!(saved.position.prefix.supply, saved.facts.supply);
+                let receipts = saved.facts.supply.unwrap().receipts;
+                assert_eq!(receipts.len(), 3);
+                for receipt in &receipts {
+                    assert!(saved.position.prefix.steps.iter().any(|&(rev, input)| rev
+                        == receipt.revision
+                        && matches!(
+                            input,
+                            Input::Seal(Axis, Work::Stores | Work::Supply | Work::Water)
+                        )));
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn equal_clocks_cannot_replace_the_live_opening_or_private_decision() {
+        let split = deploy(SPLIT);
+        let intact = deploy(KEEP);
+        assert!(matches!(
+            intact.open(facts(Rnf, 11, 6), Provision::DivisionFirstLine),
+            Err(Error::InvalidSetup)
+        ));
+        let foot =
+            Opening::prepare(points(5, 5), DutyGoal::Foot, SPLIT, Continuity::UNCHANGED).unwrap();
+        let clear = Eligibility::CLEAR;
+        let empty = Provision::NoAccess;
+        let mut actual = window(&split, empty, clear, Axis, BOTH);
+        decide(&mut actual, Stayed);
+        let original = actual.save();
+        for (opening, stock, findings, first, goal, order) in [
+            (&intact, empty, clear, Axis, BOTH, Stayed),
+            (&foot, empty, clear, Axis, BOTH, Stayed),
+            (
+                &split,
+                Provision::DivisionFirstLine,
+                clear,
+                Axis,
+                BOTH,
+                Stayed,
+            ),
+            (
+                &split,
+                empty,
+                Eligibility {
+                    pinned: true,
+                    ..clear
+                },
+                Axis,
+                BOTH,
+                Stayed,
+            ),
+            (&split, empty, clear, Commonwealth, BOTH, Stayed),
+            (&split, empty, clear, Axis, GUNS, Stayed),
+            (&split, empty, clear, Axis, BOTH, Retreated),
+        ] {
+            let mut alternate = window(opening, stock, findings, first, goal);
+            if findings.pinned {
+                assert!(!alternate.view(Axis).axis.unwrap().can_retreat);
+            }
+            decide(&mut alternate, order);
+            if findings.pinned || stock == Provision::DivisionFirstLine {
+                // Neither eligibility nor the reason for a hold is public.
+                assert_eq!(actual.view(Commonwealth), alternate.view(Commonwealth));
+                if stock == Provision::DivisionFirstLine {
+                    assert_ne!(actual.view(Axis), alternate.view(Axis));
+                }
+            }
+            let saved = recover(&alternate).save();
+            assert_eq!(saved.terminal, original.terminal);
+            assert_ne!(saved, original);
+            assert!(actual.restore(&saved).is_none());
+            assert_eq!(actual.save(), original);
+        }
+    }
+
+    #[test]
+    fn even_consistently_rewritten_journals_must_match_the_retained_run() {
+        let opening = deploy(SPLIT);
+        let mut host = window(
+            &opening,
+            Provision::DivisionFirstLine,
+            Eligibility::CLEAR,
+            Axis,
+            BOTH,
+        );
+        decide(&mut host, Retreated);
+        let original = host.save();
+        for work in [
+            Work::Designation,
+            Work::Breakdown,
+            Work::Position,
+            Work::BarragePlot,
+        ] {
+            let mut other = original.clone();
+            let i = other
+                .steps
+                .iter()
+                .position(|&(_, input)| matches!(input, Input::Seal(_, w) if w == work))
+                .unwrap();
+            other.steps.swap(i, i + 1);
+            if work == Work::Designation {
+                other.position.prefix.steps.swap(i, i + 1);
+                other.position.steps.swap(i, i + 1);
+            } else if work == Work::Breakdown {
+                other.position.journal.seals.reverse();
+                other.position.steps.swap(i, i + 1);
+            }
+            assert_eq!(
+                FullClock::replay(other.position.prefix.rules, &other.steps).unwrap(),
+                original.terminal
+            );
+            assert!(host.restore(&other).is_none());
+        }
+
+        // Two credits to the same front in place of one. The final grant
+        // and legal duty are identical. Even the onward order can match.
+        let mut other = original.clone();
+        let grants = &mut other.position.prefix.grants;
+        let (side, mut credit) = grants[0].clone();
+        let first_line::Action::Assign(shares) = &mut credit.action else {
+            panic!()
+        };
+        shares[0].points = points(1, 1);
+        let first_line::Action::Assign(shares) = &mut grants[0].1.action else {
+            panic!()
+        };
+        shares[0].points = points(4, 4);
+        grants.insert(0, (side, credit));
+        for (i, (_, order)) in grants.iter_mut().enumerate() {
+            order.revision = i;
+        }
+        let setup = Setup::opening().unwrap();
+        let ledger = FirstLineLedger::replay(&setup, grants).unwrap();
+        let prior = FirstLineLedger::replay(&setup, &original.position.prefix.grants).unwrap();
+        assert_eq!(
+            ledger.completed().unwrap().assigned,
+            prior.completed().unwrap().assigned
+        );
+        assert!(host.restore(&other).is_none());
+
+        for change in 0..8 {
+            let mut bad = original.clone();
+            match change {
+                0 => bad
+                    .position
+                    .prefix
+                    .duties
+                    .push(bad.position.prefix.duties[0]),
+                1 => bad.position.journal.movement.facts.rnf_eligible = false,
+                2 => bad.position.journal.movement.receipt.after.water.points += 1,
+                3 => bad.facts.permitted = false,
+                4 => {
+                    bad.facts.supply.as_mut().unwrap().receipts.reverse();
+                    bad.position.prefix.supply = bad.facts.supply.clone();
+                }
+                5 => bad.effect.as_mut().unwrap().half_cp = 0,
+                6 => bad.effect = None,
+                _ => bad.terminal = original.position.journal.movement.opening,
+            }
+            assert!(host.restore(&bad).is_none(), "change {change}");
+        }
+        assert_eq!(recover(&host).save(), original);
     }
 }

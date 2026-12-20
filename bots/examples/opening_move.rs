@@ -1,8 +1,9 @@
 //! Private §64 GT1 Stage 1 rehearsal. Italy chooses B. Prior work including
-//! Air is host-certified. Stop at joint H.3.a or leave H.1 open on abstention.
+//! Air is host-certified. Stop at H.3.d or leave H.1 open on abstention.
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
 //! libyan-opening.md. Seal §59.2 before §48, then require unchanged
-//! Italian deployments through Position. No §19.43 or H.3.c order.
+//! Italian deployments through Position. No §19.43. Script the §13 order
+//! through the Axis seat (opening-foot-supply.md and aresca-occupancy.md).
 
 #[path = "opening_move/handoff.rs"]
 pub mod handoff;
@@ -10,11 +11,12 @@ pub mod handoff;
 #[path = "opening_stack.rs"]
 mod stack;
 
-use handoff::{Continuity, Run};
+use handoff::Continuity;
 
 use cna_engine::{
-    full_clock::{self as fc, FullClock, Input, Required, Segment, Work},
-    opening_move::{Cargo, Facts, Journal, Loads, OpeningMove, Parent, Record},
+    foot_supply,
+    full_clock::{self as fc, Input},
+    opening_move::{Cargo, Facts, Loads, Parent},
     setup::{
         first_line::{self, FirstLineLedger, Points},
         libyan_deployment as libya,
@@ -294,6 +296,7 @@ pub struct Prefix {
     pub continuity: Continuity,
     pub grants: Vec<(Side, first_line::Order)>,
     pub duties: Vec<(Side, Duty)>,
+    pub supply: Option<foot_supply::Evidence>,
     pub rules: fc::Rulings,
     pub steps: Vec<(u64, Input)>,
 }
@@ -303,16 +306,10 @@ pub struct Opening {
     division: libya::Ledger,
     ledger: FirstLineLedger,
     strength: OpeningStrength,
-    prefix: Prefix,
-    clock: FullClock,
+    continuity: Continuity,
 }
 
 impl Opening {
-    /// A run advances a copy. The starting clock belongs to the sealed prefix.
-    pub fn clock(&self) -> FullClock {
-        self.clock
-    }
-
     // This rehearsal has no city proposal log. Expose only a read-only
     // reference seat for comparing the printed roster with the live one.
     #[cfg(test)]
@@ -325,11 +322,11 @@ impl Opening {
         duty: DutyGoal,
         goal: policy::DeploymentGoal,
         continuity: Continuity,
-    ) -> Option<(Self, Prefix)> {
+    ) -> Option<Self> {
         let setup = Setup::opening().ok()?;
         let mut division = libya::Ledger::opening(&setup).ok()?;
         policy::deploy(division.seat(Axis).ok()?, goal)?;
-        let frozen = division.completed()?.axis().clone();
+        division.completed()?;
         continuity.verify()?;
         let mut ledger = FirstLineLedger::opening(&setup).unwrap();
         let rha = points(5u16.checked_sub(rnf.light)?, 5u16.checked_sub(rnf.medium)?);
@@ -340,150 +337,26 @@ impl Opening {
         .ok()?;
         let mut strength = OpeningStrength::opening(&setup, &ledger).unwrap();
         stack::select_duty(strength.seat(Commonwealth).unwrap(), duty).unwrap()?;
-        let rules = fc::Rulings {
-            landing: fc::Landing::ScheduledStage,
-            axis_planning: fc::Planning::Arrival,
-            production: fc::Planning::Arrival,
-            horizon: fc::Horizon::OneMonth,
-            table: fc::TableDate::PlanningMonth,
-            opening_production: fc::OpeningMonth::Due,
-            opening_pilots: fc::OpeningMonth::Due,
-            axis_rail: fc::AxisRail::AxisTruckConvoy,
-            reaction: fc::Reaction::NonPhasing,
-            after_patrol: fc::AfterPatrol::ExchangeRoles,
-        };
-        let mut clock = FullClock::new(rules);
-        let mut steps = Vec::new();
-        loop {
-            let v = clock.view();
-            let mut certify = |input| {
-                clock.apply(v.revision, input).unwrap();
-                steps.push((v.revision, input));
-            };
-            match v.required {
-                Required::DetermineInitiative => certify(Input::Initiative(Axis)),
-                Required::ChooseOrder(Axis) => certify(Input::Decide(Axis, fc::Decision::Second)),
-                Required::ArrangeOrganization => {
-                    let mut order = Segment::PRINTED;
-                    order[..6].rotate_right(1); // C.6 before water and attrition
-                    certify(Input::Arrange(order));
-                }
-                Required::Host(Work::Movement { .. }) => break,
-                Required::Host(work) => certify(Input::Complete(work)),
-                Required::Joint(work) => {
-                    certify(Input::Seal(Axis, work));
-                    certify(Input::Seal(Commonwealth, work));
-                }
-                unexpected => panic!("{unexpected:?}"),
-            }
-        }
-        let prefix = Prefix {
-            deployment: division.journal().to_vec(),
-            frozen,
-            continuity,
-            grants: ledger.journal().to_vec(),
-            duties: strength.journal().to_vec(),
-            rules,
-            steps,
-        };
-        Some((
-            Self {
-                setup,
-                division,
-                prefix: prefix.clone(),
-                ledger,
-                strength,
-                clock,
-            },
-            prefix,
-        ))
-    }
-
-    pub fn open(&self, facts: Facts) -> Result<Run<'_>, cna_engine::opening_move::Error> {
-        let movement = OpeningMove::open(
-            &self.setup,
-            &self.clock,
-            &self.ledger,
-            &self.strength,
-            facts,
-        )?;
-        Ok(Run::new(self, movement))
-    }
-
-    pub fn from_prefix(prefix: &Prefix) -> Option<Self> {
-        let setup = Setup::opening().ok()?;
-        let division = libya::Ledger::replay(&setup, &prefix.deployment, 1).ok()?;
-        if division.completed()?.axis() != &prefix.frozen {
-            return None;
-        }
-        prefix.continuity.verify()?;
-        let ledger = FirstLineLedger::replay(&setup, &prefix.grants).ok()?;
-        let strength = OpeningStrength::replay(&setup, &ledger, &prefix.duties).ok()?;
-        strength.completed()?;
-        let clock = FullClock::replay(prefix.rules, &prefix.steps).ok()?;
-        let v = clock.view();
-        if v.date.turn() != 1
-            || v.stage != Some(fc::Stage::First)
-            || v.cycle != Some(1)
-            || v.phasing != Some(Commonwealth)
-            || v.required != Required::Host(Work::Movement { reacting: Axis })
-        {
-            return None;
-        }
         Some(Self {
             setup,
             division,
-            prefix: prefix.clone(),
             ledger,
             strength,
-            clock,
+            continuity,
         })
     }
 
-    /// Host only. Keep the terminal clock independently of the journal,
-    /// including its private pending seal. Recovery never calls a policy.
-    fn recover(
-        &self,
-        facts: Facts,
-        journal: &Journal,
-        terminal: &FullClock,
-    ) -> Option<(Run<'_>, FullClock)> {
-        let mut clock = self.clock;
-        let host = OpeningMove::replay_through_breakdown(
-            &self.setup,
-            &mut clock,
-            &self.ledger,
-            &self.strength,
-            facts,
-            journal,
-            terminal,
-        )
-        .ok()?;
-        Some((Run::new(self, host), clock))
+    #[cfg(test)]
+    pub fn duties(&self) -> &[(Side, Duty)] {
+        self.strength.journal()
     }
-}
-
-/// Host only. Supply original findings independently of the submitted
-/// record. No policy or current preferences participate in recovery.
-pub fn replay(prefix: &Prefix, facts: Facts, record: &Record) -> Option<FullClock> {
-    let opening = Opening::from_prefix(prefix)?;
-    let mut clock = opening.clock();
-    OpeningMove::replay(
-        &opening.setup,
-        &mut clock,
-        &opening.ledger,
-        &opening.strength,
-        facts,
-        record,
-    )
-    .ok()?;
-    Some(clock)
 }
 
 #[cfg(not(test))]
 fn main() {
+    use cna_engine::{full_clock::Work, opening_move::reply};
     use Parent::{Rha, Rnf};
-    let (opening, prefix) = Opening::prepare(
+    let opening = Opening::prepare(
         points(5, 5),
         DutyGoal::Lift {
             keep_empty: points(5, 2),
@@ -496,8 +369,10 @@ fn main() {
     )
     .unwrap();
     let original = facts(Rnf, 11, 6);
-    let mut host = opening.open(original.clone()).unwrap();
-    let mut clock = opening.clock();
+    let mut host = opening
+        .open(original, handoff::Provision::NoAccess)
+        .unwrap();
+    let mut clock = host.initial_clock();
     println!(
         "Public H.1 {:?}",
         host.observe(&mut clock, Axis).unwrap().map
@@ -511,18 +386,13 @@ fn main() {
     policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
         .unwrap()
         .unwrap();
-    assert_eq!(
-        replay(&prefix, original.clone(), host.record().unwrap()),
-        Some(clock)
-    );
     let revision = clock.view().revision;
     for side in [Axis, Commonwealth] {
         host.confirm_breakdown(&mut clock, side, revision, true)
             .unwrap();
     }
     let saved = host.save(&clock).unwrap();
-    let restored = Opening::from_prefix(&prefix).unwrap();
-    let (mut recovered, mut end) = restored.restore(original, &saved, &clock).unwrap();
+    let (mut recovered, mut end) = host.restore(&saved, &clock).unwrap();
     for side in [Axis, Commonwealth] {
         assert_eq!(
             host.observe(&mut clock, side),
@@ -546,5 +416,32 @@ fn main() {
     println!(
         "Private Axis separate foot candidate only {:?}",
         policy::foot_candidate(&axis).and_then(|r| r.front())
+    );
+
+    // Scripted host regression, no H.3.c policy. Continue the recovered run.
+    let mut combat = recovered
+        .into_reply(end, handoff::Eligibility::CLEAR)
+        .unwrap();
+    for work in [Work::Position, Work::BarragePlot] {
+        let revision = combat.clock().revision;
+        for side in [Commonwealth, Axis] {
+            combat.seal(side, revision, work, true).unwrap();
+        }
+    }
+    combat.resolve(combat.clock().revision, true).unwrap();
+    let mut seat = combat.seat(Axis).unwrap();
+    seat.submit(reply::Order {
+        revision: seat.view().clock.revision,
+        decision: cna_engine::retreat::Decision::Retreated,
+    })
+    .unwrap();
+    let recorded = combat.save();
+    let replayed = combat.restore(&recorded).unwrap();
+    for side in [Commonwealth, Axis] {
+        assert_eq!(combat.view(side), replayed.view(side));
+    }
+    println!(
+        "Public H.3.d {:?}. Replay matched.",
+        replayed.view(Commonwealth).counters
     );
 }

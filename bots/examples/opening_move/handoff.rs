@@ -1,10 +1,15 @@
 //! Host-only join for the two local deployments. Pass policies Observation
 //! or an authenticated engine Seat, never the prefix, journal or host.
-use super::{
-    fc, libya, Axis, Commonwealth, Facts, FullClock, Input, Journal, Opening, OpeningMove, Parent,
-    Prefix, Side,
+use super::{fc, libya, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather};
+use cna_engine::{
+    foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
+    full_clock::{FullClock, Required, Segment, Work},
+    opening_move::{
+        reply, BreakdownView, Error, Facts, Journal, OpeningMove, Receipt, Record, Seat,
+        TruckFinding, View,
+    },
+    setup::{first_line::FirstLineLedger, strength::OpeningStrength},
 };
-use cna_engine::opening_move::{BreakdownView, Error, Receipt, Record, Seat, TruckFinding, View};
 
 /// Findings supplied by the host for this bounded §48 rehearsal. The clock
 /// certifies completion, not effects. Require the same Italian hierarchy,
@@ -48,6 +53,9 @@ pub struct Observation<'a> {
 
 pub struct Run<'a> {
     opening: &'a Opening,
+    start: reply::Start<'a>,
+    prefix: Prefix,
+    initial: FullClock,
     movement: OpeningMove<'a>,
 }
 
@@ -61,8 +69,31 @@ pub struct Saved {
 }
 
 impl<'a> Run<'a> {
-    pub(super) fn new(opening: &'a Opening, movement: OpeningMove<'a>) -> Self {
-        Self { opening, movement }
+    fn new(
+        opening: &'a Opening,
+        start: reply::Start<'a>,
+        prefix: Prefix,
+        initial: FullClock,
+        movement: OpeningMove<'a>,
+    ) -> Self {
+        Self {
+            opening,
+            start,
+            prefix,
+            initial,
+            movement,
+        }
+    }
+
+    /// Initial movement clock. The engine retains its own current clock,
+    /// including pending private confirmations, throughout live play.
+    pub fn initial_clock(&self) -> FullClock {
+        self.initial
+    }
+
+    #[cfg(test)]
+    pub fn prefix(&self) -> &Prefix {
+        &self.prefix
     }
 
     pub fn seat<'b>(
@@ -108,7 +139,7 @@ impl<'a> Run<'a> {
 
     /// Sealed setup for downstream host checks. Keep this capability
     /// private even when the Axis player inspects its own records.
-    pub fn deployment(&self) -> Option<libya::Finalized<'a>> {
+    fn deployment(&self) -> Option<libya::Finalized<'a>> {
         self.opening.division.completed()
     }
 
@@ -150,7 +181,7 @@ impl<'a> Run<'a> {
     pub fn save(&self, clock: &FullClock) -> Option<Saved> {
         self.movement.breakdown_view(clock, Axis)?;
         let journal = self.movement.journal()?.clone();
-        let prefix = self.opening.prefix.clone();
+        let prefix = self.prefix.clone();
         let mut steps = prefix.steps.clone();
         steps.push(journal.movement.step);
         steps.extend_from_slice(&journal.seals);
@@ -160,21 +191,317 @@ impl<'a> Run<'a> {
             steps,
         })
     }
+
+    /// Rebuild only against this live game. Even a complete, internally
+    /// consistent replacement archive must match the retained host.
+    pub fn restore(&self, saved: &Saved, terminal: &FullClock) -> Option<(Self, FullClock)> {
+        if self.save(terminal)? != *saved {
+            return None;
+        }
+        let (ledger, strength) = self.opening.check_setup(&saved.prefix)?;
+        let mut clock = FullClock::replay(saved.prefix.rules, &saved.prefix.steps).ok()?;
+        if clock != self.initial {
+            return None;
+        }
+        let movement = OpeningMove::replay_through_breakdown(
+            &self.opening.setup,
+            &mut clock,
+            &ledger,
+            &strength,
+            self.record()?.facts.clone(),
+            &saved.journal,
+            terminal,
+        )
+        .ok()?;
+        Some((
+            Self::new(
+                self.opening,
+                self.start,
+                self.prefix.clone(),
+                self.initial,
+                movement,
+            ),
+            clock,
+        ))
+    }
+
+    /// Consume the live movement host. No deployment, assignment, supply
+    /// record, previous order or sequence of seals is accepted here.
+    pub fn into_reply(self, clock: FullClock, findings: Eligibility) -> Result<Combat<'a>, Error> {
+        let position = self.save(&clock).ok_or(Error::WrongWindow)?;
+        let facts = findings.certify(self.prefix.supply);
+        let live = reply::Reply::open(
+            self.start,
+            &self.movement,
+            &clock,
+            &position.steps,
+            facts.clone(),
+        )?;
+        Ok(Combat {
+            opening: self.opening,
+            start: self.start,
+            position,
+            facts,
+            live,
+            clock,
+        })
+    }
 }
 
 impl Opening {
-    /// The caller retains the original prefix and authenticates the input
-    /// stream. A different legal history may converge to the same clock.
-    pub fn restore(
-        &self,
-        facts: Facts,
-        saved: &Saved,
-        terminal: &FullClock,
-    ) -> Option<(Run<'_>, FullClock)> {
-        if self.prefix != saved.prefix {
+    /// Start a new rehearsal. Bind the immutable deployment, both assignment
+    /// journals, Commonwealth loads and VI's source before any §48 input.
+    pub fn open(&self, facts: Facts, provision: Provision) -> Result<Run<'_>, Error> {
+        let rules = fc::Rulings {
+            landing: fc::Landing::ScheduledStage,
+            axis_planning: fc::Planning::Arrival,
+            production: fc::Planning::Arrival,
+            horizon: fc::Horizon::OneMonth,
+            table: fc::TableDate::PlanningMonth,
+            opening_production: fc::OpeningMonth::Due,
+            opening_pilots: fc::OpeningMonth::Due,
+            axis_rail: fc::AxisRail::AxisTruckConvoy,
+            reaction: fc::Reaction::NonPhasing,
+            after_patrol: fc::AfterPatrol::ExchangeRoles,
+        };
+        let mut clock = FullClock::new(rules);
+        let start = reply::Start::bind(rules, &clock, &self.division)?;
+        let deployment = self.division.completed().ok_or(Error::InvalidSetup)?;
+        if deployment.separate_foot().is_none() && provision == Provision::DivisionFirstLine {
+            return Err(Error::InvalidSetup);
+        }
+        let mut prefix = Prefix {
+            deployment: self.division.journal().to_vec(),
+            frozen: deployment.axis().clone(),
+            continuity: self.continuity,
+            grants: self.ledger.journal().to_vec(),
+            duties: self.strength.journal().to_vec(),
+            supply: deployment.separate_foot().map(|_| provision.reserve()),
+            rules,
+            steps: Vec::new(),
+        };
+        loop {
+            let v = clock.view();
+            let mut certify = |input| {
+                clock.apply(v.revision, input).unwrap();
+                prefix.steps.push((v.revision, input));
+                if let (Some(evidence), Input::Seal(Axis, work)) = (&mut prefix.supply, input) {
+                    provision.issue(evidence, v.revision, work);
+                }
+            };
+            match v.required {
+                Required::DetermineInitiative => certify(Input::Initiative(Axis)),
+                Required::ChooseOrder(Axis) => certify(Input::Decide(Axis, fc::Decision::Second)),
+                Required::ArrangeOrganization => {
+                    let mut order = Segment::PRINTED;
+                    order[..6].rotate_right(1); // C.6 before water and attrition
+                    certify(Input::Arrange(order));
+                }
+                Required::Host(Work::Movement { .. }) => break,
+                Required::Host(work) => certify(Input::Complete(work)),
+                Required::Joint(work) => {
+                    certify(Input::Seal(Axis, work));
+                    certify(Input::Seal(Commonwealth, work));
+                }
+                unexpected => panic!("{unexpected:?}"),
+            }
+        }
+        let movement = OpeningMove::open(&self.setup, &clock, &self.ledger, &self.strength, facts)?;
+        Ok(Run::new(self, start, prefix, clock, movement))
+    }
+
+    // Re-execute authenticated setup orders, never the policies. Identical
+    // final totals are insufficient to authenticate the individual grants.
+    fn check_setup(&self, p: &Prefix) -> Option<(FirstLineLedger, OpeningStrength)> {
+        if self.division.journal() != p.deployment
+            || self.ledger.journal() != p.grants
+            || self.strength.journal() != p.duties
+            || self.continuity != p.continuity
+        {
             return None;
         }
-        let (run, clock) = self.recover(facts, &saved.journal, terminal)?;
-        (run.save(&clock)?.steps == saved.steps).then_some((run, clock))
+        let division = libya::Ledger::replay(&self.setup, &p.deployment, 1).ok()?;
+        if division.completed()? != self.division.completed()?
+            || division.completed()?.axis() != &p.frozen
+        {
+            return None;
+        }
+        let ledger = FirstLineLedger::replay(&self.setup, &p.grants).ok()?;
+        let strength = OpeningStrength::replay(&self.setup, &ledger, &p.duties).ok()?;
+        strength.completed()?;
+        Some((ledger, strength))
+    }
+}
+
+/// Explicit host scenarios from opening-foot-supply.md. Reserve the stock
+/// at setup and record actual issues (including zero) at each Axis seal.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Provision {
+    NoAccess,
+    DivisionFirstLine,
+}
+
+impl Provision {
+    fn reserve(self) -> Evidence {
+        Evidence {
+            initial_cohesion: 0,
+            source: match self {
+                Self::NoAccess => Source::NoAccess,
+                Self::DivisionFirstLine => Source::DivisionFirstLine(Stock {
+                    stores: 20,
+                    water: 40,
+                    ammo: 5,
+                }),
+            },
+            without_stores: WithoutStores::MissPasta,
+            weather: Weather::Normal,
+            receipts: vec![],
+        }
+    }
+
+    fn issue(self, evidence: &mut Evidence, revision: u64, work: Work) {
+        let n = u32::from(self == Self::DivisionFirstLine);
+        let issue = match work {
+            Work::Stores => Issue::Stores {
+                ration: Ration::Full,
+                points: 20 * n,
+                pasta: n,
+            },
+            Work::Water => Issue::Water(n),
+            Work::Supply => Issue::CarryAmmo(5 * n),
+            _ => return,
+        };
+        evidence
+            .receipts
+            .push(foot_supply::Receipt { revision, issue });
+    }
+}
+
+/// Host findings for this local H.3 window. Only unchanged, clear terrain
+/// with one retained Aresca subordinate and no other traffic is rehearsed.
+/// Each seal and resolution still requires actual outside completion.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Eligibility {
+    pub pinned: bool,
+    pub locked: bool,
+    pub permitted: bool,
+}
+
+impl Eligibility {
+    pub const CLEAR: Self = Self {
+        pinned: false,
+        locked: false,
+        permitted: true,
+    };
+
+    fn certify(self, supply: Option<Evidence>) -> reply::Facts {
+        reply::Facts {
+            unchanged: true,
+            one_retained: true,
+            extras: vec![],
+            clear: true,
+            no_local_barrage: true,
+            other_retreats_complete: true,
+            pinned: self.pinned,
+            locked: self.locked,
+            permitted: self.permitted,
+            supply,
+        }
+    }
+}
+
+/// Private checkpoint through any H.3.a–c input. The live Combat, never
+/// this portable copy, is the authority for resuming the same game.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct Recorded {
+    pub position: Saved,
+    pub facts: reply::Facts,
+    pub steps: Vec<(u64, Input)>,
+    pub effect: Option<reply::Effect>,
+    pub terminal: FullClock,
+}
+
+pub struct Combat<'a> {
+    opening: &'a Opening,
+    start: reply::Start<'a>,
+    position: Saved,
+    facts: reply::Facts,
+    live: reply::Reply<'a>,
+    clock: FullClock,
+}
+
+impl<'a> Combat<'a> {
+    pub fn clock(&self) -> fc::View {
+        self.clock.view()
+    }
+
+    pub fn view(&self, authenticated: Side) -> reply::View<'_> {
+        self.live
+            .view(&self.clock, authenticated)
+            .expect("host clock")
+    }
+
+    pub fn seat(&mut self, authenticated: Side) -> Option<reply::Seat<'_, 'a>> {
+        self.live.seat(&mut self.clock, authenticated)
+    }
+
+    pub fn seal(
+        &mut self,
+        side: Side,
+        revision: u64,
+        work: Work,
+        complete: bool,
+    ) -> Result<(), Error> {
+        self.live
+            .seal(&mut self.clock, side, revision, work, complete)
+    }
+
+    pub fn resolve(&mut self, revision: u64, complete: bool) -> Result<(), Error> {
+        self.live.resolve(&mut self.clock, revision, complete)
+    }
+
+    pub fn save(&self) -> Recorded {
+        Recorded {
+            position: self.position.clone(),
+            facts: self.facts.clone(),
+            steps: self.live.history().to_vec(),
+            effect: self.live.effect(),
+            terminal: self.clock,
+        }
+    }
+
+    /// Bind the full state, including private pending seals, decisions,
+    /// occupancy, supply audit and spending. Resume only a matching replay.
+    pub fn restore(&self, saved: &Recorded) -> Option<Self> {
+        if saved.position != self.position
+            || saved.facts != self.facts
+            || saved.steps != self.live.history()
+            || saved.effect != self.live.effect()
+            || saved.terminal != self.clock
+        {
+            return None;
+        }
+        let (ledger, strength) = self.opening.check_setup(&saved.position.prefix)?;
+        let live = reply::Replay {
+            start: self.start,
+            setup: &self.opening.setup,
+            ledger: &ledger,
+            strength: &strength,
+            movement: &saved.position.journal,
+            facts: &saved.facts,
+            history: &saved.steps,
+            effect: saved.effect,
+            terminal: &self.clock,
+        }
+        .rebuild()
+        .ok()?;
+        (live == self.live).then(|| Self {
+            opening: self.opening,
+            start: self.start,
+            position: self.position.clone(),
+            facts: self.facts.clone(),
+            live,
+            clock: self.clock,
+        })
     }
 }
