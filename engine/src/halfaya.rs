@@ -110,7 +110,7 @@ pub struct Halfaya {
     audit: Audit,
 }
 
-fn supported(id: &str) -> bool {
+pub(crate) fn supported(id: &str) -> bool {
     let Some((row, column)) = id.split_at_checked(3) else {
         return false;
     };
@@ -127,7 +127,7 @@ pub fn quote(path: &[&str]) -> Result<EntryCost, Error> {
     price(path, |_| Ok(()))
 }
 
-fn price(
+pub(crate) fn price(
     path: &[&str],
     mut entry: impl FnMut(u16) -> Result<(), Error>,
 ) -> Result<EntryCost, Error> {
@@ -159,7 +159,7 @@ fn price(
 }
 
 impl Window {
-    fn check(&self, from: &str, to: &str) -> Result<(), Error> {
+    pub(crate) fn check(&self, from: &str, to: &str) -> Result<(), Error> {
         if !self.occupancy.iter().any(|id| id == to) {
             return Err(Error::NotCleared);
         }

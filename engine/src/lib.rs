@@ -11,6 +11,7 @@ pub mod assault_chart;
 pub mod board;
 pub mod breakdown;
 pub mod calendar;
+pub mod campaign_route;
 pub mod clock;
 pub mod contact;
 pub mod convoy_plan;
