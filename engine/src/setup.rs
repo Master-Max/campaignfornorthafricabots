@@ -4,6 +4,7 @@
 //! Only the trusted host owns Setup and binds the authenticated side.
 
 pub mod air_stocks;
+pub mod first_line;
 pub mod opening_dumps;
 
 use crate::board::{CampaignBoard, Grid};
