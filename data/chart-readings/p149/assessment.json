@@ -1,0 +1,226 @@
+{
+  "page": 149,
+  "clip": [
+    65,
+    0,
+    556,
+    287
+  ],
+  "source_revision": "f70d5ef28656a4c373a6e493d7825d2a2fa2aa5a",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "881a68f14493f1bf02e64dbd546643d3abf1b774c3b432d9f33495ab6539c88d",
+  "reader_png_sha256": "d17137b0737d785f7e391fed3a7ff54f31e62faa4db29d4e7228b0d5bc352dc3",
+  "readers": {
+    "a": "195ffc7eaabfa57544353abb6546d0212b19dd85b371c8f1afefedb2b670fb42",
+    "b": "676a36ff181afb6d1d2385130fc601a6ba3a83bb371c514f201890328ab69a8c"
+  },
+  "reader_tasks": {
+    "a": "tank_read_a",
+    "b": "tank_read_b"
+  },
+  "reader_commits": {
+    "a": "a806ac46797b03eecedd3269ba31b532b78912a6",
+    "b": "fdc650b9ff424fc8fcc59e7d437ef99ac0efb319"
+  },
+  "disposition": "Libyan Tank Command only. Both readers agree on the title, six headings, indentation, morale, three lettered notes and 60 of 72 body positions. All twelve weapon cells differ only in spacing around ×. Two uncertainty entries cover one isolated mark and the medium tank ID code.",
+  "source_coverage": "Primary capture and fidelity check for the disputed §60.31 numerals and suspected OCR errors. Compared every field with the p. 149 upper panel through notes a–c, including the continuation of b at upper right in the notes. The readers hashed the 3× RGB PNG. The assessment also pins the raw RGB samples. No other panels, counters, ratings or setup rulings are covered.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/1/5",
+      "a": "1 × M11/39",
+      "b": "1×M11/39",
+      "scan": "1 × M11/39",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/2/5",
+      "a": "1 × CV33",
+      "b": "1×CV33",
+      "scan": "1 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/3/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/4/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/5/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/6/5",
+      "a": "7 × M11/39",
+      "b": "7×M11/39",
+      "scan": "7 × M11/39",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/7/5",
+      "a": "1 × CV33",
+      "b": "1×CV33",
+      "scan": "1 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/8/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/9/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/10/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/11/5",
+      "a": "9 × CV33",
+      "b": "9×CV33",
+      "scan": "9 × CV33",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "rows/12/5",
+      "a": "7 × M11/39",
+      "b": "7×M11/39",
+      "scan": "7 × M11/39",
+      "reason": "The × is separated from the TOE count and weapon designation."
+    },
+    {
+      "chart": "4.44b Libyan Tank Command",
+      "field": "uncertainties",
+      "a": [
+        "The small mark left of the XX(L) row appears to be a stray print speck rather than a Notes entry."
+      ],
+      "b": [
+        "ID code for I(M) and II(M) appears to be lowercase l.",
+        "A small mark before XX(L) appears to be a scan blemish, not a note."
+      ],
+      "scan": [],
+      "reason": "At row 9 the isolated dot is inside the Unit column, well to the right of the b and c markers. The Notes cell is blank. In rows 6 and 12 the matching thin strokes in ID Code lack the flag and broad foot of the numeral 1 in the weapon column. Both read lowercase l, consistent with the letter codes in §4.45."
+    }
+  ],
+  "charts": {
+    "4.44b Libyan Tank Command": {
+      "printed_case": "4.44b",
+      "shape": [
+        12,
+        6
+      ],
+      "group_spans": [],
+      "note_column": 1,
+      "markers": {
+        "b": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "c": [
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      "marker_notes": {
+        "b": "b =",
+        "c": "c ="
+      },
+      "note_markers": {
+        "a =": [
+          "notes/2"
+        ]
+      },
+      "unit": "One organization entry per row. The TOE column gives strength points by weapon system. D means deployed.",
+      "cases": [
+        "4.44b Libyan Tank Command",
+        "4.44b",
+        "4.45",
+        "4.46",
+        "19.11",
+        "19.14",
+        "19.28",
+        "59.2",
+        "60.31",
+        "64.3"
+      ],
+      "finding": "The p. 147 Italian organization key and §4.45 identify the two-space and four-space indents. The command HQ in row 1 has regimental HQs in rows 2 and 7. Rows 3–6 belong to Aresca, rows 8–12 to Trivioli. All twelve rows show D. Title marker (a) refers to the historical note. Note b lists five opening attachments. Note c describes one company of LX(L) with Maletti, without giving its TOE count.",
+      "ocr_comparison": "The p. 149 OCR confuses LXII(L) with LXI(L) and corrupts LXIII(L), I(M) and II(M). Rows 3 and 9 each repeat their Roman numeral in Unit and Counter Abbreviation. Row 7 prints Trivioli and Trvli, while §60.31 uses Trivoli and Tvl.",
+      "opening": "Sections 64.3 and 60.31 place LTC HQ at C4807 and Trivoli at C4321 with II(M) detached to Maletti at C3617 and IX(L) to 2 Libyan at C3920. Pescatori p. 148 row 11 and this sheet’s row 8 represent the same IX(L). Aresca’s I(M) is with 1 CCNN at C4218, LXII(L) with 62 Marmarcia at C3918 and LXIII(L) with 63 Cirene at C4120. Keep the company in note c distinct from the II(M) battalion. The Maletti extract on p. 150 and §60.31 explicitly list only II(M) of these tanks.",
+      "rule_conflict": {
+        "id": "setup/aresca-battalion",
+        "status": "unresolved",
+        "issue": "At C3919 §60.31 says “Det: all except XX”. The sheet assigns XXI(L) to Aresca and XX(L) to Trivioli. Both have code k and 9 × CV33.",
+        "alternatives": [
+          "Reading the exception as XXI keeps the assigned XXI(L) with Aresca and XX(L) at Bardia.",
+          "Retaining XX(L) at C3919 would require an additional detachment from Bardia and leaves XXI(L) without a stated destination.",
+          "Applying Det only to assigned subordinates leaves no matching exception, an empty Aresca HQ and an unplaced XXI(L)."
+        ]
+      }
+    }
+  },
+  "amendments": {
+    "addendum-3-1": "PDF p. 45 distinguishes assignment to a parent formation from attachment to a parent unit.",
+    "counter-section-2": "PDF p. 46 gives no correction to the XX or XXI numerals.",
+    "sep1979-009": "The September print supplies three omitted division sheets on pp. 3–4. The later retyping lacks the tables. Items 010–014 do not revise this panel.",
+    "sep1979-62-14": "September p. 3, 62nd Marmarica, note a. LXII(L) is initially attached from Libyan Tank Command. ID and TOE are blank there. Row 4 here supplies k and 9 × CV33.",
+    "sep1979-63-15": "September p. 4, 63rd Cirene, note a. LXIII(L) is initially attached from Libyan Tank Command. ID and TOE are blank there. Row 5 here supplies k and 9 × CV33.",
+    "sep1979-045": "The §19.14 example preserves assignment while attached elsewhere.",
+    "sep1979-046": "Extra attachments remain subject to §19.5 type and count limits even when assigned units are elsewhere.",
+    "sep1979-111": "The §60.31 clarification concerns duplicate XXI Corps Artillery under Anywhere in Libya. It does not address XXI(L) Tank Bn."
+  },
+  "reading_sha256": "12d8af5dcf88627bfbf360973a6604519da0db77a3a9c7c0bf73dd9b55187795"
+}

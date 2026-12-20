@@ -54,6 +54,8 @@ PACKETS = {
                       "99e1cffaea445de6ef3ba971c3cb5d52f091be54b49fbeb834fee84870050c6a"),
     (148, "pescatori"): (("4.44b Pescatori",),
                          "336064a45e75e0b6cbbc5a94d5c10cff94dccaf988e5a61688b8723873cea0d1"),
+    (149, "tank-command"): (("4.44b Libyan Tank Command",),
+                            "76596be3b5c84f13fbcec645742cbc8e35577ae919cd424c9faae9d9265ed1fc"),
     (169, "c3920"): (("4.46b C3920",),
                     "46c3ddf60ee4e3b3acc0d63b23831fb9b4d6f31b7ec4d7883afb764cc380ec0d"),
     (172, "full"): (("4.48",),
@@ -257,9 +259,17 @@ def check_notes(chart, spec):
         return marker in text
 
     for marker in markers:
-        cells = [[i, j] for i, row in enumerate(chart["rows"], 1)
-                 for j, value in enumerate(row, 1) if marked(marker, value)]
-        columns = [i for i, value in enumerate(chart["columns"], 1) if value and marked(marker, value)]
+        if marker in labels and "note_column" in spec:
+            # Ordinary letters in unit names and headings are not note references.
+            j = spec["note_column"]
+            require(1 <= j <= len(chart["columns"]) and chart["columns"][j - 1] == "Notes",
+                    "invalid note column")
+            cells = [[i, j] for i, row in enumerate(chart["rows"], 1) if row[j - 1] == marker]
+            columns = []
+        else:
+            cells = [[i, j] for i, row in enumerate(chart["rows"], 1)
+                     for j, value in enumerate(row, 1) if marked(marker, value)]
+            columns = [i for i, value in enumerate(chart["columns"], 1) if value and marked(marker, value)]
         if marker in labels:
             # Raised letters in the body are plain key labels. "f =" also occurs in "Inf =".
             label = labels[marker]
@@ -621,9 +631,12 @@ def verify_crop(pdf, page, meta):
             source = doc[number - 1]
             clip = pymupdf.Rect(crop["clip"])
             require(not clip.is_empty and source.rect.contains(clip), "invalid crop")
-            pixels = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip).samples
-            require(hashlib.sha256(pixels).hexdigest() == crop["crop_sha256"],
+            pixmap = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip)
+            require(hashlib.sha256(pixmap.samples).hexdigest() == crop["crop_sha256"],
                     f"crop digest mismatch on page {number}")
+            if "reader_png_sha256" in crop:
+                require(hashlib.sha256(pixmap.tobytes("png")).hexdigest() == crop["reader_png_sha256"],
+                        f"reader PNG digest mismatch on page {number}")
 
 
 def manifest_readings(folder, meta):
@@ -740,7 +753,8 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
             for clip in meta["clips"]:
                 verify_crop(root / "source/CampaignNorthAfrica.pdf", clip.get("page", page), clip)
         return meta, charts
-    crop = meta["crop_sha256"]
+    # The p. 149 captures identify the encoded PNG instead of its RGB samples.
+    crop = meta.get("reader_png_sha256", meta["crop_sha256"])
     charts = {}
     changed = []
     for reader in ("a", "b"):
@@ -806,6 +820,8 @@ def report(meta, charts, case=None, row=None, column=None):
         result["source"].update(clips=meta["clips"], manifest_sha256=meta["manifest_sha256"])
     else:
         result["source"].update(clip=meta["clip"], crop_sha256=meta["crop_sha256"])
+        if "reader_png_sha256" in meta:
+            result["source"]["reader_png_sha256"] = meta["reader_png_sha256"]
     if "key_source" in meta:
         result["source"]["key_source"] = meta["key_source"]
     result["readers"] = meta["readers"]
