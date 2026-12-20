@@ -1,6 +1,7 @@
 //! Private §64 GT1 Stage 1 rehearsal. Italy chooses B. Prior work including
 //! Air is host-certified. Continue a quiet H.3.d through the choice
-//! of J or one paid repeat to H.2 (opening-repeat.md).
+//! of J or one paid repeat, then exchange roles through Italian H.2
+//! (opening-repeat.md and opening-handover.md).
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
 //! libyan-opening.md. Seal §59.2 before §48, then require unchanged
 //! Italian deployments through Position. No §19.43. Choose the §13 order
@@ -10,6 +11,8 @@
 pub mod ammo;
 #[path = "opening_move/handoff.rs"]
 pub mod handoff;
+#[path = "opening_move/handover.rs"]
+pub mod handover;
 #[path = "opening_move/libyan.rs"]
 pub mod libyan;
 #[allow(dead_code)]
@@ -659,5 +662,38 @@ fn main() {
         "Public {:?}. Next {:?}. Replay matched.",
         resumed.view(Commonwealth).counters,
         resumed.clock().required
+    );
+
+    let mut exchange = resumed.handover(&resumed.save(), true, false).unwrap();
+    let findings = handover::Findings {
+        outside_complete: true,
+        retreat_permitted: true,
+        movement_permitted: true,
+        patrol: continuation::handover::Patrol::NoCombatAnywhere,
+    };
+    let goal = handover::Goal {
+        objective: "C3818",
+        reserve_cp: 8,
+    };
+    while exchange.audit().finish().is_none() {
+        handover::step(&mut exchange, findings, goal).unwrap();
+    }
+    let end = exchange.restore(&exchange.save()).unwrap();
+    assert_eq!(end.division_supply(Axis), Some(issue));
+    for parent in [Rnf, Rha] {
+        assert_eq!(
+            end.current_ammo(Commonwealth, parent),
+            resumed.current_ammo(Commonwealth, parent)
+        );
+    }
+    println!(
+        "Public GT1 Stage 1 Italian H.2 {:?}. Replay matched.",
+        end.view(Commonwealth).counters
+    );
+    let vi = end.view(Axis).axis.unwrap().foot;
+    println!(
+        "Private Axis VI spent {} CP, {} ammo.",
+        vi.allowance.spent_half_cp() / 2,
+        vi.ammo
     );
 }

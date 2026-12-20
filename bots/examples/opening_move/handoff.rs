@@ -3,7 +3,7 @@
 use super::{
     ammo, fc, libya, libyan, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather,
 };
-use cna_engine::opening_move::reply::continuation;
+use cna_engine::opening_move::reply::continuation::{self, handover};
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
@@ -681,7 +681,10 @@ pub struct Eligibility {
     pub pinned: bool,
     pub locked: bool,
     pub permitted: bool,
+    /// Synthetic capacity probes only, rejected by the handover.
     pub extra_battalions: u8,
+    /// Independently certified §60.31 "Anywhere in Libya" fronts at C3919.
+    pub placements: &'static [&'static str],
 }
 
 impl Eligibility {
@@ -690,14 +693,17 @@ impl Eligibility {
         locked: false,
         permitted: true,
         extra_battalions: 0,
+        placements: &[],
     };
 
     fn certify(self, supply: Option<Evidence>, command: &TankCommand<'_>) -> reply::Facts {
-        // Conditional capacity cases only. These IDs have no verified
-        // fronts, so the engine omits them from the public counters.
+        // Reply omits all extra traffic from its local projection.
+        // Handover independently verifies real fronts before publishing them.
         let extras: Vec<_> = (0..self.extra_battalions)
-            .map(|i| Member {
-                id: format!("aresca-extra-{i}"),
+            .map(|i| format!("aresca-extra-{i}"))
+            .chain(self.placements.iter().map(|id| id.to_string()))
+            .map(|id| Member {
+                id,
                 hex: "C3919".into(),
                 occupant: Occupant {
                     unit: Unit::Battalion,
@@ -757,6 +763,11 @@ impl<'a> Combat<'a> {
     /// remaining CP come from the live reply view.
     pub fn division_supply(&self, authenticated: Side) -> Option<libyan_supply::View> {
         self.closed.as_ref()?.view(authenticated)
+    }
+
+    fn inventory<'b>(&self, parent: Parent, hex: &'b str) -> Option<ammo::Inventory<'b>> {
+        let archive = &self.position.ammunition.as_ref()?.first_stop;
+        ammo::inventory(archive, parent, hex)
     }
 
     pub fn seat(&mut self, authenticated: Side) -> Option<reply::Seat<'_, 'a>> {
@@ -894,7 +905,7 @@ pub struct FollowUp<'h, 'a> {
     live: continuation::Continuation<'a>,
 }
 
-impl<'a> FollowUp<'_, 'a> {
+impl<'h, 'a> FollowUp<'h, 'a> {
     pub fn clock(&self) -> fc::View {
         self.clock.view()
     }
@@ -910,8 +921,7 @@ impl<'a> FollowUp<'_, 'a> {
     /// No pooled stock, combat access or movement permission follows.
     pub fn current_ammo(&self, authenticated: Side, parent: Parent) -> Option<ammo::Inventory<'_>> {
         let own = self.view(authenticated).commonwealth?;
-        let archive = &self.combat.position.ammunition.as_ref()?.first_stop;
-        ammo::inventory(archive, parent, own.hex(parent)?)
+        self.combat.inventory(parent, own.hex(parent)?)
     }
 
     pub fn division_supply(&self, authenticated: Side) -> Option<libyan_supply::View> {
@@ -953,6 +963,144 @@ impl<'a> FollowUp<'_, 'a> {
         Some(Self {
             combat: self.combat,
             facts: self.facts,
+            clock: saved.terminal,
+            live,
+        })
+    }
+
+    /// Only a fully funded game can enter this rehearsal. Preserve the
+    /// deployment and C3919 evidence already bound at the first withdrawal.
+    pub fn handover(
+        &self,
+        saved: &Checkpoint,
+        quiet_patch: bool,
+        air_pinned: bool,
+    ) -> Result<Exchange<'h, 'a>, Error> {
+        let checked = self.restore(saved).ok_or(Error::ReplayMismatch)?;
+        let combat = checked.combat;
+        if combat.closed.is_none() || combat.position.ammunition.is_none() {
+            return Err(Error::InvalidSetup);
+        }
+        let opening = combat.opening;
+        let tank = TankCommand::opening(
+            &opening.setup,
+            opening.division.completed().ok_or(Error::InvalidSetup)?,
+            opening.reading,
+        )
+        .map_err(|_| Error::InvalidSetup)?;
+        let facts = handover::Facts {
+            reading: opening.reading,
+            extras: combat.facts.extras.clone(),
+            quiet_patch,
+            air_pinned,
+        };
+        let live = handover::Handover::open(
+            checked.live,
+            &checked.clock,
+            &opening.setup,
+            &tank,
+            facts.clone(),
+        )?;
+        Ok(Exchange {
+            combat,
+            prefix: saved.clone(),
+            facts,
+            clock: checked.clock,
+            live,
+        })
+    }
+}
+
+/// Private, including partial certifications that leave the clock unchanged.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct Archive {
+    pub prefix: Checkpoint,
+    pub facts: handover::Facts,
+    pub commands: Vec<handover::Command>,
+    pub terminal: FullClock,
+}
+
+pub struct Exchange<'h, 'a> {
+    combat: &'h Combat<'a>,
+    prefix: Checkpoint,
+    facts: handover::Facts,
+    clock: FullClock,
+    live: handover::Handover<'a>,
+}
+
+impl<'a> Exchange<'_, 'a> {
+    pub fn clock(&self) -> fc::View {
+        self.clock.view()
+    }
+
+    pub fn view(&self, authenticated: Side) -> handover::View<'_> {
+        self.live
+            .view(&self.clock, authenticated)
+            .expect("host clock")
+    }
+
+    pub fn seat(&mut self, authenticated: Side) -> Option<handover::Seat<'_, 'a>> {
+        self.live.seat(&mut self.clock, authenticated)
+    }
+
+    pub fn division_supply(&self, authenticated: Side) -> Option<libyan_supply::View> {
+        self.combat.division_supply(authenticated)
+    }
+
+    pub fn current_ammo(&self, authenticated: Side, parent: Parent) -> Option<ammo::Inventory<'_>> {
+        let own = self.view(authenticated).commonwealth?;
+        self.combat.inventory(parent, own.hex(parent)?)
+    }
+
+    pub fn certify(&mut self, step: (u64, Input), complete: bool) -> Result<(), Error> {
+        self.live.certify(&mut self.clock, step, complete)
+    }
+
+    pub fn clear(
+        &mut self,
+        revision: u64,
+        clearance: handover::Clearance,
+        complete: bool,
+    ) -> Result<(), Error> {
+        self.live
+            .clear(&mut self.clock, revision, clearance, complete)
+    }
+
+    pub fn audit(&self) -> &handover::Handover<'a> {
+        &self.live
+    }
+
+    pub fn save(&self) -> Archive {
+        Archive {
+            prefix: self.prefix.clone(),
+            facts: self.facts.clone(),
+            commands: self.live.commands().to_vec(),
+            terminal: self.clock,
+        }
+    }
+
+    /// Rebuild from both owners' original journals, including the exact
+    /// closed C3920 ledger and C3721 Light loads. Never consult a policy.
+    pub fn restore(&self, saved: &Archive) -> Option<Self> {
+        let p = &saved.prefix;
+        let live = self.combat.replay(&p.combat, |reply| {
+            handover::Replay {
+                continuation: continuation::Replay {
+                    reply,
+                    facts: p.facts,
+                    commands: &p.commands,
+                    terminal: &p.terminal,
+                },
+                facts: &saved.facts,
+                commands: &saved.commands,
+                terminal: &saved.terminal,
+            }
+            .recover(&self.live)
+        })?;
+        Some(Self {
+            combat: self.combat,
+            prefix: p.clone(),
+            facts: saved.facts.clone(),
             clock: saved.terminal,
             live,
         })

@@ -1,4 +1,6 @@
 //! §48 V.H.3.d–4 and one repeat. See engine/fixtures/opening-repeat.md.
+#[path = "handover.rs"]
+mod handover;
 #[path = "libyan.rs"]
 mod libyan;
 
