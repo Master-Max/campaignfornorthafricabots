@@ -49,6 +49,12 @@ The [land combat links and open cases](../data/ambiguities/land-combat.json) dis
 * **Opening positions.** Check `setup/benghazi-hex`, `setup/aresca-battalion` and `setup/libya-artillery` before extending the [opening roster](../engine/fixtures/setup.md). The [atlas](../engine/fixtures/geography.md) treats A4827 and B4827 as distinct. See `rule-4-1/seams` for the separate overlay question. A listed position alone establishes no travel price.
 * **Player windows.** The [Land turn](../engine/fixtures/land-turn.md) exchanges roles after Patrol. The [Logistics sequence](logistics-sequence-review.md) goes from M to the next stage (`rule-48-0/second-player`). For games without detailed Air, separate when a convoy faces attack (`rule-48-0/convoy-scope`) from when its cargo becomes available (`rule-48-0/convoy-arrivals`).
 
+## Opening movement and pasta
+
+The [Halfaya border fixture](../engine/fixtures/halfaya-border.md) records conditional control outcomes for the unresolved broad bars. `map/c3820-c3920-bars` and `map/c3920-c3921-bars` preserve the competing feature identifications, including the distinction between crossing effects and ZOC projection. Both examples retain geometric adjacency under either reading. The p. 190 readers disagree or leave the identity unknown, and the p. 188 key comparison does not identify these bars. Neither entry supplies a crossing price or ruling.
+
+`rule-52-6/missing-stores` links the pilot's open §52.6 question to the [opening foot supply cases](../engine/fixtures/opening-foot-supply.md). It preserves both readings for units receiving no Stores and gives the −9 to −10 cohesion example that distinguishes their consequences. The separate `fuel/first-line-access` entry already tracks first-line access; use it for access questions rather than duplicating that issue here.
+
 ## Maintain a question
 
 The [query](../ingestion/ambiguities.py) reads the [pilot](../data/evidence/pilot.json) and [annotations](../data/evidence/annotations/) directly. Each existing ID joins its anchor and local issue ID with a slash. Its original issue, reading, page, box and source file travel together. Multiple records can discuss the same problem from different rules. Counts measure records.
