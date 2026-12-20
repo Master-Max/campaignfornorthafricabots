@@ -1,0 +1,380 @@
+{
+  "reader": "a",
+  "page": 133,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "8091cc301947c37b911125edc71673a28bee1b71339998bf85bfebf722729d79",
+  "charts": {
+    "4.46a": {
+      "title": "COMMONWEALTH UNIT CHARACTERISTICS CHART",
+      "groups": [
+        {
+          "label": "Headquarters",
+          "first_row": 1,
+          "last_row": 6
+        },
+        {
+          "label": "Tank Bn-Eq",
+          "first_row": 7,
+          "last_row": 7
+        },
+        {
+          "label": "Infantry Bn-Eq",
+          "first_row": 8,
+          "last_row": 19
+        },
+        {
+          "label": "Infantry Company-Eq",
+          "first_row": 20,
+          "last_row": 21
+        },
+        {
+          "label": "Artillery Battalion-Eq",
+          "first_row": 22,
+          "last_row": 23
+        },
+        {
+          "label": "Anti-tank Battalion-Eq Equivalents",
+          "first_row": 24,
+          "last_row": 26
+        }
+      ],
+      "columns": [
+        "Unit Type",
+        "ID Code",
+        "CPA",
+        "Anti-Air",
+        "Barrage",
+        "Anti-Armor",
+        "Vulnerability",
+        "Armor Prtctn",
+        "Close Assault Off/Def",
+        "Maximum TOE"
+      ],
+      "rows": [
+        [
+          "Headquarters",
+          "a",
+          "30",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–"
+        ],
+        [
+          "",
+          "b",
+          "30*",
+          "–\nmay assign one tank TOE Strength Point",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n(1)"
+        ],
+        [
+          "",
+          "c",
+          "30",
+          "–\nmay assign up to three artillery TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n3"
+        ],
+        [
+          "",
+          "d",
+          "20*",
+          "–\nmay assign one tank TOE Strength Point",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n(1)"
+        ],
+        [
+          "",
+          "e",
+          "20",
+          "–",
+          "–",
+          "1",
+          "1",
+          "–",
+          "0/1",
+          "1"
+        ],
+        [
+          "",
+          "f",
+          "20",
+          "–",
+          "–",
+          "2",
+          "1",
+          "–",
+          "0/1",
+          "1"
+        ],
+        [
+          "Tank Bn-Eq",
+          "g",
+          "25",
+          "–\nmay assign up to ten tank TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n10†"
+        ],
+        [
+          "Infantry Bn-Eq",
+          "h",
+          "15",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "2/2",
+          "5"
+        ],
+        [
+          "",
+          "j",
+          "15",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "2/2",
+          "4"
+        ],
+        [
+          "",
+          "k",
+          "10",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "2/2",
+          "7"
+        ],
+        [
+          "",
+          "l",
+          "10+",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "2/2",
+          "6"
+        ],
+        [
+          "",
+          "m",
+          "10",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "2/2",
+          "6"
+        ],
+        [
+          "",
+          "n",
+          "10+",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "1/2",
+          "6"
+        ],
+        [
+          "",
+          "p",
+          "10",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "1/2",
+          "6"
+        ],
+        [
+          "",
+          "q",
+          "10",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "1/1",
+          "6"
+        ],
+        [
+          "",
+          "r",
+          "10",
+          "–",
+          "–",
+          "1",
+          "–",
+          "–",
+          "1/2",
+          "5"
+        ],
+        [
+          "",
+          "s",
+          "10",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "1/2",
+          "5"
+        ],
+        [
+          "",
+          "t",
+          "10",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "1/1",
+          "3"
+        ],
+        [
+          "",
+          "u",
+          "8",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "4/6",
+          "3"
+        ],
+        [
+          "Infantry Company-Eq",
+          "v",
+          "10+",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "1/1",
+          "1"
+        ],
+        [
+          "",
+          "w",
+          "8",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "4/6",
+          "2"
+        ],
+        [
+          "Artillery Battalion-Eq",
+          "x",
+          "20",
+          "–\nmay assign up to six artillery TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n6"
+        ],
+        [
+          "",
+          "y",
+          "20",
+          "–\nmay assign up to four artillery TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n4"
+        ],
+        [
+          "Anti-tank Battalion-Eq Equivalents",
+          "z",
+          "15",
+          "–\nmay assign up to eight anti-tank TOE Strength Points and three artillery TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n11"
+        ],
+        [
+          "",
+          "aa",
+          "15",
+          "–\nmay assign up to eight anti-tank TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n8"
+        ],
+        [
+          "",
+          "bb",
+          "15",
+          "–\nmay assign up to four anti-tank TOE Strength Points and two Light Anti-Aircraft TOE Strength Points",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–\n6"
+        ]
+      ],
+      "notes": [
+        "Key: CPA = Capability Point Allowance. AA = Anti-air rating. Barrage = Barrage Rating. Anti-armor = Anti-armor rating. Vulnerability = Vulnerability Rating. Armor Protection = Armor Protection Rating. Close Assault Off/Def = The respective Offensive and Defensive Close Assault Ratings. Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength. – = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that Replacement Points do not prevent the unit from using this Rating.",
+        "*The unit retains this Capability Point Allowance regardless of the CPA of the TOE Strength Points assigned.",
+        "†If the unit is comprised entirely of US tank TOE Strength Points, its maximum TOE Strength is nine points. See Commonwealth Tank and Gun Characteristics Chart for a list of US tank TOE Strength Points.",
+        "+ = The unit was historically supplied with enough trucks to entirely motorize its components. Note that only commonwealth battalion and company-equivalent units may be motorized. If motorized, only the unit’s Capability Point Allowance changes during the period of its motorization.",
+        "1) Beginning with the 1/39 Game-Turn, certain Reconnaissance units may be upgraded (see Case 20.5).",
+        "2) Beginning with the 1/75 Game-Turn, infantry battalions with ID Codes of ‘k’ thru ‘t’ inclusive may be augmented by anti-tank TOE Strength Points (see Case 19.9).",
+        "3) Beginning with the 1/87 Game-Turn, infantry battalions with ID Codes of ‘n’, ‘p’, ‘r’ and ‘s’ may be upgraded (see Case 20.77).",
+        "4) The two units with ID Codes ‘h’ and ‘j’ are non-motorized (although they may be motorized by assigning Truck Points and the SAS may be motorized by a Commonwealth LDG, Case 27.88), regardless of all references in the game-rules to leg infantry giving only CPA’s of 8 & 10."
+      ],
+      "uncertainties": []
+    }
+  }
+}
