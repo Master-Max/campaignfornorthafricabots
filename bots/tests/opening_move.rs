@@ -8,11 +8,11 @@ use cna_engine::{
     occupancy::Member,
     opening_move::{
         Approach::{Bypass, Track},
-        Error, Facts, Journal, NoDraw, OpeningMove,
+        Error, Facts, NoDraw,
         Parent::{Rha, Rnf},
         Record, Reject, TruckFinding,
     },
-    setup::strength::Duty,
+    setup::{libyan_deployment as libya, strength::Duty, Placement, Setup},
     stacking::{
         Occupant,
         Position::{OffRoute, OnRoute},
@@ -22,8 +22,10 @@ use cna_engine::{
     Side::{self, Axis, Commonwealth},
 };
 use demo::{
-    facts, points,
-    policy::{self, Focus, Goal},
+    facts,
+    handoff::{Continuity, Run, Saved},
+    points,
+    policy::{self, DeploymentGoal, Focus, Goal},
     replay, DutyGoal, Opening, Prefix,
 };
 
@@ -42,12 +44,27 @@ const INFANTRY: Goal = Goal {
     ..GUNS
 };
 
+const KEEP: DeploymentGoal = DeploymentGoal {
+    minimum_third_toe: 15,
+    seek_foot: true,
+};
+const SPLIT: DeploymentGoal = DeploymentGoal {
+    minimum_third_toe: 10,
+    seek_foot: true,
+};
+
 fn mounted() -> (Opening, Prefix) {
+    deploy(KEEP)
+}
+
+fn deploy(goal: DeploymentGoal) -> (Opening, Prefix) {
     Opening::prepare(
         points(5, 5),
         DutyGoal::Lift {
             keep_empty: points(5, 2),
         },
+        goal,
+        Continuity::UNCHANGED,
     )
     .unwrap()
 }
@@ -147,9 +164,9 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
     let lift = DutyGoal::Lift {
         keep_empty: points(0, 0),
     };
-    assert!(Opening::prepare(points(0, 2), lift).is_none());
-    assert!(Opening::prepare(points(5, 0), lift).is_none());
-    let split = Opening::prepare(points(0, 3), lift).unwrap();
+    assert!(Opening::prepare(points(0, 2), lift, KEEP, Continuity::UNCHANGED).is_none());
+    assert!(Opening::prepare(points(5, 0), lift, KEEP, Continuity::UNCHANGED).is_none());
+    let split = Opening::prepare(points(0, 3), lift, KEEP, Continuity::UNCHANGED).unwrap();
     assert_eq!(
         split.1.duties,
         [(Commonwealth, Duty::CarryRnf(points(0, 3)))]
@@ -161,13 +178,13 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
     assert_eq!(v.rha.assigned, points(5, 2));
     assert_eq!(v.fuel.unwrap().points, 3);
     assert_eq!(v.hex(v.water.parent), Some("C3821"));
-    let mixed = Opening::prepare(points(2, 2), lift).unwrap();
+    let mixed = Opening::prepare(points(2, 2), lift, KEEP, Continuity::UNCHANGED).unwrap();
     let r = practice(&mixed, facts(Rha, 5, 12), BOTH).unwrap();
     assert_eq!(r.receipt.after.rnf.carrying_rnf, points(2, 2));
     assert_eq!(r.receipt.spent_fp, 16);
     // A full lift that leaves too few Lights for the certified loads
     // cannot turn passenger places into extra supply capacity.
-    let mixed = Opening::prepare(points(4, 1), lift).unwrap();
+    let mixed = Opening::prepare(points(4, 1), lift, KEEP, Continuity::UNCHANGED).unwrap();
     assert_eq!(
         mixed.1.duties,
         [(Commonwealth, Duty::CarryRnf(points(4, 1)))]
@@ -256,7 +273,7 @@ fn issued_water_actual_fuel_and_eligibility_constrain_the_priority_goal() {
 
 #[test]
 fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
-    let foot = Opening::prepare(points(0, 0), DutyGoal::Foot).unwrap();
+    let foot = Opening::prepare(points(0, 0), DutyGoal::Foot, KEEP, Continuity::UNCHANGED).unwrap();
     let mut together = facts(Rha, 1, 16);
     together.destination = traffic(4);
     let r = practice(&foot, together, BOTH).unwrap();
@@ -283,7 +300,7 @@ fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
     f.prior_foot = Some(prior.spend(Action::OwnVoluntaryMove, 16).unwrap());
     assert!(practice(&foot, f, INFANTRY).is_none());
 
-    let one = Opening::prepare(points(1, 0), DutyGoal::Foot).unwrap();
+    let one = Opening::prepare(points(1, 0), DutyGoal::Foot, KEEP, Continuity::UNCHANGED).unwrap();
     let mut f = facts(Rha, 2, 0);
     f.destination = traffic(5);
     let r = practice(&one, f, INFANTRY).unwrap();
@@ -331,7 +348,7 @@ fn replay_uses_saved_commands_and_independent_host_evidence() {
     assert!(replay(&prefix, f, &r).is_none());
 }
 
-fn assert_no_stop(host: &mut OpeningMove<'_>, clock: &mut FullClock) {
+fn assert_no_stop(host: &mut Run<'_>, clock: &mut FullClock) {
     let before = *clock;
     for side in [Axis, Commonwealth] {
         assert!(host.breakdown_view(clock, side).is_none());
@@ -351,7 +368,7 @@ fn settle(
     f: Facts,
     goal: Goal,
     first: Side,
-) -> (Journal, FullClock) {
+) -> (Saved, FullClock) {
     let mut clock = opening.clock;
     let mut host = opening.open(f.clone()).unwrap();
     let mut expected = policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
@@ -363,9 +380,10 @@ fn settle(
     let revision = pending.revision;
     let restored = Opening::from_prefix(prefix).unwrap();
     for count in 0..=2 {
-        let journal = host.journal().unwrap();
+        let saved = host.save(&clock).unwrap();
+        let journal = &saved.journal;
         assert_eq!(journal.seals.len(), count);
-        let (mut recovered, mut end) = restored.recover(f.clone(), journal, &clock).unwrap();
+        let (mut recovered, mut end) = restored.restore(f.clone(), &saved, &clock).unwrap();
         assert_eq!(end, clock);
         for side in [Axis, Commonwealth] {
             let live = host.breakdown_view(&clock, side).unwrap();
@@ -373,9 +391,16 @@ fn settle(
             assert_eq!(live.clock, clock.view());
             if side == Axis {
                 assert_eq!((live.own, live.trucks), (None, None));
-                let owned =
-                    policy::inspect(live.clock, opening.setup.seat(Axis), Focus::Independent);
-                assert_eq!(owned.len(), usize::from(count == 2));
+                let axis = recovered.observe(&mut end, Axis).unwrap();
+                let owned = policy::inspect(&axis, Focus::Independent);
+                assert_eq!(
+                    owned.len(),
+                    if count == 2 {
+                        axis.map[0].fronts.len()
+                    } else {
+                        0
+                    }
+                );
             } else {
                 // H.2 must never charge H.1 a second time, move a truck,
                 // change its duty or consume additional CP, fuel or water.
@@ -409,11 +434,11 @@ fn settle(
         assert_eq!(recovered.journal(), Some(journal));
         if count == 1 {
             // Public clocks match even when the private first seal is missing or swapped.
-            let mut changed = journal.clone();
-            changed.seals[0].1 = Input::Seal(side, Work::Breakdown);
-            assert!(restored.recover(f.clone(), &changed, &clock).is_none());
-            changed.seals.clear();
-            assert!(restored.recover(f.clone(), &changed, &clock).is_none());
+            let mut changed = saved.clone();
+            changed.journal.seals[0].1 = Input::Seal(side, Work::Breakdown);
+            assert!(restored.restore(f.clone(), &changed, &clock).is_none());
+            changed.journal.seals.clear();
+            assert!(restored.restore(f.clone(), &changed, &clock).is_none());
             assert_eq!(
                 recovered.confirm_breakdown(&mut end, first, revision, true),
                 Err(Error::WrongWindow)
@@ -427,7 +452,7 @@ fn settle(
         assert_eq!(end, clock);
         assert_eq!(recovered.journal(), host.journal());
     }
-    (host.journal().unwrap().clone(), clock)
+    (host.save(&clock).unwrap(), clock)
 }
 
 #[test]
@@ -443,9 +468,10 @@ fn both_seal_orders_preserve_track_and_bypass_balances_without_draws() {
             f.destination = traffic(5);
             f.destination[4].occupant.unit = Unit::Convoy(10);
         }
-        let (a, clock) = settle(&start, f.clone(), BOTH, Axis);
-        let (b, other) = settle(&start, f.clone(), BOTH, Commonwealth);
+        let (saved, clock) = settle(&start, f.clone(), BOTH, Axis);
+        let (other_saved, other) = settle(&start, f.clone(), BOTH, Commonwealth);
         assert_eq!(clock, other);
+        let (a, b) = (&saved.journal, &other_saved.journal);
         assert_ne!(a.seals, b.seals);
         assert_eq!(a.movement, b.movement);
         assert_eq!(a.settlement, b.settlement);
@@ -467,22 +493,36 @@ fn both_seal_orders_preserve_track_and_bypass_balances_without_draws() {
             (3, 2)
         );
         let restored = Opening::from_prefix(&start.1).unwrap();
-        let mut corrupt = a.clone();
-        corrupt.settlement.as_mut().unwrap().trucks[0].half_bp += 2;
-        assert!(restored.recover(f.clone(), &corrupt, &clock).is_none());
-        let mut corrupt = a;
-        corrupt.settlement.as_mut().unwrap().after.water.points += 1;
-        assert!(restored.recover(f, &corrupt, &clock).is_none());
+        let mut corrupt = saved.clone();
+        corrupt.journal.settlement.as_mut().unwrap().trucks[0].half_bp += 2;
+        assert!(restored.restore(f.clone(), &corrupt, &clock).is_none());
+        let mut corrupt = saved;
+        corrupt
+            .journal
+            .settlement
+            .as_mut()
+            .unwrap()
+            .after
+            .water
+            .points += 1;
+        assert!(restored.restore(f, &corrupt, &clock).is_none());
     }
 }
 
 #[test]
 fn guns_alone_distinguish_a_settled_empty_report_from_one_empty_light() {
     for lights in [0, 1] {
-        let start = Opening::prepare(points(5 - lights, 5), DutyGoal::Foot).unwrap();
+        let start = Opening::prepare(
+            points(5 - lights, 5),
+            DutyGoal::Foot,
+            KEEP,
+            Continuity::UNCHANGED,
+        )
+        .unwrap();
         let mut f = facts(Rnf, 11 - lights, 6 + lights);
         f.destination = traffic(5);
-        let (journal, _) = settle(&start, f, GUNS, Commonwealth);
+        let (saved, _) = settle(&start, f, GUNS, Commonwealth);
+        let journal = saved.journal;
         let result = journal.settlement.unwrap();
         assert_eq!(result.after.rnf, journal.movement.before.rnf);
         assert_eq!(result.after.rha.spent_fp, u32::from(6 + lights));
@@ -508,11 +548,11 @@ fn position_inventory_keeps_one_counter_nested_parents_and_the_tank_assignment()
     use Focus::*;
     let start = mounted();
     let f = facts(Rnf, 11, 6);
-    let (journal, terminal) = settle(&start, f.clone(), BOTH, Axis);
+    let (saved, terminal) = settle(&start, f.clone(), BOTH, Axis);
     let restored = Opening::from_prefix(&start.1).unwrap();
-    let (host, clock) = restored.recover(f, &journal, &terminal).unwrap();
-    let public = host.breakdown_view(&clock, Axis).unwrap().clock;
-    let inspect = |goal| policy::inspect(public, restored.setup.seat(Axis), goal);
+    let (mut host, mut clock) = restored.restore(f, &saved, &terminal).unwrap();
+    let axis = host.observe(&mut clock, Axis).unwrap();
+    let inspect = |goal| policy::inspect(&axis, goal);
     let independent = inspect(Independent);
     let [division] = independent.as_slice() else {
         panic!("expected one division")
@@ -561,7 +601,8 @@ fn position_inventory_keeps_one_counter_nested_parents_and_the_tank_assignment()
         (Some("Trvli/LTC"), Some(division.name))
     );
     assert!(tank.source.contains("+catalog+"));
-    let other = restored.setup.seat(Commonwealth);
+    let setup = Setup::opening().unwrap();
+    let other = setup.seat(Commonwealth);
     for r in independent
         .iter()
         .chain(&guns)
@@ -572,7 +613,327 @@ fn position_inventory_keeps_one_counter_nested_parents_and_the_tank_assignment()
         assert_ne!(id, "s02-r02-c06"); // Sibille's regimental HQ, not Pescatori
         assert!(other.find(id).is_err());
     }
-    assert!(policy::inspect(public, other, Independent).is_empty());
-    assert_eq!(host.journal(), Some(&journal));
+    let cw = host.observe(&mut clock, Commonwealth).unwrap();
+    assert!(policy::inspect(&cw, Independent).is_empty());
+    assert_eq!(host.journal(), Some(&saved.journal));
     assert_eq!(clock, terminal);
+}
+
+#[test]
+fn third_regiment_strength_has_priority_over_a_separate_foot_counter() {
+    use libya::{Choice::*, Error as E, Ledger, Order};
+    let setup = Setup::opening().unwrap();
+    let mut ledger = Ledger::opening(&setup).unwrap();
+    assert!(matches!(ledger.seat(Commonwealth), Err(E::Unavailable)));
+    let mut axis = ledger.seat(Axis).unwrap();
+    let draft = axis.view().clone();
+    for (minimum_third_toe, seek_foot, expected) in [
+        (16, true, None),
+        (15, true, Some(Intact)),
+        (11, true, Some(Intact)),
+        (10, true, Some(SeparateViOnFoot)),
+        (10, false, Some(Intact)),
+    ] {
+        let goal = DeploymentGoal {
+            minimum_third_toe,
+            seek_foot,
+        };
+        assert_eq!(
+            policy::deployment(axis.view(), goal),
+            expected.map(|choice| Order {
+                choice,
+                revision: 0
+            })
+        );
+    }
+    let split = policy::deployment(axis.view(), SPLIT).unwrap();
+    assert_eq!(
+        axis.submit(Order {
+            revision: 1,
+            ..split
+        }),
+        Err(E::Stale)
+    );
+    assert_eq!(axis.view(), &draft);
+    policy::deploy(axis, KEEP).unwrap();
+    let mut axis = ledger.seat(Axis).unwrap();
+    let sealed = axis.view().clone();
+    assert_eq!(policy::deployment(axis.view(), SPLIT), None);
+    assert_eq!(axis.submit(split), Err(E::Stale));
+    assert_eq!(
+        axis.submit(Order {
+            revision: 1,
+            ..split
+        }),
+        Err(E::Finalized)
+    );
+    assert_eq!(axis.view(), &sealed);
+    assert_eq!(ledger.journal().len(), 1);
+    assert!(ledger.completed().unwrap().separate_foot().is_none());
+}
+
+#[test]
+fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
+    let (_, prefix) = deploy(SPLIT);
+    for change in 0..9 {
+        let mut bad = prefix.clone();
+        match change {
+            0 => bad.deployment.clear(),
+            1 => bad.deployment.push(bad.deployment[0]),
+            2 => bad.deployment[0].0 = Commonwealth,
+            3 => bad.deployment[0].1.revision = 1,
+            4 => bad.deployment[0].1.choice = libya::Choice::Intact,
+            5 => bad.frozen.roster[0].deployed_toe = None,
+            6 => bad
+                .steps
+                .retain(|(_, i)| *i != Input::Seal(Axis, Work::Reorganization)),
+            7 => bad
+                .steps
+                .retain(|(_, i)| *i != Input::Complete(Work::MissionCompletion)),
+            _ => bad.duties.clear(),
+        }
+        assert!(Opening::from_prefix(&bad).is_none(), "change {change}");
+    }
+    for continuity in [
+        Continuity {
+            organization_preserved: false,
+            ..Continuity::UNCHANGED
+        },
+        Continuity {
+            locations_and_trucks_preserved: false,
+            ..Continuity::UNCHANGED
+        },
+        Continuity {
+            no_attrition_or_air_losses: false,
+            ..Continuity::UNCHANGED
+        },
+        Continuity {
+            other_forces_unchanged: false,
+            ..Continuity::UNCHANGED
+        },
+    ] {
+        assert!(Opening::prepare(points(5, 5), DutyGoal::Foot, SPLIT, continuity).is_none());
+        let mut bad = prefix.clone();
+        bad.continuity = continuity;
+        assert!(Opening::from_prefix(&bad).is_none());
+    }
+}
+
+#[test]
+fn both_deployments_follow_the_same_clock_and_only_map_fronts_cross_seats() {
+    const DIV: &str = "s02-r03-c05";
+    const VI: &str = "s02-r03-c09";
+    const RNF: &str = "s07-r06-c15";
+    const RHA: &str = "s07-r04-c08";
+    for (goal, split) in [(KEEP, false), (SPLIT, true)] {
+        for (move_goal, first) in [(GUNS, Commonwealth), (BOTH, Axis)] {
+            let (opening, prefix) = deploy(goal);
+            let f = facts(Rnf, 11, 6);
+            let mut host = opening.open(f.clone()).unwrap();
+            let mut clock = opening.clock;
+            let mut expected = vec![DIV];
+            if split {
+                expected.push(VI);
+            }
+            for phase in 0..=3 {
+                let position = phase == 3;
+                let axis = host.observe(&mut clock, Axis).unwrap();
+                let map = axis.map.clone();
+                assert_eq!(map.len(), 3);
+                assert_eq!((map[0].hex, &map[0].fronts), ("C3920", &expected));
+                assert_eq!((map[1].hex, map[2].hex), ("C3721", "C3821"));
+                let (here, there) = if phase == 0 {
+                    (vec![RNF, RHA], vec![])
+                } else if move_goal.try_both {
+                    (vec![], vec![RNF, RHA])
+                } else {
+                    (vec![RNF], vec![RHA])
+                };
+                assert_eq!(map[1].fronts, here);
+                assert_eq!(map[2].fronts, there);
+                assert_eq!(
+                    (axis.commonwealth.as_ref(), axis.receipt, axis.trucks),
+                    (None, None, None)
+                );
+                let own = axis.axis.unwrap();
+                assert_eq!(own, &prefix.frozen);
+                assert!(own.choices().is_empty());
+                assert_eq!(own.stacking.points, if split { 6 } else { 5 });
+                assert_eq!(own.truck_recipient, DIV);
+                assert_eq!(
+                    (
+                        own.first_line.light,
+                        own.first_line.medium,
+                        own.first_line.heavy
+                    ),
+                    (15, 15, 0)
+                );
+                let vi = own.roster.iter().find(|r| r.front() == Some(VI)).unwrap();
+                assert_eq!(
+                    (vi.formation, vi.deployed_toe),
+                    (Some("3rd Libyan Regt HQ"), Some(5))
+                );
+                assert_eq!(vi.attached_to, if split { None } else { vi.formation });
+                assert_eq!(
+                    policy::foot_candidate(&axis),
+                    (split && position).then_some(vi)
+                );
+                if position {
+                    assert_eq!(
+                        policy::inspect(&axis, Focus::Independent)
+                            .iter()
+                            .map(|r| r.front().unwrap())
+                            .collect::<Vec<_>>(),
+                        expected
+                    );
+                    assert_eq!(policy::inspect(&axis, Focus::InfantryBattalions).len(), 6);
+                    assert_eq!(
+                        policy::inspect(&axis, Focus::Armor)[0].attached_to,
+                        Some(
+                            own.roster
+                                .iter()
+                                .find(|r| r.front() == Some(DIV))
+                                .unwrap()
+                                .name
+                        )
+                    );
+                }
+                let cw = host.observe(&mut clock, Commonwealth).unwrap();
+                assert_eq!(cw.map, map);
+                assert!(cw.axis.is_none());
+                assert!(cw.separate_foot.is_none());
+                assert!(policy::foot_candidate(&cw).is_none());
+                assert!(cw.commonwealth.is_some());
+                assert_eq!(cw.receipt.is_some(), phase > 0);
+                assert_eq!(cw.trucks.is_some(), position);
+                if phase == 0 {
+                    policy::act(host.seat(&mut clock, Commonwealth).unwrap(), move_goal)
+                        .unwrap()
+                        .unwrap();
+                } else {
+                    let saved = host.save(&clock).unwrap();
+                    assert_eq!(
+                        FullClock::replay(prefix.rules, &saved.steps).unwrap(),
+                        clock
+                    );
+                    assert_eq!(saved.steps.len(), prefix.steps.len() + phase);
+                    let restored = Opening::from_prefix(&prefix).unwrap();
+                    let (mut run, mut end) = restored.restore(f.clone(), &saved, &clock).unwrap();
+                    for side in [Axis, Commonwealth] {
+                        assert_eq!(host.observe(&mut clock, side), run.observe(&mut end, side));
+                    }
+                    if !position {
+                        let side = if phase == 1 { first } else { first.other() };
+                        let revision = clock.view().revision;
+                        host.confirm_breakdown(&mut clock, side, revision, true)
+                            .unwrap();
+                    }
+                }
+            }
+            assert_eq!(clock.view().required, Required::Joint(Work::Position));
+        }
+    }
+}
+
+#[test]
+fn only_vi_changes_attachment_and_aresca_stays_unresolved() {
+    let printed = Setup::opening().unwrap();
+    for (goal, split) in [(KEEP, false), (SPLIT, true)] {
+        let start = deploy(goal);
+        let f = facts(Rnf, 11, 6);
+        let (saved, mut clock) = settle(&start, f.clone(), BOTH, Commonwealth);
+        let restored = Opening::from_prefix(&start.1).unwrap();
+        let (mut run, _) = restored.restore(f, &saved, &clock).unwrap();
+        let seat = run.observe(&mut clock, Axis).unwrap();
+        let frozen = seat.axis.unwrap();
+        let axis = restored.setup.seat(Axis);
+        let source = printed.seat(Axis);
+        assert!(axis.first_line().eq(source.first_line()));
+        let mut expected = source.owned().cloned().collect::<Vec<_>>();
+        if split {
+            expected
+                .iter_mut()
+                .find(|r| r.front() == Some("s02-r03-c09"))
+                .unwrap()
+                .attached_to = None;
+        }
+        let live = axis.owned().map(|r| {
+            if r.placement == Placement::Hex("C3920") {
+                frozen
+                    .roster
+                    .iter()
+                    .find(|live| live.front() == r.front())
+                    .unwrap()
+            } else {
+                r
+            }
+        });
+        assert!(live.eq(&expected));
+        // §60.31 says XX, p.149 puts XXI under Aresca. A physical
+        // regimental counter does not settle its contents or stacking.
+        let here: Vec<_> = axis
+            .owned()
+            .filter(|r| r.placement == Placement::Hex("C3919"))
+            .collect();
+        assert_eq!(here.len(), 1);
+        assert_eq!(
+            (here[0].front(), here[0].deployed_toe),
+            (Some("s02-r05-c10"), None)
+        );
+        assert!(axis.owned().all(|r| r.attached_to != Some(here[0].name)));
+        assert!(axis
+            .owned()
+            .any(|r| r.placement == Placement::Hex("C4020") && r.front().is_none()));
+    }
+}
+
+#[test]
+fn recovery_binds_the_frozen_choice_and_ordered_inputs_without_reconsulting_either_bot() {
+    let start = deploy(SPLIT);
+    let f = facts(Rnf, 11, 6);
+    let (saved, terminal) = settle(&start, f.clone(), BOTH, Axis);
+    let journal = &saved.journal;
+    let other = deploy(KEEP);
+    let (different, same_time) = settle(&other, f.clone(), GUNS, Commonwealth);
+    assert_eq!(terminal, same_time);
+    assert_ne!(journal.movement.order, different.journal.movement.order);
+    assert_ne!(start.1.deployment, other.1.deployment);
+    assert!(other.0.restore(f.clone(), &saved, &terminal).is_none());
+    let restored = Opening::from_prefix(&start.1).unwrap();
+    let (run, end) = restored.restore(f.clone(), &saved, &terminal).unwrap();
+    assert_eq!(run.save(&end).unwrap(), saved);
+    assert_eq!(&saved.steps[..start.1.steps.len()], &start.1.steps);
+    assert_eq!(saved.steps[start.1.steps.len()], journal.movement.step);
+    assert_eq!(&saved.steps[start.1.steps.len() + 1..], &journal.seals);
+    for change in 0..6 {
+        let mut bad = saved.clone();
+        match change {
+            0 => bad.prefix = other.1.clone(),
+            1 => bad.journal.seals.reverse(),
+            2 => bad.steps[start.1.steps.len() + 1..].reverse(),
+            3 => bad.steps[0].0 += 1,
+            4 => {
+                bad.steps.remove(start.1.steps.len());
+            }
+            _ => {
+                // Both joint orders are legal, and converge to the same
+                // clock. The original prefix must still match exactly.
+                let i = bad
+                    .steps
+                    .iter()
+                    .position(|(_, input)| *input == Input::Seal(Axis, Work::Reorganization))
+                    .unwrap();
+                bad.steps.swap(i, i + 1);
+                bad.prefix.steps.swap(i, i + 1);
+                assert_eq!(
+                    FullClock::replay(bad.prefix.rules, &bad.steps).unwrap(),
+                    terminal
+                );
+            }
+        }
+        assert!(
+            restored.restore(f.clone(), &bad, &terminal).is_none(),
+            "change {change}"
+        );
+    }
 }

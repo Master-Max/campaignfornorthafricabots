@@ -1,17 +1,23 @@
 //! Private §64 GT1 Stage 1 rehearsal. Italy chooses B. Prior work including
 //! Air is host-certified. Stop at joint H.3.a or leave H.1 open on abstention.
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
-//! libyan-opening.md. Assume the printed C3920 attachments remain intact.
+//! libyan-opening.md. Seal §59.2 before §48, then require unchanged
+//! Italian deployments through Position. No §19.43 or H.3.c order.
 
+#[path = "opening_move/handoff.rs"]
+pub mod handoff;
 #[allow(dead_code)]
 #[path = "opening_stack.rs"]
 mod stack;
+
+use handoff::{Continuity, Run};
 
 use cna_engine::{
     full_clock::{self as fc, FullClock, Input, Required, Segment, Work},
     opening_move::{Cargo, Facts, Journal, Loads, OpeningMove, Parent, Record},
     setup::{
         first_line::{self, FirstLineLedger, Points},
+        libyan_deployment as libya,
         strength::{Duty, OpeningStrength},
         Setup,
     },
@@ -21,6 +27,7 @@ use cna_engine::{
 pub use stack::policy::DutyGoal;
 
 pub mod policy {
+    use super::handoff::Observation;
     use cna_engine::{
         full_clock::{self, Required, Work},
         halfaya, movement,
@@ -30,10 +37,60 @@ pub mod policy {
             Parent::{self, Rha, Rnf},
             Receipt, Reject, Seat, Unit, View,
         },
-        setup::{self, Placement},
+        setup::{self, libyan_deployment as libya},
         stacking::Route,
-        Side::{Axis, Commonwealth},
+        Side::Commonwealth,
     };
+
+    /// Seek a separate foot counter only after preserving the desired
+    /// attached infantry strength of 3 Libyan (OA p.148, §§19.13, 59.2).
+    #[derive(Clone, Copy, Debug)]
+    pub struct DeploymentGoal {
+        pub minimum_third_toe: u16,
+        pub seek_foot: bool,
+    }
+
+    pub fn deployment(view: &libya::View, goal: DeploymentGoal) -> Option<libya::Order> {
+        use libya::Choice::*;
+        let third = view
+            .roster
+            .iter()
+            .find(|r| r.front() == Some("s02-r03-c06"))?;
+        let infantry =
+            |r: &&setup::Record| r.attached_to == Some(third.name) && r.code == Some("x");
+        let strength = view
+            .roster
+            .iter()
+            .filter(infantry)
+            .try_fold(0u16, |sum, r| sum.checked_add(r.deployed_toe?))?;
+        let vi = view
+            .roster
+            .iter()
+            .filter(infantry)
+            .find(|r| r.front() == Some("s02-r03-c09"))?
+            .deployed_toe?;
+        let choice = view
+            .choices()
+            .iter()
+            .copied()
+            .filter(|choice| {
+                let retained = match choice {
+                    Intact => Some(strength),
+                    SeparateViOnFoot => strength.checked_sub(vi),
+                };
+                retained.is_some_and(|n| n >= goal.minimum_third_toe)
+            })
+            .max_by_key(|c| (*c == SeparateViOnFoot) == goal.seek_foot)?;
+        Some(libya::Order {
+            revision: view.revision,
+            choice,
+        })
+    }
+
+    pub fn deploy(mut seat: libya::Seat<'_>, goal: DeploymentGoal) -> Option<()> {
+        let order = deployment(seat.view(), goal)?;
+        seat.submit(order).ok()
+    }
 
     #[derive(Clone, Copy, Debug)]
     pub enum Focus {
@@ -46,11 +103,8 @@ pub mod policy {
     /// Private inventory at §48 V.H.3.a. Keep both OA assignment and
     /// attachment on each record (§19.13). A gun-bearing HQ or attached
     /// battalion is not a separate deployment or an authorized action.
-    pub fn inspect(
-        clock: full_clock::View,
-        seat: setup::Seat<'_>,
-        goal: Focus,
-    ) -> Vec<&setup::Record> {
+    pub fn inspect<'a>(seat: &Observation<'a>, goal: Focus) -> Vec<&'a setup::Record> {
+        let clock = seat.clock;
         if clock.date.turn() != 1
             || clock.stage != Some(full_clock::Stage::First)
             || clock.phasing != Some(Commonwealth)
@@ -59,15 +113,10 @@ pub mod policy {
         {
             return vec![];
         }
-        let mut records: Vec<_> = seat
-            .owned()
-            .filter(|r| {
-                r.side == Axis
-                    && r.arrives == "D"
-                    && r.placement == Placement::Hex("C3920")
-                    && r.front().is_some()
-                    && r.deployed_toe.is_some_and(|n| n > 0)
-            })
+        let Some(own) = seat.axis else { return vec![] };
+        let mut records: Vec<_> = own
+            .roster
+            .iter()
             .filter(|r| match goal {
                 Focus::Independent => r.attached_to.is_none(),
                 Focus::InfantryBattalions => r.code == Some("x"),
@@ -77,6 +126,15 @@ pub mod policy {
             .collect();
         records.sort_by_key(|r| r.front());
         records
+    }
+
+    /// Independent inventory for later checks only. No funds, eligibility
+    /// or action follow from this observation at Position (§§13.25, 19.43).
+    pub fn foot_candidate<'a>(seat: &Observation<'a>) -> Option<&'a setup::Record> {
+        let vi = seat.separate_foot?;
+        inspect(seat, Focus::Independent)
+            .contains(&vi)
+            .then_some(vi)
     }
 
     #[derive(Clone, Copy, Debug)]
@@ -231,6 +289,9 @@ pub fn facts(carrier: Parent, rnf_water: u16, rha_water: u16) -> Facts {
 
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Prefix {
+    pub deployment: Vec<(Side, libya::Order)>,
+    pub frozen: libya::View,
+    pub continuity: Continuity,
     pub grants: Vec<(Side, first_line::Order)>,
     pub duties: Vec<(Side, Duty)>,
     pub rules: fc::Rulings,
@@ -239,14 +300,25 @@ pub struct Prefix {
 
 pub struct Opening {
     pub setup: Setup,
-    pub ledger: FirstLineLedger,
-    pub strength: OpeningStrength,
+    division: libya::Ledger,
+    ledger: FirstLineLedger,
+    strength: OpeningStrength,
+    prefix: Prefix,
     pub clock: FullClock,
 }
 
 impl Opening {
-    pub fn prepare(rnf: Points, duty: DutyGoal) -> Option<(Self, Prefix)> {
-        let setup = Setup::opening().unwrap();
+    pub fn prepare(
+        rnf: Points,
+        duty: DutyGoal,
+        goal: policy::DeploymentGoal,
+        continuity: Continuity,
+    ) -> Option<(Self, Prefix)> {
+        let setup = Setup::opening().ok()?;
+        let mut division = libya::Ledger::opening(&setup).ok()?;
+        policy::deploy(division.seat(Axis).ok()?, goal)?;
+        let frozen = division.completed()?.axis().clone();
+        continuity.verify()?;
         let mut ledger = FirstLineLedger::opening(&setup).unwrap();
         let rha = points(5u16.checked_sub(rnf.light)?, 5u16.checked_sub(rnf.medium)?);
         stack::assign_trucks(
@@ -294,6 +366,9 @@ impl Opening {
             }
         }
         let prefix = Prefix {
+            deployment: division.journal().to_vec(),
+            frozen,
+            continuity,
             grants: ledger.journal().to_vec(),
             duties: strength.journal().to_vec(),
             rules,
@@ -302,6 +377,8 @@ impl Opening {
         Some((
             Self {
                 setup,
+                division,
+                prefix: prefix.clone(),
                 ledger,
                 strength,
                 clock,
@@ -310,23 +387,41 @@ impl Opening {
         ))
     }
 
-    pub fn open(&self, facts: Facts) -> Result<OpeningMove<'_>, cna_engine::opening_move::Error> {
-        OpeningMove::open(
+    pub fn open(&self, facts: Facts) -> Result<Run<'_>, cna_engine::opening_move::Error> {
+        let movement = OpeningMove::open(
             &self.setup,
             &self.clock,
             &self.ledger,
             &self.strength,
             facts,
-        )
+        )?;
+        Ok(Run::new(self, movement))
     }
 
     pub fn from_prefix(prefix: &Prefix) -> Option<Self> {
         let setup = Setup::opening().ok()?;
+        let division = libya::Ledger::replay(&setup, &prefix.deployment, 1).ok()?;
+        if division.completed()?.axis() != &prefix.frozen {
+            return None;
+        }
+        prefix.continuity.verify()?;
         let ledger = FirstLineLedger::replay(&setup, &prefix.grants).ok()?;
         let strength = OpeningStrength::replay(&setup, &ledger, &prefix.duties).ok()?;
+        strength.completed()?;
         let clock = FullClock::replay(prefix.rules, &prefix.steps).ok()?;
+        let v = clock.view();
+        if v.date.turn() != 1
+            || v.stage != Some(fc::Stage::First)
+            || v.cycle != Some(1)
+            || v.phasing != Some(Commonwealth)
+            || v.required != Required::Host(Work::Movement { reacting: Axis })
+        {
+            return None;
+        }
         Some(Self {
             setup,
+            division,
+            prefix: prefix.clone(),
             ledger,
             strength,
             clock,
@@ -335,12 +430,12 @@ impl Opening {
 
     /// Host only. Keep the terminal clock independently of the journal,
     /// including its private pending seal. Recovery never calls a policy.
-    pub fn recover(
+    fn recover(
         &self,
         facts: Facts,
         journal: &Journal,
         terminal: &FullClock,
-    ) -> Option<(OpeningMove<'_>, FullClock)> {
+    ) -> Option<(Run<'_>, FullClock)> {
         let mut clock = self.clock;
         let host = OpeningMove::replay_through_breakdown(
             &self.setup,
@@ -352,7 +447,7 @@ impl Opening {
             terminal,
         )
         .ok()?;
-        Some((host, clock))
+        Some((Run::new(self, host), clock))
     }
 }
 
@@ -381,11 +476,20 @@ fn main() {
         DutyGoal::Lift {
             keep_empty: points(5, 2),
         },
+        policy::DeploymentGoal {
+            minimum_third_toe: 10,
+            seek_foot: true,
+        },
+        Continuity::UNCHANGED,
     )
     .unwrap();
     let original = facts(Rnf, 11, 6);
     let mut host = opening.open(original.clone()).unwrap();
     let mut clock = opening.clock;
+    println!(
+        "Public H.1 {:?}",
+        host.observe(&mut clock, Axis).unwrap().map
+    );
     let goal = policy::Goal {
         try_both: true,
         priority: Rha,
@@ -404,27 +508,31 @@ fn main() {
         host.confirm_breakdown(&mut clock, side, revision, true)
             .unwrap();
     }
+    let saved = host.save(&clock).unwrap();
     let restored = Opening::from_prefix(&prefix).unwrap();
-    let (recovered, end) = restored
-        .recover(original, host.journal().unwrap(), &clock)
-        .unwrap();
+    let (mut recovered, mut end) = restored.restore(original, &saved, &clock).unwrap();
     for side in [Axis, Commonwealth] {
         assert_eq!(
-            host.breakdown_view(&clock, side),
-            recovered.breakdown_view(&end, side)
+            host.observe(&mut clock, side),
+            recovered.observe(&mut end, side)
         );
     }
-    let owner = host.breakdown_view(&clock, Commonwealth).unwrap();
-    let v = owner.own.unwrap();
+    let owner = host.observe(&mut clock, Commonwealth).unwrap();
+    println!("Public H.3.a {:?}", owner.map);
+    let v = owner.commonwealth.unwrap();
     println!("Private Commonwealth GT1/1. RNF {:?}, RHA {:?}, {} FP and {} water left. H.2 {:?}. Next {:?}. Replay matched.",
         v.hex(Rnf),v.hex(Rha),v.fuel.unwrap().points,v.water.points,owner.trucks.unwrap(),owner.clock.required);
-    let axis = host.breakdown_view(&clock, Axis).unwrap();
+    let axis = host.observe(&mut clock, Axis).unwrap();
     use policy::Focus::*;
     for focus in [Independent, InfantryBattalions, Guns, Armor] {
-        let records = policy::inspect(axis.clock, opening.setup.seat(Axis), focus);
+        let records = policy::inspect(&axis, focus);
         println!(
             "Private Axis C3920 {focus:?} inventory. {:?}",
             records.iter().map(|r| r.name).collect::<Vec<_>>()
         );
     }
+    println!(
+        "Private Axis separate foot candidate only {:?}",
+        policy::foot_candidate(&axis).and_then(|r| r.front())
+    );
 }
