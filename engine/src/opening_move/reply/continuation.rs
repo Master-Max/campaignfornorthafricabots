@@ -8,6 +8,8 @@
 //! until directional control, ammunition and Reaction are adjudicated.
 //! No J work, second combat, patrol ruling or general repeat permission.
 
+pub mod handover;
+
 use super::*;
 use crate::{
     allowance::Action as Spend,
