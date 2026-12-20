@@ -1,0 +1,66 @@
+{
+  "reader": "b",
+  "page": 179,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "297e8816c6cfa08f11083c70bc5480d9d4af66221058b687730d090935098544",
+  "charts": {
+    "56.5": {
+      "title": "[56.5] AXIS NAVAL CONVOY CAPACITY TABLE",
+      "groups": [],
+      "columns": [
+        "Axis Convoy Level",
+        "Fixed Tonnage",
+        "+",
+        "Variable Tonnage"
+      ],
+      "rows": [
+        [
+          "A",
+          "6,000",
+          "",
+          "1,000 × Die Roll"
+        ],
+        [
+          "B",
+          "7,000",
+          "",
+          "1,500 × Die Roll"
+        ],
+        [
+          "C",
+          "10,000",
+          "",
+          "1,500 × Die Roll"
+        ],
+        [
+          "D",
+          "11,000",
+          "",
+          "2,000 × Die Roll"
+        ],
+        [
+          "E",
+          "11,000",
+          "",
+          "2,500 × Die Roll"
+        ],
+        [
+          "F",
+          "15,000",
+          "",
+          "2,000 × Die Roll"
+        ],
+        [
+          "G",
+          "32,000",
+          "",
+          "3,000 × Die Roll"
+        ]
+      ],
+      "notes": [
+        "Axis Convoy Capacity is equal to the sum of the Fixed Tonnage plus the Variable Tonnage multiplied by the die roll. Round fractions upwards to the nearest 1,000 tons."
+      ],
+      "uncertainties": []
+    }
+  }
+}
