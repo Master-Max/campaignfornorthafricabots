@@ -1,4 +1,5 @@
-//! Private GT1 survey and §59.42 assignment. Neither grants movement.
+//! Private GT1 survey, §59.42 assignment and §§8.95, 59.45 transport duty.
+//! None grants movement.
 #[path = "../examples/opening_stack.rs"]
 mod demo;
 
@@ -7,6 +8,7 @@ use cna_engine::{
     occupancy::Error::Stacking,
     setup::{
         first_line::{Action, Error as TruckError, FirstLineLedger, Points, Share},
+        strength::{Duty, Error as DutyError, OpeningStrength, Travel},
         FirstLine, Placement, Setup,
     },
     stacking::{
@@ -15,7 +17,9 @@ use cna_engine::{
     },
     Side::{Axis, Commonwealth},
 };
-use demo::{assign_trucks, policy, practice, replay, survey, Error, Input};
+use demo::{
+    assign_trucks, policy, policy::DutyGoal, practice, replay, select_duty, survey, Error, Input,
+};
 
 const RHA: &str = "s07-r04-c08";
 const RNF: &str = "s07-r06-c15";
@@ -256,4 +260,160 @@ fn reject_duplicate_cross_hex_and_impossible_goals_before_crediting_the_first_re
         assert!(ledger.journal().is_empty());
         assert!(ledger.completed().is_none());
     }
+}
+
+fn grant(setup: &Setup, rnf: Points) -> FirstLineLedger {
+    let mut ledger = FirstLineLedger::opening(setup).unwrap();
+    let goals = [(RNF, rnf), (RHA, points(5 - rnf.light, 5 - rnf.medium))];
+    assign_trucks(ledger.seat(Commonwealth).unwrap(), &goals).unwrap();
+    ledger
+}
+
+fn check_replay(grant: &FirstLineLedger, duties: &OpeningStrength) {
+    let setup = Setup::opening().unwrap();
+    let split = FirstLineLedger::replay(&setup, grant.journal()).unwrap();
+    let restored = OpeningStrength::replay(&setup, &split, duties.journal()).unwrap();
+    assert_eq!(split.completed(), grant.completed());
+    assert_eq!(split.journal(), grant.journal());
+    assert_eq!(restored.completed(), duties.completed());
+    assert_eq!(restored.journal(), duties.journal());
+}
+
+#[test]
+fn protected_capacity_and_live_rnf_holdings_change_the_full_lift() {
+    let setup = Setup::opening().unwrap();
+    // §54.2 p109. Two Light per infantry TOE, one Medium per TOE.
+    for (assigned, keep_empty, carrying) in [
+        (points(5, 5), points(0, 0), points(0, 3)),
+        (points(5, 5), points(3, 3), points(2, 2)),
+        (points(5, 5), points(1, 4), points(4, 1)),
+        (points(3, 2), points(0, 0), points(2, 2)),
+        (points(4, 1), points(0, 0), points(4, 1)),
+    ] {
+        let ledger = grant(&setup, assigned);
+        let mut duties = OpeningStrength::opening(&setup, &ledger).unwrap();
+        assert!(matches!(duties.seat(Axis), Err(DutyError::Unavailable)));
+        let goal = DutyGoal::Lift { keep_empty };
+        let order = Duty::CarryRnf(carrying);
+        assert_eq!(
+            select_duty(duties.seat(Commonwealth).unwrap(), goal),
+            Ok(Some(order))
+        );
+        let mut seat = duties.seat(Commonwealth).unwrap();
+        let view = *seat.view();
+        assert_eq!(
+            (view.rnf.front, view.rnf.formation, view.rnf.toe),
+            (RNF, None, 3)
+        );
+        assert_eq!(view.rnf.assigned, assigned);
+        assert_eq!(
+            view.rnf.travel,
+            Some(Travel {
+                motorized: true,
+                cpa: 20,
+                carrying,
+                empty: points(
+                    assigned.light - carrying.light,
+                    assigned.medium - carrying.medium
+                ),
+            })
+        );
+        let guns = view.rha;
+        assert_eq!(
+            (guns.front, guns.formation, guns.toe),
+            (RHA, Some("7Spt/7"), 6)
+        );
+        assert_eq!(guns.assigned, ledger.completed().unwrap().assigned[RHA]);
+        assert_eq!(
+            guns.travel,
+            Some(Travel {
+                motorized: true,
+                cpa: 15,
+                carrying: Points::default(),
+                empty: guns.assigned,
+            })
+        );
+        assert_eq!(seat.submit(Duty::Empty), Err(DutyError::Finalized));
+        assert_eq!(select_duty(seat, DutyGoal::Foot), Ok(None));
+        assert_eq!(duties.completed(), Some(&view));
+        assert_eq!(duties.journal(), &[(Commonwealth, order)]);
+        assert!(matches!(duties.seat(Axis), Err(DutyError::Unavailable)));
+        check_replay(&ledger, &duties);
+    }
+}
+
+#[test]
+fn refused_lift_leaves_duty_open_for_an_explicit_foot_goal() {
+    let setup = Setup::opening().unwrap();
+    for (assigned, keep_empty) in [
+        (points(0, 0), points(0, 0)), // All ten with 3 RHA
+        (points(5, 0), points(0, 0)), // Five Lights cannot lift three TOE
+        (points(5, 5), points(4, 3)), // A Light pair would break the reserve
+        (points(2, 3), points(0, 2)), // 3 RHA's empty Medium do not count
+    ] {
+        let ledger = grant(&setup, assigned);
+        let mut duties = OpeningStrength::opening(&setup, &ledger).unwrap();
+        let before = *duties.seat(Commonwealth).unwrap().view();
+        let goal = DutyGoal::Lift { keep_empty };
+        assert_eq!(
+            select_duty(duties.seat(Commonwealth).unwrap(), goal),
+            Ok(None)
+        );
+        assert_eq!(*duties.seat(Commonwealth).unwrap().view(), before);
+        assert!(duties.completed().is_none());
+        assert!(duties.journal().is_empty());
+        assert_eq!(
+            select_duty(duties.seat(Commonwealth).unwrap(), DutyGoal::Foot),
+            Ok(Some(Duty::Empty))
+        );
+        let view = *duties.seat(Commonwealth).unwrap().view();
+        assert_eq!(
+            view.rnf.travel,
+            Some(Travel {
+                motorized: false,
+                cpa: 8,
+                carrying: Points::default(),
+                empty: assigned,
+            })
+        );
+        assert_eq!(view.rha.travel.unwrap().empty, before.rha.assigned);
+        check_replay(&ledger, &duties);
+    }
+}
+
+#[test]
+fn duty_requires_a_closed_split_and_rejects_partial_lift_or_another_parents_points() {
+    let setup = Setup::opening().unwrap();
+    let ledger = grant(&setup, points(2, 2));
+    let (_, prefix) = ledger.journal().split_last().unwrap();
+    let draft = FirstLineLedger::replay(&setup, prefix).unwrap();
+    assert!(matches!(
+        OpeningStrength::opening(&setup, &draft),
+        Err(DutyError::Incomplete)
+    ));
+    let mut duties = OpeningStrength::opening(&setup, &ledger).unwrap();
+    let before = *duties.seat(Commonwealth).unwrap().view();
+    for invalid in [points(0, 2), points(0, 3), points(4, 1)] {
+        let mut seat = duties.seat(Commonwealth).unwrap();
+        assert_eq!(
+            seat.submit(Duty::CarryRnf(invalid)),
+            Err(DutyError::InvalidDuty)
+        );
+        assert_eq!(seat.view(), &before);
+        assert!(duties.journal().is_empty());
+    }
+    let goal = DutyGoal::Lift {
+        keep_empty: Points::default(),
+    };
+    select_duty(duties.seat(Commonwealth).unwrap(), goal).unwrap();
+    let wrong_parent = grant(&setup, points(0, 3));
+    assert!(matches!(
+        OpeningStrength::replay(&setup, &wrong_parent, duties.journal()),
+        Err(DutyError::InvalidDuty)
+    ));
+    assert!(matches!(
+        OpeningStrength::replay(&setup, &ledger, &[(Axis, Duty::Empty)]),
+        Err(DutyError::Unavailable)
+    ));
+    check_replay(&ledger, &duties);
 }

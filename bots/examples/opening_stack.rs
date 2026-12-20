@@ -1,7 +1,7 @@
 //! Private §64.3 September opening. Survey the C3721 → C3821 track approach
-//! and separately assign the §60.41 first-line grant at C3721.
-//! Neither step selects transport duty or loads, confers motorization,
-//! spends fuel or CP, or opens a §48 movement window.
+//! and separately assign the §60.41 first-line grant at C3721. Only the
+//! subsequent duty decision can motorize RNF. No supply loads, fuel or CP
+//! expenditure, or §48 movement window.
 
 use cna_engine::{
     allowance::Allowance,
@@ -10,7 +10,7 @@ use cna_engine::{
     halfaya,
     occupancy::{self, Entry, Hex, Member, Order},
     roster::Roster,
-    setup::{first_line, FirstLine, Placement, Setup},
+    setup::{first_line, strength, FirstLine, Placement, Setup},
     stacking::{self, AirSite, Occupant, Position, Route, Terrain, Timing, Unit, Usage},
     Side,
 };
@@ -47,7 +47,7 @@ pub struct View {
 }
 
 pub mod policy {
-    use super::{first_line, Placement, View, FROM};
+    use super::{first_line, strength, Placement, View, FROM};
     use cna_engine::allowance::Action;
     use first_line::{Action as TruckAction, Error, Order, Points, Share};
 
@@ -110,6 +110,29 @@ pub mod policy {
             heavy: subtract(total.heavy, used.heavy)?,
         })
     }
+
+    #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+    pub enum DutyGoal {
+        Foot,
+        /// Minimum Truck Points to leave empty with RNF, by size.
+        Lift {
+            keep_empty: Points,
+        },
+    }
+
+    /// §§8.91–95, 54.2. Prefer the fewest Lights among full lifts that
+    /// protect RNF's requested capacity. Never borrow 3 RHA's trucks.
+    pub fn duty(view: &strength::View, goal: DutyGoal) -> Option<strength::Duty> {
+        view.choices()
+            .filter(|(order, travel)| match goal {
+                DutyGoal::Foot => *order == strength::Duty::Empty,
+                DutyGoal::Lift { keep_empty } => {
+                    travel.motorized && difference(travel.empty, keep_empty).is_ok()
+                }
+            })
+            .min_by_key(|(_, travel)| travel.carrying.light)
+            .map(|(order, _)| order)
+    }
 }
 
 /// The host retains the ledger, its private journal and the completed
@@ -122,6 +145,19 @@ pub fn assign_trucks(
         seat.submit(order)?;
     }
     Ok(())
+}
+
+/// An unavailable lift leaves duty open for a new goal. A completed seat
+/// offers no further choices, even if a different goal is requested.
+pub fn select_duty(
+    mut seat: strength::Seat<'_>,
+    goal: policy::DutyGoal,
+) -> Result<Option<strength::Duty>, strength::Error> {
+    let order = policy::duty(seat.view(), goal);
+    if let Some(duty) = order {
+        seat.submit(duty)?;
+    }
+    Ok(order)
 }
 
 fn member(id: &str, hex: &str, unit: Unit, position: Position) -> Member {
@@ -332,8 +368,8 @@ fn main() {
     use first_line::{FirstLineLedger, Points};
     let setup = Setup::opening().unwrap();
     let mut ledger = FirstLineLedger::opening(&setup).unwrap();
-    // OA pp. 122 and 117. Preserve at least three Medium for a possible
-    // later RNF lift (§54.2). No passenger assignment follows here.
+    // OA pp. 122 and 117. Give RNF all ten points, then decide separately
+    // which of its own trucks carry the three infantry TOE.
     let goals = [
         (
             "s07-r06-c15",
@@ -347,11 +383,28 @@ fn main() {
     ];
     assign_trucks(ledger.seat(Side::Commonwealth).unwrap(), &goals).unwrap();
     let grant = ledger.completed().unwrap();
+    let mut duties = strength::OpeningStrength::opening(&setup, &ledger).unwrap();
+    let goal = policy::DutyGoal::Lift {
+        keep_empty: Points {
+            light: 5,
+            medium: 2,
+            heavy: 0,
+        },
+    };
+    select_duty(duties.seat(Side::Commonwealth).unwrap(), goal).unwrap();
+    let profiles = duties.completed().unwrap();
+
+    // The host reconstructs both ledgers from commands alone.
     let restored = FirstLineLedger::replay(&setup, ledger.journal()).unwrap();
     assert_eq!(restored.completed(), Some(grant));
     assert_eq!(restored.journal(), ledger.journal());
+    let replayed = strength::OpeningStrength::replay(&setup, &restored, duties.journal()).unwrap();
+    assert_eq!(replayed.completed(), Some(profiles));
+    assert_eq!(replayed.journal(), duties.journal());
     println!(
-        "Private {FROM} assignments {:?}. Duty and loads undecided.",
-        grant.assigned
+        "Private {FROM} assignments {:?}. RNF {:?}. 3 RHA {:?}. No movement.",
+        grant.assigned,
+        profiles.rnf.travel.unwrap(),
+        profiles.rha.travel.unwrap()
     );
 }
