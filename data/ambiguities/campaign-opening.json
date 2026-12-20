@@ -62,6 +62,20 @@
     "rules": ["51.11", "51.21", "51.23"],
     "pages": [68]
   },
+  "supply/pasta-recovery": {
+    "rules": ["6.24", "6.26", "52.6"],
+    "pages": [13, 69],
+    "issue": {
+      "description": "After a missed Pasta Point triggers disorganization at −10, can ordinary rest end that status before the battalion receives its Pasta Point?",
+      "alternatives": [
+        "Keep disorganization until the Pasta Point is supplied. Track natural cohesion and ordinary water separately.",
+        "Recheck the −10 threshold against current natural cohesion after rest and remove disorganization if the battalion has recovered above it."
+      ],
+      "impact": "An idle VI/3L at −10 recovers to natural −5. Under the first reading it still cannot move, attack or defend. The second reading lifts this restriction. Ordinary drinking water clears its dry streak under either reading.",
+      "working_example": "The Stage 2 opening provisionally retains the disorganization triggered at weekly issue. Whether a Pasta Point was due with no Stores remains a separate question.",
+      "disposition": null
+    }
+  },
   "convoy/september-plans": {
     "rules": ["48.0", "56.15", "56.21", "56.25", "56.4", "56.5", "60.37", "64.2", "64.3"],
     "pages": [66, 75, 76, 78, 88, 179],

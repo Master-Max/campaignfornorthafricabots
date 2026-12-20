@@ -305,6 +305,32 @@ const DRY: Manifest = Manifest {
 };
 
 #[test]
+fn rest_and_drinking_water_do_not_clear_pasta_disorganization() {
+    let opening = deploy(SPLIT);
+    let loads = loads();
+    let manifest = Manifest {
+        initial_cohesion: -9,
+        ..DRY
+    };
+    let game = start(&opening, &loads, manifest);
+    let close = ready(&game, BOTH_AGAIN, "C3920", Commonwealth);
+    let mut host = close.into_water(evidence()).unwrap();
+    let old = host.view(Axis).opening.axis.unwrap();
+    assert_eq!(old.closing.pasta, Pasta::Missed);
+    assert_eq!(old.closing.allowance.cohesion(), -10);
+    assert_eq!(old.closing.effective_cohesion(), -26);
+    assert_eq!(old.allowance.cohesion(), -5);
+    issue(&mut host, Axis, &[FOOT]);
+    issue(&mut host, Commonwealth, &bot::ESCORT);
+    finish(&mut host);
+    let vi = host.view(Axis).book.vi.unwrap();
+    assert_eq!((vi.dry_stages, vi.toe), (0, 5));
+    assert_eq!(vi.effective_cohesion, -26);
+    assert!(!vi.mobile && !vi.offensive_assault);
+    assert_eq!(vi.defense, Defense::None);
+}
+
+#[test]
 fn nine_at_home_split_over_two_lights_resets_only_ordinary_water() {
     let opening = deploy(SPLIT);
     let loads = loads();

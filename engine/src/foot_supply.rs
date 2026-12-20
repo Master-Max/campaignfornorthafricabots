@@ -189,6 +189,9 @@ pub struct View {
     pub stores_issued: u32,
     pub half_rations: bool,
     pub pasta: Pasta,
+    // Preserve the §52.6 trigger at weekly issue across §6.24 rest.
+    // Ordinary stage water cannot discharge this separate obligation.
+    pasta_disorganized_at_issue: bool,
     pub water_issued: u32,
     pub ammo: u32,
 }
@@ -207,7 +210,7 @@ impl View {
     /// §52.6 overlays, never replaces, the natural value after §51.21.
     pub fn effective_cohesion(&self) -> i64 {
         let natural = self.allowance.cohesion();
-        if self.pasta == Pasta::Missed && natural <= -10 {
+        if self.pasta == Pasta::Missed && (self.pasta_disorganized_at_issue || natural <= -10) {
             natural.min(-26)
         } else {
             natural
@@ -454,6 +457,7 @@ impl Evidence {
             stores_issued,
             half_rations: stores_due == u32::from(toe) * 2,
             pasta,
+            pasta_disorganized_at_issue: pasta == Pasta::Missed && natural <= -10,
             water_issued: water.ok_or(Error::InvalidReceipt)?,
             ammo: ammo.ok_or(Error::InvalidReceipt)?,
         };
