@@ -7,16 +7,40 @@ use crate::protocol::{Move, Reject, RepairEntry, StopReceipt, StopView, MAX_ID_B
 use crate::referee::{ReplayError, StopRecord, StopReferee, StopScenario};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub struct Request<'a> {
+pub struct Request<'a, T = Move<'a>> {
     pub id: &'a str,
-    pub intent: Move<'a>,
+    pub intent: T,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum OrderError {
+pub enum OrderError<E = Reject> {
     InvalidRequestId,
     RequestIdConflict,
-    Rejected(Reject),
+    Rejected(E),
+}
+
+impl<T> Request<'_, T> {
+    /// Supply only the authenticated owner's accepted record for this session.
+    /// Check before phase/revision gates, including after trusted replay. The
+    /// comparison must cover the complete original intent, including revision.
+    pub fn retry<R, E>(
+        &self,
+        accepted: Option<(&str, R)>,
+        same: impl FnOnce(&T, &R) -> bool,
+    ) -> Result<Option<R>, OrderError<E>> {
+        if self.id.is_empty() || self.id.len() > MAX_ID_BYTES {
+            return Err(OrderError::InvalidRequestId);
+        }
+        match accepted {
+            Some((id, record)) if id == self.id => {
+                if !same(&self.intent, &record) {
+                    return Err(OrderError::RequestIdConflict);
+                }
+                Ok(Some(record))
+            }
+            _ => Ok(None),
+        }
+    }
 }
 
 /// Host journal entry, including private draw evidence.
@@ -137,19 +161,17 @@ impl Seat<'_> {
     }
 
     pub fn submit(&mut self, request: Request<'_>) -> Result<StopReceipt, OrderError> {
-        if request.id.is_empty() || request.id.len() > MAX_ID_BYTES {
-            return Err(OrderError::InvalidRequestId);
-        }
-        if self.session.request_id.as_deref() == Some(request.id) {
-            let stop = &self.session.referee.history()[0];
-            let order = &stop.movement;
-            if order.expected_revision != request.intent.expected_revision
-                || order.path != request.intent.path
-            {
-                return Err(OrderError::RequestIdConflict);
-            }
+        let accepted = self
+            .session
+            .request_id
+            .as_deref()
+            .zip(self.session.referee.history().first());
+        if let Some(stop) = request.retry(accepted, |intent, stop| {
+            stop.movement.expected_revision == intent.expected_revision
+                && stop.movement.path == intent.path
+        })? {
             return Ok(StopReceipt {
-                movement: order.receipt.clone(),
+                movement: stop.movement.receipt.clone(),
                 tank: stop.tank,
             });
         }

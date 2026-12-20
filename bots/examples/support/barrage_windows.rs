@@ -6,9 +6,9 @@ use cna_engine::{
     allowance::{Action, Allowance},
     clock::{Decision, LandClock, Required, Work},
     fire::{self, Cover, Hex, Report, Shot},
+    full_clock::{self as full, FullClock, Input},
     land_barrage::{self as land, Battalion, Clearance, Force, Purpose, Source},
     land_cycle::SupplyUnit,
-    logistics_clock::{self as log, Input, LogisticsClock},
     secrets::{Class, Order, Stack, Target, Unit},
     Side,
 };
@@ -16,14 +16,14 @@ use cna_engine::{
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub enum Position {
     Land(LandClock, Box<[Force; 2]>),
-    Detailed(LogisticsClock, [u32; 3], Option<Box<[Report; 2]>>),
+    Detailed(FullClock, [u32; 3], Option<Box<[Report; 2]>>),
 }
 
 pub enum Window<'a> {
     Land(Box<land::Barrage<'a>>),
     Detailed(
         Box<fire::Barrage>,
-        &'a mut LogisticsClock,
+        &'a mut FullClock,
         &'a mut Option<Box<[Report; 2]>>,
     ),
 }
@@ -76,21 +76,38 @@ fn land(first: Side, ammo: [u32; 2]) -> Position {
 }
 
 fn detailed(dumps: [u32; 3]) -> Position {
-    // §48 H.3.b, no detailed Air. The fixture ends before M's disputed branch.
-    let mut clock = LogisticsClock::new(
-        log::Convoy::AttackThenStageArrivals,
-        log::AfterPatrol::NextStage,
-    );
+    // Full §48 through V.H.3.b. Acknowledge all prior work, including
+    // Air. Use synthetic p.25 forces here, not GT1 historical deployment.
+    use full::Required::*;
+    let mut clock = FullClock::new(full::Rulings {
+        landing: full::Landing::ScheduledStage,
+        axis_planning: full::Planning::Arrival,
+        production: full::Planning::Arrival,
+        horizon: full::Horizon::TwoMonths,
+        table: full::TableDate::PlanningMonth,
+        opening_production: full::OpeningMonth::Due,
+        opening_pilots: full::OpeningMonth::Due,
+        axis_rail: full::AxisRail::AxisTruckConvoy,
+        reaction: full::Reaction::NonPhasing,
+        after_patrol: full::AfterPatrol::ExchangeRoles,
+    });
     loop {
-        let input = match clock.required() {
-            log::Required::DetermineInitiative => Input::Initiative(Side::Axis),
-            log::Required::ChooseOrder(side) => Input::Decide(side, Decision::First),
-            log::Required::ArrangeOrganization => Input::Arrange(log::Segment::PRINTED),
-            log::Required::Host(log::Work::Barrage) => break,
-            log::Required::Host(work) => Input::Complete(work),
+        let view = clock.view();
+        let input = match view.required {
+            DetermineInitiative => Input::Initiative(Side::Axis),
+            ChooseOrder(side) => Input::Decide(side, Decision::First),
+            ArrangeOrganization => Input::Arrange(full::Segment::PRINTED),
+            Joint(full::Work::BarragePlot) => break,
+            Joint(work) => {
+                clock
+                    .apply(view.revision, Input::Seal(Side::Axis, work))
+                    .unwrap();
+                Input::Seal(Side::Commonwealth, work)
+            }
+            Host(work) => Input::Complete(work),
             _ => unreachable!(),
         };
-        clock.apply(clock.revision(), input).unwrap();
+        clock.apply(view.revision, input).unwrap();
     }
     Position::Detailed(clock, dumps, None)
 }
@@ -150,7 +167,7 @@ impl Position {
     pub fn revision(&self) -> u64 {
         match self {
             Self::Land(clock, _) => clock.revision(),
-            Self::Detailed(clock, ..) => clock.revision(),
+            Self::Detailed(clock, ..) => clock.view().revision,
         }
     }
 
@@ -171,7 +188,12 @@ impl Position {
                 Some(Window::Land(Box::new(game)))
             }
             Self::Detailed(clock, dumps, reports) => {
-                if reports.is_some() || clock.required() != log::Required::Host(log::Work::Barrage)
+                if reports.is_some()
+                    || !matches!(
+                        clock.view().required,
+                        full::Required::Joint(full::Work::BarragePlot)
+                            | full::Required::Host(full::Work::BarrageResolution)
+                    )
                 {
                     return None;
                 }
@@ -182,6 +204,21 @@ impl Position {
                 ))
             }
         }
+    }
+
+    /// Certify the retained pair together at publication. The first private
+    /// submission alone must never advance the public clock.
+    pub(super) fn publish(&mut self) -> Option<()> {
+        if let Self::Detailed(clock, ..) = self {
+            let mut next = *clock;
+            let rev = clock.view().revision;
+            for side in [Side::Axis, Side::Commonwealth] {
+                next.apply(rev, Input::Seal(side, full::Work::BarragePlot))
+                    .ok()?;
+            }
+            *clock = next;
+        }
+        Some(())
     }
 
     /// After a verified Holding Off, both decline optional activity. No
@@ -261,7 +298,10 @@ impl Window<'_> {
                     game.report(ACTORS[1]).ok()?.clone(),
                 ]));
                 clock
-                    .apply(clock.revision(), Input::Complete(log::Work::Barrage))
+                    .apply(
+                        clock.view().revision,
+                        Input::Complete(full::Work::BarrageResolution),
+                    )
                     .ok()?;
                 Some(shots)
             }

@@ -9,7 +9,8 @@ mod windows;
 
 use cna_engine::{
     fire::Shot,
-    secrets::{Announcement, Class, Order, Target},
+    orders::{OrderError, Request},
+    secrets::{Announcement, Class, Error, Order, Target},
     Side,
 };
 pub use windows::Position;
@@ -71,9 +72,9 @@ pub fn choose(view: &View, goal: Goal) -> Option<Order> {
     })
 }
 
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[derive(Clone, Debug, Eq, PartialEq)]
 enum Event {
-    Plot(usize, Order),
+    Plot(usize, Order, Option<String>),
     Published(u64, Pair),
     Dice(u64, Rolls),
     Repeat(usize, u64),
@@ -183,18 +184,73 @@ impl Host {
         })
     }
 
+    /// One-shot fixture convenience. Give each detailed policy its own
+    /// first request ID. Explicit retries go through request directly.
     pub fn submit(&mut self, actor: &str, order: Order) -> Option<()> {
         let i = seat(actor)?;
-        if order.expected_revision != self.position.revision()
-            || self.pending.published.is_some()
-            || self.pending.orders[i].is_some()
-        {
-            return None;
+        match self.journal.setup {
+            Setup::Land { .. } => self.plot(i, order, None).ok(),
+            Setup::Detailed { .. } => {
+                if self.pending.orders[i].is_some() || !self.shots.is_empty() {
+                    return None;
+                }
+                self.request(
+                    actor,
+                    Request {
+                        id: "001",
+                        intent: order,
+                    },
+                )
+                .ok()?;
+                Some(())
+            }
         }
-        self.position.open()?.plot(actor, order)?;
+    }
+
+    /// One §48 H.3.b exchange per detailed host. The caller authenticates
+    /// actor independently. A receipt echoes only that seat's original plot,
+    /// even after publication, malformed host input or completed resolution.
+    pub fn request(
+        &mut self,
+        actor: &str,
+        request: Request<'_, Order>,
+    ) -> Result<Order, OrderError<Error>> {
+        let i = seat(actor).ok_or(OrderError::Rejected(Error::WrongSeat))?;
+        if !matches!(self.journal.setup, Setup::Detailed { .. }) {
+            return Err(OrderError::Rejected(Error::WrongPhase));
+        }
+        let accepted = self.journal.events.iter().find_map(|event| match event {
+            Event::Plot(owner, order, Some(id)) if *owner == i => Some((id.as_str(), *order)),
+            _ => None,
+        });
+        if let Some(receipt) = request.retry(accepted, Order::eq)? {
+            return Ok(receipt);
+        }
+        self.plot(i, request.intent, Some(request.id))
+            .map_err(OrderError::Rejected)?;
+        Ok(request.intent)
+    }
+
+    fn plot(&mut self, i: usize, order: Order, id: Option<&str>) -> Result<(), Error> {
+        if order.expected_revision != self.position.revision() {
+            return Err(Error::StaleRevision);
+        }
+        if self.pending.published.is_some() {
+            return Err(Error::WrongPhase);
+        }
+        if self.pending.orders[i].is_some() {
+            return Err(Error::AlreadyPlotted);
+        }
+        self.position
+            .open()
+            .ok_or(Error::WrongPhase)?
+            .plot(ACTORS[i], order)
+            .ok_or(Error::InvalidTarget)?;
         self.pending.orders[i] = Some(order);
-        self.journal.events.push(Event::Plot(i, order));
-        Some(())
+        self.journal
+            .events
+            .push(Event::Plot(i, order, id.map(str::to_owned)));
+        Ok(())
     }
 
     /// Reconstruct only the retained commitments, never call a policy.
@@ -215,6 +271,7 @@ impl Host {
             return None;
         }
         let (_, pair) = Self::locked(&mut self.position, &self.pending)?;
+        self.position.publish()?;
         // Persist the immutable disclosure before releasing it to either seat.
         self.journal.events.push(Event::Published(revision, pair));
         self.pending.published = Some(pair);
@@ -277,9 +334,13 @@ impl Host {
 
     pub fn restart(journal: &Journal) -> Option<Self> {
         let mut host = Self::new(journal.setup)?;
-        for &event in &journal.events {
-            match event {
-                Event::Plot(i, order) => host.submit(ACTORS.get(i)?, order)?,
+        for event in &journal.events {
+            match *event {
+                Event::Plot(i, order, None) => host.submit(ACTORS.get(i)?, order)?,
+                Event::Plot(i, order, Some(ref id)) => {
+                    host.request(ACTORS.get(i)?, Request { id, intent: order })
+                        .ok()?;
+                }
                 Event::Published(rev, expected) => {
                     if host.publish(rev)? != expected {
                         return None;
@@ -325,8 +386,8 @@ fn main() {
     ] {
         let mut host = Host::new(setup).unwrap();
         let land = matches!(setup, Setup::Land { .. });
-        let rev = host.position().revision();
         let pair = host.plot_both(goals).unwrap();
+        let rev = host.position().revision();
         let dice = if land {
             [[6, 5], [2, 3]]
         } else {

@@ -4,7 +4,7 @@
 mod demo;
 use cna_engine::{
     clock::{Required, Work},
-    logistics_clock as log,
+    full_clock as full,
     secrets::Class::{Armor, Gun, Infantry},
     Side::{Axis, Commonwealth},
 };
@@ -136,9 +136,12 @@ fn detailed_clock_charges_every_firing_toe_even_when_the_last_gun_dies() {
         let Position::Detailed(clock, _, None) = host.position() else {
             panic!()
         };
-        assert_eq!(clock.required(), log::Required::Host(log::Work::Barrage));
-        assert_eq!(clock.cycle(), Some(1));
-        let rev = clock.revision();
+        assert_eq!(
+            clock.view().required,
+            full::Required::Joint(full::Work::BarragePlot)
+        );
+        assert_eq!(clock.view().cycle, Some(1));
+        let rev = clock.view().revision;
         for actor in order {
             let choice = choose(&host.view(actor).unwrap(), GUNS).unwrap();
             host.submit(actor, choice).unwrap();
@@ -148,15 +151,24 @@ fn detailed_clock_charges_every_firing_toe_even_when_the_last_gun_dies() {
             pair.map(|a| (a.target.hex, a.actual_points)),
             [("A", 9), ("C", 1)]
         );
-        assert_eq!(host.resolve(rev, RETURN), Some(Applied));
+        let Position::Detailed(clock, _, None) = host.position() else {
+            panic!()
+        };
+        assert_eq!(
+            clock.view().required,
+            full::Required::Host(full::Work::BarrageResolution)
+        );
+        assert_eq!(clock.view().revision, rev + 1);
+        assert!(host.resolve(rev, RETURN).is_none());
+        assert_eq!(host.resolve(rev + 1, RETURN), Some(Applied));
         let Position::Detailed(clock, _, Some(r)) = host.position() else {
             panic!()
         };
         assert_eq!(
-            clock.required(),
-            log::Required::Host(log::Work::RetreatBeforeAssault)
+            clock.view().required,
+            full::Required::Host(full::Work::RetreatBeforeAssault)
         );
-        assert_eq!(clock.revision(), rev + 1);
+        assert_eq!(clock.view().revision, rev + 2);
         assert_eq!(host.shots()[0].map(|s| s.lost), [1, 1]);
         assert_eq!(r[1].ammo.stocks["A"].points, 0);
         assert_eq!(r[0].ammo.stocks["B"].points, 0);
@@ -168,7 +180,7 @@ fn detailed_clock_charges_every_firing_toe_even_when_the_last_gun_dies() {
         assert_eq!(cw.units, [(Armor, 8, false), (Gun, 0, false)]);
         assert_eq!(host.outcome(AX).unwrap().ammo, 2);
         assert!(host.outcome("spy").is_none());
-        assert!(host.repeat(AX, rev + 1).is_none());
+        assert!(host.repeat(AX, rev + 2).is_none());
         replay(&host);
     }
 }
@@ -242,8 +254,8 @@ fn disclosed_plots_survive_restart_and_bad_faces_in_all_three_windows() {
         }
         let view = initial.view(CW).unwrap();
         let replacement = choose(&view, FOOT).unwrap();
-        let rev = view.revision;
         let pair = initial.plot_both([GUNS; 2]).unwrap();
+        let rev = initial.position().revision();
         assert_ne!(pair[1].target, replacement.target);
         let mut clean = replay(&initial);
         assert_eq!(clean.resolve(rev, dice), Some(Applied));
@@ -298,4 +310,169 @@ fn stock_shortages_block_both_reservations_without_swapping_payment_models() {
     let before = host.clone();
     assert!(host.repeat(AX, host.position().revision()).is_none());
     assert_eq!(host, before);
+}
+
+// §3.6 and §48 H.3.b. The host binds actors, only the view reaches choose.
+// The second seat submits the same ID whether or not the first used it.
+#[test]
+fn a_competing_id_or_hidden_target_cannot_change_the_other_seats_reply() {
+    use cna_engine::{
+        orders::{OrderError::*, Request},
+        secrets::Error::*,
+    };
+
+    for (first, second, alternate) in [
+        (
+            AX,
+            CW,
+            Goal {
+                priority: Armor,
+                focus: None,
+            },
+        ),
+        (CW, AX, FOOT),
+    ] {
+        let empty = Host::new(LOG).unwrap();
+        let mut reference = empty.clone();
+        let view = reference.view(second).unwrap();
+        let own = Request {
+            id: "001",
+            intent: choose(&view, GUNS).unwrap(),
+        };
+        let first_view = reference.view(first).unwrap();
+        let guns = choose(&first_view, GUNS).unwrap();
+        let other = choose(&first_view, alternate).unwrap();
+        assert_ne!(guns, other);
+        assert_eq!(reference.request(second, own), Ok(own.intent));
+        let waiting = reference.view(second).unwrap();
+        for (id, intent) in [("001", guns), ("1", guns), ("001", other), ("1", other)] {
+            let mut host = empty.clone();
+            let hidden = Request { id, intent };
+            assert_eq!(host.request(first, hidden), Ok(intent));
+            let mut host = replay(&host);
+            assert_eq!(host.view(second), Some(view.clone()));
+            let before = host.clone();
+            assert_eq!(host.request("spy", hidden), Err(Rejected(WrongSeat)));
+            assert_eq!(host.request(second, hidden), Err(Rejected(InvalidTarget)));
+            assert_eq!(host, before);
+            assert_eq!(host.request(second, own), Ok(own.intent));
+            assert_eq!(host.view(second), Some(waiting.clone()));
+            let locked = host.clone();
+            assert_eq!(
+                host.request(second, Request { id: "1", ..own }),
+                Err(Rejected(AlreadyPlotted))
+            );
+            assert_eq!(host.request(first, hidden), Ok(intent));
+            assert_eq!(host.request(second, own), Ok(own.intent));
+            assert_eq!(host, locked);
+
+            let pair = host.publish(view.revision).unwrap();
+            let mut host = replay(&host);
+            assert_eq!(host.view(second).unwrap().announcements, Some(pair));
+            let disclosed = host.clone();
+            assert_eq!(host.request(second, own), Ok(own.intent));
+            assert_eq!(
+                host.request(second, Request { id: "1", ..own }),
+                Err(Rejected(StaleRevision))
+            );
+            assert_eq!(host, disclosed);
+        }
+    }
+}
+
+#[test]
+fn detailed_owner_retries_survive_disclosure_correction_and_settlement() {
+    use cna_engine::{
+        orders::{OrderError::*, Request},
+        protocol::MAX_ID_BYTES,
+        secrets::Error::*,
+    };
+
+    let mut host = Host::new(LOG).unwrap();
+    let view = host.view(CW).unwrap();
+    let rev = view.revision;
+    let request = Request {
+        id: "001",
+        intent: choose(&view, GUNS).unwrap(),
+    };
+    let other = choose(&view, FOOT).unwrap();
+    let stale = cna_engine::secrets::Order {
+        expected_revision: rev + 1,
+        ..request.intent
+    };
+    let initial = host.clone();
+    for id in ["", &"x".repeat(MAX_ID_BYTES + 1)] {
+        assert_eq!(
+            host.request(CW, Request { id, ..request }),
+            Err(InvalidRequestId)
+        );
+    }
+    assert_eq!(
+        host.request(
+            CW,
+            Request {
+                intent: stale,
+                ..request
+            }
+        ),
+        Err(Rejected(StaleRevision))
+    );
+    assert_eq!(host, initial);
+
+    let receipt = host.request(CW, request).unwrap();
+    assert_eq!(receipt, request.intent);
+    let check = |host: &mut Host| {
+        let saved = host.clone();
+        for _ in 0..2 {
+            assert_eq!(host.request(CW, request), Ok(receipt));
+            for intent in [other, stale] {
+                assert_eq!(
+                    host.request(CW, Request { intent, ..request }),
+                    Err(RequestIdConflict)
+                );
+            }
+            assert!(matches!(
+                host.request(CW, Request { id: "1", ..request }),
+                Err(Rejected(_))
+            ));
+            assert_eq!(*host, saved);
+            *host = replay(host);
+        }
+    };
+    check(&mut host);
+    let ax = choose(&host.view(AX).unwrap(), GUNS).unwrap();
+    host.request(
+        AX,
+        Request {
+            id: "1",
+            intent: ax,
+        },
+    )
+    .unwrap();
+    check(&mut host);
+    let pair = host.publish(rev).unwrap();
+    let published = host.position().clone();
+    let rev = published.revision();
+    check(&mut host);
+    let mut clean = host.clone();
+    assert_eq!(clean.resolve(rev, RETURN), Some(Applied));
+    assert_eq!(
+        host.resolve(rev, [[4, 1], [6, 0]]),
+        Some(CorrectMalformedFaces)
+    );
+    check(&mut host);
+    assert_eq!(host.view(CW).unwrap().announcements, Some(pair));
+    assert_eq!(host.position(), &published);
+    assert!(host.shots().is_empty());
+    assert!(host.publish(rev).is_none());
+    assert!(host.resolve(rev, [[4, 1], [5, 2]]).is_none());
+    assert_eq!(host.resolve(rev, RETURN), Some(Applied));
+    check(&mut host);
+    assert!(host.view(CW).is_none());
+    assert!(host.resolve(rev, RETURN).is_none());
+    assert_eq!(host.position(), clean.position());
+    assert_eq!(host.shots(), clean.shots());
+    assert_eq!(host.shots().len(), 1);
+    assert_eq!(host.outcome(AX).unwrap().ammo, 2);
+    assert_eq!(host.outcome(CW).unwrap().ammo, 0);
 }
