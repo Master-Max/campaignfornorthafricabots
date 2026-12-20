@@ -4,6 +4,8 @@
 //! Bind the game and authenticate principals outside this module. Only View
 //! and Seat go to players. No issue or draw at C.1.
 
+pub mod water;
+
 use super::*;
 use crate::{
     allowance::StageActivity, breakdown, full_clock::Segment, libyan_supply as italy,
