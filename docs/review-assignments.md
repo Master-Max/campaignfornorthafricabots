@@ -24,7 +24,7 @@ After bounded acceptance, exercise a basic policy through the authorized seat in
 
 The procedures below apply to separately assigned primary chart, map or asset capture and explicit checks of transcription fidelity. Record the capture or fidelity task as the trigger and limit scan access to its named region. Reuse existing readings for routine engine work and blind outcome design.
 
-For a primary capture, the lead uses [focused queries](index.md) to locate the relevant panel, row or cluster and assigns two independent readers fresh contexts and unique output paths. Record source revision, crop hash, task ID, reader, question, scope and expected denominator. Send only source pixels, essential printed context and an empty response format. Withhold candidate values, OCR, prior votes, conclusions, reconstructions, detectors and outside interpretations. Preserve both originals before revealing any comparisons.
+For a primary capture, the lead uses [focused queries](index.md) to locate the relevant panel, row or cluster and assigns two independent readers fresh contexts and unique output paths. For a chart, prepare one tightly cropped panel with its headings and key before dispatch. Give both readers the same crop and digest so neither has to locate the panel on the page. Record source revision, crop hash, task ID, reader, question, scope and expected denominator. Send only source pixels, essential printed context and an empty response format. Withhold candidate values, OCR, prior votes, conclusions, reconstructions, detectors and outside interpretations. Preserve both originals before revealing any comparisons.
 
 | Batch | Source packet | Record |
 |---|---|---|
