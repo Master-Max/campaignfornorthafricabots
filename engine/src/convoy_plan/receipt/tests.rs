@@ -5,6 +5,7 @@ use crate::{
         AfterPatrol, AxisRail, Decision, Horizon, OpeningMonth, Planning, Reaction, Segment,
         TableDate,
     },
+    ports::Port,
 };
 use Side::{Axis, Commonwealth};
 
@@ -135,6 +136,79 @@ fn arrival(t: &mut Tripoli, outcome: Outcome) {
     );
     accept(t, Host::Clock(Input::Seal(Commonwealth, Work::Stores)));
     until(t, Required::Host(ARRIVAL));
+}
+
+#[test]
+fn lane_two_credits_the_box_once_and_hands_off_its_used_berth() {
+    // fixtures/convoy-receipt.md, unopposed Tripoli row with opening balances.
+    let cargo = Supplies {
+        ammo: 500,
+        fuel: 3200,
+        ..stores(100)
+    };
+    let book = sealed(Some([cargo, NONE, NONE]));
+    let mut t = begin(&book);
+    until(&mut t, Required::Host(BOMBING));
+    accept(&mut t, Host::Resolve(Outcome::Unattacked));
+    accept(
+        &mut t,
+        Host::Expend {
+            stores: 0,
+            fuel: BoxFuel::ExcludeOffMap,
+        },
+    );
+    accept(&mut t, Host::Clock(Input::Seal(Commonwealth, Work::Stores)));
+    until(&mut t, Required::Host(ARRIVAL));
+    let opened = t.journal().len();
+    accept(&mut t, Host::OpenBerth { efficiency: 10 });
+    accept(&mut t, Host::Discharge(cargo));
+    reject(
+        &mut t,
+        Host::Discharge(cargo),
+        Error::Port(ports::Error::InsufficientStock),
+    );
+    let view = owner(&mut t).view();
+    assert_eq!(view.site, Placement::Box("Tripoli"));
+    assert_eq!(
+        view.stock,
+        Supplies {
+            ammo: 750,
+            fuel: 8200,
+            ..stores(350)
+        }
+    );
+    assert_eq!(t.berth().unwrap().site(), Some(view.site));
+    accept(&mut t, Host::Clock(Input::Complete(ARRIVAL)));
+    until(&mut t, Required::Host(Work::StageEnd));
+    let setup = Setup::opening().unwrap();
+    let replay = |records: &[Record]| {
+        Tripoli::replay(
+            &setup,
+            &book,
+            prefix(Landing::ScheduledStage),
+            GROUP,
+            records,
+            t.journal().len(),
+        )
+    };
+    let mut tampered = t.journal().to_vec();
+    // Identical chart, efficiency and usage, but the placement was lost.
+    tampered[opened].after.berth = Some(PortStage::new(Port::Tripoli, 10).unwrap());
+    assert!(matches!(replay(&tampered), Err(Error::ReplayMismatch)));
+    let restored = replay(t.journal()).unwrap();
+    assert_eq!(restored.state, t.state);
+    let mut end = restored.finish().ok().unwrap();
+    assert_eq!(end.berth.site(), Some(view.site));
+    assert_eq!(end.berth.remaining_24ths(), 12_500 * 24);
+    assert_eq!(end.remaining, [NONE; 3]);
+    assert_eq!(end.stock, view.stock);
+    let mut aboard = NONE;
+    end.berth
+        .handle(Direction::Load, &mut end.stock, &mut aboard, stores(1))
+        .unwrap();
+    assert_eq!(end.berth.remaining_24ths(), 12_499 * 24);
+    assert_eq!(end.stock.stores, 349);
+    assert_eq!(aboard, stores(1));
 }
 
 #[test]

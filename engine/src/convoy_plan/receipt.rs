@@ -20,8 +20,8 @@
 use super::{Interval, OpeningConvoys, Principal, Schedule};
 use crate::{
     full_clock::{self, ClockError, FullClock, Input, Landing, Required, Stage, Work},
-    ports::{self, Direction, Port, PortStage, Supplies},
-    setup::{Placement, Setup, SupplySite},
+    ports::{self, Direction, OpeningPort, PortStage, Supplies},
+    setup::{Placement, Setup},
     trucks::{Supply, Truck, Window},
     Side,
 };
@@ -109,6 +109,7 @@ pub struct View {
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 struct State {
     clock: FullClock,
+    destination: OpeningPort,
     booked: [Supplies; 3],
     remaining: Option<[Supplies; 3]>,
     stock: Supplies,
@@ -150,7 +151,6 @@ pub struct Tripoli {
 
 pub struct Seat<'a>(&'a mut Tripoli);
 
-const SITE: Placement = Placement::Box("Tripoli");
 const ARRIVAL: Work = Work::ConvoyArrival(Landing::ScheduledStage);
 const BOMBING: Work = Work::ConvoyBombing(Landing::ScheduledStage);
 
@@ -167,12 +167,11 @@ impl Tripoli {
         else {
             return Err(Error::WrongWindow);
         };
-        let booked = current
+        let convoy = current
             .convoys
             .iter()
-            .find(|c| c.lane == "2" && c.port == Port::Tripoli)
-            .ok_or(Error::MissingTripoli)?
-            .stages;
+            .find(|c| c.lane == "2")
+            .ok_or(Error::MissingTripoli)?;
         let max = match group.truck {
             Truck::Light => 25,
             Truck::Medium => 140,
@@ -181,29 +180,19 @@ impl Tripoli {
         if !(1..=max).contains(&group.points) {
             return Err(Error::InvalidGroup);
         }
-        let grant = setup
-            .seat(Side::Axis)
-            .supplies()
-            .iter()
-            .find(|s| s.site == SupplySite::Fixed(SITE))
-            .ok_or(Error::MissingTripoli)?;
-        let [Some(ammo), Some(fuel), Some(stores), None] = grant.points else {
-            return Err(Error::MissingTripoli);
-        };
+        let (destination, stock) =
+            OpeningPort::resolve(convoy.port, setup.seat(Side::Axis).supplies())
+                .ok_or(Error::MissingTripoli)?;
         let revision = clock.view().revision;
         book.confirm_preplanned(&mut clock, revision)
             .map_err(Error::Plan)?;
         Ok(Self {
             state: State {
                 clock,
-                booked,
+                destination,
+                booked: convoy.stages,
                 remaining: None,
-                stock: Supplies {
-                    ammo: ammo.into(),
-                    fuel: fuel.into(),
-                    stores: stores.into(),
-                    water: 0,
-                },
+                stock,
                 landed: Supplies::default(),
                 berth: None,
                 interval: book.rules.interval,
@@ -301,7 +290,7 @@ impl Seat<'_> {
         let state = &self.0.state;
         View {
             revision: state.clock.view().revision,
-            site: SITE,
+            site: state.destination.site(),
             stock: state.stock,
             landed: state.landed,
             group: state.group,
@@ -384,7 +373,7 @@ impl State {
                 Input::Seal(Side::Axis, Work::Stores)
             }
             Host::OpenBerth { efficiency } if at_arrival && self.berth.is_none() => {
-                self.berth = Some(PortStage::new(Port::Tripoli, efficiency).map_err(Error::Port)?);
+                self.berth = Some(self.destination.berth(efficiency).map_err(Error::Port)?);
                 return Ok(());
             }
             Host::Discharge(cargo) if at_arrival => {

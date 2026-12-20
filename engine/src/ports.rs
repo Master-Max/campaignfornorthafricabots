@@ -3,12 +3,19 @@
 //! at fixed efficiency, using §55.3's interval. §55.16 also limits receipts
 //! across a Game-Turn and September §30.57 switches from stage to turn in
 //! its example. No conversion, automatic renewal, or strategic receipts.
-//! The host binds this ledger to one actual port and stage, checks control,
-//! timing, eligibility and any wider turn limit, and supplies current damage.
-//! No scenario setup, damage events, recovery, transport movement, ship CP,
+//! The opening receipt binds Tripoli to its §60.34 box. For isolated
+//! intervals the host supplies the location. The host checks timing, control,
+//! eligibility and any wider turn limit, and supplies current damage.
+//! No damage events, recovery, transport movement, ship CP,
 //! convoy allocation, or exceptional Tripoli overflow (September §55.3).
 //! Scheduled reinforcements bypass this ledger (§55.15). Axis replacements
 //! use a separate stacking schedule, never supply tons (§55.3).
+
+use crate::{
+    board::{CampaignBoard, LookupError},
+    geography::Geography,
+    setup::{Placement, Supply, SupplySite},
+};
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum Port {
@@ -80,6 +87,65 @@ pub struct Supplies {
     pub water: u32,
 }
 
+/// A booked port with one fixed §60.34 dump. Only the §56.18 lane 2
+/// destination has a supported campaign placement here.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub(crate) struct OpeningPort {
+    port: Port,
+    site: Placement,
+}
+
+impl OpeningPort {
+    pub(crate) fn resolve(port: Port, grants: &[Supply]) -> Option<(Self, Supplies)> {
+        let mut matching = grants.iter().filter_map(|grant| {
+            let SupplySite::Fixed(site @ Placement::Box(name)) = grant.site else {
+                return None;
+            };
+            // §8.81 and p. 188 (point-boxes.csv). The four large boxes
+            // share a kind. Only Tripoli is this lane's port. Neither a
+            // §4.26 holding area nor an unknown address is an off-map box.
+            match (
+                CampaignBoard::atlas().resolve(name),
+                Geography::atlas().map_box(name)?.kind,
+                port,
+                name,
+            ) {
+                (Err(LookupError::OffMapBox), "off_map_land", Port::Tripoli, "Tripoli") => {
+                    Some((Self { port, site }, grant.points))
+                }
+                _ => None,
+            }
+        });
+        let (destination, [Some(ammo), Some(fuel), Some(stores), None]) = matching.next()? else {
+            return None;
+        };
+        if matching.next().is_some() {
+            return None;
+        }
+        // §8.87 water and aircraft provision are outside the finite grant.
+        Some((
+            destination,
+            Supplies {
+                ammo: ammo.into(),
+                fuel: fuel.into(),
+                stores: stores.into(),
+                water: 0,
+            },
+        ))
+    }
+
+    pub(crate) fn site(self) -> Placement {
+        self.site
+    }
+
+    pub(crate) fn berth(self, efficiency: u8) -> Result<PortStage, Error> {
+        Ok(PortStage {
+            site: Some(self.site),
+            ..PortStage::new(self.port, efficiency)?
+        })
+    }
+}
+
 impl Supplies {
     /// §54.5 rows 1–4. A 24th of a ton represents both eighths and
     /// sixths exactly. Even four u32::MAX counts fit in u64.
@@ -116,6 +182,7 @@ pub enum Error {
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct PortStage {
     port: Port,
+    site: Option<Placement>,
     efficiency: u8,
     loaded: u64,
     unloaded: u64,
@@ -130,11 +197,18 @@ impl PortStage {
         }
         Ok(Self {
             port,
+            site: None,
             efficiency,
             loaded: 0,
             unloaded: 0,
             transfer: None,
         })
+    }
+
+    /// A resolved campaign location survives handoff with the same usage.
+    /// An isolated chart interval carries no placement authority.
+    pub fn site(&self) -> Option<Placement> {
+        self.site
     }
 
     /// §55.14 rounds the reduced limit upward, never individual shipments.
@@ -257,6 +331,82 @@ impl PortStage {
 #[cfg(test)]
 mod tests {
     use super::{Direction::*, Error::*, Port::*, *};
+    use crate::{setup::Setup, Side};
+
+    #[test]
+    fn opening_port_requires_one_finite_grant_at_the_booked_box() {
+        use Placement::{Box, DisputedBenghazi, Hex};
+        use SupplySite::{AirFacilities, Fixed, MobileDump, Unlimited};
+
+        let setup = Setup::opening().unwrap();
+        let grants = setup.seat(Side::Axis).supplies();
+        let (destination, stock) = OpeningPort::resolve(Tripoli, grants).unwrap();
+        assert_eq!(destination.site(), Box("Tripoli"));
+        assert_eq!(
+            stock,
+            Supplies {
+                ammo: 250,
+                fuel: 5000,
+                ..stores(250)
+            }
+        );
+        for port in [Benghazi, Tobruk, ActivatedBizerta, OtherListedPort] {
+            assert_eq!(OpeningPort::resolve(port, grants), None);
+        }
+        assert_eq!(
+            OpeningPort::resolve(Tripoli, setup.seat(Side::Commonwealth).supplies()),
+            None
+        );
+
+        // Change the balance to identify the source even when other
+        // allocations have the same name or an off-map location.
+        let grant = Supply {
+            site: Fixed(Box("Tripoli")),
+            points: [Some(2), Some(3), Some(4), None],
+        };
+        for site in [
+            Fixed(Box("Tripolitania")),
+            Fixed(Box("Gabes")),
+            Fixed(Box("Tunis")),
+            Fixed(Box("In Transit")),
+            Fixed(Box("Benghazi")),
+            Fixed(Box("Sicily")),
+            Fixed(Box("Tripoli ")),
+            Fixed(Box("A2802")),
+            Fixed(Hex("Tripoli")),
+            Fixed(Hex("A2802")),
+            Fixed(Hex("A4827")),
+            Fixed(Hex("B4827")),
+            Fixed(DisputedBenghazi),
+            AirFacilities,
+            MobileDump("Tripoli"),
+            Unlimited("Tripoli"),
+        ] {
+            let other = Supply {
+                site,
+                points: [Some(99), Some(99), Some(99), None],
+            };
+            assert_eq!(OpeningPort::resolve(Tripoli, &[other]), None, "{site:?}");
+            assert_eq!(
+                OpeningPort::resolve(Tripoli, &[other, grant]),
+                Some((
+                    destination,
+                    Supplies {
+                        ammo: 2,
+                        fuel: 3,
+                        ..stores(4)
+                    }
+                ))
+            );
+        }
+        let incomplete = Supply {
+            points: [None, Some(3), Some(4), None],
+            ..grant
+        };
+        assert_eq!(OpeningPort::resolve(Tripoli, &[incomplete]), None);
+        assert_eq!(OpeningPort::resolve(Tripoli, &[grant, grant]), None);
+        assert_eq!(OpeningPort::resolve(Tripoli, &[grant, incomplete]), None);
+    }
 
     fn stores(stores: u32) -> Supplies {
         Supplies {
