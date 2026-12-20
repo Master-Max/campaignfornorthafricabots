@@ -1,4 +1,6 @@
-# Rectangular charts · S03
+# Chart readings · S03
+
+The [partial §19.32 formation diagram](#libyan-formation-diagram-on-page-174) adds one lookup ID with 23 symbols. The counts below cover only the rectangular charts.
 
 Query 60 lookup IDs for 58 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96), [pp. 133–134](../source/CampaignNorthAfrica.pdf#page=133), [p. 138](../source/CampaignNorthAfrica.pdf#page=138), [p. 142](../source/CampaignNorthAfrica.pdf#page=142), [the Pescatori panel on p. 148](../source/CampaignNorthAfrica.pdf#page=148), [pp. 172–173](../source/CampaignNorthAfrica.pdf#page=172), [p. 177](../source/CampaignNorthAfrica.pdf#page=177) and [p. 179](../source/CampaignNorthAfrica.pdf#page=179). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
 
@@ -283,6 +285,26 @@ Queries preserve every printed position. The 5cm Pak 38 prints `1½1` in row 23,
 | 24 · 7.62cm Pak(R) | The first dash falls under CPA and BAR is blank. | CPA is 15. Inserting it before the dash implies Fuel Rate 1 and a dash for BAR. |
 | 26 · Marder III | The first dash falls under CPA and BAR is blank. | CPA is 25. The same alignment implies Fuel Rate 2 and BAR 0. |
 
+## Libyan formation diagram on page 174
+
+Use the [assessment](../data/chart-readings/p174/assessment.json) for **two rows and three keys only**. Column 1 returns the unit symbols and column 2 the composition in print order. Both are lists. The two row captions in `notes` and the three entries in `key` retain their own inline symbols. Bracketed numbers in captions point to those symbols, starting at 1 in each caption. The interpreted `assignment_limits` and `opening` fields are separate from the transcription.
+
+```sh
+.venv/bin/python -m campaign.chart_readings --page 174 --panel libyan
+.venv/bin/python -m campaign.chart_readings 19.32 1 2
+.venv/bin/python -m campaign.chart_readings 19.32 2 2
+.venv/bin/python -m campaign.chart_readings --verify-source --page 174
+.venv/bin/python -m unittest tests.test_formation_diagram
+```
+
+[Reader A](../data/chart-readings/p174/a.json) (`8c0ac63`) and [reader B](../data/chart-readings/p174/b.json) (`252cc72`) agree on the title and headings. Five fields per symbol give 115 comparisons. Ten differ, along with two caption strings and the reader uncertainty lists. The [manifest](../data/chart-readings/p174/manifest.json) locates the six clips. Strict verification opens the source afresh for each and hashes only the clipped RGB samples after validating the PDF. The recorded whole-page render and PNG encodings are provenance.
+
+- **Row 1.** The disputed second regiment has a plain cross like the first. The second division symbol and the inline parachute regiment in row 2 show the contrasting canopy. The exception prints “thrid” for Gruppo Maletti. Pescatori has two infantry regiment positions.
+- **Row 2 and key 1.** Compared the readers’ wheel and curve descriptions with [§4.22](../data/rulebook/rulebook.md#rule-4-22). The three battalion symbols each have value 1. The inline leg, motorized and parachute forms describe styles. The 54th Territorial and 4th of the 10th Army are single-counter exceptions.
+- **Keys 2 and 3.** The triangle and chevron descriptions refer to the same anti-tank company, marked I and 0. The artillery key has three strokes above the frame, the last bent. Retain III with value 1. The text leaves out a separator before “up to three artillery battalions”. Treat the listed forms as alternatives for this reading. The [opening](../engine/fixtures/libyan-opening.md#deploying-vi3l-separately) uses the single artillery regiment and needs no substitution ruling.
+
+The assessment records each crop trigger and the amendment cross-check. Keep the two normal maxima scoped to these rows under [§19.3](../data/rulebook/rulebook.md#rule-19-3). Other rows, singular OA structures and alternative attachments require separate checks.
+
 ## Supply and convoy panels on pages 142, 177 and 179
 
 Reader A (`e2f8997`) and reader B (`3906501`) agree on all 111 body positions, titles and headings. Each digest covers a full page. Lookup covers only the named panel. The visual comparison was limited to the two disputed notes below.
@@ -303,6 +325,6 @@ For a source audit, run `.venv/bin/python -m campaign.chart_readings --verify-so
 
 Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The second packets on pp. 97 and 179 use the prefixes `lower-` and `capacity-` respectively.
 
-Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Packets on pages 100–110, 133, 138, 142, 148, 172, 173, 177 and 179 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
+Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Packets on pages 100–110, 133, 138, 142, 148, 172–174, 177 and 179 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
 Stale inputs, malformed shapes, unresolved uncertainty and any difference outside the recorded scope block lookup. Keep the captures intact if a finding changes. Obtain a separate scan review and update the affected assessment, the narrow checks and the packet digest in [the checker](../ingestion/chart_readings.py) together.

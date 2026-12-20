@@ -58,6 +58,8 @@ PACKETS = {
                     "1612fda4f266bf47d38a586361b19f471b36bf4a75e7f1e290de6d41b6a0766e"),
     (173, "full"): (("4.49",),
                     "91ac4d8a4c3f8fdf8c4f6143866f72d38bbb5c8cd15e830042f7f346630a5361"),
+    (174, "libyan"): (("19.32",),
+                      "f6d35e6981f4e40f55d7c1acf4045eb61907e96f41ba3bbd9d18e8b7d76ab69f"),
     (177, "supply"): (("32.46",),
                       "c53a46ed68a7c9c30e074fe13c5aa9626228e76840af2ec4bb01314808c58faa"),
     (179, "convoy"): (("56.4",),
@@ -614,6 +616,59 @@ def verify_crop(pdf, page, meta):
                     f"crop digest mismatch on page {number}")
 
 
+def formation_diagram(folder, meta):
+    """Compare the two nested symbol readings at one-based addresses."""
+    raw = (folder / "manifest.json").read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == meta["manifest_sha256"], "changed formation manifest")
+    manifest = json.loads(raw, object_pairs_hook=unique)
+    require(manifest["page"] == meta["page"] and manifest["source_sha256"] == DIGEST
+            and manifest["source_revision"] == meta["source_revision"] and manifest["scale"] == 3,
+            "wrong formation source")
+    meta["clips"] = manifest["clips"]
+    readings = []
+    for reader in "ab":
+        raw = (folder / f"{reader}.json").read_bytes()
+        require(hashlib.sha256(raw).hexdigest() == meta["readers"][reader], "changed formation reader")
+        entry = json.loads(raw, object_pairs_hook=unique)
+        require(entry.pop("reader") == reader and entry["manifest_sha256"] == meta["manifest_sha256"],
+                "wrong formation reader or manifest")
+        readings.append(entry)
+
+    decisions = {r["field"]: r for r in meta["resolutions"]}
+    require(len(decisions) == len(meta["resolutions"]), "duplicate formation decision")
+    differences = []
+
+    def merge(a, b, path=""):
+        if a == b:
+            return a
+        if isinstance(a, dict):
+            require(a.keys() == b.keys(), "different diagram fields")
+            return {k: merge(v, b[k], f"{path}/{k}" if path else k) for k, v in a.items()}
+        if isinstance(a, list) and path != "uncertainties":
+            return [merge(l, r, f"{path}/{i}") for i, (l, r) in enumerate(zip(a, b, strict=True), 1)]
+        decision = decisions.pop(path, None)
+        require(decision and decision["chart"] == "19.32" and decision["reason"].strip()
+                and (a, b) == (decision["a"], decision["b"])
+                and (decision["scan"] == [] if path == "uncertainties" else decision["scan"] in (a, b)),
+                f"unresolved formation difference at {path}")
+        differences.append(dict(chart="19.32", field=path, a=a, b=b))
+        return decision["scan"]
+
+    data = merge(*readings)
+    require(not decisions and not data["uncertainties"], "incomplete formation reconciliation")
+    rows = data["rows"]
+    require([c["file"] for c in meta["clips"]] ==
+            ["heading.png"] + [r["file"] for r in rows + data["key"]], "formation clip mismatch")
+    meta["reader_differences"] = differences
+    charts = {"19.32": dict(title=data["title"], columns=data["headings"], groups=[],
+                           rows=[[r["unit"], r["composition"]] for r in rows],
+                           notes=[dict(file=r["file"], text=r["text"], inline=r["inline"]) for r in rows],
+                           key=data["key"], uncertainties=[])}
+    content = json.dumps(charts, ensure_ascii=False, sort_keys=True).encode()
+    require(hashlib.sha256(content).hexdigest() == meta["reading_sha256"], "changed formation reading")
+    return charts
+
+
 def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
     """Verify a packet and, by default, its original PDF. The CLI opts out for routine lookup."""
     require(type(verify_source) is bool, "invalid verification mode")
@@ -638,11 +693,19 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
     require(meta.get("source_sha256", DIGEST) == DIGEST, "wrong assessment source")
     require(meta["readers"].keys() == {"a", "b"}, "expected readers a and b")
     require(meta["charts"] and meta["disposition"].strip(), "empty assessment")
-    if verify_source:
+    if verify_source and page != 174:
         verify_crop(root / "source/CampaignNorthAfrica.pdf", page, meta)
-    crop = meta["crop_sha256"]
     require(hashlib.sha256(assessment).hexdigest() == digest, "changed assessment digest")
     require(tuple(meta["charts"]) == ids, "wrong charts for packet")
+    meta.update(panel=panel, source_verified=verify_source, assessment=path.relative_to(root).as_posix(),
+                assessment_sha256=digest)
+    if page == 174:
+        charts = formation_diagram(folder, meta)
+        if verify_source:
+            for clip in meta["clips"]:
+                verify_crop(root / "source/CampaignNorthAfrica.pdf", page, clip)
+        return meta, charts
+    crop = meta["crop_sha256"]
     charts = {}
     changed = []
     for reader in ("a", "b"):
@@ -661,8 +724,7 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
     for chart_id, spec in meta["charts"].items():
         require(strings(spec["cases"]) and chart_id in spec["cases"]
                 and spec["unit"].strip() and spec["finding"].strip(), "missing chart context")
-    meta.update(panel=panel, source_verified=verify_source, assessment=path.relative_to(root).as_posix(),
-                assessment_sha256=digest, reader_differences=differences)
+    meta["reader_differences"] = differences
     reconciled = reconcile(meta, charts, differences)
     if page == 107:
         ref = meta["charts"]["41.5"]["key_reference"]
@@ -684,6 +746,12 @@ def report(meta, charts, case=None, row=None, column=None):
         result["source_coverage"] = meta["source_coverage"]
     if case is None:
         require(row is None and column is None, "specify a chart")
+        if "19.32" in charts:
+            diagram = charts["19.32"]
+            result.update(keys=len(diagram["key"]),
+                          symbols=sum(len(cell) for r in diagram["rows"] for cell in r)
+                          + sum(len(n["inline"]) for n in diagram["notes"])
+                          + sum(1 + len(k["inline"]) for k in diagram["key"]))
         return dict(result, charts=len(charts), rows=sum(len(c["rows"]) for c in charts.values()),
                     cells=sum(len(r) for c in charts.values() for r in c["rows"]),
                     notes=sum(len(c["notes"]) for c in charts.values()),
@@ -698,8 +766,11 @@ def report(meta, charts, case=None, row=None, column=None):
         result["lookup_columns"], result["columns"] = chart["columns"], []
     if "amendments" in meta:
         result["amendments"] = meta["amendments"]
-    result["source"] = {"pdf": "source/CampaignNorthAfrica.pdf", "sha256": DIGEST,
-                        "clip": meta["clip"], "crop_sha256": meta["crop_sha256"]}
+    result["source"] = {"pdf": "source/CampaignNorthAfrica.pdf", "sha256": DIGEST}
+    if "clips" in meta:
+        result["source"].update(clips=meta["clips"], manifest_sha256=meta["manifest_sha256"])
+    else:
+        result["source"].update(clip=meta["clip"], crop_sha256=meta["crop_sha256"])
     if "key_source" in meta:
         result["source"]["key_source"] = meta["key_source"]
     result["readers"] = meta["readers"]

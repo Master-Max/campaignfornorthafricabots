@@ -1,0 +1,116 @@
+{
+  "source_revision": "b26230dcf31798639b346044329083cc26b37c14",
+  "source": "source/CampaignNorthAfrica.pdf",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "page": 174,
+  "scale": 3,
+  "page_size_px": [
+    1836,
+    2376
+  ],
+  "page_rgb_sha256": "a59eaf6595ec54736c31f3527c429fce0834a5b6d060b359824ebd3357132547",
+  "clips": [
+    {
+      "file": "heading.png",
+      "clip": [
+        18,
+        25,
+        323,
+        55
+      ],
+      "bounds_px": [
+        54,
+        75,
+        969,
+        165
+      ],
+      "crop_sha256": "7b9db70324fcf0118a9c4a37edb10f3130cd44cfc4e55e2f3441aa340cae25fd",
+      "png_sha256": "fa15dc615d2f4222523c75d1669dcb0c89b60c65f30d27145474f8cebc86a602"
+    },
+    {
+      "file": "row1.png",
+      "clip": [
+        17,
+        173,
+        421,
+        221
+      ],
+      "bounds_px": [
+        51,
+        519,
+        1263,
+        663
+      ],
+      "crop_sha256": "c31992be1ca54a66e9065b297217523afed7da4a7cf2aa5151fc5ff409e5a793",
+      "png_sha256": "08890bc901f1fdcee1b436585876f3b6711ad4bbdbe7b244afee27951ddc2914"
+    },
+    {
+      "file": "row2.png",
+      "clip": [
+        17,
+        328,
+        396,
+        401
+      ],
+      "bounds_px": [
+        51,
+        984,
+        1188,
+        1203
+      ],
+      "crop_sha256": "fb46ee23332c4a562cc75e4ed4a0a9aa5ad77292d9ae18eb7149a1a9f27531af",
+      "png_sha256": "685779212f9d25fcfb2892165685ac0bd629332617b54ded3d2cbd859b19b346"
+    },
+    {
+      "file": "key1.png",
+      "clip": [
+        26,
+        580,
+        277,
+        636
+      ],
+      "bounds_px": [
+        78,
+        1740,
+        831,
+        1908
+      ],
+      "crop_sha256": "3858cbc956897bb3c6f2fdde4eff0bc19efbae1bb63bd065ac213b4a85cf0278",
+      "png_sha256": "396bb6647a40596d51fe5450431ba53f057e5db670a71b03dfde065e4d7c2e58"
+    },
+    {
+      "file": "key2.png",
+      "clip": [
+        26,
+        737,
+        146,
+        754
+      ],
+      "bounds_px": [
+        78,
+        2211,
+        438,
+        2262
+      ],
+      "crop_sha256": "60fb3b2caa3a1522baa6c5345bdef266937c661d4f76c9be04a65d55b5cc2db2",
+      "png_sha256": "bf75f8f4e9d3f67f98a6c67a590f96fefb07e4c36f6bedb77db338aeb6c30582"
+    },
+    {
+      "file": "key3.png",
+      "clip": [
+        322,
+        590,
+        571,
+        627
+      ],
+      "bounds_px": [
+        966,
+        1770,
+        1713,
+        1881
+      ],
+      "crop_sha256": "ca60dda95f45d6cc865479503d6aa7fd48a3d170f1e6838e5fc8e9e40e4d3d96",
+      "png_sha256": "30675c96e57084e9ebdac96646a1a5627762243bc4703c2909a909a3607bc131"
+    }
+  ]
+}

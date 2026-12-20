@@ -1,0 +1,230 @@
+{
+  "page": 174,
+  "source_revision": "b26230dcf31798639b346044329083cc26b37c14",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "manifest_sha256": "dd04a1e6c0dec1b7a09e4eb06b19fa2f42e6384bec44ebdd8ac3e7b993663edb",
+  "readers": {
+    "a": "2421b3cb6906feba6e2f7394d16109204a21abb4de3a804b5f8846d7ee177e35",
+    "b": "55e9781cbd9e9fa9f52a546284a804db20cff21934c7e1782e973f048c18e956"
+  },
+  "reader_tasks": {
+    "a": "formation_reader_a",
+    "b": "formation_reader_b"
+  },
+  "reader_commits": {
+    "a": "8c0ac6398eff82122994806a3b24444b5aa4482b",
+    "b": "252cc728ea406a5441a6b0113a91ddd56b397e08"
+  },
+  "disposition": "Reconciled two rows and three keys only. Independent review pending. No whole-page or engine acceptance.",
+  "source_coverage": "Compared title, both headings, five captions, all five fields of 23 symbols and both uncertainty lists. The 12 printed-field differences and reader caveats triggered inspection of row1.png, row2.png and key1.png through key3.png at the coordinates in manifest.json. Heading agreed without visual recheck. No other panel inspected.",
+  "resolutions": [
+    {
+      "chart": "19.32",
+      "field": "rows/1/unit/2/frame_and_interior",
+      "a": "rectangle with diagonal cross and small curved mark at bottom",
+      "b": "rectangle with diagonal cross and curved line",
+      "scan": "rectangle with diagonal cross and small curved mark at bottom",
+      "reason": "A shallow canopy is visible below the cross. Both descriptions denote parachute infantry under §4.22."
+    },
+    {
+      "chart": "19.32",
+      "field": "rows/1/composition/2/frame_and_interior",
+      "a": "rectangle with diagonal cross and small curved mark at bottom",
+      "b": "rectangle with diagonal cross",
+      "scan": "rectangle with diagonal cross",
+      "reason": "The second III has a plain cross. Its lower field lacks the distinct arc seen on the second XX in row1.png and the parachute regiment in row2.png. Both III positions carry (2)."
+    },
+    {
+      "chart": "19.32",
+      "field": "rows/1/composition/3/frame_and_interior",
+      "a": "rectangle with upward chevron and dot",
+      "b": "rectangle with triangle and dot",
+      "scan": "rectangle with upward chevron and dot",
+      "reason": "Two diagonals meet above a dot and the frame supplies the base. Both describe the §4.22 anti-tank symbol."
+    },
+    {
+      "chart": "19.32",
+      "field": "rows/1/text",
+      "a": "= Libyan infantry and parachute infantry divisions. Note that the Gruppo Maletti may assign a thrid regiment.",
+      "b": "= Libyan infantry and parachute infantry divisions. Note that the Gruppo Maletti may assign a third regiment.",
+      "scan": "= Libyan infantry and parachute infantry divisions. Note that the Gruppo Maletti may assign a thrid regiment.",
+      "reason": "The print reads ‘thrid’ before the line-wrapped ‘regiment’. Interpret as third only in the Gruppo Maletti exception."
+    },
+    {
+      "chart": "19.32",
+      "field": "rows/2/inline/2/frame_and_interior",
+      "a": "rectangle with diagonal cross and two small circles near bottom corners",
+      "b": "rectangle with diagonal cross and two small circles",
+      "scan": "rectangle with diagonal cross and two small circles near bottom corners",
+      "reason": "The small wheels lie on opposite sides of the lower half of the cross (§4.22)."
+    },
+    {
+      "chart": "19.32",
+      "field": "rows/2/inline/3/frame_and_interior",
+      "a": "rectangle with diagonal cross and small curved mark at bottom",
+      "b": "rectangle with diagonal cross and curved line",
+      "scan": "rectangle with diagonal cross and small curved mark at bottom",
+      "reason": "A shallow canopy is visible below the cross. Both descriptions denote parachute infantry under §4.22."
+    },
+    {
+      "chart": "19.32",
+      "field": "key/1/text",
+      "a": "= Infantry battalion. Any of the following: (Leg) infantry battalion [1],motorized infantry battalion [2] or parachute infantry battalion [3].Note that an infantry regiment is normally comprised of infantry battalions of the same ‘style’.",
+      "b": "= Infantry battalion. Any of the following: (Leg) infantry battalion [1], motorized infantry battalion [2] or parachute infantry battalion [3]. Note that an infantry regiment is normally comprised of infantry battalions of the same ‘style’.",
+      "scan": "= Infantry battalion. Any of the following: (Leg) infantry battalion [1], motorized infantry battalion [2] or parachute infantry battalion [3]. Note that an infantry regiment is normally comprised of infantry battalions of the same ‘style’.",
+      "reason": "Use spaces after the comma and full stop beside the inline symbols. This normalizes spacing without changing words or symbols."
+    },
+    {
+      "chart": "19.32",
+      "field": "key/1/inline/2/frame_and_interior",
+      "a": "rectangle with diagonal cross and two small circles near bottom corners",
+      "b": "rectangle with diagonal cross and two small circles",
+      "scan": "rectangle with diagonal cross and two small circles near bottom corners",
+      "reason": "The small wheels lie on opposite sides of the lower half of the cross (§4.22)."
+    },
+    {
+      "chart": "19.32",
+      "field": "key/1/inline/3/frame_and_interior",
+      "a": "rectangle with diagonal cross and small curved mark at bottom",
+      "b": "rectangle with diagonal cross and curved line",
+      "scan": "rectangle with diagonal cross and small curved mark at bottom",
+      "reason": "A shallow canopy is visible below the cross. Both descriptions denote parachute infantry under §4.22."
+    },
+    {
+      "chart": "19.32",
+      "field": "key/2/symbol/frame_and_interior",
+      "a": "rectangle with upward chevron and dot",
+      "b": "rectangle with triangle and dot",
+      "scan": "rectangle with upward chevron and dot",
+      "reason": "Two diagonals meet above a dot and the frame supplies the base. Both describe the §4.22 anti-tank symbol."
+    },
+    {
+      "chart": "19.32",
+      "field": "key/3/symbol/above",
+      "a": "III",
+      "b": "(II)",
+      "scan": "III",
+      "reason": "Three strokes above the frame. The last is bent. There is no separate pair of parentheses. The caption, first inline III and row 1 artillery symbol support regiment."
+    },
+    {
+      "chart": "19.32",
+      "field": "key/3/inline/3/frame_and_interior",
+      "a": "rectangle with dot and small curved mark at bottom",
+      "b": "rectangle with dot and curved line",
+      "scan": "rectangle with dot and small curved mark at bottom",
+      "reason": "The curved mark beneath the dot is the §4.22 airborne artillery canopy."
+    },
+    {
+      "chart": "19.32",
+      "field": "uncertainties",
+      "a": [
+        "The small curved marks at the bottom of parachute symbols are difficult to resolve precisely.",
+        "The motorized infantry symbols appear to contain two small circles near the bottom corners.",
+        "The rank marking above the initial artillery symbol in key3 appears III, though it is irregular."
+      ],
+      "b": [
+        "The curved-line detail in the second row1 unit symbol is faint.",
+        "The marks within the anti-tank symbol are small.",
+        "The key3 text appears to omit a conjunction between the first inline symbol and ‘up to’."
+      ],
+      "scan": [],
+      "reason": "The symbol decisions address the faint marks. In key3.png the first inline symbol is followed directly by ‘up to’ on the next line. Preserve that gap without inserting a conjunction."
+    }
+  ],
+  "charts": {
+    "19.32": {
+      "shape": [
+        2,
+        2
+      ],
+      "group_spans": [],
+      "printed_case": "19.32",
+      "cases": [
+        "19.32",
+        "4.22",
+        "4.25",
+        "4.45",
+        "9.21",
+        "9.22",
+        "9.23",
+        "9.24",
+        "9.25",
+        "9.26",
+        "9.27",
+        "9.28",
+        "9.29",
+        "9.4",
+        "19.2",
+        "19.28",
+        "19.3",
+        "19.4",
+        "19.5",
+        "59.2",
+        "60.31",
+        "64.3"
+      ],
+      "unit": "Partial diagram. Each column contains ordered symbol records. Inline references are one-based within each row caption or key. The left value is a stacking mark, not a multiplier.",
+      "finding": "Under §19.3 these are normal assignment maxima by type. Use the OA for actual assignments and any singular structure. The two XX symbols share one composition. The III artillery with value 1 is a battalion equivalent (§§9.22–24).",
+      "assignment_limits": {
+        "libyan_infantry_division": {
+          "row": "1",
+          "infantry_regiments": 2,
+          "anti_tank_companies": 1,
+          "artillery_regiment_positions": 1,
+          "exception": "The third regiment note names Gruppo Maletti only."
+        },
+        "infantry_regiment": {
+          "row": "2",
+          "infantry_battalions": 3,
+          "styles": [
+            "leg",
+            "motorized",
+            "parachute"
+          ],
+          "qualification": "Normally the same style. The 54th Territorial and 4th of the 10th Army use one counter each."
+        },
+        "artillery_key": {
+          "key": "3",
+          "options": [
+            "artillery regiment",
+            "up to three artillery battalions",
+            "parachute artillery regiment"
+          ],
+          "qualification": "Read as alternatives from Either and or. The first separator is absent. No combination or substitution ruling for a different roster."
+        }
+      },
+      "opening": {
+        "hex": "C3920",
+        "oa": "4.44b Pescatori",
+        "counter_links": "data/counters/readings/s02-libyan/assessment.json",
+        "detached": "VI/3L",
+        "assigned_to": "3 Libyan",
+        "extra_attachment": "IX(L)",
+        "assumptions": "Only VI/3L deployed separately at setup. N infantry at maximum TOE. Both regimental HQs and all other listed combat units remain attached through their respective parents. No additional counters.",
+        "qualifying_battalions": {
+          "3 Libyan": 2,
+          "4 Libyan": 3
+        },
+        "qualifying_brigade_equivalents": 2,
+        "stacking_points": {
+          "2 Libyan HQ": 5,
+          "VI/3L": 1
+        },
+        "clear_limit": 6,
+        "finding": "Two of three meets the inclusive minimum for 3 Libyan. Both regiments count, above half of two. VI/3L retains its assignment space. Artillery and IX(L) add no brigade equivalent. No anti-tank company appears on this OA. Recheck after any change."
+      }
+    }
+  },
+  "amendments": {
+    "addendum-3-1": "PDF p. 45 distinguishes attached counters (parent unit) from assigned counters (parent formation).",
+    "addendum-19-62": "Recreation of eliminated units with maximum TOE one or two does not free the slot of a detached battalion.",
+    "counter-section-2A": "PDF p. 46 bare Libyan stripe entry does not change the numbered Pescatori matches.",
+    "sep1979-009–014": "No Pescatori change. The three replacement tables cover Sirte, Marmarica and Cirene.",
+    "sep1979-045": "The example keeps assignment separate when attachment changes.",
+    "sep1979-046": "Additional attachments follow §19.5 type and count limits even when assigned units are elsewhere. Record separately on TOE logs.",
+    "sep1979-109": "Cp and TOE terminology in §59.2 does not alter same-hex setup.",
+    "sep1979-110": "Optional initial truck loads do not add organizational units.",
+    "sep1979-111": "The repeated XXI Corps Artillery entry does not change the specified C3920 roster."
+  },
+  "reading_sha256": "69bbf759612556ca6a62201a88dd5de4075107f366f41646466eb049ac4def53"
+}
