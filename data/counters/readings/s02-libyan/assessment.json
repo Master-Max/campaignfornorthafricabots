@@ -1,0 +1,109 @@
+{
+  "status": "assisted comparison, independent review pending",
+  "scope": "Section 2, replacement guide p. 91 and color fronts p. 182. Ten Pescatori entries and one competing Sibille entry. All backs are unsupplied. The extra tank is a catalog candidate only.",
+  "manifest_sha256": "653efb097726356a78a5ad689666a47d29cf7a3d971f2fc6fe0779bd0c4be414",
+  "readers": {
+    "a": "5a812c26b056595d13f2c7c2c9a9cf45324bd5870a9474310fe9301bd262639d",
+    "b": "d0f43a553307add71fb125b31c93e2b3c50f2c8848373c743c13190ceb0fe7f5"
+  },
+  "reader_commits": {
+    "a": "ac2f555340bfcb2fcb60db441313cc3011bb0328",
+    "b": "7f43e17e2ea3c7201901a69f1cbca0099d362b50"
+  },
+  "comparison": {
+    "positions": 11,
+    "fields_compared": 220,
+    "exact_matches": 203,
+    "differences": [
+      {
+        "ids": "all",
+        "sources": ["guide"],
+        "field": "ink_and_field",
+        "a": "black on white",
+        "b": "black ink on white field",
+        "finding": "Same monochrome description."
+      },
+      {
+        "ids": ["s02-r02-c06", "s02-r03-c05", "s02-r03-c06", "s02-r03-c07"],
+        "sources": ["front"],
+        "field": "stripe",
+        "a": "horizontal yellow stripe through value and symbol",
+        "b": "horizontal yellow-orange band through symbol",
+        "finding": "Both describe a horizontal band through the symbol. Retain the color and extent descriptions separately. Neither reader records stripes on the monochrome guide."
+      },
+      {
+        "ids": ["s02-r03-c05"],
+        "sources": ["front", "guide"],
+        "field": "lower_line",
+        "a": "–",
+        "b": "—",
+        "finding": "Both are a printed dash, independent under §4.22."
+      }
+    ],
+    "finding": "Within each reading, front and guide agree on every field except ink and the four HQ stripes. No material discrepancy required reopening a scan."
+  },
+  "basis": {
+    "setup": "data/rules/scenarios.txt",
+    "rules": ["64.3", "60.31", "59.2", "4.21", "4.22", "4.45"],
+    "key": "PDF pp. 7–8 identify engineering E, HQ parentheses, X infantry, dot artillery, size and parent line. The p. 147 Italian OA key and §4.45 give immediate assignment by indentation. A battalion can print its division below its regimental abbreviation.",
+    "oa": "4.44b",
+    "row_numbering": "One-based within each named formation, starting at its HQ. Wrapped equipment stays in the same row.",
+    "pescatori": "data/chart-readings/p148/assessment.json",
+    "amendments": {
+      "addendum-3-1": "PDF p. 45 distinguishes assigned formations from attached units.",
+      "counter-section-2A": "PDF p. 46 lists bare Libyan among missing HQ stripes. The catalog has Libyan at s02-r02-c18 outside this packet. Do not apply that name to any numbered 2 Libyan or infer a stripe on the artillery.",
+      "september": "data/external/sep1979-crosswalk.json items 009–014, 046, 110–111 change no identity here. Extra attachments remain distinct from assignments."
+    }
+  },
+  "pescatori": {
+    "setup_hex": "C3920",
+    "setup_line": 289,
+    "page": 148,
+    "paired": [
+      {"row": "1", "id": "s02-r03-c05", "designation": "2 Libyan", "code": "b", "assigned_to": null},
+      {"row": "2", "id": "s02-r03-c06", "designation": "3 Libyan", "code": "h", "assigned_to": "s02-r03-c05"},
+      {"row": "3", "id": "s02-r03-c08", "designation": "II/3L", "code": "x", "assigned_to": "s02-r03-c06"},
+      {"row": "4", "id": "s02-r03-c09", "designation": "VI/3L", "code": "x", "assigned_to": "s02-r03-c06"},
+      {"row": "5", "id": "s02-r03-c10", "designation": "VII/3L", "code": "x", "assigned_to": "s02-r03-c06"},
+      {"row": "6", "id": "s02-r03-c07", "designation": "4 Libyan", "code": "h", "assigned_to": "s02-r03-c05"},
+      {"row": "7", "id": "s02-r04-c01", "designation": "XIV/4L", "code": "x", "assigned_to": "s02-r03-c07"},
+      {"row": "8", "id": "s02-r04-c02", "designation": "XV/4L", "code": "x", "assigned_to": "s02-r03-c07"},
+      {"row": "9", "id": "s02-r04-c03", "designation": "XVI/4L", "code": "x", "assigned_to": "s02-r03-c07"},
+      {"row": "10", "id": "s02-r04-c04", "designation": "2 Libyan", "code": "jj", "assigned_to": "s02-r03-c05"}
+    ],
+    "catalog_only": {
+      "row": "11",
+      "id": "s02-r06-c10",
+      "designation": "IX(L)",
+      "code": "",
+      "toe": "",
+      "note": "a",
+      "attached_to": "s02-r03-c05",
+      "assigned_oa": {
+        "source": "data/charts/text/149.txt",
+        "formation": "Libyan Tank Command",
+        "row": "8",
+        "line": 11,
+        "parent_row": "7",
+        "parent": "Trvli",
+        "code": "k",
+        "note": "b"
+      },
+      "detached_from_hex": "C4321",
+      "detachment_line": 301,
+      "finding": "Count once. Tvl/LTC in §60.31, Trivoli at Bardia and Trvli in the p. 149 OCR refer to the original parent. No guide or color reading of this tank in the packet."
+    }
+  },
+  "sibille_comparison": {
+    "setup_hex": "C4020",
+    "setup_line": 287,
+    "source": "data/charts/text/148.txt",
+    "line": 34,
+    "row": "6",
+    "id": "s02-r02-c06",
+    "designation": "2 Libyan",
+    "code": "h",
+    "assigned_to_designation": "1 Libyan",
+    "finding": "The striped infantry III (2) is the 2nd Regiment HQ of the 1st Division. Pescatori has an independent striped infantry XX (5) with E and an unstriped artillery III 1 assigned to 2 Libyan."
+  }
+}

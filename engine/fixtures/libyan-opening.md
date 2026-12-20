@@ -6,17 +6,29 @@
 
 Use the [Italian OA key, p. 147](../../data/charts/text/147.txt), [Pescatori, p. 148 lines 40–58](../../data/charts/text/148.txt) and [Libyan Tank Command, p. 149 lines 1–21](../../data/charts/text/149.txt) with §§4.45–46. All arrive `D`. Basic morale is −2 on the division sheet and 0 on the tank command sheet. Keep those source ratings separate. `N` means maximum TOE. Only IX(L) is an extra **attachment** in the C3920 row.
 
-| Counter or component | Assigned parent | Provisional front in [counters.jsonl](../../data/semantic/counters.jsonl) | Code, strength and movement |
+| Counter or component | Assigned parent | Physical ID in [counters.jsonl](../../data/semantic/counters.jsonl) | Code, strength and movement |
 |---|---|---|---|
-| 2 Libyan infantry division HQE | Independent | `s02-r03-c05`? | `b`, N, engineering, CPA 30 before attachments. Maximum TOE illegible in OCR. |
+| 2 Libyan infantry division HQE | Independent | `s02-r03-c05` | `b`, N, engineering, CPA 30 before attachments. Maximum TOE illegible in OCR. |
 | 3 Libyan regimental HQ | 2 Libyan division | `s02-r03-c06` | `h`, 1 × 65/17 gun, CPA 20\* |
 | II/3L, VI/3L, VII/3L | 3 Libyan | `s02-r03-c08`, `s02-r03-c09`, `s02-r03-c10` | Each `x`, N = 5 infantry, CPA 10 on foot, close assault 1/1 per TOE |
 | 4 Libyan regimental HQ | 2 Libyan division | `s02-r03-c07` | `h`, 1 × 65/17 gun, CPA 20\* |
 | XIV/4L, XV/4L, XVI/4L | 4 Libyan | `s02-r04-c01`, `s02-r04-c02`, `s02-r04-c03` | Each `x`, N = 5 infantry, CPA 10 on foot, close assault 1/1 per TOE |
-| 2 Libyan artillery regiment | 2 Libyan division | `s02-r04-c04`? | `jj` on p. 148, 9 × 75/27 gun and 3 × 100/17 howitzer in **one** battalion equivalent, CPA 15 |
-| IX(L) tank battalion | Trvli / LTC | `s02-r06-c10` | `k`, 9 × CV 33, attached to 2 Libyan division. Weapon CPA 25, unstarred unit row 30. |
+| 2 Libyan artillery regiment | 2 Libyan division | `s02-r04-c04` | `jj` on p. 148, 9 × 75/27 gun and 3 × 100/17 howitzer in **one** battalion equivalent, CPA 15 |
+| IX(L) tank battalion | Trvli / LTC | `s02-r06-c10` (catalog only) | `k`, 9 × CV 33, attached to 2 Libyan division. Weapon CPA 25, unstarred unit row 30. |
 
-**Face and chart checks still needed.** Guide [p. 91, §2 OCR lines 52–57](../../data/ocr/091.txt) suggests a dash under row 3 column 5 and the division under row 4 column 4. The third `2 Libyan` denotes **1st Division’s 2nd Regiment** at C4020 (likely `s02-r02-c06`). Retain all three as competing matches pending parent, stripe, size, E and symbol checks on p. 91 and the corresponding p. 182 fronts. Section 2A on p. 46 names bare `Libyan` (compare `s02-r02-c18`), which cannot resolve the numbered labels. All fronts are unreviewed with no supplied reverse. Both p. 148 readings ([A](../../data/chart-readings/p148/a.json), [B](../../data/chart-readings/p148/b.json)) give `II/3L`, `VI/3L`, artillery code `jj` and attachment `IX(L)`. The IX(L) row leaves code and weapons blank. Use the [p. 149](../../data/charts/text/149.txt) tank command entry for its equipment. Separately check the `ij` reading of the 12-gun characteristics row, HQ `b` maximum and `k` CPA/star on [p. 136](../../data/charts/text/136.txt) and [pp. 169](../../data/charts/text/169.txt)–[170](../../data/charts/text/170.txt).
+### Which counter is 2 Libyan?
+
+[The S06 comparison](../../data/counters/readings/s02-libyan/assessment.json) links [eleven registered positions](../../data/counters/readings/s02-libyan/manifest.json) on the p. 91 guide and p. 182 fronts to ten Pescatori rows and one Sibille row. [Reader A](../../data/counters/readings/s02-libyan/a.json) and [reader B](../../data/counters/readings/s02-libyan/b.json) agree on the identifying marks. They describe dash length, stripe color and extent, and guide ink differently. Neither reader recorded HQ bands on the monochrome guide. Use [§§4.21–22](../../data/rulebook/rulebook.md#rule-4-21) for the symbols and parent line.
+
+| Physical ID | Marks on the color front | OA match |
+|---|---|---|
+| `s02-r03-c05` | Striped infantry, E, XX, (5), dash below | Independent division HQ, Pescatori row 1 at C3920 |
+| `s02-r04-c04` | Unstriped artillery dot, III, 1, `2 Libyan` below | Artillery regiment, Pescatori row 10 at C3920 |
+| `s02-r02-c06` | Striped infantry, III, (2), `1 Libyan` below | 2nd Regiment HQ, [Sibille row 6, line 34](../../data/charts/text/148.txt) at C4020 |
+
+Section 2A on p. 46 names bare `Libyan` (compare `s02-r02-c18`). It supplies no correction to a numbered label. **VI/3L** at `s02-r03-c09` prints infantry II, 1 and `2 Libyan` below. [Pescatori row 4](../../data/chart-readings/p148/assessment.json) assigns it to 3 Libyan in row 2. The lower line gives the division. Both OA readings ([A](../../data/chart-readings/p148/a.json), [B](../../data/chart-readings/p148/b.json)) agree on `II/3L`, `VI/3L`, artillery code `jj` and attachment `IX(L)`.
+
+**Remaining checks.** IX(L) lies outside these eleven pairs. Its physical ID comes from the catalog alone. Pescatori row 11 leaves code and weapons blank. Use the [p. 149 tank command row 8, line 11](../../data/charts/text/149.txt) for its equipment. No reverse was supplied for any of these pieces. The catalog review status remains unchanged. Run `.venv/bin/python -m unittest tests.test_libyan_counters` to recheck the links. Separately check the `ij` reading of the 12-gun characteristics row, HQ `b` maximum and `k` CPA/star on [p. 136](../../data/charts/text/136.txt) and [pp. 169](../../data/charts/text/169.txt)–[170](../../data/charts/text/170.txt).
 
 [§4.48, p. 172](../../data/chart-readings/p172/a.json), rows 1, 6, 9 and 10, gives fuel rate 1 each. The CV 33 has protection 1, BAR 2R, anti-armor 0 and close assault 1/2. The [assessed vulnerability cell](../../data/chart-readings/p172/assessment.json) is blank. Use weapon CPA 25 provisionally under §4.46. The 65/17, 75/27 and 100/17 give barrage 5, 6 and 8 and close assault 1/1, 1/1 and 1/0 respectively. All three have zero anti-armor in GT1 (75/27 double-star note). These guns have intrinsic transport (§3.4). The `h` star retains 20 despite the gun’s 15. Parent movement uses the slowest attached unit (§§3.32, 6.15). Ordinary artillery and HQ TOE are exempt from breakdown (§3.4 and p. 45 §21.11 addendum).
 
