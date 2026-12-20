@@ -31,6 +31,7 @@ pub mod logistics_clock;
 pub mod morale;
 pub mod movement;
 pub mod occupancy;
+pub mod opening_move;
 pub mod orders;
 pub mod ports;
 pub mod protocol;
