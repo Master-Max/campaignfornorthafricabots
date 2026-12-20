@@ -6,6 +6,7 @@
 pub mod air_stocks;
 pub mod first_line;
 pub mod opening_dumps;
+pub mod strength;
 
 use crate::board::{CampaignBoard, Grid};
 use crate::calendar::CampaignDate;
