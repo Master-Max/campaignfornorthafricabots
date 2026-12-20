@@ -9,6 +9,8 @@
 //! This ends at Force Assignment. No conclusion about later attacks,
 //! patrol eligibility, a repeated H.1 or remaining §48 work.
 
+pub mod continuation;
+
 use super::{Error, Journal, OpeningMove, Parent, Reject};
 use crate::{
     board::CampaignBoard,
