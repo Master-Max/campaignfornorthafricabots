@@ -568,3 +568,5 @@ fn journal_rebuilds_from_prior_decisions_and_rejects_forgery_before_clock_commit
     assert_eq!(h.record(), replay.record());
     assert_eq!(replay_clock, c);
 }
+
+mod breakdown_cases;

@@ -3,7 +3,8 @@
 //! C3721 → C3821 only. See fixtures/opening-stack.md. Earlier §48 work
 //! including Air is certified by the host. No §8.23 repeat qualification,
 //! Reaction, combat, additional road users at origin or village capacity
-//! ruling. Stop at joint H.2, with both confirmations still outstanding.
+//! ruling. H.1 ends at joint H.2. Separate host confirmations take the
+//! live state to H.3.a, without making position decisions for either side.
 //!
 //! Provisional §§49.13, 49.16, 53.11 ruling (fixtures/opening-funding.md).
 //! Charge whole groups per segment despite the fractional p106 chart.
@@ -17,8 +18,10 @@
 //! authenticated owner. Opening manifests and journals are evidence, never
 //! extra spendable balances. The returned state supersedes those manifests.
 
+mod settlement;
 mod supplies;
 pub use crate::occupancy::opening::Approach;
+pub use settlement::{BreakdownView, Journal, NoDraw, Settlement, TruckFinding};
 pub use supplies::{Cargo, Loads};
 
 use crate::{
@@ -169,6 +172,9 @@ pub enum Error {
     WrongWindow,
     InvalidSetup,
     ReplayMismatch,
+    /// The frozen inputs do not support bypassing a required roll.
+    DrawRequired,
+    Unconfirmed,
 }
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -179,7 +185,7 @@ pub struct OpeningMove<'a> {
     clock: FullClock,
     facts: Facts,
     start: View,
-    record: Option<Record>,
+    journal: Option<Journal>,
 }
 
 pub struct Seat<'a, 's> {
@@ -245,7 +251,7 @@ impl<'s> OpeningMove<'s> {
             clock: *clock,
             facts,
             start,
-            record: None,
+            journal: None,
         })
     }
 
@@ -257,7 +263,7 @@ impl<'s> OpeningMove<'s> {
     }
 
     pub fn record(&self) -> Option<&Record> {
-        self.record.as_ref()
+        self.journal.as_ref().map(|j| &j.movement)
     }
 
     pub fn replay(
@@ -285,9 +291,9 @@ impl<'s> OpeningMove<'s> {
 impl Seat<'_, '_> {
     pub fn view(&self) -> &View {
         self.host
-            .record
+            .journal
             .as_ref()
-            .map_or(&self.host.start, |r| &r.receipt.after)
+            .map_or(&self.host.start, Journal::live)
     }
 
     pub fn submit(&mut self, order: Order) -> Result<Receipt, Reject> {
@@ -315,7 +321,7 @@ impl Seat<'_, '_> {
             spent_fp: after.rnf.spent_fp + after.rha.spent_fp,
             after,
         };
-        self.host.record = Some(Record {
+        self.host.journal = Some(Journal::new(Record {
             opening: *self.clock,
             facts: self.host.facts.clone(),
             before: self.host.start.clone(),
@@ -324,7 +330,7 @@ impl Seat<'_, '_> {
             departures: board.journal().to_vec(),
             step,
             receipt: receipt.clone(),
-        });
+        }));
         *self.clock = clock;
         self.host.clock = clock;
         Ok(receipt)
@@ -464,18 +470,20 @@ impl Unit {
         }
         // §21.11 excludes the guns. §54.2 ‡ adds one BP per non-road
         // entry for Lights. Neither approach reaches a playable 2L column.
-        for (group, extra) in [(&mut self.lights, 2), (&mut self.mediums, 0)] {
+        for (group, size) in [
+            (&mut self.lights, Truck::Light),
+            (&mut self.mediums, Truck::Medium),
+        ] {
             if let Some(t) = group {
                 t.allowance = t
                     .allowance
                     .spend(Action::OwnVoluntaryMove, cp)
                     .map_err(|_| Reject)?;
-                t.stage = t
-                    .stage
-                    .stop(cost.half_bp + extra)
-                    .and_then(|s| s.resolve(None))
+                // Project the cumulative BP for the owner at the stop. A
+                // payable roll is outside this one-edge opening.
+                t.stage = settlement::truck_stop(t.stage, size, cost)
                     .map_err(|_| Reject)?
-                    .next;
+                    .0;
             }
         }
         Ok(())
