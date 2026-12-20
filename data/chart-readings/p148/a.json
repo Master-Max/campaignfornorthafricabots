@@ -1,0 +1,28 @@
+{
+  "reader": "a",
+  "page": 148,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "52ceeabff100d7be8042c3246ed29c3b7065743683a1b8722f86326a7d765edc",
+  "charts": {
+    "4.44b": {
+      "title": "2nd Libyan (Pescatori) Infantry Division",
+      "groups": [],
+      "columns": ["Notes", "Unit", "Counter Abbreviation", "ID Code", "TOE & Weapon System(s)", "Arrives"],
+      "rows": [
+        ["", "2nd Libyan Infantry HQᴱ", "2 Libyan", "b", "N", "D"],
+        ["", " 3rd Libyan Regt HQ", "3 Libyan", "h", "1 × 65/17", "D"],
+        ["", "  II Libyan Bn", "II/3L", "x", "N", "D"],
+        ["", "  VI Libyan Bn", "VI/3L", "x", "N", "D"],
+        ["", "  VII Libyan Bn", "VII/3L", "x", "N", "D"],
+        ["", " 4th Libyan Regt HQ", "4 Libyan", "h", "1 × 65/17 Gun", "D"],
+        ["", "  XIV Libyan Bn", "XIV/4L", "x", "N", "D"],
+        ["", "  XV Libyan Bn", "XV/4L", "x", "N", "D"],
+        ["", "  XVI Libyan Bn", "XVI/4L", "x", "N", "D"],
+        ["", " 2nd Libyan Artillery Regt", "2 Libyan", "jj", "9 × 75/27 Gun, 3 × 100/17 Howitzer", "D"],
+        ["a", " IX(L) Tank Bn", "IX(L)", "", "", "D"]
+      ],
+      "notes": ["Basic Morale: −2", "Notes: a = IX(L) is officially part of the Libyan Tank Command. It begins the campaign attached to the 2nd Libyan."],
+      "uncertainties": ["Row 1, column 2: superscript E may be a footnote or symbol.", "Row 3, column 5: isolated dot near right edge appears to be a printing artifact and is omitted."]
+    }
+  }
+}
