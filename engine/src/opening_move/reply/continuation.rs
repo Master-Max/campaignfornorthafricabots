@@ -8,6 +8,7 @@
 //! until directional control, ammunition and Reaction are adjudicated.
 //! No J work, second combat, patrol ruling or general repeat permission.
 
+pub mod frontier;
 pub mod handover;
 
 use super::*;
