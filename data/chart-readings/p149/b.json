@@ -1,0 +1,128 @@
+{
+  "reader": "b",
+  "page": 149,
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "d17137b0737d785f7e391fed3a7ff54f31e62faa4db29d4e7228b0d5bc352dc3",
+  "charts": {
+    "4.44b": {
+      "title": "The Libyan Tank Command (Babini Gruppo Corazzato) (a)",
+      "groups": [],
+      "columns": [
+        "Notes",
+        "Unit",
+        "Counter Abbreviation",
+        "ID Code",
+        "TOE & Weapon System(s)",
+        "Arrives"
+      ],
+      "rows": [
+        [
+          "",
+          "Libyan Tank Command HQ",
+          "LTC",
+          "d",
+          "1×M11/39",
+          "D"
+        ],
+        [
+          "",
+          "  Aresca (1st) Regt HQ",
+          "Aresca",
+          "d",
+          "1×CV33",
+          "D"
+        ],
+        [
+          "",
+          "    XXI(L) Tank Bn",
+          "XXI(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "b",
+          "    LXII(L) Tank Bn",
+          "LXII(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "b",
+          "    LXIII(L) Tank Bn",
+          "LXIII(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "b",
+          "    I(M) Tank Bn",
+          "I(M)",
+          "l",
+          "7×M11/39",
+          "D"
+        ],
+        [
+          "",
+          "  Trivioli (2nd) Regt HQ",
+          "Trvli",
+          "d",
+          "1×CV33",
+          "D"
+        ],
+        [
+          "b",
+          "    IX(L) Tank Bn",
+          "IX(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "",
+          "    XX(L) Tank Bn",
+          "XX(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "c",
+          "    LX(L) Tank Bn",
+          "LX(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "",
+          "    LXI(L) Tank Bn",
+          "LXI(L)",
+          "k",
+          "9×CV33",
+          "D"
+        ],
+        [
+          "b",
+          "    II(M) Tank Bn",
+          "II(M)",
+          "l",
+          "7×M11/39",
+          "D"
+        ]
+      ],
+      "notes": [
+        "Basic Morale: 0",
+        "a = This was the original Italian ‘Armored Division.’ However, it operated as such on paper only. Most of the time the individual tank battalions were attached elsewhere.",
+        "b = Attached elsewhere at the start of CNA. They are deployed as part (attached) to the following divisions: II(M) = Maletti; IX(L) = 2nd Libyan Infantry Division; I(M) = 1st CCNN; LXII(L) = 62 Marmarica; and the LXIII(L) = 63 Cirene.",
+        "c = One company began the campaign attached to the Maletti."
+      ],
+      "uncertainties": [
+        "ID code for I(M) and II(M) appears to be lowercase l.",
+        "A small mark before XX(L) appears to be a scan blemish, not a note."
+      ]
+    }
+  }
+}
