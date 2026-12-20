@@ -54,6 +54,14 @@ fn resume(host: &mut FollowUp<'_, '_>) {
     assert_eq!(host.audit(), restored.audit());
     for side in [Axis, Commonwealth] {
         assert_eq!(host.view(side), restored.view(side));
+        for parent in [Rnf, Rha] {
+            let current = host.current_ammo(side, parent);
+            assert_eq!(current, restored.current_ammo(side, parent));
+            assert_eq!(
+                current.is_some(),
+                side == Commonwealth && saved.combat.position.ammunition.is_some()
+            );
+        }
     }
     *host = restored;
     assert!(host.seat(Axis).is_none());
@@ -140,6 +148,7 @@ fn fuel_assignment_and_goals_drive_the_cycle_and_each_departure() {
             keep_empty: points(0, 0),
         },
         SPLIT,
+        Reading::RetainXxi,
         Continuity::UNCHANGED,
     )
     .unwrap();
@@ -414,11 +423,132 @@ fn same_paid_repeat_cannot_replace_the_first_supply_orders() {
                 assert_eq!(first_stop.hex(Rha), "C3821");
                 assert_eq!(first_stop.personal.unwrap().rha[0], [2, 1]);
             }
+            let mut alternate = other.follow_up(&substitute, QUIET).unwrap();
+            choose_cycle(&mut alternate);
+            assert_eq!(act(&mut alternate, goal).action, choice);
+            if choice == Repeat {
+                assert_eq!(act(&mut alternate, goal).action, Move(Rha));
+            }
+            assert_eq!(host.save().terminal, alternate.save().terminal);
+            assert_eq!(host.view(Axis), alternate.view(Axis));
+            assert_ne!(
+                host.current_ammo(Commonwealth, Rha),
+                alternate.current_ammo(Commonwealth, Rha)
+            );
+            assert!(host.restore(&alternate.save()).is_none());
             let mut swapped = host.save();
             assert_eq!(swapped.combat, saved);
-            swapped.combat = substitute.clone();
+            swapped.combat.position.prefix.reading = Reading::AttachXx;
             assert!(host.restore(&swapped).is_none());
             resume(&mut host);
+        }
+    }
+}
+
+// First-stop quantities stay private and fixed in this quiet branch. Physical
+// separation matters even for empty Lights and a TOE carrying no ammunition.
+#[test]
+fn observe_personal_and_truck_ammunition_after_each_authenticated_stop() {
+    use demo::ammo::Goal::*;
+    let all = deploy(SPLIT);
+    let split = Opening::prepare(
+        points(0, 3),
+        DutyGoal::Lift {
+            keep_empty: points(0, 0),
+        },
+        SPLIT,
+        Reading::AttachXx,
+        Continuity::UNCHANGED,
+    )
+    .unwrap();
+    let only = |parent| RepeatGoal {
+        only: Some(parent),
+        ..PAIR
+    };
+    for (carrier, fuel, goal, arrivals) in [
+        (Rnf, 20, PAIR, vec![]),
+        (Rha, 20, PAIR, vec![Rnf]),
+        (Rnf, 35, PAIR, vec![Rha, Rnf]),
+        (Rha, 35, PAIR, vec![Rnf, Rha]),
+        (Rnf, 35, only(Rnf), vec![Rnf]),
+        (Rha, 35, only(Rha), vec![Rha]),
+    ] {
+        let (opening, mut loads) = if carrier == Rnf {
+            (&all, facts(Rnf, 11, 6))
+        } else {
+            (&split, facts(Rha, 4, 13))
+        };
+        loads.loads.fuel.as_mut().unwrap().points = fuel;
+        for plan in [Empty, Retain, BothClose, AntiArmor] {
+            let run = opening
+                .open_with_ammo(&loads, Provision::EMPTY, plan, Commonwealth)
+                .unwrap();
+            let mut combat = reply_host::window_from_run(run, Eligibility::CLEAR, Axis, BOTH);
+            policy::respond(combat.seat(Axis).unwrap(), ReplyGoal { reserve_cp: 9 }).unwrap();
+            let saved = combat.save();
+            let mut host = combat.follow_up(&saved, QUIET).unwrap();
+            let (_, left, issue) = ammo::expected(plan);
+            let check = |host: &FollowUp<'_, '_>, moved: &[Parent]| {
+                assert_eq!(host.save().combat, saved);
+                for parent in [Rnf, Rha] {
+                    assert!(host.current_ammo(Axis, parent).is_none());
+                    let current = host.current_ammo(Commonwealth, parent).unwrap();
+                    assert_eq!(
+                        current.hex,
+                        if moved.contains(&parent) {
+                            "C3720"
+                        } else {
+                            "C3821"
+                        }
+                    );
+                    assert_eq!(
+                        current.lights,
+                        left.map(|n| (parent == carrier).then_some(n))
+                    );
+                    let toes = match parent {
+                        Rnf => issue.rnf.as_slice(),
+                        Rha => issue.rha.as_slice(),
+                    };
+                    assert_eq!(
+                        current.personal,
+                        toes.iter().map(|[a, b]| a + b).collect::<Vec<_>>()
+                    );
+                    assert_eq!(
+                        saved
+                            .position
+                            .ammunition
+                            .as_ref()
+                            .unwrap()
+                            .first_stop
+                            .hex(parent),
+                        "C3821"
+                    );
+                }
+            };
+            check(&host, &[]);
+            choose_cycle(&mut host);
+            check(&host, &[]);
+            if arrivals.is_empty() {
+                assert_eq!(act(&mut host, goal).action, Finish);
+                check(&host, &[]);
+                continue;
+            }
+            assert_eq!(act(&mut host, goal).action, Repeat);
+            check(&host, &[]);
+            for (i, &parent) in arrivals.iter().enumerate() {
+                let prior = host.save();
+                assert_eq!(act(&mut host, goal).action, Move(parent));
+                assert_eq!(host.save().terminal, prior.terminal);
+                assert!(host.restore(&prior).is_none());
+                check(&host, &arrivals[..=i]);
+            }
+            assert_eq!(act(&mut host, goal).action, Done);
+            check(&host, &arrivals);
+            certify(
+                &mut host,
+                Input::Complete(Work::Movement { reacting: Axis }),
+            );
+            check(&host, &arrivals);
         }
     }
 }

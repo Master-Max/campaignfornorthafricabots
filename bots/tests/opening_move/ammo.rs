@@ -9,7 +9,7 @@ use demo::ammo::{
     Goal::{self as AmmoGoal, *},
 };
 
-fn expected(goal: AmmoGoal) -> (u32, [u32; 2], Issue) {
+pub(super) fn expected(goal: AmmoGoal) -> (u32, [u32; 2], Issue) {
     let mut issue = Issue::default();
     let (initial, left) = match goal {
         Empty => (0, [0, 0]),
@@ -81,6 +81,7 @@ fn both_seal_orders_keep_each_load_with_its_actual_parent_and_charge_only_moveme
             keep_empty: points(0, 0),
         },
         SPLIT,
+        Reading::RetainXxi,
         Continuity::UNCHANGED,
     )
     .unwrap();
@@ -208,6 +209,7 @@ fn passenger_bookings_and_failed_moves_never_create_ammunition_at_a_stop() {
             keep_empty: points(0, 0),
         },
         KEEP,
+        Reading::RetainXxi,
         Continuity::UNCHANGED,
     )
     .unwrap();

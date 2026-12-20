@@ -24,6 +24,7 @@ use cna_engine::{
         first_line::{self, FirstLineLedger, Points},
         libyan_deployment as libya,
         strength::{Duty, OpeningStrength},
+        tank_command::Reading,
         Setup,
     },
     weather::Weather,
@@ -133,6 +134,39 @@ pub mod policy {
             .collect();
         records.sort_by_key(|r| r.front());
         records
+    }
+
+    /// Query the signed-off roster without choosing a reading or assuming
+    /// that an attached battalion is an additional independent counter.
+    /// At and Attached refer to the main row. The note c company remains
+    /// on LX(L) via company_attached_to, with no separate TOE estimate.
+    #[derive(Clone, Copy, Debug)]
+    pub enum TankFocus<'a> {
+        Assigned(&'a str),
+        Attached(&'a str),
+        At(&'a str),
+        Unplaced,
+    }
+
+    pub fn tanks<'a>(
+        seat: &Observation<'a>,
+        goal: TankFocus<'_>,
+    ) -> Option<Vec<&'a setup::tank_command::Entry<'a>>> {
+        let command = seat.tanks?;
+        Some(
+            command
+                .entries
+                .iter()
+                .filter(|entry| match goal {
+                    TankFocus::Assigned(parent) => entry.assigned_to == Some(parent),
+                    TankFocus::Attached(parent) => {
+                        entry.attached_to.is_some_and(|r| r.name == parent)
+                    }
+                    TankFocus::At(hex) => entry.hex == Some(hex),
+                    TankFocus::Unplaced => entry.hex.is_none(),
+                })
+                .collect(),
+        )
     }
 
     /// Independent inventory for later checks only. No funds, eligibility
@@ -379,6 +413,7 @@ pub fn facts(carrier: Parent, rnf_water: u16, rha_water: u16) -> Facts {
 
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Prefix {
+    pub reading: Reading,
     pub deployment: Vec<(Side, libya::Order)>,
     pub frozen: libya::View,
     pub continuity: Continuity,
@@ -390,6 +425,7 @@ pub struct Prefix {
 }
 
 pub struct Opening {
+    reading: Reading,
     setup: Setup,
     division: libya::Ledger,
     ledger: FirstLineLedger,
@@ -409,6 +445,7 @@ impl Opening {
         rnf: Points,
         duty: DutyGoal,
         goal: policy::DeploymentGoal,
+        reading: Reading,
         continuity: Continuity,
     ) -> Option<Self> {
         let setup = Setup::opening().ok()?;
@@ -426,6 +463,7 @@ impl Opening {
         let mut strength = OpeningStrength::opening(&setup, &ledger).unwrap();
         stack::select_duty(strength.seat(Commonwealth).unwrap(), duty).unwrap()?;
         Some(Self {
+            reading,
             setup,
             division,
             ledger,
@@ -453,6 +491,7 @@ fn main() {
             minimum_third_toe: 10,
             seek_foot: true,
         },
+        Reading::RetainXxi,
         Continuity::UNCHANGED,
     )
     .unwrap();
@@ -503,6 +542,20 @@ fn main() {
     println!("Private Commonwealth GT1/1. RNF {:?}, RHA {:?}, {} FP and {} water left. H.2 {:?}. Next {:?}. Replay matched.",
         v.hex(Rnf),v.hex(Rha),v.fuel.unwrap().points,v.water.points,owner.trucks.unwrap(),owner.clock.required);
     let axis = host.observe(&mut clock, Axis).unwrap();
+    use policy::TankFocus::*;
+    for goal in [
+        Assigned("Aresca"),
+        Attached("Aresca Regt"),
+        At("C3919"),
+        Unplaced,
+    ] {
+        let rows = policy::tanks(&axis, goal).unwrap();
+        println!(
+            "Private Axis {:?} {goal:?} command rows {:?}",
+            axis.tanks.unwrap().reading,
+            rows.iter().map(|r| r.abbreviation).collect::<Vec<_>>()
+        );
+    }
     use policy::Focus::*;
     for focus in [Independent, InfantryBattalions, Guns, Armor] {
         let records = policy::inspect(&axis, focus);
@@ -581,6 +634,10 @@ fn main() {
         let order = policy::follow(seat, goal).unwrap();
         println!("Private Commonwealth {:?}", order.action);
         host = host.restore(&host.save()).unwrap();
+        for parent in [Rnf, Rha] {
+            let current = host.current_ammo(Commonwealth, parent).unwrap();
+            println!("Private Commonwealth {parent:?} current {current:?}");
+        }
     }
     if let fc::Required::Host(work @ Work::Movement { .. }) = host.clock().required {
         host.certify((host.clock().revision, Input::Complete(work)), true)

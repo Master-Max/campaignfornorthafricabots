@@ -11,7 +11,11 @@ use cna_engine::{
         reply, BreakdownView, Error, Facts, Journal, OpeningMove, Order, Receipt, Record, Reject,
         TruckFinding, View,
     },
-    setup::{first_line::FirstLineLedger, strength::OpeningStrength},
+    setup::{
+        first_line::FirstLineLedger,
+        strength::OpeningStrength,
+        tank_command::{self, TankCommand},
+    },
     stacking::{Occupant, Position, Unit},
 };
 
@@ -48,6 +52,7 @@ impl Continuity {
 pub struct Observation<'a> {
     pub clock: fc::View,
     pub map: Vec<libya::MapStack>,
+    pub tanks: Option<&'a tank_command::View<'a>>,
     pub axis: Option<&'a libya::View>,
     pub separate_foot: Option<&'a cna_engine::setup::Record>,
     pub commonwealth: Option<View>,
@@ -60,6 +65,7 @@ pub struct Observation<'a> {
 pub struct Run<'a> {
     opening: &'a Opening,
     start: reply::Start<'a>,
+    command: TankCommand<'a>,
     prefix: Prefix,
     initial: FullClock,
     movement: OpeningMove<'a>,
@@ -134,6 +140,7 @@ impl<'a> Run<'a> {
     fn new(
         opening: &'a Opening,
         start: reply::Start<'a>,
+        command: TankCommand<'a>,
         prefix: Prefix,
         initial: FullClock,
         movement: OpeningMove<'a>,
@@ -142,6 +149,7 @@ impl<'a> Run<'a> {
         Self {
             opening,
             start,
+            command,
             prefix,
             initial,
             movement,
@@ -239,6 +247,7 @@ impl<'a> Run<'a> {
         Some(Observation {
             clock: clock.view(),
             map,
+            tanks: self.command.view(authenticated).ok(),
             axis: (authenticated == Axis).then_some(frozen.axis()),
             separate_foot: frozen.separate_foot().filter(|_| authenticated == Axis),
             commonwealth: owner.then_some(units),
@@ -280,7 +289,10 @@ impl<'a> Run<'a> {
         if self.save(terminal)? != *saved {
             return None;
         }
-        let (ledger, strength) = self.opening.check_setup(&saved.prefix)?;
+        let (ledger, strength, command) = self.opening.check_setup(&saved.prefix)?;
+        if command != self.command {
+            return None;
+        }
         let mut clock = FullClock::replay(saved.prefix.rules, &saved.prefix.steps).ok()?;
         if clock != self.initial {
             return None;
@@ -303,6 +315,7 @@ impl<'a> Run<'a> {
             Self::new(
                 self.opening,
                 self.start,
+                command,
                 self.prefix.clone(),
                 self.initial,
                 movement,
@@ -316,7 +329,7 @@ impl<'a> Run<'a> {
     /// record, previous order or sequence of seals is accepted here.
     pub fn into_reply(self, clock: FullClock, findings: Eligibility) -> Result<Combat<'a>, Error> {
         let position = self.save(&clock).ok_or(Error::WrongWindow)?;
-        let facts = findings.certify(self.prefix.supply);
+        let facts = findings.certify(self.prefix.supply, &self.command);
         let live = reply::Reply::open(
             self.start,
             &self.movement,
@@ -328,6 +341,7 @@ impl<'a> Run<'a> {
             opening: self.opening,
             start: self.start,
             position,
+            findings,
             facts,
             live,
             clock,
@@ -422,6 +436,8 @@ impl Opening {
         let mut clock = FullClock::new(rules);
         let start = reply::Start::bind(rules, &clock, &self.division)?;
         let deployment = self.division.completed().ok_or(Error::InvalidSetup)?;
+        let command = TankCommand::opening(&self.setup, deployment, self.reading)
+            .map_err(|_| Error::InvalidSetup)?;
         if deployment.separate_foot().is_none() && provision != Provision::EMPTY {
             return Err(Error::InvalidSetup);
         }
@@ -441,6 +457,7 @@ impl Opening {
             None
         };
         let mut prefix = Prefix {
+            reading: self.reading,
             deployment: self.division.journal().to_vec(),
             frozen: deployment.axis().clone(),
             continuity: self.continuity,
@@ -494,13 +511,19 @@ impl Opening {
             }
         }
         let movement = OpeningMove::open(&self.setup, &clock, &self.ledger, &self.strength, facts)?;
-        Ok(Run::new(self, start, prefix, clock, movement, ammunition))
+        Ok(Run::new(
+            self, start, command, prefix, clock, movement, ammunition,
+        ))
     }
 
     // Re-execute authenticated setup orders, never the policies. Identical
     // final totals are insufficient to authenticate the individual grants.
-    fn check_setup(&self, p: &Prefix) -> Option<(FirstLineLedger, OpeningStrength)> {
-        if self.division.journal() != p.deployment
+    fn check_setup(
+        &self,
+        p: &Prefix,
+    ) -> Option<(FirstLineLedger, OpeningStrength, TankCommand<'_>)> {
+        if self.reading != p.reading
+            || self.division.journal() != p.deployment
             || self.ledger.journal() != p.grants
             || self.strength.journal() != p.duties
             || self.continuity != p.continuity
@@ -513,10 +536,17 @@ impl Opening {
         {
             return None;
         }
+        // Compare the reconstruction, then retain references to the original
+        // sealed roster (especially IX), never to a cloned deployment.
+        let command =
+            TankCommand::opening(&self.setup, self.division.completed()?, self.reading).ok()?;
+        if command != TankCommand::opening(&self.setup, division.completed()?, p.reading).ok()? {
+            return None;
+        }
         let ledger = FirstLineLedger::replay(&self.setup, &p.grants).ok()?;
         let strength = OpeningStrength::replay(&self.setup, &ledger, &p.duties).ok()?;
         strength.completed()?;
-        Some((ledger, strength))
+        Some((ledger, strength, command))
     }
 }
 
@@ -599,22 +629,23 @@ impl Eligibility {
         extra_battalions: 0,
     };
 
-    fn certify(self, supply: Option<Evidence>) -> reply::Facts {
+    fn certify(self, supply: Option<Evidence>, command: &TankCommand<'_>) -> reply::Facts {
+        // Conditional capacity cases only. These IDs have no verified
+        // fronts, so the engine omits them from the public counters.
+        let extras: Vec<_> = (0..self.extra_battalions)
+            .map(|i| Member {
+                id: format!("aresca-extra-{i}"),
+                hex: "C3919".into(),
+                occupant: Occupant {
+                    unit: Unit::Battalion,
+                    position: Position::OffRoute,
+                },
+            })
+            .collect();
         reply::Facts {
             unchanged: true,
-            one_retained: true,
-            // Conditional capacity cases only. These IDs have no verified
-            // fronts, so the engine omits them from the public counters.
-            extras: (0..self.extra_battalions)
-                .map(|i| Member {
-                    id: format!("aresca-extra-{i}"),
-                    hex: "C3919".into(),
-                    occupant: Occupant {
-                        unit: Unit::Battalion,
-                        position: Position::OffRoute,
-                    },
-                })
-                .collect(),
+            one_retained: command.one_retained(&extras),
+            extras,
             clear: true,
             no_local_barrage: true,
             other_retreats_complete: true,
@@ -641,6 +672,7 @@ pub struct Combat<'a> {
     opening: &'a Opening,
     start: reply::Start<'a>,
     position: Saved,
+    findings: Eligibility,
     facts: reply::Facts,
     live: reply::Reply<'a>,
     clock: FullClock,
@@ -693,32 +725,23 @@ impl<'a> Combat<'a> {
 
     /// Authenticate the H.3.d checkpoint before opening the next decision.
     /// Equal truck totals cannot replace the setup journal of this game.
-    pub fn continue_from(
+    pub fn follow_up(
         &self,
         saved: &Recorded,
         facts: reply::continuation::Facts,
-    ) -> Result<(FullClock, reply::continuation::Continuation<'a>), Error> {
+    ) -> Result<FollowUp<'_, 'a>, Error> {
         let checked = self.restore(saved).ok_or(Error::ReplayMismatch)?;
-        let next = reply::continuation::Continuation::open(
+        let live = continuation::Continuation::open(
             checked.live,
             &checked.clock,
             &self.opening.ledger,
             &self.opening.strength,
             facts,
         )?;
-        Ok((checked.clock, next))
-    }
-
-    pub fn follow_up(
-        &self,
-        saved: &Recorded,
-        facts: continuation::Facts,
-    ) -> Result<FollowUp<'_, 'a>, Error> {
-        let (clock, live) = self.continue_from(saved, facts)?;
         Ok(FollowUp {
             combat: self,
             facts,
-            clock,
+            clock: checked.clock,
             live,
         })
     }
@@ -737,7 +760,14 @@ impl<'a> Combat<'a> {
         {
             return None;
         }
-        let (ledger, strength) = self.opening.check_setup(&saved.position.prefix)?;
+        let (ledger, strength, command) = self.opening.check_setup(&saved.position.prefix)?;
+        if self
+            .findings
+            .certify(saved.position.prefix.supply.clone(), &command)
+            != saved.facts
+        {
+            return None;
+        }
         if saved.position.ammunition.is_some() {
             saved.position.replay_ammo(
                 self.opening
@@ -766,6 +796,7 @@ impl<'a> Combat<'a> {
             opening: self.opening,
             start: self.start,
             position: self.position.clone(),
+            findings: self.findings,
             facts: self.facts.clone(),
             live,
             clock: self.clock,
@@ -799,6 +830,15 @@ impl<'a> FollowUp<'_, 'a> {
         self.live
             .view(&self.clock, authenticated)
             .expect("host clock")
+    }
+
+    /// Quiet continuation only. The historical quantities remain unchanged.
+    /// Live occupancy includes accepted individual stops even at equal clocks.
+    /// No pooled stock, combat access or movement permission follows.
+    pub fn current_ammo(&self, authenticated: Side, parent: Parent) -> Option<ammo::Inventory<'_>> {
+        let own = self.view(authenticated).commonwealth?;
+        let archive = &self.combat.position.ammunition.as_ref()?.first_stop;
+        ammo::inventory(archive, parent, own.hex(parent)?)
     }
 
     pub fn seat(&mut self, authenticated: Side) -> Option<continuation::Seat<'_, 'a>> {

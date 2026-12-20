@@ -90,7 +90,7 @@ pub fn act(mut seat: Seat<'_, '_>, goal: Goal) -> Result<(), Reject> {
     seat.submit(choose(seat.view(), goal).ok_or(Reject)?)
 }
 
-/// Inventory at first H.1 only. Keep every TOE and Light separate.
+/// Parent inventory at the supplied stop. Keep every TOE and Light separate.
 /// A zero amount on an assigned Light differs from no such truck.
 #[derive(Debug, Eq, PartialEq)]
 pub struct Inventory<'a> {
@@ -101,13 +101,17 @@ pub struct Inventory<'a> {
 
 pub fn first_stop<'a>(observation: &Observation<'a>, parent: Parent) -> Option<Inventory<'a>> {
     let view = observation.first_stop_ammo?;
+    inventory(view, parent, view.hex(parent))
+}
+
+pub(super) fn inventory<'a>(view: &View, parent: Parent, hex: &'a str) -> Option<Inventory<'a>> {
     let issue = view.personal?;
     let toes = match parent {
         Rnf => issue.rnf.as_slice(),
         Rha => issue.rha.as_slice(),
     };
     Some(Inventory {
-        hex: view.hex(parent),
+        hex,
         personal: toes.iter().map(|[a, b]| a + b).collect(),
         lights: view
             .lights?

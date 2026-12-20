@@ -5,6 +5,8 @@ mod ammo;
 mod demo;
 #[path = "opening_move/repeat.rs"]
 mod repeat;
+#[path = "opening_move/tanks.rs"]
+mod tanks;
 
 use cna_engine::{
     allowance::{Action, Allowance},
@@ -16,7 +18,7 @@ use cna_engine::{
         Parent::{Rha, Rnf},
         Record, Reject, TruckFinding,
     },
-    setup::{libyan_deployment as libya, strength::Duty, Placement, Setup},
+    setup::{libyan_deployment as libya, strength::Duty, tank_command::Reading, Placement, Setup},
     stacking::{
         Occupant,
         Position::{OffRoute, OnRoute},
@@ -68,6 +70,7 @@ fn deploy(goal: DeploymentGoal) -> Opening {
             keep_empty: points(5, 2),
         },
         goal,
+        Reading::RetainXxi,
         Continuity::UNCHANGED,
     )
     .unwrap()
@@ -173,9 +176,30 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
     let lift = DutyGoal::Lift {
         keep_empty: points(0, 0),
     };
-    assert!(Opening::prepare(points(0, 2), lift, KEEP, Continuity::UNCHANGED).is_none());
-    assert!(Opening::prepare(points(5, 0), lift, KEEP, Continuity::UNCHANGED).is_none());
-    let split = Opening::prepare(points(0, 3), lift, KEEP, Continuity::UNCHANGED).unwrap();
+    assert!(Opening::prepare(
+        points(0, 2),
+        lift,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED
+    )
+    .is_none());
+    assert!(Opening::prepare(
+        points(5, 0),
+        lift,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED
+    )
+    .is_none());
+    let split = Opening::prepare(
+        points(0, 3),
+        lift,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED,
+    )
+    .unwrap();
     assert_eq!(
         split.duties(),
         [(Commonwealth, Duty::CarryRnf(points(0, 3)))]
@@ -187,13 +211,27 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
     assert_eq!(v.rha.assigned, points(5, 2));
     assert_eq!(v.fuel.unwrap().points, 3);
     assert_eq!(v.hex(v.water.parent), Some("C3821"));
-    let mixed = Opening::prepare(points(2, 2), lift, KEEP, Continuity::UNCHANGED).unwrap();
+    let mixed = Opening::prepare(
+        points(2, 2),
+        lift,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED,
+    )
+    .unwrap();
     let r = practice(&mixed, facts(Rha, 5, 12), BOTH).unwrap();
     assert_eq!(r.receipt.after.rnf.carrying_rnf, points(2, 2));
     assert_eq!(r.receipt.spent_fp, 16);
     // A full lift that leaves too few Lights for the certified loads
     // cannot turn passenger places into extra supply capacity.
-    let mixed = Opening::prepare(points(4, 1), lift, KEEP, Continuity::UNCHANGED).unwrap();
+    let mixed = Opening::prepare(
+        points(4, 1),
+        lift,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED,
+    )
+    .unwrap();
     assert_eq!(
         mixed.duties(),
         [(Commonwealth, Duty::CarryRnf(points(4, 1)))]
@@ -285,7 +323,14 @@ fn issued_water_actual_fuel_and_eligibility_constrain_the_priority_goal() {
 
 #[test]
 fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
-    let foot = Opening::prepare(points(0, 0), DutyGoal::Foot, KEEP, Continuity::UNCHANGED).unwrap();
+    let foot = Opening::prepare(
+        points(0, 0),
+        DutyGoal::Foot,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED,
+    )
+    .unwrap();
     let mut together = facts(Rha, 1, 16);
     together.destination = traffic(4);
     let r = practice(&foot, together, BOTH).unwrap();
@@ -312,7 +357,14 @@ fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
     f.prior_foot = Some(prior.spend(Action::OwnVoluntaryMove, 16).unwrap());
     assert!(practice(&foot, f, INFANTRY).is_none());
 
-    let one = Opening::prepare(points(1, 0), DutyGoal::Foot, KEEP, Continuity::UNCHANGED).unwrap();
+    let one = Opening::prepare(
+        points(1, 0),
+        DutyGoal::Foot,
+        KEEP,
+        Reading::RetainXxi,
+        Continuity::UNCHANGED,
+    )
+    .unwrap();
     let mut f = facts(Rha, 2, 0);
     f.destination = traffic(5);
     let r = practice(&one, f, INFANTRY).unwrap();
@@ -532,6 +584,7 @@ fn guns_alone_distinguish_a_settled_empty_report_from_one_empty_light() {
             points(5 - lights, 5),
             DutyGoal::Foot,
             KEEP,
+            Reading::RetainXxi,
             Continuity::UNCHANGED,
         )
         .unwrap();
@@ -741,7 +794,14 @@ fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
             ..Continuity::UNCHANGED
         },
     ] {
-        assert!(Opening::prepare(points(5, 5), DutyGoal::Foot, SPLIT, continuity).is_none());
+        assert!(Opening::prepare(
+            points(5, 5),
+            DutyGoal::Foot,
+            SPLIT,
+            Reading::RetainXxi,
+            continuity
+        )
+        .is_none());
         let mut bad = prefix.clone();
         bad.continuity = continuity;
         assert!(retained
@@ -1504,8 +1564,14 @@ mod reply_host {
             intact.open(facts(Rnf, 11, 6), Provision::DivisionFirstLine),
             Err(Error::InvalidSetup)
         ));
-        let foot =
-            Opening::prepare(points(5, 5), DutyGoal::Foot, SPLIT, Continuity::UNCHANGED).unwrap();
+        let foot = Opening::prepare(
+            points(5, 5),
+            DutyGoal::Foot,
+            SPLIT,
+            Reading::RetainXxi,
+            Continuity::UNCHANGED,
+        )
+        .unwrap();
         let clear = Eligibility::CLEAR;
         let empty = Provision::EMPTY;
         let mut actual = window(&split, empty, clear, Axis, BOTH);
@@ -1636,13 +1702,13 @@ mod reply_host {
             quiet_and_unchanged: true,
             clear_route: true,
         };
-        assert_eq!(
-            host.continue_from(&other, facts).unwrap_err(),
-            Error::ReplayMismatch
-        );
-        let (clock, next) = host.continue_from(&original, facts).unwrap();
-        assert_eq!(clock, original.terminal);
-        assert!(next.commands().is_empty());
+        assert!(matches!(
+            host.follow_up(&other, facts),
+            Err(Error::ReplayMismatch)
+        ));
+        let next = host.follow_up(&original, facts).unwrap();
+        assert_eq!(next.save().terminal, original.terminal);
+        assert!(next.save().commands.is_empty());
 
         for change in 0..8 {
             let mut bad = original.clone();
