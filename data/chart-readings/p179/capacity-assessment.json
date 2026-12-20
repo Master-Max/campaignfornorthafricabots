@@ -1,0 +1,41 @@
+{
+  "page": 179,
+  "clip": [
+    0,
+    0,
+    612,
+    792
+  ],
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "297e8816c6cfa08f11083c70bc5480d9d4af66221058b687730d090935098544",
+  "readers": {
+    "a": "46454698b71e09ce343fb131176692fbf384202847c27b303d7b7fb87aad100d",
+    "b": "e3c6254c4bac062c4d67727d6bef9901ff1b8ce957f8e3bce01794bd15aaa3f8"
+  },
+  "reader_commits": {
+    "a": "0c35d900de8280e9e552385b2cafda21d9fb4b3c",
+    "b": "1977b2cd5c09d0a837fad109bc0995b8bcd61dff"
+  },
+  "disposition": "Section 56.5 only. Both readers agree on the title, all four headings, all 28 body positions and the single note. The duplicate 4.47 remains open.",
+  "source_coverage": "The digest covers the full page. Both readers captured only the upper-right capacity panel. Reader A saw fragments of adjacent panels while locating it and did not transcribe them. All captured fields were compared. No discrepancies required a scan check and no separate visual audit of matching cells was performed.",
+  "canonical_reader": "a",
+  "resolutions": [],
+  "charts": {
+    "56.5": {
+      "shape": [
+        7,
+        4
+      ],
+      "group_spans": [],
+      "markers": {},
+      "unit": "Tons of Axis naval convoy capacity by level and die roll.",
+      "cases": [
+        "56.21",
+        "56.4",
+        "56.5"
+      ],
+      "finding": "Rows A–G give fixed tonnage in column 2 and variable tonnage per die roll in column 4. The + is the heading of column 3. All seven body positions beneath it are blank. The note rounds fractions upwards to the nearest 1,000 tons."
+    }
+  },
+  "reading_sha256": "c9a3dd3083bb400b6f85fe06a3692e8ee887b65216b0927ee762ce46e3aa6736"
+}

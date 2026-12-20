@@ -12,6 +12,16 @@ from campaign import chart_readings as cr
 
 
 class ExtractedLookups(unittest.TestCase):
+    def test_capacity_rejects_shared_transcription_change(self):
+        meta, charts = cr.load(case="56.5", verify_source=False)
+        for key, index, value in (("columns", 2, "Plus"), ("notes", 0, "Round down."),
+                                  ("rows", 1, ["B", "7,000", "+", "1,500 × Die Roll"])):
+            with self.subTest(field=key):
+                changed = copy.deepcopy(charts)
+                changed["56.5"][key][index] = value
+                with self.assertRaisesRegex(ValueError, "changed reading"):
+                    cr.reconcile(meta, {"a": changed, "b": copy.deepcopy(changed)}, [])
+
     def test_air_tables_sequence_coverage(self):
         sequence = [x + y for x in "123456" for y in "123456"]
         for page, case, totals, coverage in (
@@ -260,6 +270,7 @@ class AdditionalReadings(unittest.TestCase):
         cls.p142 = cr.load(142)
         cls.p177 = cr.load(177)
         cls.p179 = cr.load(179)
+        cls.capacity = cr.load(179, panel="capacity")
         cls.lower = cr.load(97, panel="lower")
 
     def test_packet_selection_and_totals(self):
@@ -281,6 +292,7 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p142, (1, 6, 24, 2, 2, 1, 0)),
                                  (self.p177, (1, 6, 48, 1, 1, 1, 0)),
                                  (self.p179, (1, 3, 39, 1, 0, 0, 0)),
+                                 (self.capacity, (1, 7, 28, 1, 0, 0, 0)),
                                  (self.lower, (2, 16, 149, 1, 0, 2, 0))):
             summary = cr.report(*packet)
             self.assertEqual(tuple(summary[k] for k in (
@@ -312,7 +324,7 @@ class AdditionalReadings(unittest.TestCase):
                                   ("55.3", 110, "full"), ("4.47", 138, "full"),
                                   ("4.48", 172, "full"), ("4.49", 173, "full"),
                                   ("32.47", 142, "supply"), ("32.46", 177, "supply"),
-                                  ("56.4", 179, "convoy")):
+                                  ("56.4", 179, "convoy"), ("56.5", 179, "capacity")):
             with self.subTest(case=case):
                 result = cr.report(*cr.load(case=case), case, 1, 1)
                 self.assertEqual((result["page"], result["panel"]), (page, panel))
@@ -322,6 +334,7 @@ class AdditionalReadings(unittest.TestCase):
         for args in ({"page": 97, "case": "6.3"}, {"panel": "upper", "case": "12.6"},
                      {"page": 96, "panel": "lower"}, {"case": "6.30"}, {"page": 99, "panel": "lower"},
                      {"page": 100, "case": "19.5"}, {"page": 101, "panel": "upper"},
+                     {"case": "56.4", "panel": "capacity"}, {"case": "56.5", "panel": "convoy"},
                      {"case": "38.37"}, {"page": 98, "panel": "upper"}, {"page": 97, "case": "16.8"}):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(**args)
@@ -1040,19 +1053,47 @@ class AdditionalReadings(unittest.TestCase):
         self.assertEqual(convoy["rows"][0], ["1940"] + ["-"] * 8 + ["B"] * 4)
         self.assertEqual(convoy["rows"][2][-1], "C")
         for page, others in ((142, ("30.6", "34.86", "42.53")), (177, ("30.46", "32.66", "34.85")),
-                             (179, ("56.5", "4.47"))):
+                             (179, ("4.47",))):
             with self.assertRaisesRegex(ValueError, "unknown chart"):
                 cr.load(page, panel="full")
             for case in others:
                 with self.assertRaisesRegex(ValueError, "unknown chart"):
                     cr.load(page, case=case)
 
+    def test_convoy_capacity_panel(self):
+        self.assertEqual(self.p179[0]["panel"], "convoy")
+        table = cr.report(*self.capacity, "56.5")
+        self.assertTrue(table["source_verified"])
+        self.assertEqual(table["assessment"], "data/chart-readings/p179/capacity-assessment.json")
+        self.assertEqual(table["title"], "[56.5] AXIS NAVAL CONVOY CAPACITY TABLE")
+        headings = ["Axis Convoy Level", "Fixed Tonnage", "+", "Variable Tonnage"]
+        self.assertEqual(table["columns"], headings)
+        note = ("Axis Convoy Capacity is equal to the sum of the Fixed Tonnage plus the Variable "
+                "Tonnage multiplied by the die roll. Round fractions upwards to the nearest 1,000 tons.")
+        fixed = ["6,000", "7,000", "10,000", "11,000", "11,000", "15,000", "32,000"]
+        variable = ["1,000", "1,500", "1,500", "2,000", "2,500", "2,000", "3,000"]
+        for row, level in enumerate("ABCDEFG", 1):
+            values = [level, fixed[row - 1], "", variable[row - 1] + " × Die Roll"]
+            for col, value in enumerate(values, 1):
+                cell = cr.report(*self.capacity, "56.5", row, col)
+                self.assertEqual((cell["heading"], cell["value"]), (headings[col - 1], value))
+                self.assertEqual(cell["notes"], [note])
+        # The November 1941 example in §56.21 selects E and rolls a four.
+        level = cr.report(*self.p179, "56.4", 2, 12)["value"]
+        self.assertEqual(level, "E")
+        [row] = [r for r in table["rows"] if r[0] == level]
+        base = int(row[1].replace(",", ""))
+        rate = int(row[3].removesuffix(" × Die Roll").replace(",", ""))
+        self.assertEqual(base + 4 * rate, 21_000)
+
     def test_scan_decisions_and_frozen_captures(self):
         packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
-                   self.p109, self.p110, self.p138, self.p142, self.p172, self.p173, self.p177, self.p179)
+                   self.p109, self.p110, self.p138, self.p142, self.p172, self.p173, self.p177,
+                   self.p179, self.capacity)
         for meta, result in packets:
-            folder = cr.ROOT / meta["assessment"]
-            raw = {r: json.loads(folder.with_name(f"{r}.json").read_bytes())["charts"]
+            assessment = cr.ROOT / meta["assessment"]
+            prefix = assessment.name.removesuffix("assessment.json")
+            raw = {r: json.loads(assessment.with_name(f"{prefix}{r}.json").read_bytes())["charts"]
                    for r in "ab"}
             original = copy.deepcopy(raw)
             self.assertEqual(cr.reconcile(meta, raw, meta["reader_differences"]), result)
@@ -1083,11 +1124,12 @@ class AdditionalReadings(unittest.TestCase):
                 page = meta["page"]
                 directory = Path(f"data/chart-readings/p{page}")
                 target = root / directory
-                shutil.copytree(cr.ROOT / directory, target)
+                shutil.copytree(cr.ROOT / directory, target, dirs_exist_ok=True)
+                prefix = Path(meta["assessment"]).name.removesuffix("assessment.json")
                 for file in ("a.json", "b.json", "assessment.json"):
-                    path = target / file
+                    path = target / (prefix + file)
                     captured = path.read_bytes()
                     path.write_bytes(captured + b" ")
                     with self.assertRaisesRegex(ValueError, "digest"):
-                        cr.load(page, root=root)
+                        cr.load(page, root=root, panel=meta["panel"])
                     path.write_bytes(captured)

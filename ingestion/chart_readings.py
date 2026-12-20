@@ -58,7 +58,10 @@ PACKETS = {
                       "c53a46ed68a7c9c30e074fe13c5aa9626228e76840af2ec4bb01314808c58faa"),
     (179, "convoy"): (("56.4",),
                       "41b1774bce50627694ed72c774cd75b347445efe45630f042ea2bcb72a392b72"),
+    (179, "capacity"): (("56.5",),
+                        "ea9fcf0dde72954c70829f7ac3b5943839a0ae2433db559b4826770046211ee4"),
 }
+DEFAULT_PANELS = {97: "upper", 179: "convoy"}
 
 
 def require(condition, message):
@@ -587,8 +590,8 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
     if case is None:
         if page is None:
             page = 96 if panel == "full" else 97
-        if page == 97 and panel is None:
-            panel = "upper"
+        if panel is None:
+            panel = DEFAULT_PANELS.get(page)
     choices = [key for key, (ids, _) in PACKETS.items()
                if (case is None or case in ids) and (page is None or page == key[0])
                and (panel is None or panel == key[1])]
@@ -596,7 +599,7 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
     page, panel = choices[0]
     ids, digest = PACKETS[page, panel]
     folder = root / "data/chart-readings" / f"p{page:03d}"
-    prefix = "lower-" if panel == "lower" else ""
+    prefix = f"{panel}-" if page in DEFAULT_PANELS and panel != DEFAULT_PANELS[page] else ""
     path = folder / f"{prefix}assessment.json"
     assessment = path.read_bytes()
     meta = json.loads(assessment, object_pairs_hook=unique)

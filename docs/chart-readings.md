@@ -1,6 +1,6 @@
 # Rectangular charts · S03
 
-Query 57 lookup IDs for 55 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96), [p. 138](../source/CampaignNorthAfrica.pdf#page=138), [p. 142](../source/CampaignNorthAfrica.pdf#page=142), [pp. 172–173](../source/CampaignNorthAfrica.pdf#page=172), [p. 177](../source/CampaignNorthAfrica.pdf#page=177) and [p. 179](../source/CampaignNorthAfrica.pdf#page=179). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
+Query 58 lookup IDs for 56 chart titles on [PDF pp. 96–110](../source/CampaignNorthAfrica.pdf#page=96), [p. 138](../source/CampaignNorthAfrica.pdf#page=138), [p. 142](../source/CampaignNorthAfrica.pdf#page=142), [pp. 172–173](../source/CampaignNorthAfrica.pdf#page=172), [p. 177](../source/CampaignNorthAfrica.pdf#page=177) and [p. 179](../source/CampaignNorthAfrica.pdf#page=179). The two refit panels on p. 105 have separate IDs. The bombardment key on p. 108 also has its own ID. Run from the repository root. Routine CLI queries use only the extracted records and Python’s standard library. They verify both reader digests, the pinned assessment, the recorded source and crop identities and the reconciliation. They return `source_verified: false` because they do not open the PDF.
 
 ```sh
 .venv/bin/python -m campaign.chart_readings --page 96
@@ -42,6 +42,8 @@ Query 57 lookup IDs for 55 chart titles on [PDF pp. 96–110](../source/Campaign
 .venv/bin/python -m campaign.chart_readings --page 142 --panel supply 32.47 6 4
 .venv/bin/python -m campaign.chart_readings 32.46 1 2
 .venv/bin/python -m campaign.chart_readings --page 179 --panel convoy 56.4 1 10
+.venv/bin/python -m campaign.chart_readings --page 179 --panel capacity
+.venv/bin/python -m campaign.chart_readings 56.5 2 4
 .venv/bin/python -m campaign.chart_readings 49.19 1 5
 .venv/bin/python -m campaign.chart_readings 45.5 1 3
 .venv/bin/python -m campaign.chart_readings 17.4 13 8
@@ -61,7 +63,7 @@ Query 57 lookup IDs for 55 chart titles on [PDF pp. 96–110](../source/Campaign
 .venv/bin/python -m unittest tests.test_chart_readings
 ```
 
-An exact chart ID selects its packet. Optionally supply a one-based body row, then a column. The result retains the whole row, chart context, notes, source crop, reader digests and applicable assessment findings. With no ID, the default and `--page 97` both summarize the upper panels. Use `--panel lower` for the other p. 97 packet. Use `--page 98` for the second full page. Alone, `--panel full` still selects p. 96. Inconsistent selectors fail.
+An exact chart ID selects its packet. Optionally supply a one-based body row, then a column. The result retains the whole row, chart context, notes, source crop, reader digests and applicable assessment findings. With no ID, the default and `--page 97` both summarize the upper panels. Use `--panel lower` for the other p. 97 packet. Use `--page 98` for the second full page. Alone, `--panel full` still selects p. 96. On p. 179 the default is §56.4. Use `--page 179 --panel capacity` or the ID `56.5` for the capacity table. Inconsistent selectors fail.
 
 | Scan packet | Lookup IDs | Rows | Body positions | Note blocks | Different reader fields |
 |---|---|---:|---:|---:|---:|
@@ -87,7 +89,8 @@ An exact chart ID selects its packet. Optionally supply a one-based body row, th
 | [173](../data/chart-readings/p173/assessment.json) | 4.49 | 28 | 280 | 6 | 8 |
 | [177 supply](../data/chart-readings/p177/assessment.json) | 32.46 | 6 | 48 | 1 | 1 |
 | [179 convoy](../data/chart-readings/p179/assessment.json) | 56.4 | 3 | 39 | 1 | 0 |
-| **Total** | **57** | **566** | **4054** | **128** | **230** |
+| [179 capacity](../data/chart-readings/p179/capacity-assessment.json) | 56.5 | 7 | 28 | 1 | 0 |
+| **Total** | **58** | **573** | **4082** | **129** | **230** |
 
 Body positions include row labels and explicit blanks. `reader_differences` counts raw field differences in a summary and gives both raw values in an individual chart query. Missing note segments appear as JSON null. `resolutions` reports the recorded scan decisions, including corrections where both readers used the same convention. A successful query has zero unresolved `disagreements`. The [earlier limited acceptance](backlog.md#decision-record) covers the two upper panels on p. 97. The new assessments check print. They do not adjudicate interpretations, verify duplicate booklets or change a review gate.
 
@@ -256,13 +259,19 @@ Reader A (`e2f8997`) and reader B (`3906501`) agree on all 111 body positions, t
 
 - On [p. 142](../data/chart-readings/p142/assessment.json), the §32.47 key below die row 6 starts **Period I** on a new line. Joining A’s two blocks with a space reproduces B’s single block exactly. Keep the quantity and period definitions separate. [§32.45](../data/rules/land.md#rule-32-45) uses the arrival period. Sections 30.6, 34.86 and 42.53 remain open.
 - On [p. 177](../data/chart-readings/p177/assessment.json), the §32.46 note below die row 6 prints `#Supply` without a space. [§32.44](../data/rules/land.md#rule-32-44) uses the planning month and prints the unresolved reference `(00.00)`. Sections 30.46, 32.66 and 34.85 remain open.
-- On [p. 179](../data/chart-readings/p179/assessment.json), both §56.4 captures agree throughout. January through August 1940 contain dashes. The remaining 28 months give convoy level letters. Section 56.5 and this page’s duplicate §4.47 remain open. A lookup for §4.47 still returns p. 138.
+- On [p. 179](../data/chart-readings/p179/assessment.json), both §56.4 captures agree throughout. January through August 1940 contain dashes. The remaining 28 months give convoy level letters. The original assessment predates the separate §56.5 packet. The duplicate §4.47 remains open. A lookup for §4.47 still returns p. 138.
+
+### Convoy capacity on page 179
+
+The [§56.5 assessment](../data/chart-readings/p179/capacity-assessment.json) compares [reader A](../data/chart-readings/p179/capacity-a.json) (`0c35d90`) and [reader B](../data/chart-readings/p179/capacity-b.json) (`1977b2c`). They agree on the title, four headings, 28 body positions and rounding note. The digest covers the full page. Both captured only the upper-right panel. A saw fragments of adjacent panels while locating it and did not transcribe them. The comparison required no further visual inspection.
+
+Rows A–G give fixed tonnage in column 2 and a die multiplier in column 4. Column 3 prints `+` in the heading and leaves all seven body positions blank. The note rounds fractions upwards to the nearest 1,000 tons. In the [§56.21 example](../data/rules/logistics-continued.md#rule-56-21), November 1941 selects E. A roll of 4 gives 11,000 + 2,500 × 4 = 21,000 tons. Lookup preserves the printed strings and leaves calculation to the caller.
 
 ## Recheck a packet
 
 For a source audit, run `.venv/bin/python -m campaign.chart_readings --verify-source --page 110` with the supplied PDF and pinned PyMuPDF environment. This also verifies the original PDF and reproduces the crop hash. A successful audit reports `source_verified: true`. Python callers retain this strict default with `load(110)`. Use `load(110, verify_source=False)` to match an ordinary CLI query. The full test suite includes strict source checks.
 
-Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The lower p. 97 files use the `lower-` prefix to distinguish the two crops.
+Keep IDs and values as strings. A body blank is `""`, a printed dash is `"-"` or `"–"` as captured and zero is `"0"`. Join line wraps with spaces except within hyphenated words. Freeze two independent entries before comparison. Record uncertainties explicitly and preserve original bytes. The second packets on pp. 97 and 179 use the prefixes `lower-` and `capacity-` respectively.
 
 Strict verification checks the archive PDF and the 3× RGB crop in addition to both reader files and the assessment digest. Crop coordinates are PyMuPDF points. Hash the RGB samples of `doc[page - 1].get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=pymupdf.Rect(clip)).samples`. Record rectangular dimensions, header spans ordered within each level and marker locations using one-based coordinates. Body, header and note references are distinct. Packets on pages 100–110, 138, 142, 172, 173, 177 and 179 also pin the reconciled charts with `reading_sha256`, computed from the UTF-8 bytes of `json.dumps(charts, ensure_ascii=False, sort_keys=True)` before query metadata is added.
 
