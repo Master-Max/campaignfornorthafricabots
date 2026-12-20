@@ -1,0 +1,68 @@
+{
+  "reader": "a",
+  "manifest_sha256": "dd04a1e6c0dec1b7a09e4eb06b19fa2f42e6384bec44ebdd8ac3e7b993663edb",
+  "title": "[19.32] ITALIAN FORMATION ORGANIZATION CHART",
+  "headings": ["Unit-Type", "Composition"],
+  "rows": [
+    {
+      "file": "row1.png",
+      "unit": [
+        {"left":"(5)","above":"XX","frame_and_interior":"rectangle with diagonal cross","below":"Libyan","other":""},
+        {"left":"(5)","above":"XX","frame_and_interior":"rectangle with diagonal cross and small curved mark at bottom","below":"","other":""}
+      ],
+      "composition": [
+        {"left":"(2)","above":"III","frame_and_interior":"rectangle with diagonal cross","below":"","other":""},
+        {"left":"(2)","above":"III","frame_and_interior":"rectangle with diagonal cross and small curved mark at bottom","below":"","other":""},
+        {"left":"0","above":"I","frame_and_interior":"rectangle with upward chevron and dot","below":"","other":""},
+        {"left":"1","above":"III","frame_and_interior":"rectangle with dot","below":"","other":""}
+      ],
+      "text": "= Libyan infantry and parachute infantry divisions. Note that the Gruppo Maletti may assign a thrid regiment.",
+      "inline": []
+    },
+    {
+      "file": "row2.png",
+      "unit": [{"left":"(2)","above":"III","frame_and_interior":"rectangle with diagonal cross","below":"","other":""}],
+      "composition": [
+        {"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross","below":"","other":""},
+        {"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross","below":"","other":""},
+        {"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross","below":"","other":""}
+      ],
+      "text": "= Infantry regiment. Any of the following: Infantry Regiment [1] motorized infantry regiment [2] parachute infantry regiment [3] Note that the 54th Territorial and 4th of the 10th Army regiments [4] are comprised of a single counter, not four.",
+      "inline": [
+        {"left":"(2)","above":"III","frame_and_interior":"rectangle with diagonal cross","below":"","other":""},
+        {"left":"(2)","above":"III","frame_and_interior":"rectangle with diagonal cross and two small circles near bottom corners","below":"","other":""},
+        {"left":"(2)","above":"III","frame_and_interior":"rectangle with diagonal cross and small curved mark at bottom","below":"","other":""},
+        {"left":"2","above":"III","frame_and_interior":"rectangle with diagonal cross","below":"","other":""}
+      ]
+    }
+  ],
+  "key": [
+    {
+      "file":"key1.png",
+      "symbol":{"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross","below":"","other":""},
+      "text":"= Infantry battalion. Any of the following: (Leg) infantry battalion [1],motorized infantry battalion [2] or parachute infantry battalion [3].Note that an infantry regiment is normally comprised of infantry battalions of the same ‘style’.",
+      "inline":[
+        {"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross","below":"","other":""},
+        {"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross and two small circles near bottom corners","below":"","other":""},
+        {"left":"1","above":"II","frame_and_interior":"rectangle with diagonal cross and small curved mark at bottom","below":"","other":""}
+      ]
+    },
+    {
+      "file":"key2.png",
+      "symbol":{"left":"0","above":"I","frame_and_interior":"rectangle with upward chevron and dot","below":"","other":""},
+      "text":"= Anti-tank company.",
+      "inline":[]
+    },
+    {
+      "file":"key3.png",
+      "symbol":{"left":"1","above":"III","frame_and_interior":"rectangle with dot","below":"","other":""},
+      "text":"= Artillery regiment. Either an artillery regiment [1] up to three artillery battalions [2] or a parachute artillery regiment [3].",
+      "inline":[
+        {"left":"1","above":"III","frame_and_interior":"rectangle with dot","below":"","other":""},
+        {"left":"1","above":"II","frame_and_interior":"rectangle with dot","below":"","other":""},
+        {"left":"1","above":"III","frame_and_interior":"rectangle with dot and small curved mark at bottom","below":"","other":""}
+      ]
+    }
+  ],
+  "uncertainties":["The small curved marks at the bottom of parachute symbols are difficult to resolve precisely.","The motorized infantry symbols appear to contain two small circles near the bottom corners.","The rank marking above the initial artillery symbol in key3 appears III, though it is irregular."]
+}
