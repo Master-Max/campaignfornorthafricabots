@@ -402,6 +402,56 @@ fn malformed_manifest_and_unverified_inputs_fail_closed() {
 }
 
 #[test]
+fn supply_before_water_requires_a_feasible_later_draw_without_spending_it_early() {
+    let deployment = deploy(Choice::SeparateViOnFoot);
+    let setup = deployment.completed().unwrap();
+    let mut segments = Segment::PRINTED;
+    segments[..6].rotate_right(1);
+    for first in [Axis, Commonwealth] {
+        let mut run = Run::new(segments, first);
+        let mut facts = FACTS;
+        for loads in [[8, 0], [40, 29]] {
+            facts.cargo.water = loads;
+            let mut ledger = Ledger::open(setup, RULES, facts).unwrap();
+            assert!(matches!(
+                ledger.seat(&run.clock, &run.steps, Axis),
+                Err(Error::Insufficient)
+            ));
+            assert!(ledger.journal().is_none());
+        }
+        // 40 + 30 less 2 + 1 loss and eight pasta leaves exactly 59.
+        facts.cargo.water = [40, 30];
+        let mut ledger = Ledger::open(setup, RULES, facts).unwrap();
+        let before = ledger.seat(&run.clock, &run.steps, Axis).unwrap().view();
+        assert!(!before.water_distributed);
+        assert_eq!(before.cargo.water, [30, 29]);
+        let closed = run.pay(setup, facts, THREE);
+        assert_eq!(closed.audit().after.cargo.water, [0, 0]);
+    }
+}
+
+#[test]
+fn projected_receipts_cannot_be_used_with_a_different_order_of_seals() {
+    let deployment = deploy(Choice::SeparateViOnFoot);
+    let setup = deployment.completed().unwrap();
+    let mut segments = Segment::PRINTED;
+    segments[..6].rotate_right(1);
+    for personal in [THREE, [0; 6]] {
+        let mut run = Run::new(segments, Axis);
+        let closed = run.pay(setup, FACTS, personal);
+        let evidence = closed.evidence().unwrap();
+        run.retreat();
+        let prepare = |history: &[Step]| {
+            foot_supply::Handoff::prepare(setup, RULES, history, &run.clock, &evidence)
+        };
+        assert!(prepare(&run.steps).is_ok());
+        run.steps.swap(1, 2);
+        assert_eq!(FullClock::replay(RULES, &run.steps), Ok(run.clock));
+        assert_eq!(prepare(&run.steps), Err(foot_supply::Error::History));
+    }
+}
+
+#[test]
 fn same_public_window_hides_seal_order_and_replay_binds_private_inputs() {
     let deployment = deploy(Choice::SeparateViOnFoot);
     let setup = deployment.completed().unwrap();

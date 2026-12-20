@@ -70,21 +70,46 @@ pub struct Stock {
 /// from the division's first line in the same hex despite §53.11's parent
 /// wording (§§51.15, 53.14, fuel/first-line-access). Reserve these points
 /// exclusively. Neither transfer of trucks to VI nor convoy access follows.
-#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+#[derive(Clone, Debug, Eq, PartialEq)]
 pub enum Source {
     NoAccess,
     /// Division Mediums 1–2 for stores, 3–4 for ammo, Light 1 for water.
     DivisionFirstLine(Stock),
+    /// Actual VI debits from a closed division ledger. Even a zero issue
+    /// belongs to the original game history through the first H.1.
+    Issued {
+        stock: Stock,
+        rules: Rulings,
+        prefix: Box<[(u64, Input)]>,
+    },
 }
 
 impl Source {
-    fn reserve(self, setup: Finalized<'_>) -> Result<Stock, Error> {
-        let Self::DivisionFirstLine(stock) = self else {
-            return Ok(Stock {
-                stores: 0,
-                water: 0,
-                ammo: 0,
-            });
+    fn reserve(
+        &self,
+        setup: Finalized<'_>,
+        rules: Rulings,
+        history: &[(u64, Input)],
+    ) -> Result<Stock, Error> {
+        let stock = match self {
+            Self::NoAccess => {
+                return Ok(Stock {
+                    stores: 0,
+                    water: 0,
+                    ammo: 0,
+                })
+            }
+            Self::DivisionFirstLine(stock) => *stock,
+            Self::Issued {
+                stock,
+                rules: original,
+                prefix,
+            } => {
+                if rules != *original || prefix.is_empty() || !history.starts_with(prefix) {
+                    return Err(Error::History);
+                }
+                *stock
+            }
         };
         let division = setup.axis();
         let grant = division.first_line;
@@ -476,8 +501,8 @@ impl Handoff {
         if evidence.weather != Weather::Normal {
             return Err(Error::UnsupportedWeather);
         }
-        let (before, audit) =
-            evidence.distribute(evidence.source.reserve(setup)?, front, toe, history)?;
+        let stock = evidence.source.reserve(setup, rules, history)?;
+        let (before, audit) = evidence.distribute(stock, front, toe, history)?;
         Ok(Self {
             history: history.to_vec(),
             terminal: *current,

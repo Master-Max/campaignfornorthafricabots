@@ -404,8 +404,12 @@ impl<'s> Ledger<'s> {
             return Err(Error::UnsupportedFacts);
         }
         let mut accounts = Accounts::stores(self.facts, clock.view().revision)?;
+        // A later mandatory water bill must be feasible before accepting
+        // the C.6 order. Do not publish or debit that later issue early.
+        let mut watered = accounts;
+        watered.water(self.facts)?;
         if sealed(history, Work::Water) {
-            accounts.water(self.facts)?;
+            accounts = watered;
         }
         Ok(Seat {
             host: self,
@@ -555,10 +559,10 @@ impl Closed<'_> {
             weather: facts.weather,
             without_stores: facts.without_stores,
             receipts: self.audit.vi.to_vec(),
-            source: if stock.stores == 0 && stock.water == 0 && stock.ammo == 0 {
-                Source::NoAccess
-            } else {
-                Source::DivisionFirstLine(stock)
+            source: Source::Issued {
+                stock,
+                rules: self.rules,
+                prefix: self.history.clone().into_boxed_slice(),
             },
         })
     }
