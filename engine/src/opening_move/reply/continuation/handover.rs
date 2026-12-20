@@ -4,6 +4,8 @@
 //! policies only their authenticated View and Seat. No new local combat,
 //! patrol, reserve, draw, resupply or end-of-stage accounting here.
 
+pub mod stage;
+
 use super::*;
 use crate::setup::tank_command::{Reading, TankCommand};
 
