@@ -41,6 +41,20 @@ class CampaignSetupTest(unittest.TestCase):
         self.assertEqual(counts, {("Axis", 1): 77, ("Axis", 0): 4, ("Axis", 2): 16,
                                   ("Commonwealth", 1): 52, ("Commonwealth", 2): 3})
 
+    def test_c3721_battalions_keep_individual_organization_sources(self):
+        here = [r for r in self.rows if r["location"] == "C3721"]
+        self.assertEqual([(r["label"], r["candidates"], r["toe"], r["source"]) for r in here],
+                         [("1 RNF", "s07-r06-c15", "N", "60.41+p122"),
+                          ("3 RHA", "s07-r04-c08", "6 x 2-pounders", "60.41+p117")])
+        chart = setup.ROOT / "data/charts/text"
+        rnf = [line.split() for line in (chart / "122.txt").read_text().splitlines()
+               if "1 RNF" in " ".join(line.split())]
+        self.assertEqual([row[-5:] for row in rnf], [["1", "RNF", "u", "N", "D"]])
+        # The opening roster retains the printed N. Code u supplies its maximum.
+        codes = [line.split() for line in (chart / "133.txt").read_text().splitlines()
+                 if line.split()[:1] == ["u"]]
+        self.assertEqual([(row[1], row[-1]) for row in codes], [("8", "3")])
+
     def test_scenario_exceptions(self):
         by_name = {r["record"]: r for r in self.rows}
         self.assertEqual(len(by_name), 152)

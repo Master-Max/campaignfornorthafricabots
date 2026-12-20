@@ -97,9 +97,10 @@ def build():
         for name, label, *args in entries:
             if name not in line:
                 raise ValueError(f"{case} {where} missing {name}")
-            faction, formation, host, toe = (args + [None] * 4)[:4]
+            # One deployment hex may draw units from different OA pages.
+            faction, formation, host, toe, unit_page = (args + [None] * 5)[:5]
             add(name, label, location, faction or ("British" if cw else "Italian"),
-                case + page, formation=formation or "-", host=host or "-", toe=toe or "-")
+                case + (unit_page or page), formation=formation or "-", host=host or "-", toe=toe or "-")
         if "Trucks:" in line:
             amounts = {kind.lower(): n for n, kind in re.findall(
                 r"(\d+) (light|medium|heavy)", line.split("Trucks:")[1], re.I)}
@@ -172,8 +173,8 @@ def build():
             ("1st Kings Royal Rifle Corps", "1 KRRC", None, "7Spt/7", None, "N"),
             ("4th RHA", "4 RHA", None, "7Spt/7", None, "6 x 18/25-pounders"),
             ("7th Medium Arty Regt", "7 Med"), page="+p117")
-    british("C3721", ("1st Royal Northumberland Fusiliers", "1 RNF"),
-            ("3rd RHA", "3 RHA", None, "7Spt/7", None, "6 x 2-pounders"), page="+p117")
+    british("C3721", ("1st Royal Northumberland Fusiliers", "1 RNF", None, None, None, "N", "+p122"),
+            ("3rd RHA", "3 RHA", None, "7Spt/7", None, "6 x 2-pounders", "+p117"))
     british("C3520", ("1st RTR", "1 RTR", None, "7/7", None, "7 x A9"), page="+p117")
     british("C3320", ("2nd Rifle Bde", "2RflBde", None, "7Spt/7", None, "N"), page="+p117")
     british("C3020", ("11th Hus", "11 Hus", None, "7Spt/7"), page="+p117")
