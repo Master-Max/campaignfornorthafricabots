@@ -12,6 +12,8 @@
 //! The host separately approves the exact order and retains all private
 //! evidence. Occupancy never authorizes movement or spends resources.
 
+pub mod opening;
+
 use crate::stacking::{self, AirSite, Occupant, Position, Route, Terrain, Timing, Unit, Usage};
 use std::collections::BTreeSet;
 
@@ -82,43 +84,52 @@ pub struct Occupancy {
     current: View,
 }
 
-impl Occupancy {
-    pub fn new(owner: &str, hexes: Vec<Hex>, members: Vec<Member>) -> Result<Self, Error> {
+impl View {
+    fn validate_inventory(&self) -> Result<(), Error> {
         let mut locations = BTreeSet::new();
         let mut ids = BTreeSet::new();
-        if owner.trim().is_empty()
-            || hexes.is_empty()
-            || hexes
+        if self.hexes.is_empty()
+            || self
+                .hexes
                 .iter()
                 .any(|h| h.id.trim().is_empty() || !locations.insert(&h.id))
-            || members.iter().any(|m| {
+            || self.members.iter().any(|m| {
                 m.id.trim().is_empty() || !ids.insert(&m.id) || !locations.contains(&m.hex)
             })
         {
             return Err(Error::InvalidSetup);
         }
-        for hex in &hexes {
-            let present: Vec<_> = members
-                .iter()
-                .filter(|m| m.hex == hex.id)
-                .map(|m| m.occupant)
-                .collect();
-            stacking::check(
-                hex.terrain,
-                hex.site,
-                Timing::AllStopped,
-                Route::NoClaim,
-                &present,
-            )
-            .map_err(Error::Stacking)?;
+        Ok(())
+    }
+
+    fn usage(&self, hex: &Hex, timing: Timing, route: Route) -> Result<Usage, Error> {
+        let present: Vec<_> = self
+            .members
+            .iter()
+            .filter(|m| m.hex == hex.id)
+            .map(|m| m.occupant)
+            .collect();
+        stacking::check(hex.terrain, hex.site, timing, route, &present).map_err(Error::Stacking)
+    }
+}
+
+impl Occupancy {
+    pub fn new(owner: &str, hexes: Vec<Hex>, members: Vec<Member>) -> Result<Self, Error> {
+        if owner.trim().is_empty() {
+            return Err(Error::InvalidSetup);
+        }
+        let current = View {
+            revision: 0,
+            hexes,
+            members,
+        };
+        current.validate_inventory()?;
+        for hex in &current.hexes {
+            current.usage(hex, Timing::AllStopped, Route::NoClaim)?;
         }
         Ok(Self {
             owner: owner.to_owned(),
-            current: View {
-                revision: 0,
-                hexes,
-                members,
-            },
+            current,
         })
     }
 
