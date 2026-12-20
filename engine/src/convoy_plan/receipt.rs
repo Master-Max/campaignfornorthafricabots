@@ -2,6 +2,9 @@
 //! stage reading of September 106 (§56.25), not September 084's landing at
 //! III.B.3. Take over the host's FullClock at III.A. Release only Stage 1
 //! cargo at V.D. Preserve other designations for later settlement.
+//! Provisional §56.27–28 discharge rule: the host chooses cargo priority
+//! but must unload while any whole point fits. Partial discharge and
+//! priority are not settled in the text.
 //!
 //! The host reserves this §60.34 grant and an empty, unmoved third-line
 //! group from §60.33 exclusively for this ledger. No other Tripoli stock
@@ -44,7 +47,7 @@ pub enum Outcome {
     /// Host certifies the §41.66 result and apportions actual lost
     /// points among designations. §41.67 rounds once per lane and type.
     Bombed {
-        tenths: u8,
+        percent: u8,
         losses: [Supplies; 3],
     },
 }
@@ -317,10 +320,12 @@ impl Seat<'_> {
 }
 
 fn survivors(booked: [Supplies; 3], outcome: Outcome) -> Result<[Supplies; 3], Error> {
-    let Outcome::Bombed { tenths, losses } = outcome else {
+    let Outcome::Bombed { percent, losses } = outcome else {
         return Ok(booked);
     };
-    if tenths > 10 {
+    // §41.5, pp. 107–108: the Axis Naval Convoys column gives actual
+    // percentages, including 5 and 25 despite §41.66's wording.
+    if !matches!(percent, 0 | 5 | 10 | 20 | 25 | 30 | 40 | 50) {
         return Err(Error::InvalidLoss);
     }
     let mut left = booked;
@@ -339,7 +344,7 @@ fn survivors(booked: [Supplies; 3], outcome: Outcome) -> Result<[Supplies; 3], E
             lost += u64::from(n);
             *amount = amount.checked_sub(n).ok_or(Error::InvalidLoss)?;
         }
-        if (total * u64::from(tenths)).div_ceil(10) != lost {
+        if (total * u64::from(percent)).div_ceil(100) != lost {
             return Err(Error::InvalidLoss);
         }
     }

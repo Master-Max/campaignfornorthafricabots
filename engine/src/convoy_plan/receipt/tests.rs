@@ -274,23 +274,23 @@ fn bombardment_rounds_by_weekly_type_and_bounds_each_designation() {
         fuel: 1,
         ..stores(2)
     };
-    for (tenths, losses) in [
+    for (percent, losses) in [
         (11, [NONE; 3]),
-        (1, [loss, Supplies { ammo: 1, ..NONE }, NONE]),
-        (1, [NONE, loss, NONE]),
-        (1, [loss, NONE, stores(1)]),
-        (1, [stores(2), NONE, NONE]),
+        (10, [loss, Supplies { ammo: 1, ..NONE }, NONE]),
+        (10, [NONE, loss, NONE]),
+        (10, [loss, NONE, stores(1)]),
+        (10, [stores(2), NONE, NONE]),
     ] {
         reject(
             &mut t,
-            Host::Resolve(Outcome::Bombed { tenths, losses }),
+            Host::Resolve(Outcome::Bombed { percent, losses }),
             Error::InvalidLoss,
         );
     }
     arrival(
         &mut t,
         Outcome::Bombed {
-            tenths: 1,
+            percent: 10,
             losses: [loss, NONE, NONE],
         },
     );
@@ -330,6 +330,77 @@ fn bombardment_rounds_by_weekly_type_and_bounds_each_designation() {
         }
     );
     assert_eq!(t.berth().unwrap().used_24ths(Direction::Unload), 234);
+}
+
+#[test]
+fn chart_percentages_charge_each_cargo_type_before_tripoli_discharge() {
+    let cargo = Supplies {
+        ammo: 500,
+        fuel: 3200,
+        ..stores(100)
+    };
+    let book = sealed(Some([cargo, NONE, NONE]));
+    // §41.5 gives 5% at 81–120/23 and 25% at 201–260/64.
+    for (percent, ammo, fuel, stores_lost) in [
+        (0, 0, 0, 0),
+        (5, 25, 160, 5),
+        (10, 50, 320, 10),
+        (20, 100, 640, 20),
+        (25, 125, 800, 25),
+        (30, 150, 960, 30),
+        (40, 200, 1280, 40),
+        (50, 250, 1600, 50),
+    ] {
+        let mut t = begin(&book);
+        let loss = Supplies {
+            ammo,
+            fuel,
+            ..stores(stores_lost)
+        };
+        arrival(
+            &mut t,
+            Outcome::Bombed {
+                percent,
+                losses: [loss, NONE, NONE],
+            },
+        );
+        accept(&mut t, Host::OpenBerth { efficiency: 10 });
+        let surviving = Supplies {
+            ammo: 500 - ammo,
+            fuel: 3200 - fuel,
+            ..stores(100 - stores_lost)
+        };
+        accept(&mut t, Host::Discharge(surviving));
+        let view = owner(&mut t).view();
+        assert_eq!(view.landed, surviving);
+        assert_eq!(
+            view.stock,
+            Supplies {
+                ammo: 750 - ammo,
+                fuel: 7900 - fuel,
+                ..stores(300 - stores_lost)
+            }
+        );
+        assert_eq!(t.remaining().unwrap(), [NONE; 3]);
+    }
+    let mut t = begin(&book);
+    until(&mut t, Required::Host(BOMBING));
+    for percent in [1, 15, 60, 70, 80, 90, 100] {
+        let p = u32::from(percent);
+        let loss = Supplies {
+            ammo: 5 * p,
+            fuel: 32 * p,
+            ..stores(p)
+        };
+        reject(
+            &mut t,
+            Host::Resolve(Outcome::Bombed {
+                percent,
+                losses: [loss, NONE, NONE],
+            }),
+            Error::InvalidLoss,
+        );
+    }
 }
 
 #[test]
@@ -406,15 +477,15 @@ fn one_damaged_interval_across_partial_receipts_and_replay() {
 }
 
 #[test]
-fn zero_efficiency_missing_designation_and_total_loss_never_create_stock() {
+fn zero_efficiency_missing_designation_and_rounded_loss_never_create_stock() {
     for (booked, outcome, efficiency) in [
         ([stores(3), NONE, NONE], Outcome::Unattacked, 0),
         ([NONE, stores(3), NONE], Outcome::Unattacked, 10),
         (
-            [stores(3), NONE, NONE],
+            [stores(1), NONE, NONE],
             Outcome::Bombed {
-                tenths: 10,
-                losses: [stores(3), NONE, NONE],
+                percent: 50,
+                losses: [stores(1), NONE, NONE],
             },
             10,
         ),
