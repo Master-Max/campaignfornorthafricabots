@@ -20,6 +20,18 @@
       "disposition": null
     }
   },
+  "fuel/first-line-access": {
+    "rules": ["8.96", "48.0", "49.14", "49.16", "49.17", "53.1", "53.11", "53.14", "53.24", "59.42", "59.45", "60.41"],
+    "pages": [16, 66, 67, 69, 77, 78],
+    "september": ["sep1979-098", "sep1979-110"],
+    "issue": {
+      "description": "May a unit spend fuel directly from another friendly unit's first-line truck in the starting hex? §49.16 permits any local source except loaded second- and third-line trucks. §§8.96 and 53.11 give the parent control of its trucks and describe them as carrying its supplies. §53.24 waives the unloading cost for fuel expenditure without naming the eligible users.",
+      "scope": "One cargo balance, with truck control settled. September 098 (p. 2 col. 3) confirms same-hex refueling and 110 (p. 4 col. 2) permits extra starting loads. Neither specifies access across parents. Tank siphoning (§49.17) and truck-to-truck reloading are separate actions.",
+      "impact": "At GT1 Stage 1 H.1 in C3721, 3 RHA has water and empty tanks. The only fuel is 19 FP on a Light attached to stationary 1 RNF. Hold the charge to C3821 fixed at 6 FP. Direct use permits departure and leaves 13 FP with RNF. If only the parent can spend its cargo, this order fails and 19 FP remain. A prior §48.V.C.6 transfer of 6 FP to the guns would allow departure under either reading.",
+      "working_example": "The opening movement host at 1de2421 permits direct expenditure under §49.16. §§53.1 and 53.14 describe the supply system as guidance and do not expressly reserve consumption to the parent.",
+      "disposition": null
+    }
+  },
   "fuel/partial-supply": {
     "rules": ["49.14", "49.15", "49.16", "49.17", "49.18"],
     "pages": [67],
