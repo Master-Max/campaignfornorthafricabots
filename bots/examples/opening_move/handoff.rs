@@ -1,13 +1,14 @@
 //! Host-only join for the two local deployments. Pass policies Observation
 //! or an authenticated engine Seat, never the prefix, journal or host.
-use super::{fc, libya, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather};
+use super::{ammo, fc, libya, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather};
 use cna_engine::opening_move::reply::continuation;
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
     occupancy::Member,
     opening_move::{
-        reply, BreakdownView, Error, Facts, Journal, OpeningMove, Receipt, Record, Seat,
+        ammunition::{self, Ammunition, Event},
+        reply, BreakdownView, Error, Facts, Journal, OpeningMove, Order, Receipt, Record, Reject,
         TruckFinding, View,
     },
     setup::{first_line::FirstLineLedger, strength::OpeningStrength},
@@ -50,6 +51,8 @@ pub struct Observation<'a> {
     pub axis: Option<&'a libya::View>,
     pub separate_foot: Option<&'a cna_engine::setup::Record>,
     pub commonwealth: Option<View>,
+    /// Private H.1 snapshot, never projected onto a later movement cycle.
+    pub first_stop_ammo: Option<&'a ammunition::View>,
     pub receipt: Option<&'a Receipt>,
     pub trucks: Option<&'a [TruckFinding]>,
 }
@@ -60,6 +63,61 @@ pub struct Run<'a> {
     prefix: Prefix,
     initial: FullClock,
     movement: OpeningMove<'a>,
+    ammunition: Option<Supply<'a>>,
+}
+
+struct Supply<'a> {
+    start: ammunition::Start<'a>,
+    live: Ammunition<'a>,
+    first_stop: Option<ammunition::View>,
+}
+
+/// The movement policy receives only the authenticated Commonwealth view.
+/// Follow the actual committed movement before either Breakdown seal.
+pub struct MovementSeat<'b, 'a> {
+    run: &'b mut Run<'a>,
+    clock: &'b mut FullClock,
+    view: View,
+}
+
+impl MovementSeat<'_, '_> {
+    pub fn view(&self) -> &View {
+        &self.view
+    }
+
+    pub fn submit(&mut self, order: Order) -> Result<Receipt, Reject> {
+        let receipt = self
+            .run
+            .movement
+            .seat(self.clock, Commonwealth)
+            .ok_or(Reject)?
+            .submit(order)?;
+        self.view = receipt.after.clone();
+        if let Some(supply) = &mut self.run.ammunition {
+            // Both ledgers were opened on the same immutable evidence and
+            // clock. A mismatch here is a host invariant failure, never
+            // a rejected player order after movement has already committed.
+            supply
+                .live
+                .follow(self.clock, &self.run.movement)
+                .expect("bound H.1 receipt");
+            supply.first_stop = Some(
+                supply
+                    .live
+                    .seat(self.clock, Commonwealth)
+                    .unwrap()
+                    .view()
+                    .clone(),
+            );
+        }
+        Ok(receipt)
+    }
+}
+
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct AmmoRecord {
+    pub events: Vec<Event>,
+    pub first_stop: ammunition::View,
 }
 
 /// Keep the prefix and terminal clock independently on the host. The
@@ -68,6 +126,7 @@ pub struct Run<'a> {
 pub struct Saved {
     pub prefix: Prefix,
     pub journal: Journal,
+    pub ammunition: Option<AmmoRecord>,
     pub steps: Vec<(u64, Input)>,
 }
 
@@ -78,6 +137,7 @@ impl<'a> Run<'a> {
         prefix: Prefix,
         initial: FullClock,
         movement: OpeningMove<'a>,
+        ammunition: Option<Supply<'a>>,
     ) -> Self {
         Self {
             opening,
@@ -85,6 +145,7 @@ impl<'a> Run<'a> {
             prefix,
             initial,
             movement,
+            ammunition,
         }
     }
 
@@ -103,8 +164,13 @@ impl<'a> Run<'a> {
         &'b mut self,
         clock: &'b mut FullClock,
         authenticated: Side,
-    ) -> Option<Seat<'b, 'a>> {
-        self.movement.seat(clock, authenticated)
+    ) -> Option<MovementSeat<'b, 'a>> {
+        let view = self.movement.seat(clock, authenticated)?.view().clone();
+        Some(MovementSeat {
+            run: self,
+            clock,
+            view,
+        })
     }
 
     pub fn journal(&self) -> Option<&Journal> {
@@ -176,6 +242,11 @@ impl<'a> Run<'a> {
             axis: (authenticated == Axis).then_some(frozen.axis()),
             separate_foot: frozen.separate_foot().filter(|_| authenticated == Axis),
             commonwealth: owner.then_some(units),
+            first_stop_ammo: self
+                .ammunition
+                .as_ref()
+                .filter(|_| owner)
+                .and_then(|a| a.first_stop.as_ref()),
             receipt,
             trucks,
         })
@@ -184,12 +255,20 @@ impl<'a> Run<'a> {
     pub fn save(&self, clock: &FullClock) -> Option<Saved> {
         self.movement.breakdown_view(clock, Axis)?;
         let journal = self.movement.journal()?.clone();
+        let ammunition = match &self.ammunition {
+            Some(supply) => Some(AmmoRecord {
+                events: supply.live.history().to_vec(),
+                first_stop: supply.first_stop.clone()?,
+            }),
+            None => None,
+        };
         let prefix = self.prefix.clone();
         let mut steps = prefix.steps.clone();
         steps.push(journal.movement.step);
         steps.extend_from_slice(&journal.seals);
         (FullClock::replay(prefix.rules, &steps).ok()? == *clock).then_some(Saved {
             prefix,
+            ammunition,
             journal,
             steps,
         })
@@ -206,6 +285,10 @@ impl<'a> Run<'a> {
         if clock != self.initial {
             return None;
         }
+        let ammunition = match &self.ammunition {
+            Some(supply) => Some(saved.replay_ammo(supply.start)?),
+            None => None,
+        };
         let movement = OpeningMove::replay_through_breakdown(
             &self.opening.setup,
             &mut clock,
@@ -223,6 +306,7 @@ impl<'a> Run<'a> {
                 self.prefix.clone(),
                 self.initial,
                 movement,
+                ammunition,
             ),
             clock,
         ))
@@ -251,10 +335,78 @@ impl<'a> Run<'a> {
     }
 }
 
+impl Saved {
+    // Stop is before either H.2 seal, even for a later checkpoint.
+    fn replay_ammo<'a>(&self, start: ammunition::Start<'a>) -> Option<Supply<'a>> {
+        let log = self.ammunition.as_ref()?;
+        let movement = &self.journal.movement;
+        let clock_steps = log.events.iter().filter_map(|event| match event {
+            Event::Clock(rev, input) => Some((*rev, *input)),
+            _ => None,
+        });
+        if !clock_steps.eq(self.prefix.steps.iter().copied())
+            || !matches!(log.events.last(), Some(Event::Stop(record)) if **record == *movement)
+        {
+            return None;
+        }
+        let mut stop = movement.opening;
+        stop.apply(movement.step.0, movement.step.1).ok()?;
+        let mut live = Ammunition::replay(
+            start,
+            &FullClock::new(self.prefix.rules),
+            &log.events,
+            &stop,
+        )
+        .ok()?;
+        let first_stop = live.seat(&stop, Commonwealth)?.view().clone();
+        (first_stop == log.first_stop).then_some(Supply {
+            start,
+            live,
+            first_stop: Some(first_stop),
+        })
+    }
+}
+
 impl Opening {
     /// Start a new rehearsal. Bind the immutable deployment, both assignment
     /// journals, Commonwealth loads and VI's source before any §48 input.
     pub fn open(&self, facts: Facts, provision: Provision) -> Result<Run<'_>, Error> {
+        // Some movement-only probes book the spare Lights for passengers.
+        // No ammunition evidence is distinct from an explicit zero load.
+        self.begin(facts, provision, None, Axis)
+    }
+
+    pub fn open_with_ammo<'a>(
+        &'a self,
+        facts: &'a Facts,
+        provision: Provision,
+        goal: ammo::Goal,
+        first_seal: Side,
+    ) -> Result<Run<'a>, Error> {
+        self.begin(
+            facts.clone(),
+            provision,
+            Some((self.ammo_start(facts), goal)),
+            first_seal,
+        )
+    }
+
+    fn ammo_start<'a>(&'a self, facts: &'a Facts) -> ammunition::Start<'a> {
+        ammunition::Start {
+            setup: &self.setup,
+            ledger: &self.ledger,
+            strength: &self.strength,
+            facts,
+        }
+    }
+
+    fn begin<'a>(
+        &'a self,
+        facts: Facts,
+        provision: Provision,
+        plan: Option<(ammunition::Start<'a>, ammo::Goal)>,
+        first_seal: Side,
+    ) -> Result<Run<'a>, Error> {
         let rules = fc::Rulings {
             landing: fc::Landing::ScheduledStage,
             axis_planning: fc::Planning::Arrival,
@@ -273,6 +425,21 @@ impl Opening {
         if deployment.separate_foot().is_none() && provision != Provision::EMPTY {
             return Err(Error::InvalidSetup);
         }
+        let mut ammunition = if let Some((start, goal)) = plan {
+            let mut live = Ammunition::open(start, &clock)?;
+            ammo::act(
+                live.seat(&clock, Commonwealth).ok_or(Error::WrongWindow)?,
+                goal,
+            )
+            .map_err(|_| Error::InvalidSetup)?;
+            Some(Supply {
+                start,
+                live,
+                first_stop: None,
+            })
+        } else {
+            None
+        };
         let mut prefix = Prefix {
             deployment: self.division.journal().to_vec(),
             frozen: deployment.axis().clone(),
@@ -285,32 +452,49 @@ impl Opening {
         };
         loop {
             let v = clock.view();
-            let mut certify = |input| {
-                clock.apply(v.revision, input).unwrap();
+            let mut certify = |input| -> Result<(), Error> {
+                if let (Some(supply), Some((_, goal))) = (&mut ammunition, plan) {
+                    if input == Input::Seal(Commonwealth, Work::Supply) {
+                        ammo::act(
+                            supply
+                                .live
+                                .seat(&clock, Commonwealth)
+                                .ok_or(Error::WrongWindow)?,
+                            goal,
+                        )
+                        .map_err(|_| Error::InvalidSetup)?;
+                    }
+                    supply.live.advance(&mut clock, v.revision, input)?;
+                } else {
+                    clock
+                        .apply(v.revision, input)
+                        .map_err(|_| Error::WrongWindow)?;
+                }
                 prefix.steps.push((v.revision, input));
                 if let (Some(evidence), Input::Seal(Axis, work)) = (&mut prefix.supply, input) {
                     provision.issue(evidence, v.revision, work);
                 }
+                Ok(())
             };
             match v.required {
-                Required::DetermineInitiative => certify(Input::Initiative(Axis)),
-                Required::ChooseOrder(Axis) => certify(Input::Decide(Axis, fc::Decision::Second)),
+                Required::DetermineInitiative => certify(Input::Initiative(Axis))?,
+                Required::ChooseOrder(Axis) => certify(Input::Decide(Axis, fc::Decision::Second))?,
                 Required::ArrangeOrganization => {
                     let mut order = Segment::PRINTED;
                     order[..6].rotate_right(1); // C.6 before water and attrition
-                    certify(Input::Arrange(order));
+                    certify(Input::Arrange(order))?;
                 }
                 Required::Host(Work::Movement { .. }) => break,
-                Required::Host(work) => certify(Input::Complete(work)),
+                Required::Host(work) => certify(Input::Complete(work))?,
                 Required::Joint(work) => {
-                    certify(Input::Seal(Axis, work));
-                    certify(Input::Seal(Commonwealth, work));
+                    certify(Input::Seal(first_seal, work))?;
+                    certify(Input::Seal(first_seal.other(), work))?;
                 }
                 unexpected => panic!("{unexpected:?}"),
             }
         }
         let movement = OpeningMove::open(&self.setup, &clock, &self.ledger, &self.strength, facts)?;
-        Ok(Run::new(self, start, prefix, clock, movement))
+        Ok(Run::new(self, start, prefix, clock, movement, ammunition))
     }
 
     // Re-execute authenticated setup orders, never the policies. Identical
@@ -554,6 +738,12 @@ impl<'a> Combat<'a> {
             return None;
         }
         let (ledger, strength) = self.opening.check_setup(&saved.position.prefix)?;
+        if saved.position.ammunition.is_some() {
+            saved.position.replay_ammo(
+                self.opening
+                    .ammo_start(&saved.position.journal.movement.facts),
+            )?;
+        }
         rebuild(reply::Replay {
             start: self.start,
             setup: &self.opening.setup,

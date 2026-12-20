@@ -6,6 +6,8 @@
 //! Italian deployments through Position. No §19.43. Choose the §13 order
 //! through the Axis seat (opening-foot-supply.md and aresca-occupancy.md).
 
+#[path = "opening_move/ammo.rs"]
+pub mod ammo;
 #[path = "opening_move/handoff.rs"]
 pub mod handoff;
 #[allow(dead_code)]
@@ -30,7 +32,7 @@ use cna_engine::{
 pub use stack::policy::DutyGoal;
 
 pub mod policy {
-    use super::handoff::Observation;
+    use super::handoff::{MovementSeat, Observation};
     use cna_engine::{
         foot_supply::Defense,
         full_clock::{self, Required, Work},
@@ -39,7 +41,7 @@ pub mod policy {
         opening_move::{
             reply, Approach, Order,
             Parent::{self, Rha, Rnf},
-            Receipt, Reject, Seat, Unit, View,
+            Receipt, Reject, Unit, View,
         },
         retreat::Decision,
         setup::{self, libyan_deployment as libya},
@@ -334,7 +336,7 @@ pub mod policy {
         None
     }
 
-    pub fn act(mut seat: Seat<'_, '_>, goal: Goal) -> Result<Option<Receipt>, Reject> {
+    pub fn act(mut seat: MovementSeat<'_, '_>, goal: Goal) -> Result<Option<Receipt>, Reject> {
         choose(seat.view(), goal)
             .map(|order| seat.submit(order))
             .transpose()
@@ -456,7 +458,14 @@ fn main() {
     .unwrap();
     let mut original = facts(Rnf, 11, 6);
     original.loads.fuel.as_mut().unwrap().points = 35;
-    let mut host = opening.open(original, handoff::Provision::EMPTY).unwrap();
+    let mut host = opening
+        .open_with_ammo(
+            &original,
+            handoff::Provision::EMPTY,
+            ammo::Goal::AntiArmor,
+            Commonwealth,
+        )
+        .unwrap();
     let mut clock = host.initial_clock();
     println!(
         "Public H.1 {:?}",
@@ -486,6 +495,10 @@ fn main() {
     }
     let owner = host.observe(&mut clock, Commonwealth).unwrap();
     println!("Public H.3.a {:?}", owner.map);
+    for parent in [Rnf, Rha] {
+        let stock = ammo::first_stop(&owner, parent).unwrap();
+        println!("Private Commonwealth first H.1 only. {parent:?} at {}, ammo per TOE {:?}, L4 and L5 {:?}.", stock.hex, stock.personal, stock.lights);
+    }
     let v = owner.commonwealth.unwrap();
     println!("Private Commonwealth GT1/1. RNF {:?}, RHA {:?}, {} FP and {} water left. H.2 {:?}. Next {:?}. Replay matched.",
         v.hex(Rnf),v.hex(Rha),v.fuel.unwrap().points,v.water.points,owner.trucks.unwrap(),owner.clock.required);

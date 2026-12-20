@@ -1,4 +1,6 @@
 //! Full §64, engine/fixtures/opening-stack.md and opening-funding.md.
+#[path = "opening_move/ammo.rs"]
+mod ammo;
 #[path = "../examples/opening_move.rs"]
 mod demo;
 #[path = "opening_move/repeat.rs"]
@@ -1060,7 +1062,20 @@ mod reply_host {
         goal: Goal,
         loads: Facts,
     ) -> Combat<'_> {
-        let mut run = opening.open(loads, provision).unwrap();
+        window_from_run(
+            opening.open(loads, provision).unwrap(),
+            eligibility,
+            first,
+            goal,
+        )
+    }
+
+    pub(super) fn window_from_run(
+        mut run: Run<'_>,
+        eligibility: Eligibility,
+        first: Side,
+        goal: Goal,
+    ) -> Combat<'_> {
         let mut clock = run.initial_clock();
         policy::act(run.seat(&mut clock, Commonwealth).unwrap(), goal)
             .unwrap()

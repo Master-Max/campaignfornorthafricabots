@@ -354,3 +354,71 @@ fn a_partial_repeat_authenticates_orders_even_when_the_clock_does_not_change() {
     certify(&mut host, movement);
     assert_eq!(host.audit().stops().len(), 2);
 }
+
+#[test]
+fn same_paid_repeat_cannot_replace_the_first_supply_orders() {
+    use demo::ammo::Goal::{AntiArmor, Retain};
+    let opening = deploy(SPLIT);
+    let mut loads = facts(Rnf, 11, 6);
+    loads.loads.fuel.as_mut().unwrap().points = 35;
+    for (first, provision, decision) in [
+        (Axis, Provision::DivisionFirstLine, Stayed),
+        (Commonwealth, Provision::EMPTY, Retreated),
+    ] {
+        let play = |goal| {
+            let run = opening
+                .open_with_ammo(&loads, provision, goal, first)
+                .unwrap();
+            let mut combat =
+                reply_host::window_from_run(run, Eligibility::CLEAR, first.other(), BOTH);
+            let order =
+                policy::respond(combat.seat(Axis).unwrap(), ReplyGoal { reserve_cp: 9 }).unwrap();
+            assert_eq!(order.decision, decision);
+            combat.restore(&combat.save()).unwrap()
+        };
+        let combat = play(AntiArmor);
+        let other = play(Retain);
+        assert_eq!(combat.view(Axis), other.view(Axis));
+        let saved = combat.save();
+        let substitute = other.save();
+        assert_eq!(saved.terminal, substitute.terminal);
+        assert_eq!(saved.position.journal, substitute.position.journal);
+        assert_eq!(saved.position.prefix, substitute.position.prefix);
+        assert_ne!(saved.position.ammunition, substitute.position.ammunition);
+        assert!(combat.restore(&substitute).is_none());
+        assert!(matches!(
+            combat.follow_up(&substitute, QUIET),
+            Err(Error::ReplayMismatch)
+        ));
+        for (goal, choice) in [
+            (PAIR, Repeat),
+            (
+                RepeatGoal {
+                    keep_fp: 16,
+                    ..PAIR
+                },
+                Finish,
+            ),
+        ] {
+            let mut host = combat.follow_up(&saved, QUIET).unwrap();
+            choose_cycle(&mut host);
+            assert_eq!(act(&mut host, goal).action, choice);
+            if choice == Repeat {
+                assert_eq!(act(&mut host, goal).action, Move(Rha));
+                assert_eq!(
+                    host.view(Commonwealth).commonwealth.unwrap().hex(Rha),
+                    Some("C3720")
+                );
+                // Only the host's historical record still says C3821.
+                let first_stop = &saved.position.ammunition.as_ref().unwrap().first_stop;
+                assert_eq!(first_stop.hex(Rha), "C3821");
+                assert_eq!(first_stop.personal.unwrap().rha[0], [2, 1]);
+            }
+            let mut swapped = host.save();
+            assert_eq!(swapped.combat, saved);
+            swapped.combat = substitute.clone();
+            assert!(host.restore(&swapped).is_none());
+            resume(&mut host);
+        }
+    }
+}
