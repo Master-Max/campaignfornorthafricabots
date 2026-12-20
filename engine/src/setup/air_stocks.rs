@@ -70,10 +70,10 @@ pub struct Seat<'a> {
     journal: &'a mut Vec<(Side, Order)>,
 }
 
-// §60.5 p79, named subset with matching data/features/points.jsonl places.
+// §60.5 p79, including hex-only entries on the Libya B and Egypt D sheets.
 // C-sheet ownership also supported by §§60.31, 60.34, 60.41 and 60.44.
 // Exclude Amiriya (E2212 vs map E3212), Alexandria basin E3614 (coast
-// unconfirmed, §36.3), unnamed sites, other unlisted sites and all off-map
+// unconfirmed, §36.3), uncertified border sites and all off-map
 // entries, even those with map references. No inferred location corrections.
 fn facilities(side: Side) -> &'static [(Facility, &'static [&'static str])] {
     use Facility::*;
@@ -82,7 +82,7 @@ fn facilities(side: Side) -> &'static [(Facility, &'static [&'static str])] {
             (
                 Airfield,
                 &[
-                    "A4130", "A4728", "A4829", "B5504", "B5526", "C3019", "C4507",
+                    "A4130", "A4728", "A4829", "B5504", "B5526", "B5825", "C3019", "C4507",
                 ],
             ),
             (LandingStrip, &["C4321", "C4807"]),
@@ -99,7 +99,8 @@ fn facilities(side: Side) -> &'static [(Facility, &'static [&'static str])] {
             (
                 LandingStrip,
                 &[
-                    "C3926", "C4131", "D3227", "D3323", "D3418", "D3520", "E3007", "E3109",
+                    "C3926", "C4131", "D3227", "D3231", "D3323", "D3416", "D3418", "D3516",
+                    "D3520", "D3903", "E3007", "E3109",
                 ],
             ),
         ],
@@ -156,13 +157,17 @@ impl View {
             return None;
         }
         let mut limits = self.remaining.map(|p| p.unwrap_or(0));
-        // §54.13, chart printed 54.12 p109. The eligible subset consists
-        // of Alexandria's two major city hexes (unlimited capacity) and
-        // villages (data/features/points.jsonl, data/locations.csv).
+        // §54.13, chart printed 54.12 p109. Outside Alexandria, use the
+        // lower Other Terrain limit for unconfirmed settlements. D3516
+        // has a village_bir in data/features/points.jsonl despite no name.
         // Preserve D3714's §60.44 opening 4000 Stores despite the 3000
         // limit, allowing no increase in Stores pending adjudication.
         if !matches!(hex, "E3613" | "E3714") {
-            for (i, capacity) in [2500u16, 8000, 3000, 1000].into_iter().enumerate() {
+            let capacities = match hex {
+                "B5825" | "D3231" | "D3416" | "D3903" => [1500u16, 5000, 1000, 1000],
+                _ => [2500, 8000, 3000, 1000],
+            };
+            for (i, capacity) in capacities.into_iter().enumerate() {
                 limits[i] = limits[i].min(capacity.saturating_sub(dump.points[i].unwrap_or(0)));
             }
         }
@@ -351,7 +356,7 @@ mod tests {
     #[test]
     fn entire_pool_fits_at_each_supported_destination_except_matruh_stores() {
         let setup = Setup::opening().unwrap();
-        for (side, count) in [(Axis, 7), (Commonwealth, 15)] {
+        for (side, count) in [(Axis, 8), (Commonwealth, 19)] {
             let mut initial = AirStocks::opening(&setup);
             let seat = initial.seat(side);
             let view = seat.view();
@@ -377,6 +382,31 @@ mod tests {
                 assert_eq!(after.limits(hex), Some([0; 4]));
             }
             assert_eq!(destinations, count);
+        }
+    }
+
+    #[test]
+    fn hex_only_facilities_take_owner_stock_and_replay() {
+        let setup = Setup::opening().unwrap();
+        let mut stocks = AirStocks::opening(&setup);
+        for (side, hex, kind) in [
+            (Axis, "B5825", Facility::Airfield),
+            (Commonwealth, "D3231", Facility::LandingStrip),
+            (Commonwealth, "D3416", Facility::LandingStrip),
+            (Commonwealth, "D3516", Facility::LandingStrip),
+            (Commonwealth, "D3903", Facility::LandingStrip),
+        ] {
+            let enemy = if side == Axis { Commonwealth } else { Axis };
+            assert_eq!(stocks.seat(enemy).view().limits(hex), None);
+            let mut seat = stocks.seat(side);
+            assert_eq!(seat.view().dumps[hex].facility, Some(kind));
+            let revision = seat.view().revision;
+            seat.allocate(order(revision, hex, [1, 0, 0, 0])).unwrap();
+            assert_eq!(seat.view().dumps[hex].points[0], Some(1));
+        }
+        let mut replay = AirStocks::replay(&setup, stocks.journal()).unwrap();
+        for side in [Axis, Commonwealth] {
+            assert_eq!(stocks.seat(side).view(), replay.seat(side).view());
         }
     }
 
