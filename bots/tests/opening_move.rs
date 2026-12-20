@@ -7,6 +7,8 @@ mod demo;
 mod frontier;
 #[path = "opening_move/repeat.rs"]
 mod repeat;
+#[path = "opening_move/stage.rs"]
+mod stage;
 #[path = "opening_move/tanks.rs"]
 mod tanks;
 

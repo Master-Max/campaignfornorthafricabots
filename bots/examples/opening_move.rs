@@ -1,7 +1,7 @@
-//! Private §64 GT1 Stage 1 rehearsal. Italy chooses B. Prior work including
+//! Private §64 GT1 rehearsal. Italy initially chooses B. Prior work including
 //! Air is host-certified. Continue a quiet H.3.d through the choice
-//! of J or one paid repeat, then exchange roles through Italian H.2
-//! (opening-repeat.md and opening-handover.md).
+//! of J or one paid repeat, then exchange roles and close Stage 1
+//! (opening-repeat.md, opening-handover.md and opening-stage-close.md).
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
 //! libyan-opening.md. Seal §59.2 before §48, then require unchanged
 //! Italian deployments through Position. No §19.43. Choose the §13 order
@@ -20,6 +20,8 @@ pub mod libyan;
 #[allow(dead_code)]
 #[path = "opening_stack.rs"]
 mod stack;
+#[path = "opening_move/stage.rs"]
+pub mod stage;
 
 use handoff::Continuity;
 
@@ -729,4 +731,51 @@ fn main() {
         vi.allowance.spent_half_cp() / 2,
         vi.ammo
     );
+
+    use continuation::handover::stage::Certification;
+    let mut close = end.open_stage(&end.save()).unwrap();
+    let aim = stage::Goal {
+        objective: goal.objective,
+        minimum_cohesion: 0,
+    };
+    while close.clock().required != fc::Required::Host(Work::Weather) {
+        stage::step(&mut close, true, aim).unwrap();
+    }
+    let mut close = close.restore(&close.save()).unwrap();
+    println!(
+        "Public GT1 Stage 2 first {:?}, weather pending.",
+        close.clock().first.unwrap()
+    );
+    // Host inputs after VI.A. September 063 and the agreed printed order.
+    for cert in [
+        Certification::Weather {
+            reading: cna_engine::weather::Reading::Clarification063,
+            dice: [1, 1],
+        },
+        Certification::Arrange(fc::Segment::PRINTED),
+    ] {
+        close.certify(close.clock().revision, cert, true).unwrap();
+    }
+    let replay = close.restore(&close.save()).unwrap();
+    for side in [Axis, Commonwealth] {
+        assert_eq!(close.view(side), replay.view(side));
+    }
+    assert_eq!(replay.clock().required, fc::Required::Joint(Work::Water));
+    let axis = replay.view(Axis);
+    let vi = axis.axis.unwrap();
+    let cw = replay.view(Commonwealth).commonwealth.unwrap();
+    println!(
+        "Public GT1 Stage 2 {:?}, {:?} pending. Replay matched.",
+        axis.weather.unwrap(),
+        axis.clock.required
+    );
+    println!(
+        "Private Axis VI/3L cohesion {}, {} basic CP, {} water due. No issue yet.",
+        vi.allowance.cohesion(),
+        vi.allowance.basic_cp(),
+        vi.water_due.unwrap()
+    );
+    println!("Private Commonwealth RNF/RHA at {:?}, {} FP, {} water aboard {:?}, active demand {:?}. No issue yet.",
+        [Rnf, Rha].map(|p| cw.current.hex(p).unwrap()), cw.current.fuel.unwrap().points,
+        cw.current.water.points, cw.current.water.parent, cw.active_water_due.unwrap());
 }
