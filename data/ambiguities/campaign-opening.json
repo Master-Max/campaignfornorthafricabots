@@ -29,8 +29,8 @@
     }
   },
   "map/c3820-c3920-bars": {
-    "rules": ["8.14", "8.15", "8.23", "10.16", "10.21", "10.22", "10.23", "10.26"],
-    "pages": [15, 18, 190],
+    "rules": ["8.14", "8.15", "8.23", "8.51", "10.16", "10.21", "10.22", "10.23", "10.26"],
+    "pages": [14, 15, 18, 188, 190],
     "issue": {
       "description": "The broad blue bars on C3820/C3920 do not match the p. 188 key's border sample, and the extracted p. 190 readings disagree on identification: one calls the chain a border and the other leaves its identity unknown. A border reading would permit control projection across this side when the §10.21 requirements are met; a qualifying escarpment reading would block projection. Other feature identities may change crossing legality or cost. The fixture records this as an unresolved map identification, not an accepted rule effect.",
       "alternatives": [
@@ -44,8 +44,8 @@
     }
   },
   "map/c3920-c3921-bars": {
-    "rules": ["8.14", "8.15", "8.23", "10.16", "10.21", "10.22", "10.23", "10.26"],
-    "pages": [15, 18, 190],
+    "rules": ["8.14", "8.15", "8.23", "8.51", "10.16", "10.21", "10.22", "10.23", "10.26"],
+    "pages": [14, 15, 18, 188, 190],
     "issue": {
       "description": "The broad blue bars on C3920/C3921 have the same unresolved identification as C3820/C3920. The paired p. 190 assessment uses this side as a control, but matching marks do not establish a common feature. The p. 188 border-key sample does not match the bars.",
       "alternatives": [
@@ -59,8 +59,8 @@
     }
   },
   "rule-52-6/missing-stores": {
-    "rules": ["51.11", "51.21", "51.23", "52.6"],
-    "pages": [69, 77]
+    "rules": ["51.11", "51.21", "51.23"],
+    "pages": [68]
   },
   "convoy/september-plans": {
     "rules": ["48.0", "56.15", "56.21", "56.25", "56.4", "56.5", "60.37", "64.2", "64.3"],
