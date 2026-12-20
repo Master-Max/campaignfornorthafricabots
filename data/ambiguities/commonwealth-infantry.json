@@ -1,0 +1,13 @@
+{
+  "chart-4-46a/anti-tank-eligibility": {
+    "rules": ["4.46", "19.91", "19.92", "19.94", "19.95", "19.96"],
+    "pages": [30, 31, 122, 125, 133, 134],
+    "chart": "data/chart-readings/p133/assessment.json",
+    "issue": {
+      "description": "From GT75 Stage 1, §4.46a note 2 on p. 134 names infantry battalions with codes k through t inclusive for anti-tank augmentation and refers to §19.9. Section 19.92 requires CPA 10 or 10+ and Close Assault 1/2 or 2/2. Codes q and t on p. 133 (rows 15 and 18) have CPA 10 and Close Assault 1/1.",
+      "scope": "Commonwealth infantry in the full campaign. The OA extracts list the 2/1 Pioneer Battalion under q (p. 125) and the Royal Yugoslav Guards under t (p. 122).",
+      "impact": "Assume a surviving code t battalion at GT75, a gun replacement available for training and no shortage under §19.96. Treating the chart range as sufficient allows one anti-tank TOE Strength Point under §19.94. Applying the §19.92 ratings test within that range permits none. The same choice affects code q.",
+      "disposition": null
+    }
+  }
+}

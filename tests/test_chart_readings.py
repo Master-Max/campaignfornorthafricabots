@@ -264,6 +264,7 @@ class AdditionalReadings(unittest.TestCase):
         cls.p106 = cr.load(106)
         cls.p109 = cr.load(109)
         cls.p110 = cr.load(110)
+        cls.p133 = cr.load(133)
         cls.p138 = cr.load(138)
         cls.p172 = cr.load(172)
         cls.p173 = cr.load(173)
@@ -286,6 +287,7 @@ class AdditionalReadings(unittest.TestCase):
                                  (self.p106, (7, 23, 171, 8, 5, 5, 0)),
                                  (self.p109, (4, 11, 93, 17, 5, 5, 0)),
                                  (self.p110, (2, 25, 80, 10, 4, 4, 0)),
+                                 (self.p133, (1, 26, 260, 8, 0, 1, 0)),
                                  (self.p138, (1, 32, 320, 4, 1, 2, 0)),
                                  (self.p172, (1, 21, 210, 5, 3, 5, 0)),
                                  (self.p173, (1, 28, 280, 6, 8, 6, 0)),
@@ -321,7 +323,8 @@ class AdditionalReadings(unittest.TestCase):
                                   ("45.5", 106, "full"), ("52.7", 109, "full"),
                                   ("54.12", 109, "full"), ("54.17", 109, "full"),
                                   ("54.2", 109, "full"), ("54.5", 110, "full"),
-                                  ("55.3", 110, "full"), ("4.47", 138, "full"),
+                                  ("55.3", 110, "full"), ("4.46a", 133, "full"),
+                                  ("4.47", 138, "full"),
                                   ("4.48", 172, "full"), ("4.49", 173, "full"),
                                   ("32.47", 142, "supply"), ("32.46", 177, "supply"),
                                   ("56.4", 179, "convoy"), ("56.5", 179, "capacity")):
@@ -962,6 +965,55 @@ class AdditionalReadings(unittest.TestCase):
         self.assertEqual(ports["rule_conflict"]["status"], "unresolved")
         self.assertIn("1,530", ports["amendments"]["sep1979-067"])
 
+    def test_commonwealth_unit_groups_and_assignments(self):
+        chart = cr.report(*self.p133, "4.46a")
+        rows = chart["rows"]
+        self.assertEqual([r[1] for r in rows], [*"abcdefghjklmnpqrstuvwxyz", "aa", "bb"])
+        self.assertEqual([r[0] for r in rows if r[0]], [g["label"] for g in chart["groups"]])
+        self.assertEqual(chart["assignment_rows"], [2, 3, 4, 7, 22, 23, 24, 25, 26])
+        self.assertEqual([i for i, r in enumerate(rows, 1) if r[3].startswith("–\nmay assign ")],
+                         chart["assignment_rows"])
+        self.assertEqual([r[9] for r in rows if "\n" in r[9]],
+                         ["–\n" + n for n in ("(1)", "3", "(1)", "10†", "6", "4", "11", "8", "6")])
+        self.assertEqual([(r[1], r[8]) for r in rows if r[8] == "1/1" and r[2] == "10"],
+                         [("q", "1/1"), ("t", "1/1")])
+        self.assertIn("‘k’ thru ‘t’ inclusive", chart["notes"][5])
+        self.assertEqual(chart["rule_conflict"]["id"], "chart-4-46a/anti-tank-eligibility")
+        self.assertIn("‘n’, ‘p’, ‘r’ and ‘s’", chart["notes"][6])
+        self.assertIn("Commonwealth LDG", chart["notes"][7])
+        with self.assertRaisesRegex(ValueError, "row out of range"):
+            cr.report(*self.p133, "4.46a", 27)
+        with self.assertRaisesRegex(ValueError, "unknown chart"):
+            cr.load(134, case="4.46a", verify_source=False)
+
+    def test_c3721_unit_codes(self):
+        # §60.41 and OA pp. 116–117, 122. N uses the maximum. Six guns are listed explicitly.
+        rnf = cr.report(*self.p133, "4.46a", 19, 10)
+        self.assertEqual(rnf["row_group_heading"], "Infantry Bn-Eq")
+        self.assertEqual(rnf["values"], ["", "u", "8", *["–"] * 5, "4/6", "3"])
+        rha = cr.report(*self.p133, "4.46a", 25, 10)
+        self.assertEqual(rha["row_group_heading"], "Anti-tank Battalion-Eq Equivalents")
+        self.assertEqual(rha["values"][1:4],
+                         ["aa", "15", "–\nmay assign up to eight anti-tank TOE Strength Points"])
+        self.assertEqual((rha["heading"], rha["value"]), ("Maximum TOE", "–\n8"))
+        self.assertEqual(cr.report(*self.p138, "4.47", 27)["values"][:2], ["2-pounder", "15"])
+
+    def test_commonwealth_key_source(self):
+        meta, _ = self.p133
+        chart = cr.report(*self.p133, "4.46a")
+        self.assertTrue(chart["source_verified"])
+        self.assertEqual(chart["source"]["clip"], [75, 134, 564, 649])
+        self.assertEqual(chart["source"]["key_source"], {
+            "page": 134, "clip": [71, 480, 552, 646],
+            "crop_sha256": "55b803fee6c81d29274133c307b1960e78ac600af0658bf836ad63107fe9a9ec",
+        })
+        self.assertTrue(chart["notes"][0].startswith("Key: CPA = Capability Point Alowance."))
+        self.assertIn("Point Allowance.", chart["resolutions"][0]["a"])
+        bad = copy.deepcopy(meta)
+        bad["key_source"]["crop_sha256"] = meta["crop_sha256"]
+        with self.assertRaisesRegex(ValueError, "crop digest mismatch on page 134"):
+            cr.verify_crop(cr.ROOT / chart["source"]["pdf"], 133, bad)
+
     def test_commonwealth_weapon_groups(self):
         for first, last, name in ((1, 14, "Tank Weapon Systems"), (15, 26, "Artillery"),
                                   (27, 30, "Anti-tank"), (31, 32, "Anti-air")):
@@ -1088,7 +1140,7 @@ class AdditionalReadings(unittest.TestCase):
 
     def test_scan_decisions_and_frozen_captures(self):
         packets = (self.p100, self.p101, self.p102, self.p103, self.p104, self.p105, self.p106,
-                   self.p109, self.p110, self.p138, self.p142, self.p172, self.p173, self.p177,
+                   self.p109, self.p110, self.p133, self.p138, self.p142, self.p172, self.p173, self.p177,
                    self.p179, self.capacity)
         for meta, result in packets:
             assessment = cr.ROOT / meta["assessment"]

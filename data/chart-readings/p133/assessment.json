@@ -1,0 +1,159 @@
+{
+  "page": 133,
+  "clip": [
+    75,
+    134,
+    564,
+    649
+  ],
+  "source_revision": "462cdf1bc4f50a0098b8ea2adf6c3f69537cbf7a",
+  "source_sha256": "836c14949c4fef1b066043e19a570256b22598d8ae2948d26844b949f53b60a5",
+  "crop_sha256": "8091cc301947c37b911125edc71673a28bee1b71339998bf85bfebf722729d79",
+  "key_source": {
+    "page": 134,
+    "clip": [
+      71,
+      480,
+      552,
+      646
+    ],
+    "crop_sha256": "55b803fee6c81d29274133c307b1960e78ac600af0658bf836ad63107fe9a9ec"
+  },
+  "readers": {
+    "a": "f269a589011e849a1d7202b372dda4c03e20a1c4888d4606f07f2477b1e24440",
+    "b": "99b67d9a2d9ecba1a26f945f35a3b9bcbb693cd323b11268bd3bace4c48ddcec"
+  },
+  "reader_tasks": {
+    "a": "commonwealth_a",
+    "b": "commonwealth_b"
+  },
+  "reader_commits": {
+    "a": "ea6b00a80f3905a614d47420c5dd49179934aeb6",
+    "b": "6b42484fcd2b7bccdc16afbf97f94ccf68b54c37"
+  },
+  "disposition": "Both independent primary readings agree on the title, ten headings, six groups, 260 body positions including nine assignment clauses, and eight key and note blocks. Restore one shared spelling change in the key.",
+  "source_coverage": "Both readers used the p. 133 chart and the p. 134 key and notes only, rendered at 3× in RGB. Their files identify the main crop. This assessment pins the separate crop for all eight notes. The p. 134 continuation rows and the duplicate booklet are excluded. Compared all fields mechanically. OCR conflicts prompted targeted checks of p. 133 ID codes l, s and z, s Close Assault 1/2, b and d maxima (1), and g maximum 10†. On p. 134 the first CPA definition prints Alowance, the maximum clause separates due to the, and note 3 gives r. The §27.88 reference to LRDG prompted a check of note 4, which prints LDG. No separate visual audit of remaining matching fields.",
+  "canonical_reader": "a",
+  "resolutions": [
+    {
+      "chart": "4.46a",
+      "field": "notes/1",
+      "a": "Key: CPA = Capability Point Allowance. AA = Anti-air rating. Barrage = Barrage Rating. Anti-armor = Anti-armor rating. Vulnerability = Vulnerability Rating. Armor Protection = Armor Protection Rating. Close Assault Off/Def = The respective Offensive and Defensive Close Assault Ratings. Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength. – = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that Replacement Points do not prevent the unit from using this Rating.",
+      "b": "Key: CPA = Capability Point Allowance. AA = Anti-air rating. Barrage = Barrage Rating. Anti-armor = Anti-armor rating. Vulnerability = Vulnerability Rating. Armor Protection = Armor Protection Rating. Close Assault Off/Def = The respective Offensive and Defensive Close Assault Ratings. Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength. – = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that Replacement Points do not prevent the unit from using this Rating.",
+      "scan": "Key: CPA = Capability Point Alowance. AA = Anti-air rating. Barrage = Barrage Rating. Anti-armor = Anti-armor rating. Vulnerability = Vulnerability Rating. Armor Protection = Armor Protection Rating. Close Assault Off/Def = The respective Offensive and Defensive Close Assault Ratings. Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength. – = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that Replacement Points do not prevent the unit from using this Rating.",
+      "reason": "Search OCR disagreed with both readers. The first line of the left column of the p. 134 key prints Alowance with one l."
+    }
+  ],
+  "charts": {
+    "4.46a": {
+      "shape": [
+        26,
+        10
+      ],
+      "group_spans": [],
+      "row_group_spans": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          26
+        ]
+      ],
+      "markers": {
+        "*": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "†": [
+          [
+            7,
+            10
+          ]
+        ],
+        "+": [
+          [
+            11,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            20,
+            3
+          ]
+        ]
+      },
+      "assignment_rows": [
+        2,
+        3,
+        4,
+        7,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "unit": "CPA in Capability Points. Maximum TOE in TOE Strength Points by ID code. Close Assault gives offensive and defensive ratings.",
+      "cases": [
+        "4.46a",
+        "4.46",
+        "4.47",
+        "19.9",
+        "19.92",
+        "20.5",
+        "20.77",
+        "27.88"
+      ],
+      "finding": "The first row of each group carries the Unit Type. In nine rows a second line spans the rating columns. The captures preserve the assignment clause after a newline in column 4 and its maximum after a newline in column 10. The leading dashes apply to the first line. The clause describes the whole unit. See §4.46 for assigned weapons and §4.47 for their ratings.",
+      "rule_conflict": {
+        "case": "19.92",
+        "pages": [
+          30,
+          31
+        ],
+        "status": "unresolved",
+        "path": "notes/6",
+        "id": "chart-4-46a/anti-tank-eligibility",
+        "finding": "Note 2 lists k through t inclusive, while §19.92 requires 1/2 or 2/2 Close Assault. Both q and t have 1/1. Preserve the different scopes pending interpretation."
+      }
+    }
+  },
+  "amendments": {
+    "addendum-14-15": "PDF p. 45 excludes parenthesized anti-armor fire when ordinary anti-armor ratings are present and disregards replacement points. Unlike the p. 134 key it gives no Ammo condition. Keep the two tests distinct.",
+    "addendum-19-62": "PDF p. 45 addresses recreation of units with a maximum of one or two TOE Strength Points. It does not change the printed maxima.",
+    "addendum-21-11": "PDF p. 45 exempts headquarters TOE Strength Points from breakdown regardless of type.",
+    "sep1979-003": "September §3.36 distinguishes headquarters with no combat values from those with parenthesized values and points to §15.17.",
+    "sep1979-004": "September §3.4 addresses attacks on units alone or with only parenthesized strengths. Preserve the separate Ammo test in the chart key.",
+    "sep1979-016": "September §4.46 gives no new values or date. The dagger note reduces the maximum for exclusively US tanks to nine based on composition. Section 4.46 mentions early 1942 and a later readjustment. Timing remains unresolved.",
+    "sep1979-055": "September §23.11 separately limits engineers’ use of parenthesized strengths when stacked with friendly combat units.",
+    "sep1979-061": "September §27.88 corrects the reference within that rule to §27.32. Note 4 still points to §27.88."
+  },
+  "reading_sha256": "131068dff0504128deb7de58b77b54d72575f4f1e30f3ce8dd50e20e6f01997d"
+}

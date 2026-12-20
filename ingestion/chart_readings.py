@@ -46,6 +46,8 @@ PACKETS = {
                     "3eff0c3eec196300951393146b075b8a1d8db7fa64a0a7ac97849ee7b90a5f4d"),
     (110, "full"): (("54.5", "55.3"),
                     "0e3048490933b5ea26b3c35d084a92efa172bf7f8eb2e50eabe43759bc8f7044"),
+    (133, "full"): (("4.46a",),
+                    "2fa7128ed0ce312ca51d028f3e19ded001224a8b8d066a261949c2b3efe62668"),
     (138, "full"): (("4.47",),
                     "583eb530e740409566f8dda8e67923897734ff1176b064bb2b20d7684e4142dd"),
     (142, "supply"): (("32.47",),
@@ -320,6 +322,12 @@ def layout(item, spec, left, right, out):
                 and a[0] == "*†‡"[index - 3] and b == a[0] + " " + a[1:],
                 "port marker spacing")
         return [field]
+    if (item["chart"], field) == ("4.46a", "notes/1"):
+        require(left["notes"][0] == right["notes"][0] == a == b
+                and a.startswith("Key: CPA = Capability Point Allowance.")
+                and scan == a.replace("Allowance", "Alowance", 1), "printed CPA key")
+        out["notes"][0] = scan
+        return []
     if item["chart"] in ("4.47", "4.48") and field == "columns/8":
         require(left["columns"][7] == right["columns"][7] == a == b == "Close Assault Off/Def"
                 and scan == "Close Assasult Off/Def", "printed assault heading")
@@ -575,12 +583,19 @@ def verify_crop(pdf, page, meta):
     from .split import check_source
 
     check_source(pdf)
+    crops = [(page, meta)]
+    if "key_source" in meta:
+        key = meta["key_source"]
+        crops.append((key["page"], key))
     with pymupdf.open(pdf) as doc:
-        source = doc[page - 1]
-        clip = pymupdf.Rect(meta["clip"])
-        require(not clip.is_empty and source.rect.contains(clip), "invalid crop")
-        pixels = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip).samples
-    require(hashlib.sha256(pixels).hexdigest() == meta["crop_sha256"], "crop digest mismatch")
+        for number, crop in crops:
+            require(type(number) is int and 1 <= number <= len(doc), "invalid crop page")
+            source = doc[number - 1]
+            clip = pymupdf.Rect(crop["clip"])
+            require(not clip.is_empty and source.rect.contains(clip), "invalid crop")
+            pixels = source.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip).samples
+            require(hashlib.sha256(pixels).hexdigest() == crop["crop_sha256"],
+                    f"crop digest mismatch on page {number}")
 
 
 def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
@@ -669,6 +684,8 @@ def report(meta, charts, case=None, row=None, column=None):
         result["amendments"] = meta["amendments"]
     result["source"] = {"pdf": "source/CampaignNorthAfrica.pdf", "sha256": DIGEST,
                         "clip": meta["clip"], "crop_sha256": meta["crop_sha256"]}
+    if "key_source" in meta:
+        result["source"]["key_source"] = meta["key_source"]
     result["readers"] = meta["readers"]
     result["reader_differences"] = [d for d in meta["reader_differences"] if d["chart"] == case]
     result["resolutions"] = [r for r in meta.get("resolutions", []) if r["chart"] == case]
