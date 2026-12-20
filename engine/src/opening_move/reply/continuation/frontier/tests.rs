@@ -802,3 +802,5 @@ fn original_records_required_even_when_clocks_receipts_or_totals_agree() {
         Err(Error::ReplayMismatch)
     );
 }
+
+mod paid;

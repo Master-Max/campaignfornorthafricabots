@@ -1,9 +1,12 @@
 //! First solo C3821 → C3820 attempt in §64 GT1 Stage 1, §48 V.H.1 repeat.
 //! See fixtures/frontier-ammo.md and opening-repeat.md. This is a private
-//! entry ruling only. No arrival, §10.16 disclosure, Reaction window, CP,
-//! fuel, ammo, roll, combat, surrender (September 100), or clock change.
+//! entry ruling only. Separate host settlement in [arrival] pays the move
+//! and opens the §8.51 check. No roll, combat, surrender (September 100),
+//! ammunition expenditure or clock change in either step.
 //! The host authenticates the game and archives independently and must
 //! retain this one-shot branch. Never give a policy the host or its finding.
+
+pub mod arrival;
 
 use super::*;
 use crate::{
@@ -16,7 +19,8 @@ pub const TARGET: &str = "C3820";
 
 /// Conditional §10.21 finding for **C3920 into C3820 only**. No reverse
 /// finding, crossing price or permission follows from this certificate.
-/// The assessed blue bars by themselves support only Unknown.
+/// The assessed blue bars by themselves support only Unknown. For paid
+/// entry the certificate must apply to every present front at C3920.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Projection {
     Unknown,
@@ -287,18 +291,25 @@ impl<'s> Frontier<'s> {
     }
 
     fn quote(&self, parent: Parent) -> Option<Quote> {
+        self.prepare(parent).map(|(quote, _)| quote)
+    }
+
+    // One staged transaction for both the owner estimate and the private
+    // commit. No enemy, authority or Reaction facts enter the estimate.
+    fn prepare(&self, parent: Parent) -> Option<(Quote, Stop)> {
         let own = &self.repeat.own;
-        let unit = own.unit(parent);
-        if !self
-            .repeat
-            .finishes
-            .iter()
-            .any(|f| f.parent == parent && f.hex == ROUTE[0] && !f.enemies.is_empty())
-            || unit.water_required > unit.water_issued
+        let mut unit = *own.unit(parent);
+        if !self.repeat.finishes.iter().any(|f| {
+            f.step == self.repeat.reply.movement.movement.step
+                && f.parent == parent
+                && f.hex == ROUTE[0]
+                && !f.enemies.is_empty()
+        }) || unit.water_required > unit.water_issued
         {
             return None;
         }
-        let mut board = own.occupancy.clone();
+        let mut after = own.clone();
+        let board = &mut after.occupancy;
         board.hexes.push(occupancy::Hex {
             id: TARGET.into(),
             terrain: Terrain::Clear,
@@ -317,21 +328,48 @@ impl<'s> Frontier<'s> {
             .ok()?;
         let cost = halfaya::quote(&[ROUTE[0], TARGET]).ok()?;
         let cp = u32::from(cost.half_cp);
-        unit.allowance.spend(Spend::OwnVoluntaryMove, cp).ok()?;
-        for (group, size) in [(unit.lights, Truck::Light), (unit.mediums, Truck::Medium)] {
-            if let Some(group) = group {
-                group.allowance.spend(Spend::OwnVoluntaryMove, cp).ok()?;
-                settlement::truck_stop(group.stage, size, cost).ok()?;
-            }
-        }
         let guns = if parent == Parent::Rha { unit.toe } else { 0 };
         let vehicles = guns + unit.assigned.light + unit.assigned.medium;
         let fuel = movement::quote(&[cost.half_cp], 1, vehicles.into())
             .ok()?
             .fuel;
-        let source = own.fuel?;
-        if own.hex(source.parent) != Some(ROUTE[0]) || source.points < fuel {
+        let mut source = own.fuel?;
+        if own.hex(source.parent) != Some(ROUTE[0]) {
             return None;
+        }
+        // §§49.13–18, 53.24 and September 096–098. Fresh whole group
+        // at C3821, same-hex first-line access as on the first order.
+        source.points = source.points.checked_sub(fuel)?;
+        after.fuel = Some(source);
+        unit.spent_fp = unit.spent_fp.checked_add(fuel)?;
+        unit.allowance = unit.allowance.spend(Spend::OwnVoluntaryMove, cp).ok()?;
+        let mut trucks = vec![];
+        for (group, size) in [
+            (&mut unit.lights, Truck::Light),
+            (&mut unit.mediums, Truck::Medium),
+        ] {
+            if let Some(group) = group {
+                group.allowance = group.allowance.spend(Spend::OwnVoluntaryMove, cp).ok()?;
+                // §§21.11–33, 54.2 ‡. Add one Light penalty and carry
+                // the first stop's actual BP. No intrinsic gun check.
+                let (stage, reason) = settlement::truck_stop(group.stage, size, cost).ok()?;
+                group.stage = stage;
+                trucks.push(TruckFinding {
+                    parent,
+                    size,
+                    points: stage.mobile(),
+                    half_bp: stage.half_bp(),
+                    reason,
+                });
+            }
+        }
+        let member = board.members.iter_mut().find(|m| m.id == unit.front)?;
+        member.hex = TARGET.into();
+        member.occupant.position = Position::OffRoute;
+        board.revision = board.revision.checked_add(1)?;
+        match parent {
+            Parent::Rnf => after.rnf = unit,
+            Parent::Rha => after.rha = unit,
         }
         let personal = self.first_stop.personal?;
         let toes = match parent {
@@ -346,13 +384,22 @@ impl<'s> Frontier<'s> {
                 .map(|l| l.points)
                 .sum()
         };
-        Some(Quote {
+        let quote = Quote {
             half_cp: cost.half_cp,
             fuel,
             issued: toes.iter().flatten().copied().map(u32::from).sum(),
             aboard: cargo(parent),
             other_parent_aboard: cargo(parent.other()),
-        })
+        };
+        Some((
+            quote,
+            Stop {
+                parent,
+                fuel,
+                trucks,
+                after,
+            },
+        ))
     }
 
     fn judge(&self, order: Order) -> Finding {
