@@ -122,7 +122,7 @@ pub fn book(
 
 // As in the works exercise, defer replacement and rail work to Operations.
 // No port, landing or production timing ruling is settled by this clock.
-const CLOCK: full::Rulings = full::Rulings {
+pub const CLOCK: full::Rulings = full::Rulings {
     landing: full::Landing::ScheduledStage,
     axis_planning: full::Planning::Arrival,
     production: full::Planning::Arrival,
@@ -139,6 +139,14 @@ pub type History = Vec<(u64, Input)>;
 
 pub fn confirm(book: &OpeningConvoys) -> Result<(FullClock, History), Error> {
     book.plans()?;
+    let (mut clock, mut history) = before_schedule()?;
+    let revision = clock.view().revision;
+    history.push((revision, book.confirm_preplanned(&mut clock, revision)?));
+    Ok((clock, history))
+}
+
+/// Stop at III.A so a receipt host can own the confirmation itself.
+pub fn before_schedule() -> Result<(FullClock, History), Error> {
     let mut clock = FullClock::new(CLOCK);
     let mut history = Vec::new();
     // §60.6 fixes initiative. The host certifies unrelated §48 II work,
@@ -158,8 +166,6 @@ pub fn confirm(book: &OpeningConvoys) -> Result<(FullClock, History), Error> {
         clock.apply(revision, input).map_err(Error::Clock)?;
         history.push((revision, input));
     }
-    let revision = clock.view().revision;
-    history.push((revision, book.confirm_preplanned(&mut clock, revision)?));
     Ok((clock, history))
 }
 
