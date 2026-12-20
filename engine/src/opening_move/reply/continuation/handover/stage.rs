@@ -1,8 +1,8 @@
 //! §§64.3–4, 60.6, 48 V.H.2–VI.C.1. Quiet second portion only.
-//! See fixtures/opening-stage-close.md. The host retains the signed
-//! Handover replay, additional supply archives and ordered commands
-//! independently. Bind the game and authenticate principals outside this
-//! module. Only View and Seat go to players. No issue or draw at C.1.
+//! See fixtures/opening-stage-close.md. The host retains a funded Handover
+//! independently of the replay inputs, supply journals and ordered commands.
+//! Bind the game and authenticate principals outside this module. Only View
+//! and Seat go to players. No issue or draw at C.1.
 
 use super::*;
 use crate::{
@@ -21,7 +21,7 @@ pub struct Archive<'a, 's> {
 }
 
 #[derive(Debug, Eq, PartialEq)]
-struct Supplies {
+pub(super) struct Supplies {
     events: Vec<ammo::Event>,
     ammunition: Ammo,
     italian_order: italy::Journal,
@@ -37,8 +37,10 @@ pub struct Ammo {
 }
 
 impl Archive<'_, '_> {
-    fn verify(self, replay: &super::Replay<'_, '_>) -> Result<Supplies, Error> {
-        let r = &replay.continuation.reply;
+    pub(super) fn verify(
+        self,
+        r: &crate::opening_move::reply::Replay<'_, '_>,
+    ) -> Result<Supplies, Error> {
         let mismatch = Error::ReplayMismatch;
         let evidence = r.facts.supply.as_ref().ok_or(mismatch)?;
         let events = self.events;
@@ -229,7 +231,6 @@ impl Reset {
 #[derive(Debug, Eq, PartialEq)]
 pub struct Stage<'s> {
     original: Handover<'s>,
-    supplies: Supplies,
     clock: FullClock,
     history: Vec<Step>,
     commands: Vec<Command>,
@@ -251,7 +252,9 @@ impl<'s> Stage<'s> {
         replay: &super::Replay<'_, 's>,
         archive: Archive<'_, '_>,
     ) -> Result<Self, Error> {
-        let original = replay.recover(retained)?;
+        // A valid archive must reproduce the binding already present at
+        // handover. This also rejects an unfunded component handover.
+        let original = replay.recover_funded(retained, archive)?;
         let clock = original.clock;
         let v = clock.view();
         if v.date.turn() != 1
@@ -279,7 +282,6 @@ impl<'s> Stage<'s> {
         Ok(Self {
             history: original.history.clone(),
             original,
-            supplies: archive.verify(replay)?,
             clock,
             commands: vec![],
             clearance: None,
@@ -309,6 +311,7 @@ impl<'s> Stage<'s> {
             return None;
         }
         let old = &self.original;
+        let supplies = old.supplies.as_deref()?;
         let counters = old.view(&old.clock, actor)?.counters;
         let due = clock.view().required == Required::Joint(Work::Water);
         let axis = if actor == Axis {
@@ -319,7 +322,7 @@ impl<'s> Stage<'s> {
                     .reset
                     .as_ref()
                     .map_or(old.foot.allowance, |r| r.allowance),
-                division: self.supplies.division.after,
+                division: supplies.division.after,
                 water_due: due.then_some(1),
             })
         } else {
@@ -328,7 +331,7 @@ impl<'s> Stage<'s> {
         let commonwealth = (actor == Commonwealth).then(|| British {
             closing: &old.own,
             current: self.reset.as_ref().map_or(&old.own, |r| &r.own),
-            ammunition: self.supplies.ammunition,
+            ammunition: supplies.ammunition,
             active_water_due: due
                 .then_some([old.own.rnf.water_required, old.own.rha.water_required]),
         });

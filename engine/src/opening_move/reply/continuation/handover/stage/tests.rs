@@ -382,3 +382,83 @@ fn private_shortages_seals_and_same_result_dice_do_not_change_opposing_observati
     changed.commands = &commands;
     assert!(changed.recover(&a).is_err());
 }
+
+#[test]
+fn valid_physical_histories_cannot_replace_each_other_at_first_open_or_recovery() {
+    use fixture::History::*;
+    let case = Case::new();
+    let run = |variant| case.run_with(Stayed, &[Rnf, Rha], Prior::Hold, false, variant);
+    let base = run(Original);
+    let mut stage = base.open();
+    let mut clock = base.clock;
+    certify(&mut stage, &mut clock, W(Input::Seal(Axis, Breakdown)));
+    let original = base.archive();
+    assert_eq!(original.closed.audit().after.cargo.water, [0, 9]);
+    assert_eq!(original.closed.audit().after.personal, [5, 5, 5, 0, 0, 0]);
+    assert_eq!(
+        original.first_stop.lights.unwrap().map(|l| l.points),
+        [1, 1]
+    );
+    for variant in [LessWater, OtherRecipients, LaterIssue, LeaveAboard] {
+        let other = run(variant);
+        let archive = other.archive();
+        assert_eq!(base.clock, other.clock);
+        assert_eq!(base.host.original, other.host.original);
+        assert_eq!(base.host.commands(), other.host.commands());
+        assert_eq!(original.closed.evidence(), archive.closed.evidence());
+        match variant {
+            LessWater => assert_eq!(archive.closed.audit().after.cargo.water, [0, 5]),
+            OtherRecipients => {
+                assert_eq!(archive.closed.audit().after.personal, [5, 5, 0, 5, 0, 0])
+            }
+            LaterIssue => {
+                assert_eq!(original.first_stop, archive.first_stop);
+                let mut moved = original.events.to_vec();
+                let i = moved
+                    .iter()
+                    .position(|e| matches!(e, ammo::Event::Clock(_, Input::Seal(Axis, Supply))))
+                    .unwrap();
+                moved.swap(i - 1, i);
+                assert_eq!(moved, archive.events);
+            }
+            LeaveAboard => {
+                assert_eq!(archive.first_stop.lights.unwrap().map(|l| l.points), [2, 2]);
+                assert_eq!(archive.first_stop.personal, Some(ammo::Issue::default()));
+            }
+            _ => unreachable!(),
+        }
+
+        // Each alternative is a real, successful game on its own.
+        let alt = other.open();
+        assert_eq!(
+            replay(&other, &alt, &other.clock).recover(&alt).unwrap(),
+            alt
+        );
+        assert_eq!(
+            base.replay().recover_funded(&base.host, archive),
+            Err(Error::ReplayMismatch)
+        );
+        assert_eq!(
+            Stage::open(&base.host, &base.replay(), archive),
+            Err(Error::ReplayMismatch)
+        );
+        let mut recovery = replay(&base, &stage, &clock);
+        recovery.archive = archive;
+        assert_eq!(recovery.recover(&stage), Err(Error::ReplayMismatch));
+    }
+    assert_eq!(
+        replay(&base, &stage, &clock).recover(&stage).unwrap(),
+        stage
+    );
+
+    let plain = run(Plain);
+    assert_eq!(plain.replay().recover(&plain.host).unwrap(), plain.host);
+    assert_eq!(
+        Stage::open(&plain.host, &plain.replay(), original),
+        Err(Error::ReplayMismatch)
+    );
+    assert_eq!(
+        base.replay().recover(&base.host),
+        Err(Error::ReplayMismatch)
+    );
+}

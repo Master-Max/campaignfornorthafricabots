@@ -37,6 +37,16 @@ const RULES: Rulings = Rulings {
     after_patrol: fc::AfterPatrol::ExchangeRoles,
 };
 
+#[derive(Clone, Copy, PartialEq)]
+pub(super) enum History {
+    Original,
+    LessWater,
+    OtherRecipients,
+    LaterIssue,
+    LeaveAboard,
+    Plain,
+}
+
 pub(super) struct Case {
     setup: Setup,
     ledger: FirstLineLedger,
@@ -104,14 +114,52 @@ impl Case {
         }
     }
 
+    fn replay<'a, 's>(&'s self, host: &'a Continuation<'s>) -> continuation::Replay<'a, 's> {
+        let reply = host.reply();
+        continuation::Replay {
+            reply: reply::Replay {
+                start: Start::bind(RULES, &FullClock::new(RULES), &self.libya).unwrap(),
+                setup: &self.setup,
+                ledger: &self.ledger,
+                strength: &self.strength,
+                movement: &reply.movement,
+                facts: &reply.facts,
+                history: reply.history(),
+                effect: reply.effect(),
+                terminal: &reply.clock,
+            },
+            facts: QUIET,
+            commands: host.commands(),
+            terminal: &host.clock,
+        }
+    }
+
     pub(super) fn run(&self, decision: Decision, movers: &[Parent], last: A, dry: bool) -> Run<'_> {
+        self.run_with(decision, movers, last, dry, History::Original)
+    }
+
+    pub(super) fn run_with(
+        &self,
+        decision: Decision,
+        movers: &[Parent],
+        last: A,
+        dry: bool,
+        variant: History,
+    ) -> Run<'_> {
         let access = if dry {
             italy::Access::AttachedOnly
         } else {
             italy::Access::SameHex
         };
         let manifest = italy::Facts {
-            cargo: italy::Cargo::WITNESS,
+            cargo: italy::Cargo {
+                water: if variant == History::LessWater {
+                    [40, 36]
+                } else {
+                    [40; 2]
+                },
+                ..italy::Cargo::WITNESS
+            },
             hq: italy::HqCost::UnitsOnly,
             stores_access: access,
             water_access: access,
@@ -177,15 +225,28 @@ impl Case {
                     .unwrap()
                     .submit(italy::Order {
                         revision: v.revision,
-                        personal: [5, 5, 5, 0, 0, 0],
+                        personal: if variant == History::OtherRecipients {
+                            [5, 5, 0, 5, 0, 0]
+                        } else {
+                            [5, 5, 5, 0, 0, 0]
+                        },
                     })
                     .unwrap();
+                if variant == History::LaterIssue {
+                    let input = Input::Seal(Axis, Work::Supply);
+                    history.push((v.revision, input));
+                    ammo.advance(&mut clock, v.revision, input).unwrap();
+                }
                 ammo.seat(&clock, Commonwealth)
                     .unwrap()
                     .submit(ammo::Order {
                         revision: v.revision,
                         choice: ammo::Choice::Distribute(ammo::Issue {
-                            rnf: [[1, 1], [0, 0], [0, 0]],
+                            rnf: if variant == History::LeaveAboard {
+                                [[0; 2]; 3]
+                            } else {
+                                [[1, 1], [0, 0], [0, 0]]
+                            },
                             ..ammo::Issue::default()
                         }),
                     })
@@ -203,7 +264,9 @@ impl Case {
                 Required::Host(Work::Movement { .. }) => break,
                 Required::Host(work) => apply(Input::Complete(work)),
                 Required::Joint(work) => {
-                    apply(Input::Seal(Axis, work));
+                    if work != Work::Supply || variant != History::LaterIssue {
+                        apply(Input::Seal(Axis, work));
+                    }
                     apply(Input::Seal(Commonwealth, work));
                 }
                 _ => panic!(),
@@ -328,20 +391,29 @@ impl Case {
                 .unwrap();
         }
         let reading = Reading::RetainXxi;
-        let tank =
-            TankCommand::opening(&self.setup, self.libya.completed().unwrap(), reading).unwrap();
-        let mut host = Handover::open(
-            repeat,
-            &clock,
-            &self.setup,
-            &tank,
-            h::Facts {
-                reading,
-                extras: vec![],
-                quiet_patch: true,
-                air_pinned: false,
-            },
-        )
+        let facts = h::Facts {
+            reading,
+            extras: vec![],
+            quiet_patch: true,
+            air_pinned: false,
+        };
+        let mut host = if variant == History::Plain {
+            let tank = TankCommand::opening(&self.setup, self.libya.completed().unwrap(), reading)
+                .unwrap();
+            Handover::open(repeat, &clock, &self.setup, &tank, facts)
+        } else {
+            Handover::open_funded(
+                &repeat,
+                &self.replay(&repeat),
+                Archive {
+                    events: &events,
+                    first_stop: &first_stop,
+                    italian_order: &journal,
+                    closed: &closed,
+                },
+                facts,
+            )
+        }
         .unwrap();
         if !movers.is_empty() {
             second_cycle(&mut host, &mut clock);
@@ -381,28 +453,11 @@ pub(super) struct Run<'s> {
 }
 impl<'s> Run<'s> {
     pub(super) fn replay(&self) -> h::Replay<'_, 's> {
-        let host = &self.host.original;
-        let reply = host.reply();
         h::Replay {
             facts: &self.host.facts,
             commands: self.host.commands(),
             terminal: &self.clock,
-            continuation: continuation::Replay {
-                reply: reply::Replay {
-                    start: Start::bind(RULES, &FullClock::new(RULES), &self.case.libya).unwrap(),
-                    setup: &self.case.setup,
-                    ledger: &self.case.ledger,
-                    strength: &self.case.strength,
-                    movement: &reply.movement,
-                    facts: &reply.facts,
-                    history: reply.history(),
-                    effect: reply.effect(),
-                    terminal: &reply.clock,
-                },
-                facts: QUIET,
-                commands: host.commands(),
-                terminal: &host.clock,
-            },
+            continuation: self.case.replay(&self.host.original),
         }
     }
     pub(super) fn archive(&self) -> Archive<'_, 's> {

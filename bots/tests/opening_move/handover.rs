@@ -5,12 +5,12 @@ use cna_engine::{
     full_clock::Stage,
     libyan_supply::VI,
     opening_move::reply::continuation::handover::{
-        Action as A, Clearance as C, Command as Log, Order as Ticket, Patrol,
+        stage, Action as A, Clearance as C, Command as Log, Order as Ticket, Patrol,
     },
 };
 use demo::{
     ammo::Goal::{self as Loads, AntiArmor, BothClose},
-    handoff::Exchange,
+    handoff::{Exchange, StageClose},
     handover::{step, Findings, Goal as Aim},
     libyan::{Goal as Issue, STATIONARY},
 };
@@ -253,6 +253,10 @@ fn paid_stops_survive_the_exchange_and_control_italian_repeat_proximity() {
                 ..WEST
             },
         );
+        let close = host.open_stage(&host.save()).unwrap();
+        assert_eq!(close.audit().original(), host.audit());
+        assert_eq!(close.audit().history(), host.audit().history());
+        assert!(close.audit().commands().is_empty());
         let original = host.audit().original();
         assert_eq!(
             original
@@ -658,6 +662,8 @@ fn neither_equal_vi_receipts_nor_matching_clocks_authenticate_a_different_game()
         );
         assert_ne!(saved, foreign);
         assert!(host.restore(&foreign).is_none());
+        assert!(host.open_stage(&foreign).is_err());
+        assert!(other.open_stage(&foreign).is_ok());
         if host.division_supply(Axis) != other.division_supply(Axis) {
             assert_eq!(host.view(Commonwealth), other.view(Commonwealth));
         }
@@ -709,6 +715,7 @@ fn neither_equal_vi_receipts_nor_matching_clocks_authenticate_a_different_game()
             _ => bad.facts.reading = Reading::AttachXx,
         }
         assert!(host.restore(&bad).is_none());
+        assert!(host.open_stage(&bad).is_err());
     }
     assert_eq!(host.save(), saved);
     resume_exchange(&mut host);
@@ -791,4 +798,171 @@ fn immediate_j_preserves_the_first_withdrawal_and_an_air_pin_blocks_both_withdra
     let own = host.view(Axis).axis.unwrap();
     assert!(own.air_pinned);
     assert_eq!(own.foot.allowance.spent_half_cp(), 4);
+}
+
+fn resume_stage(host: &mut StageClose<'_, '_>) {
+    let saved = host.save();
+    let copy = host.restore(&saved).unwrap();
+    assert_eq!(copy.save(), saved);
+    assert_eq!(copy.audit(), host.audit());
+    assert_eq!(
+        FullClock::replay(
+            saved.prefix.prefix.combat.position.prefix.rules,
+            copy.audit().history()
+        ),
+        Ok(saved.terminal)
+    );
+    for side in [Axis, Commonwealth] {
+        assert_eq!(copy.view(side), host.view(side));
+    }
+    *host = copy;
+}
+
+fn confirm(host: &mut StageClose<'_, '_>, c: stage::Certification) {
+    host.certify(host.clock().revision, c, true).unwrap();
+    resume_stage(host);
+}
+
+fn order(host: &mut StageClose<'_, '_>, side: Side, action: stage::Action) {
+    let revision = host.clock().revision;
+    assert!(host.seat(side.other()).is_none());
+    let mut seat = host.seat(side).unwrap();
+    assert_eq!(seat.view().axis.is_some(), side == Axis);
+    assert_eq!(seat.view().commonwealth.is_some(), side == Commonwealth);
+    let order = stage::Order { revision, action };
+    seat.submit(order).unwrap();
+    assert_eq!(seat.submit(order), Err(Reject));
+    resume_stage(host);
+}
+
+#[test]
+fn authenticated_exchange_through_water_replays_every_seal_and_carries_each_load_once() {
+    use cna_engine::{full_clock::Segment, weather};
+    use stage::{
+        Action as Act,
+        Certification::{self as Cert, Clear, Work as W},
+        Clearance as Check,
+    };
+    use Work::*;
+
+    let opening = deploy(SPLIT);
+    let loads = fuelled();
+    let combat = funded(
+        &opening,
+        &loads,
+        Issue::Screen,
+        AntiArmor,
+        Eligibility::CLEAR,
+    );
+    let mut exchange = begin(&combat, PAIR);
+    assert!(matches!(
+        exchange.open_stage(&exchange.save()),
+        Err(Error::WrongWindow)
+    ));
+    run(&mut exchange, NORMAL, WEST);
+    let saved = exchange.save();
+    let mut host = exchange.open_stage(&saved).unwrap();
+    let mut other = exchange.open_stage(&saved).unwrap();
+    let initial = host.save();
+    resume_stage(&mut host);
+    for (game, side) in [(&mut host, Axis), (&mut other, Commonwealth)] {
+        confirm(game, W(Input::Seal(side, Breakdown)));
+        assert_eq!(game.clock(), exchange.clock());
+        assert!(game.restore(&initial).is_none());
+        assert!(game
+            .certify(game.clock().revision, W(Input::Seal(side, Breakdown)), true)
+            .is_err());
+        assert_eq!(game.audit().commands().len(), 1);
+    }
+    for side in [Axis, Commonwealth] {
+        assert_eq!(host.view(side), other.view(side));
+    }
+    assert!(host.restore(&other.save()).is_none());
+    confirm(&mut host, W(Input::Seal(Commonwealth, Breakdown)));
+    confirm(&mut other, W(Input::Seal(Axis, Breakdown)));
+    assert_eq!(host.save().terminal, other.save().terminal);
+    assert!(host.restore(&other.save()).is_none());
+
+    for work in [Position, BarragePlot] {
+        for side in [Commonwealth, Axis] {
+            confirm(&mut host, W(Input::Seal(side, work)));
+        }
+    }
+    confirm(&mut host, W(Input::Complete(BarrageResolution)));
+    let pending = host.save();
+    confirm(&mut host, Clear(Check::Retreat));
+    assert!(host.restore(&pending).is_none());
+    order(&mut host, Commonwealth, Act::DeclineRetreat);
+    for work in [ForceAssignment, AntiArmorFire] {
+        for side in [Axis, Commonwealth] {
+            confirm(&mut host, W(Input::Seal(side, work)));
+        }
+    }
+    for work in [AntiArmorLosses, CloseAssault, ReserveRelease] {
+        confirm(&mut host, W(Input::Complete(work)));
+    }
+    order(&mut host, Axis, Act::Finish);
+    confirm(
+        &mut host,
+        Clear(Check::Convoy {
+            forward_replacements_accounted: true,
+        }),
+    );
+    order(&mut host, Axis, Act::DeclineConvoy);
+    confirm(&mut host, W(Input::Complete(AxisRail)));
+    for (check, action) in [
+        (Check::Tow, Act::DeclineTow),
+        (Check::Maintenance, Act::DeclineMaintenance),
+        (Check::Patrol(Patrol::NoCombatAnywhere), Act::DeclinePatrol),
+    ] {
+        confirm(&mut host, Clear(check));
+        order(&mut host, Axis, action);
+    }
+    confirm(&mut host, Cert::Close);
+    assert!(host
+        .certify(host.clock().revision, Cert::Close, true)
+        .is_err());
+    order(&mut host, Axis, Act::First);
+    confirm(
+        &mut host,
+        Cert::Weather {
+            reading: weather::Reading::Clarification063,
+            dice: [1, 1],
+        },
+    );
+    confirm(&mut host, Cert::Arrange(Segment::PRINTED));
+    assert_eq!(host.clock().required, Required::Joint(Water));
+    assert_eq!(host.clock().stage, Some(Stage::Second));
+    assert_eq!(host.clock().first, Some(Axis));
+    assert_eq!(host.save().prefix, saved);
+    let axis = host.view(Axis).axis.unwrap();
+    assert_eq!(axis.closing, exchange.view(Axis).axis.unwrap().foot);
+    assert_eq!(axis.division, exchange.division_supply(Axis).unwrap());
+    assert_eq!(axis.allowance.spent_half_cp(), 0);
+    assert_eq!(axis.water_due, Some(1));
+    let cw = host.view(Commonwealth).commonwealth.unwrap();
+    assert_eq!(
+        cw.closing,
+        exchange.view(Commonwealth).commonwealth.unwrap()
+    );
+    assert_eq!(cw.active_water_due, Some([11, 6]));
+    assert_eq!(cw.current.fuel.unwrap().points, 0);
+    assert_eq!(cw.current.water.points, 2);
+    assert_eq!(cw.ammunition.lights.map(|l| l.points), [0, 1]);
+    assert_eq!(cw.ammunition.personal.rha[0], [2, 1]);
+    for p in [Rnf, Rha] {
+        assert_eq!(cw.current.hex(p), Some("C3720"));
+        assert_eq!(cw.current.unit(p).water_issued, 0);
+        assert_eq!(cw.current.unit(p).allowance.spent_half_cp(), 0);
+    }
+    let mut bad = host.save();
+    bad.prefix.prefix.combat.position.ammunition = None;
+    assert!(host.restore(&bad).is_none());
+    let mut bad = host.save();
+    bad.prefix.commands.pop();
+    assert!(host.restore(&bad).is_none());
+    let mut bad = host.save();
+    bad.commands.push(*bad.commands.last().unwrap());
+    assert!(host.restore(&bad).is_none());
+    resume_stage(&mut host);
 }

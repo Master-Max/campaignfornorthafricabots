@@ -115,6 +115,9 @@ pub struct View<'a> {
 #[derive(Debug, Eq, PartialEq)]
 pub struct Handover<'s> {
     original: Continuation<'s>,
+    // Only present when both physical accounts were authenticated before
+    // any exchange command. Never attach records to a running handover.
+    supplies: Option<Box<stage::Supplies>>,
     facts: Facts,
     clock: FullClock,
     history: Vec<Step>,
@@ -134,6 +137,36 @@ pub struct Seat<'a, 's> {
 }
 
 impl<'s> Handover<'s> {
+    /// Authenticate the live continuation and both original host journals
+    /// together, before J (or the repeat H.2). The host binds the game and
+    /// supplies the originals independently of any later checkpoint.
+    pub fn open_funded(
+        retained: &Continuation<'_>,
+        replay: &super::Replay<'_, 's>,
+        archive: stage::Archive<'_, '_>,
+        facts: Facts,
+    ) -> Result<Self, Error> {
+        Self::from_replay(retained, replay, Some(archive), facts)
+    }
+
+    fn from_replay(
+        retained: &Continuation<'_>,
+        replay: &super::Replay<'_, 's>,
+        archive: Option<stage::Archive<'_, '_>>,
+        facts: Facts,
+    ) -> Result<Self, Error> {
+        let original = replay.recover(retained)?;
+        let setup = replay.reply.setup;
+        let tank = TankCommand::opening(setup, original.reply.start.deployment, facts.reading)
+            .map_err(|_| Error::InvalidSetup)?;
+        let mut host = Self::open(original, replay.terminal, setup, &tank, facts)?;
+        if let Some(records) = archive {
+            host.supplies = Some(Box::new(records.verify(&replay.reply)?));
+        }
+        Ok(host)
+    }
+
+    /// Component-only handover. Without physical records it ends at H.2.
     pub fn open(
         original: Continuation<'s>,
         clock: &FullClock,
@@ -198,6 +231,7 @@ impl<'s> Handover<'s> {
             clock: *clock,
             own: original.own.clone(),
             original,
+            supplies: None,
             axis,
             facts,
             foot,
@@ -626,13 +660,34 @@ pub struct Replay<'a, 's> {
 }
 
 impl<'s> Replay<'_, 's> {
+    /// Recover a component handover opened without physical accounts.
+    /// A funded handover must use recover_funded, even mid-window.
     pub fn recover(&self, retained: &Handover<'_>) -> Result<Handover<'s>, Error> {
-        let original = self.continuation.recover(&retained.original)?;
+        self.rebuild(retained, None)
+    }
+
+    /// Revalidate the original journals against the retained binding,
+    /// including silent owner decisions and the exact order of seals.
+    pub fn recover_funded(
+        &self,
+        retained: &Handover<'_>,
+        archive: stage::Archive<'_, '_>,
+    ) -> Result<Handover<'s>, Error> {
+        self.rebuild(retained, Some(archive))
+    }
+
+    fn rebuild(
+        &self,
+        retained: &Handover<'_>,
+        archive: Option<stage::Archive<'_, '_>>,
+    ) -> Result<Handover<'s>, Error> {
+        let mut host = Handover::from_replay(
+            &retained.original,
+            &self.continuation,
+            archive,
+            self.facts.clone(),
+        )?;
         let mut clock = *self.continuation.terminal;
-        let setup = self.continuation.reply.setup;
-        let tank = TankCommand::opening(setup, original.reply.start.deployment, self.facts.reading)
-            .map_err(|_| Error::InvalidSetup)?;
-        let mut host = Handover::open(original, &clock, setup, &tank, self.facts.clone())?;
         let mismatch = Error::ReplayMismatch;
         for &command in self.commands {
             match command {

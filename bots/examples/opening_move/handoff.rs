@@ -3,7 +3,7 @@
 use super::{
     ammo, fc, libya, libyan, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather,
 };
-use cna_engine::opening_move::reply::continuation::{self, frontier, handover};
+use cna_engine::opening_move::reply::continuation::{self, frontier, handover, handover::stage};
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
@@ -997,36 +997,21 @@ impl<'h, 'a> FollowUp<'h, 'a> {
         quiet_patch: bool,
         air_pinned: bool,
     ) -> Result<Exchange<'h, 'a>, Error> {
-        let checked = self.restore(saved).ok_or(Error::ReplayMismatch)?;
-        let combat = checked.combat;
-        if combat.closed.is_none() || combat.position.ammunition.is_none() {
-            return Err(Error::InvalidSetup);
-        }
-        let opening = combat.opening;
-        let tank = TankCommand::opening(
-            &opening.setup,
-            opening.division.completed().ok_or(Error::InvalidSetup)?,
-            opening.reading,
-        )
-        .map_err(|_| Error::InvalidSetup)?;
+        let combat = self.combat;
         let facts = handover::Facts {
-            reading: opening.reading,
+            reading: combat.opening.reading,
             extras: combat.facts.extras.clone(),
             quiet_patch,
             air_pinned,
         };
-        let live = handover::Handover::open(
-            checked.live,
-            &checked.clock,
-            &opening.setup,
-            &tank,
-            facts.clone(),
-        )?;
+        let live = combat.with_funded_inputs(saved, |repeat, archive| {
+            handover::Handover::open_funded(&self.live, &repeat, archive, facts.clone())
+        })?;
         Ok(Exchange {
             combat,
             prefix: saved.clone(),
             facts,
-            clock: checked.clock,
+            clock: saved.terminal,
             live,
         })
     }
@@ -1049,7 +1034,7 @@ pub struct Exchange<'h, 'a> {
     live: handover::Handover<'a>,
 }
 
-impl<'a> Exchange<'_, 'a> {
+impl<'h, 'a> Exchange<'h, 'a> {
     pub fn clock(&self) -> fc::View {
         self.clock.view()
     }
@@ -1103,25 +1088,104 @@ impl<'a> Exchange<'_, 'a> {
     /// Rebuild from both owners' original journals, including the exact
     /// closed C3920 ledger and C3721 Light loads. Never consult a policy.
     pub fn restore(&self, saved: &Archive) -> Option<Self> {
-        let p = &saved.prefix;
-        let live = self.combat.replay(&p.combat, |reply| {
-            handover::Replay {
-                continuation: continuation::Replay {
-                    reply,
-                    facts: p.facts,
-                    commands: &p.commands,
-                    terminal: &p.terminal,
-                },
-                facts: &saved.facts,
-                commands: &saved.commands,
-                terminal: &saved.terminal,
-            }
-            .recover(&self.live)
-        })?;
+        let live = self
+            .combat
+            .with_exchange_inputs(saved, |replay, archive| {
+                replay.recover_funded(&self.live, archive)
+            })
+            .ok()?;
         Some(Self {
             combat: self.combat,
-            prefix: p.clone(),
+            prefix: saved.prefix.clone(),
             facts: saved.facts.clone(),
+            clock: saved.terminal,
+            live,
+        })
+    }
+
+    /// Authenticate every exchange command against the live H.2 host.
+    /// Keep only the returned branch active after a successful transition.
+    pub fn open_stage(&self, saved: &Archive) -> Result<StageClose<'h, 'a>, Error> {
+        let live = self.combat.with_exchange_inputs(saved, |replay, archive| {
+            stage::Stage::open(&self.live, &replay, archive)
+        })?;
+        Ok(StageClose {
+            combat: self.combat,
+            prefix: saved.clone(),
+            clock: saved.terminal,
+            live,
+        })
+    }
+}
+
+/// Host only, including private seals, outside findings and ordered dice.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct StageRecord {
+    pub prefix: Archive,
+    pub commands: Vec<stage::Command>,
+    pub terminal: FullClock,
+}
+
+pub struct StageClose<'h, 'a> {
+    combat: &'h Combat<'a>,
+    prefix: Archive,
+    clock: FullClock,
+    live: stage::Stage<'a>,
+}
+
+impl<'a> StageClose<'_, 'a> {
+    pub fn clock(&self) -> fc::View {
+        self.clock.view()
+    }
+
+    pub fn view(&self, authenticated: Side) -> stage::View<'_> {
+        self.live
+            .view(&self.clock, authenticated)
+            .expect("host clock")
+    }
+
+    pub fn seat(&mut self, authenticated: Side) -> Option<stage::Seat<'_, 'a>> {
+        self.live.seat(&mut self.clock, authenticated)
+    }
+
+    pub fn certify(
+        &mut self,
+        revision: u64,
+        certification: stage::Certification,
+        complete: bool,
+    ) -> Result<(), Error> {
+        self.live
+            .certify(&mut self.clock, revision, certification, complete)
+    }
+
+    pub fn audit(&self) -> &stage::Stage<'a> {
+        &self.live
+    }
+
+    pub fn save(&self) -> StageRecord {
+        StageRecord {
+            prefix: self.prefix.clone(),
+            commands: self.live.commands().to_vec(),
+            terminal: self.clock,
+        }
+    }
+
+    pub fn restore(&self, saved: &StageRecord) -> Option<Self> {
+        let live = self
+            .combat
+            .with_exchange_inputs(&saved.prefix, |handover, archive| {
+                stage::Replay {
+                    handover,
+                    archive,
+                    commands: &saved.commands,
+                    terminal: &saved.terminal,
+                }
+                .recover(&self.live)
+            })
+            .ok()?;
+        Some(Self {
+            combat: self.combat,
+            prefix: saved.prefix.clone(),
             clock: saved.terminal,
             live,
         })
@@ -1129,17 +1193,52 @@ impl<'a> Exchange<'_, 'a> {
 }
 
 impl<'a> Combat<'a> {
-    // Both paths authenticate setup, clock ordering, H.1 cargo and the
-    // complete Italian account against this Combat before Frontier::open.
-    // VI's evidence alone cannot identify the other five allocations.
+    fn with_exchange_inputs<T>(
+        &self,
+        saved: &Archive,
+        build: impl FnOnce(handover::Replay<'_, 'a>, stage::Archive<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
+        self.with_funded_inputs(&saved.prefix, |continuation, archive| {
+            build(
+                handover::Replay {
+                    continuation,
+                    facts: &saved.facts,
+                    commands: &saved.commands,
+                    terminal: &saved.terminal,
+                },
+                archive,
+            )
+        })
+    }
+
     fn with_frontier_inputs<T>(
         &self,
         p: &Checkpoint,
         build: impl FnOnce(continuation::Replay<'_, 'a>, frontier::Archive<'_, 'a>) -> Result<T, Error>,
     ) -> Result<T, Error> {
+        self.with_funded_inputs(p, |repeat, records| {
+            build(
+                repeat,
+                frontier::Archive {
+                    events: records.events,
+                    first_stop: records.first_stop,
+                    italian_order: records.italian_order,
+                    closed: records.closed,
+                },
+            )
+        })
+    }
+
+    // Both branches use this Combat's original physical journals. Authenticate
+    // the saved position before replaying any continuation or later commands.
+    fn with_funded_inputs<T>(
+        &self,
+        p: &Checkpoint,
+        build: impl FnOnce(continuation::Replay<'_, 'a>, stage::Archive<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
         let position = &self.position;
         let ammo = position.ammunition.as_ref().ok_or(Error::InvalidSetup)?;
-        let archive = frontier::Archive {
+        let archive = stage::Archive {
             events: &ammo.events,
             first_stop: &ammo.first_stop,
             italian_order: &position
