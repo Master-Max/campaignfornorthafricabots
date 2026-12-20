@@ -17,6 +17,8 @@ pub mod handoff;
 pub mod handover;
 #[path = "opening_move/libyan.rs"]
 pub mod libyan;
+#[path = "opening_move/response.rs"]
+pub mod response;
 #[allow(dead_code)]
 #[path = "opening_stack.rs"]
 mod stack;
@@ -507,14 +509,24 @@ fn main() {
         Continuity::UNCHANGED,
     )
     .unwrap();
+    let mode = std::env::args().nth(1);
+    let respond = mode.as_deref() == Some("--frontier-reaction");
     let mut original = facts(Rnf, 11, 6);
     original.loads.fuel.as_mut().unwrap().points = 35;
     let mut host = opening
         .open_funded(
             &original,
-            libyan::STATIONARY,
+            if respond {
+                handoff::response_host::FUNDED
+            } else {
+                libyan::STATIONARY
+            },
             libyan::Goal::Screen,
-            ammo::Goal::AntiArmor,
+            if respond {
+                ammo::Goal::Retain
+            } else {
+                ammo::Goal::AntiArmor
+            },
             Commonwealth,
         )
         .unwrap();
@@ -647,15 +659,15 @@ fn main() {
         keep_fp: 0,
     };
     // cargo run --locked --offline --example opening_move -- --frontier
-    // Add -paid to the flag for the conditional border reading only.
+    // --frontier-paid stops at the conditional border arrival.
+    // --frontier-reaction funds IX(L) and continues that entry through H.1 handback.
     // Never resume the C3720 loop after a probe.
-    let mode = std::env::args().nth(1);
-    if matches!(mode.as_deref(), Some("--frontier" | "--frontier-paid")) {
+    if respond || matches!(mode.as_deref(), Some("--frontier" | "--frontier-paid")) {
         use continuation::frontier::{
             arrival::{Clearance, Outcome},
             Dump, Facts, Projection,
         };
-        let certified = mode.as_deref() == Some("--frontier-paid");
+        let certified = respond || mode.as_deref() == Some("--frontier-paid");
         let order = policy::follow(host.seat(Commonwealth).unwrap(), goal).unwrap();
         assert_eq!(order.action, continuation::Action::Repeat);
         let saved = host.save();
@@ -722,6 +734,44 @@ fn main() {
             cw.board.commonwealth.unwrap().fuel.unwrap().points,
             cw.answers
         );
+        if respond {
+            use continuation::frontier::arrival::response::{
+                Crossing, Declaration, Detachment, Foot,
+            };
+            use response::Goal;
+            // Conditional §8.56 exception, §19.44 both pay. No other
+            // eligible responders or prior control, clear C3919 track.
+            let mut window = approach
+                .into_response(handoff::response_host::Findings {
+                    assault: Crossing::BorderOnly,
+                    detachment: Detachment::BothPay,
+                    foot: Foot::Barred,
+                    no_others: true,
+                    clear: true,
+                })
+                .unwrap();
+            window
+                .act(Commonwealth, Goal::Announce(Declaration::AgainstVi))
+                .unwrap();
+            window.review().unwrap();
+            window.restore(&window.save()).unwrap();
+            window.act(Axis, Goal::Withdraw { reserve_cp: 23 }).unwrap();
+            window.settle().unwrap();
+            window.restore(&window.save()).unwrap();
+            let axis = window.view(Axis);
+            let cw = window.view(Commonwealth);
+            let accounts = axis.accounts.unwrap();
+            let handback = window.handoff().unwrap();
+            assert!(handback.vi_pinned && !handback.control.ix_attached);
+            assert_eq!(axis.live.board.counters, cw.live.board.counters);
+            println!(
+                "Public {:?}, {:?}. H.1 resumed. Replay matched.",
+                cw.announcement, cw.live.board.counters
+            );
+            println!("Private Axis under both-pay. IX(L) {} CP, {} BP, {} FP spent. Division {} CP. Water left {:?}.",
+                accounts.ix.spent_half_cp()/2, accounts.stage.half_bp()/2, accounts.fuel_spent,
+                accounts.division.spent_half_cp()/2, axis.live.italian.unwrap().cargo.water);
+        }
         return;
     }
     while let Some(seat) = host.seat(Commonwealth) {

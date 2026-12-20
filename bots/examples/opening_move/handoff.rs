@@ -28,6 +28,9 @@ use cna_engine::{
 };
 use std::rc::Rc;
 
+#[path = "response_host.rs"]
+pub mod response_host;
+
 /// Findings supplied by the host for this bounded §48 rehearsal. The clock
 /// certifies completion, not effects. Require the same Italian hierarchy,
 /// trucks, strengths and locations after IV, V.C and air work. Include
@@ -1438,15 +1441,7 @@ impl<'a> Approach<'_, 'a> {
         if *saved != self.save() {
             return Err(Error::ReplayMismatch);
         }
-        self.combat
-            .with_frontier_inputs(&saved.prefix, |repeat, archive| {
-                build(frontier::Replay {
-                    repeat,
-                    archive,
-                    facts: saved.facts,
-                    attempt: saved.attempt,
-                })
-            })
+        saved.replay(self.combat, build)
     }
 
     /// Host only. A malformed certificate leaves the submitted attempt
@@ -1503,5 +1498,22 @@ impl<'a> Approach<'_, 'a> {
     #[cfg(test)]
     pub fn finding(&self) -> Option<frontier::Finding> {
         self.original().finding()
+    }
+}
+
+impl ApproachRecord {
+    fn replay<'a, T>(
+        &self,
+        combat: &Combat<'a>,
+        build: impl FnOnce(frontier::Replay<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
+        combat.with_frontier_inputs(&self.prefix, |repeat, archive| {
+            build(frontier::Replay {
+                repeat,
+                archive,
+                facts: self.facts,
+                attempt: self.attempt,
+            })
+        })
     }
 }

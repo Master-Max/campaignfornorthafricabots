@@ -2,6 +2,8 @@
 //! A ruling precedes movement and the §§8.51–56, 10.16 triggers.
 #[path = "frontier/arrival.rs"]
 mod arrival;
+#[path = "frontier/response.rs"]
+mod response;
 use super::*;
 use arrival::clear;
 use cna_engine::opening_move::reply::continuation::frontier::arrival::Outcome::*;
