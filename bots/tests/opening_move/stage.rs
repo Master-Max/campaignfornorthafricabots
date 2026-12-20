@@ -484,3 +484,6 @@ fn replay_uses_orders_and_private_weather_even_after_changing_the_goal() {
         assert_eq!(storm.save(), pending);
     }
 }
+
+#[path = "water.rs"]
+mod distribution;

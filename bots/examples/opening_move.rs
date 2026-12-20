@@ -1,6 +1,6 @@
 //! Private §64 GT1 rehearsal. Italy initially chooses B. Prior work including
 //! Air is host-certified. Continue a quiet H.3.d through the choice
-//! of J or one paid repeat, then exchange roles and close Stage 1
+//! of J or one paid repeat, then exchange roles and reach Stage 2 Attrition
 //! (opening-repeat.md, opening-handover.md and opening-stage-close.md).
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
 //! libyan-opening.md. Seal §59.2 before §48, then require unchanged
@@ -22,6 +22,8 @@ pub mod libyan;
 mod stack;
 #[path = "opening_move/stage.rs"]
 pub mod stage;
+#[path = "opening_move/water.rs"]
+pub mod water;
 
 use handoff::Continuity;
 
@@ -825,4 +827,60 @@ fn main() {
     println!("Private Commonwealth RNF/RHA at {:?}, {} FP, {} water aboard {:?}, active demand {:?}. No issue yet.",
         [Rnf, Rha].map(|p| cw.current.hex(p).unwrap()), cw.current.fuel.unwrap().points,
         cw.current.water.points, cw.current.water.parent, cw.active_water_due.unwrap());
+
+    use cna_engine::libyan_supply::Access;
+    use continuation::handover::stage::water::{Aresca, Facts as LocalFacts, Local};
+    // Host-only closed control. No additional sources, CP uses, changes of
+    // assignment or outside losses. Aresca has certified empty water loads.
+    let mut distribution = replay
+        .into_water(LocalFacts {
+            complete: true,
+            axis_access: Access::SameHex,
+            commonwealth_access: Access::SameHex,
+            rnf_active: true,
+            rha_active: true,
+            division: libyan::STATIONARY.users,
+            aresca: Aresca {
+                reading: opening.reading,
+                water: Local::CertifiedEmpty,
+                battalion: 0,
+                hq: false,
+                medium: 0,
+                heavy: 0,
+            },
+        })
+        .unwrap();
+    water::act(distribution.seat(Commonwealth).unwrap(), &water::ESCORT).unwrap();
+    distribution.restore(&distribution.save()).unwrap();
+    water::act(distribution.seat(Axis).unwrap(), &water::infantry()).unwrap();
+    for work in [Work::Reorganization, Work::Attrition] {
+        for side in [Axis, Commonwealth] {
+            let revision = distribution.view(side).clock.revision;
+            distribution.certify(revision, side, work, true).unwrap();
+        }
+    }
+    distribution.restore(&distribution.save()).unwrap();
+    println!("Host trace after GT1 Stage 2 Attrition. Replay matched. Vehicle reservations remain aboard. No CP authorized.");
+    for side in [Commonwealth, Axis] {
+        let owner = distribution.view(side);
+        for claim in &owner.book.claims {
+            let effect = water::outcome(&owner, claim.recipient).unwrap();
+            println!(
+                "Private {side:?} {:?} at {} {effect:?}",
+                claim.recipient, claim.hex
+            );
+        }
+        for load in &owner.book.loads {
+            println!(
+                "Private {side:?} {:?} at {} has {} aboard, {} free.",
+                load.carrier,
+                load.hex,
+                load.aboard,
+                load.free()
+            );
+        }
+        if let Some(vi) = owner.book.vi {
+            println!("Private Axis VI/3L {vi:?}");
+        }
+    }
 }

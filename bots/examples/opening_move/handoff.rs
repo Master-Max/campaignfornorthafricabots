@@ -7,7 +7,7 @@ use cna_engine::opening_move::reply::continuation::{
     self, frontier,
     frontier::arrival::{self, Arrival, Clearance, Outcome},
     handover,
-    handover::stage,
+    handover::stage::{self, water},
 };
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
@@ -1138,7 +1138,7 @@ pub struct StageClose<'h, 'a> {
     live: stage::Stage<'a>,
 }
 
-impl<'a> StageClose<'_, 'a> {
+impl<'h, 'a> StageClose<'h, 'a> {
     pub fn clock(&self) -> fc::View {
         self.clock.view()
     }
@@ -1178,15 +1178,7 @@ impl<'a> StageClose<'_, 'a> {
     pub fn restore(&self, saved: &StageRecord) -> Option<Self> {
         let live = self
             .combat
-            .with_exchange_inputs(&saved.prefix, |handover, archive| {
-                stage::Replay {
-                    handover,
-                    archive,
-                    commands: &saved.commands,
-                    terminal: &saved.terminal,
-                }
-                .recover(&self.live)
-            })
+            .with_stage_inputs(saved, |stage| stage.recover(&self.live))
             .ok()?;
         Some(Self {
             combat: self.combat,
@@ -1195,9 +1187,105 @@ impl<'a> StageClose<'_, 'a> {
             live,
         })
     }
+
+    /// Consume the funded stage. The caller supplies only new local evidence.
+    pub fn into_water(self, facts: water::Facts) -> Result<Water<'h, 'a>, Error> {
+        let prefix = self.save();
+        let live = self.combat.with_stage_inputs(&prefix, |stage| {
+            water::Distribution::open(&self.live, &stage, facts)
+        })?;
+        Ok(Water {
+            combat: self.combat,
+            prefix,
+            clock: self.clock,
+            live,
+        })
+    }
+}
+
+/// Host record only. The stage prefix includes both physical load journals,
+/// the declaration and weather. Preserve even a single unpaired seal.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct WaterRecord {
+    pub prefix: StageRecord,
+    pub facts: water::Facts,
+    pub commands: Vec<water::Command>,
+    pub terminal: FullClock,
+}
+
+pub struct Water<'h, 'a> {
+    combat: &'h Combat<'a>,
+    prefix: StageRecord,
+    clock: FullClock,
+    live: water::Distribution<'a>,
+}
+
+impl<'a> Water<'_, 'a> {
+    pub fn view(&self, side: Side) -> water::View<'_> {
+        self.live
+            .view(&self.clock, side)
+            .expect("bound distribution clock")
+    }
+
+    pub fn seat(&mut self, side: Side) -> Option<water::Seat<'_, 'a>> {
+        self.live.seat(&mut self.clock, side)
+    }
+
+    pub fn certify(
+        &mut self,
+        revision: u64,
+        side: Side,
+        work: Work,
+        quiet: bool,
+    ) -> Result<(), Error> {
+        self.live
+            .certify(&mut self.clock, revision, side, work, quiet)
+    }
+
+    pub fn save(&self) -> WaterRecord {
+        WaterRecord {
+            prefix: self.prefix.clone(),
+            facts: self.live.facts(),
+            commands: self.live.commands().to_vec(),
+            terminal: self.clock,
+        }
+    }
+
+    /// Recover in place against this exact game. No policy, replacement
+    /// history or second opportunity to give orders during a pending seal.
+    pub fn restore(&mut self, saved: &WaterRecord) -> Result<(), Error> {
+        if *saved != self.save() {
+            return Err(Error::ReplayMismatch);
+        }
+        self.live = self.combat.with_stage_inputs(&saved.prefix, |stage| {
+            water::Replay {
+                stage,
+                facts: saved.facts,
+                commands: &saved.commands,
+                terminal: &saved.terminal,
+            }
+            .recover(&self.live)
+        })?;
+        Ok(())
+    }
 }
 
 impl<'a> Combat<'a> {
+    fn with_stage_inputs<T>(
+        &self,
+        saved: &StageRecord,
+        build: impl FnOnce(stage::Replay<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
+        self.with_exchange_inputs(&saved.prefix, |handover, archive| {
+            build(stage::Replay {
+                handover,
+                archive,
+                commands: &saved.commands,
+                terminal: &saved.terminal,
+            })
+        })
+    }
+
     fn with_exchange_inputs<T>(
         &self,
         saved: &Archive,
