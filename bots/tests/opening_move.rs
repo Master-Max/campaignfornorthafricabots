@@ -1592,6 +1592,17 @@ mod reply_host {
             prior.completed().unwrap().assigned
         );
         assert!(host.restore(&other).is_none());
+        let facts = cna_engine::opening_move::reply::continuation::Facts {
+            quiet_and_unchanged: true,
+            clear_route: true,
+        };
+        assert_eq!(
+            host.continue_from(&other, facts).unwrap_err(),
+            Error::ReplayMismatch
+        );
+        let (clock, next) = host.continue_from(&original, facts).unwrap();
+        assert_eq!(clock, original.terminal);
+        assert!(next.commands().is_empty());
 
         for change in 0..8 {
             let mut bad = original.clone();

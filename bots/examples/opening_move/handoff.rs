@@ -506,6 +506,24 @@ impl<'a> Combat<'a> {
         }
     }
 
+    /// Authenticate the H.3.d checkpoint before opening the next decision.
+    /// Equal truck totals cannot replace the setup journal of this game.
+    pub fn continue_from(
+        &self,
+        saved: &Recorded,
+        facts: reply::continuation::Facts,
+    ) -> Result<(FullClock, reply::continuation::Continuation<'a>), Error> {
+        let checked = self.restore(saved).ok_or(Error::ReplayMismatch)?;
+        let next = reply::continuation::Continuation::open(
+            checked.live,
+            &checked.clock,
+            &self.opening.ledger,
+            &self.opening.strength,
+            facts,
+        )?;
+        Ok((checked.clock, next))
+    }
+
     /// Bind the full state, including private pending seals, decisions,
     /// occupancy, supply audit and spending. Resume only a matching replay.
     pub fn restore(&self, saved: &Recorded) -> Option<Self> {
