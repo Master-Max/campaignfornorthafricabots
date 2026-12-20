@@ -7,6 +7,8 @@
 //! or September 099–100 combat effect. See fixtures/opening-repeat.md and
 //! frontier-ammo.md for the provisional fuel, breakdown and control readings.
 
+pub mod response;
+
 use super::*;
 use crate::contact::{disclosure, Trigger};
 

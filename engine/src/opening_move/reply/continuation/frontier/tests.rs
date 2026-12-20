@@ -804,3 +804,5 @@ fn original_records_required_even_when_clocks_receipts_or_totals_agree() {
 }
 
 mod paid;
+#[path = "arrival/tests.rs"]
+mod response;
