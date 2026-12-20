@@ -1,25 +1,31 @@
 //! Private §64 practice after assumed §60 setup, through §48 I–IX of GT1
 //! (and GT2 through C.4 if work remains). One synthetic, friendly virgin
 //! site, Commonwealth crew and dedicated stock after upkeep. Legal stacking,
-//! fixed weather at initiation and no other construction. Assume the crew
+//! ordinary sheet B terrain and no other construction. Assume the crew
 //! leaves a completed mine before §24.38 clearance could apply.
 //! See engine/fixtures/{full-clock,land-costs}.md and §3.62 addendum.
 //!
 //! The host scripts all other certifications, including Malta, convoy and
 //! land-support Air, §59.36, strategic recovery, weekly losses, legal repeat
-//! opportunities, no victory and GT2's §7 result. No dice, air missions,
-//! movement, combat or historical deployment are simulated. Crew reports
-//! include any forced CP or pin. The private tape never goes to a seat.
+//! opportunities and no victory. Host dice drive initiative and local
+//! weather. Dedicated construction stock is net of §29.34 evaporation.
+//! No air missions, movement, combat or historical deployment are simulated.
+//! Crew reports include forced CP or pin. Keep the tape private.
+#[path = "support/campaign_conditions.rs"]
+pub mod conditions;
 use cna_engine::{
     full_clock::{
         self as full, ClockError, Decision, FullClock, Input as Tick, Required, Segment, Stage,
         Work as Slot,
     },
+    initiative::{GermanCombat, MapFacts, Rommel},
+    weather::{self, Area, Reading, SeasonBasis, Section, StageWeather},
     works::{
         self, Marker, Project, Role, Site, StageReport, Stock, Terrain, Weather, Work, Worker,
     },
     Side::{self, Axis, Commonwealth},
 };
+use conditions::Conditions;
 
 // Fixture rulings only. §48 D and the §§5.2/33 role exchange. The
 // production table month is independent of the two-month horizon.
@@ -50,7 +56,6 @@ fn segment(window: full::View) -> Option<u32> {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Setup {
     pub terrain: Terrain,
-    pub weather: Weather,
     pub stock: Stock,
     pub infantry_toe: u32,
 }
@@ -66,6 +71,7 @@ pub struct Owner {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct View {
     pub window: full::View,
+    pub local: Option<Weather>,
     pub may_repeat: bool,
     pub marker: Option<Marker>,
     pub own: Option<Owner>,
@@ -114,6 +120,7 @@ pub mod policy {
             return None;
         }
         let time = deadline.saturating_sub(segment(view.window)?);
+        let local = view.local?;
         let view = view.own?;
         let site = view.site;
         let stock = site.stock;
@@ -121,10 +128,9 @@ pub mod policy {
             return None;
         }
         let mines = matches!(site.terrain, Terrain::Clear | Terrain::SandGravel)
-            && (site.weather == Weather::Normal
-                || (site.weather == Weather::Hot && stock.water >= 10));
+            && (local == Weather::Normal || (local == Weather::Hot && stock.water >= 10));
         let fort = (mines || site.terrain == Terrain::Rough)
-            && site.weather == Weather::Normal
+            && local == Weather::Normal
             && !view.infantry_busy
             && site.infantry_toe >= 3
             && stock.stores >= 30
@@ -167,27 +173,48 @@ impl Goals {
 
 // Private journal. Side is bound by the trusted dispatcher, never chosen by
 // a policy. Elapsed is the host's report attached to the closing C.4.a seal.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Input {
+    Contest(MapFacts, Vec<[u8; 2]>),
+    Forecast(Side, Vec<u8>),
     Clock(Tick),
     Order(Side, Option<Project>),
     Elapsed(Side, StageReport),
 }
 
-impl Input {
-    pub fn tick(self) -> Tick {
-        match self {
-            Self::Clock(tick) => tick,
-            Self::Order(side, _) => Tick::Seal(side, Slot::ConstructionStartOrContinue),
-            Self::Elapsed(side, _) => Tick::Seal(side, Slot::ConstructionCompletion),
-        }
+// Host-only exercise data. No German combat units or Rommel. No GT1 roll.
+// GT2 uses §7.2 ratings 1 and 3. Both reroll after a 6–6 tie.
+pub const FACTS: MapFacts = MapFacts {
+    rommel: Rommel::Absent,
+    on_map: GermanCombat::None,
+    tripoli_tunisia_boxes: GermanCombat::None,
+};
+
+#[derive(Clone, Copy)]
+pub struct Script<'a> {
+    pub gt2_pairs: &'a [[u8; 2]],
+    pub weather: &'a [&'a [u8]],
+}
+
+pub const DEFAULT_SCRIPT: Script = Script {
+    gt2_pairs: &[[5, 3], [2, 4]],
+    weather: &[&[1, 1], &[2, 1], &[1, 2], &[3, 5], &[2, 3], &[1, 1]],
+};
+
+fn on_site(forecast: StageWeather<SeasonBasis>) -> Weather {
+    match forecast.at(Area::Ordinary(Section::B)).unwrap() {
+        weather::Weather::Normal => Weather::Normal,
+        weather::Weather::Hot => Weather::Hot,
+        weather::Weather::Rainstorm => Weather::Rainstorm,
+        weather::Weather::Sandstorm => Weather::Sandstorm,
     }
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Record {
     pub before: full::View,
     pub input: Input,
+    pub forecast: Option<StageWeather<SeasonBasis>>,
     pub owner: View,
     pub opponent: View,
 }
@@ -195,11 +222,23 @@ pub struct Record {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Error {
     Clock(ClockError),
+    Conditions(conditions::Error),
     Works(works::Error),
     InvalidContribution,
 }
 
+impl From<conditions::Error> for Error {
+    fn from(error: conditions::Error) -> Self {
+        match error {
+            conditions::Error::Clock(e) => Self::Clock(e),
+            other => Self::Conditions(other),
+        }
+    }
+}
+
 pub struct Host {
+    conditions: Conditions,
+    forecast: Option<StageWeather<SeasonBasis>>,
     clock: FullClock,
     site: Setup,
     work: Option<Work<'static>>,
@@ -212,12 +251,10 @@ const ENGINEER: &str = "ECoy";
 const INFANTRY: &str = "InfBn";
 
 impl Host {
-    pub fn new(site: Setup) -> Self {
-        Self::with_rulings(site, RULINGS)
-    }
-
-    fn with_rulings(site: Setup, rulings: full::Rulings) -> Self {
+    pub fn new(site: Setup, reading: Reading, rulings: full::Rulings) -> Self {
         Self {
+            conditions: Conditions::new(reading),
+            forecast: None,
             clock: FullClock::new(rulings),
             site,
             work: None,
@@ -235,6 +272,7 @@ impl Host {
         let window = self.clock.view();
         View {
             window,
+            local: self.forecast.map(on_site),
             // Assume an unrelated formation can repeat once per portion.
             may_repeat: window.required == Required::ChooseCycle(side) && window.cycle == Some(1),
             marker: work.map(Work::marker),
@@ -255,7 +293,10 @@ impl Host {
         let site = Site {
             hex: "practice",
             terrain: self.site.terrain,
-            weather: self.site.weather,
+            weather: self
+                .forecast
+                .map(on_site)
+                .ok_or(works::Error::WrongSegment)?,
             major_city: false,
             enemy_controlled_or_zoc: false,
             stacking_ok: true,
@@ -308,22 +349,73 @@ impl Host {
         use Slot::{ConstructionCompletion, ConstructionStartOrContinue};
         let before = self.clock.view();
         let mut next = self.clock;
-        let tick = input.tick();
-        match tick {
-            Tick::Decide(side, decision) => next.decide(side, revision, decision),
-            _ => next.apply(revision, tick),
+        if revision != before.revision {
+            return Err(Error::Clock(ClockError::StaleRevision));
         }
-        .map_err(Error::Clock)?;
-        if self.done() || matches!(tick, Tick::AutomaticVictory(_)) {
+        if self.done() {
             return Err(Error::InvalidContribution);
         }
+        match &input {
+            Input::Contest(facts, pairs) => self
+                .conditions
+                .determine(&mut next, revision, *facts, pairs)?,
+            Input::Forecast(actor, dice) => {
+                let forecast = self
+                    .conditions
+                    .forecast(&mut next, revision, *actor, dice)?;
+                // §§24.21–23, 29.32, 29.42, 29.54. No new storm work.
+                // Fail closed before certifying B if non-normal weather
+                // meets an existing job. Its continuation and completion
+                // in such weather are outside this bounded exercise.
+                if self.working() && on_site(forecast) != Weather::Normal {
+                    return Err(Error::Works(works::Error::UnsupportedConditions));
+                }
+                self.forecast = Some(forecast);
+            }
+            Input::Clock(Tick::Decide(side, choice @ (Decision::First | Decision::Second))) => self
+                .conditions
+                .declare(&mut next, revision, *side, *choice)?,
+            Input::Clock(
+                Tick::Initiative(_) | Tick::Complete(Slot::Weather) | Tick::AutomaticVictory(_),
+            ) => return Err(Error::InvalidContribution),
+            Input::Clock(tick) => self.advance(&mut next, *tick, &input)?,
+            Input::Order(side, _) => self.advance(
+                &mut next,
+                Tick::Seal(*side, ConstructionStartOrContinue),
+                &input,
+            )?,
+            Input::Elapsed(side, _) => {
+                self.advance(&mut next, Tick::Seal(*side, ConstructionCompletion), &input)?
+            }
+        }
+        if before.stage != next.view().stage {
+            self.forecast = None;
+        }
+        self.clock = next;
+        Ok(Record {
+            before,
+            input,
+            forecast: self.forecast,
+            owner: self.view(Commonwealth),
+            opponent: self.view(Axis),
+        })
+    }
+
+    fn advance(&mut self, next: &mut FullClock, tick: Tick, input: &Input) -> Result<(), Error> {
+        use Slot::{ConstructionCompletion, ConstructionStartOrContinue};
+        let before = self.clock.view();
+        match tick {
+            Tick::Decide(side, decision) => next.decide(side, before.revision, decision),
+            _ => next.apply(before.revision, tick),
+        }
+        .map_err(Error::Clock)?;
         let closed = before.revision != next.view().revision;
         match tick {
             Tick::Decide(side, Decision::Repeat) if !self.view(side).may_repeat => {
                 return Err(Error::InvalidContribution)
             }
             Tick::Seal(Commonwealth, ConstructionStartOrContinue) if self.work.is_none() => {
-                let Input::Order(_, order) = input else {
+                let Input::Order(_, order) = *input else {
                     return Err(Error::InvalidContribution);
                 };
                 self.pending = order
@@ -332,7 +424,7 @@ impl Host {
                     .map_err(Error::Works)?;
             }
             Tick::Seal(_, ConstructionCompletion) if closed && self.working() => {
-                let Input::Elapsed(_, report) = input else {
+                let Input::Elapsed(_, report) = *input else {
                     return Err(Error::InvalidContribution);
                 };
                 self.work
@@ -359,13 +451,7 @@ impl Host {
         } else if let Tick::Seal(side, _) = tick {
             self.first_seal = Some(side);
         }
-        self.clock = next;
-        Ok(Record {
-            before,
-            input,
-            owner: self.view(Commonwealth),
-            opponent: self.view(Axis),
-        })
+        Ok(())
     }
 
     // Script unrelated work. Only the actor's projection and own preference
@@ -373,16 +459,30 @@ impl Host {
     pub fn step(
         &mut self,
         goals: Goals,
+        script: Script<'_>,
         reports: &mut impl Iterator<Item = StageReport>,
-    ) -> Record {
+    ) -> Result<Record, Error> {
         let window = self.clock.view();
         let input = match window.required {
-            Required::DetermineInitiative => {
-                Input::Clock(Tick::Initiative(if window.date.turn() == 1 {
-                    Axis
-                } else {
-                    Commonwealth
-                }))
+            Required::DetermineInitiative => Input::Contest(
+                FACTS,
+                match window.date.turn() {
+                    1 => vec![],
+                    2 => script.gt2_pairs.to_vec(),
+                    _ => return Err(Error::InvalidContribution),
+                },
+            ),
+            Required::Host(Slot::Weather) => {
+                let index = segment(window).unwrap() as usize - 1;
+                Input::Forecast(
+                    window.actor().unwrap(),
+                    script
+                        .weather
+                        .get(index)
+                        .copied()
+                        .unwrap_or_default()
+                        .to_vec(),
+                )
             }
             Required::ChooseOrder(side) | Required::ChooseCycle(side) => {
                 let tempo = if side == Axis {
@@ -407,19 +507,20 @@ impl Host {
                         )
                     }
                     Slot::ConstructionCompletion if self.first_seal.is_some() && self.working() => {
-                        Input::Elapsed(side, reports.next().expect("missing crew report"))
+                        Input::Elapsed(side, reports.next().ok_or(Error::InvalidContribution)?)
                     }
                     _ => Input::Clock(Tick::Seal(side, slot)),
                 }
             }
             _ => unreachable!("practice stops before victory"),
         };
-        self.apply(window.revision, input).unwrap()
+        self.apply(window.revision, input)
     }
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Tape {
+    pub reading: Reading,
     pub rulings: full::Rulings,
     pub setup: Setup,
     pub records: Vec<Record>,
@@ -429,9 +530,13 @@ impl Tape {
     // Replay directly from the private input stream, without any policy,
     // preferences or script generator. Verify each seat after every seal.
     pub fn replay(&self) -> bool {
-        let mut host = Host::with_rulings(self.setup, self.rulings);
+        let mut host = Host::new(self.setup, self.reading, self.rulings);
         for record in &self.records {
-            if host.apply(record.before.revision, record.input) != Ok(*record) {
+            if host
+                .apply(record.before.revision, record.input.clone())
+                .as_ref()
+                != Ok(record)
+            {
                 return false;
             }
         }
@@ -440,18 +545,38 @@ impl Tape {
 }
 
 pub fn play(setup: Setup, goals: Goals, reports: &[StageReport]) -> Tape {
-    let mut host = Host::new(setup);
+    play_with(
+        setup,
+        goals,
+        reports,
+        Reading::Clarification063,
+        DEFAULT_SCRIPT,
+    )
+    .unwrap()
+}
+
+pub fn play_with(
+    setup: Setup,
+    goals: Goals,
+    reports: &[StageReport],
+    reading: Reading,
+    script: Script<'_>,
+) -> Result<Tape, Error> {
+    let mut host = Host::new(setup, reading, RULINGS);
     let mut records = Vec::new();
     let mut reports = reports.iter().copied();
     while !host.done() {
-        records.push(host.step(goals, &mut reports));
+        records.push(host.step(goals, script, &mut reports)?);
     }
-    assert!(reports.next().is_none());
-    Tape {
+    if reports.next().is_some() {
+        return Err(Error::InvalidContribution);
+    }
+    Ok(Tape {
+        reading,
         rulings: RULINGS,
         setup,
         records,
-    }
+    })
 }
 
 #[cfg(not(test))]
@@ -460,7 +585,6 @@ fn main() {
     use StageReport::*;
     let setup = Setup {
         terrain: Terrain::Clear,
-        weather: Weather::Normal,
         infantry_toe: 3,
         stock: Stock {
             stores: 30,
@@ -492,24 +616,50 @@ fn main() {
             &[Uninterrupted],
         ),
         play(setup, Goals::new(Feint, 2), &[SpentCpOrLeft]),
+        // Under the inferred Summer reading, 35 is hot and the crew has
+        // no extra water. The same screening objective waits for Normal.
+        play_with(
+            setup,
+            Goals::new(Screen, 3),
+            &[Uninterrupted],
+            Reading::Correction064,
+            Script {
+                weather: &[&[3, 5], &[1, 1], &[1, 1]],
+                ..DEFAULT_SCRIPT
+            },
+        )
+        .unwrap(),
     ] {
         assert!(tape.replay());
         println!(
-            "Private referee | §48 GT1 including scripted Air | {} inputs replayed",
+            "Private referee | §48 GT1 including scripted Air | {:?} | {} inputs replayed",
+            tape.reading,
             tape.records.len()
         );
         for record in tape.records {
             let window = record.before;
-            match record.input.tick() {
-                Tick::Decide(side, decision) => println!(
+            match record.input {
+                Input::Contest(_, _) => println!(
+                    "GT{} initiative {:?}",
+                    window.date.turn(),
+                    record.owner.window.initiative.unwrap()
+                ),
+                Input::Forecast(actor, _) => {
+                    println!("{actor:?} weather on B {:?}", record.owner.local.unwrap())
+                }
+                Input::Clock(Tick::Decide(side, decision)) => println!(
                     "GT{} {:?} {side:?} {decision:?}",
                     window.date.turn(),
                     window.stage.unwrap()
                 ),
-                Tick::Seal(
-                    _,
-                    slot @ (Slot::ConstructionCompletion | Slot::ConstructionStartOrContinue),
-                ) if window.revision != record.owner.window.revision => {
+                _ if matches!(
+                    window.required,
+                    Required::Joint(
+                        Slot::ConstructionCompletion | Slot::ConstructionStartOrContinue
+                    )
+                ) && window.revision != record.owner.window.revision =>
+                {
+                    let slot = window.required;
                     let own = record.owner.own.unwrap();
                     println!("segment {} {slot:?} {:?} {:?} | engineer busy {} infantry busy {} | visible {:?}",
                         segment(window).unwrap(), own.project, own.site.stock, own.engineer_busy, own.infantry_busy, record.opponent.marker);

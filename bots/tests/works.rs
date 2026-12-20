@@ -4,6 +4,7 @@ mod demo;
 
 use cna_engine::{
     full_clock::{ClockError, Decision, Input as Tick, Landing, Required, Stage, Work as Slot},
+    weather::Reading::{self, *},
     works::{
         Error as WorksError,
         Marker::{self, Halted, Minefield, UnderConstruction},
@@ -16,11 +17,11 @@ use cna_engine::{
     Side::{Axis, Commonwealth},
 };
 use demo::{
-    play,
+    play, play_with,
     policy::{choose, Goal::*},
     Error, Goals, Host,
     Input::{self, *},
-    Record, Setup, Tape,
+    Record, Script, Setup, Tape, DEFAULT_SCRIPT,
 };
 use Slot::{ConstructionCompletion as Finish, ConstructionStartOrContinue as Start};
 
@@ -37,18 +38,19 @@ fn closed(tape: &Tape, slot: Slot) -> Vec<&Record> {
 // Focused regression for replacing an expired goal during GT1. Keep the
 // new goal in force once offered. The policy still chooses the project.
 fn change_goal(site: Setup, after: Stage, goals: Goals) -> Tape {
-    let mut host = Host::new(site);
+    let mut host = Host::new(site, Clarification063, demo::RULINGS);
     let mut current = Goals::new(Defend, 1);
     let mut reports = [Uninterrupted].into_iter();
     let mut records = vec![];
     while !host.done() {
-        let r = host.step(current, &mut reports);
+        let r = host.step(current, DEFAULT_SCRIPT, &mut reports).unwrap();
         if r.before.required == Required::Host(Slot::StageEnd) && r.before.stage == Some(after) {
             current = goals;
         }
         records.push(r);
     }
     Tape {
+        reading: Clarification063,
         rulings: demo::RULINGS,
         setup: site,
         records,
@@ -57,7 +59,6 @@ fn change_goal(site: Setup, after: Stage, goals: Goals) -> Tape {
 
 const SITE: Setup = Setup {
     terrain: Clear,
-    weather: Normal,
     infantry_toe: 3,
     stock: Stock {
         stores: 30,
@@ -69,7 +70,6 @@ const SITE: Setup = Setup {
 #[test]
 fn same_crew_plans_from_available_time_terrain_stock_and_goal() {
     let terrain = |terrain| Setup { terrain, ..SITE };
-    let weather = |weather| Setup { weather, ..SITE };
     let short = Setup {
         stock: Stock {
             ammo: 14,
@@ -78,7 +78,6 @@ fn same_crew_plans_from_available_time_terrain_stock_and_goal() {
         ..SITE
     };
     let hot = |water| Setup {
-        weather: Hot,
         stock: Stock {
             water,
             ..SITE.stock
@@ -96,7 +95,7 @@ fn same_crew_plans_from_available_time_terrain_stock_and_goal() {
         },
         ..SITE
     };
-    for (site, goal, deadline, expected) in [
+    for ((site, goal, deadline, expected), dice) in [
         (SITE, Defend, 4, Some(Fortification)),
         (SITE, Defend, 3, Some(RealMinefield)),
         (SITE, Screen, 4, Some(RealMinefield)),
@@ -108,30 +107,38 @@ fn same_crew_plans_from_available_time_terrain_stock_and_goal() {
         (terrain(Rough), Screen, 4, Some(Fortification)),
         (terrain(Rough), Screen, 2, None),
         (terrain(SaltMarsh), Defend, 4, None),
-        (weather(Rainstorm), Screen, 4, None),
-        (hot(9), Screen, 2, None),
-        (hot(10), Defend, 4, Some(RealMinefield)),
         (empty, Feint, 4, None),
-    ] {
-        let mut host = Host::new(site);
+    ]
+    .into_iter()
+    .map(|case| (case, &[1, 1][..]))
+    .chain([
+        ((SITE, Screen, 4, None), &[6, 2, 5][..]),
+        ((hot(9), Screen, 2, None), &[5, 4][..]),
+        ((hot(10), Defend, 4, Some(RealMinefield)), &[5, 4][..]),
+    ]) {
+        let mut host = Host::new(site, Clarification063, demo::RULINGS);
+        let script = Script {
+            weather: &[dice],
+            ..DEFAULT_SCRIPT
+        };
         let goals = Goals::new(goal, deadline);
         while host.view(Commonwealth).window.required != Required::Joint(Start) {
-            host.step(goals, &mut std::iter::empty());
+            host.step(goals, script, &mut std::iter::empty()).unwrap();
         }
         let view = host.view(Commonwealth);
         assert_eq!(choose(view, goal, deadline), expected);
         assert_eq!(choose(host.view(Axis), goal, deadline), None);
-        let first = host.step(goals, &mut std::iter::empty());
+        let first = host.step(goals, script, &mut std::iter::empty()).unwrap();
         assert_eq!(first.input, Order(Commonwealth, expected));
         assert_eq!(first.owner, view);
-        let record = host.step(goals, &mut std::iter::empty());
+        let record = host.step(goals, script, &mut std::iter::empty()).unwrap();
         let own = record.owner.own.unwrap();
         assert_eq!(own.project, expected);
         if expected.is_none() {
             assert_eq!(Some(own), view.own);
         } else {
             assert_eq!(choose(record.owner, Screen, 8), None);
-            if site.weather == Hot {
+            if view.local == Some(Hot) {
                 assert_eq!(own.site.stock.water, 0);
             }
         }
@@ -319,7 +326,7 @@ fn rejected_inputs_preserve_stock_clock_commitment_and_future_progress() {
         ..SITE
     };
     let baseline = play(site, Goals::new(Defend, 4), &[Uninterrupted; 3]);
-    let mut host = Host::new(site);
+    let mut host = Host::new(site, Clarification063, demo::RULINGS);
     let start = Order(Commonwealth, Some(Fortification));
     let stale = Error::Clock(ClockError::StaleRevision);
     let unexpected = Error::Clock(ClockError::UnexpectedAction);
@@ -348,11 +355,11 @@ fn rejected_inputs_preserve_stock_clock_commitment_and_future_progress() {
                     Error::Works(WorksError::InsufficientStock),
                 );
                 reject(&mut host, rev, Elapsed(Axis, Uninterrupted), unexpected);
-                reject(&mut host, rev + 1, start, stale);
+                reject(&mut host, rev + 1, start.clone(), stale);
             }
             Elapsed(..) => {
-                reject(&mut host, start_rev, start, stale);
-                reject(&mut host, rev, start, unexpected);
+                reject(&mut host, start_rev, start.clone(), stale);
+                reject(&mut host, rev, start.clone(), unexpected);
                 reject(
                     &mut host,
                     rev,
@@ -377,22 +384,23 @@ fn rejected_inputs_preserve_stock_clock_commitment_and_future_progress() {
             }
             _ => {}
         }
-        assert_eq!(host.apply(rev, expected.input).unwrap(), *expected);
+        assert_eq!(host.apply(rev, expected.input.clone()).unwrap(), *expected);
         if expected.input == start {
-            reject(&mut host, rev, start, unexpected);
+            reject(&mut host, rev, start.clone(), unexpected);
             reject(&mut host, rev, Order(Commonwealth, None), unexpected);
             reject(&mut host, rev, Clock(Tick::Seal(Axis, Finish)), unexpected);
         }
     }
-    reject(&mut host, start_rev, start, stale);
+    reject(&mut host, start_rev, start.clone(), stale);
 }
 
 #[test]
 fn both_seal_orders_freeze_both_views_and_publish_one_debit_then_completion() {
     let tape = play(SITE, Goals::new(Screen, 2), &[Uninterrupted]);
     for first in [Commonwealth, Axis] {
-        let mut host = Host::new(SITE);
+        let mut host = Host::new(SITE, Clarification063, demo::RULINGS);
         let mut reversed = Tape {
+            reading: tape.reading,
             rulings: tape.rulings,
             setup: SITE,
             records: vec![],
@@ -413,9 +421,9 @@ fn both_seal_orders_freeze_both_views_and_publish_one_debit_then_completion() {
                     Elapsed(side, Uninterrupted)
                 }
                 Required::Joint(slot) => Clock(Tick::Seal(side, slot)),
-                _ => r.input,
+                _ => r.input.clone(),
             };
-            let actual = host.apply(rev, input).unwrap();
+            let actual = host.apply(rev, input.clone()).unwrap();
             if !closing {
                 assert_eq!((actual.owner, actual.opponent), before);
                 reject(
@@ -600,7 +608,7 @@ fn opening_week_runs_all_air_windows_and_both_portions_including_repeat() {
 #[test]
 fn authority_and_repeat_eligibility_survive_rejected_decisions() {
     let tape = play(SITE, Goals::new(Screen, 2), &[Uninterrupted]);
-    let mut host = Host::new(SITE);
+    let mut host = Host::new(SITE, Clarification063, demo::RULINGS);
     let mut exhausted = 0;
     for record in &tape.records {
         let rev = record.before.revision;
@@ -622,7 +630,7 @@ fn authority_and_repeat_eligibility_survive_rejected_decisions() {
                 exhausted += 1;
             }
         }
-        assert_eq!(host.apply(rev, record.input).unwrap(), *record);
+        assert_eq!(host.apply(rev, record.input.clone()).unwrap(), *record);
     }
     assert_eq!(exhausted, 1);
 }
@@ -653,4 +661,369 @@ fn shortage_passes_without_public_work_or_debit_through_recovery() {
     }));
     assert_eq!(count(&tape, Slot::TurnEnd), 1);
     assert_eq!(count(&tape, Slot::ReserveRelease), 6);
+}
+
+#[test]
+fn fixed_opening_then_tie_and_either_gt2_holder_declare_once_before_each_weather() {
+    use cna_engine::weather::{Month::September, Season::Fall, Week};
+    for (decider, holder) in [([4, 1], Axis), ([2, 4], Commonwealth)] {
+        let tape = play_with(
+            SITE,
+            Goals::new(Defend, 5),
+            &[
+                Uninterrupted,
+                StormOrPinInPlace,
+                Uninterrupted,
+                Uninterrupted,
+            ],
+            Clarification063,
+            Script {
+                gt2_pairs: &[[5, 3], decider],
+                ..DEFAULT_SCRIPT
+            },
+        )
+        .unwrap();
+        assert!(tape.replay());
+        let mut contests = 0;
+        let mut stages = vec![];
+        for (i, r) in tape.records.iter().enumerate() {
+            let w = r.before;
+            let actor = if w.date.turn() == 1 { Axis } else { holder };
+            if let Contest(facts, ref pairs) = r.input {
+                contests += 1;
+                assert_eq!(facts, demo::FACTS);
+                assert_eq!(w.required, Required::DetermineInitiative);
+                assert_eq!(w.initiative, None);
+                assert_eq!(r.owner.window.initiative, Some(actor));
+                if contests == 1 {
+                    assert!(pairs.is_empty());
+                } else {
+                    assert_eq!(pairs, &[[5, 3], decider]);
+                }
+            }
+            if let Required::ChooseOrder(side) = w.required {
+                assert_eq!(side, actor);
+                assert_eq!(w.first, None);
+                assert_eq!(r.owner.local, None);
+                assert_eq!(r.owner.window.required, Required::Host(Slot::Weather));
+                assert!(matches!(tape.records[i+1].input, Forecast(s, _) if s == actor));
+            }
+            if let Forecast(side, _) = r.input {
+                assert_eq!(side, actor);
+                assert_eq!(w.actor(), Some(actor));
+                assert_eq!(w.initiative, Some(actor));
+                assert!(w.first.is_some());
+                assert_eq!(w.required, Required::Host(Slot::Weather));
+                assert!(
+                    matches!(tape.records[i-1].before.required, Required::ChooseOrder(s) if s == actor)
+                );
+                assert_eq!(
+                    w.date.date(),
+                    (
+                        1940,
+                        September,
+                        if w.date.turn() == 1 {
+                            Week::III
+                        } else {
+                            Week::IV
+                        }
+                    )
+                );
+                assert_eq!(r.forecast.unwrap().season().resolved(), Ok(Fall));
+                assert_eq!(r.owner.local, Some(Normal));
+                assert_eq!(r.opponent.local, Some(Normal));
+                if w.date.turn() == 1 && w.stage == Some(Stage::Second) {
+                    assert_eq!(w.first, Some(Commonwealth)); // Italy still rolls.
+                }
+                stages.push((w.date.turn(), w.stage.unwrap()));
+            }
+        }
+        assert_eq!(contests, 2);
+        assert_eq!(
+            stages,
+            [
+                (1, Stage::First),
+                (1, Stage::Second),
+                (1, Stage::Third),
+                (2, Stage::First),
+                (2, Stage::Second)
+            ]
+        );
+    }
+}
+
+#[test]
+fn boundary_reading_changes_local_cost_and_decision_from_the_same_ordered_pair() {
+    use cna_engine::weather::Season::{Fall, Summer};
+    let site = Setup {
+        stock: Stock {
+            water: 10,
+            ..SITE.stock
+        },
+        ..SITE
+    };
+    let run = |reading: Reading, reports: &[_]| {
+        play_with(
+            site,
+            Goals::new(Defend, 4),
+            reports,
+            reading,
+            Script {
+                weather: &[&[3, 5], &[1, 1], &[1, 1], &[1, 1]],
+                ..DEFAULT_SCRIPT
+            },
+        )
+        .unwrap()
+    };
+    let fall = run(Clarification063, &[Uninterrupted; 3]);
+    let summer = run(Correction064, &[Uninterrupted]);
+    for (tape, season, weather, project, stock) in [
+        (
+            &fall,
+            Fall,
+            Normal,
+            Fortification,
+            Stock {
+                stores: 0,
+                ammo: 15,
+                water: 10,
+            },
+        ),
+        (
+            &summer,
+            Summer,
+            Hot,
+            RealMinefield,
+            Stock {
+                stores: 15,
+                ammo: 0,
+                water: 0,
+            },
+        ),
+    ] {
+        assert!(tape.replay());
+        let forecast = tape
+            .records
+            .iter()
+            .find(|r| matches!(r.input, Forecast(..)))
+            .unwrap();
+        assert_eq!(forecast.forecast.unwrap().season().resolved(), Ok(season));
+        assert_eq!(forecast.owner.local, Some(weather));
+        let start = closed(tape, Start)[0];
+        assert_eq!(start.owner.own.unwrap().project, Some(project));
+        assert_eq!(start.owner.own.unwrap().site.stock, stock);
+        assert_eq!(start.opponent.own, None);
+    }
+    let mut altered = fall;
+    altered.reading = Correction064;
+    assert!(!altered.replay());
+}
+
+#[test]
+fn storm_location_controls_the_legal_start_and_the_next_stage_resets_weather() {
+    for (dice, local) in [
+        ([5, 5, 3], Normal),
+        ([5, 5, 1], Sandstorm),
+        ([6, 2, 5], Rainstorm),
+    ] {
+        let tape = play_with(
+            SITE,
+            Goals::new(Screen, 3),
+            &[Uninterrupted],
+            Clarification063,
+            Script {
+                weather: &[&dice, &[1, 1], &[1, 1]],
+                ..DEFAULT_SCRIPT
+            },
+        )
+        .unwrap();
+        assert!(tape.replay());
+        let start = closed(&tape, Start);
+        assert_eq!(start[0].owner.local, Some(local));
+        assert_eq!(start[1].owner.local, Some(Normal));
+        let delayed = local != Normal;
+        if delayed {
+            assert_eq!(start[0].owner.own.unwrap().site.stock, SITE.stock);
+            assert_eq!(start[0].opponent.marker, None);
+        }
+        let i = usize::from(delayed);
+        assert_eq!(start[i].owner.own.unwrap().project, Some(RealMinefield));
+        assert_eq!(
+            closed(&tape, Finish)[i + 1].opponent.marker,
+            Some(Minefield)
+        );
+    }
+}
+
+#[test]
+fn dice_and_reroll_count_are_private_when_observed_results_match() {
+    let goals = Goals::new(Defend, 4);
+    let reports = &[Uninterrupted; 3];
+    let baseline = play(SITE, goals, reports);
+    let alternative = play_with(
+        SITE,
+        goals,
+        reports,
+        Clarification063,
+        Script {
+            gt2_pairs: &[[1, 6]],
+            weather: &[&[2, 2], &[3, 5], &[1, 1], &[2, 2]],
+        },
+    )
+    .unwrap();
+    assert_ne!(alternative, baseline);
+    assert!(alternative.replay() && baseline.replay());
+    let views = |tape: &Tape| {
+        tape.records
+            .iter()
+            .map(|r| (r.owner, r.opponent))
+            .collect::<Vec<_>>()
+    };
+    assert_eq!(views(&alternative), views(&baseline));
+}
+
+#[test]
+fn malformed_or_bypassed_draws_and_repeat_declarations_leave_the_same_future() {
+    use cna_engine::{initiative::Error as Init, weather::Error as BadWeather};
+    use demo::conditions::Error::{Initiative, Weather};
+    let baseline = play(SITE, Goals::new(Defend, 4), &[Uninterrupted; 3]);
+    let mut host = Host::new(SITE, Clarification063, demo::RULINGS);
+    let stale = Error::Clock(ClockError::StaleRevision);
+    let unexpected = Error::Clock(ClockError::UnexpectedAction);
+    for record in baseline.records {
+        let rev = record.before.revision;
+        reject(&mut host, rev + 1, record.input.clone(), stale);
+        match record.input {
+            Contest(facts, _) => {
+                reject(
+                    &mut host,
+                    rev,
+                    Clock(Tick::Initiative(Axis)),
+                    Error::InvalidContribution,
+                );
+                if record.before.date.turn() == 1 {
+                    reject(
+                        &mut host,
+                        rev,
+                        Contest(facts, vec![[1, 6]]),
+                        Error::Conditions(Initiative(Init::NoRollDue)),
+                    );
+                } else {
+                    for (pairs, error) in [
+                        (vec![], Init::RollRequired),
+                        (vec![[5, 3]], Init::RollRequired),
+                        (vec![[5, 3], [0, 1]], Init::InvalidDie),
+                        (vec![[5, 3], [4, 1], [2, 4]], Init::NoRollDue),
+                    ] {
+                        reject(
+                            &mut host,
+                            rev,
+                            Contest(facts, pairs),
+                            Error::Conditions(Initiative(error)),
+                        );
+                    }
+                }
+            }
+            Clock(Tick::Decide(side, Decision::First | Decision::Second)) => {
+                reject(&mut host, rev, Forecast(side, vec![1, 1]), unexpected);
+            }
+            Forecast(actor, _) => {
+                reject(
+                    &mut host,
+                    rev,
+                    Clock(Tick::Complete(Slot::Weather)),
+                    Error::InvalidContribution,
+                );
+                reject(
+                    &mut host,
+                    rev,
+                    Clock(Tick::Decide(actor, Decision::Second)),
+                    unexpected,
+                );
+                reject(
+                    &mut host,
+                    rev,
+                    Forecast(actor.other(), vec![1, 1]),
+                    Error::Clock(ClockError::WrongSide),
+                );
+                for (dice, error) in [
+                    (vec![], BadWeather::MissingWeatherDice),
+                    (vec![5], BadWeather::MissingWeatherDice),
+                    (vec![7, 1], BadWeather::InvalidWeatherDie),
+                    (vec![5, 5], BadWeather::MissingLocationDie),
+                    (vec![6, 2, 0], BadWeather::InvalidLocationDie),
+                    (vec![1, 1, 2], BadWeather::UnexpectedDice),
+                ] {
+                    reject(
+                        &mut host,
+                        rev,
+                        Forecast(actor, dice),
+                        Error::Conditions(Weather(error)),
+                    );
+                }
+                if record.owner.marker == Some(UnderConstruction) {
+                    for dice in [vec![5, 5, 1], vec![6, 2, 5], vec![5, 4]] {
+                        reject(
+                            &mut host,
+                            rev,
+                            Forecast(actor, dice),
+                            Error::Works(WorksError::UnsupportedConditions),
+                        );
+                    }
+                }
+            }
+            _ => {}
+        }
+        assert_eq!(host.apply(rev, record.input.clone()).unwrap(), record);
+        if matches!(
+            record.input,
+            Contest(..) | Forecast(..) | Clock(Tick::Decide(_, Decision::First | Decision::Second))
+        ) {
+            reject(&mut host, rev, record.input.clone(), stale);
+            reject(&mut host, rev + 1, record.input, unexpected);
+        }
+    }
+}
+
+#[test]
+fn incomplete_weather_and_storm_orders_cannot_skip_the_current_window() {
+    let mut host = Host::new(SITE, Clarification063, demo::RULINGS);
+    let goals = Goals::new(Screen, 3);
+    let script = Script {
+        weather: &[&[6, 2, 5]],
+        ..DEFAULT_SCRIPT
+    };
+    while host.view(Axis).window.required != Required::Host(Slot::Weather) {
+        host.step(goals, script, &mut std::iter::empty()).unwrap();
+    }
+    let before = host.view(Axis);
+    assert_eq!(
+        host.step(
+            goals,
+            Script {
+                weather: &[],
+                ..script
+            },
+            &mut std::iter::empty()
+        ),
+        Err(Error::Conditions(demo::conditions::Error::Weather(
+            cna_engine::weather::Error::MissingWeatherDice
+        )))
+    );
+    assert_eq!(host.view(Axis), before);
+    while host.view(Axis).window.required != Required::Joint(Start) {
+        host.step(goals, script, &mut std::iter::empty()).unwrap();
+    }
+    let w = host.view(Axis);
+    assert_eq!(w.local, Some(Rainstorm));
+    reject(
+        &mut host,
+        w.window.revision,
+        Order(Commonwealth, Some(RealMinefield)),
+        Error::Works(WorksError::UnsupportedConditions),
+    );
+    let pass = host.step(goals, script, &mut std::iter::empty()).unwrap();
+    assert_eq!(pass.input, Order(Commonwealth, None));
+    assert_eq!(pass.opponent, w);
+    assert_eq!(pass.owner.own.unwrap().site, SITE);
 }
