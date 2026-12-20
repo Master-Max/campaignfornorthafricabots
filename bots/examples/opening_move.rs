@@ -2,7 +2,7 @@
 //! Air is host-certified. Stop at H.3.d or leave H.1 open on abstention.
 //! See engine/fixtures/opening-{stack,funding,response,bypass}.md and
 //! libyan-opening.md. Seal §59.2 before §48, then require unchanged
-//! Italian deployments through Position. No §19.43. Script the §13 order
+//! Italian deployments through Position. No §19.43. Choose the §13 order
 //! through the Axis seat (opening-foot-supply.md and aresca-occupancy.md).
 
 #[path = "opening_move/handoff.rs"]
@@ -31,14 +31,16 @@ pub use stack::policy::DutyGoal;
 pub mod policy {
     use super::handoff::Observation;
     use cna_engine::{
+        foot_supply::Defense,
         full_clock::{self, Required, Work},
         halfaya, movement,
         occupancy::{self, Entry},
         opening_move::{
-            Approach, Order,
+            reply, Approach, Order,
             Parent::{self, Rha, Rnf},
             Receipt, Reject, Seat, Unit, View,
         },
+        retreat::Decision,
         setup::{self, libyan_deployment as libya},
         stacking::Route,
         Side::Commonwealth,
@@ -137,6 +139,43 @@ pub mod policy {
         inspect(seat, Focus::Independent)
             .contains(&vi)
             .then_some(vi)
+    }
+
+    /// Screen C3920 with a fully effective battalion. Otherwise shelter
+    /// it one hex farther from the Commonwealth at C3919, preserving the
+    /// desired basic CP for Italy's own portion (§§6.14, 13, 50–52).
+    #[derive(Clone, Copy, Debug)]
+    pub struct ReplyGoal {
+        pub reserve_cp: u16,
+    }
+
+    pub fn choose_reply(view: &reply::View<'_>, goal: ReplyGoal) -> Option<reply::Order> {
+        let own = view.axis?;
+        if view.clock.required != Required::Host(Work::RetreatBeforeAssault)
+            || own.decision.is_some()
+        {
+            return None;
+        }
+        // The only offered route is the assessed 1 CP Clear track.
+        let withdraw = own.can_retreat
+            && own.foot.is_some_and(|foot| {
+                foot.defense() != Defense::Full
+                    && foot.allowance.remaining_half_cp() >= 2 + 2 * u32::from(goal.reserve_cp)
+            });
+        Some(reply::Order {
+            revision: view.clock.revision,
+            decision: if withdraw {
+                Decision::Retreated
+            } else {
+                Decision::Stayed
+            },
+        })
+    }
+
+    pub fn respond(mut seat: reply::Seat<'_, '_>, goal: ReplyGoal) -> Result<reply::Order, Reject> {
+        let order = choose_reply(&seat.view(), goal).ok_or(Reject)?;
+        seat.submit(order)?;
+        Ok(order)
     }
 
     #[derive(Clone, Copy, Debug)]
@@ -354,7 +393,7 @@ impl Opening {
 
 #[cfg(not(test))]
 fn main() {
-    use cna_engine::{full_clock::Work, opening_move::reply};
+    use cna_engine::full_clock::Work;
     use Parent::{Rha, Rnf};
     let opening = Opening::prepare(
         points(5, 5),
@@ -369,9 +408,7 @@ fn main() {
     )
     .unwrap();
     let original = facts(Rnf, 11, 6);
-    let mut host = opening
-        .open(original, handoff::Provision::NoAccess)
-        .unwrap();
+    let mut host = opening.open(original, handoff::Provision::EMPTY).unwrap();
     let mut clock = host.initial_clock();
     println!(
         "Public H.1 {:?}",
@@ -418,7 +455,7 @@ fn main() {
         policy::foot_candidate(&axis).and_then(|r| r.front())
     );
 
-    // Scripted host regression, no H.3.c policy. Continue the recovered run.
+    // Continue the recovered run through the authenticated H.3.c choice.
     let mut combat = recovered
         .into_reply(end, handoff::Eligibility::CLEAR)
         .unwrap();
@@ -429,12 +466,18 @@ fn main() {
         }
     }
     combat.resolve(combat.clock().revision, true).unwrap();
-    let mut seat = combat.seat(Axis).unwrap();
-    seat.submit(reply::Order {
-        revision: seat.view().clock.revision,
-        decision: cna_engine::retreat::Decision::Retreated,
-    })
+    let reply = policy::respond(
+        combat.seat(Axis).unwrap(),
+        policy::ReplyGoal { reserve_cp: 9 },
+    )
     .unwrap();
+    let foot = combat.view(Axis).axis.unwrap().foot.unwrap();
+    println!(
+        "Private Axis VI/3L {:?}, defense {:?}, {} basic CP left.",
+        reply.decision,
+        foot.defense(),
+        foot.allowance.remaining_half_cp() / 2
+    );
     let recorded = combat.save();
     let replayed = combat.restore(&recorded).unwrap();
     for side in [Commonwealth, Axis] {

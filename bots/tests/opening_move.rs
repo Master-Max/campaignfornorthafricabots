@@ -71,7 +71,7 @@ fn deploy(goal: DeploymentGoal) -> Opening {
 
 // One shot per opportunity, including the cases where the bot abstains.
 fn practice(opening: &Opening, f: Facts, goal: Goal) -> Option<Record> {
-    let mut host = opening.open(f.clone(), Provision::NoAccess).unwrap();
+    let mut host = opening.open(f.clone(), Provision::EMPTY).unwrap();
     let mut clock = host.initial_clock();
     assert!(host.seat(&mut clock, Axis).is_none());
     let seat = host.seat(&mut clock, Commonwealth).unwrap();
@@ -121,7 +121,7 @@ fn traffic(count: usize) -> Vec<Member> {
 fn joint_track_stop_charges_every_truck_and_six_guns_once() {
     let start = mounted();
     assert!(start
-        .open(facts(Rnf, 11, 6), Provision::NoAccess)
+        .open(facts(Rnf, 11, 6), Provision::EMPTY)
         .unwrap()
         .prefix()
         .steps
@@ -195,7 +195,7 @@ fn split_reverses_departures_and_respects_passenger_capacity() {
         [(Commonwealth, Duty::CarryRnf(points(4, 1)))]
     );
     assert!(matches!(
-        mixed.open(facts(Rha, 6, 11), Provision::NoAccess),
+        mixed.open(facts(Rha, 6, 11), Provision::EMPTY),
         Err(Error::InvalidSetup)
     ));
 }
@@ -274,7 +274,7 @@ fn issued_water_actual_fuel_and_eligibility_constrain_the_priority_goal() {
     let mut blocked = facts(Rnf, 11, 6);
     blocked.clear = false;
     assert!(matches!(
-        start.open(blocked, Provision::NoAccess),
+        start.open(blocked, Provision::EMPTY),
         Err(Error::InvalidSetup)
     ));
 }
@@ -319,9 +319,7 @@ fn dry_foot_within_cpa_and_even_one_empty_truck_have_different_limits() {
 #[test]
 fn a_carrier_first_order_fails_atomically_without_retry() {
     let opening = mounted();
-    let mut host = opening
-        .open(facts(Rnf, 11, 6), Provision::NoAccess)
-        .unwrap();
+    let mut host = opening.open(facts(Rnf, 11, 6), Provision::EMPTY).unwrap();
     let mut clock = host.initial_clock();
     let mut seat = host.seat(&mut clock, Commonwealth).unwrap();
     let before = seat.view().clone();
@@ -343,7 +341,7 @@ fn replay_uses_saved_commands_and_independent_host_evidence() {
     assert!(!other.order.both);
     assert_ne!(r.order, other.order);
     assert_eq!(practice(&start, f.clone(), BOTH).unwrap(), r);
-    let mut host = start.open(f, Provision::NoAccess).unwrap();
+    let mut host = start.open(f, Provision::EMPTY).unwrap();
     let mut clock = host.initial_clock();
     policy::act(host.seat(&mut clock, Commonwealth).unwrap(), BOTH)
         .unwrap()
@@ -382,7 +380,7 @@ fn assert_no_stop(host: &mut Run<'_>, clock: &mut FullClock) {
 // Opening-response and opening-bypass. Run the actual departure policy
 // afresh for each seal order. Only the host handles confirmations and replay.
 fn settle(opening: &Opening, f: Facts, goal: Goal, first: Side) -> (Saved, FullClock, Run<'_>) {
-    let mut host = opening.open(f.clone(), Provision::NoAccess).unwrap();
+    let mut host = opening.open(f.clone(), Provision::EMPTY).unwrap();
     let mut clock = host.initial_clock();
     let mut expected = policy::act(host.seat(&mut clock, Commonwealth).unwrap(), goal)
         .unwrap()
@@ -757,9 +755,7 @@ fn missing_or_altered_setup_and_unconfirmed_intervening_work_block_the_join() {
 #[test]
 fn sealed_opening_cannot_be_replaced_by_a_different_clock_or_city_plan() {
     let opening = deploy(SPLIT);
-    let mut run = opening
-        .open(facts(Rnf, 11, 6), Provision::NoAccess)
-        .unwrap();
+    let mut run = opening.open(facts(Rnf, 11, 6), Provision::EMPTY).unwrap();
     let prefix = run.prefix().clone();
     let mut other_rules = prefix.rules;
     other_rules.reaction = cna_engine::full_clock::Reaction::PrintedA;
@@ -801,7 +797,7 @@ fn both_deployments_follow_the_same_clock_and_only_map_fronts_cross_seats() {
         for (move_goal, first) in [(GUNS, Commonwealth), (BOTH, Axis)] {
             let opening = deploy(goal);
             let f = facts(Rnf, 11, 6);
-            let mut host = opening.open(f.clone(), Provision::NoAccess).unwrap();
+            let mut host = opening.open(f.clone(), Provision::EMPTY).unwrap();
             let prefix = host.prefix().clone();
             let mut clock = host.initial_clock();
             let mut expected = vec![DIV];
@@ -1017,11 +1013,13 @@ fn recovery_binds_the_frozen_choice_and_ordered_inputs_without_reconsulting_eith
 mod reply_host {
     use super::*;
     use cna_engine::{
+        foot_supply::{self, Defense, Issue, Pasta, Ration, Stock, WithoutStores},
         opening_move::reply::Order,
         retreat::Decision::{self, Retreated, Stayed},
         setup::first_line::{self, FirstLineLedger},
     };
     use demo::handoff::{Combat, Eligibility};
+    use policy::ReplyGoal;
 
     fn recover<'a>(host: &Combat<'a>) -> Combat<'a> {
         let saved = host.save();
@@ -1058,10 +1056,18 @@ mod reply_host {
             run.confirm_breakdown(&mut clock, side, rev, true).unwrap();
         }
         let mut host = run.into_reply(clock, eligibility).unwrap();
+        let position = host.save().position;
+        assert_eq!(
+            position.journal.seals,
+            [first, first.other()].map(|side| (rev, Input::Seal(side, Work::Breakdown)))
+        );
+        assert!(position.steps.ends_with(&position.journal.seals));
+        assert_eq!(position.journal.movement.actor, Commonwealth);
         for work in [Work::Position, Work::BarragePlot] {
             let before = host.clock();
             assert_eq!(before.required, Required::Joint(work));
             assert!(host.seat(Axis).is_none());
+            assert!(policy::choose_reply(&host.view(Axis), SHELTER).is_none());
             for side in [first.other(), first] {
                 host = recover(&host);
                 let previous = host.save();
@@ -1109,74 +1115,349 @@ mod reply_host {
         );
     }
 
+    const SHELTER: ReplyGoal = ReplyGoal { reserve_cp: 9 };
+    const SAVE_CP: ReplyGoal = ReplyGoal { reserve_cp: 10 };
+
+    // A separate negative regression. Never use a rejected proposal as
+    // input to the policy or retry it on the live path.
+    fn denied(host: &Combat<'_>, order: Order) {
+        let mut copy = recover(host);
+        assert_eq!(copy.seat(Axis).unwrap().submit(order), Err(Reject));
+        assert_eq!(copy.save(), host.save());
+        assert_eq!(copy.audit(), host.audit());
+        for side in [Axis, Commonwealth] {
+            assert_eq!(copy.view(side), host.view(side));
+        }
+    }
+
+    fn play(host: &mut Combat<'_>, goal: ReplyGoal, expected: Decision) {
+        let before = host.save();
+        let audit = host.audit().cloned();
+        let cw = host.view(Commonwealth);
+        assert!(cw.axis.is_none());
+        assert!(policy::choose_reply(&cw, goal).is_none());
+        let balances = cw.commonwealth.unwrap().clone();
+        let axis = host.view(Axis);
+        assert_eq!(cw.counters, axis.counters);
+        assert!(axis.commonwealth.is_none());
+        let own = axis.axis.unwrap();
+        let foot = own.foot;
+        let order = Order {
+            revision: axis.clock.revision,
+            decision: expected,
+        };
+        assert_eq!(policy::choose_reply(&axis, goal), Some(order));
+        if !own.can_retreat {
+            denied(
+                host,
+                Order {
+                    decision: Retreated,
+                    ..order
+                },
+            );
+        }
+        assert_eq!(policy::respond(host.seat(Axis).unwrap(), goal), Ok(order));
+        assert!(host.seat(Axis).is_none());
+        assert_eq!(
+            host.clock().required,
+            Required::Joint(Work::ForceAssignment)
+        );
+        let replay = recover(host);
+        let saved = replay.save();
+        assert_eq!(saved.position, before.position);
+        assert_eq!(saved.facts, before.facts);
+        assert_eq!(replay.audit(), audit.as_ref());
+        let cw = replay.view(Commonwealth);
+        let axis = replay.view(Axis);
+        assert!(cw.axis.is_none() && axis.commonwealth.is_none());
+        assert_eq!(cw.counters, axis.counters);
+        assert_eq!(cw.commonwealth, Some(&balances));
+        assert_eq!(balances, saved.position.journal.settlement.unwrap().after);
+        assert_eq!(
+            (balances.fuel.unwrap().points, balances.water.points),
+            (3, 2)
+        );
+        assert!(policy::choose_reply(&axis, goal).is_none());
+        let own = axis.axis.unwrap();
+        let moved = expected == Retreated;
+        let restriction = moved.then_some(cna_engine::retreat::Combat {
+            may_fire_anti_armor: false,
+            may_withhold_from_anti_armor_effects: false,
+            offensive_rating: 0,
+            defensive_rating: 0,
+            include_in_loss_base: true,
+        });
+        let effect = saved.effect.unwrap();
+        assert_eq!((effect.actor, effect.order), (Axis, order));
+        assert_eq!(effect.half_cp, if moved { 2 } else { 0 });
+        assert_eq!(effect.route, moved.then_some(["C3920", "C3919"]));
+        assert_eq!(effect.after, own.foot);
+        assert_eq!(effect.restriction, restriction);
+        assert_eq!(own.decision, Some(expected));
+        assert_eq!(own.restriction, restriction);
+        check_foot(&axis, foot, moved);
+    }
+
+    fn check_foot(
+        axis: &cna_engine::opening_move::reply::View<'_>,
+        foot: Option<foot_supply::View>,
+        moved: bool,
+    ) {
+        let own = axis.axis.unwrap();
+        let vi = axis.counters.iter().find(|c| c.front == "s02-r03-c09");
+        assert_eq!(vi.is_some(), foot.is_some());
+        assert_eq!(own.foot.is_some(), foot.is_some());
+        if let Some(mut prior) = foot {
+            let hex = if moved { "C3919" } else { "C3920" };
+            assert_eq!(vi.unwrap().hex, hex);
+            assert_eq!(
+                own.state
+                    .roster
+                    .iter()
+                    .find(|r| r.front() == Some(prior.front))
+                    .unwrap()
+                    .placement,
+                Placement::Hex(hex)
+            );
+            assert_eq!(prior.allowance.remaining_half_cp(), 20);
+            if moved {
+                prior.allowance = prior.allowance.spend(Action::ExemptMove, 2).unwrap();
+            }
+            let after = own.foot.unwrap();
+            assert_eq!(after, prior);
+            let remaining = if moved { 18 } else { 20 };
+            assert_eq!(after.allowance.remaining_half_cp(), remaining);
+            // A projection only. No H.4 or later portion in this rehearsal.
+            if after.mobile() {
+                assert!(after.project_own_move(remaining).is_ok());
+                let extra = after.project_own_move(remaining + 2);
+                if after.capped_at_cpa() {
+                    assert_eq!(extra, Err(foot_supply::Error::RationLimit));
+                } else {
+                    assert_eq!(
+                        extra.unwrap().allowance.cohesion(),
+                        after.allowance.cohesion() - 1
+                    );
+                }
+            } else {
+                assert_eq!(
+                    after.project_own_move(2),
+                    Err(foot_supply::Error::Disorganized)
+                );
+            }
+        }
+    }
+
     #[test]
-    fn both_seats_follow_the_live_stop_through_hold_or_one_cp_on_foot() {
-        for (goal, provision, decision, first) in [
-            (KEEP, Provision::NoAccess, Stayed, Axis),
-            (SPLIT, Provision::NoAccess, Stayed, Commonwealth),
-            (SPLIT, Provision::NoAccess, Retreated, Axis),
-            (SPLIT, Provision::DivisionFirstLine, Retreated, Commonwealth),
+    fn actual_distributions_and_cp_goal_change_the_reply() {
+        for (goal, provision, reserve, decision, first) in [
+            (KEEP, Provision::EMPTY, SHELTER, Stayed, Axis),
+            (SPLIT, Provision::EMPTY, SAVE_CP, Stayed, Commonwealth),
+            (SPLIT, Provision::EMPTY, SHELTER, Retreated, Axis),
+            (
+                SPLIT,
+                Provision::DivisionFirstLine,
+                SHELTER,
+                Stayed,
+                Commonwealth,
+            ),
         ] {
             let opening = deploy(goal);
             let mut host = window(&opening, provision, Eligibility::CLEAR, first, BOTH);
-            let split = goal.minimum_third_toe == 10;
-            let before = host.view(Axis).axis.unwrap();
-            assert_eq!(before.can_retreat, split);
-            assert_eq!(before.foot.is_some(), split);
-            if !split {
-                let saved = host.save();
-                let order = Order {
-                    revision: host.clock().revision,
-                    decision: Retreated,
-                };
-                assert_eq!(host.seat(Axis).unwrap().submit(order), Err(Reject));
-                assert_eq!(host.save(), saved);
-            }
-            decide(&mut host, decision);
-            let host = recover(&host);
-            let cw = host.view(Commonwealth);
-            let axis = host.view(Axis);
-            assert_eq!(cw.counters, axis.counters);
-            assert!(cw.axis.is_none() && axis.commonwealth.is_none());
+            let own = host.view(Axis).axis.unwrap();
             let saved = host.save();
-            assert_eq!(
-                cw.commonwealth,
-                Some(&saved.position.journal.settlement.as_ref().unwrap().after)
-            );
-            let own = axis.axis.unwrap();
-            assert_eq!(own.decision, Some(decision));
-            let moved = decision == Retreated;
-            assert_eq!(own.restriction.is_some(), moved);
-            let effect = saved.effect.unwrap();
-            assert_eq!(effect.actor, Axis);
-            assert_eq!(effect.half_cp, if moved { 2 } else { 0 });
-            assert_eq!(effect.route, moved.then_some(["C3920", "C3919"]));
-            let vi = cw.counters.iter().find(|c| c.front == "s02-r03-c09");
-            assert_eq!(vi.is_some(), split);
-            if let Some(vi) = vi {
-                assert_eq!(vi.hex, if moved { "C3919" } else { "C3920" });
-                let foot = own.foot.unwrap();
-                assert_eq!(
-                    foot.allowance.remaining_half_cp(),
-                    if moved { 18 } else { 20 }
-                );
-                let n = u32::from(provision == Provision::DivisionFirstLine);
+            let prefix = &saved.position.prefix;
+            assert_eq!(prefix.supply, saved.facts.supply);
+            assert_eq!(own.can_retreat, goal.minimum_third_toe == 10);
+            if let Some(foot) = own.foot {
+                let paid = provision == Provision::DivisionFirstLine;
+                let n = u32::from(paid);
+                assert_eq!((foot.toe, foot.stores_due), (5, 20));
                 assert_eq!(
                     (foot.stores_issued, foot.water_issued, foot.ammo),
                     (20 * n, n, 5 * n)
                 );
-                assert_eq!(saved.position.prefix.supply, saved.facts.supply);
-                let receipts = saved.facts.supply.unwrap().receipts;
+                assert_eq!(foot.pasta, if paid { Pasta::Paid } else { Pasta::Missed });
+                assert_eq!(
+                    foot.defense(),
+                    if paid { Defense::Full } else { Defense::None }
+                );
+                assert_eq!(foot.capped_at_cpa(), !paid);
+                assert_eq!(foot.allowance.cohesion(), if paid { 0 } else { -1 });
+                let audit = host.audit().unwrap();
+                assert_eq!(Some(&audit.evidence), prefix.supply.as_ref());
+                assert_eq!(
+                    audit.evidence.source,
+                    if paid {
+                        foot_supply::Source::DivisionFirstLine(Stock {
+                            stores: 20,
+                            water: 40,
+                            ammo: 5,
+                        })
+                    } else {
+                        foot_supply::Source::NoAccess
+                    }
+                );
+                assert_eq!(audit.water_loss, 2 * n);
+                assert_eq!(
+                    audit.remaining,
+                    Stock {
+                        stores: 0,
+                        water: 36 * n,
+                        ammo: 0
+                    }
+                );
+                let receipts = &audit.evidence.receipts;
                 assert_eq!(receipts.len(), 3);
-                for receipt in &receipts {
-                    assert!(saved.position.prefix.steps.iter().any(|&(rev, input)| rev
-                        == receipt.revision
-                        && matches!(
-                            input,
-                            Input::Seal(Axis, Work::Stores | Work::Supply | Work::Water)
-                        )));
+                for (r, (work, issue)) in receipts.iter().zip([
+                    (
+                        Work::Stores,
+                        Issue::Stores {
+                            ration: Ration::Full,
+                            points: 20 * n,
+                            pasta: n,
+                        },
+                    ),
+                    (Work::Supply, Issue::CarryAmmo(5 * n)),
+                    (Work::Water, Issue::Water(n)),
+                ]) {
+                    assert_eq!(r.issue, issue);
+                    assert!(prefix
+                        .steps
+                        .contains(&(r.revision, Input::Seal(Axis, work))));
                 }
+            } else {
+                assert_eq!(goal.minimum_third_toe, 15);
+                assert!(prefix.supply.is_none() && host.audit().is_none());
             }
+            play(&mut host, reserve, decision);
+        }
+    }
+
+    #[test]
+    fn unavailable_moves_and_voluntary_holds_disclose_the_same_counters() {
+        let opening = deploy(SPLIT);
+        let clear = Eligibility::CLEAR;
+        let mut voluntary = window(&opening, Provision::EMPTY, clear, Axis, BOTH);
+        play(&mut voluntary, SAVE_CP, Stayed);
+        for eligibility in [
+            Eligibility {
+                pinned: true,
+                ..clear
+            },
+            Eligibility {
+                locked: true,
+                ..clear
+            },
+            Eligibility {
+                permitted: false,
+                ..clear
+            },
+            Eligibility {
+                extra_battalions: 5,
+                ..clear
+            },
+            Eligibility {
+                extra_battalions: 4,
+                ..clear
+            },
+        ] {
+            let mut host = window(&opening, Provision::EMPTY, eligibility, Axis, BOTH);
+            let allowed = eligibility.extra_battalions == 4;
+            let own = host.view(Axis).axis.unwrap();
+            assert_eq!(own.can_retreat, allowed);
+            assert_eq!(
+                own.state
+                    .occupancy
+                    .members
+                    .iter()
+                    .filter(|m| m.hex == "C3919")
+                    .count(),
+                1 + usize::from(eligibility.extra_battalions)
+            );
+            play(&mut host, SHELTER, if allowed { Retreated } else { Stayed });
+            if !allowed {
+                assert_eq!(host.view(Commonwealth), voluntary.view(Commonwealth));
+            }
+            assert!(host
+                .view(Commonwealth)
+                .counters
+                .iter()
+                .all(|c| !c.front.starts_with("aresca-extra-")));
+        }
+    }
+
+    #[test]
+    fn missing_stores_at_minus_nine_preserves_both_pasta_readings() {
+        let opening = deploy(SPLIT);
+        let mut missed = None;
+        for (without_stores, pasta, effective, expected) in [
+            (WithoutStores::MissPasta, Pasta::Missed, -26, Stayed),
+            (WithoutStores::NoPastaDue, Pasta::NotDue, -10, Retreated),
+        ] {
+            let provision = Provision::NoAccess {
+                initial_cohesion: -9,
+                without_stores,
+            };
+            let mut host = window(&opening, provision, Eligibility::CLEAR, Axis, BOTH);
+            let own = host.view(Axis).axis.unwrap();
+            let foot = own.foot.unwrap();
+            assert_eq!((foot.short_turns(), foot.dry_stages(), foot.toe), (1, 1, 5));
+            assert_eq!(foot.allowance.cohesion(), -10);
+            assert_eq!((foot.pasta, foot.effective_cohesion()), (pasta, effective));
+            assert_eq!(own.can_retreat, expected == Retreated);
+            assert!(foot.capped_at_cpa());
+            if let Some(other) = &missed {
+                assert!(host.restore(other).is_none());
+            } else {
+                missed = Some(host.save());
+            }
+            play(&mut host, SHELTER, expected);
+        }
+    }
+
+    #[test]
+    fn replay_after_changing_both_goals_uses_only_the_recorded_orders() {
+        let opening = deploy(SPLIT);
+        let mut host = window(
+            &opening,
+            Provision::EMPTY,
+            Eligibility::CLEAR,
+            Commonwealth,
+            BOTH,
+        );
+        let mut alternative = recover(&host);
+        denied(
+            &host,
+            Order {
+                revision: host.clock().revision - 1,
+                decision: Stayed,
+            },
+        );
+        play(&mut host, SHELTER, Retreated);
+        let saved = host.save();
+        play(&mut alternative, SAVE_CP, Stayed);
+        assert_eq!(saved.terminal, alternative.save().terminal);
+        assert!(host.restore(&alternative.save()).is_none());
+        let changed = window(
+            &opening,
+            Provision::EMPTY,
+            Eligibility::CLEAR,
+            Commonwealth,
+            GUNS,
+        );
+        assert_ne!(
+            changed.save().position.journal.movement.order,
+            saved.position.journal.movement.order
+        );
+        let mut missing = saved.clone();
+        missing.facts.supply.as_mut().unwrap().receipts.clear();
+        missing.position.prefix.supply = missing.facts.supply.clone();
+        assert!(host.restore(&missing).is_none());
+        let restored = host.restore(&saved).unwrap();
+        assert_eq!(restored.save(), saved);
+        for side in [Axis, Commonwealth] {
+            assert_eq!(restored.view(side), host.view(side));
         }
     }
 
@@ -1191,7 +1472,7 @@ mod reply_host {
         let foot =
             Opening::prepare(points(5, 5), DutyGoal::Foot, SPLIT, Continuity::UNCHANGED).unwrap();
         let clear = Eligibility::CLEAR;
-        let empty = Provision::NoAccess;
+        let empty = Provision::EMPTY;
         let mut actual = window(&split, empty, clear, Axis, BOTH);
         decide(&mut actual, Stayed);
         let original = actual.save();
@@ -1251,7 +1532,13 @@ mod reply_host {
             Axis,
             BOTH,
         );
+        // Retain the paid retreat regression even though the policy would
+        // keep this fully supplied battalion in the forward position.
+        let before = host.view(Axis).axis.unwrap().foot;
+        let audit = host.audit().cloned();
         decide(&mut host, Retreated);
+        check_foot(&host.view(Axis), before, true);
+        assert_eq!(host.audit(), audit.as_ref());
         let original = host.save();
         for work in [
             Work::Designation,

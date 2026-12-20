@@ -4,11 +4,13 @@ use super::{fc, libya, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side,
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
+    occupancy::Member,
     opening_move::{
         reply, BreakdownView, Error, Facts, Journal, OpeningMove, Receipt, Record, Seat,
         TruckFinding, View,
     },
     setup::{first_line::FirstLineLedger, strength::OpeningStrength},
+    stacking::{Occupant, Position, Unit},
 };
 
 /// Findings supplied by the host for this bounded §48 rehearsal. The clock
@@ -267,7 +269,7 @@ impl Opening {
         let mut clock = FullClock::new(rules);
         let start = reply::Start::bind(rules, &clock, &self.division)?;
         let deployment = self.division.completed().ok_or(Error::InvalidSetup)?;
-        if deployment.separate_foot().is_none() && provision == Provision::DivisionFirstLine {
+        if deployment.separate_foot().is_none() && provision != Provision::EMPTY {
             return Err(Error::InvalidSetup);
         }
         let mut prefix = Prefix {
@@ -337,23 +339,39 @@ impl Opening {
 /// at setup and record actual issues (including zero) at each Axis seal.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum Provision {
-    NoAccess,
+    NoAccess {
+        initial_cohesion: i32,
+        without_stores: WithoutStores,
+    },
     DivisionFirstLine,
 }
 
 impl Provision {
+    pub const EMPTY: Self = Self::NoAccess {
+        initial_cohesion: 0,
+        without_stores: WithoutStores::MissPasta,
+    };
+
     fn reserve(self) -> Evidence {
-        Evidence {
-            initial_cohesion: 0,
-            source: match self {
-                Self::NoAccess => Source::NoAccess,
-                Self::DivisionFirstLine => Source::DivisionFirstLine(Stock {
+        let (initial_cohesion, without_stores, source) = match self {
+            Self::NoAccess {
+                initial_cohesion,
+                without_stores,
+            } => (initial_cohesion, without_stores, Source::NoAccess),
+            Self::DivisionFirstLine => (
+                0,
+                WithoutStores::MissPasta,
+                Source::DivisionFirstLine(Stock {
                     stores: 20,
                     water: 40,
                     ammo: 5,
                 }),
-            },
-            without_stores: WithoutStores::MissPasta,
+            ),
+        };
+        Evidence {
+            initial_cohesion,
+            source,
+            without_stores,
             weather: Weather::Normal,
             receipts: vec![],
         }
@@ -378,13 +396,14 @@ impl Provision {
 }
 
 /// Host findings for this local H.3 window. Only unchanged, clear terrain
-/// with one retained Aresca subordinate and no other traffic is rehearsed.
+/// with one retained Aresca subordinate and known friendly traffic is rehearsed.
 /// Each seal and resolution still requires actual outside completion.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct Eligibility {
     pub pinned: bool,
     pub locked: bool,
     pub permitted: bool,
+    pub extra_battalions: u8,
 }
 
 impl Eligibility {
@@ -392,13 +411,25 @@ impl Eligibility {
         pinned: false,
         locked: false,
         permitted: true,
+        extra_battalions: 0,
     };
 
     fn certify(self, supply: Option<Evidence>) -> reply::Facts {
         reply::Facts {
             unchanged: true,
             one_retained: true,
-            extras: vec![],
+            // Conditional capacity cases only. These IDs have no verified
+            // fronts, so the engine omits them from the public counters.
+            extras: (0..self.extra_battalions)
+                .map(|i| Member {
+                    id: format!("aresca-extra-{i}"),
+                    hex: "C3919".into(),
+                    occupant: Occupant {
+                        unit: Unit::Battalion,
+                        position: Position::OffRoute,
+                    },
+                })
+                .collect(),
             clear: true,
             no_local_barrage: true,
             other_retreats_complete: true,
@@ -458,6 +489,11 @@ impl<'a> Combat<'a> {
 
     pub fn resolve(&mut self, revision: u64, complete: bool) -> Result<(), Error> {
         self.live.resolve(&mut self.clock, revision, complete)
+    }
+
+    #[cfg(test)]
+    pub fn audit(&self) -> Option<&foot_supply::Audit> {
+        self.live.audit()
     }
 
     pub fn save(&self) -> Recorded {
