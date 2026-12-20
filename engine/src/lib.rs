@@ -20,6 +20,7 @@ pub mod engagement;
 pub mod equipment;
 pub mod fire;
 pub mod foot_assault;
+pub mod foot_supply;
 pub mod fuel;
 pub mod full_clock;
 pub mod geography;
