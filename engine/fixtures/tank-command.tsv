@@ -1,0 +1,13 @@
+row	abbreviation	assigned_to	note	code	toe	weapon	candidate
+1	LTC	-	-	d	1	M11/39	s02-r05-c09
+2	Aresca	LTC	-	d	1	CV33	s02-r05-c10
+3	XXI(L)	Aresca	-	k	9	CV33	s02-r06-c02
+4	LXII(L)	Aresca	b	k	9	CV33	s02-r06-c03
+5	LXIII(L)	Aresca	b	k	9	CV33	s02-r06-c04
+6	I(M)	Aresca	b	l	7	M11/39	s02-r06-c05
+7	Trvli	LTC	-	d	1	CV33	s02-r06-c01
+8	IX(L)	Trvli	b	k	9	CV33	s02-r06-c10
+9	XX(L)	Trvli	-	k	9	CV33	s02-r06-c06
+10	LX(L)	Trvli	c	k	9	CV33	s02-r06-c08
+11	LXI(L)	Trvli	-	k	9	CV33	s02-r06-c07
+12	II(M)	Trvli	b	l	7	M11/39	s02-r06-c09

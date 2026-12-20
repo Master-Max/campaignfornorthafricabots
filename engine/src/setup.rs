@@ -8,6 +8,7 @@ pub mod first_line;
 pub mod libyan_deployment;
 pub mod opening_dumps;
 pub mod strength;
+pub mod tank_command;
 
 use crate::board::{CampaignBoard, Grid};
 use crate::calendar::CampaignDate;
