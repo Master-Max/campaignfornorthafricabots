@@ -3,6 +3,8 @@
 mod ammo;
 #[path = "../examples/opening_move.rs"]
 mod demo;
+#[path = "opening_move/frontier.rs"]
+mod frontier;
 #[path = "opening_move/repeat.rs"]
 mod repeat;
 #[path = "opening_move/tanks.rs"]

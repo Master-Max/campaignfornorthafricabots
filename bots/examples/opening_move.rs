@@ -9,6 +9,8 @@
 
 #[path = "opening_move/ammo.rs"]
 pub mod ammo;
+#[path = "opening_move/frontier.rs"]
+pub mod frontier;
 #[path = "opening_move/handoff.rs"]
 pub mod handoff;
 #[path = "opening_move/handover.rs"]
@@ -640,6 +642,37 @@ fn main() {
         only: None,
         keep_fp: 0,
     };
+    // cargo run --locked --offline --example opening_move -- --frontier
+    // Choose the branch once. Never resume the C3720 loop after a probe.
+    if std::env::args().nth(1).as_deref() == Some("--frontier") {
+        use continuation::frontier::{Dump, Facts, Projection};
+        let order = policy::follow(host.seat(Commonwealth).unwrap(), goal).unwrap();
+        assert_eq!(order.action, continuation::Action::Repeat);
+        let saved = host.save();
+        let mut approach = host
+            .into_frontier(
+                &saved,
+                Facts {
+                    projection: Projection::Unknown,
+                    dump: Dump::Absent,
+                    unchanged: true,
+                    division_cohesion: Some(0),
+                },
+            )
+            .unwrap();
+        let receipt = frontier::act(
+            approach.seat(Commonwealth).unwrap(),
+            frontier::Goal {
+                keep_fp: 3,
+                require_ammo: true,
+            },
+        )
+        .unwrap();
+        let resumed = approach.restore(&approach.save()).unwrap();
+        assert_eq!(approach.view(Commonwealth), resumed.view(Commonwealth));
+        println!("Private Commonwealth C3820 attempt {receipt:?}. Replay matched. No movement.");
+        return;
+    }
     while let Some(seat) = host.seat(Commonwealth) {
         let order = policy::follow(seat, goal).unwrap();
         println!("Private Commonwealth {:?}", order.action);

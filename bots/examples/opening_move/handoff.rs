@@ -3,7 +3,7 @@
 use super::{
     ammo, fc, libya, libyan, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather,
 };
-use cna_engine::opening_move::reply::continuation::{self, handover};
+use cna_engine::opening_move::reply::continuation::{self, frontier, handover};
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
@@ -968,6 +968,27 @@ impl<'h, 'a> FollowUp<'h, 'a> {
         })
     }
 
+    /// Consume the live repeat. The new host has no C3720 seat, seal or
+    /// handover, including after recovery of a refused attempt.
+    pub fn into_frontier(
+        self,
+        saved: &Checkpoint,
+        facts: frontier::Facts,
+    ) -> Result<Approach<'h, 'a>, Error> {
+        if *saved != self.save() {
+            return Err(Error::ReplayMismatch);
+        }
+        let live = self.combat.with_frontier_inputs(saved, |repeat, archive| {
+            frontier::Frontier::open(&self.live, &repeat, archive, facts)
+        })?;
+        Ok(Approach {
+            combat: self.combat,
+            prefix: saved.clone(),
+            facts,
+            live,
+        })
+    }
+
     /// Only a fully funded game can enter this rehearsal. Preserve the
     /// deployment and C3919 evidence already bound at the first withdrawal.
     pub fn handover(
@@ -1104,5 +1125,125 @@ impl<'a> Exchange<'_, 'a> {
             clock: saved.terminal,
             live,
         })
+    }
+}
+
+impl<'a> Combat<'a> {
+    // Both paths authenticate setup, clock ordering, H.1 cargo and the
+    // complete Italian account against this Combat before Frontier::open.
+    // VI's evidence alone cannot identify the other five allocations.
+    fn with_frontier_inputs<T>(
+        &self,
+        p: &Checkpoint,
+        build: impl FnOnce(continuation::Replay<'_, 'a>, frontier::Archive<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
+        let position = &self.position;
+        let ammo = position.ammunition.as_ref().ok_or(Error::InvalidSetup)?;
+        let archive = frontier::Archive {
+            events: &ammo.events,
+            first_stop: &ammo.first_stop,
+            italian_order: &position
+                .prefix
+                .physical
+                .as_ref()
+                .ok_or(Error::InvalidSetup)?
+                .journal,
+            closed: self.closed.as_deref().ok_or(Error::InvalidSetup)?,
+        };
+        self.replay(&p.combat, |reply| {
+            Ok(build(
+                continuation::Replay {
+                    reply,
+                    facts: p.facts,
+                    commands: &p.commands,
+                    terminal: &p.terminal,
+                },
+                archive,
+            ))
+        })
+        .ok_or(Error::ReplayMismatch)?
+    }
+}
+
+/// Private replay data. An attempt is recorded even when entry was barred.
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub struct ApproachRecord {
+    pub prefix: Checkpoint,
+    pub facts: frontier::Facts,
+    pub attempt: Option<(Side, frontier::Order)>,
+}
+
+pub struct Approach<'h, 'a> {
+    combat: &'h Combat<'a>,
+    prefix: Checkpoint,
+    facts: frontier::Facts,
+    live: frontier::Frontier<'a>,
+}
+
+impl<'a> Approach<'_, 'a> {
+    pub fn seat(&mut self, actor: Side) -> Option<frontier::Seat<'_, 'a>> {
+        self.live.seat(&self.prefix.terminal, actor)
+    }
+
+    pub fn view(&self, actor: Side) -> frontier::View<'_> {
+        self.live
+            .view(&self.prefix.terminal, actor)
+            .expect("bound repeat clock")
+    }
+
+    pub fn save(&self) -> ApproachRecord {
+        ApproachRecord {
+            prefix: self.prefix.clone(),
+            facts: self.facts,
+            attempt: self.live.finding().map(|f| (Commonwealth, f.order)),
+        }
+    }
+
+    pub fn restore(&self, saved: &ApproachRecord) -> Option<Self> {
+        if *saved != self.save() {
+            return None;
+        }
+        let live = self.with_replay(|replay| replay.recover(&self.live)).ok()?;
+        Some(Self {
+            combat: self.combat,
+            prefix: saved.prefix.clone(),
+            facts: saved.facts,
+            live,
+        })
+    }
+
+    fn with_replay<T>(
+        &self,
+        build: impl FnOnce(frontier::Replay<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
+        self.combat
+            .with_frontier_inputs(&self.prefix, |repeat, archive| {
+                build(frontier::Replay {
+                    repeat,
+                    archive,
+                    facts: self.facts,
+                    attempt: self.live.finding().map(|f| (Commonwealth, f.order)),
+                })
+            })
+    }
+
+    /// Referee only. Supply a future paid-arrival constructor with both
+    /// the retained Frontier and its full authenticated replay inputs.
+    /// No entry, §10.16 disclosure or §8.51–56 check occurs here.
+    pub fn with_paid_candidate<T>(
+        &self,
+        build: impl FnOnce(&frontier::Frontier<'a>, frontier::Replay<'_, 'a>) -> Result<T, Error>,
+    ) -> Result<T, Error> {
+        if !matches!(
+            self.live.finding().map(|f| f.entry),
+            Some(frontier::Entry::RequiresReactionCheck { .. })
+        ) {
+            return Err(Error::WrongWindow);
+        }
+        self.with_replay(|replay| build(&self.live, replay))
+    }
+
+    pub fn finding(&self) -> Option<frontier::Finding> {
+        self.live.finding()
     }
 }
