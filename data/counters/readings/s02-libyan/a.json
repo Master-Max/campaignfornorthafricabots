@@ -1,0 +1,303 @@
+{
+  "reader": "a",
+  "manifest_sha256": "653efb097726356a78a5ad689666a47d29cf7a3d971f2fc6fe0779bd0c4be414",
+  "faces": [
+    {
+      "id": "s02-r02-c06",
+      "front": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "(2)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "2 Libyan",
+        "lower_line": "1 Libyan",
+        "stripe": "horizontal yellow stripe through value and symbol",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "(2)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "2 Libyan",
+        "lower_line": "1 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r03-c05",
+      "front": {
+        "upper_left": "E",
+        "size_marks": "XX",
+        "left_value": "(5)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "2 Libyan",
+        "lower_line": "\u2013",
+        "stripe": "horizontal yellow stripe through value and symbol",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "E",
+        "size_marks": "XX",
+        "left_value": "(5)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "2 Libyan",
+        "lower_line": "\u2013",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r03-c06",
+      "front": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "(2)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "3 Libyan",
+        "lower_line": "2 Libyan",
+        "stripe": "horizontal yellow stripe through value and symbol",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "(2)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "3 Libyan",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r03-c07",
+      "front": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "(2)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "4 Libyan",
+        "lower_line": "2 Libyan",
+        "stripe": "horizontal yellow stripe through value and symbol",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "(2)",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "4 Libyan",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r03-c08",
+      "front": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "II/3L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "II/3L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r03-c09",
+      "front": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "VI/3L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "VI/3L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r03-c10",
+      "front": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "VII/3L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "VII/3L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r04-c01",
+      "front": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "XIV/4L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "XIV/4L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r04-c02",
+      "front": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "XV/4L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "XV/4L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r04-c03",
+      "front": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "XVI/4L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "II",
+        "left_value": "1",
+        "symbol": "rectangle with diagonal cross",
+        "designation": "XVI/4L",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "s02-r04-c04",
+      "front": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "1",
+        "symbol": "rectangle with central dot",
+        "designation": "2 Libyan",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "dark ink on pale yellow field",
+        "other_marks": "",
+        "uncertainties": []
+      },
+      "guide": {
+        "upper_left": "",
+        "size_marks": "III",
+        "left_value": "1",
+        "symbol": "rectangle with central dot",
+        "designation": "2 Libyan",
+        "lower_line": "2 Libyan",
+        "stripe": "",
+        "ink_and_field": "black on white",
+        "other_marks": "",
+        "uncertainties": []
+      }
+    }
+  ]
+}
