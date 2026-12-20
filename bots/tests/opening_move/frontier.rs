@@ -1,6 +1,10 @@
 //! §64 GT1 Stage 1, second §48 H.1. See engine/fixtures/frontier-ammo.md.
 //! A ruling precedes movement and the §§8.51–56, 10.16 triggers.
+#[path = "frontier/arrival.rs"]
+mod arrival;
 use super::*;
+use arrival::clear;
+use cna_engine::opening_move::reply::continuation::frontier::arrival::Outcome::*;
 use cna_engine::opening_move::reply::continuation::{
     self,
     frontier::{Dump, Entry, Facts as Terrain, Projection},
@@ -107,9 +111,9 @@ fn fuel_issue_and_reserve_drive_the_seat_and_replay_ignores_changed_goals() {
         let combat = funded(&opening, &f, Issue::Screen, load);
         let mut host = open(&combat, BORDER);
         let initial = host.save();
-        let mut copy = host.restore(&initial).unwrap();
+        host.restore(&initial).unwrap();
         let goal = Aim { keep_fp, ..ARMED };
-        let seat = copy.seat(Commonwealth).unwrap();
+        let seat = host.seat(Commonwealth).unwrap();
         let candidate = choose(&seat, goal);
         assert_eq!(candidate.map(|o| o.parent), expected.map(|e| e.0));
         assert_eq!(
@@ -137,26 +141,17 @@ fn fuel_issue_and_reserve_drive_the_seat_and_replay_ignores_changed_goals() {
                     mandatory_stop: true
                 }
             );
-            let verified = host
-                .with_paid_candidate(|retained, replay| {
-                    assert_eq!(replay.repeat.terminal, &initial.prefix.terminal);
-                    replay.recover(retained)
-                })
-                .unwrap();
-            assert_eq!(verified.finding(), Some(finding));
             assert!(host.restore(&initial).is_none());
         } else {
             assert_eq!(host.save(), initial);
-            assert!(host.with_paid_candidate(|_, _| Ok(())).is_err());
+            assert!(host.reaction().is_none());
         }
         let saved = host.save();
-        let mut restored = host.restore(&saved).unwrap();
-        assert_eq!(restored.save(), saved);
-        assert_eq!(restored.finding(), host.finding());
-        assert_eq!(restored.seat(Commonwealth).is_some(), result.is_none());
-        for side in [Axis, Commonwealth] {
-            assert_eq!(copy.view(side), restored.view(side));
-        }
+        let finding = host.finding();
+        host.restore(&saved).unwrap();
+        assert_eq!(host.save(), saved);
+        assert_eq!(host.finding(), finding);
+        assert_eq!(host.seat(Commonwealth).is_some(), result.is_none());
     }
 }
 
@@ -186,11 +181,11 @@ fn hidden_control_never_changes_receipt_map_or_retry_rights() {
         );
         assert!(host.seat(Axis).is_none());
         let axis = host.view(Axis);
-        assert!(axis.first_stop.is_none() && axis.own_dump.is_none() && axis.italian.is_some());
+        assert!(axis.ammunition.is_none() && axis.own_dump.is_none() && axis.italian.is_some());
         let cw = host.view(Commonwealth);
-        assert!(cw.first_stop.is_some() && cw.italian.is_none());
-        assert_eq!(cw.repeat.counters, axis.repeat.counters);
-        assert!(cw.repeat.counters.iter().all(|c| c.hex != "C3820"));
+        assert!(cw.ammunition.is_some() && cw.italian.is_none());
+        assert_eq!(cw.board.counters, axis.board.counters);
+        assert!(cw.board.counters.iter().all(|c| c.hex != "C3820"));
         let aim = Aim {
             require_ammo: false,
             ..ARMED
@@ -202,20 +197,19 @@ fn hidden_control_never_changes_receipt_map_or_retry_rights() {
         order.revision += 1;
         order.occupancy_revision += 1;
         assert_eq!(seat.submit(order), Err(Reject));
-        assert_eq!(seat.view(), baseline.view(Commonwealth));
+        assert_eq!(seat.view().repeat, baseline.view(Commonwealth).board);
         let receipt = act(seat, aim).unwrap().unwrap();
         assert_eq!(receipt.parent, Rha);
         assert_eq!(receipt, *first.get_or_insert(receipt));
         assert_eq!(host.finding().unwrap().entry, entry);
-        assert_eq!(
-            host.with_paid_candidate(|_, _| Ok(())).is_ok(),
-            projection == Projection::Escarpment
-        );
         let saved = host.save();
-        for mut current in [host.restore(&saved).unwrap(), host] {
+        for replay in [false, true] {
+            if replay {
+                host.restore(&saved).unwrap();
+            }
             for side in [Axis, Commonwealth] {
-                assert!(current.seat(side).is_none());
-                assert_eq!(current.view(side), baseline.view(side));
+                assert!(host.seat(side).is_none());
+                assert_eq!(host.view(side), baseline.view(side));
             }
             for change in 0..4 {
                 let mut record = saved.clone();
@@ -225,7 +219,29 @@ fn hidden_control_never_changes_receipt_map_or_retry_rights() {
                     2 => record.facts.division_cohesion = Some(-26),
                     _ => record.attempt = None,
                 }
-                assert!(current.restore(&record).is_none());
+                assert!(host.restore(&record).is_none());
+            }
+        }
+        let expected = match projection {
+            Projection::BorderAndMayEnter => Refused,
+            Projection::Unknown => Unresolved,
+            _ => ReactionPending,
+        };
+        let evidence = clear(receipt);
+        assert_eq!(host.settle(&saved, evidence), Ok(expected));
+        let settled = host.save();
+        assert!(host.restore(&saved).is_none());
+        host.restore(&settled).unwrap();
+        assert_eq!(host.settle(&settled, evidence), Err(Error::WrongWindow));
+        assert_eq!(host.reaction().is_some(), expected == ReactionPending);
+        for side in [Axis, Commonwealth] {
+            assert!(host.seat(side).is_none());
+            let view = host.view(side);
+            assert!(view.answers.is_empty());
+            if expected == ReactionPending {
+                assert!(view.board.counters.iter().any(|c| c.hex == "C3820"));
+            } else {
+                assert_eq!(view, baseline.view(side));
             }
         }
     }
@@ -263,9 +279,11 @@ fn equal_clock_valid_archives_cannot_replace_either_ledger_setup_or_order() {
         original.save().position.ammunition,
         british.save().position.ammunition
     );
-    act(host.seat(Commonwealth).unwrap(), ARMED)
+    let order = act(host.seat(Commonwealth).unwrap(), ARMED)
         .unwrap()
         .unwrap();
+    let submitted = host.save();
+    assert_eq!(host.settle(&submitted, clear(order)), Ok(ReactionPending));
     for (combat, first) in [
         (&italian, Axis),
         (&british, Axis),
@@ -284,6 +302,8 @@ fn equal_clock_valid_archives_cannot_replace_either_ledger_setup_or_order() {
         let mut substituted = host.save();
         substituted.prefix = alt;
         assert!(host.restore(&substituted).is_none());
+        host.restore(&host.save()).unwrap();
+        assert!(host.reaction().is_some());
     }
 }
 
@@ -367,4 +387,12 @@ fn hidden_division_issue_changes_only_the_private_ruling_for_a_dry_probe() {
         }
     );
     assert!(a.restore(&b.save()).is_none());
+    assert_eq!(a.settle(&a.save(), clear(order)), Ok(Refused));
+    assert_eq!(b.settle(&b.save(), clear(order)), Ok(ReactionPending));
+    assert!(a.view(Commonwealth).answers.is_empty());
+    let entered = b.view(Commonwealth);
+    assert_eq!(entered.answers.len(), 1);
+    assert!(!entered.answers[0].projects);
+    assert_eq!(entered.answers[0].front, "s02-r03-c05");
+    assert!(b.view(Axis).answers.is_empty());
 }

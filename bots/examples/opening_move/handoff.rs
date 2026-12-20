@@ -3,7 +3,12 @@
 use super::{
     ammo, fc, libya, libyan, Axis, Commonwealth, Input, Opening, Parent, Prefix, Side, Weather,
 };
-use cna_engine::opening_move::reply::continuation::{self, frontier, handover, handover::stage};
+use cna_engine::opening_move::reply::continuation::{
+    self, frontier,
+    frontier::arrival::{self, Arrival, Clearance, Outcome},
+    handover,
+    handover::stage,
+};
 use cna_engine::{
     foot_supply::{self, Evidence, Issue, Ration, Source, Stock, WithoutStores},
     full_clock::{FullClock, Required, Segment, Work},
@@ -985,7 +990,7 @@ impl<'h, 'a> FollowUp<'h, 'a> {
             combat: self.combat,
             prefix: saved.clone(),
             facts,
-            live,
+            live: Branch::Attempt(Box::new(live)),
         })
     }
 
@@ -1270,79 +1275,145 @@ pub struct ApproachRecord {
     pub prefix: Checkpoint,
     pub facts: frontier::Facts,
     pub attempt: Option<(Side, frontier::Order)>,
+    pub clearance: Option<Clearance>,
 }
 
 pub struct Approach<'h, 'a> {
     combat: &'h Combat<'a>,
     prefix: Checkpoint,
     facts: frontier::Facts,
-    live: frontier::Frontier<'a>,
+    live: Branch<'a>,
+}
+
+// Exactly one live transaction, even on refusal. Keep the host's actual
+// clearance separately since an unpaid Arrival has no receipt.
+enum Branch<'a> {
+    Attempt(Box<frontier::Frontier<'a>>),
+    Settled(Box<Arrival<'a>>, Clearance),
 }
 
 impl<'a> Approach<'_, 'a> {
     pub fn seat(&mut self, actor: Side) -> Option<frontier::Seat<'_, 'a>> {
-        self.live.seat(&self.prefix.terminal, actor)
+        match &mut self.live {
+            Branch::Attempt(live) => live.seat(&self.prefix.terminal, actor),
+            Branch::Settled(..) => None,
+        }
     }
 
-    pub fn view(&self, actor: Side) -> frontier::View<'_> {
-        self.live
-            .view(&self.prefix.terminal, actor)
-            .expect("bound repeat clock")
+    fn original(&self) -> &frontier::Frontier<'a> {
+        match &self.live {
+            Branch::Attempt(live) => live,
+            Branch::Settled(live, _) => live.original(),
+        }
+    }
+
+    /// The same projection before an attempt and after any unpaid attempt.
+    /// Never expose a private ruling or substitute a stale first-stop balance.
+    pub fn view(&self, actor: Side) -> arrival::View<'_> {
+        let clock = &self.prefix.terminal;
+        if let Branch::Settled(live, _) = &self.live {
+            if live.receipt().is_some() {
+                return live.view(clock, actor).expect("bound arrival clock");
+            }
+        }
+        let before = self
+            .original()
+            .view(clock, actor)
+            .expect("bound repeat clock");
+        arrival::View {
+            board: before.repeat,
+            ammunition: before.first_stop,
+            own_dump: before.own_dump,
+            italian: before.italian,
+            answers: &[],
+        }
     }
 
     pub fn save(&self) -> ApproachRecord {
         ApproachRecord {
             prefix: self.prefix.clone(),
             facts: self.facts,
-            attempt: self.live.finding().map(|f| (Commonwealth, f.order)),
+            // Frontier grants only Commonwealth a submission seat.
+            attempt: self.original().finding().map(|f| (Commonwealth, f.order)),
+            clearance: match self.live {
+                Branch::Attempt(_) => None,
+                Branch::Settled(_, clearance) => Some(clearance),
+            },
         }
-    }
-
-    pub fn restore(&self, saved: &ApproachRecord) -> Option<Self> {
-        if *saved != self.save() {
-            return None;
-        }
-        let live = self.with_replay(|replay| replay.recover(&self.live)).ok()?;
-        Some(Self {
-            combat: self.combat,
-            prefix: saved.prefix.clone(),
-            facts: saved.facts,
-            live,
-        })
     }
 
     fn with_replay<T>(
         &self,
+        saved: &ApproachRecord,
         build: impl FnOnce(frontier::Replay<'_, 'a>) -> Result<T, Error>,
     ) -> Result<T, Error> {
+        if *saved != self.save() {
+            return Err(Error::ReplayMismatch);
+        }
         self.combat
-            .with_frontier_inputs(&self.prefix, |repeat, archive| {
+            .with_frontier_inputs(&saved.prefix, |repeat, archive| {
                 build(frontier::Replay {
                     repeat,
                     archive,
-                    facts: self.facts,
-                    attempt: self.live.finding().map(|f| (Commonwealth, f.order)),
+                    facts: saved.facts,
+                    attempt: saved.attempt,
                 })
             })
     }
 
-    /// Referee only. Supply a future paid-arrival constructor with both
-    /// the retained Frontier and its full authenticated replay inputs.
-    /// No entry, §10.16 disclosure or §8.51–56 check occurs here.
-    pub fn with_paid_candidate<T>(
-        &self,
-        build: impl FnOnce(&frontier::Frontier<'a>, frontier::Replay<'_, 'a>) -> Result<T, Error>,
-    ) -> Result<T, Error> {
-        if !matches!(
-            self.live.finding().map(|f| f.entry),
-            Some(frontier::Entry::RequiresReactionCheck { .. })
-        ) {
+    /// Host only. A malformed certificate leaves the submitted attempt
+    /// intact. A ruling consumes it even when no movement took place.
+    pub fn settle(
+        &mut self,
+        saved: &ApproachRecord,
+        clearance: Clearance,
+    ) -> Result<Outcome, Error> {
+        let Branch::Attempt(original) = &self.live else {
             return Err(Error::WrongWindow);
-        }
-        self.with_replay(|replay| build(&self.live, replay))
+        };
+        let mut live = self.with_replay(saved, |replay| Arrival::bind(original, &replay))?;
+        let outcome = live.settle(&self.prefix.terminal, clearance)?;
+        self.live = Branch::Settled(Box::new(live), clearance);
+        Ok(outcome)
     }
 
+    /// Replay in place. A verified checkpoint never grants a sibling seat.
+    pub fn restore(&mut self, saved: &ApproachRecord) -> Option<()> {
+        self.live = self
+            .with_replay(saved, |replay| {
+                Ok(match &self.live {
+                    Branch::Attempt(original) => {
+                        Branch::Attempt(Box::new(replay.recover(original)?))
+                    }
+                    Branch::Settled(retained, clearance) => {
+                        let rebuilt = if retained.receipt().is_some() {
+                            retained.recover(&replay, *clearance)?
+                        } else {
+                            let mut rebuilt = Arrival::bind(retained.original(), &replay)?;
+                            rebuilt.settle(replay.repeat.terminal, *clearance)?;
+                            if &rebuilt != retained.as_ref() {
+                                return Err(Error::ReplayMismatch);
+                            }
+                            rebuilt
+                        };
+                        Branch::Settled(Box::new(rebuilt), *clearance)
+                    }
+                })
+            })
+            .ok()?;
+        Some(())
+    }
+
+    /// Referee handoff only. No §8.53 eligibility decision, pass or H.2 seal.
+    pub fn reaction(&self) -> Option<arrival::Reaction<'_>> {
+        let Branch::Settled(live, _) = &self.live else {
+            return None;
+        };
+        live.reaction(&self.prefix.terminal)
+    }
+
+    #[cfg(test)]
     pub fn finding(&self) -> Option<frontier::Finding> {
-        self.live.finding()
+        self.original().finding()
     }
 }

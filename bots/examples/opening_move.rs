@@ -645,9 +645,15 @@ fn main() {
         keep_fp: 0,
     };
     // cargo run --locked --offline --example opening_move -- --frontier
-    // Choose the branch once. Never resume the C3720 loop after a probe.
-    if std::env::args().nth(1).as_deref() == Some("--frontier") {
-        use continuation::frontier::{Dump, Facts, Projection};
+    // Add -paid to the flag for the conditional border reading only.
+    // Never resume the C3720 loop after a probe.
+    let mode = std::env::args().nth(1);
+    if matches!(mode.as_deref(), Some("--frontier" | "--frontier-paid")) {
+        use continuation::frontier::{
+            arrival::{Clearance, Outcome},
+            Dump, Facts, Projection,
+        };
+        let certified = mode.as_deref() == Some("--frontier-paid");
         let order = policy::follow(host.seat(Commonwealth).unwrap(), goal).unwrap();
         assert_eq!(order.action, continuation::Action::Repeat);
         let saved = host.save();
@@ -655,24 +661,65 @@ fn main() {
             .into_frontier(
                 &saved,
                 Facts {
-                    projection: Projection::Unknown,
+                    // Assumption for every present C3920 front, never a
+                    // ruling on the uncertain blue bars or reverse side.
+                    projection: if certified {
+                        Projection::BorderAndMayEnter
+                    } else {
+                        Projection::Unknown
+                    },
                     dump: Dump::Absent,
                     unchanged: true,
                     division_cohesion: Some(0),
                 },
             )
             .unwrap();
-        let receipt = frontier::act(
+        let order = frontier::act(
             approach.seat(Commonwealth).unwrap(),
             frontier::Goal {
                 keep_fp: 3,
                 require_ammo: true,
             },
         )
+        .unwrap()
         .unwrap();
-        let resumed = approach.restore(&approach.save()).unwrap();
-        assert_eq!(approach.view(Commonwealth), resumed.view(Commonwealth));
-        println!("Private Commonwealth C3820 attempt {receipt:?}. Replay matched. No movement.");
+        let attempt = approach.save();
+        approach.restore(&attempt).unwrap();
+        if !certified {
+            println!("Private Commonwealth C3820 attempt {order:?}. Replay matched. No movement.");
+            return;
+        }
+        // Bounded host evidence (opening-repeat.md, frontier-ammo.md).
+        // Clear empty C3820, no competing traffic, intact independent
+        // duties, same-hex first-line draw per segment, no other effects
+        // or adjacent responders outside the recorded C3920 stack.
+        let clearance = Clearance {
+            order,
+            occupancy: true,
+            traffic: true,
+            eligible: true,
+            first_line_access: true,
+            complete: true,
+        };
+        assert_eq!(
+            approach.settle(&attempt, clearance),
+            Ok(Outcome::ReactionPending)
+        );
+        approach.restore(&approach.save()).unwrap();
+        assert_eq!(approach.reaction().unwrap().responding, Axis);
+        let axis = approach.view(Axis);
+        let cw = approach.view(Commonwealth);
+        assert_eq!(axis.board.counters, cw.board.counters);
+        println!(
+            "Conditional border and entry reading. Public H.1 {:?}. Replay matched.",
+            axis.board.counters
+        );
+        println!(
+            "Private Commonwealth {:?} at C3820, {} FP left, §10.16 {:?}.",
+            order.parent,
+            cw.board.commonwealth.unwrap().fuel.unwrap().points,
+            cw.answers
+        );
         return;
     }
     while let Some(seat) = host.seat(Commonwealth) {
