@@ -28,6 +28,7 @@ pub mod halfaya;
 pub mod initiative;
 pub mod land_barrage;
 pub mod land_cycle;
+pub mod libyan_supply;
 pub mod logistics_clock;
 pub mod morale;
 pub mod movement;
