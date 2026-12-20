@@ -692,7 +692,7 @@ fn main() {
     );
     let vi = end.view(Axis).axis.unwrap().foot;
     println!(
-        "Private Axis VI spent {} CP, {} ammo.",
+        "Private Axis VI spent {} CP and has {} ammo remaining.",
         vi.allowance.spent_half_cp() / 2,
         vi.ammo
     );

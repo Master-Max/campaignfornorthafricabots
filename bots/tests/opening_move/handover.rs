@@ -578,6 +578,25 @@ fn partial_seals_and_patrol_facts_are_private_and_unknown_work_cannot_advance() 
 }
 
 #[test]
+fn optional_fronts_are_public_before_role_exchange_and_survive_replay() {
+    let opening = deploy(SPLIT);
+    let loads = fuelled();
+    let combat = funded(&opening, &loads, Issue::ThirdRegiment, AntiArmor, FULL);
+    let follow = advance(&combat, PAIR);
+    let exchange = follow.handover(&follow.save(), true, false).unwrap();
+    let restored = exchange.restore(&exchange.save()).unwrap();
+    for side in [Commonwealth, Axis] {
+        let before = combat.view(side).counters;
+        for &front in FULL.placements {
+            assert!(before.iter().any(|c| c.front == front && c.hex == "C3919"));
+        }
+        let at_exchange = follow.view(side).counters;
+        assert_eq!(at_exchange, exchange.view(side).counters);
+        assert_eq!(at_exchange, restored.view(side).counters);
+    }
+}
+
+#[test]
 fn neither_equal_vi_receipts_nor_matching_clocks_authenticate_a_different_game() {
     let base = deploy(SPLIT);
     let alternate = Opening::prepare(

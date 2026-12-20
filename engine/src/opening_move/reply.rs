@@ -71,7 +71,7 @@ pub struct Facts {
     /// between XX and XXI. Its 5 Mediums and 5 Heavies remain first line.
     pub one_retained: bool,
     /// Complete additional Axis battalion equivalents at the stop.
-    /// As with H.1 traffic, these host IDs are not verified map fronts.
+    /// Only verified §60.31 fronts may appear in the public projection.
     pub extras: Vec<Member>,
     /// Normal, unchanged track. No works, mines, enemy occupation, other
     /// adjacent enemies, ZOC, Contact or Engaged at either endpoint.
@@ -137,6 +137,7 @@ pub struct Reply<'s> {
     start: Start<'s>,
     movement: Journal,
     facts: Facts,
+    hidden_traffic: Vec<String>,
     clock: FullClock,
     history: Vec<Step>,
     axis: AxisState,
@@ -341,10 +342,23 @@ impl<'s> Reply<'s> {
         }
         approach(&settled.after)?;
         let axis = AxisState::new(movement.setup, start, &facts, &settled.after)?;
+        // §§3.61–62, 60.31. Real optional placements are already on the
+        // map at Position. Capacity probes have no public counter front.
+        let owner = movement.setup.seat(Axis);
+        let hidden_traffic = facts
+            .extras
+            .iter()
+            .filter(|m| {
+                !matches!(owner.find(&m.id), Ok(r) if r.arrives == "D"
+                    && r.placement == Placement::Area("Libya") && r.attached_to.is_none())
+            })
+            .map(|m| m.id.clone())
+            .collect();
         Ok(Self {
             start,
             movement: journal.clone(),
             facts,
+            hidden_traffic,
             clock: *clock,
             history: history.to_vec(),
             axis,
@@ -473,7 +487,7 @@ impl<'s> Reply<'s> {
             .occupancy
             .members
             .iter()
-            .filter(|m| !self.facts.extras.iter().any(|extra| extra.id == m.id))
+            .filter(|m| !self.hidden_traffic.contains(&m.id))
             .chain(
                 cw.occupancy
                     .members

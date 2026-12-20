@@ -697,8 +697,8 @@ impl Eligibility {
     };
 
     fn certify(self, supply: Option<Evidence>, command: &TankCommand<'_>) -> reply::Facts {
-        // Reply omits all extra traffic from its local projection.
-        // Handover independently verifies real fronts before publishing them.
+        // Reply publishes verified fronts and omits capacity probes.
+        // Handover requires real fronts for every extra battalion.
         let extras: Vec<_> = (0..self.extra_battalions)
             .map(|i| format!("aresca-extra-{i}"))
             .chain(self.placements.iter().map(|id| id.to_string()))
