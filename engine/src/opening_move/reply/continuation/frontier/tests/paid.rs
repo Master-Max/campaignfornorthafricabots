@@ -314,6 +314,84 @@ fn denial_and_uncertainty_never_create_an_arrival_or_a_report() {
 }
 
 #[test]
+fn adjacency_requires_effective_cohesion_even_without_projection() {
+    let case = Case::new(Rha);
+    let mut disorganized = Plan::default();
+    disorganized.italy.initial_cohesion = -26;
+    let mut missed = Plan::default();
+    missed.italy.stores_access = italy::Access::AttachedOnly;
+    missed.italy.initial_cohesion = -9; // Stores DP to −10, missed pasta to −26.
+    for (plan, division) in [
+        (Plan::default(), None),
+        (Plan::default(), Some(-26)),
+        (
+            Plan {
+                decision: Retreated,
+                ..Plan::default()
+            },
+            Some(-27),
+        ),
+        (disorganized, Some(0)),
+        (missed, Some(0)),
+    ] {
+        let run = case.run(plan);
+        for projection in [
+            Projection::BorderAndMayEnter,
+            Projection::Escarpment,
+            Projection::CannotEnter,
+        ] {
+            let facts = Facts {
+                projection,
+                division_cohesion: division,
+                ..BORDER
+            };
+            let (original, replay) = run.attempted(facts, Rha);
+            if projection != Projection::BorderAndMayEnter {
+                assert_eq!(original.finding().unwrap().entry, CLEAR);
+            }
+            let mut host = Arrival::bind(&original, &replay).unwrap();
+            assert_eq!(
+                host.settle(&run.clock, clearance(run.order(Rha))),
+                Ok(Outcome::Unresolved)
+            );
+            assert_eq!(host, Arrival::bind(&original, &replay).unwrap());
+            assert!(host.receipt().is_none() && host.reaction(&run.clock).is_none());
+            for actor in [Axis, Commonwealth] {
+                assert!(host.view(&run.clock, actor).is_none());
+                assert_eq!(
+                    host.original().view(&run.clock, actor),
+                    original.view(&run.clock, actor)
+                );
+            }
+        }
+    }
+}
+
+#[test]
+fn both_present_fronts_at_minus_25_still_allow_paid_arrival() {
+    let case = Case::new(Rha);
+    let mut plan = Plan::default();
+    plan.italy.initial_cohesion = -25;
+    let run = case.run(plan);
+    for projection in [Projection::BorderAndMayEnter, Projection::Escarpment] {
+        let live = run.paid(
+            Facts {
+                projection,
+                division_cohesion: Some(-25),
+                ..BORDER
+            },
+            Rha,
+        );
+        let vi = live.reaction(&run.clock).unwrap().adjacent_vi.unwrap();
+        assert_eq!(vi.effective_cohesion(), -25);
+        assert_eq!(
+            live.receipt().unwrap().mandatory_stop,
+            projection == Projection::BorderAndMayEnter
+        );
+    }
+}
+
+#[test]
 fn rejected_clearances_are_atomic_and_single_payment_survives_recovery() {
     let case = Case::new(Rha);
     let mut p = Plan::default();

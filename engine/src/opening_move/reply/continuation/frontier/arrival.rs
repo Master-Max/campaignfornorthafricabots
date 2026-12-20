@@ -132,6 +132,14 @@ impl<'s> Arrival<'s> {
         {
             return Err(Error::Unconfirmed);
         }
+        // §6.26 surrender depends on adjacency even when projection is
+        // blocked. VI's own §52.6 status includes missed pasta.
+        let vi = host.repeat.reply.settled.as_ref();
+        if matches!(host.facts.division_cohesion, None | Some(..=-26))
+            || (finding.vi_adjacent && !vi.is_some_and(|record| record.after.mobile()))
+        {
+            return Ok(Outcome::Unresolved);
+        }
         let parent = finding.order.parent;
         let (quote, stop) = host.prepare(parent).ok_or(Error::ReplayMismatch)?;
         if Some(quote) != finding.quote
