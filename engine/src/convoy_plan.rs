@@ -14,6 +14,8 @@
 //! The host binds the §2.3 role and game externally. Keep the planner,
 //! dice, journal and schedule handoffs private. Give the owner only Seat.
 
+pub mod receipt;
+
 use crate::{
     calendar::{CampaignDate, Month, Week},
     full_clock::{ClockError, FullClock, Input, Required, Stage, Work},
