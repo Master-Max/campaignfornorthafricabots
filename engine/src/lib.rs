@@ -13,6 +13,7 @@ pub mod breakdown;
 pub mod calendar;
 pub mod clock;
 pub mod contact;
+pub mod convoy_plan;
 pub mod diagnostics;
 pub mod engagement;
 pub mod equipment;
