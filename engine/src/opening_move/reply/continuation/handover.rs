@@ -80,7 +80,7 @@ pub enum Command {
     Ordered(Side, Order),
 }
 
-/// Host only. Eligibility for another ordinary track step on the
+/// Host only. Eligibility for another ordinary track move on the
 /// unchanged board, conditional on completing the rest of this cycle.
 /// This never authorizes a later window or substitutes for its checks.
 #[derive(Clone, Debug, Eq, PartialEq)]
@@ -421,15 +421,13 @@ impl<'s> Handover<'s> {
         action: Action,
     ) -> Option<(usize, &'static str, foot_supply::View, occupancy::View)> {
         let (index, origin) = self.location()?;
-        let mut foot = self.foot;
-        let mut board = self.axis.occupancy.clone();
         let (retreat, permitted) = match self.clearance? {
             Clearance::Retreat { permitted } => (true, permitted),
             Clearance::Movement { permitted } => (false, permitted),
             _ => return None,
         };
         if action == Action::Hold {
-            return Some((index, origin, foot, board));
+            return Some((index, origin, self.foot, self.axis.occupancy.clone()));
         }
         let Action::MoveTo(stop) = action else {
             return None;
@@ -437,11 +435,14 @@ impl<'s> Handover<'s> {
         if !permitted || self.original.reply.facts.locked || retreat && self.facts.air_pinned {
             return None;
         }
-        let path = path(origin, stop)?;
-        for _ in &path {
-            foot = charge(foot, retreat, self.facts.air_pinned)?;
-        }
-        relocate(&mut board, foot.front, origin, &path)?;
+        let (foot, board) = project(
+            self.foot,
+            &self.axis.occupancy,
+            origin,
+            stop,
+            retreat,
+            self.facts.air_pinned,
+        )?;
         Some((index, stop, foot, board))
     }
 
@@ -479,12 +480,8 @@ impl<'s> Handover<'s> {
                     let eligible = !enemies.is_empty()
                         && permitted
                         && !self.original.reply.facts.locked
-                        && charge(foot, false, self.facts.air_pinned).is_some()
                         && TRACK.iter().any(|&next| {
-                            path(hex, next).is_some_and(|p| {
-                                p.len() == 1
-                                    && relocate(&mut board.clone(), foot.front, hex, &p).is_some()
-                            })
+                            project(foot, &board, hex, next, false, self.facts.air_pinned).is_some()
                         });
                     finish = Some(self::Finish {
                         step: (order.revision, input),
@@ -521,6 +518,25 @@ impl<'s> Handover<'s> {
         self.commands.push(Command::Ordered(actor, order));
         Ok(())
     }
+}
+
+// §§8.23, 9.31–33. Check each paid entry, then validate the continuous
+// order. An intermediate friendly stack need not have room for a stop.
+fn project(
+    mut foot: foot_supply::View,
+    board: &occupancy::View,
+    origin: &'static str,
+    stop: &'static str,
+    retreat: bool,
+    pinned: bool,
+) -> Option<(foot_supply::View, occupancy::View)> {
+    let entries = path(origin, stop)?;
+    for _ in &entries {
+        foot = charge(foot, retreat, pinned)?;
+    }
+    let mut after = board.clone();
+    relocate(&mut after, foot.front, origin, &entries)?;
+    Some((foot, after))
 }
 
 fn path(from: &'static str, to: &'static str) -> Option<Vec<&'static str>> {

@@ -674,7 +674,29 @@ fn actual_shell_extras_and_capacity_apply_in_both_windows() {
     italy(&mut host, &mut clock);
     denied(&mut host, &mut clock, A::MoveTo(TO));
     submit(&mut host, &mut clock, A::Hold);
-    assert!(!host.finish().unwrap().eligible);
+    assert!(host.finish().unwrap().eligible);
+
+    // §9.32 permits foot transit in either direction. The occupied middle
+    // hex is never a valid stop. Only the actual order spends CP.
+    for (withdrawal, action, hex, spent) in [
+        (A::Hold, A::Hold, FROM, 0),
+        (A::Hold, A::MoveTo(WEST), WEST, 2),
+        (A::MoveTo(WEST), A::Hold, WEST, 2),
+        (A::MoveTo(WEST), A::MoveTo(FROM), FROM, 4),
+    ] {
+        let (mut host, mut clock) = case.start(Stayed, &[Rnf]);
+        repeat(&mut host, &mut clock, withdrawal);
+        italy(&mut host, &mut clock);
+        denied(&mut host, &mut clock, A::MoveTo(TO));
+        let beyond = if withdrawal == A::Hold { WEST } else { FROM };
+        assert!(host.seat(&mut clock, Axis).unwrap().can_move_to(beyond));
+        submit(&mut host, &mut clock, action);
+        let finish = host.finish().unwrap();
+        assert_eq!(finish.hex, hex);
+        assert!(finish.eligible);
+        assert_eq!(host.foot.allowance.spent_half_cp(), 2 * spent);
+        assert_eq!(case.recover(&host, &clock).recover(&host).unwrap(), host);
+    }
 }
 
 #[test]
@@ -790,9 +812,15 @@ fn fresh_withdrawal_is_private_and_pin_cap_uses_the_same_allowance() {
     submit(&mut host, &mut clock, A::Hold);
     assert!(host.restriction.is_none());
     let mut projected = host.foot;
-    for _ in 0..5 {
+    for _ in 0..4 {
         projected = h::charge(projected, false, true).unwrap();
     }
+    // At four CP a pinned VI can pay for one entry, but not two.
+    let board = &host.axis.occupancy;
+    assert!(h::project(projected, board, FROM, TO, false, true).is_some());
+    assert!(h::project(projected, board, FROM, WEST, false, true).is_none());
+    assert!(h::project(projected, board, FROM, WEST, false, false).is_some());
+    projected = h::charge(projected, false, true).unwrap();
     assert_eq!(projected.allowance.remaining_half_cp(), 10);
     assert!(h::charge(projected, false, true).is_none());
     assert!(h::charge(projected, false, false).is_some());
