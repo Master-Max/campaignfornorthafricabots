@@ -18,6 +18,7 @@
 //! authenticated owner. Opening manifests and journals are evidence, never
 //! extra spendable balances. The returned state supersedes those manifests.
 
+pub mod ammunition;
 pub mod reply;
 mod settlement;
 mod supplies;
