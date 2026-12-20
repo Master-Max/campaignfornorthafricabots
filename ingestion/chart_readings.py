@@ -54,6 +54,8 @@ PACKETS = {
                       "99e1cffaea445de6ef3ba971c3cb5d52f091be54b49fbeb834fee84870050c6a"),
     (148, "pescatori"): (("4.44b Pescatori",),
                          "336064a45e75e0b6cbbc5a94d5c10cff94dccaf988e5a61688b8723873cea0d1"),
+    (169, "c3920"): (("4.46b C3920",),
+                    "46c3ddf60ee4e3b3acc0d63b23831fb9b4d6f31b7ec4d7883afb764cc380ec0d"),
     (172, "full"): (("4.48",),
                     "1612fda4f266bf47d38a586361b19f471b36bf4a75e7f1e290de6d41b6a0766e"),
     (173, "full"): (("4.49",),
@@ -468,6 +470,14 @@ def layout(item, spec, left, right, out):
     if field == "notes":
         start = len(left[field])
         end = len(right[field])
+        if item["chart"] == "4.46b C3920":
+            paths = ["notes/1", "notes/2", "notes/3"]
+            require(a == b == paths and scan == "b:notes/1-3" and start == end == 4
+                    and " ".join(left[field][:2]) == right[field][0]
+                    and left[field][2] == " ".join(right[field][1:3])
+                    and left[field][3] == right[field][3], "Italian unit key segmentation")
+            out[field] = right[field][:]
+            return paths
         if item["chart"] == "22.8":
             paths = [f"notes/{i}" for i in range(1, 5)]
             require(a == paths and b == paths[:3] and scan == "b:notes/1-3"
@@ -616,23 +626,48 @@ def verify_crop(pdf, page, meta):
                     f"crop digest mismatch on page {number}")
 
 
-def formation_diagram(folder, meta):
-    """Compare the two nested symbol readings at one-based addresses."""
+def manifest_readings(folder, meta):
+    """Verify the frozen multi-clip source and both readers before comparing fields."""
     raw = (folder / "manifest.json").read_bytes()
-    require(hashlib.sha256(raw).hexdigest() == meta["manifest_sha256"], "changed formation manifest")
+    require(hashlib.sha256(raw).hexdigest() == meta["manifest_sha256"], "changed chart manifest")
     manifest = json.loads(raw, object_pairs_hook=unique)
-    require(manifest["page"] == meta["page"] and manifest["source_sha256"] == DIGEST
-            and manifest["source_revision"] == meta["source_revision"] and manifest["scale"] == 3,
-            "wrong formation source")
+    pages = ([p["page"] for p in manifest["pages"]] if "pages" in manifest else [manifest["page"]])
+    require(pages[0] == meta["page"] and manifest["source_sha256"] == DIGEST
+            and manifest["source_revision"] == meta["source_revision"] and manifest["scale"] == 3
+            and manifest["source"] == "source/CampaignNorthAfrica.pdf", "wrong chart source")
     meta["clips"] = manifest["clips"]
+    require({c.get("page", meta["page"]) for c in meta["clips"]} == set(pages), "wrong clip pages")
     readings = []
     for reader in "ab":
         raw = (folder / f"{reader}.json").read_bytes()
-        require(hashlib.sha256(raw).hexdigest() == meta["readers"][reader], "changed formation reader")
+        require(hashlib.sha256(raw).hexdigest() == meta["readers"][reader], "changed chart reader")
         entry = json.loads(raw, object_pairs_hook=unique)
-        require(entry.pop("reader") == reader and entry["manifest_sha256"] == meta["manifest_sha256"],
-                "wrong formation reader or manifest")
+        require(entry.pop("reader") == reader and entry.pop("manifest_sha256") == meta["manifest_sha256"],
+                "wrong chart reader or manifest")
         readings.append(entry)
+    return readings
+
+
+def italian_ratings(folder, meta):
+    """Use the same ten columns for selected rows on either side of the page break."""
+    readings = manifest_readings(folder, meta)
+    spec = meta["charts"]["4.46b C3920"]
+    clips = [c["file"] for c in meta["clips"]]
+    require([name for name in clips if name in spec["row_clips"]] == spec["row_clips"],
+            "missing Italian rating row clip")
+    charts = {}
+    for reader, entry in zip("ab", readings, strict=True):
+        headings = entry.pop("headings")
+        require(headings.keys() == {"169", "170"} and headings["169"] == headings["170"],
+                "Italian unit headings differ")
+        charts[reader] = {spec["printed_case"]: dict(entry, columns=headings["169"])}
+    meta["reader_differences"] = compare(meta["charts"], **charts)
+    return reconcile(meta, charts, meta["reader_differences"])
+
+
+def formation_diagram(folder, meta):
+    """Compare the two nested symbol readings at one-based addresses."""
+    readings = manifest_readings(folder, meta)
 
     decisions = {r["field"]: r for r in meta["resolutions"]}
     require(len(decisions) == len(meta["resolutions"]), "duplicate formation decision")
@@ -693,17 +728,17 @@ def load(page=None, root=ROOT, *, case=None, panel=None, verify_source=True):
     require(meta.get("source_sha256", DIGEST) == DIGEST, "wrong assessment source")
     require(meta["readers"].keys() == {"a", "b"}, "expected readers a and b")
     require(meta["charts"] and meta["disposition"].strip(), "empty assessment")
-    if verify_source and page != 174:
+    if verify_source and "manifest_sha256" not in meta:
         verify_crop(root / "source/CampaignNorthAfrica.pdf", page, meta)
     require(hashlib.sha256(assessment).hexdigest() == digest, "changed assessment digest")
     require(tuple(meta["charts"]) == ids, "wrong charts for packet")
     meta.update(panel=panel, source_verified=verify_source, assessment=path.relative_to(root).as_posix(),
                 assessment_sha256=digest)
-    if page == 174:
-        charts = formation_diagram(folder, meta)
+    if "manifest_sha256" in meta:
+        charts = italian_ratings(folder, meta) if page == 169 else formation_diagram(folder, meta)
         if verify_source:
             for clip in meta["clips"]:
-                verify_crop(root / "source/CampaignNorthAfrica.pdf", page, clip)
+                verify_crop(root / "source/CampaignNorthAfrica.pdf", clip.get("page", page), clip)
         return meta, charts
     crop = meta["crop_sha256"]
     charts = {}
@@ -780,6 +815,9 @@ def report(meta, charts, case=None, row=None, column=None):
         require(1 <= row <= len(chart["rows"]), "row out of range")
         result["row"] = row
         result["values"] = result.pop("rows")[row - 1]
+        if "row_clips" in result:
+            filename = result["row_clips"][row - 1]
+            result["row_source"] = next(c for c in meta["clips"] if c["file"] == filename)
         for group, (first, last) in zip(chart["groups"], result.get("row_group_spans", [])):
             if first <= row <= last:
                 result["row_group_heading"] = group["label"]

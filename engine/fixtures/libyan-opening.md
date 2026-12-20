@@ -8,12 +8,12 @@ Use the [Italian OA key, p. 147](../../data/charts/text/147.txt), [Pescatori, p.
 
 | Counter or component | Assigned parent | Physical ID in [counters.jsonl](../../data/semantic/counters.jsonl) | Code, strength and movement |
 |---|---|---|---|
-| 2 Libyan infantry division HQE | Independent | `s02-r03-c05` | `b`, N, engineering, CPA 30 before attachments. Maximum TOE illegible in OCR. |
+| 2 Libyan infantry division HQE | Independent | `s02-r03-c05` | `b`, N, engineering, CPA 30 before attachments. Maximum TOE `(1)`, Close Assault `0/(1)`. |
 | 3 Libyan regimental HQ | 2 Libyan division | `s02-r03-c06` | `h`, 1 × 65/17 gun, CPA 20\* |
 | II/3L, VI/3L, VII/3L | 3 Libyan | `s02-r03-c08`, `s02-r03-c09`, `s02-r03-c10` | Each `x`, N = 5 infantry, CPA 10 on foot, close assault 1/1 per TOE |
 | 4 Libyan regimental HQ | 2 Libyan division | `s02-r03-c07` | `h`, 1 × 65/17 gun, CPA 20\* |
 | XIV/4L, XV/4L, XVI/4L | 4 Libyan | `s02-r04-c01`, `s02-r04-c02`, `s02-r04-c03` | Each `x`, N = 5 infantry, CPA 10 on foot, close assault 1/1 per TOE |
-| 2 Libyan artillery regiment | 2 Libyan division | `s02-r04-c04` | `jj` on p. 148, 9 × 75/27 gun and 3 × 100/17 howitzer in **one** battalion equivalent, CPA 15 |
+| 2 Libyan artillery regiment | 2 Libyan division | `s02-r04-c04` | `jj` on pp. 148 and 170, maximum 12, 9 × 75/27 gun and 3 × 100/17 howitzer in **one** battalion equivalent, CPA 15 |
 | IX(L) tank battalion | Trvli / LTC | `s02-r06-c10` (catalog only) | `k`, 9 × CV 33, attached to 2 Libyan division. Weapon CPA 25, unstarred unit row 30. |
 
 ### Which counter is 2 Libyan?
@@ -28,9 +28,9 @@ Use the [Italian OA key, p. 147](../../data/charts/text/147.txt), [Pescatori, p.
 
 Section 2A on p. 46 names bare `Libyan` (compare `s02-r02-c18`). It supplies no correction to a numbered label. **VI/3L** at `s02-r03-c09` prints infantry II, 1 and `2 Libyan` below. [Pescatori row 4](../../data/chart-readings/p148/assessment.json) assigns it to 3 Libyan in row 2. The lower line gives the division. Both OA readings ([A](../../data/chart-readings/p148/a.json), [B](../../data/chart-readings/p148/b.json)) agree on `II/3L`, `VI/3L`, artillery code `jj` and attachment `IX(L)`.
 
-**Remaining checks.** IX(L) lies outside these eleven pairs. Its physical ID comes from the catalog alone. Pescatori row 11 leaves code and weapons blank. Use the [p. 149 tank command row 8, line 11](../../data/charts/text/149.txt) for its equipment. No reverse was supplied for any of these pieces. The catalog review status remains unchanged. Run `.venv/bin/python -m unittest tests.test_libyan_counters` to recheck the links. Separately check the `ij` reading of the 12-gun characteristics row, HQ `b` maximum and `k` CPA/star on [p. 136](../../data/charts/text/136.txt) and [pp. 169](../../data/charts/text/169.txt)–[170](../../data/charts/text/170.txt).
+**Remaining checks.** IX(L) lies outside these eleven pairs. Its physical ID comes from the catalog alone. Pescatori row 11 leaves code and weapons blank. Use the [p. 149 tank command row 8, line 11](../../data/charts/text/149.txt) for its equipment. No reverse was supplied for any of these pieces. The catalog review status remains unchanged. Run `.venv/bin/python -m unittest tests.test_libyan_counters` to recheck the links. The [five §4.46b rows on pp. 169–170](../../data/chart-readings/p169/assessment.json) confirm `b`, `h`, `k`, `x` and `jj`. The [p. 136 printing](../../data/charts/text/136.txt) remains unchecked.
 
-[§4.48, p. 172](../../data/chart-readings/p172/a.json), rows 1, 6, 9 and 10, gives fuel rate 1 each. The CV 33 has protection 1, BAR 2R, anti-armor 0 and close assault 1/2. The [assessed vulnerability cell](../../data/chart-readings/p172/assessment.json) is blank. Use weapon CPA 25 provisionally under §4.46. The 65/17, 75/27 and 100/17 give barrage 5, 6 and 8 and close assault 1/1, 1/1 and 1/0 respectively. All three have zero anti-armor in GT1 (75/27 double-star note). These guns have intrinsic transport (§3.4). The `h` star retains 20 despite the gun’s 15. Parent movement uses the slowest attached unit (§§3.32, 6.15). Ordinary artillery and HQ TOE are exempt from breakdown (§3.4 and p. 45 §21.11 addendum).
+[§4.48, p. 172](../../data/chart-readings/p172/a.json), rows 1, 6, 9 and 10, gives fuel rate 1 each. The CV 33 has protection 1, BAR 2R, anti-armor 0 and close assault 1/2. The [assessed vulnerability cell](../../data/chart-readings/p172/assessment.json) is blank. Use weapon CPA 25 provisionally under §4.46. [The alternative](../../data/ambiguities/italian-ratings.json) uses unstarred `k` CPA 30 for a uniform battalion. At 26 CP the difference is one DP versus zero (§6.21). The 65/17, 75/27 and 100/17 give barrage 5, 6 and 8 and close assault 1/1, 1/1 and 1/0 respectively. All three have zero anti-armor in GT1 (75/27 double-star note). These guns have intrinsic transport (§3.4). The `h` star retains 20 despite the gun’s 15. Parent movement uses the slowest attached unit (§§3.32, 6.15). Ordinary artillery and HQ TOE are exempt from breakdown (§3.4 and p. 45 §21.11 addendum).
 
 ## Ownership and lift
 

@@ -1,0 +1,25 @@
+{
+  "chart-4-46b/cv33-cpa": {
+    "rules": ["4.46", "4.48", "6.11", "6.13", "6.15", "6.21"],
+    "pages": [10, 12, 13, 149, 169, 170, 172],
+    "chart": "data/chart-readings/p169/assessment.json",
+    "issue": {
+      "description": "The §4.46b tank battalion row k prints CPA 30 without the star that preserves the unit CPA regardless of assigned TOE points. Section 4.48 gives a CV 33 CPA 25. Section 4.46 says a unit takes its assigned weapons’ characteristics and separately mentions the slowest point for mixed weapons.",
+      "scope": "An independently moving k battalion composed solely of CV 33s. The p. 149 extract lists nine for IX(L). The attached battalion cannot set the CPA of a formation containing slower foot infantry.",
+      "impact": "With other conditions met, 26 CP in one Operations Stage gives one Disorganization Point under §6.21 if the weapon CPA governs. Keeping the printed unit CPA for homogeneous battalions and applying the slowest-point rule only to mixed units gives zero.",
+      "working_example": "The C3920 fixture uses 25 provisionally because §4.46 makes weapon characteristics applicable and k lacks a retention star.",
+      "disposition": null
+    }
+  },
+  "chart-4-46b/augmentation-start": {
+    "rules": ["4.46", "19.8", "19.81", "19.82", "19.83", "19.84", "19.85", "19.86"],
+    "pages": [30, 170],
+    "chart": "data/chart-readings/p169/assessment.json",
+    "issue": {
+      "description": "Italian §4.46b note 2 on p. 170 starts anti-tank augmentation for all Italian Battle Groups and certain headquarters at GT75 Stage 1. Section 19.82 permits augmentation at any point in the game subject to the anti-tank strength test.",
+      "scope": "Use an Italian infantry-symbol brigade-level HQ that qualifies under both descriptions. Hold the assignment window fixed. The separate rule-19-82/timing entry concerns the rebuilding and absorption windows within a turn.",
+      "impact": "At an otherwise legal assignment opportunity in GT74, all Axis anti-tank units meet the 67% threshold and three eligible replacement points of one type are available. The chart date defers the initial assignment to GT75 or later. The broader §19.82 reading permits assignment in GT74, subject to training under §19.84.",
+      "disposition": null
+    }
+  }
+}
