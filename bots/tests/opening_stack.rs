@@ -1,27 +1,31 @@
-//! Private GT1 survey. The probe never receives a movement window.
+//! Private GT1 survey and §59.42 assignment. Neither grants movement.
 #[path = "../examples/opening_stack.rs"]
 mod demo;
 
 use cna_engine::{
     geography::EntryCost,
     occupancy::Error::Stacking,
-    setup::{FirstLine, Placement},
+    setup::{
+        first_line::{Action, Error as TruckError, FirstLineLedger, Points, Share},
+        FirstLine, Placement, Setup,
+    },
     stacking::{
         Error::{DisputedTerrain, RouteBenefitDenied, TerrainLimit},
         Unit, Usage,
     },
     Side::{Axis, Commonwealth},
 };
-use demo::{practice, replay, survey, Error, Input};
+use demo::{assign_trucks, policy, practice, replay, survey, Error, Input};
 
 const RHA: &str = "s07-r04-c08";
+const RNF: &str = "s07-r06-c15";
 
 #[test]
 fn opening_counts_setup_only_rnf_and_keeps_the_first_line_pool_unassigned() {
     let run = practice(Commonwealth, Input::default()).unwrap();
     let v = &run.view;
     assert_eq!(v.origin.len(), 2);
-    for (id, unit) in [("s07-r06-c15", Unit::Battalion), (RHA, Unit::Artillery)] {
+    for (id, unit) in [(RNF, Unit::Battalion), (RHA, Unit::Artillery)] {
         assert!(v
             .origin
             .iter()
@@ -130,7 +134,7 @@ fn deny_opponent_before_validation_and_reject_altered_private_replay() {
     let original = practice(Commonwealth, Input::default()).unwrap();
     assert_eq!(replay(Axis, &original), Err(Error::WrongSeat));
     let mut changed = original.clone();
-    changed.nomination = Some("s07-r06-c15");
+    changed.nomination = Some(RNF);
     assert_eq!(replay(Commonwealth, &changed), Err(Error::Mismatch));
     let mut changed = original.clone();
     changed.view.trucks.light = 4;
@@ -139,4 +143,117 @@ fn deny_opponent_before_validation_and_reject_altered_private_replay() {
     changed.input.on_track = 5;
     assert_eq!(replay(Commonwealth, &changed), Err(Error::Mismatch));
     replay(Commonwealth, &original).unwrap();
+}
+
+fn points(light: u16, medium: u16) -> Points {
+    Points {
+        light,
+        medium,
+        heavy: 0,
+    }
+}
+
+fn credit(front: &str, points: Points) -> Action {
+    Action::Assign(vec![Share {
+        front: front.into(),
+        points,
+    }])
+}
+
+#[test]
+fn either_recipient_or_a_split_closes_only_after_all_ten_and_replays_without_goals() {
+    let setup = Setup::opening().unwrap();
+    let survey = survey(Commonwealth, Input::default()).unwrap();
+    for (rnf, rha, orders) in [
+        (points(5, 5), points(0, 0), 2), // Enough Medium for a later §54.2 lift
+        (points(0, 0), points(5, 5), 2),
+        (points(1, 3), points(4, 2), 3),
+        (points(0, 5), points(5, 0), 3),
+    ] {
+        let mut ledger = FirstLineLedger::opening(&setup).unwrap();
+        assert!(matches!(ledger.seat(Axis), Err(TruckError::Unavailable)));
+        let goals = [(RNF, rnf), (RHA, rha)];
+        assign_trucks(ledger.seat(Commonwealth).unwrap(), &goals).unwrap();
+        let closed = ledger.completed().unwrap();
+        assert_eq!(closed.grant, survey.trucks);
+        assert_eq!(closed.assigned[RNF], rnf);
+        assert_eq!(closed.assigned[RHA], rha);
+        assert_eq!(closed.remaining, Points::default());
+        assert_eq!(policy::trucks(closed, &goals), Ok(None));
+
+        // Replay just the accepted inputs, including the open, exhausted draft.
+        let journal = ledger.journal();
+        assert_eq!(journal.len(), orders);
+        let ((owner, last), prefix) = journal.split_last().unwrap();
+        assert_eq!((*owner, &last.action), (Commonwealth, &Action::Finalize));
+        let mut draft = FirstLineLedger::replay(&setup, prefix).unwrap();
+        assert!(draft.completed().is_none());
+        let seat = draft.seat(Commonwealth).unwrap();
+        assert_eq!(seat.view().remaining, Points::default());
+        assert_eq!(seat.view().assigned, closed.assigned);
+        let restored = FirstLineLedger::replay(&setup, journal).unwrap();
+        assert_eq!(restored.completed(), Some(closed));
+        assert_eq!(restored.journal(), journal);
+        assert!(matches!(ledger.seat(Axis), Err(TruckError::Unavailable)));
+    }
+}
+
+#[test]
+fn changed_priorities_resume_a_private_draft_using_only_the_shortfall() {
+    let setup = Setup::opening().unwrap();
+    let mut ledger = FirstLineLedger::opening(&setup).unwrap();
+    let initial = [(RHA, points(2, 1)), (RNF, points(3, 4))];
+    let mut seat = ledger.seat(Commonwealth).unwrap();
+    let first = policy::trucks(seat.view(), &initial).unwrap().unwrap();
+    assert_eq!(first.action, credit(RHA, points(2, 1)));
+    seat.submit(first.clone()).unwrap();
+    assert_eq!(seat.view().remaining, points(3, 4));
+    assert_eq!(seat.submit(first), Err(TruckError::Stale));
+    assert!(matches!(ledger.seat(Axis), Err(TruckError::Unavailable)));
+    assert!(ledger.completed().is_none());
+
+    // More RNF than is still available would require undoing an RHA credit.
+    let impossible = [(RNF, points(5, 5)), (RHA, points(0, 0))];
+    assert_eq!(
+        assign_trucks(ledger.seat(Commonwealth).unwrap(), &impossible),
+        Err(TruckError::InvalidAmount)
+    );
+    assert_eq!(ledger.journal().len(), 1);
+    let revised = [(RNF, points(1, 3)), (RHA, points(4, 2))];
+    assign_trucks(ledger.seat(Commonwealth).unwrap(), &revised).unwrap();
+    let journal = ledger.journal();
+    assert_eq!(journal.len(), 4);
+    assert_eq!(journal[1].1.action, credit(RNF, points(1, 3)));
+    assert_eq!(journal[2].1.action, credit(RHA, points(2, 1)));
+    assert_eq!(journal[3].1.action, Action::Finalize);
+    let restored = FirstLineLedger::replay(&setup, journal).unwrap();
+    assert_eq!(restored.completed(), ledger.completed());
+    let mut forged = journal.to_vec();
+    forged[1].0 = Axis;
+    assert!(matches!(
+        FirstLineLedger::replay(&setup, &forged),
+        Err(TruckError::Unavailable)
+    ));
+}
+
+#[test]
+fn reject_duplicate_cross_hex_and_impossible_goals_before_crediting_the_first_recipient() {
+    let setup = Setup::opening().unwrap();
+    let mut ledger = FirstLineLedger::opening(&setup).unwrap();
+    let before = ledger.seat(Commonwealth).unwrap().view().clone();
+    for (second, error) in [
+        ((RNF, points(4, 2)), TruckError::DuplicateRecipient),
+        (("s07-r04-c03", points(4, 2)), TruckError::Unavailable), // 1 RTR at C3520
+        ((RHA, points(4, 1)), TruckError::Incomplete),
+        ((RHA, points(4, u16::MAX)), TruckError::InvalidAmount),
+    ] {
+        let goals = [(RNF, points(1, 3)), second];
+        assert_eq!(
+            assign_trucks(ledger.seat(Commonwealth).unwrap(), &goals),
+            Err(error)
+        );
+        assert_eq!(ledger.seat(Commonwealth).unwrap().view(), &before);
+        assert!(ledger.journal().is_empty());
+        assert!(ledger.completed().is_none());
+    }
 }

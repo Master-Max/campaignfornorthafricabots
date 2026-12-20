@@ -1,8 +1,7 @@
-//! Private §64.3 September opening survey, NOT a §48 movement window.
-//! One question for the Commonwealth owner: which roster counter merits
-//! further review for the C3721 → C3821 motorized track approach?
-//! No truck assignment, vehicle certification, fuel (§49.12–16), breakdown,
-//! contact, weather, or authority to dispatch. No order leaves this survey.
+//! Private §64.3 September opening. Survey the C3721 → C3821 track approach
+//! and separately assign the §60.41 first-line grant at C3721.
+//! Neither step selects transport duty or loads, confers motorization,
+//! spends fuel or CP, or opens a §48 movement window.
 
 use cna_engine::{
     allowance::Allowance,
@@ -11,7 +10,7 @@ use cna_engine::{
     halfaya,
     occupancy::{self, Entry, Hex, Member, Order},
     roster::Roster,
-    setup::{FirstLine, Placement, Setup},
+    setup::{first_line, FirstLine, Placement, Setup},
     stacking::{self, AirSite, Occupant, Position, Route, Terrain, Timing, Unit, Usage},
     Side,
 };
@@ -48,8 +47,9 @@ pub struct View {
 }
 
 pub mod policy {
-    use super::View;
+    use super::{first_line, Placement, View, FROM};
     use cna_engine::allowance::Action;
+    use first_line::{Action as TruckAction, Error, Order, Points, Share};
 
     /// Nominate for review only. This policy never volunteers excess CP.
     pub fn choose(view: &View, keep_half_cp: u32) -> Option<&'static str> {
@@ -59,6 +59,69 @@ pub mod policy {
         (projected.excess_half_cp() == 0 && projected.remaining_half_cp() >= keep_half_cp)
             .then_some(view.candidate)
     }
+
+    /// Desired final holdings in priority order. Include both fronts even
+    /// when one should receive no trucks.
+    pub type TruckGoals<'a> = [(&'a str, Points); 2];
+
+    /// §59.42. Check the whole plan before filling one shortfall. A draft
+    /// may already credit either recipient. No transfers between them.
+    pub fn trucks(view: &first_line::View, goals: &TruckGoals<'_>) -> Result<Option<Order>, Error> {
+        if view.finalized {
+            return Ok(None);
+        }
+        if view.grant.location != Placement::Hex(FROM) || view.assigned.len() != goals.len() {
+            return Err(Error::Unavailable);
+        }
+        if goals[0].0 == goals[1].0 {
+            return Err(Error::DuplicateRecipient);
+        }
+        let mut left = view.remaining;
+        let mut next = None;
+        for &(front, target) in goals {
+            let held = view.assigned.get(front).ok_or(Error::Unavailable)?;
+            let points = difference(target, *held)?;
+            left = difference(left, points)?;
+            if next.is_none() && points != Points::default() {
+                next = Some(Share {
+                    front: front.into(),
+                    points,
+                });
+            }
+        }
+        if left != Points::default() {
+            return Err(Error::Incomplete);
+        }
+        Ok(Some(Order {
+            revision: view.revision,
+            hex: FROM.into(),
+            action: match next {
+                Some(share) => TruckAction::Assign(vec![share]),
+                None => TruckAction::Finalize,
+            },
+        }))
+    }
+
+    fn difference(total: Points, used: Points) -> Result<Points, Error> {
+        let subtract = |a: u16, b| a.checked_sub(b).ok_or(Error::InvalidAmount);
+        Ok(Points {
+            light: subtract(total.light, used.light)?,
+            medium: subtract(total.medium, used.medium)?,
+            heavy: subtract(total.heavy, used.heavy)?,
+        })
+    }
+}
+
+/// The host retains the ledger, its private journal and the completed
+/// assignment for subsequent §8.95 duty selection.
+pub fn assign_trucks(
+    mut seat: first_line::Seat<'_>,
+    goals: &policy::TruckGoals<'_>,
+) -> Result<(), first_line::Error> {
+    while let Some(order) = policy::trucks(seat.view(), goals)? {
+        seat.submit(order)?;
+    }
+    Ok(())
 }
 
 fn member(id: &str, hex: &str, unit: Unit, position: Position) -> Member {
@@ -245,7 +308,7 @@ pub fn replay(actor: Side, record: &Record) -> Result<(), Error> {
 
 #[cfg(not(test))]
 fn main() {
-    println!("Private Commonwealth survey. Truck allocation and C3721 village stacking remain unresolved.");
+    println!("Private Commonwealth survey. C3721 village stacking remains unresolved.");
     for on_track in [0, 4, 5] {
         let record = practice(
             Side::Commonwealth,
@@ -265,4 +328,30 @@ fn main() {
             record.nomination.unwrap_or("none")
         );
     }
+
+    use first_line::{FirstLineLedger, Points};
+    let setup = Setup::opening().unwrap();
+    let mut ledger = FirstLineLedger::opening(&setup).unwrap();
+    // OA pp. 122 and 117. Preserve at least three Medium for a possible
+    // later RNF lift (§54.2). No passenger assignment follows here.
+    let goals = [
+        (
+            "s07-r06-c15",
+            Points {
+                light: 5,
+                medium: 5,
+                heavy: 0,
+            },
+        ),
+        ("s07-r04-c08", Points::default()),
+    ];
+    assign_trucks(ledger.seat(Side::Commonwealth).unwrap(), &goals).unwrap();
+    let grant = ledger.completed().unwrap();
+    let restored = FirstLineLedger::replay(&setup, ledger.journal()).unwrap();
+    assert_eq!(restored.completed(), Some(grant));
+    assert_eq!(restored.journal(), ledger.journal());
+    println!(
+        "Private {FROM} assignments {:?}. Duty and loads undecided.",
+        grant.assigned
+    );
 }
