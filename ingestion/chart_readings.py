@@ -61,7 +61,7 @@ PACKETS = {
     (173, "full"): (("4.49",),
                     "91ac4d8a4c3f8fdf8c4f6143866f72d38bbb5c8cd15e830042f7f346630a5361"),
     (174, "libyan"): (("19.32",),
-                      "f6d35e6981f4e40f55d7c1acf4045eb61907e96f41ba3bbd9d18e8b7d76ab69f"),
+                      "cdcbdc2bfd3cb84cf407e243880697dcc7ec752a9c99c903594fdc3404381b63"),
     (177, "supply"): (("32.46",),
                       "c53a46ed68a7c9c30e074fe13c5aa9626228e76840af2ec4bb01314808c58faa"),
     (179, "convoy"): (("56.4",),

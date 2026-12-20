@@ -15,7 +15,7 @@
     "a": "8c0ac6398eff82122994806a3b24444b5aa4482b",
     "b": "252cc728ea406a5441a6b0113a91ddd56b397e08"
   },
-  "disposition": "Reconciled two rows and three keys only. Independent review pending. No whole-page or engine acceptance.",
+  "disposition": "Independent review passed at 53330cb for two rows and three keys, including the VI/3L setup example at C3920. No whole-page or engine acceptance.",
   "source_coverage": "Compared title, both headings, five captions, all five fields of 23 symbols and both uncertainty lists. The 12 printed-field differences and reader caveats triggered inspection of row1.png, row2.png and key1.png through key3.png at the coordinates in manifest.json. Heading agreed without visual recheck. No other panel inspected.",
   "resolutions": [
     {
