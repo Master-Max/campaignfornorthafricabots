@@ -1,153 +1,162 @@
-record	side	faction	label	candidates	arrives	location	formation	attached_to	toe	source
-61st Sirte Div HQ	Axis	Italian	61 Srt	s01-r08-c10	3/10	-	61	-	N	sep1979-61-01+p145
-69th Infantry Regt HQ	Axis	Italian	69	s01-r09-c01	3/10	-	61	-	1 x 65/17 Gun	sep1979-61-02+p145
-I/69 Infantry Bn	Axis	Italian	I/69	s01-r09-c03	3/10	-	61	-	N	sep1979-61-03+p145
-II/69 Infantry Bn	Axis	Italian	II/69	s01-r09-c04	3/10	-	61	-	N	sep1979-61-04+p145
-III/69 Infantry Bn	Axis	Italian	III/69	s01-r09-c05	3/10	-	61	-	N	sep1979-61-05+p145
-70th Infantry Regt HQ	Axis	Italian	70	s01-r09-c02	3/10	-	61	-	1 x 65/17 Gun	sep1979-61-06+p145
-I/70 Infantry Bn	Axis	Italian	I/70	s01-r09-c06	3/10	-	61	-	N	sep1979-61-07+p145
-II/70 Infantry Bn	Axis	Italian	II/70	s01-r09-c07	3/10	-	61	-	N	sep1979-61-08+p145
-III/70 Infantry Bn	Axis	Italian	III/70	s01-r09-c08	3/10	-	61	-	N	sep1979-61-09+p145
-61st Machinegun Bn	Axis	Italian	61	s01-r06-c15,s01-r09-c09,s01-r09-c10,s01-r10-c02	3/10	-	61	-	N	sep1979-61-10+p145
-61st Anti-tank Coy	Axis	Italian	61	s01-r06-c15,s01-r09-c09,s01-r09-c10,s01-r10-c02	3/10	-	61	-	2 x 47/32 Gun	sep1979-61-11+p145
-43rd Artillery Regt	Axis	Italian	43	s01-r10-c01	3/10	-	61	-	6 x 75/27 Gun, 3 x 100/17 Howitzer, 6 x Light AA	sep1979-61-12+p145
-61st Engineer Bn	Axis	Italian	61	s01-r06-c15,s01-r09-c09,s01-r09-c10,s01-r10-c02	3/10	-	61	-	N	sep1979-61-13+p145
-61st Bersaglieri Mitrg Coy	Axis	Italian	61 Brs	s01-r10-c03	3/10	-	61	-	N	sep1979-61-14+p145
-62nd Marmarica Div HQ	Axis	Italian	62 Mrm	s01-r10-c04	D	C3918	62	-	N	sep1979-62-01+60.31
-115th Infantry Regt HQ	Axis	Italian	115	s01-r10-c05	D	C3918	62	-	1 x 65/17 Gun	sep1979-62-02+60.31
-I/115 Infantry Bn	Axis	Italian	I/115	s01-r10-c07	D	C3918	62	-	N	sep1979-62-03+60.31
-II/115 Infantry Bn	Axis	Italian	II/115	s01-r10-c08	D	C3918	62	-	N	sep1979-62-04+60.31
-III/115 Infantry Bn	Axis	Italian	III/115	s01-r10-c09	D	C3918	62	-	N	sep1979-62-05+60.31
-116th Infantry Regt HQ	Axis	Italian	116	s01-r10-c06	D	C3918	62	-	1 x 65/17 Gun	sep1979-62-06+60.31
-I/116 Infantry Bn	Axis	Italian	I/116	s01-r10-c10	D	C3918	62	-	N	sep1979-62-07+60.31
-II/116 Infantry Bn	Axis	Italian	II/116	s01-r01-c11	D	C3918	62	-	N	sep1979-62-08+60.31
-III/116 Infantry Bn	Axis	Italian	III/116	s01-r01-c12	D	C3918	62	-	N	sep1979-62-09+60.31
-62nd Machinegun Bn	Axis	Italian	62	s01-r01-c13,s01-r01-c14,s01-r01-c16,s01-r06-c16	D	C3918	62	-	N	sep1979-62-10+60.31
-62nd Anti-tank Coy	Axis	Italian	62	s01-r01-c13,s01-r01-c14,s01-r01-c16,s01-r06-c16	D	C3918	62	-	2 x 47/32 Gun	sep1979-62-11+60.31
-44th Artillery Regt	Axis	Italian	44	s01-r01-c15	D	C3918	62	-	6 x 75/27 Gun, 3 x 105/28 Gun, 3 x Light AA	sep1979-62-12+60.31
-62nd Engineer Bn	Axis	Italian	62	s01-r01-c13,s01-r01-c14,s01-r01-c16,s01-r06-c16	D	C3918	62	-	N	sep1979-62-13+60.31
-LXII(L) Tank Bn	Axis	Italian	LXII(L)	s02-r06-c03	D	C3918	Aresca/LTC	62nd Marmarica Div HQ	9 x CV33	sep1979-62-14+p149
-63rd Cirene Div HQ	Axis	Italian	63 Cir	s01-r01-c17	D	C4120	63	-	N	sep1979-63-01+60.31
-157th Infantry Regt HQ	Axis	Italian	157	s01-r01-c18	D	C4120	63	-	1 x 65/17 Gun	sep1979-63-02+60.31
-I/157 Infantry Bn	Axis	Italian	I/157	s01-r01-c20	D	C4120	63	-	N	sep1979-63-03+60.31
-II/157 Infantry Bn	Axis	Italian	II/157	s01-r02-c11	D	C4120	63	-	N	sep1979-63-04+60.31
-III/157 Infantry Bn	Axis	Italian	III/157	s01-r02-c12	D	C4120	63	-	N	sep1979-63-05+60.31
-158th Infantry Regt HQ	Axis	Italian	158	s01-r01-c19	D	C4120	63	-	1 x 65/17 Gun	sep1979-63-06+60.31
-I/158 Infantry Bn	Axis	Italian	I/158	s01-r02-c13	D	C4120	63	-	N	sep1979-63-07+60.31
-II/158 Infantry Bn	Axis	Italian	II/158	s01-r02-c14	D	C4120	63	-	N	sep1979-63-08+60.31
-III/158 Infantry Bn	Axis	Italian	III/158	s01-r02-c15	D	C4120	63	-	N	sep1979-63-09+60.31
-63rd Machinegun Bn	Axis	Italian	63	s01-r02-c16,s01-r02-c17,s01-r02-c19	D	C4120	63	-	N	sep1979-63-10+60.31
-63rd Anti-tank Coy	Axis	Italian	63	s01-r02-c16,s01-r02-c17,s01-r02-c19	D	C4120	63	-	2 x 47/32 Gun	sep1979-63-11+60.31
-45th Artillery Regt	Axis	Italian	45	s01-r02-c18	D	C4120	63	-	6 x 75/18 Gun-Howitzer, 3 x 100/17 Howitzer, 3 x Light AA	sep1979-63-12+60.31
-63rd Engineer Bn	Axis	Italian	63	s01-r02-c16,s01-r02-c17,s01-r02-c19	D	C4120	63	-	N	sep1979-63-13+60.31
-63rd Bersaglieri Mitrg Coy	Axis	Italian	63 Brs	s01-r02-c20	D	C4120	63	-	N	sep1979-63-14+60.31
-LXIII(L) Tank Bn	Axis	Italian	LXIII(L)	s02-r06-c04	D	C4120	Aresca/LTC	63rd Cirene Div HQ	9 x CV33	sep1979-63-15+p149
-1 CCNN Div	Axis	Italian Blackshirt	1 CCNN	s03-r05-c07	D	C4218	-	-	-	60.31
-I(M)	Axis	Italian	I(M)	s02-r06-c05	D	C4218	Aresca/LTC	1 CCNN Div	-	60.31
-1 Libyan Div	Axis	Italian	1 Libyan	s02-r02-c04,s02-r02-c05,s02-r03-c03,s02-r03-c04	D	C4020	-	-	-	60.31
-2 Libyan Div	Axis	Italian	2 Libyan	s02-r02-c06,s02-r03-c05,s02-r04-c04	D	C3920	-	-	-	60.31
-IX(L)	Axis	Italian	IX(L)	s02-r06-c10	D	C3920	Trvli/LTC	2 Libyan Div	-	60.31
-Aresca Regt	Axis	Italian	Aresca	s02-r05-c10	D	C3919	LTC	-	-	60.31
-Maletti Div	Axis	Italian	Maletti	s02-r04-c05	D	C3617	-	-	-	60.31
-II(M)	Axis	Italian	II(M)	s02-r06-c09	D	C3617	Trvli/LTC	Maletti Div	-	60.31
-64 Catanzaro Div	Axis	Italian	64 Cat	s01-r03-c11	D	C4707	-	-	-	60.31
-4 CCNN Div	Axis	Italian Blackshirt	4 CCNN	s03-r07-c13	D	C4507	-	-	-	60.31
-Trivoli Regt	Axis	Italian	Trvli	s02-r06-c01	D	C4321	LTC	-	-	60.31
-Bardia Garrison	Axis	Italian	-	-	D	C4321	-	-	-	60.31
-Libyan Tank Command	Axis	Italian	LTC	s02-r05-c09	D	C4807	-	-	-	60.31
-Tobruk Garrison	Axis	Italian	-	-	D	C4807	-	-	-	60.31
-Benghazi Garrison	Axis	Italian	-	-	D	B4827?A4827	-	-	-	60.31+p155
-Libyan Parachute Regt	Axis	Italian	1 LibPar	s02-r02-c19	D	B5504	-	-	-	60.31
-Derna Garrison	Axis	Italian	-	-	D	B5925	-	-	-	60.31
-Mechili Garrison	Axis	Italian	Mechili	s02-r04-c19	D	B4921	-	-	-	60.31+p157
-Giaribub Garrison	Axis	Italian	Grbub	s02-r03-c20,s02-r04-c20,s02-r05-c11,s02-r08-c11,s02-r08-c19,s02-r09-c13	D	C1014	-	-	-	60.31+p157
-Scheferzen Garrison	Axis	Italian	Scfzm	s02-r04-c16	D	C3419	-	-	-	60.31+p157
-Fort Maddelena Garrison	Axis	Italian	FtMad	s02-r04-c17	D	C3019	-	-	-	60.31+p157
-el Grein Garrison	Axis	Italian	EGUG	s02-r04-c18	D	C1715	-	-	-	60.31+p157
-Benina Garrison	Axis	Italian	Benina	s02-r08-c18	D	A4829	-	-	-	60.31+p157
-Soluch Garrison	Axis	Italian	Soluch	s02-r07-c11,s02-r09-c12	D	A4130	-	-	-	60.31
-X Cp	Axis	Italian	X Cp	s02-r06-c20	D	A4130	-	-	-	60.31
-1/1AR	Axis	Italian	1/1AR	s02-r07-c08	D	Libya	-	-	-	60.31+sep1979-111
-2/1AR	Axis	Italian	2/1AR	s02-r07-c09	D	Libya	-	-	-	60.31+sep1979-111
-3/1AR	Axis	Italian	3/1AR	s02-r07-c10	D	Libya	-	-	-	60.31+sep1979-111
-4/1AR	Axis	Italian	4/1AR	s02-r08-c01	D	Libya	-	-	-	60.31+sep1979-111
-XXI Cp	Axis	Italian	XXICp	s02-r06-c12	D	Libya	-	-	-	60.31+sep1979-111
-XXVI Cp	Axis	Italian	XXVICp	s02-r06-c16	D	Libya	-	-	-	60.31+sep1979-111
-Saharan Det	Axis	Italian	Sahara	s02-r07-c01,s02-r07-c05,s02-r07-c07	D	C0716+3	-	-	-	60.31
-XVIIILib	Axis	Italian	XVIIILib	s02-r03-c14	D	A/B	-	-	-	60.31+p158+p159
-XXXIILib	Axis	Italian	XXXIILib	s02-r03-c15	D	A/B	-	-	-	60.31+p158+p159
-147	Axis	Italian	147	s02-r07-c17	D	A/B	-	-	-	60.31+p158+p159
-131	Axis	Italian	131	s02-r07-c18	D	A/B	-	-	-	60.31+p158+p159
-2/24	Axis	Italian	2/24	s02-r07-c19	D	A/B	-	-	-	60.31+p158+p159
-5/1	Axis	Italian	5/1	s02-r07-c20	D	A/B	-	-	-	60.31+p158+p159
-6 GaF	Axis	Italian	6 GaF	s02-r07-c12	D	A/B	-	-	-	60.31+p158+p159
-16 GaF	Axis	Italian	16 GaF	s02-r07-c13	D	A/B	-	-	-	60.31+p158+p159
-22 GaF	Axis	Italian	22 GaF	s02-r07-c14	D	A/B	-	-	-	60.31+p158+p159
-42 GaF	Axis	Italian	42 GaF	s02-r07-c15	D	A/B	-	-	-	60.31+p158+p159
-350 GaF	Axis	Italian	350 GaF	s02-r07-c16	D	A/B	-	-	-	60.31+p158+p159
-2 CCNN Div	Axis	Italian Blackshirt	2 CCNN	s03-r05-c11	D	Tripoli	-	-	-	60.31
-XXII Cp	Axis	Italian	XXIICp	s02-r06-c13	D	Tripoli	-	-	-	60.31
-XXIII Cp	Axis	Italian	XXIIICp	s02-r06-c14	D	Tripoli	-	-	-	60.31
-250th Legion HQ	Axis	Italian Blackshirt	250Lgn	s03-r06-c16	D	Tripoli	-	-	N	60.31+p160
-81st Infantry Bn	Axis	Italian Blackshirt	81	s03-r06-c17	D	Tripoli	250Lgn	-	N	60.31+p160
-156th Infantry Bn	Axis	Italian Blackshirt	156	s03-r06-c18	D	Tripoli	250Lgn	-	N	60.31+p160
-158th Infantry Bn	Axis	Italian Blackshirt	158	s03-r06-c19	D	Tripoli	250Lgn	-	N	60.31+p160
-203rd Machinegun Bn	Axis	Italian Blackshirt	203	s03-r07-c11,s03-r07-c12	D	Tripoli	-	-	N	60.31+p160
-214th Artillery Regt	Axis	Italian Blackshirt	214	s03-r06-c20	D	Tripoli	-	-	6 x 75/18 Gun-Howitzer, 3 x 100/17 Howitzer	60.31+p160
-203rd Engineer Bn	Axis	Italian Blackshirt	203	s03-r07-c11,s03-r07-c12	D	Tripoli	-	-	N	60.31+p160
-4/10 Army	Axis	Italian	4/10Army	s02-r03-c13	D	Tripolitania	-	-	-	60.31
-2nd Scots Guards	Commonwealth	British	2SctGds	s07-r06-c11	D	C4131	-	-	-	60.41+p126
-31st Field Arty Regt	Commonwealth	Indian	31 Fld	s08-r07-c20	D	C4131	4 In	-	6 x 18-pounder	60.41+p126
-1st Coy French Motor Marines	Commonwealth	Allied	1FMtMr	s05-r08-c14	D	C3926	-	-	-	60.41+p132
-3rd Coldstream Gds	Commonwealth	British	3CldGds	s07-r05-c19	D	C3922	-	-	-	60.41+p117
-1st Kings Royal Rifle Corps	Commonwealth	British	1 KRRC	s07-r04-c05	D	C3922	7Spt/7	-	N	60.41+p117
-4th RHA	Commonwealth	British	4 RHA	s07-r04-c09	D	C3922	7Spt/7	-	6 x 18/25-pounders	60.41+p117
-7th Medium Arty Regt	Commonwealth	British	7 Med	s07-r08-c16	D	C3922	-	-	-	60.41+p117
-1st Royal Northumberland Fusiliers	Commonwealth	British	1 RNF	s07-r06-c15	D	C3721	-	-	N	60.41+p122
-3rd RHA	Commonwealth	British	3 RHA	s07-r04-c08	D	C3721	7Spt/7	-	6 x 2-pounders	60.41+p117
-1st RTR	Commonwealth	British	1 RTR	s07-r04-c03	D	C3520	7/7	-	7 x A9	60.41+p117
-2nd Rifle Bde	Commonwealth	British	2RflBde	s07-r04-c06	D	C3320	7Spt/7	-	N	60.41+p117
-11th Hus	Commonwealth	British	11 Hus	s07-r04-c07	D	C3020	7Spt/7	-	-	60.41+p117
-Matruh Garrison	Commonwealth	British	Selby	s07-r06-c13	D	D3714	-	-	-	60.41+p121
-1 Essex	Commonwealth	British	1 Essex	s07-r04-c11	D	D3714	23/70	Matruh Garrison	-	60.41+p121
-1st Durham Lt Inf	Commonwealth	British	1 DurLt	s07-r04-c12	D	D3714	23/70	Matruh Garrison	-	60.41+p121
-1st South Stafforshires	Commonwealth	British	1SoStff	s07-r05-c20	D	D3714	-	Matruh Garrison	-	60.41+p121
-1st Buffs	Commonwealth	British	1 Buffs	s07-r06-c12	D	D3714	Matruh Garrison	-	N	60.41+p121+p122+sep1979-010
-1st Hampshire	Commonwealth	British	1 Hamp	s07-r06-c14	D	D3714	Matruh Garrison	-	N	60.41+p121+p122+sep1979-010
-7th Armored Division	Commonwealth	British	7	s07-r03-c06,s07-r03-c08	D	D3612	-	-	1 x Mark VI Light	60.41+p117
-4th Armored Bde HQ	Commonwealth	British	4	s07-r03-c07	D	D3612	7	-	1 x Mark VI Light	60.41+p117
-6th Royal Tank Regt	Commonwealth	British	6 RTR	s07-r04-c01	D	D3612	4/7	-	10 x Mark VI Lights	60.41+p117
-7th Queens Own Hussars	Commonwealth	British	7 Hus	s07-r04-c02	D	D3612	4/7	-	10 x Mark VI Lights	60.41+p117
-7th Armored Bde HQ	Commonwealth	British	7	s07-r03-c06,s07-r03-c08	D	D3612	7	-	1 x A9	60.41+p117
-8th Hussars	Commonwealth	British	8 Hus	s07-r04-c04	D	D3612	7/7	-	-	60.41+p117
-7th Support Group HQ	Commonwealth	British	7 Spt	s07-r03-c09	D	D3612	7	-	N	60.41+p117
-4th Indian Division	Commonwealth	Indian	4 In	s08-r01-c01	D	D3615	-	-	-	60.41
-16th Inf Bde	Commonwealth	British	16	s07-r03-c12,s07-r10-c12	D	E1829	70	-	-	60.41
-2nd New Zealand Division	Commonwealth	New Zealand	2 NZ	s05-r05-c11	D	E3613,E3714	-	-	-	60.41
-4th NZ Bde	Commonwealth	New Zealand	4 NZ	s05-r05-c12	D	E3613,E3714	2 NZ	-	-	60.41
-27th NZ MG Bn	Commonwealth	New Zealand	27 NZ	s05-r09-c13	D	E3613,E3714	2 NZ	-	-	60.41
-2nd NZ Cavalry	Commonwealth	New Zealand	2NZ Cv	s05-r09-c12	D	E3613,E3714	2 NZ	-	-	60.41
-4th NZ FIeld Arty Regt	Commonwealth	New Zealand	4NZ Fld	s05-r10-c11	D	E3613,E3714	2 NZ	-	-	60.41
-6th Australian Division	Commonwealth	Australian	6 Aus	s08-r07-c07	D	E1730,E1829,E1830,E1930,E1931,E1430	-	-	-	60.41
-8th Field Arty Regt	Commonwealth	British	8 Fld	s07-r07-c18	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127
-1st Welch	Commonwealth	Indian	1 Wich	s08-r08-c03	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127
-1st Cheshire MG Bn	Commonwealth	British	1 Ches	s07-r06-c16	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127
-2nd King’s Own Ryl Regt	Commonwealth	British	2 KOR	s07-r03-c20	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127
-8th Medium Arty Regt	Commonwealth	British	8 Med	s07-r07-c14	D	D/E	-	-	-	60.41
-65th Anti-tank Regt	Commonwealth	British	65	s07-r09-c19	D	D/E	-	-	-	60.41
-149th Anti-Tank Regt	Commonwealth	British	149	s07-r10-c13	D	D/E	-	-	-	60.41
-9th Heavy AA	Commonwealth	British	9 HAA	s08-r02-c10	D	D/E	-	-	-	60.41
-15th Light AA	Commonwealth	British	15 LAA	s07-r10-c17	D	D/E	-	-	-	60.41
-57th Light AA	Commonwealth	British	57 LAA	s07-r10-c18	D	D/E	-	-	-	60.41
-Polish Bde	Commonwealth	Allied	Polish	s05-r07-c18	3/1	-	-	-	-	p114-L5
-2 RTR	Commonwealth	British	2 RTR	s07-r05-c17	3/2	-	-	-	-	p114-L6
-7 RTR	Commonwealth	British	7 RTR	s07-r05-c18	3/2	-	-	-	-	p114-L6
-6th NZ Field Arty Regt	Commonwealth	New Zealand	6NZ Fld	s05-r10-c12	3/2	-	2 NZ	-	-	p114-L6
-1st Field Arty Regt	Commonwealth	Indian	1 Fld	s08-r07-c19	3/3	-	4 In	-	-	p114-L8
-3rd Hussars	Commonwealth	British	3 Hus	s07-r05-c16	3/4	-	7	-	-	p114-L9
-7th Indian Bde	Commonwealth	Indian	7 In	s08-r01-c04	1/5	-	4 In	-	-	p114-L10
-6th NZ Bde	Commonwealth	New Zealand	6 NZ	s05-r05-c13	3/6	-	2 NZ	-	-	p114-L11
-2/2 Aus Field Arty	Commonwealth	Australian	2/2AFld	s08-r08-c14	1/7	-	6 Aus	-	-	p114-L12
-11th Czech Bn	Commonwealth	Allied	11 Czch	s05-r08-c16	3/8	-	-	-	-	p114-L13
-19 Aus Bde	Commonwealth	Australian	19Aus	s08-r07-c10	2/9	-	6 Aus	-	-	p114-L14
-2/1 Aus Field Arty	Commonwealth	Australian	2/1AFld	s08-r08-c13	1/11	-	6 Aus	-	-	p114-L17
+record	side	faction	label	candidates	arrives	location	formation	attached_to	toe	source	code	deployed_toe
+61st Sirte Div HQ	Axis	Italian	61 Srt	s01-r08-c10	3/10	-	61	-	N	sep1979-61-01+p145	-	-
+69th Infantry Regt HQ	Axis	Italian	69	s01-r09-c01	3/10	-	61	-	1 x 65/17 Gun	sep1979-61-02+p145	-	-
+I/69 Infantry Bn	Axis	Italian	I/69	s01-r09-c03	3/10	-	61	-	N	sep1979-61-03+p145	-	-
+II/69 Infantry Bn	Axis	Italian	II/69	s01-r09-c04	3/10	-	61	-	N	sep1979-61-04+p145	-	-
+III/69 Infantry Bn	Axis	Italian	III/69	s01-r09-c05	3/10	-	61	-	N	sep1979-61-05+p145	-	-
+70th Infantry Regt HQ	Axis	Italian	70	s01-r09-c02	3/10	-	61	-	1 x 65/17 Gun	sep1979-61-06+p145	-	-
+I/70 Infantry Bn	Axis	Italian	I/70	s01-r09-c06	3/10	-	61	-	N	sep1979-61-07+p145	-	-
+II/70 Infantry Bn	Axis	Italian	II/70	s01-r09-c07	3/10	-	61	-	N	sep1979-61-08+p145	-	-
+III/70 Infantry Bn	Axis	Italian	III/70	s01-r09-c08	3/10	-	61	-	N	sep1979-61-09+p145	-	-
+61st Machinegun Bn	Axis	Italian	61	s01-r06-c15,s01-r09-c09,s01-r09-c10,s01-r10-c02	3/10	-	61	-	N	sep1979-61-10+p145	-	-
+61st Anti-tank Coy	Axis	Italian	61	s01-r06-c15,s01-r09-c09,s01-r09-c10,s01-r10-c02	3/10	-	61	-	2 x 47/32 Gun	sep1979-61-11+p145	-	-
+43rd Artillery Regt	Axis	Italian	43	s01-r10-c01	3/10	-	61	-	6 x 75/27 Gun, 3 x 100/17 Howitzer, 6 x Light AA	sep1979-61-12+p145	-	-
+61st Engineer Bn	Axis	Italian	61	s01-r06-c15,s01-r09-c09,s01-r09-c10,s01-r10-c02	3/10	-	61	-	N	sep1979-61-13+p145	-	-
+61st Bersaglieri Mitrg Coy	Axis	Italian	61 Brs	s01-r10-c03	3/10	-	61	-	N	sep1979-61-14+p145	-	-
+62nd Marmarica Div HQ	Axis	Italian	62 Mrm	s01-r10-c04	D	C3918	62	-	N	sep1979-62-01+60.31	-	-
+115th Infantry Regt HQ	Axis	Italian	115	s01-r10-c05	D	C3918	62	-	1 x 65/17 Gun	sep1979-62-02+60.31	-	-
+I/115 Infantry Bn	Axis	Italian	I/115	s01-r10-c07	D	C3918	62	-	N	sep1979-62-03+60.31	-	-
+II/115 Infantry Bn	Axis	Italian	II/115	s01-r10-c08	D	C3918	62	-	N	sep1979-62-04+60.31	-	-
+III/115 Infantry Bn	Axis	Italian	III/115	s01-r10-c09	D	C3918	62	-	N	sep1979-62-05+60.31	-	-
+116th Infantry Regt HQ	Axis	Italian	116	s01-r10-c06	D	C3918	62	-	1 x 65/17 Gun	sep1979-62-06+60.31	-	-
+I/116 Infantry Bn	Axis	Italian	I/116	s01-r10-c10	D	C3918	62	-	N	sep1979-62-07+60.31	-	-
+II/116 Infantry Bn	Axis	Italian	II/116	s01-r01-c11	D	C3918	62	-	N	sep1979-62-08+60.31	-	-
+III/116 Infantry Bn	Axis	Italian	III/116	s01-r01-c12	D	C3918	62	-	N	sep1979-62-09+60.31	-	-
+62nd Machinegun Bn	Axis	Italian	62	s01-r01-c13,s01-r01-c14,s01-r01-c16,s01-r06-c16	D	C3918	62	-	N	sep1979-62-10+60.31	-	-
+62nd Anti-tank Coy	Axis	Italian	62	s01-r01-c13,s01-r01-c14,s01-r01-c16,s01-r06-c16	D	C3918	62	-	2 x 47/32 Gun	sep1979-62-11+60.31	-	-
+44th Artillery Regt	Axis	Italian	44	s01-r01-c15	D	C3918	62	-	6 x 75/27 Gun, 3 x 105/28 Gun, 3 x Light AA	sep1979-62-12+60.31	-	-
+62nd Engineer Bn	Axis	Italian	62	s01-r01-c13,s01-r01-c14,s01-r01-c16,s01-r06-c16	D	C3918	62	-	N	sep1979-62-13+60.31	-	-
+LXII(L) Tank Bn	Axis	Italian	LXII(L)	s02-r06-c03	D	C3918	Aresca/LTC	62nd Marmarica Div HQ	9 x CV33	sep1979-62-14+p149	-	-
+63rd Cirene Div HQ	Axis	Italian	63 Cir	s01-r01-c17	D	C4120	63	-	N	sep1979-63-01+60.31	-	-
+157th Infantry Regt HQ	Axis	Italian	157	s01-r01-c18	D	C4120	63	-	1 x 65/17 Gun	sep1979-63-02+60.31	-	-
+I/157 Infantry Bn	Axis	Italian	I/157	s01-r01-c20	D	C4120	63	-	N	sep1979-63-03+60.31	-	-
+II/157 Infantry Bn	Axis	Italian	II/157	s01-r02-c11	D	C4120	63	-	N	sep1979-63-04+60.31	-	-
+III/157 Infantry Bn	Axis	Italian	III/157	s01-r02-c12	D	C4120	63	-	N	sep1979-63-05+60.31	-	-
+158th Infantry Regt HQ	Axis	Italian	158	s01-r01-c19	D	C4120	63	-	1 x 65/17 Gun	sep1979-63-06+60.31	-	-
+I/158 Infantry Bn	Axis	Italian	I/158	s01-r02-c13	D	C4120	63	-	N	sep1979-63-07+60.31	-	-
+II/158 Infantry Bn	Axis	Italian	II/158	s01-r02-c14	D	C4120	63	-	N	sep1979-63-08+60.31	-	-
+III/158 Infantry Bn	Axis	Italian	III/158	s01-r02-c15	D	C4120	63	-	N	sep1979-63-09+60.31	-	-
+63rd Machinegun Bn	Axis	Italian	63	s01-r02-c16,s01-r02-c17,s01-r02-c19	D	C4120	63	-	N	sep1979-63-10+60.31	-	-
+63rd Anti-tank Coy	Axis	Italian	63	s01-r02-c16,s01-r02-c17,s01-r02-c19	D	C4120	63	-	2 x 47/32 Gun	sep1979-63-11+60.31	-	-
+45th Artillery Regt	Axis	Italian	45	s01-r02-c18	D	C4120	63	-	6 x 75/18 Gun-Howitzer, 3 x 100/17 Howitzer, 3 x Light AA	sep1979-63-12+60.31	-	-
+63rd Engineer Bn	Axis	Italian	63	s01-r02-c16,s01-r02-c17,s01-r02-c19	D	C4120	63	-	N	sep1979-63-13+60.31	-	-
+63rd Bersaglieri Mitrg Coy	Axis	Italian	63 Brs	s01-r02-c20	D	C4120	63	-	N	sep1979-63-14+60.31	-	-
+LXIII(L) Tank Bn	Axis	Italian	LXIII(L)	s02-r06-c04	D	C4120	Aresca/LTC	63rd Cirene Div HQ	9 x CV33	sep1979-63-15+p149	-	-
+1 CCNN Div	Axis	Italian Blackshirt	1 CCNN	s03-r05-c07	D	C4218	-	-	-	60.31	-	-
+I(M)	Axis	Italian	I(M)	s02-r06-c05	D	C4218	Aresca/LTC	1 CCNN Div	-	60.31	-	-
+1 Libyan Div	Axis	Italian	1 Libyan	s02-r02-c04,s02-r02-c05,s02-r03-c03,s02-r03-c04	D	C4020	-	-	-	60.31	-	-
+2nd Libyan Infantry HQᴱ	Axis	Italian	2 Libyan	s02-r03-c05	D	C3920	-	-	N	60.31+p148-r1+s02-libyan+p169	b	1
+3rd Libyan Regt HQ	Axis	Italian	3 Libyan	s02-r03-c06	D	C3920	2nd Libyan Infantry HQᴱ	2nd Libyan Infantry HQᴱ	1 × 65/17	60.31+p148-r2+s02-libyan+p169	h	1
+II Libyan Bn	Axis	Italian	II/3L	s02-r03-c08	D	C3920	3rd Libyan Regt HQ	3rd Libyan Regt HQ	N	60.31+p148-r3+s02-libyan+p169	x	5
+VI Libyan Bn	Axis	Italian	VI/3L	s02-r03-c09	D	C3920	3rd Libyan Regt HQ	3rd Libyan Regt HQ	N	60.31+p148-r4+s02-libyan+p169	x	5
+VII Libyan Bn	Axis	Italian	VII/3L	s02-r03-c10	D	C3920	3rd Libyan Regt HQ	3rd Libyan Regt HQ	N	60.31+p148-r5+s02-libyan+p169	x	5
+4th Libyan Regt HQ	Axis	Italian	4 Libyan	s02-r03-c07	D	C3920	2nd Libyan Infantry HQᴱ	2nd Libyan Infantry HQᴱ	1 × 65/17 Gun	60.31+p148-r6+s02-libyan+p169	h	1
+XIV Libyan Bn	Axis	Italian	XIV/4L	s02-r04-c01	D	C3920	4th Libyan Regt HQ	4th Libyan Regt HQ	N	60.31+p148-r7+s02-libyan+p169	x	5
+XV Libyan Bn	Axis	Italian	XV/4L	s02-r04-c02	D	C3920	4th Libyan Regt HQ	4th Libyan Regt HQ	N	60.31+p148-r8+s02-libyan+p169	x	5
+XVI Libyan Bn	Axis	Italian	XVI/4L	s02-r04-c03	D	C3920	4th Libyan Regt HQ	4th Libyan Regt HQ	N	60.31+p148-r9+s02-libyan+p169	x	5
+2nd Libyan Artillery Regt	Axis	Italian	2 Libyan	s02-r04-c04	D	C3920	2nd Libyan Infantry HQᴱ	2nd Libyan Infantry HQᴱ	9 × 75/27 Gun, 3 × 100/17 Howitzer	60.31+p148-r10+s02-libyan+p170	jj	12
+IX(L)	Axis	Italian	IX(L)	s02-r06-c10	D	C3920	Trvli/LTC	2nd Libyan Infantry HQᴱ	9 x CV33	60.31+p148-r11+p149-L11+catalog+p169	k	9
+Aresca Regt	Axis	Italian	Aresca	s02-r05-c10	D	C3919	LTC	-	-	60.31	-	-
+Maletti Div	Axis	Italian	Maletti	s02-r04-c05	D	C3617	-	-	-	60.31	-	-
+II(M)	Axis	Italian	II(M)	s02-r06-c09	D	C3617	Trvli/LTC	Maletti Div	-	60.31	-	-
+64 Catanzaro Div	Axis	Italian	64 Cat	s01-r03-c11	D	C4707	-	-	-	60.31	-	-
+4 CCNN Div	Axis	Italian Blackshirt	4 CCNN	s03-r07-c13	D	C4507	-	-	-	60.31	-	-
+Trivoli Regt	Axis	Italian	Trvli	s02-r06-c01	D	C4321	LTC	-	-	60.31	-	-
+Bardia Garrison	Axis	Italian	-	-	D	C4321	-	-	-	60.31	-	-
+Libyan Tank Command	Axis	Italian	LTC	s02-r05-c09	D	C4807	-	-	-	60.31	-	-
+Tobruk Garrison	Axis	Italian	-	-	D	C4807	-	-	-	60.31	-	-
+Benghazi Garrison	Axis	Italian	-	-	D	B4827?A4827	-	-	-	60.31+p155	-	-
+Libyan Parachute Regt	Axis	Italian	1 LibPar	s02-r02-c19	D	B5504	-	-	-	60.31	-	-
+Derna Garrison	Axis	Italian	-	-	D	B5925	-	-	-	60.31	-	-
+Mechili Garrison	Axis	Italian	Mechili	s02-r04-c19	D	B4921	-	-	-	60.31+p157	-	-
+Giaribub Garrison	Axis	Italian	Grbub	s02-r03-c20,s02-r04-c20,s02-r05-c11,s02-r08-c11,s02-r08-c19,s02-r09-c13	D	C1014	-	-	-	60.31+p157	-	-
+Scheferzen Garrison	Axis	Italian	Scfzm	s02-r04-c16	D	C3419	-	-	-	60.31+p157	-	-
+Fort Maddelena Garrison	Axis	Italian	FtMad	s02-r04-c17	D	C3019	-	-	-	60.31+p157	-	-
+el Grein Garrison	Axis	Italian	EGUG	s02-r04-c18	D	C1715	-	-	-	60.31+p157	-	-
+Benina Garrison	Axis	Italian	Benina	s02-r08-c18	D	A4829	-	-	-	60.31+p157	-	-
+Soluch Garrison	Axis	Italian	Soluch	s02-r07-c11,s02-r09-c12	D	A4130	-	-	-	60.31	-	-
+X Cp	Axis	Italian	X Cp	s02-r06-c20	D	A4130	-	-	-	60.31	-	-
+1/1AR	Axis	Italian	1/1AR	s02-r07-c08	D	Libya	-	-	-	60.31+sep1979-111	-	-
+2/1AR	Axis	Italian	2/1AR	s02-r07-c09	D	Libya	-	-	-	60.31+sep1979-111	-	-
+3/1AR	Axis	Italian	3/1AR	s02-r07-c10	D	Libya	-	-	-	60.31+sep1979-111	-	-
+4/1AR	Axis	Italian	4/1AR	s02-r08-c01	D	Libya	-	-	-	60.31+sep1979-111	-	-
+XXI Cp	Axis	Italian	XXICp	s02-r06-c12	D	Libya	-	-	-	60.31+sep1979-111	-	-
+XXVI Cp	Axis	Italian	XXVICp	s02-r06-c16	D	Libya	-	-	-	60.31+sep1979-111	-	-
+Saharan Det	Axis	Italian	Sahara	s02-r07-c01,s02-r07-c05,s02-r07-c07	D	C0716+3	-	-	-	60.31	-	-
+XVIIILib	Axis	Italian	XVIIILib	s02-r03-c14	D	A/B	-	-	-	60.31+p158+p159	-	-
+XXXIILib	Axis	Italian	XXXIILib	s02-r03-c15	D	A/B	-	-	-	60.31+p158+p159	-	-
+147	Axis	Italian	147	s02-r07-c17	D	A/B	-	-	-	60.31+p158+p159	-	-
+131	Axis	Italian	131	s02-r07-c18	D	A/B	-	-	-	60.31+p158+p159	-	-
+2/24	Axis	Italian	2/24	s02-r07-c19	D	A/B	-	-	-	60.31+p158+p159	-	-
+5/1	Axis	Italian	5/1	s02-r07-c20	D	A/B	-	-	-	60.31+p158+p159	-	-
+6 GaF	Axis	Italian	6 GaF	s02-r07-c12	D	A/B	-	-	-	60.31+p158+p159	-	-
+16 GaF	Axis	Italian	16 GaF	s02-r07-c13	D	A/B	-	-	-	60.31+p158+p159	-	-
+22 GaF	Axis	Italian	22 GaF	s02-r07-c14	D	A/B	-	-	-	60.31+p158+p159	-	-
+42 GaF	Axis	Italian	42 GaF	s02-r07-c15	D	A/B	-	-	-	60.31+p158+p159	-	-
+350 GaF	Axis	Italian	350 GaF	s02-r07-c16	D	A/B	-	-	-	60.31+p158+p159	-	-
+2 CCNN Div	Axis	Italian Blackshirt	2 CCNN	s03-r05-c11	D	Tripoli	-	-	-	60.31	-	-
+XXII Cp	Axis	Italian	XXIICp	s02-r06-c13	D	Tripoli	-	-	-	60.31	-	-
+XXIII Cp	Axis	Italian	XXIIICp	s02-r06-c14	D	Tripoli	-	-	-	60.31	-	-
+250th Legion HQ	Axis	Italian Blackshirt	250Lgn	s03-r06-c16	D	Tripoli	-	-	N	60.31+p160	-	-
+81st Infantry Bn	Axis	Italian Blackshirt	81	s03-r06-c17	D	Tripoli	250Lgn	-	N	60.31+p160	-	-
+156th Infantry Bn	Axis	Italian Blackshirt	156	s03-r06-c18	D	Tripoli	250Lgn	-	N	60.31+p160	-	-
+158th Infantry Bn	Axis	Italian Blackshirt	158	s03-r06-c19	D	Tripoli	250Lgn	-	N	60.31+p160	-	-
+203rd Machinegun Bn	Axis	Italian Blackshirt	203	s03-r07-c11,s03-r07-c12	D	Tripoli	-	-	N	60.31+p160	-	-
+214th Artillery Regt	Axis	Italian Blackshirt	214	s03-r06-c20	D	Tripoli	-	-	6 x 75/18 Gun-Howitzer, 3 x 100/17 Howitzer	60.31+p160	-	-
+203rd Engineer Bn	Axis	Italian Blackshirt	203	s03-r07-c11,s03-r07-c12	D	Tripoli	-	-	N	60.31+p160	-	-
+4/10 Army	Axis	Italian	4/10Army	s02-r03-c13	D	Tripolitania	-	-	-	60.31	-	-
+2nd Scots Guards	Commonwealth	British	2SctGds	s07-r06-c11	D	C4131	-	-	-	60.41+p126	-	-
+31st Field Arty Regt	Commonwealth	Indian	31 Fld	s08-r07-c20	D	C4131	4 In	-	6 x 18-pounder	60.41+p126	-	-
+1st Coy French Motor Marines	Commonwealth	Allied	1FMtMr	s05-r08-c14	D	C3926	-	-	-	60.41+p132	-	-
+3rd Coldstream Gds	Commonwealth	British	3CldGds	s07-r05-c19	D	C3922	-	-	-	60.41+p117	-	-
+1st Kings Royal Rifle Corps	Commonwealth	British	1 KRRC	s07-r04-c05	D	C3922	7Spt/7	-	N	60.41+p117	-	-
+4th RHA	Commonwealth	British	4 RHA	s07-r04-c09	D	C3922	7Spt/7	-	6 x 18/25-pounders	60.41+p117	-	-
+7th Medium Arty Regt	Commonwealth	British	7 Med	s07-r08-c16	D	C3922	-	-	-	60.41+p117	-	-
+1st Royal Northumberland Fusiliers	Commonwealth	British	1 RNF	s07-r06-c15	D	C3721	-	-	N	60.41+p122	-	-
+3rd RHA	Commonwealth	British	3 RHA	s07-r04-c08	D	C3721	7Spt/7	-	6 x 2-pounders	60.41+p117	-	-
+1st RTR	Commonwealth	British	1 RTR	s07-r04-c03	D	C3520	7/7	-	7 x A9	60.41+p117	-	-
+2nd Rifle Bde	Commonwealth	British	2RflBde	s07-r04-c06	D	C3320	7Spt/7	-	N	60.41+p117	-	-
+11th Hus	Commonwealth	British	11 Hus	s07-r04-c07	D	C3020	7Spt/7	-	-	60.41+p117	-	-
+Matruh Garrison	Commonwealth	British	Selby	s07-r06-c13	D	D3714	-	-	-	60.41+p121	-	-
+1 Essex	Commonwealth	British	1 Essex	s07-r04-c11	D	D3714	23/70	Matruh Garrison	-	60.41+p121	-	-
+1st Durham Lt Inf	Commonwealth	British	1 DurLt	s07-r04-c12	D	D3714	23/70	Matruh Garrison	-	60.41+p121	-	-
+1st South Stafforshires	Commonwealth	British	1SoStff	s07-r05-c20	D	D3714	-	Matruh Garrison	-	60.41+p121	-	-
+1st Buffs	Commonwealth	British	1 Buffs	s07-r06-c12	D	D3714	Matruh Garrison	-	N	60.41+p121+p122+sep1979-010	-	-
+1st Hampshire	Commonwealth	British	1 Hamp	s07-r06-c14	D	D3714	Matruh Garrison	-	N	60.41+p121+p122+sep1979-010	-	-
+7th Armored Division	Commonwealth	British	7	s07-r03-c06,s07-r03-c08	D	D3612	-	-	1 x Mark VI Light	60.41+p117	-	-
+4th Armored Bde HQ	Commonwealth	British	4	s07-r03-c07	D	D3612	7	-	1 x Mark VI Light	60.41+p117	-	-
+6th Royal Tank Regt	Commonwealth	British	6 RTR	s07-r04-c01	D	D3612	4/7	-	10 x Mark VI Lights	60.41+p117	-	-
+7th Queens Own Hussars	Commonwealth	British	7 Hus	s07-r04-c02	D	D3612	4/7	-	10 x Mark VI Lights	60.41+p117	-	-
+7th Armored Bde HQ	Commonwealth	British	7	s07-r03-c06,s07-r03-c08	D	D3612	7	-	1 x A9	60.41+p117	-	-
+8th Hussars	Commonwealth	British	8 Hus	s07-r04-c04	D	D3612	7/7	-	-	60.41+p117	-	-
+7th Support Group HQ	Commonwealth	British	7 Spt	s07-r03-c09	D	D3612	7	-	N	60.41+p117	-	-
+4th Indian Division	Commonwealth	Indian	4 In	s08-r01-c01	D	D3615	-	-	-	60.41	-	-
+16th Inf Bde	Commonwealth	British	16	s07-r03-c12,s07-r10-c12	D	E1829	70	-	-	60.41	-	-
+2nd New Zealand Division	Commonwealth	New Zealand	2 NZ	s05-r05-c11	D	E3613,E3714	-	-	-	60.41	-	-
+4th NZ Bde	Commonwealth	New Zealand	4 NZ	s05-r05-c12	D	E3613,E3714	2 NZ	-	-	60.41	-	-
+27th NZ MG Bn	Commonwealth	New Zealand	27 NZ	s05-r09-c13	D	E3613,E3714	2 NZ	-	-	60.41	-	-
+2nd NZ Cavalry	Commonwealth	New Zealand	2NZ Cv	s05-r09-c12	D	E3613,E3714	2 NZ	-	-	60.41	-	-
+4th NZ FIeld Arty Regt	Commonwealth	New Zealand	4NZ Fld	s05-r10-c11	D	E3613,E3714	2 NZ	-	-	60.41	-	-
+6th Australian Division	Commonwealth	Australian	6 Aus	s08-r07-c07	D	E1730,E1829,E1830,E1930,E1931,E1430	-	-	-	60.41	-	-
+8th Field Arty Regt	Commonwealth	British	8 Fld	s07-r07-c18	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127	-	-
+1st Welch	Commonwealth	Indian	1 Wich	s08-r08-c03	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127	-	-
+1st Cheshire MG Bn	Commonwealth	British	1 Ches	s07-r06-c16	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127	-	-
+2nd King’s Own Ryl Regt	Commonwealth	British	2 KOR	s07-r03-c20	D	E1730,E1829,E1830,E1930,E1931	-	-	-	60.41+p127	-	-
+8th Medium Arty Regt	Commonwealth	British	8 Med	s07-r07-c14	D	D/E	-	-	-	60.41	-	-
+65th Anti-tank Regt	Commonwealth	British	65	s07-r09-c19	D	D/E	-	-	-	60.41	-	-
+149th Anti-Tank Regt	Commonwealth	British	149	s07-r10-c13	D	D/E	-	-	-	60.41	-	-
+9th Heavy AA	Commonwealth	British	9 HAA	s08-r02-c10	D	D/E	-	-	-	60.41	-	-
+15th Light AA	Commonwealth	British	15 LAA	s07-r10-c17	D	D/E	-	-	-	60.41	-	-
+57th Light AA	Commonwealth	British	57 LAA	s07-r10-c18	D	D/E	-	-	-	60.41	-	-
+Polish Bde	Commonwealth	Allied	Polish	s05-r07-c18	3/1	-	-	-	-	p114-L5	-	-
+2 RTR	Commonwealth	British	2 RTR	s07-r05-c17	3/2	-	-	-	-	p114-L6	-	-
+7 RTR	Commonwealth	British	7 RTR	s07-r05-c18	3/2	-	-	-	-	p114-L6	-	-
+6th NZ Field Arty Regt	Commonwealth	New Zealand	6NZ Fld	s05-r10-c12	3/2	-	2 NZ	-	-	p114-L6	-	-
+1st Field Arty Regt	Commonwealth	Indian	1 Fld	s08-r07-c19	3/3	-	4 In	-	-	p114-L8	-	-
+3rd Hussars	Commonwealth	British	3 Hus	s07-r05-c16	3/4	-	7	-	-	p114-L9	-	-
+7th Indian Bde	Commonwealth	Indian	7 In	s08-r01-c04	1/5	-	4 In	-	-	p114-L10	-	-
+6th NZ Bde	Commonwealth	New Zealand	6 NZ	s05-r05-c13	3/6	-	2 NZ	-	-	p114-L11	-	-
+2/2 Aus Field Arty	Commonwealth	Australian	2/2AFld	s08-r08-c14	1/7	-	6 Aus	-	-	p114-L12	-	-
+11th Czech Bn	Commonwealth	Allied	11 Czch	s05-r08-c16	3/8	-	-	-	-	p114-L13	-	-
+19 Aus Bde	Commonwealth	Australian	19Aus	s08-r07-c10	2/9	-	6 Aus	-	-	p114-L14	-	-
+2/1 Aus Field Arty	Commonwealth	Australian	2/1AFld	s08-r08-c13	1/11	-	6 Aus	-	-	p114-L17	-	-

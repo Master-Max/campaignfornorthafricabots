@@ -1,15 +1,17 @@
 """Rebuild the bounded full-campaign land opening: python -m campaign.campaign_setup."""
 import csv
+import hashlib
 import json
 import re
 from collections import defaultdict
 from pathlib import Path
 
-from campaign import export_roster, september_formations
+from campaign import chart_readings, export_roster, september_formations
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = ROOT / "engine/fixtures"
-HEADER = "record side faction label candidates arrives location formation attached_to toe source".split()
+HEADER = ("record side faction label candidates arrives location formation attached_to toe source "
+          "code deployed_toe").split()
 
 
 def table(rows):
@@ -34,6 +36,55 @@ def matruh_assignments(addenda, headquarters, infantry):
         if sum(line.replace("Ist Buffs", "1st Buffs") == expected for line in lines) != 1:
             raise ValueError(f"recheck {name} with OA p122")
         yield name, label
+
+
+def pescatori(axis, tank_command):
+    """§§4.25, 4.45 and 60.31. Historical attachments before any §59.2 regrouping."""
+    packet = (ROOT / "data/counters/readings/s02-libyan/assessment.json").read_bytes()
+    if hashlib.sha256(packet).hexdigest() != "0300e75e4e43f687f121ea41410584f98e74a21e46d866ee221a48ea882bbef2":
+        raise ValueError("recheck Libyan front assignments")
+    division = json.loads(packet)["pescatori"]
+    tank = division["catalog_only"]
+    ltc = [" ".join(line.split()) for line in tank_command.splitlines()]
+    if ("C3920: 2 Libyan Div (I; Att: IX(L) [T; Tvl/LTC]; Trucks: 15 light, 15 medium." not in axis
+            or "Bardia (C4321): Trivoli Regt (T; LTC; Det: II(M) and IX(L))" not in axis
+            or len(ltc) < 11 or "Regt HQ Trvli " not in ltc[9]
+            or ltc[10] != "b IX(L) Tank Bn IX(L) k 9x CV33 D"):
+        raise ValueError("recheck IX(L) deployment, assignment and TOE against §60.31 and p149")
+
+    def checked_rows(case):
+        return chart_readings.load(root=ROOT, case=case, verify_source=False)[1][case]["rows"]
+
+    oa = checked_rows("4.44b Pescatori")
+    maxima = {r[1]: r[9].splitlines()[-1].strip("()") for r in checked_rows("4.46b C3920")}
+    names = {}
+    for front, cells in zip(division["paired"] + [tank], oa, strict=True):
+        note, unit, label, code, toe, arrives = cells
+        if (label, code, arrives) != (front["designation"], front["code"], "D"):
+            raise ValueError(f"recheck Pescatori row {front['row']}")
+        source = "60.31+p148-r" + front["row"]
+        if front is tank:
+            # Blank on Pescatori. Its separate p149 entry supplies both values.
+            if (note, code, toe) != ("a", "", ""):
+                raise ValueError("recheck IX(L) attachment")
+            name, code, toe = label, "k", "9 x CV33"
+            parent, host = "Trvli/LTC", names[front["attached_to"]]
+            source += "+p149-L11+catalog"
+        else:
+            name = unit.strip()
+            parent = host = names[front["assigned_to"]] if front["assigned_to"] else "-"
+            source += "+s02-libyan"
+        names[front["id"]] = name
+        # N means maximum. Each listed weapon point is counted once, including
+        # the two different guns in the single artillery regiment.
+        strength = maxima[code] if toe == "N" else str(sum(
+            int(item.split()[0]) for item in toe.split(", ")))
+        if strength != maxima[code]:
+            raise ValueError(f"recheck deployed TOE for {label}")
+        yield dict(name=name, label=label, location=division["setup_hex"], faction="Italian",
+                   source=source + ("+p170" if code == "jj" else "+p169"), arrives=arrives,
+                   formation=parent, host=host, toe=toe, code=code, deployed_toe=strength,
+                   front=front["id"], paired=front is not tank)
 
 
 def build():
@@ -61,9 +112,14 @@ def build():
     seen = set()
     matched = {}
 
-    def add(name, label, location, faction, source, arrives="D", formation="-", host="-", toe="-"):
+    def add(name, label, location, faction, source, arrives="D", formation="-", host="-", toe="-",
+            *, front=None, paired=False, code="-", deployed_toe="-"):
         side = "Axis" if faction.startswith("Italian") else "Commonwealth"
         ids = sorted(fronts[side, faction, label])
+        if front is not None:
+            if front not in ids or (not paired and ids != [front]):
+                raise ValueError(f"recheck catalog front: {name} {front}")
+            ids = [front]
         if name in seen or (label != "-" and not ids):
             raise ValueError(f"duplicate record or missing front: {name} {label}")
         seen.add(name)
@@ -72,7 +128,7 @@ def build():
                 raise ValueError(f"front already used: {name}")
             matched[ids[0]] = (side, faction, label, arrives, location, toe)
         rows.append([name, side, faction, label, ",".join(ids) or "-", arrives,
-                     location, formation, host, toe, source])
+                     location, formation, host, toe, source, code, deployed_toe])
 
     # The September tables supply identities even for same-label rows. The
     # row key, not a guessed physical front, distinguishes those units.
@@ -114,8 +170,9 @@ def build():
                               ("I(M)", "I(M)", None, "Aresca/LTC", "1 CCNN Div")])
     group("C4120", "C4120", [])
     group("C4020", "C4020", [("1 Libyan Div", "1 Libyan")])
-    group("C3920", "C3920", [("2 Libyan Div", "2 Libyan"),
-                              ("IX(L)", "IX(L)", None, "Trvli/LTC", "2 Libyan Div")])
+    group("C3920", "C3920", [])
+    for component in pescatori(axis, (ROOT / "data/charts/text/149.txt").read_text()):
+        add(**component)
     group("C3919", "C3919", [("Aresca Regt", "Aresca", None, "LTC")])
     group("C3918", "C3918", [])
     group("C3617", "C3617", [("Maletti Div", "Maletti"),

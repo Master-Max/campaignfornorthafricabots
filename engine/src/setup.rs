@@ -59,12 +59,17 @@ pub struct Record {
     pub formation: Option<&'static str>,
     /// Keyed by record name, even when the host's physical id is unresolved.
     pub attached_to: Option<&'static str>,
+    /// Printed OA entry, retaining N even when the maximum has been checked.
     pub toe: Option<&'static str>,
     pub source: &'static str,
+    /// Selected Unit Characteristics Chart ID and initial TOE points.
+    /// Neither a rated movement allowance nor independent deployment follows.
+    pub code: Option<&'static str>,
+    pub deployed_toe: Option<u16>,
 }
 
 impl Record {
-    /// Even a sole matching front is provisional.
+    /// A sole candidate can still be provisional. See the row's source.
     pub fn front(&self) -> Option<&'static str> {
         match self.candidates.as_slice() {
             [id] => Some(id),
@@ -199,12 +204,12 @@ impl Setup {
         let mut names = BTreeSet::new();
         let mut ids = BTreeSet::new();
         let mut lines = land.lines();
-        if lines.next() != Some("record\tside\tfaction\tlabel\tcandidates\tarrives\tlocation\tformation\tattached_to\ttoe\tsource") {
+        if lines.next() != Some("record\tside\tfaction\tlabel\tcandidates\tarrives\tlocation\tformation\tattached_to\ttoe\tsource\tcode\tdeployed_toe") {
             return Err(InvalidFixture);
         }
         for line in lines {
             let fields: Vec<_> = line.split('\t').collect();
-            let [name, side, faction, label, raw, arrives, place, formation, host, toe, source] =
+            let [name, side, faction, label, raw, arrives, place, formation, host, toe, source, code, deployed_toe] =
                 fields[..]
             else {
                 return Err(InvalidFixture);
@@ -231,6 +236,14 @@ impl Setup {
             {
                 return Err(InvalidFixture);
             }
+            let code = optional(code);
+            let deployed_toe = optional(deployed_toe).map(number).transpose()?;
+            if code.is_some() != deployed_toe.is_some()
+                || deployed_toe == Some(0)
+                || code.is_some() && (toe == "-" || arrives != "D" || candidates.len() != 1)
+            {
+                return Err(InvalidFixture);
+            }
             let record = Record {
                 name,
                 side,
@@ -243,6 +256,8 @@ impl Setup {
                 attached_to: optional(host),
                 toe: optional(toe),
                 source,
+                code,
+                deployed_toe,
             };
             if !names.insert(name) || record.front().is_some_and(|id| !ids.insert(id)) {
                 return Err(Duplicate);
@@ -253,17 +268,19 @@ impl Setup {
             if r.front().is_none() && r.candidates.iter().any(|id| ids.contains(id)) {
                 return Err(Duplicate);
             }
-            if let Some(host) = r.attached_to {
-                if !matches!(r.placement, Placement::Hex(_))
-                    || !records.iter().any(|h| {
-                        h.name == host
-                            && h.side == r.side
-                            && h.placement == r.placement
-                            && h.attached_to.is_none()
-                    })
-                {
+            // §§4.25 and 19.14 allow a battalion's host to be attached in turn.
+            // Every link must stay within one owner's hex and reach a root.
+            let mut chain = BTreeSet::new();
+            let mut next = r.attached_to;
+            while let Some(host) = next {
+                if !matches!(r.placement, Placement::Hex(_)) || !chain.insert(host) {
                     return Err(InvalidFixture);
                 }
+                next = records
+                    .iter()
+                    .find(|h| h.name == host && h.side == r.side && h.placement == r.placement)
+                    .ok_or(InvalidFixture)?
+                    .attached_to;
             }
         }
         let mut pools = Vec::new();
@@ -301,7 +318,7 @@ impl Setup {
             }
             pools.push(pool);
         }
-        if records.len() != 152 || pools.len() != 25 {
+        if records.len() != 161 || pools.len() != 25 {
             return Err(InvalidFixture);
         }
         Ok(Self {
@@ -521,7 +538,7 @@ mod tests {
         let replay = Setup::opening().unwrap();
         let roster = Roster::opening().unwrap();
         for (side, total, singles, deferred, trucks) in
-            [(Axis, 97, 77, 14, 13), (Commonwealth, 55, 52, 12, 12)]
+            [(Axis, 106, 87, 14, 13), (Commonwealth, 55, 52, 12, 12)]
         {
             let seat = setup.seat(side);
             assert!(seat.owned().eq(replay.seat(side).owned()));
@@ -554,6 +571,58 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn c3920_owner_sees_eleven_records_represented_by_one_division() {
+        let setup = Setup::opening().unwrap();
+        let owner = setup.seat(Axis);
+        let other = setup.seat(Commonwealth);
+        let here = Placement::Hex("C3920");
+        let hq = owner.find("s02-r03-c05").unwrap();
+        let third = owner.find("s02-r03-c06").unwrap();
+        let fourth = owner.find("s02-r03-c07").unwrap();
+        assert_eq!(hq.label, Some("2 Libyan"));
+        assert_eq!(third.label, Some("3 Libyan"));
+        assert_eq!(fourth.label, Some("4 Libyan"));
+        assert_eq!(owner.owned().filter(|r| r.placement == here).count(), 11);
+        assert_eq!(owner.find("s02-r02-c06"), Err(Error::Unknown)); // Sibille
+        for (id, code, strength, parent) in [
+            ("s02-r03-c05", "b", 1, None),
+            ("s02-r03-c06", "h", 1, Some(hq.name)),
+            ("s02-r03-c08", "x", 5, Some(third.name)),
+            ("s02-r03-c09", "x", 5, Some(third.name)),
+            ("s02-r03-c10", "x", 5, Some(third.name)),
+            ("s02-r03-c07", "h", 1, Some(hq.name)),
+            ("s02-r04-c01", "x", 5, Some(fourth.name)),
+            ("s02-r04-c02", "x", 5, Some(fourth.name)),
+            ("s02-r04-c03", "x", 5, Some(fourth.name)),
+            ("s02-r04-c04", "jj", 12, Some(hq.name)),
+            ("s02-r06-c10", "k", 9, Some(hq.name)),
+        ] {
+            let r = owner.find(id).unwrap();
+            assert_eq!((r.placement, r.arrives), (here, "D"));
+            assert_eq!((r.code, r.deployed_toe), (Some(code), Some(strength)));
+            assert_eq!(r.attached_to, parent);
+            if code == "k" {
+                assert_eq!((r.formation, r.toe), (Some("Trvli/LTC"), Some("9 x CV33")));
+                assert!(r.source.contains("+p149-L11+catalog+"));
+            } else {
+                assert_eq!(r.formation, parent);
+                assert!(r.source.contains("+s02-libyan+"));
+            }
+            assert_eq!(owner.choose_city(id, "C3920"), Err(Error::NotCityChoice));
+            assert_eq!(other.find(id), Err(Error::Unknown));
+        }
+        assert_eq!(
+            owner.owned().filter(|r| r.label == Some("IX(L)")).count(),
+            1
+        );
+        let mut pools = owner.first_line().filter(|p| p.location == here);
+        let pool = pools.next().unwrap();
+        assert_eq!((pool.light, pool.medium, pool.heavy), (15, 15, 0));
+        assert!(pools.next().is_none());
+        assert!(!other.first_line().any(|p| p.location == here));
     }
 
     #[test]
@@ -723,6 +792,11 @@ mod tests {
             ("D\tC3918", "D\t-"),
             ("D\tC3918", "D\tC9999"),
             ("D\tC3918", "D\tC4120"),
+            // Nested hosts still forbid a cycle or attachment across hexes.
+            ("C3920\t-\t-\tN", "C3920\t-\tVI Libyan Bn\tN"),
+            ("C3920\t3rd Libyan Regt HQ", "C4020\t3rd Libyan Regt HQ"),
+            ("+p169\tx\t5", "+p169\t-\t5"),
+            ("+p169\tx\t5", "+p169\tx\t0"),
             ("D\tD3714", "D\tTripoli"),
             ("E3613,E3714", "E3613,E3613"),
             ("\tMatruh Garrison\t", "\t1 Essex\t"),

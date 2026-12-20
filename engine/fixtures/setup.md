@@ -2,13 +2,21 @@
 
 The full §64.2–4 campaign begins on GT 1, OpStage 1 with Italian initiative through GT 1. This is a bounded opening for the full logistics rules. It excludes March 1941 and the §60.9 abstraction. No review or gate status changes.
 
-| Owner | Land records | One provisional front | Multiple fronts | Unexpanded group | Deferred (included) |
+| Owner | Land records | One front | Multiple fronts | Unexpanded group | Deferred (included) |
 |---|---:|---:|---:|---:|---:|
-| Axis | 97 | 77 | 16 | 4 | 14 |
+| Axis | 106 | 87 | 15 | 4 | 14 |
 | Commonwealth | 55 | 52 | 3 | 0 | 12 |
-| Total | 152 | 129 | 19 | 4 | 26 |
+| Total | 161 | 139 | 18 | 4 | 26 |
 
-These counts measure the selected records, not all units in the campaign. Of 126 opening records, 80 have a fixed hex, 11 a box, 10 a city choice, 24 an area restriction and one a disputed location. Of the 129 provisional matches, 64 have a fixed hex, including attached units. No count establishes independent movement or stacking strength.
+Of 135 opening records, 89 have a fixed hex, 11 a box, 10 a city choice, 24 an area restriction and one a disputed location. Of the 139 sole matches, 74 have a fixed hex, including attached units. Ten matches have paired guide and front readings at C3920. The remaining 129 are provisional. No count establishes independent movement or stacking strength.
+
+## C3920 at GT1 Stage 1
+
+The Axis seat can look up the [ten Pescatori fronts](../../data/counters/readings/s02-libyan/assessment.json) and one extra attachment in the [opening roster](libyan-opening.md). The division HQ `s02-r03-c05` and artillery regiment `s02-r04-c04` both read `2 Libyan`. The other regiment with that label, `s02-r02-c06`, belongs to Sibille at C4020 and is outside this expansion.
+
+For the ten [p. 148 entries](../../data/chart-readings/p148/assessment.json), `formation` names the immediate assigned parent under §4.45. The independent division HQ has none. Before any §59.2 regrouping, §4.25 attaches the six battalions to their respective regimental HQs and both HQs and artillery to the division. The separate `attached_to` field follows these links under §19.14. IX(L) retains `Trvli/LTC` as its assignment and attaches directly to the division. Its `catalog` front remains provisional. The [p. 149 extract, line 11](../../data/charts/text/149.txt) supplies the nine CV33s missing from the attachment row. The Bardia detachment adds no second tank unit.
+
+All eleven records start under **one** division counter. One unassigned pool at C3920 holds 15 Light and 15 Medium points. The two appended columns `code` and `deployed_toe` record the [checked unit codes and strengths on pp. 169–170](../../data/chart-readings/p169/assessment.json) while preserving literal N and the printed weapon lists. Each infantry battalion has five points. Each regimental HQ has one 65/17 and the artillery regiment holds nine 75/27 and three 100/17 together. The division HQ has one point. Other rows retain dashes in both new columns. This setup grants no separate deployment, movement, truck duty, tank CPA or augmentation.
 
 ## Reproduce
 
@@ -30,7 +38,7 @@ The §60.41 matrix has 36 allowed and 44 disallowed pairs across ten sole provis
 
 ## Resolve before extending play
 
-1. Compare same-label pieces against guide parent, symbol and stripe evidence. Keep the nine September duplicate-label rows open, including the 102 Trn conflicts. Check both Libyan division HQs, both 203s, the two British 7s, 16 Brigade and the Saharan, Soluch and Giaribub groups. Expand the latter groups from pp154 and 157 before assigning their individual counters. [P160](../../data/charts/text/160.txt) denies a divisional HQ for 3 CCNN, so its seven constituent records appear instead.
+1. Compare same-label pieces against guide parent, symbol and stripe evidence. Keep the nine September duplicate-label rows open, including the 102 Trn conflicts. Check the 1st Libyan division HQ, IX(L), both 203s, the two British 7s, 16 Brigade and the Saharan, Soluch and Giaribub groups. Expand the latter groups from pp154 and 157 before assigning their individual counters. [P160](../../data/charts/text/160.txt) denies a divisional HQ for 3 CCNN, so its seven constituent records appear instead.
 2. Expand the four remaining garrison groups from [p155](../../data/charts/text/155.txt) and [p156](../../data/charts/text/156.txt). Resolve B4827 in §60.31 versus A4827 in p155 and the register before placing Benghazi or its dump. Reconcile Aresca's “except XX” with [p149](../../data/charts/text/149.txt) before assigning additional tank battalions. The “Anywhere in Libya” line repeats XXI Cp and 4/1AR. One of each is retained pending comparison with p159 and September item 111, which mentions only XXI Cp.
 3. Check additional OA and reinforcement rows against both tracks. Current pages are extracted readings, including OCR. Formation membership is partial. The 7th Armored group at D3612 excludes the six named detachments under §60.41 and the later 7 Mtr redesignation. At D3714, §60.41 lists the Selby HQ with three attachments. [September 010](../../data/external/sep1979-crosswalk.json) assigns 1st Buffs and 1st Hampshire to the Matruh Garrison at setup despite the [p121](../../data/charts/text/121.txt) prohibition on assignments. [P122](../../data/charts/text/122.txt) lists both as unassigned with D and N. The two amendments use the formation field only. Neither attachment nor movement permission follows from this assignment. The HQ movement restriction remains for downstream rules. The 6th Australian Division starts in training with the three listed exclusions deferred.
 4. Integrate area geography, stacking, regrouping, truck assignment, second/third lines, loaded supplies, mobile and dummy dump restrictions, repairs, broken vehicles and Autoblinda options. Air, fleet, shipping, convoy planning, subsequent schedules and victory require separate work. Preserve September items 109–113 and settle the fleet text before using it.
