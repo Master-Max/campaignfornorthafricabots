@@ -14,7 +14,7 @@
 use crate::{
     allowance::{Action, Allowance},
     breakdown,
-    equipment::{Bar, Tank},
+    equipment::{MovementRatings, Tank},
     fuel,
     full_clock::{FullClock, Input, Required, Stage, Work},
     geography::EntryCost,
@@ -134,6 +134,9 @@ pub struct Reject;
 pub struct CampaignRoute {
     clock: FullClock,
     setup: Setup,
+    // Bound to this opening. Seat issuance checks the complete clock,
+    // and replay derives the ratings anew from the trusted inputs.
+    ratings: MovementRatings,
     record: Option<Record>,
 }
 
@@ -162,7 +165,7 @@ impl CampaignRoute {
                 Stage::Second => 2,
                 Stage::Third => 3,
             };
-        let ratings = u.model.ratings(v.date);
+        let ratings = u.model.movement(v.date).ok_or(Error::InvalidSetup)?;
         if !setup.final_mover
             || !setup.no_reaction
             || setup.otherwise_clear[0] == setup.otherwise_clear[1]
@@ -187,10 +190,11 @@ impl CampaignRoute {
         {
             return Err(Error::InvalidSetup);
         }
-        tank(u, ratings.fuel_rate).map_err(|_| Error::InvalidSetup)?;
+        tank(u, ratings).map_err(|_| Error::InvalidSetup)?;
         Ok(Self {
             clock: *clock,
             setup,
+            ratings,
             record: None,
         })
     }
@@ -231,8 +235,8 @@ impl CampaignRoute {
     }
 }
 
-fn tank(unit: &Unit, rate: u32) -> Result<fuel::Tank, fuel::Error> {
-    let capacity = fuel::capacity(unit.allowance.basic_cp().into(), rate, unit.tank.mobile)?;
+fn tank(unit: &Unit, ratings: MovementRatings) -> Result<fuel::Tank, fuel::Error> {
+    let capacity = fuel::capacity(ratings.cpa, ratings.fuel_rate, unit.tank.mobile)?;
     fuel::Tank::new(capacity, unit.onboard)
 }
 
@@ -278,11 +282,11 @@ impl Seat<'_> {
 
         // §§49.13–16, September 097–098. Provisional whole groups once
         // for the entire segment, excluding earlier nonmovement CP.
-        let ratings = u.model.ratings(self.clock.view().date);
+        let ratings = self.route.ratings;
         let spent_fp = movement::quote(&[cost.half_cp], ratings.fuel_rate, u.tank.mobile)
             .map_err(|_| Reject)?
             .fuel;
-        let mut onboard = tank(u, ratings.fuel_rate).map_err(|_| Reject)?;
+        let mut onboard = tank(u, ratings).map_err(|_| Reject)?;
         match &order.source {
             Source::Onboard => onboard
                 .pay(&u.hex, spent_fp, fuel::Payment::Onboard)
@@ -313,10 +317,7 @@ impl Seat<'_> {
         };
         let movement = (after.revision, Input::Complete(work));
         draft.apply(movement.0, movement.1).map_err(|_| Reject)?;
-        let Bar::Known(bar) = ratings.bar else {
-            return Err(Reject);
-        };
-        let stop = breakdown::Stage::new(bar, breakdown::Weather::Normal, u.tank.mobile)
+        let stop = breakdown::Stage::new(ratings.bar, breakdown::Weather::Normal, u.tank.mobile)
             .and_then(|s| s.stop(cost.half_bp))
             .map_err(|_| Reject)?;
         let column = stop.roll_column();
@@ -382,6 +383,10 @@ mod tests {
     const MIXED: [&str; 5] = ["C4120", "C4020", "C4019", "C3919", "C3918"];
 
     fn clock(first: Decision) -> FullClock {
+        clock_at(first, 1)
+    }
+
+    fn clock_at(first: Decision, turn: u8) -> FullClock {
         let mut clock = FullClock::new(Rulings {
             landing: Landing::ScheduledStage,
             axis_planning: Planning::Arrival,
@@ -394,22 +399,82 @@ mod tests {
             reaction: Reaction::NonPhasing,
             after_patrol: AfterPatrol::ExchangeRoles,
         });
-        // §64.4, GT1 Italian initiative. Unrelated work certified by host.
+        // §64.4, GT1 Italian initiative. Script Axis wins thereafter
+        // and certify unrelated work to reach later H.1 checkpoints.
         loop {
             let v = clock.view();
             let input = match v.required {
                 Required::DetermineInitiative => Input::Initiative(Axis),
                 Required::ChooseOrder(side) => Input::Decide(side, first),
+                Required::ChooseCycle(side) => Input::Decide(side, Decision::Finish),
                 Required::ArrangeOrganization => Input::Arrange(Segment::PRINTED),
                 Required::Joint(work) => {
                     clock.apply(v.revision, Input::Seal(Axis, work)).unwrap();
                     Input::Seal(Commonwealth, work)
                 }
-                Required::Host(Work::Movement { .. }) => return clock,
+                Required::Host(Work::Movement { .. }) if v.date.turn() == turn => return clock,
                 Required::Host(work) => Input::Complete(work),
                 _ => unreachable!(),
             };
             clock.apply(v.revision, input).unwrap();
+        }
+    }
+
+    #[test]
+    fn a10_order_replays_only_at_its_own_dated_opening() {
+        // §4.47 row 2 has no GT31 transition. The German §4.49 BAR*
+        // change must not alter this unit's fuel bill or check column.
+        let openings = [
+            clock_at(Decision::Second, 30),
+            clock_at(Decision::Second, 31),
+        ];
+        for (i, opening) in openings.into_iter().enumerate() {
+            let mut clock = opening;
+            let mut start = setup();
+            let ordinal = [88, 91][i]; // GT30/1, GT31/1
+            start.unit.allowance = Allowance::new(ordinal, 15, 0).unwrap();
+            let mut route = CampaignRoute::open(&clock, start.clone()).unwrap();
+            assert!(route.seat(&mut clock, Axis).is_none());
+            let intent = order(&clock);
+            let mut seat = route.seat(&mut clock, Commonwealth).unwrap();
+            assert_eq!(seat.view().unit.model, Tank::A10Cruiser);
+            let receipt = seat.submit(intent).unwrap();
+            assert_eq!(receipt.spent_fp, 4);
+            assert_eq!(receipt.after.unit.onboard, 2);
+            assert_eq!(receipt.after.unit.tank.broken, 1);
+            assert_eq!(receipt.after.usable_half_cp(), 0);
+            let record = route.record().unwrap();
+            assert_eq!(record.check.unwrap().column, 3);
+            assert_eq!(record.check.unwrap().raw_percent, 25);
+
+            let mut replay = opening;
+            CampaignRoute::replay(&mut replay, start.clone(), record).unwrap();
+            assert_eq!(replay, clock);
+            let mut other = openings[1 - i];
+            assert_eq!(
+                CampaignRoute::replay(&mut other, start.clone(), record).err(),
+                Some(Error::ReplayMismatch)
+            );
+            assert_eq!(other, openings[1 - i]);
+            for model in [
+                Tank::ChurchillII,
+                Tank::ValentineMkII,
+                Tank::PzIIIE,
+                Tank::M13_40,
+                Tank::Cv33,
+            ] {
+                start.unit.model = model;
+                let mut live = opening;
+                assert_eq!(
+                    CampaignRoute::open(&live, start.clone()).err(),
+                    Some(Error::InvalidSetup)
+                );
+                assert_eq!(
+                    CampaignRoute::replay(&mut live, start.clone(), record).err(),
+                    Some(Error::ReplayMismatch)
+                );
+                assert_eq!(live, opening);
+            }
         }
     }
 

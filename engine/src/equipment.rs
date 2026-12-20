@@ -58,7 +58,28 @@ pub struct Ratings {
     pub bar: Bar,
 }
 
+/// Inputs for one homogeneous movement order. A disputed BAR cannot
+/// supply a breakdown check, even when the fuel rate alone is known.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub(crate) struct MovementRatings {
+    pub cpa: u32,
+    pub fuel_rate: u32,
+    pub bar: Vehicle,
+}
+
 impl Tank {
+    pub(crate) fn movement(self, date: CampaignDate) -> Option<MovementRatings> {
+        let ratings = self.ratings(date);
+        let Bar::Known(bar) = ratings.bar else {
+            return None;
+        };
+        Some(MovementRatings {
+            cpa: ratings.cpa,
+            fuel_rate: ratings.fuel_rate,
+            bar,
+        })
+    }
+
     #[must_use]
     pub fn ratings(self, date: CampaignDate) -> Ratings {
         use Bar::Known;
@@ -134,6 +155,7 @@ mod tests {
             bar: Known(TankNeutral),
         };
         for turn in [1, 30] {
+            assert_eq!(PzIIIE.movement(date(turn)).unwrap().bar, TankRightOne);
             assert_eq!(
                 PzIIIE.ratings(date(turn)),
                 Ratings {
@@ -143,6 +165,7 @@ mod tests {
             );
         }
         for turn in [31, 111] {
+            assert_eq!(PzIIIE.movement(date(turn)).unwrap().bar, TankNeutral);
             assert_eq!(PzIIIE.ratings(date(turn)), corrected);
         }
     }
@@ -193,6 +216,7 @@ mod tests {
     fn non_german_bar_keeps_both_m13_readings_across_boundary() {
         for turn in [30, 31] {
             let d = date(turn);
+            assert_eq!(M13_40.movement(d), None);
             assert_eq!(Cv33.ratings(d).bar, Known(TankRightTwo));
             assert_eq!(
                 M13_40.ratings(d).bar,

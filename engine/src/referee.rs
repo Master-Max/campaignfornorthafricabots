@@ -1,6 +1,9 @@
 //! Trusted host API. Never expose the referee or its audit record to a client.
 
 use crate::breakdown::{Stage, Vehicle, Weather};
+use crate::calendar::CampaignDate;
+use crate::equipment::{self, MovementRatings};
+use crate::fuel;
 use crate::movement;
 use crate::protocol::{Move, Receipt, Reject, View, MAX_ID_BYTES, MAX_PATH_HEXES};
 use crate::protocol::{RepairEntry, StopReceipt, StopView, Tank};
@@ -22,29 +25,46 @@ pub enum TankProfile {
 }
 
 impl TankProfile {
-    // §4.47, PDF p. 138, rows 2, 13 and 4, columns 2, 9 and 10.
-    // September §§4.47, 21.12 and 49.1 leave these cells unchanged.
-    // All three models and the synthetic fixture share this basic CPA.
+    // Fixed budget of the synthetic fixture and legacy Land exercises.
     pub(crate) const BASIC_CPA: u32 = 15;
 
-    fn rate(self) -> u32 {
+    fn model(self) -> Option<equipment::Tank> {
         match self {
-            Self::Synthetic => 4,
-            Self::A10Cruiser => 2,
-            Self::ValentineMkII => 3,
-            Self::ChurchillII => 7,
+            Self::Synthetic => None,
+            Self::A10Cruiser => Some(equipment::Tank::A10Cruiser),
+            Self::ValentineMkII => Some(equipment::Tank::ValentineMkII),
+            Self::ChurchillII => Some(equipment::Tank::ChurchillII),
         }
+    }
+
+    // These component fixtures have no clock. All three §4.47 rows are
+    // invariant, so use opening ratings without inferring availability.
+    // CampaignRoute uses the actual model and live FullClock date.
+    fn fixture(self) -> MovementRatings {
+        match self.model() {
+            None => MovementRatings {
+                cpa: Self::BASIC_CPA,
+                fuel_rate: 4,
+                bar: Vehicle::TankNeutral,
+            },
+            Some(model) => model
+                .movement(CampaignDate::from_turn(1).unwrap())
+                .expect("known BAR for the three Commonwealth profiles"),
+        }
+    }
+
+    fn rate(self) -> u32 {
+        self.fixture().fuel_rate
     }
 
     fn capacity(self) -> u32 {
-        Self::BASIC_CPA / 5 * self.rate() // §49.14, exact for all four
+        let ratings = self.fixture();
+        fuel::capacity(ratings.cpa, ratings.fuel_rate, STRENGTH)
+            .expect("whole §49.14 capacity for each fixture")
     }
 
     fn bar(self) -> Vehicle {
-        match self {
-            Self::A10Cruiser => Vehicle::TankRightOne,
-            Self::Synthetic | Self::ValentineMkII | Self::ChurchillII => Vehicle::TankNeutral,
-        }
+        self.fixture().bar
     }
 }
 
@@ -103,7 +123,7 @@ impl Scenario {
         if !valid_id(origin) || !board.contains(origin) {
             return Err(SetupError::InvalidOrigin);
         }
-        if available_half_cp > TankProfile::BASIC_CPA * 2 {
+        if available_half_cp > profile.fixture().cpa * 2 {
             return Err(SetupError::BudgetAboveBasicCpa);
         }
         if onboard_fuel > profile.capacity() {
@@ -500,5 +520,28 @@ impl StopReferee {
             }
         }
         Ok(replay)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::calendar::LAST_TURN;
+
+    #[test]
+    fn clockless_profiles_match_their_equipment_throughout_the_campaign() {
+        use equipment::Tank as Model;
+        assert_eq!(TankProfile::Synthetic.model(), None);
+        for (profile, model) in [
+            (TankProfile::A10Cruiser, Model::A10Cruiser),
+            (TankProfile::ValentineMkII, Model::ValentineMkII),
+            (TankProfile::ChurchillII, Model::ChurchillII),
+        ] {
+            assert_eq!(profile.model(), Some(model));
+            for turn in 1..=LAST_TURN {
+                let date = CampaignDate::from_turn(turn).unwrap();
+                assert_eq!(Some(profile.fixture()), model.movement(date));
+            }
+        }
     }
 }
