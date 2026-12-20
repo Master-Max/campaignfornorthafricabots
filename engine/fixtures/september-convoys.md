@@ -38,3 +38,17 @@ The examples below test route and port legality given sufficient turn capacity. 
 - **Tobruk.** §60.7 (p. 79) says level 7. §55.3 lists a maximum of 5 and says Tobruk begins below that level. §§55.14 and 55.25 (pp. 74–75) give `1,700 × (5 − 3) ÷ 5 = 680` tons under the chart reading. The setup value exceeds the maximum. Keep the disagreement open and avoid using 680 as an unconditional boundary.
 - **Port interval and landing.** §55.3 states per stage, while §55.16 applies capacity across the turn. Item `sep1979-067` also mixes stage and turn and qualifies the chart's independent treatment of tonnage and stacking points. The examples avoid mixed traffic and stay within each port's limit even summed across the turn. Item `sep1979-084` on §41.65G describes all shipments as landed at convoy completion. §48 V.D and item `sep1979-106` allow staged arrivals. Whether landed cargo becomes usable before its assigned stage affects stores and fuel losses. Do not credit it twice.
 - **Replacement order window.** §48 V.D and §20.63 place planning in the arrival phase. The §20.63 addendum's example uses the schedule phase. Both require advance planning distinct from the one-turn convoy roll. These cases do not select a replacement order window.
+
+## 2026-12-19 · Post-verification capacity results
+
+The [separate §56.5 assessment](../../data/chart-readings/p179/capacity-assessment.json) at `7cd183d` resolves the total-capacity check above. Both readers agree on [row B and the rounding note](../../data/chart-readings/p179/capacity-a.json). Add 7,000 tons to 1,500 tons times the die, then round the sum upward to a multiple of 1,000 tons.
+
+| Arrival | Die | Before rounding | Allowance | Unused after the original plan |
+| --- | ---: | ---: | ---: | ---: |
+| GT1 | 1 | 8,500 | 9,000 | 6,500 |
+| GT2 | 2 | 10,000 | 10,000 | 8,900 |
+| GT3 | 3 | 11,500 | 12,000 | 10,000 |
+
+**Overall limit across lanes.** As an alternative GT3 plan, replace both original entries. In stage 1 send 10,000 stores points via lane `2` to Tripoli and 16,000 fuel points via lane `3` to Benghazi. Accept `10,000 + 16,000 ÷ 8 = 12,000` tons. Change only the fuel to 16,001 points. Reject the combined `12,000⅛` tons. Tripoli still handles 10,000 of 15,000 tons and Benghazi would handle 2,000⅛ of 2,500 tons. Both ports have spare capacity. Round only the allowance, preserving the fractional cargo weight.
+
+The comparison verifies the capacity calculation for the stated dice. It leaves the setup roll-count assumption, Tobruk efficiency, port accounting interval, landing timing and replacement order window as described above.
