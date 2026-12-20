@@ -1,0 +1,122 @@
+{
+  "reader": "a",
+  "manifest_sha256": "1af83354f2ae1522fafa9ccda3b63fe0da6af4b80e777688f59f808bf957b87c",
+  "title": "[4.46b] ITALIAN UNIT CHARACTERISTICS CHART",
+  "headings": {
+    "169": [
+      "Unit Type",
+      "ID Code",
+      "CPA",
+      "Anti-Air",
+      "Barrage",
+      "Anti-Armor",
+      "Vulnerability",
+      "Armor Prtctn",
+      "Close Assault Off/Def",
+      "Maximum TOE"
+    ],
+    "170": [
+      "Unit Type",
+      "ID Code",
+      "CPA",
+      "Anti-Air",
+      "Barrage",
+      "Anti-Armor",
+      "Vulnerability",
+      "Armor Prtctn",
+      "Close Assault Off/Def",
+      "Maximum TOE"
+    ]
+  },
+  "groups": [
+    {
+      "label": "Headquarters",
+      "first_row": 1,
+      "last_row": 2
+    },
+    {
+      "label": "Tank Bn-Eq",
+      "first_row": 3,
+      "last_row": 3
+    },
+    {
+      "label": "Infantry Bn-Eq",
+      "first_row": 4,
+      "last_row": 4
+    },
+    {
+      "label": "ArtilleryBn-Eq",
+      "first_row": 5,
+      "last_row": 5
+    }
+  ],
+  "rows": [
+    [
+      "",
+      "b",
+      "30",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "0/(1)",
+      "(1)"
+    ],
+    [
+      "",
+      "h",
+      "20*\nmay assign one artillery TOE Strength Point",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–\n1"
+    ],
+    [
+      "Tank Bn-Eq",
+      "k",
+      "30\nmay assign up to nine tank TOE Strength Points",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–\n9"
+    ],
+    [
+      "",
+      "x",
+      "10",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "1/1",
+      "5"
+    ],
+    [
+      "ArtilleryBn-Eq",
+      "jj",
+      "15\nmay assign up to twelve artillery TOE Strength Points",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–",
+      "–\n12"
+    ]
+  ],
+  "notes": [
+    "CPA = Capability Point Allowance. AA = Anti-Air Rating. Barrage = Barrage Rating. Anti-armor = Anti-armor Rating. Vulnerability = Vulnerability Rating. Armor Protection = Armor Protection Rating. Close Assault Off/Def = The respective Offensive and Defensive Close Assault Ratings. Maximum TOE = The maximum number of TOE Strength Points that the unit may contain. Note that this may be exceeded only due to the unit’s arrival/deployment TOE Strength.",
+    "– = Not applicable (e.g., an infantry unit has no Vulnerability and may therefore not be harmed by Anti-armor fire). ( ) = May not use that rating if there are any units in that hex that possess Ammo and non-parenthesized numbers for that rating. Note that replacement points do not prevent the unit from using this rating.",
+    "* = The unit retains this Capability Point Allowance regardless of the CPA of the TOE Strength Points assigned. + = The unit was historically supplied with enough trucks to entirely motorize its components. If motorized, only the unit’s Capability Point Allowance changes during the period of its motorization.",
+    "2) Beginning with the 1/75 Game-Turn, all Italian Battle Groups and certain headquarters may be augmented by anti-tank TOE Strength Points (see Case 19.8)."
+  ],
+  "uncertainties": []
+}
