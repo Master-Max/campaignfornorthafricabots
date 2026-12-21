@@ -1,6 +1,8 @@
 # Campaign work queue
 
-**Current gate — G0 accepted for the archive snapshot. G1 remains open. Headless Rust development and mechanic tests proceed now.** The [superseding decision](#superseding-workflow-decision) allows implementation and independent source review to run in parallel. No new gate has passed. The [Land review animations](../review/README.md) are separate from the G3 gameplay viewer. Keep the viewer snapshot in `7d075d0` dormant. Competitive bots require whole-game conformance, privacy and reliability.
+**The run is paused.** See the [campaign handoff](handoff.md) for the last playable steps, saved drafts and restart order. Gate decisions below remain in force.
+
+**Current gate — G0 accepted for the archive snapshot. G1 remains open. Headless Rust development and mechanic tests may proceed after restart.** The [superseding decision](#superseding-workflow-decision) allows implementation and independent source review to run in parallel. No new gate has passed. The [Land review animations](../review/README.md) are separate from the G3 gameplay viewer. Keep the viewer snapshot in `7d075d0` dormant. Competitive bots require whole-game conformance, privacy and reliability.
 
 See the [architecture plan](../engine/architecture.md), [rulebook](../game/rules.md), [map](../game/map.md) and [counter inventory](../visualization/counters.md). The goal is ten independently controlled seats, five on each side, with paper-equivalent records. Correct rulings, privacy and recovery come before throughput.
 

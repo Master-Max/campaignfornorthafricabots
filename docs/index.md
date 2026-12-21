@@ -1,5 +1,7 @@
 # Task router
 
+**Paused campaign.** Start with the [handoff and restart checklist](handoff.md) before dispatching any engine work.
+
 Check the **current gate** at the top of the [work queue](backlog.md). Choose a mechanic or a source packet below. See [checkout](../README.md#verify-a-checkout), [rebuild order](../ingestion/README.md#rebuild-the-archive) or [source lineage](../ingestion/sources.md) as needed. For headless work, start with [engine boundaries](../engine/engine.md) and [evidence](evidence.md). Reserve the [architecture plan](../engine/architecture.md) for decisions about proposed components and dependencies.
 
 Dispatch only work needed by the [full campaign](backlog.md#campaign-scope). Start with [§64.2–4](../data/rulebook/rulebook.md#rule-64-2) for the Italian opening at GT1 Stage 1, including the §60 setup and initiative imports. Follow [§48](../data/rulebook/rulebook.md#rule-48-0) with Land, Air and detailed Logistics together through GT111 Stage 3 or [earlier victory](../data/rulebook/rulebook.md#rule-64-7). Preserve every relevant cross-reference, even on a page shared with a different scenario. Other starts, standalone scenarios and abstract modes remain archival and regression material.
