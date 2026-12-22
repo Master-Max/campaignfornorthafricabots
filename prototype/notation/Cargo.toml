@@ -6,3 +6,10 @@ publish = false
 
 [dependencies]
 cna-engine = { path = "../../engine" }
+
+# The audit tests try tens of thousands of orders.
+[profile.test]
+opt-level = 2
+
+[profile.test.package."*"]
+opt-level = 2

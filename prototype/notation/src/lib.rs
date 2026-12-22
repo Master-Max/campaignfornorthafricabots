@@ -3,6 +3,7 @@
 //! judge of legality: this crate parses text, submits it and writes results.
 #![forbid(unsafe_code)]
 
+pub mod audit;
 /// The existing practice policies, reused unchanged to expand plans.
 #[allow(dead_code)]
 #[path = "../../../bots/examples/land_cycle.rs"]
@@ -432,43 +433,22 @@ fn read_deployment(text: &str, dice: Vec<[u8; 2]>) -> Result<Deployment, String>
     })
 }
 
-/// Read a host record. Errors name the line.
-pub fn read(text: &str) -> Result<Game, String> {
-    let mut tags = std::collections::BTreeMap::new();
-    let mut plans = [None, None];
-    let mut orders = Vec::new();
-    for (n, raw) in text.lines().enumerate() {
-        let at = |e: String| format!("line {}: {e}", n + 1);
-        let line = raw.split('{').next().unwrap().trim();
-        if line.is_empty() || line.starts_with('*') {
-            continue;
-        }
-        if let Some(tag) = line.strip_prefix('[') {
-            let (name, value) = tag
-                .strip_suffix("\"]")
-                .and_then(|t| t.split_once(" \""))
-                .ok_or_else(|| at("bad tag".into()))?;
-            if tags.insert(name, value).is_some() {
-                return Err(at(format!("repeated tag {name}")));
-            }
-            continue;
-        }
-        // Everything after the first " = " is a recorded result.
-        let order = line.split(" = ").next().unwrap();
-        let words: Vec<_> = order.split_whitespace().collect();
-        if words.get(1) == Some(&"plan") {
-            let (side, bot) = read_plan(&words).map_err(at)?;
-            if plans[index(side)].replace(bot).is_some() {
-                return Err(at("one plan per side".into()));
-            }
-            continue;
-        }
-        let (_turn, order) = order
-            .split_once(' ')
-            .filter(|(t, _)| matches!(*t, "3.1" | "3.2" | "3.3"))
-            .ok_or_else(|| at("expected a turn number, 3.1 to 3.3".into()))?;
-        orders.push(read_order(order).map_err(at)?);
+type Tags<'a> = std::collections::BTreeMap<&'a str, &'a str>;
+
+fn read_tag<'a>(line: &'a str, tags: &mut Tags<'a>) -> Result<(), String> {
+    let (name, value) = line
+        .strip_prefix('[')
+        .and_then(|t| t.strip_suffix("\"]"))
+        .and_then(|t| t.split_once(" \""))
+        .ok_or("bad tag")?;
+    if tags.insert(name, value).is_some() {
+        return Err(format!("repeated tag {name}"));
     }
+    Ok(())
+}
+
+/// The starting position and dice, from a host record's tags.
+fn read_setup(tags: &Tags) -> Result<Setup, String> {
     let tag = |name: &str| {
         tags.get(name)
             .copied()
@@ -487,15 +467,49 @@ pub fn read(text: &str) -> Result<Game, String> {
         .split_whitespace()
         .map(read_roll)
         .collect();
+    Ok(Setup {
+        axis: read_deployment(tag("A")?, read_pairs(tag("Dice.A")?)?)?,
+        commonwealth: read_deployment(tag("C")?, read_pairs(tag("Dice.C")?)?)?,
+        initiative: read_pairs(tag("Dice.Initiative")?)?,
+        weather: weather?
+            .try_into()
+            .map_err(|_| "expected three weather rolls")?,
+    })
+}
+
+/// Read a host record. Errors name the line.
+pub fn read(text: &str) -> Result<Game, String> {
+    let mut tags = Tags::new();
+    let mut plans = [None, None];
+    let mut orders = Vec::new();
+    for (n, raw) in text.lines().enumerate() {
+        let at = |e: String| format!("line {}: {e}", n + 1);
+        let line = raw.split('{').next().unwrap().trim();
+        if line.is_empty() || line.starts_with('*') {
+            continue;
+        }
+        if line.starts_with('[') {
+            read_tag(line, &mut tags).map_err(at)?;
+            continue;
+        }
+        // Everything after the first " = " is a recorded result.
+        let order = line.split(" = ").next().unwrap();
+        let words: Vec<_> = order.split_whitespace().collect();
+        if words.get(1) == Some(&"plan") {
+            let (side, bot) = read_plan(&words).map_err(at)?;
+            if plans[index(side)].replace(bot).is_some() {
+                return Err(at("one plan per side".into()));
+            }
+            continue;
+        }
+        let (_turn, order) = order
+            .split_once(' ')
+            .filter(|(t, _)| matches!(*t, "3.1" | "3.2" | "3.3"))
+            .ok_or_else(|| at("expected a turn number, 3.1 to 3.3".into()))?;
+        orders.push(read_order(order).map_err(at)?);
+    }
     Ok(Game {
-        setup: Setup {
-            axis: read_deployment(tag("A")?, read_pairs(tag("Dice.A")?)?)?,
-            commonwealth: read_deployment(tag("C")?, read_pairs(tag("Dice.C")?)?)?,
-            initiative: read_pairs(tag("Dice.Initiative")?)?,
-            weather: weather?
-                .try_into()
-                .map_err(|_| "expected three weather rolls")?,
-        },
+        setup: read_setup(&tags)?,
         plans,
         orders,
     })
